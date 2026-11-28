@@ -78,6 +78,9 @@ def build(src, out, check_only=False):
     copy = json.load(open(os.path.join(src, 'store', 'store_copy.json'), encoding='utf-8'))
     U, INFO, QS = copy['u'], copy['info'], copy['questions']
     gens, teaser, strings = {}, {}, set()
+    # 11-28: only generations listed in data/checklists.json go into the store; built-but-unreviewed previews in the folder stay out
+    LIVE = {f'{m}-{r[0]}' for m, rows in json.load(open(os.path.join(REPO, 'data', 'checklists.json'), encoding='utf-8')).items() for r in rows}
+    skipped = set()
     for p in sorted(glob.glob(os.path.join(src, '*-preview.html'))):
         d = load_page(p); model = d['id']
         notes = json.load(open(os.path.join(src, 'notes', model + '.json'), encoding='utf-8'))
@@ -87,6 +90,7 @@ def build(src, out, check_only=False):
             if g: by_gen.setdefault(g, {})[ys] = y
         for g, years in by_gen.items():
             gid = f'{model}-{g}'
+            if gid not in LIVE: skipped.add(gid); continue
             if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+){0,6}-g\d{1,2}', gid): sys.exit(f'bad generation id {gid}')
             checks, ys_out = {}, {}
             def put(cid, x):                                      # one copy per id; a year whose text differs gets its own key
@@ -161,6 +165,7 @@ def build(src, out, check_only=False):
     open(pub, 'w', encoding='utf-8', newline='\n').write('{' + NL + (',' + NL).join(f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in sorted(teaser.items())) + NL + '}' + NL)
     eng = os.path.join(src, 'store', 'engine.js')
     if os.path.exists(eng): shutil.copyfile(eng, os.path.join(HERE, 'engine.js'))
+    if skipped: print(f'skipped {len(skipped)} unlisted generations: ' + ', '.join(sorted(skipped)))
     return gens, teaser, strings
 
 

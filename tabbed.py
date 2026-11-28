@@ -6,7 +6,7 @@
 import json, os, re, html
 from bs4 import BeautifulSoup
 
-ON = {'honda-civic'}
+ON = {'honda-civic', 'honda-accord', 'toyota-camry', 'toyota-corolla'}   # 11-27/28: + Accord, Camry, Corolla (engine groups from data_model_engines.py)
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = lambda s: html.escape(str(s), quote=True)
 LIC = 'https://creativecommons.org/licenses/by/4.0/'

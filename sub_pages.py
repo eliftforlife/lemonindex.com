@@ -104,7 +104,8 @@ def _sb_auto(path, D):
 # ~7 days, then the rest). Year page: problems, repairs, recalls, engines, mileage. Model page: youtube, engines.
 SUB_CAR_PILOT = {'mercedes-benz-c-class', 'hyundai-sonata', 'honda-civic', 'bmw-3-series', 'nissan-sentra', 'chevrolet-equinox', 'audi-q5',
                  'audi-a4', 'jeep-patriot', 'toyota-4runner', 'toyota-camry', 'jeep-wrangler', 'toyota-tacoma', 'jeep-grand-cherokee',
-                 'dodge-grand-caravan', 'ram-pickup', 'acura-mdx', 'acura-rdx', 'nissan-rogue', 'kia-sedona'}
+                 'dodge-grand-caravan', 'ram-pickup', 'acura-mdx', 'acura-rdx', 'nissan-rogue', 'kia-sedona',
+                 'honda-accord', 'toyota-corolla'}   # 11-27: + Accord, Corolla (brought to Civic level)
 SUB_THIN_KEYS = {'engines-y'}   # subpages too small to stand in search on their own (noindex, out of the sitemap; quality_gate.py)
 
 def _sb_car(path, nm, year):
@@ -155,7 +156,7 @@ def _sb_h1name(body):
     h = re.search(r'<h1[^>]*>(.*?)</h1>', body, re.S)
     if not h: return ''
     t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h.group(1))).strip()
-    return re.split(r':', re.sub(r'\s+reliability\.?$|\.$', '', t))[0].strip()
+    return re.split(r':', re.sub(r'\s+(?:reliability|problems)\.?$|\.$', '', t))[0].strip()   # 11-27: + 'problems' (the year h1's keyword word; it gave "2015 Toyota Camry problems Problems and Complaints")
 
 def _sb_cfg(path, body=''):
     if path in SUB_CARS: return SUB_CARS[path]
