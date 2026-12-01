@@ -67,9 +67,16 @@ def super_block(slug, car):
 # ---- 11-24 (Elijah: "a button on all car pages: find a car for your budget, the top 10 most reliable for price ranges like 5k 10k"):
 # budget ranges for /budget/ (budget_pages.py), placed by the private-seller price at the year's typical miles (the middle of its range)
 def at_price(fid, y):
-    """[private lo, hi, dealer lo, hi] at the year's typical miles, or None"""
+    """[private lo, hi, dealer lo, hi] at the year's typical miles, or None.
+    12-01 (model audit: the 2025 Civic was $19,750–23,250 on the model page's "Can you afford it?" and $20,500–22,750 in the 2025 page's
+    "What it's worth"): the "most common" row of the year's own price table (the mileage band that holds its typical miles) is THE price
+    for that year everywhere; the separate at-typical-miles estimate is only the fallback when that band has no number"""
     M = _data()['m'].get(fid); r = M and M['y'].get(str(y))
-    return r[2] if r and len(r) > 2 and r[2] else None
+    if not r: return None
+    bk = r[1] if len(r) > 1 and isinstance(r[1], list) else []
+    b = bk[_cur(r[0])] if r[0] is not None and len(bk) == len(LO) else None
+    if b: return b
+    return r[2] if len(r) > 2 and r[2] else None
 # 11-24 v2: /budget/ tiers (budget_pages.py, data_picks.py): (set, page key, picks.json key, label, lo, hi)
 BUD_TIERS_ALL = [('reg', 'u2', 'u2', 'Under $2,000', 0, 2000), ('reg', 'u5', 'u5', 'Under $5,000', 2000, 5000),   # 11-25: u2 = private seller only
                   ('reg', '5to10', '5-10', '$5,000 to $10,000', 5000, 10000),

@@ -1,0 +1,6989 @@
+{
+ "model": "honda-accord",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g11",
+   "label": "11th generation",
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2024 Honda Accord specifications and features (Honda News)",
+     "url": "https://hondanews.com/en-US/releases/release-e888887b6471c0aba407829ba719f11e-2024-honda-accord-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2025 Honda Accord gains a sportier non-hybrid SE trim, starts at $29,390 (Cars.com)",
+     "url": "https://www.cars.com/articles/2025-honda-accord-gains-a-sportier-non-hybrid-se-trim-starts-at-29390-489716",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2023 Honda Accord owner's manual, vehicle specifications (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2023 Honda Accord NHTSA recalls list (Cars.com)",
+     "url": "https://www.cars.com/research/honda-accord-2023/recalls",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "2023 Honda Accord Hybrid NHTSA recalls list (Cars.com)",
+     "url": "https://www.cars.com/research/honda-accord_hybrid-2023/recalls",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "2025 Honda Accord Hybrid NHTSA recalls list (Cars.com)",
+     "url": "https://www.cars.com/research/honda-accord_hybrid-2025/recalls",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "IIHS 2023 Honda Accord 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/accord-4-door-sedan/2023",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "2023 Honda Accord Hybrid eCVT generator rotor recall (Honda News)",
+     "url": "https://hondanews.com/en-US/honda-corporate/releases/release-e888887b6471c0aba407829ba70b4258-2023-honda-accord-and-cr-v-hybrid-ecvt-generator-rotor-recall",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "2024 Honda Accord Hybrid (Edmunds)",
+     "url": "https://www.edmunds.com/honda/accord/2024/hybrid/",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "2023 Honda Accord Hybrid owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/index.HTM",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "Honda recalls 300,000 cars and SUVs over missing seat belt component (NPR)",
+     "url": "https://www.npr.org/2023/11/26/1215301412/honda-accord-hrv-recall-seatbelt",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl, CVT"
+     ],
+     "adds": [
+      "7-inch touchscreen with wired CarPlay and Android Auto",
+      "Push-button start",
+      "Honda Sensing safety suite"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2023,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl, CVT"
+     ],
+     "adds": [
+      "One-touch moonroof",
+      "Power driver's seat",
+      "Heated front seats",
+      "Dual-zone climate",
+      "8-speaker audio"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl, CVT"
+     ],
+     "adds": [
+      "Replaces the EX for 2025",
+      "Keeps the EX features (moonroof, power driver's seat, heated front seats)",
+      "Black 17-inch wheels and exterior trim"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Sport Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L two-motor hybrid, 204 hp"
+     ],
+     "adds": [
+      "Hybrid powertrain",
+      "12.3-inch touchscreen",
+      "Wireless CarPlay and Android Auto"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX-L Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L two-motor hybrid, 204 hp"
+     ],
+     "adds": [
+      "Leather-trimmed seats",
+      "Power passenger seat",
+      "Front and rear parking sensors",
+      "Best hybrid mpg: 51/44/48 (17-inch wheels)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Sport-L Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L two-motor hybrid, 204 hp"
+     ],
+     "adds": [
+      "Sport look with leather-trimmed seats",
+      "Driver's seat memory",
+      "Heated side mirrors"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Touring Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L two-motor hybrid, 204 hp"
+     ],
+     "adds": [
+      "Head-up display",
+      "Google Built-In",
+      "12-speaker Bose audio",
+      "Ventilated front seats",
+      "Heated rear seats",
+      "Heated steering wheel"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Sport Hybrid",
+     "line": "Edmunds recommends the Sport Hybrid for its mix of standard equipment and styling at a lower price",
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "pick": "EX-L Hybrid",
+     "line": "The only hybrid rated 51/44/48 mpg; the other hybrids are 46/41/44",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "SE (2025) / EX (2023-24)",
+     "line": "The SE (2025) keeps the EX's moonroof, power driver's seat and heated front seats and adds blind spot monitors",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16.7
+    },
+    "rear_legroom_in": {
+     "sedan": 40.8
+    },
+    "length_in": {
+     "sedan": 195.7
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec page does not list a US tow rating",
+    "awd": false,
+    "latch": "Lower anchors in the two outer rear seats, tether anchors at all three rear positions",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S2"
+     ],
+     "latch": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda's Maintenance Minder shows a message on the dash when service is due, instead of a fixed schedule",
+    "minder_src": [
+     "S3"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "when the Maintenance Minder message appears; 0W-20 oil",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Hybrid eCVT generator resolver cover may break, cutting wires and causing power loss (recall 23V-588, very small batch)",
+      "years": [
+       2023
+      ],
+      "engines": [
+       "2.0 L hybrid"
+      ],
+      "watch_for": "Sudden loss of drive power, warning lights",
+      "src": [
+       "S5",
+       "S8"
+      ]
+     },
+     {
+      "what": "Front seat belt pretensioners may be missing a rivet (recall 23V-782, about 303,000 Accords and HR-Vs)",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall",
+      "src": [
+       "S4",
+       "S12"
+      ]
+     },
+     {
+      "what": "In-tank fuel pump may fail and stall the engine (recall 23V-858)",
+      "years": [
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Stalling, hard starting",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "High-pressure fuel pump may crack and leak fuel (recall 24V-763)",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell, fuel leak",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Driver's seat cushion frame may be loose (recalls 24V-859, expanded by 26V-054)",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Driver's seat moving or loose",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Hybrid power control software can reset and cut drive power (recall 25V-785)",
+      "years": [
+       2023,
+       2025
+      ],
+      "engines": [
+       "2.0 L hybrid"
+      ],
+      "watch_for": "Loss of drive power while driving",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Spare tire repair kit sealant bottle can build pressure and lose its cap (recalls 26V-366, 26V-663)",
+      "years": [
+       2023,
+       2025
+      ],
+      "engines": [
+       "2.0 L hybrid"
+      ],
+      "watch_for": "Check the VIN for an open recall",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "Honda 0W-20 (API SN or higher); 3.7 US qt with filter",
+      "engines": [
+       "1.5 L turbo"
+      ],
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Transmission fluid",
+      "spec": "Honda HCF-2 (CVT)",
+      "engines": [
+       "1.5 L turbo"
+      ],
+      "src": [
+       "S3"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2023 (Good in all crash tests, Superior front pedestrian braking by day)",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "Hybrid up to 51/44/48 mpg (EX-L) and 204 hp combined",
+     "years": [
+      2023,
+      2025
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Edmunds scored the 2024 Accord 8.0 out of 10",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Spark plug interval",
+     "why": "only blogs gave about 100,000 mi; no Honda source opened"
+    },
+    {
+     "fact": "Timing chain vs belt for the 1.5 L and 2.0 L engines",
+     "why": "no source opened that states it"
+    },
+    {
+     "fact": "CVT fluid, coolant, brake fluid change intervals",
+     "why": "Honda manual intervals not reachable (only Minder wording found)"
+    },
+    {
+     "fact": "NHTSA 5-star overall rating",
+     "why": "no NHTSA page found; only a Honda statement that does not name the Accord"
+    },
+    {
+     "fact": "Car and Driver 10Best 2024 verdict",
+     "why": "only a manufacturer summary found, not the review"
+    },
+    {
+     "fact": "Cargo volume with seats folded",
+     "why": "not on Honda spec page"
+    },
+    {
+     "fact": "Passenger volume conflict",
+     "why": "Honda lists 105.7 cu ft (LX) vs 102.8 cu ft (other trims); not used"
+    },
+    {
+     "fact": "Price premium between trims",
+     "why": "prices vary by source; no Honda MSRP sheet opened"
+    },
+    {
+     "fact": "1.5 L fuel dilution on 2023+ cars",
+     "why": "only forums and 2018-2022 reports; nothing specific to this generation"
+    },
+    {
+     "fact": "2025 hybrid spark plug and injector service bulletin",
+     "why": "NHTSA PDF unreadable"
+    },
+    {
+     "fact": "First model year of the Sport-L hybrid",
+     "why": "not stated on source; assumed 2023-2025 from the four-hybrid-trim lineup"
+    },
+    {
+     "fact": "Hybrid oil capacity (4.2 qt) and HEVF Type 1 e-CVT fluid",
+     "why": "owner's manual page blocked by a certificate error; not verified"
+    },
+    {
+     "fact": "Alexa Built-In on Sport Hybrid, 10-way driver's seat and blind spot monitor as standard on EX",
+     "why": "not on cited sources; Honda says BSI became available-only on EX mid-2023"
+    },
+    {
+     "fact": "IIHS Top Safety Pick+ for 2024",
+     "why": "IIHS page confirms 2023 only"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 6,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g10",
+   "label": "10th generation",
+   "years": [
+    2018,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Honda Accord Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-overview",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2018 Honda Accord body and exterior (dimensions, cargo)",
+     "url": "https://hondanews.com/en-US/releases/2018-honda-accord-body-and-exterior",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2020 Honda Accord specifications (Honda Information Center)",
+     "url": "https://www.hondainfocenter.com/2020/accord/feature-guide/specifications/",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2020 Honda Accord Hybrid specifications (Honda Information Center)",
+     "url": "https://www.hondainfocenter.com/2020/accord-hybrid/feature-guide/specifications/",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2021 Honda Accord: What's New (Honda Information Center)",
+     "url": "https://www.hondainfocenter.com/2021/accord/feature-guide/whats-new/",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "IIHS 2018 Top Safety Picks, midsize cars",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2018/midsize-cars/all",
+     "kind": "reputable"
+    },
+    "S7": {
+     "title": "NHTSA recall 23V-858, 2018-22 Accord 1.5T fuel pump (remedy notice)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2023/RCRIT-23V858-7201.pdf",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Class action alleges Honda hid engine oil dilution defect (Wolf v. American Honda)",
+     "url": "https://classaction.org/news/class-action-alleges-honda-hid-engine-oil-dilution-defect-in-newer-cr-v-civic-accord-models",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Honda Accord named to Car and Driver 10Best list for 2020",
+     "url": "https://hondanews.com/en-US/releases/honda-accord-named-to-car-and-driver-10best-list-for-2020",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "Car and Driver names Accord and Civic to 2019 10Best list (Honda release)",
+     "url": "https://hondanews.com/releases/car-and-driver-magazine-name-honda-accord-and-civic-to-2019-10best-list",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "Tech Spec: 2018 Honda Accord (fluids, capacities, engines)",
+     "url": "https://www.noln.net/articles/3404-tech-spec-2018-honda-accord",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Honda owner's manual: Maintenance Minder (techinfo.honda.com)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/index.HTM",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "Honda Accord Hybrid 2018 aces government crash tests (Cars.com)",
+     "url": "https://www.cars.com/articles/2018-honda-accord-hybrid-aces-government-crash-tests-1420699665344",
+     "kind": "reputable"
+    },
+    "S14": {
+     "title": "Honda Accord 2018 North American Car of the Year (Honda global)",
+     "url": "https://global.honda/newsroom/news/2018/c180116ceng.html",
+     "kind": "manufacturer"
+    },
+    "S15": {
+     "title": "Fuel economy 2020 Accord Hybrid (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/feg/noframes/42135.shtml",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2018,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "Honda Sensing standard",
+      "Display Audio with Apple CarPlay and Android Auto (all trims from 2021)",
+      "One-piece rear seat (LX and Sport)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5",
+      "S3"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2018,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl",
+      "2.0 L turbo 4-cyl"
+     ],
+     "adds": [
+      "19 in alloys",
+      "LED fog lights",
+      "Paddle shifters (automatic)",
+      "6-speed manual available (2018-2020)",
+      "LED headlights and rear USB ports (2021 on)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2018,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "One-touch power moonroof (EX and above)",
+      "60/40 split rear seat (EX and above)",
+      "LED fog lights"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Sport SE (Sport Special Edition)",
+     "years": [
+      2021,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Leather",
+      "Heated front seats",
+      "4-way power passenger seat",
+      "Smart Entry with Walk Away Auto Lock"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2018,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl",
+      "2.0 L turbo 4-cyl (2018-2020 only)"
+     ],
+     "adds": [
+      "Heated, memory power side mirrors (EX-L and Touring)",
+      "Moonroof",
+      "Wireless Apple CarPlay/Android Auto and wireless charger (2021 on)",
+      "Front and rear parking sensors (2021 on)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2018,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl",
+      "1.5 L turbo 4-cyl (2018 press kit only)"
+     ],
+     "adds": [
+      "Adaptive dampers",
+      "Head-up display",
+      "Wireless device charging",
+      "LED headlights",
+      "Low-Speed Braking Control (2021 on)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "Hybrid (base, EX, EX-L, Touring)",
+     "years": [
+      2018,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L Atkinson 4-cyl + two electric motors (212 hp total)"
+     ],
+     "adds": [
+      "Base Hybrid, then EX, EX-L, Touring steps",
+      "EX and above: moonroof (press kit: 60/40 seat on EX and above, wording inconsistent)",
+      "Touring adds adaptive dampers, head-up display"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Sport SE (2021-22)",
+     "line": "Sport plus leather, heated front seats, power passenger seat and smart entry; replaced the gas EX in 2021",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "EX-L",
+     "line": "From 2021 the EX-L gets wireless CarPlay/Android Auto, a wireless charger and parking sensors",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "LX or EX (1.5T)",
+     "line": "The 1.5T LX and EX are rated 33 mpg combined; Sport with 19 in wheels is 31",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16.7
+    },
+    "rear_legroom_in": {
+     "sedan": 40.4
+    },
+    "length_in": {
+     "sedan": 192.2
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found on Honda's spec pages",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S3"
+     ],
+     "length_in": [
+      "S3"
+     ],
+     "tow_lbs": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda's Maintenance Minder shows codes and oil life; change oil at least once a year if no message appears",
+    "minder_src": [
+     "S12"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": 1,
+      "note": "when the Maintenance Minder says, at least once a year",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Fuel pump impeller can deform and stop the pump (recall 23V-858)",
+      "years": [
+       2018,
+       2022
+      ],
+      "engines": [
+       "1.5 L turbo 4-cyl"
+      ],
+      "watch_for": "Hard starting, stalling, engine will not start; check VIN for open recall",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Oil dilution (fuel in oil) alleged on the 1.5T; no Accord recall found",
+      "years": [
+       2018,
+       2022
+      ],
+      "engines": [
+       "1.5 L turbo 4-cyl"
+      ],
+      "watch_for": "Gas smell in oil, rising oil level, short trips in cold weather; lawsuit claim, not a recall",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "1.5 L turbo 4-cyl",
+       "2.0 L turbo 4-cyl"
+      ],
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "CVT fluid",
+      "spec": "Honda HCF-2 (do not mix with other fluids)",
+      "engines": [
+       "1.5 L turbo 4-cyl"
+      ],
+      "src": [
+       "S11"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for the 2018 Accord sedan (with specific headlights)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "2018 Accord Hybrid earned a five-star NHTSA rating",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "Car and Driver 10Best for 2019 (33rd time) and 2020 (34th time)",
+     "years": [
+      2019,
+      2020
+     ],
+     "src": [
+      "S10",
+      "S9"
+     ]
+    },
+    {
+     "line": "2018 North American Car of the Year",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S14"
+     ]
+    },
+    {
+     "line": "Hybrid rated 48 mpg combined by the EPA (2020)",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S15",
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for 1.5T, 2.0T, hybrid",
+     "why": "only third-party mentions found; no Honda page opened"
+    },
+    {
+     "fact": "Spark plug interval, CVT/ATF change interval, brake fluid interval",
+     "why": "Honda manual pages blocked by certificate error; only Minder-driven third-party guesses"
+    },
+    {
+     "fact": "Maintenance Minder sub-code list for this gen",
+     "why": "manual page failed to load"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not on Honda spec pages"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "not in Honda press pages opened"
+    },
+    {
+     "fact": "AWD",
+     "why": "no source states it explicitly; no AWD option appears in any spec page"
+    },
+    {
+     "fact": "Length conflict",
+     "why": "Honda 2018 release says 192.1 in, 2020 spec page says 192.2 in; kept 192.2"
+    },
+    {
+     "fact": "Rear camera, brake recalls",
+     "why": "none confirmed in search results"
+    },
+    {
+     "fact": "Honda oil-dilution warranty extension for Accord",
+     "why": "extension found covers CR-V and Civic only"
+    },
+    {
+     "fact": "Exact EX-L Navi and 2022 trim list",
+     "why": "no 2022 spec page opened"
+    },
+    {
+     "fact": "Press kit lists Touring under 1.5T; spec page shows Touring as 2.0T/hybrid",
+     "why": "kept the spec page"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "sources conflicted"
+    },
+    {
+     "fact": "Oil capacities (1.5T 3.7 qt, 2.0T 5.0 qt)",
+     "why": "only a blog (S11); Honda-quoting search results disagreed (3.9/4.2 qt)"
+    },
+    {
+     "fact": "10-speed ATF type, coolant type, brake fluid type",
+     "why": "only source was a blog (S11); not confirmed on Honda pages"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 5,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g9",
+   "label": "9th generation",
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Honda Accord Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/2016-honda-accord-press-kit-overview",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Honda Accord Press Kit - Powertrain",
+     "url": "https://hondanews.com/releases/2016-honda-accord-press-kit-powertrain",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2013 Honda Accord Press Kit - Overview",
+     "url": "https://hondanews.com/releases/2013-honda-accord-overview",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2013 Honda Accord trim breakdown (Cars.com)",
+     "url": "https://www.cars.com/articles/2012/09/2013-honda-accord-trim-breakdown",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "IIHS 2013 Top Safety Picks: Honda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2013/all/honda",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Honda owner's manual: To Use Maintenance Minder",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-192706.html",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "NHTSA recall 20V-769 (2013-2015 Accord 4-cyl CVT drive shaft)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCRIT-20V769-5920.pdf",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recall 25V-422 (2013 Accord CVT drive shaft follow-up)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V422-9619.pdf",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recall 17V-418 (Accord battery sensor)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V418-5101.PDF",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA service bulletin: 2013-2014 Accord CVT update, HCF-2 only",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10100194-9340.pdf",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "IIHS 2013 Accord driver-side small overlap rating (applies 2013-17)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/accord/2013",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Honda 2015 Accord coupe specifications (rear legroom)",
+     "url": "https://automobiles.honda.com/images/2016/accord-coupe/downloads/2015-accord-coupe-specifications.pdf",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "2014 Honda Accord Plug-in Hybrid pricing and EPA",
+     "url": "https://hondanews.com/en-US/releases/release-ced62a6b68ea43a596ff11bd70d67fab-2014-honda-accord-plug-in-hybrid-pricing-and-epa",
+     "kind": "manufacturer"
+    },
+    "S14": {
+     "title": "Honda Accord Hybrid buying guide (CarGurus)",
+     "url": "https://www.cargurus.com/Cars/articles/honda-accord-hybrid-buying-guide",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "2017 Honda Accord Hybrid (Green Car Reports)",
+     "url": "https://www.greencarreports.com/image/100552604_2017-honda-accord-hybrid",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "2016 Honda Accord car seat check (Cars.com)",
+     "url": "https://www.cars.com/articles/2016-honda-accord-car-seat-check-1420684711222/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX (sedan) / LX-S (coupe)",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Backup camera",
+      "Bluetooth",
+      "Dual-zone climate control (2013)",
+      "Coupe LX-S: 17-inch alloys"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S1"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "189 hp engine",
+      "Fog lights",
+      "Bigger wheels",
+      "8-way power driver seat (2013)",
+      "Sport exhaust (2016)"
+     ],
+     "src": [
+      "S4",
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Power moonroof",
+      "Push-button start",
+      "Passenger-side camera (2013)",
+      "2016: 7-inch touchscreen with CarPlay and Android Auto"
+     ],
+     "src": [
+      "S4",
+      "S1"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.5 L V6 (EX-L V6)"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "Driver memory seat",
+      "Premium stereo",
+      "Forward collision warning (2013)"
+     ],
+     "src": [
+      "S4",
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "LED headlights",
+      "Navigation (2013)",
+      "Adaptive cruise control",
+      "2016: Honda Sensing standard, parking sensors"
+     ],
+     "src": [
+      "S4",
+      "S1"
+     ]
+    },
+    {
+     "name": "Hybrid / Plug-in Hybrid",
+     "years": [
+      2014,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "two-motor hybrid"
+     ],
+     "adds": [
+      "Plug-in Hybrid 2014 only, rated 47/46/46 mpg (EPA, per Honda release)",
+      "Hybrid 2014-2015 and 2017, no 2016 model"
+     ],
+     "src": [
+      "S13",
+      "S14"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Adds the moonroof and push-button start over the LX; 2016-17 EX also gets CarPlay and Android Auto",
+     "src": [
+      "S4",
+      "S1"
+     ]
+    },
+    {
+     "pick": "Touring (2016+)",
+     "line": "Honda Sensing is standard on the Touring and optional on every other 2016 trim",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "Sport",
+     "line": "Only 2.4 L trim with 189 hp instead of 185 hp, plus bigger wheels and fog lights",
+     "src": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 15.8,
+     "coupe": 13.7
+    },
+    "rear_legroom_in": {
+     "coupe": 33.7
+    },
+    "length_in": {
+     "sedan": 191.4,
+     "coupe": 189.2
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's powertrain press kit gives no tow rating",
+    "awd": false,
+    "latch": "Full LATCH in the two outboard rear seats",
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S12"
+     ],
+     "length_in": [
+      "S3"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [],
+     "latch": [
+      "S16"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda uses the Maintenance Minder: the dash shows a code when service is due instead of a fixed mileage schedule.",
+    "minder_src": [
+     "S6"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "note": "Honda says the silent chain needs no maintenance over the engine's life",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "engine": "3.5 L V6",
+      "type": "belt",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toothed belt, auto-tensioned. Honda's press kits give no replacement interval",
+      "src": [
+       "S2",
+       "S3"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil",
+      "every_mi": null,
+      "note": "0W-20 (2.4 L); timing set by the Maintenance Minder",
+      "src": [
+       "S2",
+       "S6"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "CVT drive shaft recall: coating damage can let the shaft corrode and break",
+      "years": [
+       2013,
+       2015
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Check the VIN for open recall 20V-769 (2013-15 CVT); 2013 salt-belt follow-up 25V-422 (assembly lubricant hurt the coating)",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Battery sensor can let water in and short",
+      "years": [
+       2013,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 17V-418",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "2013-2014 CVT needed hardware and software updates (Honda bulletin)",
+      "years": [
+       2013,
+       2014
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Surge, hesitation or judder pulling away; 2014 only early VINs. Ask for service records",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for the 2013 sedan and coupe",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS driver-side small overlap rating applies to 2013-17 models",
+     "years": [
+      2013,
+      2017
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "Honda says the Accord made Car and Driver 10Best a record 29 times (as of the 2016 kit)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "2017 Accord Hybrid rated 49/47/48 mpg",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S15"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "V6 timing belt interval in miles/years",
+     "why": "Honda's manual ties it to the Maintenance Minder; only parts sellers give ~100,000 mi / 7 yr, not Honda"
+    },
+    {
+     "fact": "Spark plug, coolant, brake fluid, CVT change intervals",
+     "why": "Honda manual pages would not load (certificate error); no sourced numbers"
+    },
+    {
+     "fact": "Sedan rear legroom",
+     "why": "Honda sedan spec PDF blocked (403); only coupe 33.7 in sourced; 38.5 seen on TrueDelta only"
+    },
+    {
+     "fact": "Engine oil capacity, V6 oil spec, V6 automatic fluid",
+     "why": "sources conflicted or Honda spec page failed to load"
+    },
+    {
+     "fact": "NHTSA overall star rating",
+     "why": "KBB snippet says 4-star frontal on 2016; official page not opened"
+    },
+    {
+     "fact": "Car and Driver 10Best for specific 2013-17 years",
+     "why": "only Honda's record-count claim found"
+    },
+    {
+     "fact": "VTC actuator cold-start rattle and V6 torque-converter judder bulletins",
+     "why": "bulletin numbers seen in search but engine and years not confirmed"
+    },
+    {
+     "fact": "Starter motor issue",
+     "why": "only a Cars.com Crosstour article, 2013 only; not opened"
+    },
+    {
+     "fact": "Hybrid maintenance and plug-in range from Honda",
+     "why": "press kit not found; EPA 47/46/46 from Honda release snippet only"
+    },
+    {
+     "fact": "Sedan length 192.5 in (2016 kit) vs 191.4 in (2013 kit)",
+     "why": "kits differ across the refresh; 2013 figure kept"
+    },
+    {
+     "fact": "Price premiums for later years",
+     "why": "only 2013 prices sourced"
+    },
+    {
+     "fact": "CVT fluid 'Honda HCF-2 only'",
+     "why": "NHTSA bulletin 13-053 lists HCF-2 only as a repair material, not as a service spec"
+    },
+    {
+     "fact": "Maintenance Minder calls for V6 timing belt + water pump",
+     "why": "no Honda source says so"
+    },
+    {
+     "fact": "Touring heated rear seats; EX-L lane departure warning; hybrid '2.0 L'; hybrid-mode mpg wording",
+     "why": "not stated in the sources cited"
+    },
+    {
+     "fact": "awd false",
+     "why": "press kit text seen does not mention AWD; Accord sold FWD only in this generation but unsourced"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 7,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g8",
+   "label": "8th generation",
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Honda Accord Sedan specifications and features",
+     "url": "https://hondanews.com/en-US/releases/release-268b9604bb57cac2125f08004c34be6b-2008-honda-accord-sedan-specifications-and-features",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2008 Honda Accord Coupe specifications and features",
+     "url": "https://hondanews.com/en-US/releases/release-9c7edf484f458533933f5e004c34be6c-2008-honda-accord-coupe-specifications-and-features",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2011 Honda Accord: what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2011-honda-accord-whats-new-1420685655403",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Honda Accord oil consumption service bulletin 12-087 (Cars.com)",
+     "url": "https://www.cars.com/articles/2008-2011-honda-accord-oil-issue-1420682963033",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "IIHS 2008 Top Safety Picks, Honda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2008/all/honda",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "2008 Honda Accord recalls (Cars.com, from NHTSA)",
+     "url": "https://www.cars.com/research/honda-accord-2008/recalls",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2011 Honda Accord recalls (Cars.com, from NHTSA)",
+     "url": "https://www.cars.com/research/honda-accord-2011/recalls/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Honda Maintenance Minder, 2005 Accord Sedan (older generation, V6 belt interval)",
+     "url": "https://owners.honda.com/servicemaintenance/minder?year=2005&model=Accord-Sedan",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "Honda service bulletin for 2010 Accord 4-door L4 (lists Genuine Honda 0W-20, cam chain work)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10052511-3439.pdf",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX / LX-P",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "LX-P adds 8-way power driver seat, alloy wheels, power windows with auto up/down, security system"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "LX-S",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "17-in alloy wheels",
+      "A/C, cruise, power locks"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2011,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "Driver power lumbar"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.5 L V6 (sedan, EX V-6)"
+     ],
+     "adds": [
+      "Power moonroof",
+      "17-in alloys",
+      "190 hp 4-cyl"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "270 W 7-speaker audio",
+      "XM radio",
+      "Optional navigation"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX-L V-6 6-speed",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "6-speed manual (V6 coupe only)",
+      "18-in alloys"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX-L V-6 if you want power",
+     "line": "V6 makes 268 hp (271 from 2011) and adds fog lights, dual-zone climate and leather",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "SE (2011-2012 sedan)",
+     "line": "Gives the leather, heated seats and power lumbar that were EX-only before 2011",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.0,
+     "coupe": 11.9
+    },
+    "rear_legroom_in": {
+     "sedan": 37.2,
+     "coupe": 33.0
+    },
+    "length_in": {
+     "sedan": 194.1,
+     "coupe": 190.9
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in sources opened",
+    "awd": false,
+    "latch": "Outboard lower LATCH anchors and tethers, standard on all trims",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "latch": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Oil consumption from stuck piston rings",
+      "years": [
+       2008,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Oil level dropping between changes; Honda extended piston/ring warranty to 8 years / 125,000 miles (TSB 12-087)",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Passenger airbag inflator recalls (several)",
+      "years": [
+       2008,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open airbag recalls before buying",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "Side impact sensors too sensitive (recall 15V665)",
+      "years": [
+       2008,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Airbags deploying unexpectedly; software fix; only cars built Jan 2007 to Jun 2008",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Transmission secondary shaft bearing (recall 11V395)",
+      "years": [
+       2008,
+       2009,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Stalling or rolling after shifting to Park; software update",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Axle spindle nuts may loosen (recall 10V640, V6)",
+      "years": [
+       2010,
+       2011
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Excessive noise or loss of steering; dealer inspects and replaces nuts",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity",
+      "spec": "5.6 qt (4-cyl), 5.3 qt (V6)",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant capacity",
+      "spec": "8.5 to 8.6 qt (4-cyl), 9.1 qt (V6 auto)",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2008 (sedan)",
+     "years": [
+      2008
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil change interval and other Maintenance Minder codes for 8th gen",
+     "why": "owner's manual pages did not load (certificate error / not in results)"
+    },
+    {
+     "fact": "V6 timing belt interval for 2008-2012 specifically",
+     "why": "only Honda's 2005 Accord page found; online sources disagree (some owners cite 60k); kept 105k/7 yr with caveat"
+    },
+    {
+     "fact": "NHTSA star ratings by year",
+     "why": "sources conflict on side-passenger stars; NHTSA site not opened"
+    },
+    {
+     "fact": "Oil spec conflict",
+     "why": "Honda bulletin says 0W-20; third-party pages say 5W-20; kept Honda"
+    },
+    {
+     "fact": "2009-2012 trim lineups beyond the 2011 changes",
+     "why": "no Honda press page opened; 2012 trim list sources disagree"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not found"
+    },
+    {
+     "fact": "Trim price premiums",
+     "why": "no sourced used-car premium"
+    },
+    {
+     "fact": "V6 engine mount problem",
+     "why": "no recall or warranty extension found"
+    },
+    {
+     "fact": "Consumer Reports reliability data",
+     "why": "paywalled"
+    },
+    {
+     "fact": "V6 timing belt 105k/7 yr, V6 spark plugs 105k/7 yr, belt + water pump job",
+     "why": "only source was Honda's 2005 Accord page (older generation, not re-opened); buyers would act on it"
+    },
+    {
+     "fact": "Maintenance Minder description",
+     "why": "only source was the 2005 page"
+    },
+    {
+     "fact": "Engine oil spec 0W-20 for 2.4 L",
+     "why": "only appears as a repair-material line in a service bulletin, and third parties say 5W-20; not a stated spec"
+    },
+    {
+     "fact": "5-star NCAP for 2008",
+     "why": "not on the cited Honda page"
+    },
+    {
+     "fact": "Dual exhaust on EX; A/C, cruise, locks on LX; rear-center tether anchor",
+     "why": "not in the cited pages"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 9,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g7",
+   "label": "7th generation",
+   "years": [
+    2003,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Honda Accord Sedan specifications (Honda press release, Sept 2004)",
+     "url": "https://hondanews.com/en-US/releases/release-0a2dd3473dddece266be83004c34c361-2005-honda-accord-sedan-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2005 Honda Accord Coupe specifications (Honda press release)",
+     "url": "https://hondanews.com/en-US/releases/release-c645064574341b1c1e0bb1004c34c363-2005-honda-accord-coupe-specifications",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2005 Honda Accord Hybrid Sedan overview (Honda press release, Sept 2004)",
+     "url": "https://hondanews.com/en-US/releases/release-7f9aa48d1f5f7150ca799f004c34c2df-2005-honda-accord-hybrid-sedan-overview-part",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Honda 5-speed automatic transmission class action settlement (2003-2004 Accord V6), Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/closed-settlements/honda-5-speed-automatic-transmission-class-action-settlement",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Honda Accord 2003-2007: common problems, pros and cons (Samarins)",
+     "url": "https://www.samarins.com/reviews/accord_03.html",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "IIHS ratings, 2005 Honda Accord 4-door sedan",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/accord-4-door-sedan/2005",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "Honda and Acura capture three Car and Driver 10Best Cars awards (Honda press release)",
+     "url": "https://hondanews.com/en-US/releases/release-17c9bda1bfcf74b145978e004c34c471-honda-and-acura-vehicles-capture-three-car-and-driver-10best-cars-awards",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "2007 Honda Accord Review (Edmunds, seen in search result; page itself returned 403)",
+     "url": "https://www.edmunds.com/honda/accord/2007/st-100782953/review/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "NHTSA recall 15V370 (Takata passenger inflator, 2003-2007 Accord) and 16V178 (wrong passenger airbag module, 2004-2007)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V370-0018.PDF",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "2007 Honda Accord: what's new (Cars.com, seen in search result)",
+     "url": "https://www.cars.com/articles/2007-honda-accord-whats-new-1420687178390",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "2005 Honda Accord Coupe spec sheet (Honda Canada, child seat anchors line)",
+     "url": "https://hondanews.ca/en-CA/hci-automobiles/releases/release-8fc82b627f7df171158b476616024689-2005-accord-coupe",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "2006 Honda Accord Owner's Manual, Maintenance Minder page (seen in search result; page returned 403)",
+     "url": "https://www.manualowl.com/am/Honda/2006-Accord/Manual/6958?page=195",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "2004 Accord sedan tops Edmunds.com family sedan comparison (Honda press release)",
+     "url": "https://hondanews.com/en-US/releases/release-00208859f7e1378994ead3004c34c45e-2004-honda-accord-sedan-takes-top-honors-in-the-edmunds-com-family-sedan-comparison-test",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "DX",
+     "years": [
+      2005,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim on the 2005 sedan sheet",
+      "15-inch wheels with full covers",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S1"
+     ],
+     "note": "2005 sheet only"
+    },
+    {
+     "name": "LX",
+     "years": [
+      2003,
+      2007
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "160 hp 2.4 L",
+      "5-speed manual or 5-speed automatic",
+      "Rear drum brakes on the 2005 sedan"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ],
+     "note": "equipment sourced from the 2005 spec sheets; other model years not checked"
+    },
+    {
+     "name": "EX",
+     "years": [
+      2003,
+      2007
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "16-inch alloy wheels",
+      "Rear disc brakes (the 2005 LX has rear drums)"
+     ],
+     "src": [
+      "S1"
+     ],
+     "note": "equipment sourced from the 2005 spec sheets; other model years not checked"
+    },
+    {
+     "name": "LX V-6",
+     "years": [
+      2003,
+      2007
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "240 hp 3.0 L V6, 5-speed automatic only",
+      "Traction control on the 2005 sedan",
+      "Rear disc brakes"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ],
+     "note": "equipment sourced from the 2005 spec sheets; other model years not checked"
+    },
+    {
+     "name": "EX V-6",
+     "years": [
+      2003,
+      2007
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "16-inch alloy wheels",
+      "6-speed manual available on the 2005 coupe only"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ],
+     "note": "equipment sourced from the 2005 spec sheets; other model years not checked"
+    },
+    {
+     "name": "SE / Special Edition",
+     "years": [
+      2007,
+      2007
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "17-inch alloy wheels",
+      "Rear disc brakes",
+      "6-disc in-dash CD changer",
+      "Steering-wheel audio controls"
+     ],
+     "src": [
+      "S10"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2005,
+      2007
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6 + IMA hybrid"
+     ],
+     "adds": [
+      "255 hp, 29/37 mpg EPA estimate (2005)",
+      "Rear spoiler and aluminum hood",
+      "16-inch alloys",
+      "Idle stop"
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "4-cyl EX",
+     "line": "The 2.4 L EX adds alloy wheels and rear disc brakes over the LX/DX (2005 sedan sheet)",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "2005-2007 4-cyl",
+     "line": "Samarins calls the 2005-2007 four-cylinder the better buy, citing fewer powertrain complaints on NHTSA",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "V6 coupe, manual",
+     "line": "Only the coupe offers a manual with the V6 (6-speed, 2005 EX V-6)",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.0,
+     "coupe": 12.8,
+     "hybrid sedan": 11.2
+    },
+    "rear_legroom_in": {
+     "sedan": 36.8,
+     "coupe": 31.9
+    },
+    "length_in": {
+     "sedan": 189.5,
+     "coupe": 187.6
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec sheets for this Accord list no towing rating",
+    "awd": false,
+    "latch": "Coupe: child seat anchors in rear outboard positions only (Honda Canada sheet)",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S2",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S11"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "The 2006 manual uses a Maintenance Minder: an oil-life reading with item codes for other service shown beside it.",
+    "minder_src": [
+     "S12"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L K24 4-cyl",
+      "type": "chain",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "engine": "3.0 L V6 (J30)",
+      "type": "belt",
+      "note": "replace on schedule; interval not confirmed for this Accord, check the owner's manual",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Tune-up (Honda's listed interval)",
+      "every_mi": 110000,
+      "note": "4-cylinder, 2005 sedan sheet",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tune-up (Honda's listed interval)",
+      "every_mi": 105000,
+      "note": "V6, 2005 sedan sheet",
+      "engines": [
+       "3.0 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Transmission fluid",
+      "every_mi": null,
+      "note": "change on Honda's schedule with Honda fluid; extra important on the V6",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Check engine oil level between changes",
+      "every_mi": null,
+      "note": "the 2.4 L can use oil at higher mileage",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt + water pump (V6)",
+      "at_mi": null,
+      "engines": [
+       "3.0 L V6"
+      ],
+      "note": "interval not confirmed for this Accord",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Automatic transmission replacement or rebuild (2003-2004 V6)",
+      "at_mi": null,
+      "engines": [
+       "3.0 L V6"
+      ],
+      "note": "up to about $3,000 per Samarins",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Automatic transmission failure",
+      "years": [
+       2003,
+       2004
+      ],
+      "engines": [
+       "3.0 L V6"
+      ],
+      "watch_for": "Clunk or long delay shifting into Reverse, burnt or dirty fluid",
+      "src": [
+       "S5",
+       "S4"
+      ]
+     },
+     {
+      "what": "Takata passenger airbag inflator recall (15V370), certain 2003-2007 Accords only",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN on NHTSA to see if the repair was done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Wrong passenger frontal airbag module installed (16V178)",
+      "years": [
+       2004,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN on NHTSA for open recalls",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Oil consumption at higher mileage",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Low oil on the dipstick between changes",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Rear O2 sensor codes (P0141, P0138, P0139)",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Check engine light",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Starter motor failure at higher mileage",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Slow or no crank",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Cracked air intake hose",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Low power, stalling, P0171 code",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Audio and HVAC display failure, A/C clutch or leaks",
+      "years": [
+       2003,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Dead display, A/C not cold",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "5W-20",
+      "engines": [
+       "2.4 L 4-cyl",
+       "3.0 L V6"
+      ],
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Engine oil capacity with filter",
+      "spec": "4.4 US qt (4-cyl), 4.5 US qt (V6)",
+      "engines": [
+       "2.4 L 4-cyl",
+       "3.0 L V6"
+      ],
+      "src": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Car and Driver 10Best, January 2004 issue (Honda release)",
+     "years": [
+      2004
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "IIHS moderate overlap front crash test: Good (applies to 2003-07)",
+     "years": [
+      2003,
+      2007
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "2004 Accord sedan won the Edmunds.com family sedan comparison test",
+     "years": [
+      2004
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "Consumer Reports rates 2004-2007 Above Average for reliability (via Samarins)",
+     "years": [
+      2004,
+      2007
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Towing rating",
+     "why": "not on Honda's 2005 spec sheets; no other source opened"
+    },
+    {
+     "fact": "Timing belt interval for the J30 V6",
+     "why": "search results gave 7 yr / 110k for other Honda models only; Honda manual PDF failed a certificate check and manualowl returned 403"
+    },
+    {
+     "fact": "Transmission fluid type (ATF Z1 vs DW-1) and coolant type",
+     "why": "only an anecdotal forum mention; no Honda source opened"
+    },
+    {
+     "fact": "Maintenance Minder full code list",
+     "why": "only partial list seen in a search snippet of the 2006 manual"
+    },
+    {
+     "fact": "Exact trim availability by model year (DX, LX, EX, SE) and sunroof/leather by trim",
+     "why": "only 2005 spec sheets and 2007 summaries sourced; no per-year equipment matrix"
+    },
+    {
+     "fact": "Sedan LATCH positions and center tether",
+     "why": "only the Canadian coupe sheet line found"
+    },
+    {
+     "fact": "Dimensions for 2003, 2004, 2006, 2007",
+     "why": "taken from 2005 sheets; assumed shared across the generation but not verified"
+    },
+    {
+     "fact": "Hybrid horsepower",
+     "why": "Honda US says 255 hp; Honda Canada and Auto-data say 253, Cars.com 240; kept Honda US"
+    },
+    {
+     "fact": "V6 horsepower",
+     "why": "Honda 2005 sheet says 240 hp; Edmunds says 244 hp (2007); kept Honda"
+    },
+    {
+     "fact": "NHTSA 5-star ratings for 2003-2007",
+     "why": "sources disagree on side ratings; no NHTSA ratings page opened"
+    },
+    {
+     "fact": "Honda transmission heat-buildup recall and any warranty extension",
+     "why": "only a secondary mention; the settlement (S4) covered California original owners and is closed"
+    },
+    {
+     "fact": "Rear brake pad premature wear",
+     "why": "owner reports only, no TSB or recall found"
+    },
+    {
+     "fact": "Hybrid IMA battery warranty and hybrid-specific weak points",
+     "why": "not in the Honda press page; none sourced"
+    },
+    {
+     "fact": "Spark plug type, valve adjustment interval, manual transmission fluid",
+     "why": "no Honda manual page opened"
+    },
+    {
+     "fact": "Special Edition trim for 2006 and for the 4-cyl LX Special Edition",
+     "why": "Cars.com sourced only the 2007 V6 Special Edition; edmunds page was 403"
+    },
+    {
+     "fact": "Electronic brake distribution (EBD) on EX",
+     "why": "not on the 2005 spec sheet table"
+    },
+    {
+     "fact": "Edmunds 2007 crash ratings praise",
+     "why": "only a search snippet, page 403"
+    },
+    {
+     "fact": "Maintenance Minder code meanings (code 1 / code 2)",
+     "why": "builder's wording not supported; Honda uses main codes A/B plus sub-numbers; full list not opened"
+    },
+    {
+     "fact": "Trim years 2003-2007 for LX/EX/LX V-6/EX V-6",
+     "why": "only 2005 sheets opened"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 32,
+    "removed": 4,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation",
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "Chart of 2001 Accord Sedan Specifications (Honda)",
+     "url": "https://hondanews.com/en-US/releases/release-1f3f4866e72a9dd81aa8ec004c34c89b-2001-honda-accord-sedan-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Chart of 2001 Accord Coupe Specifications (Honda, Jan 4 2001)",
+     "url": "https://hondanews.com/en-US/releases/release-cd8dc479e5443d6734b75d004c34c89a-2001-honda-accord-coupe-specifications",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "Accord EX Coupe V6-3.0L (2001) timing belt specifications (Honda service manual text)",
+     "url": "https://workshop-manuals.com/honda/accord_ex_coupe/v6-3.0l/maintenance/timing_belt/component_information/specifications/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "Does your Honda have a timing belt or chain? (MotorBiscuit)",
+     "url": "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Faulty automatic transmissions prompt extended Honda warranty (just-auto, 2002-09-23)",
+     "url": "https://www.just-auto.com/news/usa-faulty-automatic-transmissions-prompt-extended-honda-warranty",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2000 Honda Accord recalls (Cars.com)",
+     "url": "https://www.cars.com/research/honda-accord-2000/recalls",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "IIHS 2000 Honda Accord 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/accord-4-door-sedan/2000",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA consumer alert: Honda upgrades Takata Alpha recall to Do Not Drive",
+     "url": "https://www.nhtsa.gov/press-releases/consumer-alert-honda-upgrades-takata-alpha-recall-do-not-drive-warning-targeting",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "2000 Honda Accord (KBB, NHTSA crash data)",
+     "url": "https://www.kbb.com/honda/accord/2000/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "2001 Honda Accord Review (Edmunds)",
+     "url": "https://www.edmunds.com/honda/accord/2001/coupe/review/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "DX",
+     "years": [
+      2001,
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.3 L 4-cyl (135 hp)"
+     ],
+     "adds": [
+      "Base trim: 14-inch wheels with full covers",
+      "5-speed manual or 4-speed automatic"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "LX",
+     "years": [
+      2001,
+      2001
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.3 L 4-cyl VTEC (150 hp)"
+     ],
+     "adds": [
+      "150 hp VTEC engine instead of 135 hp",
+      "15-inch wheels with full covers"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2001,
+      2001
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.3 L 4-cyl VTEC (150 hp)"
+     ],
+     "adds": [
+      "15-inch alloy wheels",
+      "4-wheel disc brakes with ABS"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "LX V-6",
+     "years": [
+      2001,
+      2001
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "3.0 L V6 (200 hp)"
+     ],
+     "adds": [
+      "200 hp 3.0 L V6",
+      "4-speed automatic only",
+      "Traction control",
+      "4-wheel disc brakes with ABS"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX V-6",
+     "years": [
+      2001,
+      2001
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "3.0 L V6 (200 hp)"
+     ],
+     "adds": [
+      "15-inch alloy wheels on top of the LX V-6 equipment"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "4-cyl vs V-6",
+     "line": "The V-6 trims add 50 hp (200 vs 150) and traction control, but come only with the automatic",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "pick": "EX",
+     "line": "Over the LX, the EX adds alloy wheels and 4-wheel disc brakes with ABS",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": null,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.1,
+     "coupe": 13.6
+    },
+    "rear_legroom_in": {
+     "sedan": 37.9,
+     "coupe": 32.4
+    },
+    "length_in": {
+     "sedan": 189.4,
+     "coupe": 186.8
+    },
+    "tow_lbs": null,
+    "tow_note": null,
+    "awd": false,
+    "latch": null,
+    "src": {
+     "cargo_cuft": [
+      "S1",
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S1",
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "3.0 L V6 (J30A1)",
+      "type": "belt",
+      "interval_mi": 105000,
+      "interval_yr": null,
+      "note": "replace the timing belt and balancer belt, and inspect the water pump",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "engine": "2.3 L 4-cyl (F23)",
+      "type": "belt",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "uses a timing belt; no Honda interval found",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Timing belt and balancer belt (V6), inspect water pump",
+      "every_mi": 105000,
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt + balancer belt (V6), water pump inspected",
+      "at_mi": 105000,
+      "engines": [
+       "3.0 L V6 (J30A1)"
+      ],
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Automatic transmission failures (Honda extended warranty to 7 yr / 100,000 mi)",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Slipping or hesitating shifts; reported causes: a bearing that could break and early wear of a third-gear clutch part",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Rear suspension lower control arms could crack (recall 00V184)",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for a completed recall repair",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Takata driver airbag inflator recalls (20V026, 20V027)",
+      "years": [
+       1998,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at nhtsa.gov/recalls; inflators can rupture",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Takata Alpha driver airbags; Honda told some owners to stop driving until replaced",
+      "years": [
+       2001,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at nhtsa.gov/recalls; the fix is free",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front test: Acceptable overall, Good for driver head/neck, chest and restraints; right leg/foot was Poor (1998-2002 models)",
+     "years": [
+      2000,
+      2002
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "NHTSA frontal crash test: 4 stars for driver and passenger (2000 Accord)",
+     "years": [
+      2000,
+      2000
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "EPA estimates for the 2001 coupe: 25/31 mpg 4-cyl manual, 23/30 4-cyl auto, 20/28 V-6 auto",
+     "years": [
+      2001,
+      2001
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Seat count",
+     "why": "Honda spec charts do not state it"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Trims and specs for 2000 and 2002 model years",
+     "why": "only the 2001 Honda spec charts were found, so trim years are listed as 2001; other mid-cycle changes are unverified"
+    },
+    {
+     "fact": "Maintenance Minder or fixed service schedule",
+     "why": "Honda 2000-2002 owner's manuals (techinfo.honda.com) failed to load; the only manual page found was a 2003 one for a different generation, not used"
+    },
+    {
+     "fact": "2.3 L 4-cyl timing belt interval",
+     "why": "belt confirmed by a reference article only; no Honda interval found"
+    },
+    {
+     "fact": "V6 belt time limit (years), spark plug, valve clearance, coolant, ATF, brake fluid intervals",
+     "why": "no Honda source for this generation opened; forum quotes not used"
+    },
+    {
+     "fact": "Engine oil viscosity, ATF type, capacities",
+     "why": "manualowl returned 403 (dropped); search snippets mixed model years"
+    },
+    {
+     "fact": "Whether the 2000-2001 transmission warranty extension covers V6 only, 4-cyl, or both",
+     "why": "just-auto says only 'automatic transmissions' on 2000-2001 Accord; 2002 Accord not listed in that article"
+    },
+    {
+     "fact": "Third-clutch downshift class action",
+     "why": "sources cover 2002-2004 5-speed automatics, not this generation's 4-speed; not used"
+    },
+    {
+     "fact": "Edmunds editorial review details",
+     "why": "Edmunds returned 403; the benchmark line comes from a search result snippet only"
+    },
+    {
+     "fact": "NHTSA side crash ratings",
+     "why": "secondary sources disagree by body style and airbag option"
+    },
+    {
+     "fact": "V6 timing belt interval conflict",
+     "why": "Honda-text page says 105,000 mi; one forum quote said 110,000 mi or 7 yr; 105,000 kept"
+    },
+    {
+     "fact": "Edmunds 'benchmark' praise line",
+     "why": "Edmunds returned 403 and the line came only from a search snippet; removed by reviewer"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 1
+   }
+  }
+ ],
+ "diy": {
+  "g6": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "NutzAboutBolts: 1998-2002 Accord engine air filter change (2001 Accord; description: tools hands, torque none)",
+     "url": "https://www.youtube.com/watch?v=sZtlNNLrnO0",
+     "kind": "video"
+    },
+    "S2": {
+     "title": "Filterheads: Engine Air Filter 2002 Accord L4 2.3L (description: AF7919 fits 2.3L 1998-2002)",
+     "url": "https://www.youtube.com/watch?v=PrL4Pwkxdw8",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Filterheads: Engine Air Filter 2001 Accord V6 3.0L (title: TA25249, AF7920)",
+     "url": "https://www.youtube.com/watch?v=HrHwYvjgx68",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "RVA Adventures: Cabin air filter 1998-2002 Accord (captions + description: SuperTech 5765)",
+     "url": "https://www.youtube.com/watch?v=5l6fxmjnuJI",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "Filterheads: Cabin Air Filter 2000 Accord (title: AQ1007)",
+     "url": "https://www.youtube.com/watch?v=huEUXYm1vfg",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Sharkie626: 1998-2002 Accord windshield wipers (captions)",
+     "url": "https://www.youtube.com/watch?v=W_wgRB-P0jw",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "Honda parts catalog (hondapartsnow): 2001 Accord wiper blades, 600 mm and 475 mm",
+     "url": "https://hondapartsnow.com/oem-2001-honda-accord-windshield_wiper.html",
+     "kind": "parts_seller"
+    },
+    "S8": {
+     "title": "Autopadre wiper size guide: Honda Accord 2000-2002 24 in / 19 in",
+     "url": "https://www.autopadre.com/wiper-size/honda-accord",
+     "kind": "parts_guide"
+    },
+    "S9": {
+     "title": "Haynes Manuals: replace the battery, Accord 1998-2002 (captions)",
+     "url": "https://www.youtube.com/watch?v=ZJQll-wNpqE",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "Tool Dude Tony: front brake pads 1998-2002 Accord (captions; shows a 1998 LX 4-cyl)",
+     "url": "https://www.youtube.com/watch?v=c9GcYtUBVko",
+     "kind": "video"
+    },
+    "S11": {
+     "title": "CharlietoKind: 1998-2002 Accord 3.0 V6 spark plug replacement (captions + description: NGK PZFR5F-11 4363)",
+     "url": "https://www.youtube.com/watch?v=ZZNVih7bPFo",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "RockAuto: 2001 Accord 2.3L L4 spark plugs (NGK 2262 ZFR5F-11 and NGK 4363, pre-set gap 0.044 in)",
+     "url": "https://www.rockauto.com/en/catalog/honda,2001,accord,2.3l+l4,1373161,ignition,spark+plug,7212",
+     "kind": "parts_seller"
+    },
+    "S13": {
+     "title": "NutzAboutBolts: 1998-2002 Accord headlight bulbs (2001 Accord; description: 9006 low beam; captions)",
+     "url": "https://www.youtube.com/watch?v=DFoVP_5skpg",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "Haynes Manuals: replace headlight bulbs, Accord 1998-2002 (captions)",
+     "url": "https://www.youtube.com/watch?v=v917qx46aok",
+     "kind": "how_to"
+    },
+    "S15": {
+     "title": "NutzAboutBolts: 1998-2002 Accord oil change (2001 Accord; description + captions)",
+     "url": "https://www.youtube.com/watch?v=gBtwGSY6a7o",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "Cararac: engine oil for Honda Accord (1998-2002 US: 2.3L 4.3 L service fill, 3.0L V6 4.4 L)",
+     "url": "https://cararac.com/engine_oil/honda/accord.html",
+     "kind": "parts_guide"
+    },
+    "S17": {
+     "title": "Bullet Solano: spark plugs and wires 1998-2002 Accord (engine not stated)",
+     "url": "https://www.youtube.com/watch?v=89IwWa3MLGE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sZtlNNLrnO0",
+      "title": "1998-2002 Honda Accord engine air filter change",
+      "channel": "NutzAboutBolts",
+      "views": 18870,
+      "duration_s": 61,
+      "upload": "20140814",
+      "match": "Title says 1998-2002 Accord; description says 2001 Accord. Engine not stated."
+     },
+     "video_note": "Engine-specific alternates by Filterheads: L4 2.3L PrL4Pwkxdw8 (2002), V6 3.0L HrHwYvjgx68 (2001).",
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "S1: the video does it in about 1 minute with 'Hands' as the only tool; S2: 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Filter not seated flat, so dirty air gets past the edge",
+      "how_bad": "Dirt in the intake; re-seat the filter",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (hands only)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.3L 4-cyl",
+       "spec": "Filterheads AF7919 (fits 2.3L 1998-2002)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine air filter, 3.0L V6",
+       "spec": "Purolator TA25249 / Filterheads AF7920",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter 2001 Honda Accord",
+     "skip_if": "Almost never. Do it yourself.",
+     "note": "The two engines take different filters. Check yours before buying."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "5l6fxmjnuJI",
+      "title": "How To Replace A Cabin Air Filter (1998-2002 Honda Accord)",
+      "channel": "RVA Adventures",
+      "views": 44927,
+      "duration_s": 476,
+      "upload": "20210816",
+      "match": "Title says 1998-2002 Accord"
+     },
+     "video_note": "Longer, famous alternate: NutzAboutBolts ZTrz0UjOTi8 (759 s, 317K views).",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "S4: the video is about 8 minutes edited and removes the fuse cover, lower panels, many screws and the glovebox",
+     "risk": {
+      "level": "low",
+      "what": "Prying plastic trim clips and losing screws, or straining the ground cable while the panel hangs",
+      "how_bad": "A broken trim clip or a rattle; cheap to fix",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "t": "Ratchet with screw bit (some screws are very tight)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "t": "Vacuum or pick tool (optional, to clean the housing)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Filterheads AQ1007 (listed for 1998-2002 Accord); SuperTech 5765 used in the video",
+       "src": [
+        "S5",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter AQ1007",
+     "skip_if": "If trim panels are brittle or you can't spare 45 minutes, a shop can do it quickly.",
+     "note": "Needs the glovebox out, so it takes longer than on most cars."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "W_wgRB-P0jw",
+      "title": "1998-2002 Honda Accord: How to Replace Windshield Wipers.",
+      "channel": "Sharkie626",
+      "views": 38707,
+      "duration_s": 325,
+      "upload": "20201222",
+      "match": "Title says 1998-2002 Accord (shown on a 1998)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S6: the video unhooks one blade at a tab by hand with no tools; about 5 minutes for the pair",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass",
+      "how_bad": "A cracked windshield, which costs far more than wipers; fold a rag under the arm",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools; a folded rag under the arm",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "24 in (Honda OEM 600 mm, 76620-S84-A01)",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "18.7 in (Honda OEM 475 mm, 76630-S84-A01); size charts round it to 19 in",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Almost never. Do it yourself.",
+     "note": "The video quotes 22 in / 18 in for a 1998; Honda's parts catalog shows 600 mm / 475 mm for 2001. Measure your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "ZJQll-wNpqE",
+      "title": "How to replace the battery on the Honda Accord 1998 to 2002",
+      "channel": "Haynes Manuals",
+      "views": 28619,
+      "duration_s": 169,
+      "upload": "20200920",
+      "match": "Title says Accord 1998 to 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "S9: the step list is disconnect, unclamp, lift out, reverse; the video is under 3 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong cable order or over-tightening the hold-down clamp (cracks the case)",
+      "how_bad": "A shorted wire or a $100+ battery with a cracked case",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrenches for the cable nuts and hold-down clamp (sizes not stated in the source)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "Battery brush (to clean posts if corroded)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery",
+     "skip_if": "If the terminals are fused with corrosion, or you can't spare the car for a battery that won't fit, use a shop.",
+     "note": "Group size not confirmed: retailer lookups disagreed (24, 34, 35, 51R). Read it off the old battery label. Remove negative first, put it on last."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "c9GcYtUBVko",
+      "title": "How to Replace Brake Pads on a 1998 - 2002 Honda Accord",
+      "channel": "Tool Dude Tony",
+      "views": 370592,
+      "duration_s": 532,
+      "upload": "20130722",
+      "match": "Title says 1998-2002 Accord; shows a 1998 LX 4-cyl, says most are the same"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S10: about 9 minutes for one wheel with a jack, 17 mm wrench, clamp and brake grease; our time is a first-timer's both fronts",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the grease or a loose caliper bolt; not inspecting a grooved rotor",
+      "how_bad": "Squeal, a dragging caliper, or weak brakes; this is your stopping power",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack (and jack stands)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Lug wrench",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "17 mm wrench for the lower caliper bolt (as used in the video on a 1998 4-cyl; the V6 caliper may differ, so check your bolt)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "C-clamp",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (set)",
+       "spec": "Ceramic pads shown; check the rotor and replace it if grooved",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads 2000 Honda Accord",
+     "skip_if": "If the rotors are grooved, the pedal feels soft, or you've never used jack stands, use a shop.",
+     "note": null,
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ZZNVih7bPFo",
+      "title": "1998-2002 Honda Accord 3.0 V6 Spark Plug Replacement",
+      "channel": "CharlietoKind",
+      "views": 395372,
+      "duration_s": 767,
+      "upload": "20120922",
+      "match": "Title says 1998-2002 Accord 3.0 V6 (6th gen)"
+     },
+     "video_note": "V6 video. For the 4-cyl (distributor and wires) see Bullet Solano 89IwWa3MLGE; its title doesn't name the engine.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S11: the maker says about 1.5 hours; rear plugs done by feel in a cramped space; coils and covers come off first",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking the cover's plastic clips, cross-threading a plug, or dropping debris into the cylinder",
+      "how_bad": "A cracked cover, or a stripped aluminum head that costs hundreds",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, ratchet and 6 in extension",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Hex bit for the coil bolts (captions say 7/32 in)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Anti-seize (optional)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 3.0L V6 (6)",
+       "spec": "NGK PZFR5F-11 (4363 Laser Platinum), gap 0.044 in",
+       "src": [
+        "S11",
+        "S12"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.3L 4-cyl (4)",
+       "spec": "NGK ZFR5F-11 (2262), gap 0.044 in",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "NGK PZFR5F-11 spark plugs",
+     "skip_if": "If the plugs have never been out (100K+ miles) or you feel one seize, stop and call a shop.",
+     "note": "Use the engine's own plug. On the 4-cyl, search 'NGK ZFR5F-11'."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "DFoVP_5skpg",
+      "title": "1998-2002 Honda Accord Headlight Bulbs remove and install",
+      "channel": "NutzAboutBolts",
+      "views": 321365,
+      "duration_s": 212,
+      "upload": "20140814",
+      "match": "Title says 1998-2002 Accord; shows a 2001 Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S13: about 3.5 minutes for both sides, hand only; WD-40 helped a stuck connector",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb with bare fingers",
+      "how_bad": "The bulb burns out early; a $7 bulb",
+      "src": [
+       "S13",
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools; WD-40 if the connector is stuck",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (outer)",
+       "spec": "9006",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "Almost never. Do it yourself.",
+     "note": "High beam is the inner bulb; its type was not confirmed by a source here. Check the old bulb's base."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gBtwGSY6a7o",
+      "title": "1998-2002 Honda Accord Oil change",
+      "channel": "NutzAboutBolts",
+      "views": 312100,
+      "duration_s": 374,
+      "upload": "20140814",
+      "match": "Title says 1998-2002 Accord; description says 2001 Accord"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S15: about 6 minutes in the video with a 17 mm socket, filter wrench and jack stands; first-timers need longer",
+     "risk": {
+      "level": "medium",
+      "what": "Forgetting the drain plug washer, or a doubled filter gasket; oil spilling onto the exhaust when removing the filter",
+      "how_bad": "A leak or low oil; a new washer is cheap, a dry engine isn't",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 in ratchet with 17 mm socket (drain plug)",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "t": "Drain pan and rags",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.3L 4-cyl",
+       "spec": "About 4.5 qt (4.3 L service fill); 5W-30 for 1998-2000, 5W-20 for 2001-2002 per the video",
+       "src": [
+        "S15",
+        "S16"
+       ]
+      },
+      {
+       "p": "Engine oil, 3.0L V6",
+       "spec": "4.4 L service fill (about 4.6 qt)",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Fram Tough Guard 3593A used for a 2001 4-cyl, called an OEM equivalent",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "p": "Drain plug gasket (washer)",
+       "spec": "New one each change",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter 2001 Honda Accord",
+     "skip_if": "If the drain plug is stripped or the car sits too low to get under, use a shop.",
+     "note": "Sources disagree on oil grade (5W-20 vs 5W-30). Check your oil cap or manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Battery group size",
+     "why": "retailer lookups conflict (24/34/35/51R); no manual figure loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Cable and clamp wrench sizes, torque",
+     "why": "no source states them"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque, pad part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque (V6 and 4-cyl)",
+     "why": "no source found; the video only says 1/8 turn after hand tight"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam bulb type",
+     "why": "only marketplace tags; no maker or manual source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque and Honda filter part number",
+     "why": "only a 2003 manual (other generation) states torque; no filter number found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Honda OEM cabin filter number",
+     "why": "no source found"
+    },
+    {
+     "job": "all",
+     "fact": "Honda 2000-2002 owner's manual specs",
+     "why": "techinfo.honda.com certificate error; manualowl and O'Reilly 403, dropped"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g7": {
+   "years": [
+    2003,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "NutzAboutBolts: 2003-2007 Accord cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=0SBczcaBwvE",
+     "kind": "video"
+    },
+    "S2": {
+     "title": "NutzAboutBolts: 2003-2007 Accord engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=mHQX5DLgW0I",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2005 Accord air filter OEM fitment",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-accord-air_filter.html",
+     "kind": "parts_seller"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2005 Accord cabin air filter OEM fitment",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-accord-cabin_air_filter.html",
+     "kind": "parts_seller"
+    },
+    "S5": {
+     "title": "TRQ / 1A Auto: wiper blades 2003-2007 Accord (video + description)",
+     "url": "https://www.youtube.com/watch?v=hMNh0uUH7S4",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "Windy Wipers: Honda Accord wiper sizes by year",
+     "url": "https://windywipers.com/blogs/wipers/what-size-windshield-wiper-blades-for-honda-accord",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2003 Accord wiper blades OEM (650/450 mm)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-accord-wiper_blade.html",
+     "kind": "parts_seller"
+    },
+    "S8": {
+     "title": "NutzAboutBolts: 2003-2007 Accord battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=cxMl1EaTfpo",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "Optima Batteries: 2005 Honda Accord battery",
+     "url": "https://www.optimabatteries.com/experience/blog/2005-honda-accord-battery",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Interstate Batteries: MT-51R fitment list (Accord 2003-2017)",
+     "url": "https://www.interstatebatteries.com/products/mt-51r/2005-honda-cr-v-l424l-standard",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "1A Auto: front brakes 03-07 Accord, 2.4L (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=Mkvbu6CGnNs",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "Practical Mechanic: headlight bulbs 2003-2007 Accord (video + description)",
+     "url": "https://www.youtube.com/watch?v=w969xpApYdw",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "YouCanic: Accord 2002-2006 generation specs (oil, bulbs, brake fluid)",
+     "url": "https://www.youcanic.com/vehicles/honda/accord/2002-2006-5/",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Honda service manual reprint (workshop-manuals.com): 2005 Accord L4-2.4L spark plug specs",
+     "url": "https://workshop-manuals.com/honda/accord/l4-2.4l/maintenance/tune-up_and_engine_performance_checks/spark_plug/component_information/specifications/",
+     "kind": "service_manual"
+    },
+    "S15": {
+     "title": "Honda service manual reprint (workshop-manuals.com): 2003 Accord V6-3.0L spark plug specs",
+     "url": "https://workshop-manuals.com/honda/accord/v6-3.0l/maintenance/tune-up_and_engine_performance_checks/spark_plug/component_information/specifications/",
+     "kind": "service_manual"
+    },
+    "S16": {
+     "title": "RJ The Bike Guy: spark plugs 2003-2007 Accord, 2006 2.4L (video, captions)",
+     "url": "https://www.youtube.com/watch?v=uhRkyFusTHU",
+     "kind": "video"
+    },
+    "S17": {
+     "title": "TRQ / 1A Auto: spark plugs 2003-2007 Accord, 3.0L V6 (video + description)",
+     "url": "https://www.youtube.com/watch?v=tWKC7tlLl0g",
+     "kind": "video"
+    },
+    "S18": {
+     "title": "1A Auto: 2003 Accord spark plug sets by engine",
+     "url": "https://www.1aauto.com/2003-honda-accord-spark-plugs/y-mo-c/2003-372-243",
+     "kind": "parts_seller"
+    },
+    "S19": {
+     "title": "2CarPros: oil and filter change 2003-2007 Accord (video, captions)",
+     "url": "https://www.youtube.com/watch?v=6jnbf7rSIGA",
+     "kind": "video"
+    },
+    "S20": {
+     "title": "iFixit: 2003-2007 Accord oil and oil filter change",
+     "url": "https://www.ifixit.com/Guide/2003+2004+2005+2006+2007+Honda+Accord+Oil+and+Oil+Filter+Change/10885",
+     "kind": "how_to"
+    },
+    "S21": {
+     "title": "HondaPartsNow: 2005 Accord oil filter OEM fitment",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-accord-oil_filter.html",
+     "kind": "parts_seller"
+    },
+    "S22": {
+     "title": "DIY Auto Homeschool: 2005 Accord V6 3.0 spark plugs (video)",
+     "url": "https://www.youtube.com/watch?v=R4_-LIhm2bg",
+     "kind": "video"
+    },
+    "S23": {
+     "title": "Dan the Fix it Man: 2003-2007 Accord 4-cyl front brakes (video description)",
+     "url": "https://www.youtube.com/watch?v=rTVXQycZPd0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "mHQX5DLgW0I",
+      "title": "2003-2007 Honda Accord Engine air filter replacement",
+      "channel": "NutzAboutBolts",
+      "views": 34880,
+      "duration_s": 176,
+      "upload": "20150929",
+      "match": "Title says 2003-2007 Accord; description says 2006 Accord"
+     },
+     "video_note": "Shown on a 2006 Accord; engine not stated. V6 uses a different filter number.",
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S2: done in under 3 minutes; tight space, air box has to be pushed back; Phillips or 10 mm tools",
+     "risk": {
+      "level": "low",
+      "what": "Air box is tight; forcing it can crack a clip or leave the lid not seated",
+      "how_bad": "Cheap fix, but an unsealed box lets dirty air in",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver, or 10 mm socket and wrench",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Air box fasteners",
+       "spec": "Hand tight",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.4L 4-cyl",
+       "spec": "Honda 17220-RAA-A00 (2005 non-V6 trims)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, 3.0L V6",
+       "spec": "Honda 17220-RCA-A00 (2005 V6 trims)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Accord engine air filter 17220-RAA-A00",
+     "skip_if": "Rarely needed; do it yourself unless the air box is cracked or the clips are broken.",
+     "note": "Part numbers are the 2005 listing; check the filter you pull out if it is a different year."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "0SBczcaBwvE",
+      "title": "2003-2007 Honda Accord Cabin air filter replacement",
+      "channel": "NutzAboutBolts",
+      "views": 172661,
+      "duration_s": 169,
+      "upload": "20150609",
+      "match": "Title says 2003-2007 Accord; description says 2006 Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "S1: video is under 3 minutes and lists no tools",
+     "risk": {
+      "level": "low",
+      "what": "Fitting the filter the wrong way round or snapping a tab on the glovebox",
+      "how_bad": "Reseat it or replace a small plastic part",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-A01, now replaced by 80292-SDA-407",
+       "src": [
+        "S1",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Accord cabin air filter 80292-SDA",
+     "skip_if": "Almost never; the video says do it about every 15,000 miles or when dirty.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hMNh0uUH7S4",
+      "title": "How to Replace Wiper Blades 2003-2007 Honda Accord",
+      "channel": "TRQ",
+      "views": 23836,
+      "duration_s": 105,
+      "upload": "20240626",
+      "match": "Title and description name 2003-2007 Accord; done on a 2006 EX 3.0L sedan"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S5: 105 second video; tools listed are gloves and safety glasses",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass and cracking the windshield",
+      "how_bad": "A windshield costs hundreds; pad the glass with a towel",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, sedan",
+       "spec": "Driver 26 in, passenger 18 in (OEM 650 mm / 450 mm on 2003)",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never; swap them when they streak.",
+     "note": "One guide lists coupes at 24 in / 19 in; no Honda source backs that, so check your old blades if you have a coupe."
+    },
+    "battery": {
+     "video": {
+      "id": "cxMl1EaTfpo",
+      "title": "2003-2007 Honda Accord battery replacement",
+      "channel": "NutzAboutBolts",
+      "views": 184349,
+      "duration_s": 335,
+      "upload": "20140815",
+      "match": "Title says 2003-2007 Accord; description says 2006 Accord, group 51R"
+     },
+     "video_note": "Shown with the 51R battery, the 2.4L 4-cyl size (engine not stated in the video). The V6 and Hybrid use a bigger battery; 2CarPros has a V6 video (eRtASw5Tnrk, not checked).",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "S8: 5.5 minute video with a ratchet and 10 mm socket or wrench, hand-tight terminals",
+     "risk": {
+      "level": "medium",
+      "what": "Losing radio code and clock settings, or touching a tool across both terminals",
+      "how_bad": "Radio may need a code; a short can burn you or blow a fuse",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "1/4 in ratchet with 10 mm socket, or 10 mm wrench",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Memory saver",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Rags",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Terminals and hold-down",
+       "spec": "Hand tighten",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Battery, 2.4L 4-cyl",
+       "spec": "Group 51R (Interstate MT-51R fits 2003-2017 Accord)",
+       "src": [
+        "S8",
+        "S10"
+       ]
+      },
+      {
+       "p": "Battery, 3.0L V6",
+       "spec": "Group 35 per Optima; confirm against the old battery label",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If you have a Hybrid or V6 and are not sure of the size, or you lack the radio code.",
+     "note": "Hybrid battery not sourced. V6 group 35 comes from Optima (Firestone's chart also lists 35 for the V6); confirm on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Mkvbu6CGnNs",
+      "title": "How to Replace Front Brakes 03-07 Honda Accord",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 83430,
+      "duration_s": 862,
+      "upload": "20190619",
+      "match": "Title says 03-07 Accord; done on a 2007 EX-L 2.4L"
+     },
+     "video_note": "Front brakes only; this video also replaces rotors. Rear pads are not covered.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S11: 14 minute video with floor jack, jack stands, torque wrench and brake grease",
+     "risk": {
+      "level": "high",
+      "what": "Caliper or bracket bolts not torqued right, or a sticking slide pin",
+      "how_bad": "Weak braking or a loose pad; wrong torque on a safety part is dangerous",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "12 mm socket",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "19 mm socket, ratchet and extensions",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Brake grease, wire brush, drain pan",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (usually with rotors)",
+       "spec": "Same job on 2003-2007; ask the parts store for 2.4L or V6 by trim",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Brake fluid",
+       "spec": "Honda Heavy Duty DOT 3 preferred",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never used jack stands or the pedal feels soft; brakes are not the place to guess.",
+     "note": "No Honda caliper or bracket torque value was sourced; look it up in a service manual before you torque anything.",
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "uhRkyFusTHU",
+      "title": "How To Change Spark Plugs In 2003-2007 Honda Accord - Tune Up",
+      "channel": "RJ The Bike Guy",
+      "views": 687908,
+      "duration_s": 667,
+      "upload": "20140202",
+      "match": "Title says 2003-2007 Accord; description says 2006 Accord VTEC (2.4L) with NGK Iridium"
+     },
+     "video_note": "2.4L 4-cyl video. For the V6 see TRQ tWKC7tlLl0g (4 min) or DIY Auto Homeschool R4_-LIhm2bg (34 min).",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      120
+     ],
+     "basis": "S16: 11 minute video, 10 mm socket, 5/8 in plug socket, extension and torque wrench; V6 video S22 runs 34 min, TRQ S17 lists 1 hour pro time",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening it",
+      "how_bad": "Damaged cylinder head threads can cost hundreds to fix",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and wrench (cover, coil bolts)",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket, extension, ratchet",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "V6: 10 mm, 16 mm and 6 mm hex sockets, magnet",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Spark plugs (L4 and V6)",
+       "lbft": 13,
+       "nm": 18,
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.4L 4-cyl",
+       "spec": "NGK iridium (video uses NGK Iridium); gap 1.0-1.1 mm / 0.039-0.043 in (SULEV: 1.2-1.3 mm); do not re-gap iridium",
+       "src": [
+        "S14",
+        "S16"
+       ]
+      },
+      {
+       "p": "Spark plugs, 3.0L V6",
+       "spec": "NGK IZFR6K11 or Denso SKJ20DR-M11 (6); gap 1.0-1.1 mm / 0.039-0.043 in",
+       "src": [
+        "S15",
+        "S18"
+       ]
+      }
+     ],
+     "ebay_q": "NGK IZFR6K11 spark plugs",
+     "skip_if": "If the plugs are 100K+ miles old they can seize and strip the head; V6 is a longer job.",
+     "note": "The 4-cyl plug part number is not sourced (S14 lists gap and torque only; S18 lists NGK kits without the plug number). The V6 number is from S15."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "w969xpApYdw",
+      "title": "How to Change Headlight Bulb in a Honda Accord 2003-2007",
+      "channel": "Practical Mechanic",
+      "views": 233315,
+      "duration_s": 109,
+      "upload": "20230225",
+      "match": "Title and description say 2003-2007 Accord, 4-cylinder"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      40
+     ],
+     "basis": "S12: 109 second video; description says the driver side is the harder one and the battery should come out",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb or leaving the connector loose",
+      "how_bad": "A bulb that dies early; a loose connector flickers",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Battery removal tools for the driver side (see battery card)",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "9006",
+       "src": [
+        "S12",
+        "S13"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "9005",
+       "src": [
+        "S12",
+        "S13"
+       ]
+      },
+      {
+       "p": "Fog light",
+       "spec": "H11 55 W (if fitted)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the housing is cloudy or cracked; a new bulb will not fix that.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "6jnbf7rSIGA",
+      "title": "Oil Change & Filter Replacement Honda Accord 2003-2007",
+      "channel": "2CarPros",
+      "views": 302186,
+      "duration_s": 229,
+      "upload": "20141108",
+      "match": "Title says 2003-2007 Accord"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S19: 4 minute video; S20 says 20-30 minutes, Moderate; 17 mm drain plug",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket from an old filter, over-tightening the drain plug, or under-filling",
+      "how_bad": "A leak or low oil can wreck the engine; a stripped oil pan is a costly fix",
+      "src": [
+       "S19",
+       "S20"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket or wrench (drain plug)",
+       "src": [
+        "S19",
+        "S20"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S20"
+       ]
+      },
+      {
+       "t": "Oil drain pan and funnel",
+       "src": [
+        "S20"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S20"
+       ]
+      },
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "S20"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Drain plug, 4-cyl",
+       "lbft": 33,
+       "nm": 45,
+       "src": [
+        "S20"
+       ]
+      },
+      {
+       "what": "Drain plug, V6",
+       "lbft": 29,
+       "nm": 39,
+       "src": [
+        "S20"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine oil, 2.4L 4-cyl",
+       "spec": "5W-20, about 4.4 qt (S19 quotes the owner's manual); 4.5 qt per S13; check the dipstick after filling",
+       "src": [
+        "S19",
+        "S13"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (replaces PLC-004 and RTA-003)",
+       "src": [
+        "S21"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Accord oil filter 15400-PLM-A02",
+     "skip_if": "If you cannot safely get under the car or have nowhere to take the used oil.",
+     "note": "V6 oil grade is 5W-20 per S13; its capacity was not sourced. S20 (iFixit) says 5 qt, which is more than S19/S13, so fill to the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "V6 oil capacity with filter",
+     "why": "sources conflict; no Honda source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Honda owner's manual figures",
+     "why": "techinfo.honda.com gave a certificate error; dropped"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and bracket torque",
+     "why": "no Honda or service-manual value found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Exact pad part number",
+     "why": "no fitment page loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Coupe sizes 24/19 in",
+     "why": "only one non-Honda guide; Honda 2003 page lists the same blades for coupe and sedan"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "2004-2007 OEM blade numbers",
+     "why": "HondaPartsNow page covered 2003 only"
+    },
+    {
+     "job": "battery",
+     "fact": "Accord Hybrid battery size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug socket size for the V6",
+     "why": "no source states it"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb wattage",
+     "why": "no source found"
+    },
+    {
+     "job": "all",
+     "fact": "2005-2007 Accord Hybrid specifics",
+     "why": "no hybrid-specific source found for any job"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Torque values differ between 4-cyl and V6 (cited to S23)",
+     "why": "S23 description (only readable part) has no torque or V6 text; reviewer could not re-open it (YouTube bot check)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.4L plug number NGK IZFR6K11",
+     "why": "S14 has no part number and S18 does not show it; only the V6 page (S15) names IZFR6K11"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 48,
+    "removed": 2,
+    "fixed": 4
+   }
+  },
+  "g8": {
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "TRQ video: Replace Spark Plugs 2008-2012 Honda Accord 2.4L (description + captions)",
+     "url": "https://www.youtube.com/watch?v=bXj-0cxbgjs",
+     "kind": "video"
+    },
+    "S2": {
+     "title": "HondaPartsNow: Honda 80292-SDA-A01 cabin filter (page lists 2003-2009), replaced by 80292-SDA-407",
+     "url": "https://www.hondapartsnow.com/genuine/honda~element~filter~80292-sda-a01.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: Honda 17220-R40-A00 engine air filter (fitment table lists 2008-2012 Accord; engine not named)",
+     "url": "https://hondapartsnow.com/genuine/honda~element~assy~17220-r40-a00.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "1A Auto video: Replace Cabin Air Filter 08-17 Honda Accord (description + captions)",
+     "url": "https://www.youtube.com/watch?v=hKP_UYUz5FI",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "Salman Bhatti video: Accord Engine Air Filter 2008-2013, 2010 EX-L 2.4 (description)",
+     "url": "https://www.youtube.com/watch?v=HGlzr0kfnDY",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "Yo! DIY Videos: Honda Accord wiper replacement 2008-2012 (description + captions)",
+     "url": "https://www.youtube.com/watch?v=DGpq065qK6g",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "1A Auto video: Replace battery 08-12 Honda Accord (description + captions)",
+     "url": "https://www.youtube.com/watch?v=CuimUgwp8I0",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "Interstate Batteries: MT-51R for 2010 Honda Accord L4/2.4L (group 51R, 500 CCA)",
+     "url": "https://www.interstatebatteries.com/products/mt-51r/2010-honda-accord-l424l",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "TRQ video: Replace Front Brake Pads 2008-2012 Honda Accord (description + captions)",
+     "url": "https://www.youtube.com/watch?v=wNckUme8oeY",
+     "kind": "video"
+    },
+    "S11": {
+     "title": "PartCatalog: NGK 5787 (ILZKR7B-11S), 2009 Accord 2.4L non-PZEV, gap 0.044 in",
+     "url": "https://www.partcatalog.com/products/ngk-5787-spark-plug",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Vinnie T video: Replace Headlight Bulbs 2008-2012 Honda Accord (description + captions)",
+     "url": "https://www.youtube.com/watch?v=pqKsHsRpCr4",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "Auxito bulb size guide: 2008-2012 Accord sedan 9006 low, 9005 high, H11 fog",
+     "url": "https://auxito.com/pages/honda-accord-led-bulbs",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Trick Shift Garage video: 2008-2012 Honda Accord 2.4L Oil Change (description + captions)",
+     "url": "https://www.youtube.com/watch?v=yNiXJU_1Htw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "HGlzr0kfnDY",
+      "title": "Honda Accord Engine Air Filter Replacement - 2008-2013 8th Generation",
+      "channel": "Salman Bhatti",
+      "views": 11911,
+      "duration_s": 157,
+      "upload": "20231120",
+      "match": "Title says 8th generation; done on a 2010 Accord EX-L 2.4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S5: the video does it in about 2.5 minutes; no tool list given, so we rate it easy",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter back crooked so the airbox lid does not seal",
+      "how_bad": "Dirty air gets past the filter; re-seat it for free",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-R40-A00 (fits 2008-2012 Accord per parts page); the video used STP PSA10467 on a 2.4L",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter 2008-2012 Honda Accord",
+     "skip_if": "Confirm the filter fits your engine (2.4L vs V6) before ordering.",
+     "note": "Parts page does not name the engine; V6 filter number not sourced, see dropped."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hKP_UYUz5FI",
+      "title": "How to Replace Cabin Air Filter 08-17 Honda Accord",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 68699,
+      "duration_s": 150,
+      "upload": "20180223",
+      "match": "Done on a 2008 Accord; description lists 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S4: about 2.5 minutes in the video and the description says no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox past its stop, or installing the filter backwards",
+      "how_bad": "A cracked glovebox stop is a cheap fix; a backwards filter just filters worse",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-A01 (parts page lists 2003-2009), now 80292-SDA-407; confirm fit for 2010-2012",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-A01 cabin air filter",
+     "skip_if": "Nothing here needs a shop; if the glovebox will not release, stop and check the stop strut.",
+     "note": "The video shows the filter has an airflow arrow; match it. Part page does not list 2010-2012 fit."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "DGpq065qK6g",
+      "title": "Honda Accord Windshield Wiper replacement easy DIY cheap 2008 2009 2010 2011 2012 8th generation",
+      "channel": "Yo! DIY Videos",
+      "views": 302842,
+      "duration_s": 159,
+      "upload": "20140526",
+      "match": "Title names 2008-2012 8th generation"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S6: done in under 3 minutes with a flathead screwdriver",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down onto the windshield",
+      "how_bad": "Can chip or crack the glass; hold the arm",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flathead screwdriver",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "26 inch",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "19 inch",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Nothing here needs a shop.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CuimUgwp8I0",
+      "title": "How to Replace battery 08-12 Honda Accord",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 147648,
+      "duration_s": 334,
+      "upload": "20180226",
+      "match": "Done on a 2008 Accord; description lists 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S8: about 5.5 minutes in the video with a 10 mm wrench, socket and ratchet",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a tool across both terminals, or hooking the cables on backwards",
+      "how_bad": "Sparks and burnt cables; take the negative off first and put it back last",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "10 mm deep socket and ratchet",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.4L 4-cyl",
+       "spec": "Group 51R, about 500 CCA (Interstate MT-51R for 2010 L4/2.4L)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "V6 car or a weak old battery you cannot lift: confirm the group size before buying.",
+     "note": "V6 battery group size not sourced; see dropped."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "wNckUme8oeY",
+      "title": "How to Replace Front Brake Pads 2008-2012 Honda Accord",
+      "channel": "TRQ",
+      "views": 69659,
+      "duration_s": 1089,
+      "upload": "20220830",
+      "match": "Title names 2008-2012; done on a 2010 Accord LX-S 2.4L coupe"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S10: about 18 minutes of video, jack and stands, three socket sizes and a torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "A bolt not tightened to spec or brake grease on the pad face",
+      "how_bad": "Brakes can fail or squeal; this is a safety job, so recheck every bolt",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "12 mm socket (caliper bolts)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "17 mm socket (bracket bolts)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "19 mm socket (lug nuts)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Torque wrench, pliers, caliper hanger, brake grease, jack and stands",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (axle set), plus brake grease",
+       "spec": "Fits 2008-2012 Accord front, per the video",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads 2008-2012 Honda Accord",
+     "skip_if": "If you have never held a torque wrench or the car sits on jack stands for the first time, let a shop do it.",
+     "note": "Front only; rear pads not covered. Caliper bolt torque not given: check a service manual. V6 pad fitment not sourced.",
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bXj-0cxbgjs",
+      "title": "How to Replace Spark Plugs 2008-2012 Honda Accord 2.4L",
+      "channel": "TRQ",
+      "views": 155741,
+      "duration_s": 213,
+      "upload": "20220818",
+      "match": "Title says 2008-2012 Accord 2.4L (4-cyl only)"
+     },
+     "video_note": "2.4L 4-cyl only; no V6 video was checked.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "S1: four coils out, long extension, torque wrench and dielectric grease, shown in about 3.5 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped head can mean a repair of hundreds of dollars",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 inch (16 mm) spark plug socket and extensions",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "t": "10 mm socket (coil bolts)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "t": "Dielectric grease",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Spark plugs",
+       "lbft": 13,
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs x4 (2.4L)",
+       "spec": "NGK ILZKR7B-11S (stock 5787), factory gap 0.044 in on 2009 non-PZEV",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "NGK ILZKR7B-11S spark plugs",
+     "skip_if": "If the plugs have never been changed (100K+ miles) or a plug will not turn easily, stop and go to a shop.",
+     "note": "V6 plugs and torque not sourced; see dropped. Do not re-gap iridium plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "pqKsHsRpCr4",
+      "title": "How To Replace Headlight Bulbs 2008-2012 Honda Accord",
+      "channel": "Vinnie T",
+      "views": 127825,
+      "duration_s": 264,
+      "upload": "20250627",
+      "match": "Title names 2008-2012; covers sedan and coupe bulb sizes"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S12: about 4.5 minutes per side with a screwdriver or clip tool; wheel-well liner pulled back",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new halogen bulb, or breaking a wheel-well clip",
+      "how_bad": "An oily bulb burns out early; a clip costs a few dollars",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flathead screwdriver or clip remover tool",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "t": "Phillips screwdriver",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam, 4-door",
+       "spec": "9006",
+       "src": [
+        "S12",
+        "S13"
+       ]
+      },
+      {
+       "p": "Low beam, 2-door coupe",
+       "spec": "H11",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "High beam, both",
+       "spec": "9005",
+       "src": [
+        "S12",
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the lens is hazy or yellow, bulbs will not fix it; a shop can restore or replace the housing.",
+     "note": "Coupe low beam is H11; use that for eBay search on a coupe."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yNiXJU_1Htw",
+      "title": "2008 - 2012 Honda Accord 2.4L Oil Change!",
+      "channel": "Trick Shift Garage",
+      "views": 44869,
+      "duration_s": 414,
+      "upload": "20230506",
+      "match": "Title says 2008-2012 Accord 2.4L"
+     },
+     "video_note": "2.4L video; V6 not covered.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S14: about 7 minutes of video using ramps, an oil filter wrench and a drain pan",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket (old one stuck on) or an overtightened drain plug",
+      "how_bad": "A leaking filter dumps oil fast; a stripped pan thread is a costly repair",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Car ramps or jack stands, drain pan",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Socket and ratchet for the drain plug (size not sourced)",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.4L",
+       "spec": "Grade is printed on the oil cap (per the video); the video says the engine takes about 4.4 quarts",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "p": "Oil filter and new drain washer",
+       "spec": "Fit not sourced for this generation; match by VIN or old filter",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter 2008-2012 Honda Accord 2.4L",
+     "skip_if": "If the drain plug will not turn or the pan thread looks stripped, a shop is the better call.",
+     "note": "Check the oil cap for the grade before buying oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "V6 (J35) plug part and torque",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.4L PZEV plug gap",
+     "why": "source only covers non-PZEV; conflicting gaps online"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter part number, drain plug socket size and torque",
+     "why": "only low-quality or other-generation sources"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "V6 oil capacity",
+     "why": "conflicting figures, no Honda source"
+    },
+    {
+     "job": "battery",
+     "fact": "V6 battery group size",
+     "why": "source listed only the 4-cyl"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "V6 filter number, tools",
+     "why": "V6 number only on unverifiable listings; video gives no tool list"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part number, rear pads, V6 fitment",
+     "why": "no source found"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual specs for 2008-2012",
+     "why": "Honda and manual sites blocked or returned another generation's manual"
+    },
+    {
+     "job": "battery",
+     "fact": "Radio code or memory reset after swap",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper (slide pin) bolt torque 37 lbf-ft",
+     "why": "only the video; sources conflict (37 may be N-m, about 27 lbf-ft), safety item"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade 5W-20",
+     "why": "only a reference site that could not be reopened; secondary sites conflict (0W-20 on later years)"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Parts-size chart as second source",
+     "why": "site returned 403; sizes rest on the video alone"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 5
+   }
+  },
+  "g9": {
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2015 Accord spark plugs (OEM part list with fitment)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-accord-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2015 Accord oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-accord-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2015 Accord engine air filter (17220-5A2-A00 / 17220-5G0-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-accord-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2015 Accord cabin air filter (80292-SDA-407)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-accord-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2015 Accord batteries (51R 4-cyl, 24F V6)",
+     "url": "https://hondapartsnow.com/oem-2015-honda-accord-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Interstate Batteries: M-51R for 2015 Accord L4/2.4L (425 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-51r/2015-honda-accord-l424l",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Carwitter: 2015 Honda Accord wiper blade size (26 in driver, 19 in passenger)",
+     "url": "https://carwitter.com/2015-honda-accord-wiper-blade-size-options/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "SlashGear: How to change the headlight bulbs on a 2015 Honda Accord",
+     "url": "https://www.slashgear.com/1580846/2015-honda-accord-how-change-headlight-bulbs",
+     "kind": "how_to"
+    },
+    "S9": {
+     "title": "Auxito bulb size chart: Honda Accord 2013-2017 (H11 low, 9005/HB3 high)",
+     "url": "https://auxito.com/pages/honda-accord-bulb-size-chart",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Haynes: changing the engine air filter, Honda Accord 2008-2017 (15 min, 8 mm bolts)",
+     "url": "https://us.haynes.com/blogs/step-by-step-guides/changing-the-engine-air-filter-honda-accord-2008-2017",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "Motorcodex: 2015-2024 Honda Accord oil capacity and fluid specs",
+     "url": "https://motorcodex.pages.dev/vehicles/2015-2024-honda-accord/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Cararac: recommended engine oil, Honda Accord 2012-2017",
+     "url": "https://cararac.com/engine_oil/honda/accord.html",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "CarCareKiosk: engine air filter, 2015 Accord 2.4L (change yearly or every 20,000 miles)",
+     "url": "https://www.carcarekiosk.com/video/2015_Honda_Accord_EX-L_2.4L_4_Cyl._Sedan/air_filter_engine/replace",
+     "kind": "how_to"
+    },
+    "S14": {
+     "title": "TRQ/1A Auto: Replace front brakes 2013-17 Accord (tool list: 12, 17, 19 mm sockets)",
+     "url": "https://www.youtube.com/watch?v=BGHLTslkfms",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "O'Reilly how-to: replace cabin air filter, Accord (read from search excerpt; page blocked)",
+     "url": "https://www.oreillyauto.com/how-to-hub/replace-cabin-air-filter-accord",
+     "kind": "how_to"
+    },
+    "S16": {
+     "title": "Honda 2013 Accord owner's manual, wiper blade steps (read from search excerpt; page blocked)",
+     "url": "https://manualowl.com/am/Honda/2013-Accord/Manual/6963?page=525",
+     "kind": "honda"
+    },
+    "V1": {
+     "title": "MrRangerZr1: 2013-2017 Accord engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=687MSAaL6TI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "MrRangerZr1: 2013-2017 Accord cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=Z0sZshB6zxs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Striker 50: Replace wiper blades Accord 2013-2017 (video)",
+     "url": "https://www.youtube.com/watch?v=fTXv5TdjVLs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Blu-TSX: Replace battery Accord 2013-2017 (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=u37maByPDoA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Diycarmodz: front brake pads 2013-2016 Accord (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=j7t4y43zrlI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Diycarmodz: 2013-2017 Accord 2.4L K24W spark plugs (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=usskRmi5T_o",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "MrRangerZr1: 2013-2017 Accord headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=yMYcVQmHx54",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2013-2017 Accord 2.4L (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=yUEXjvPNmZI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "687MSAaL6TI",
+      "title": "2013-2017 Honda Accord Engine Air Filter Replacement DIY EASY",
+      "channel": "MrRangerZr1",
+      "views": 120328,
+      "duration_s": 60,
+      "upload": "20160917",
+      "match": "Title says 2013-2017 Honda Accord (description not re-checked by reviewer)"
+     },
+     "video_note": "Video does not say which engine; V6 uses a different filter, so check yours.",
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in 60 s. S10: Haynes lists 15 min, 8 mm bolts, unplug the MAF sensor (2008-2017 guide).",
+     "risk": {
+      "level": "low",
+      "what": "Leaving the air sensor plug off or the box not sealed",
+      "how_bad": "Check-engine light or unfiltered air; redo it",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm socket (Haynes steps; the video shows no tools)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 4-cyl (2.4 L)",
+       "spec": "Honda 17220-5A2-A00",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, V6 (3.5 L)",
+       "spec": "Honda 17220-5G0-A00",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5A2-A00 engine air filter",
+     "skip_if": "If the airbox won't come apart or the air sensor plug looks cracked, let a shop do it.",
+     "note": "Change interval: once a year or 20,000 miles, whichever is first (S13)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Z0sZshB6zxs",
+      "title": "2013-2017 Honda Accord Cabin Air Filter Replacement DIY EASY",
+      "channel": "MrRangerZr1",
+      "views": 246423,
+      "duration_s": 100,
+      "upload": "20160917",
+      "match": "Title says 2013-2017 Honda Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 100 s video, description says no need to pay a shop, easy. S15: filter sits behind the glove box.",
+     "risk": {
+      "level": "low",
+      "what": "Installing the filter backwards (match the airflow arrow)",
+      "how_bad": "Weaker airflow; just flip it",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Honda 80292-SDA-407, or an equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "Rarely needed. If the glove box stops won't release, don't force them.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "fTXv5TdjVLs",
+      "title": "Replace WIPER Blades Honda Accord (2013-2017) #insert #diy #maintenance",
+      "channel": "Striker 50",
+      "views": 72730,
+      "duration_s": 393,
+      "upload": "20220125",
+      "match": "Title says Honda Accord (2013-2017)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V3: the video runs 6.5 min and shows blade inserts. S16: slide on, seat the tab, push the lock tab down.",
+     "risk": {
+      "level": "low",
+      "what": "Blade not locked onto the arm",
+      "how_bad": "Streaking, or the blade slides off the arm",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Driver 26 in, passenger 19 in",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never really; if the arm itself is bent or the motor is weak, see a shop.",
+     "note": "Arm hook type was not sourced; check the box."
+    },
+    "battery": {
+     "video": {
+      "id": "u37maByPDoA",
+      "title": "Replace Car Battery Honda Accord 2013-2017 (9th Gen) iPhone X 4K @ 60FPS",
+      "channel": "Blu-TSX",
+      "views": 240168,
+      "duration_s": 505,
+      "upload": "20171116",
+      "match": "Description: 2013-2017 9th gen Accord, 4-cyl and V6, sedan or coupe"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V4: about 9 min with only a 10 mm wrench. S6: Interstate says average install is over 20 min.",
+     "risk": {
+      "level": "medium",
+      "what": "Radio can lock or reset after power is cut",
+      "how_bad": "Locked radio until you enter the code or reset it",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket or wrench",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 4-cyl (2.4 L)",
+       "spec": "Group 51R, 425 CCA (Interstate M-51R); Honda lists 51R",
+       "src": [
+        "S6",
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, V6 (3.5 L)",
+       "spec": "Group 24F, 630 CCA (Honda 31500-TK8-A2100M)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are fused with corrosion, or it is a Hybrid or Plug-in, use a shop.",
+     "note": "Video: after the swap, hold the radio power button 2 s; code at radio-navicode.honda.com. The video's V6 link says group 35 but Honda lists 24F, so check the old battery's label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "j7t4y43zrlI",
+      "title": "DIY 2013 2014 2015 2016 Honda Accord Front Brake Pad Replacement - DiyCarModz",
+      "channel": "Diycarmodz",
+      "views": 182122,
+      "duration_s": 503,
+      "upload": "20160213",
+      "match": "Title and description name 2013-2016 Accord (EX-L shown)"
+     },
+     "video_note": "Front pads only. Video covers 2013-2016; 2017 is assumed the same, so check your pad width.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 8 min edited video, needs jack and stands, piston tool, torque wrench. S14: 13 min for pads and rotors.",
+     "risk": {
+      "level": "high",
+      "what": "Letting the caliper hang by the brake hose, or a wrong-size pad",
+      "how_bad": "A stretched hose has to be replaced, and the wrong pad will not fit",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "V5",
+        "S14"
+       ]
+      },
+      {
+       "t": "12 mm, 17 mm and 19 mm sockets",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Brake piston tool (or old pad as a spacer)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Moly brake paste, silicone paste, wire brush, brake cleaner",
+       "src": [
+        "V5",
+        "S14"
+       ]
+      },
+      {
+       "t": "Torque wrench, bungee or zip tie to hold the caliper",
+       "src": [
+        "V5",
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, LX",
+       "spec": "282 mm wide",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "p": "Front brake pads, Sport / EX / EX-L",
+       "spec": "292 mm wide",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you've never used jack stands, or the pedal is soft or the rotors are grooved, use a shop.",
+     "note": "Parts-store lookups may give the wrong width, per the video.",
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "usskRmi5T_o",
+      "title": "[Tutorial] 2013 - 2017 Honda Accord  2.4L K24W Earth Dreams Spark Plug Replacement",
+      "channel": "Diycarmodz",
+      "views": 37956,
+      "duration_s": 638,
+      "upload": "20250106",
+      "match": "Title says 2013-2017 Accord 2.4L K24W"
+     },
+     "video_note": "Video is the 4-cyl (2.4 L) only. No matching V6 video was picked.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 10.5 min video, 4 plugs and coils, torque wrench and 14 mm plug socket. Says change every 80-100K miles.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping it and ruining the gap",
+      "how_bad": "Damaged cylinder head threads; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (engine cover and coil bolts)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "14 mm spark plug socket (magnetic or rubber-lined)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench, magnet or long needle-nose pliers",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Spark plugs",
+       "lbft": 16,
+       "nm": 22,
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "what": "Coil bolts and engine cover",
+       "lbft": 9,
+       "nm": 12,
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs, 4-cyl 2.4 L (need 4)",
+       "spec": "NGK DILKAR7H11GS or Denso DXE22HQR-D11S (named in the video). Honda Parts Now lists NGK as 12290-RDF-A01 (2-door trims) and a Denso DXE22H as 12290-5A2-A02 (all 4-cyl trims); match by part number at the counter",
+       "src": [
+        "V6",
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, V6 3.5 L (need 6)",
+       "spec": "NGK ILZKR7B11 (Honda 12290-R70-A01)",
+       "src": [
+        "S1",
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "DILKAR7H11GS spark plug",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "Video: plugs come pre-gapped, do not re-gap, no anti-seize. It warns of fake plugs on Amazon and eBay; buy from a parts store or dealer."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "yMYcVQmHx54",
+      "title": "2013-2017 Honda Accord Headlight Bulb Replacement DIY EASY",
+      "channel": "MrRangerZr1",
+      "views": 713852,
+      "duration_s": 85,
+      "upload": "20160917",
+      "match": "Title says 2013-2017 Honda Accord (description not re-checked by reviewer)"
+     },
+     "video_note": "Low beam only; the description links a separate high beam video.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: low beam in 85 s. S8: V6 high beam means moving the intake duct; passenger high beam means lifting the coolant tank.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the new halogen glass with bare fingers",
+      "how_bad": "Bulb can burn out early or burst; wipe with alcohol",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flat screwdriver for the plug tab (low beam)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Gloves or a clean cloth",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam (halogen trims)",
+       "spec": "H11, 55 W",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam (halogen trims)",
+       "spec": "9005 (HB3), 60 W",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If you have LED headlights (no bulb to swap), go to a Honda dealer.",
+     "note": "Touring V6 has LED headlights with no bulb; Honda says take them to a dealer (S8). Auxito's chart lists H11 / 9005 for 2013-2017 and shows no trim exclusions, so check your trim."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yUEXjvPNmZI",
+      "title": "How to Change Engine Oil 2013-2017 Honda Accord 2.4L",
+      "channel": "TRQ",
+      "views": 82557,
+      "duration_s": 206,
+      "upload": "20231017",
+      "match": "Title says 2013-2017 Accord 2.4L"
+     },
+     "video_note": "Video is the 2.4 L. V6 differs in capacity; no V6 video was picked.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 3.5 min video; tool list needs a floor jack, jack stands and chocks.",
+     "risk": {
+      "level": "medium",
+      "what": "Drain plug leaks if you reuse the old crush washer",
+      "how_bad": "Slow leak and low oil; engine damage if ignored",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, rags",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 4-cyl 2.4 L",
+       "spec": "0W-20, about 4.4 qt (4.2 L) with filter",
+       "src": [
+        "S11",
+        "S12"
+       ]
+      },
+      {
+       "p": "Engine oil, V6 3.5 L",
+       "spec": "0W-20, about 4.5 qt (4.3 L) with filter",
+       "src": [
+        "S11",
+        "S12"
+       ]
+      },
+      {
+       "p": "Oil filter (both engines)",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S2",
+        "S11"
+       ]
+      },
+      {
+       "p": "Drain plug crush washer",
+       "spec": "New one each change",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you have no safe way to lift the car or dispose of used oil, a quick-lube shop is easier.",
+     "note": "Video: hand-tight the filter, then check the dipstick after running the engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Numeric plug gap",
+     "why": "video says pre-gapped; no fetched page stated the gap"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "V6 plug torque and V6 how-to video",
+     "why": "no V6 source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Hybrid 2.0 L plug part",
+     "why": "no fetched source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket bolt torque, lug nut torque",
+     "why": "sources conflicted (54 vs 80 lbf-ft, wrong generation)"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Rear pads",
+     "why": "not covered by the front-pad video"
+    },
+    {
+     "job": "battery",
+     "fact": "Hybrid / Plug-in battery spec",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Hybrid 2.0 L oil capacity",
+     "why": "sources disagree (3.5 vs 3.8 L)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug washer part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Which 2016-2017 trims have LED headlights",
+     "why": "only a 2018 Honda page loaded (different generation)"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Fog light bulb",
+     "why": "no fetched source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper arm hook type",
+     "why": "only marketplace listings; unverified"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Whether the 2.4 L airbox uses bolts or clips",
+     "why": "Haynes covers 2008-2017; video shows no tools"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual spec page",
+     "why": "techinfo.honda.com certificate error; manual copies 403, so dropped"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque 30 lbf-ft",
+     "why": "only source was one reference page (S11); other sources say 29 vs 30 lbf-ft, no Honda manual loaded"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 42,
+    "removed": 1,
+    "fixed": 5
+   }
+  },
+  "g10": {
+   "years": [
+    2018,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Info Center 2018 Accord: LED low-beam headlights (all trims; LED high beams on Touring)",
+     "url": "https://www.hondainfocenter.com/2018/Accord/Feature-Guide/Exterior-Features/LED-Low-Beam-Headlights-with-Auto-On-Off/",
+     "kind": "honda"
+    },
+    "S2": {
+     "title": "Honda News 2018 Accord body and exterior (feature table: projector halogen on LX/Sport/EX/EX-L; Touring LED low and high)",
+     "url": "https://hondanews.com/en-US/releases/2018-honda-accord-body-and-exterior",
+     "kind": "honda"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2018 Accord wiper blades (76620-TVA-A01 650mm, 76630-TVA-A01 400mm)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-accord-wiper_blade.html",
+     "kind": "parts_seller"
+    },
+    "S4": {
+     "title": "Optima Batteries: what battery a Honda Accord uses (2018 1.5L DH5, Hybrid DH6)",
+     "url": "https://www.optimabatteries.com/experience/blog/what-kind-of-battery-does-a-honda-accord-use",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: spark plug 12290-6A0-A01 (NGK DILKAR8P8SY), 2018-2022 1.5T and 2.0T fitment, pre-gapped",
+     "url": "https://www.hondapartsnow.com/genuine/honda~spark~plug~12290-6a0-a01.html",
+     "kind": "parts_seller"
+    },
+    "S6": {
+     "title": "NOLN Tech Spec: 2018 Honda Accord (0W-20; 1.5L 3.7 qt, 2.0L 5.0 qt with filter)",
+     "url": "https://www.noln.net/articles/3404-tech-spec-2018-honda-accord",
+     "kind": "article"
+    },
+    "S7": {
+     "title": "HondaPartsNow: front brake pad set 45022-TVA-A00 (2018-2022 Accord)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~pad~set~fr~45022-tva-a00.html",
+     "kind": "parts_seller"
+    },
+    "S8": {
+     "title": "HondaPartsNow: rear brake pad set 43022-TVA-A03 (2018-2019 Accord and Hybrid)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~pad~set~rr~43022-tva-a03.html",
+     "kind": "parts_seller"
+    },
+    "S9": {
+     "title": "The Wrench Monkey: Accord spark plug listing (gap 0.030 in)",
+     "url": "https://www.thewrenchmonkey.ca/auto-parts/honda/accord/2025/spark-plug",
+     "kind": "parts_seller"
+    },
+    "V_T7Omsqv7WFI": {
+     "title": "DIY 2018-2022 Honda Accord Engine Air Filter Replacement (How It's Fixed)",
+     "url": "https://www.youtube.com/watch?v=T7Omsqv7WFI",
+     "kind": "video"
+    },
+    "V_PzQiCmbrJ30": {
+     "title": "How To Change A 2018 - 2022 Honda Accord Cabin Air Filter (PYR Automotive)",
+     "url": "https://www.youtube.com/watch?v=PzQiCmbrJ30",
+     "kind": "video"
+    },
+    "V_t17yY_OfgME": {
+     "title": "EASY! Windshield Wiper 2018-2022 Honda Accord Replacement (Striker 50)",
+     "url": "https://www.youtube.com/watch?v=t17yY_OfgME",
+     "kind": "video"
+    },
+    "V_hvXaH0jFYA8": {
+     "title": "Battery Replacement Honda Accord 2018-2022 (TommyGymTV)",
+     "url": "https://www.youtube.com/watch?v=hvXaH0jFYA8",
+     "kind": "video"
+    },
+    "V_L1mww3DsBUU": {
+     "title": "How To Replace REAR Brake Pads 2018+ Honda Accord (Dan Villa)",
+     "url": "https://www.youtube.com/watch?v=L1mww3DsBUU",
+     "kind": "video"
+    },
+    "V_8rbXsHf1X0E": {
+     "title": "2018 Honda Accord Spark Plug Change - NGK DILKAR8P8SY (David Stumph)",
+     "url": "https://www.youtube.com/watch?v=8rbXsHf1X0E",
+     "kind": "video"
+    },
+    "V_mqCZFDddRf4": {
+     "title": "2018 Honda Accord High Beam Light Bulb Change - Bulb Model 9005 (David Stumph)",
+     "url": "https://www.youtube.com/watch?v=mqCZFDddRf4",
+     "kind": "video"
+    },
+    "V_celgpur_bOU": {
+     "title": "ENGINE Oil 2018-2023 Honda Accord (1.5 Turbo) 0w-20 Full Synthetic (Striker 50)",
+     "url": "https://www.youtube.com/watch?v=celgpur_bOU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "T7Omsqv7WFI",
+      "title": "DIY 2018-2022 Honda Accord Engine Air Filter Replacement",
+      "channel": "How It's Fixed",
+      "views": 21436,
+      "duration_s": 189,
+      "upload": "20251018",
+      "match": "Title and description say 2018-2022 Accord (10th gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V_T7Omsqv7WFI: the video runs about 3 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully closed, or dirt dropped into the intake",
+      "how_bad": "Rough running or a dirty engine until you reseat it",
+      "src": [
+       "V_T7Omsqv7WFI"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2018-2022 Accord",
+       "spec": "Match to your engine (1.5T vs 2.0T); no sourced part number",
+       "src": [
+        "V_T7Omsqv7WFI"
+       ]
+      }
+     ],
+     "ebay_q": "2018-2022 Honda Accord engine air filter",
+     "skip_if": "If the housing is cracked or the filter will not seat, a shop can check the intake.",
+     "note": "Engine-specific filter numbers were not found in a maker or Honda source."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PzQiCmbrJ30",
+      "title": "How To Change A 2018 - 2022 Honda Accord Cabin Air Filter",
+      "channel": "PYR Automotive",
+      "views": 216075,
+      "duration_s": 160,
+      "upload": "20220110",
+      "match": "Title says 2018-2022 Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V_PzQiCmbrJ30: the video does it in under 3 minutes behind the glovebox door",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the filter door or glovebox pieces",
+      "how_bad": "A cracked clip or door",
+      "src": [
+       "V_PzQiCmbrJ30"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2018-2022 Accord",
+       "spec": "Change every 10,000-15,000 miles or once a year, per the video",
+       "src": [
+        "V_PzQiCmbrJ30"
+       ]
+      }
+     ],
+     "ebay_q": "2018-2022 Honda Accord cabin air filter",
+     "skip_if": "If a smell stays after a new filter, have a shop check the vents.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "t17yY_OfgME",
+      "title": "EASY! Windshield Wiper 2018-2022 Honda Accord Replacement",
+      "channel": "Striker 50",
+      "views": 161288,
+      "duration_s": 123,
+      "upload": "20210803",
+      "match": "Title says 2018-2022 Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "V_t17yY_OfgME: the description says under 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down on the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V_t17yY_OfgME"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "650 mm (about 26 in); Honda 76620-TVA-A01 (2018 fitment per seller)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "400 mm (about 16 in); Honda 76630-TVA-A01 (2018 fitment per seller)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Rarely. If the arm is bent or will not hold the blade, a shop can replace it.",
+     "note": "Seller page lists the same sizes on every 2018 trim; 2019-2022 sizes were not confirmed in this source, so check your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "hvXaH0jFYA8",
+      "title": "Battery Replacement Honda Accord 2018-2022",
+      "channel": "TommyGymTV",
+      "views": 152909,
+      "duration_s": 442,
+      "upload": "20230504",
+      "match": "Title says 2018-2022 Accord"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V_hvXaH0jFYA8: the video is about 7 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Loose terminal, or clock, radio and settings resetting when power is cut",
+      "how_bad": "A no-start, or a few minutes to reset settings",
+      "src": [
+       "V_hvXaH0jFYA8"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018 Accord 1.5L",
+       "spec": "Optima DH5 (2018 1.5L)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2018 Accord Hybrid",
+       "spec": "Optima DH6 (2018 Hybrid)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Optima DH5 battery Honda Accord",
+     "skip_if": "If the old battery is hard to reach or corroded on, a shop can swap it.",
+     "note": "Group-size letters (H5/H6) are not stated in the source; 2.0T and 2019-2022 batteries were not sourced. Check your old battery label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "L1mww3DsBUU",
+      "title": "How To Replace REAR Brake Pads 2018+ Honda Accord",
+      "channel": "Dan Villa",
+      "views": 267353,
+      "duration_s": 804,
+      "upload": "20210119",
+      "match": "Title says 2018+ Accord; description 2018-2021"
+     },
+     "video_note": "Video is for rear pads. A front-pad video also exists: jkEFVh8IoSA (RB The Mechanic, 2018-2022, 16 min).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V_L1mww3DsBUU: the rear job takes about 10 minutes per side in the video",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the parking-brake (ebrake) step the video describes, or leaving a caliper bolt loose",
+      "how_bad": "Brakes are safety gear; a mistake can cost the car",
+      "src": [
+       "V_L1mww3DsBUU"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Caliper piston compressor tool, brake cleaner (per video description); jack and stands needed to lift the car",
+       "src": [
+        "V_L1mww3DsBUU"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Honda 45022-TVA-A00 (seller fitment: LX/EX/EX-L with CVT; Sport and Touring not listed)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear brake pads",
+       "spec": "Honda 43022-TVA-A03 (seller: 2018-2019, replaced by 43022-TVA-A51); video uses 43022-TVA-A04 for 2018-2021",
+       "src": [
+        "S8",
+        "V_L1mww3DsBUU"
+       ]
+      }
+     ],
+     "ebay_q": "2018-2022 Honda Accord brake pads",
+     "skip_if": "If you have never done brakes, or the caliper bolts are stuck, use a shop.",
+     "note": "Torque specs were not found for this generation.",
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "8rbXsHf1X0E",
+      "title": "2018 Honda Accord Spark Plug Change - NGK DILKAR8P8SY",
+      "channel": "David Stumph",
+      "views": 33857,
+      "duration_s": 311,
+      "upload": "20220807",
+      "match": "Title says 2018 Accord; description says 10th gen (1.5T plug)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V_8rbXsHf1X0E: the video runs about 5 minutes with basic tools",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening it",
+      "how_bad": "A damaged cylinder head thread",
+      "src": [
+       "V_8rbXsHf1X0E"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm spark plug socket, 12 in extension, 3/8 in drive, dielectric grease",
+       "src": [
+        "V_8rbXsHf1X0E"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.5T and 2.0T)",
+       "spec": "Honda 12290-6A0-A01 = DILKAR8P8SY (NGK), pre-gapped per seller; 2.0T plug sources conflict",
+       "src": [
+        "S5",
+        "V_8rbXsHf1X0E"
+       ]
+      }
+     ],
+     "ebay_q": "NGK DILKAR8P8SY spark plug",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a stuck plug can strip the head.",
+     "note": "Gap, torque and Hybrid plug were not sourced. Do not re-gap a pre-gapped plug.",
+     "match": "Title says 2018 Accord; description says 10th gen and 2018 maintenance codes"
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mqCZFDddRf4",
+      "title": "2018 Honda Accord High Beam Light Bulb Change - Bulb Model 9005",
+      "channel": "David Stumph",
+      "views": 15494,
+      "duration_s": 236,
+      "upload": "20220829",
+      "match": "Title says 2018 Accord; description says EX-L 1.5L Turbo"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V_mqCZFDddRf4: the high beam swap is about 4 minutes in the video",
+     "risk": {
+      "level": "low",
+      "what": "Touching the bulb glass, or an aftermarket LED that does not seat",
+      "how_bad": "A shorter bulb life or a bad beam pattern",
+      "src": [
+       "V_mqCZFDddRf4"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb (2018 LX, Sport, EX, EX-L)",
+       "spec": "9005 (HB3), per video on a 2018 EX-L 1.5T; Honda lists projector-beam halogen high beams on these trims",
+       "src": [
+        "V_mqCZFDddRf4",
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "9005 high beam bulb Honda Accord",
+     "skip_if": "If a low beam is out, it is an LED unit with no bulb to buy; see a dealer.",
+     "note": "LOW BEAMS ARE LED ON ALL TRIMS (no replaceable bulb). Touring has LED high beams (no bulb). 9005 verified for 2018 only; check 2019-2022 against your owner's manual."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "celgpur_bOU",
+      "title": "ENGINE Oil 2018-2023 Honda Accord (1.5 Turbo) 0w-20 Full Synthetic",
+      "channel": "Striker 50",
+      "views": 158972,
+      "duration_s": 345,
+      "upload": "20210805",
+      "match": "Title says 2018-2023 Accord 1.5 Turbo"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V_celgpur_bOU: the video is about 6 minutes plus jacking time",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter, or an overtight drain plug",
+      "how_bad": "Oil leak or a stripped pan",
+      "src": [
+       "V_celgpur_bOU"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands or ramps, oil funnel, filter removal tool, drain-plug crush washer",
+       "src": [
+        "V_celgpur_bOU"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 1.5L",
+       "spec": "0W-20; 3.7 qt with filter (2018 spec)",
+       "src": [
+        "S6",
+        "V_celgpur_bOU"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.0L",
+       "spec": "0W-20; 5.0 qt with filter (2018 spec)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "0W-20 full synthetic oil and filter Honda Accord",
+     "skip_if": "If the drain plug is stripped or the car cannot be raised safely, use a shop.",
+     "note": "Oil filter part number not found in a maker source. Hybrid capacity not sourced."
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "Part number (17220-6A0-A00 seen only on eBay listings)",
+     "why": "no maker or Honda source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Part number (80292-SDA-A01 seen only on eBay listings)",
+     "why": "no maker or Honda source"
+    },
+    {
+     "job": "battery",
+     "fact": "2.0T and 2019-2022 group size",
+     "why": "sources conflict (51R, 47, H5)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plug torque (13 lbf-ft on unnamed spec page)",
+     "why": "no Honda source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Hybrid plug; 2.0T plug conflict (ILZKAR8J8SY vs DILKAR8P8SY)",
+     "why": "conflicting seller claims"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and lug nut torque",
+     "why": "no 2018+ source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter part number, hybrid oil capacity, drain plug socket size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Hybrid headlight type",
+     "why": "not checked"
+    },
+    {
+     "job": "battery",
+     "fact": "Group H5 / H6 size",
+     "why": "cited Optima page names only DH5/DH6, no group size"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gap 0.030 in",
+     "why": "source was a 2025 Accord page for a different NGK plug (2.0L listed 0.042)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 9
+   }
+  },
+  "g11": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2023 Accord cabin air filter 80292-TBA-A11 (1.5T trims)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord-cabin_air_filter.html",
+     "kind": "parts_seller"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2023 Accord Hybrid cabin air filter 80292-TBA-A11",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord_hybrid-cabin_air_filter.html",
+     "kind": "parts_seller"
+    },
+    "S3": {
+     "title": "HondaPartsNow: genuine engine air filter 17220-64A-A00 (2023-2025 Accord)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~element~assy~air~c~17220-64a-a00.html",
+     "kind": "parts_seller"
+    },
+    "S4": {
+     "title": "HondaPartsNow: Accord Hybrid engine air filter 17220-6MA-J01",
+     "url": "https://www.hondapartsnow.com/oem-honda-accord_hybrid-air_filter.html",
+     "kind": "parts_seller"
+    },
+    "S5": {
+     "title": "carpartsizes: 2023 Honda Accord wiper blade size (24 in / 17 in, 9x3 hook)",
+     "url": "https://carpartsizes.pages.dev/wiper-blade-size/2023-honda-accord",
+     "kind": "parts_seller"
+    },
+    "S6": {
+     "title": "Windy Wipers: Accord wiper sizes (lists 26/16 for 2018-2023, 24/17 for 2024-25)",
+     "url": "https://windywipers.com/blogs/wipers/what-size-windshield-wiper-blades-for-honda-accord",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autopadre: Honda Accord wiper size (24 in / 17 in for 2023, seen in search result)",
+     "url": "https://www.autopadre.com/wiper-size/honda-accord",
+     "kind": "parts_seller"
+    },
+    "S8": {
+     "title": "Firestone Complete Auto Care: 2023 Accord batteries (1.5L H5-AGM 680 CCA; 2.0L 51-2 500 CCA), seen in search result [removed from use: search snippet only, and calls the 1.5L battery AGM while Honda lists EFB]",
+     "url": "https://vehicle.firestonecompleteautocare.com/honda/accord/2023/maintenance/batteries",
+     "kind": "parts_seller"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2023 Accord 12V battery 31500-TLA-EFB100M (H5EFB), 1.5T",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord-car_batteries.html",
+     "kind": "parts_seller"
+    },
+    "S10": {
+     "title": "HondaPartsNow: 2023 Accord Hybrid battery 31500-SB2-100M (51/500Amp85)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord_hybrid-car_batteries.html",
+     "kind": "parts_seller"
+    },
+    "S11": {
+     "title": "HondaPartsNow: 2023 Accord Hybrid brake pads (front 45022-30B-A01, rear 43022-T38-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord_hybrid-brake_pad_set.html",
+     "kind": "parts_seller"
+    },
+    "S12": {
+     "title": "HondaPartsNow: 2023 Accord 1.5T brake pads (front 45022-T54-T00, rear 43022-T38-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord-brake_pad_set.html",
+     "kind": "parts_seller"
+    },
+    "S13": {
+     "title": "Kelley Blue Book: How to change brake pads and rotors",
+     "url": "https://www.kbb.com/car-advice/how-to-change-brake-pads-and-rotors/",
+     "kind": "howto"
+    },
+    "S14": {
+     "title": "HondaPartsNow: genuine NGK DILKAR8P8SY = Honda 12290-6A0-A01 (Accord 2018-2025)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~spark~plug~dilkar8p8sy~ngk~12290-6a0-a01.html",
+     "kind": "parts_seller"
+    },
+    "S15": {
+     "title": "The Wrench Monkey: 2023 Accord 1.5L spark plugs (NGK 91784/92411), gap 0.030 in; does not name DILKAR8P8SY",
+     "url": "https://www.thewrenchmonkey.ca/auto-parts/honda/accord/2023/spark-plug",
+     "kind": "parts_seller"
+    },
+    "S16": {
+     "title": "HondaPartsNow: 2023 Accord Hybrid spark plug 12290-6MA-J01 (DILZKAR7G11Y)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord_hybrid-spark_plug.html",
+     "kind": "parts_seller"
+    },
+    "S17": {
+     "title": "Honda Information Center: 2023 Accord specifications (LED headlights on all 6 trims)",
+     "url": "https://www.hondainfocenter.com/2023/accord/feature-guide/specifications/",
+     "kind": "honda"
+    },
+    "S18": {
+     "title": "Honda 2023 Accord press kit (blacked-out LED headlights standard)",
+     "url": "https://hondanews.com/en-US/releases/release-d95e86a42b1b62ebbbc78120ff00a1fd-2023-honda-accord-press-kit",
+     "kind": "honda"
+    },
+    "S19": {
+     "title": "Honda 2024 Accord owner's manual: headlights are LED, dealer replaces the assembly (seen in search result; direct fetch failed on certificate)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202424IOM/enu/details/131229047-14042.html",
+     "kind": "honda"
+    },
+    "S20": {
+     "title": "Honda 2023 Accord owner's manual specs: oil 0W-20, 3.4/3.7 qt (1.5T), 3.9/4.2 qt (hybrid) (seen in search result; direct fetch failed on certificate)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+     "kind": "honda"
+    },
+    "S21": {
+     "title": "Honda 2023 Accord Hybrid owner's manual specs (seen in search result; direct fetch failed on certificate)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+     "kind": "honda"
+    },
+    "S22": {
+     "title": "HondaPartsNow: oil filter 15400-PLM-A02, 2023 Accord 1.5T",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord-oil_filter.html",
+     "kind": "parts_seller"
+    },
+    "S23": {
+     "title": "HondaPartsNow: oil filter 15400-PLM-A02, 2023 Accord Hybrid",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-accord_hybrid-oil_filter.html",
+     "kind": "parts_seller"
+    },
+    "S24": {
+     "title": "AMSOIL lookup: 2023 Accord 1.5L turbo (L15BE) oil capacity 3.7 qt, WIX 57356-EA",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2023/honda/accord/1-5l-4-cyl-engine-code-l15be-7-turbo/",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Video: 2023-2024 Accord cabin air filter (Oil Light Reset)",
+     "url": "https://www.youtube.com/watch?v=HQSyvVWt8zI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Video: 2023-2026 Accord engine air filter (How It's Fixed)",
+     "url": "https://www.youtube.com/watch?v=6OQrv60Juwk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Video: wipers on a 2023 Accord (Acura Atlas), auto-captions: small flathead screwdriver, release tab",
+     "url": "https://www.youtube.com/watch?v=GRy9V8rxU7U",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Video: DIY 2023 Accord battery (CAR BATTERIES DIY), 17.7 min",
+     "url": "https://www.youtube.com/watch?v=rR7UVP9EYqY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Video: 2023 Accord 1.5T spark plugs and coils (Al Young Cuda), captions: 10 mm and 14 mm sockets",
+     "url": "https://www.youtube.com/watch?v=hoKchggTYgo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Video: 2023 Accord oil and filter change (Bingo5), captions: Phillips/flat panel screws, filter wrench",
+     "url": "https://www.youtube.com/watch?v=ngqTJNcvZ1U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "6OQrv60Juwk",
+      "title": "DIY 2023-2026 Honda Accord Engine Air Filter Replacement",
+      "channel": "How It's Fixed",
+      "views": 26983,
+      "duration_s": 193,
+      "upload": "20251111",
+      "match": "Title and description say 2023-2026 Accord (11th gen)"
+     },
+     "video_note": "Does not say 1.5T or hybrid (title/description: 2023-2026 Accord).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the whole job runs 3 min 13 s on the video",
+     "risk": {
+      "level": "low",
+      "what": "Not seating the filter or lid fully, or dropping debris into the intake",
+      "how_bad": "Unfiltered air can reach the engine",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 1.5T (LX, EX)",
+       "spec": "Honda 17220-64A-A00 (fits 2023-2025)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, hybrid (Sport, EX-L, Sport-L, Touring)",
+       "spec": "Honda 17220-6MA-J01",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "17220-64A-A00 engine air filter",
+     "skip_if": "Rarely. If the box has damage or debris past the filter, have a shop look.",
+     "note": "1.5T and hybrid use different filters; check your engine first."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "HQSyvVWt8zI",
+      "title": "2023 - 2024 Honda Accord How to replace the cabin air filter / change pollen filter",
+      "channel": "Oil Light Reset",
+      "views": 58513,
+      "duration_s": 129,
+      "upload": "20240219",
+      "match": "Title says 2023-2024 Accord (11th gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does the whole job in about 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards (check the airflow arrow)",
+      "how_bad": "Weaker airflow; flip it and re-fit",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (1.5T and hybrid)",
+       "spec": "Honda 80292-TBA-A11 (listed as replaced by 80291-TF3-E01)",
+       "src": [
+        "S1",
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-TBA-A11 cabin air filter",
+     "skip_if": "Rarely. A musty smell that stays after a new filter means a shop should check the AC.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GRy9V8rxU7U",
+      "title": "How to replace windshield wipers on a 2023 Honda Accord",
+      "channel": "Acura Atlas",
+      "views": 26680,
+      "duration_s": 224,
+      "upload": "20240903",
+      "match": "Title says 2023 Accord"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V3: about a 4 minute video using one small flathead screwdriver",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare metal arm snap onto the glass",
+      "how_bad": "A cracked windshield; hold the arm or pad the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Small flathead screwdriver (to pop the release tab)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "24 inch",
+       "src": [
+        "S5",
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "17 inch",
+       "src": [
+        "S5",
+        "S7"
+       ]
+      },
+      {
+       "p": "Connector",
+       "spec": "9x3 hook; no rear wiper",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 17 inch wiper blades",
+     "skip_if": "Rarely. Measure your old blades first.",
+     "note": "Windy Wipers lists 26/16 for 2023 (S6); two other sources say 24/17. Measure yours before you buy."
+    },
+    "battery": {
+     "video": {
+      "id": "rR7UVP9EYqY",
+      "title": "DIY 2023 Honda accord how to remove and replace the battery",
+      "channel": "CAR BATTERIES DIY",
+      "views": 5800,
+      "duration_s": 1063,
+      "upload": "20250111",
+      "match": "Title says 2023 Accord"
+     },
+     "video_note": "17 min long; title says 2023 Accord, does not say 1.5T or hybrid.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V4: a 17 minute video of the swap; hand tools job",
+     "risk": {
+      "level": "medium",
+      "what": "Radio, clock and window auto-up memory may reset; wrong battery size or reversed cables",
+      "how_bad": "Annoying resets; reversed cables can blow fuses",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery, 1.5T (LX, EX)",
+       "spec": "Honda 31500-TLA-EFB100M, listed as H5EFB (EFB) for 1.5T LX/EX",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "12V battery, hybrid (Sport, EX-L, Sport-L, Touring)",
+       "spec": "Honda 31500-SB2-100M, listed as 51/500Amp85 (Honda's part name; CCA not labeled on the page)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H5 battery Honda Accord 2023",
+     "skip_if": "If the battery label doesn't match, or you're unsure which cables to touch on the hybrid, use a shop.",
+     "note": "Hybrid: only the normal 12V battery is a DIY job. Never touch the orange high-voltage cables. Check the label on your old battery."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "yt-dlp found only 2018-2022 (10th gen) brake videos; no 2023+ Accord one, so none used.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "S13: KBB says an afternoon, a few hours, with jack, stands and torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Hanging the caliper by its hose, greasing pad faces, wrong torque, skipping parking brake service mode",
+      "how_bad": "Weak or noisy brakes; this is your stopping power",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "Lug wrench or impact wrench, ratchet and socket set",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "C-clamp or caliper tool, brake cleaner, brake grease",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, hybrid",
+       "spec": "Honda 45022-30B-A01",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Front pads, 1.5T (LX, EX)",
+       "spec": "Honda 45022-T54-T00",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Rear pads, both",
+       "spec": "Honda 43022-T38-A01",
+       "src": [
+        "S11",
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "2023 Honda Accord front brake pads",
+     "skip_if": "If you've never done brakes, a shop is the better call. Spongy or grinding brakes: go to a shop.",
+     "note": "KBB says some cars need the electronic parking brake put in service mode first; check your service info.",
+     "safety": true
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "hoKchggTYgo",
+      "title": "Honda Accord 1.5L Turbo Sparkplug & Ignition Coil Replacement Change 2023 and Others Similar DIY",
+      "channel": "Al Young Cuda",
+      "views": 2048,
+      "duration_s": 277,
+      "upload": "20260306",
+      "match": "Title says 1.5L Turbo, 2023 Accord"
+     },
+     "video_note": "1.5T only. No hybrid (2.0L) plug video found.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V5: 4.6 minute demo of one plug; only a 10 mm and a 14 mm socket, no cover to remove",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping it and bending the electrode",
+      "how_bad": "A stripped head can mean a repair of hundreds of dollars",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (coil bolt)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "14 mm spark plug socket",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.5T (4)",
+       "spec": "Honda 12290-6A0-A01 = NGK DILKAR8P8SY; Wrench Monkey lists 0.030 in gap for 1.5L plugs (check your under-hood label)",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      },
+      {
+       "p": "Spark plugs, hybrid 2.0L (4)",
+       "spec": "Honda 12290-6MA-J01 = DILZKAR7G11Y (gap not found)",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "ebay_q": "DILKAR8P8SY spark plug",
+     "skip_if": "If a plug feels stuck or has never been changed in 100K+ miles, a shop can avoid a stripped head.",
+     "note": "A PRL Motorsports blog lists NGK ILZKAR8J8SY for the 1.5T; sources disagree, so use the Honda number."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "All trims have sealed LED headlights, so no bulb swap exists. The only videos replace the whole headlight assembly (bumper off).",
+     "difficulty": 5,
+     "minutes": null,
+     "basis": "S19: Honda says a dealer replaces the whole light assembly",
+     "risk": {
+      "level": "high",
+      "what": "Trying to open the sealed LED unit, or pulling the bumper off yourself",
+      "how_bad": "A whole new assembly costs far more than a bulb",
+      "src": [
+       "S19"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight assembly (LED, no replaceable bulb)",
+       "spec": "LED headlights standard on LX, EX, Sport, EX-L, Sport-L and Touring",
+       "src": [
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "ebay_q": "2023 Honda Accord headlight assembly",
+     "skip_if": "Always: a dead LED headlight is a dealer or body-shop job.",
+     "note": "All 6 trims (1.5T LX, EX and 4 hybrids) have LED headlights with no bulb. The 12V battery is a normal part."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ngqTJNcvZ1U",
+      "title": "2023 Honda Accord Oil and Filter Change",
+      "channel": "Bingo5",
+      "views": 25456,
+      "duration_s": 379,
+      "upload": "20231008",
+      "match": "Title says 2023 Accord"
+     },
+     "video_note": "Title says 2023 Accord; does not say 1.5T.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 6 min video; car on ramps, 8 panel screws, tight space, filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Old filter gasket stuck on the engine, or a loose drain plug, or overfilling",
+      "how_bad": "A double gasket dumps oil fast; low oil can wreck the engine",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ramps or jack stands, wheel chock",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Phillips and flathead screwdriver (or a quarter) for the undertray",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Oil filter wrench (video measured the filter at 66 mm)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Drain pan, gloves, paper towels",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 1.5T",
+       "spec": "0W-20; 3.7 qt with filter",
+       "src": [
+        "S24"
+       ]
+      },
+      {
+       "p": "Engine oil, hybrid 2.0L",
+       "spec": "0W-20; 4.2 qt with filter",
+       "src": [
+        "S21"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (1.5T and hybrid); WIX 57356-EA also listed for 1.5T",
+       "src": [
+        "S22",
+        "S23",
+        "S24"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you can't safely get under the car, or the plug won't budge, use a shop.",
+     "note": "Drain plug size, washer and torque not found. Honda manual pages were seen in search results only (certificate error on fetch)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "Tools shown and risk specifics",
+     "why": "auto-captions rate limited (429); video length used"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Tools shown",
+     "why": "auto-captions rate limited (429)"
+    },
+    {
+     "job": "battery",
+     "fact": "Tools, terminal nut size, hold-down size, torque",
+     "why": "video captions unavailable; no sourced numbers"
+    },
+    {
+     "job": "battery",
+     "fact": "Hybrid battery video match",
+     "why": "only the 2023 non-engine-specific video used"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque, lug nut torque, socket sizes for 2023",
+     "why": "only older-generation numbers found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Video",
+     "why": "none for 2023+"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque, hybrid gap, hybrid video",
+     "why": "no 2023 source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug size, washer part, torque",
+     "why": "no sourced 2023 numbers"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Honda owner's manual blade size",
+     "why": "Honda site fetch failed on certificate"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain-only oil capacity (3.4 qt 1.5T, 3.9 qt hybrid)",
+     "why": "only seen in a Honda manual search snippet (fetch fails on certificate); one site shows 3.4 as with-filter, so conflicting"
+    },
+    {
+     "job": "battery",
+     "fact": "Firestone H5-AGM 680 CCA / 51-2 500 CCA",
+     "why": "search snippet only, conflicts with Honda EFB; hybrid 500 CCA not labeled on Honda page"
+    },
+    {
+     "job": "engine-air-filter/oil-filter/battery",
+     "fact": "Alternate video IDs named in video_note (vlHFRibiInI, Svp99LJIX9U, FS_VPaVi7U0)",
+     "why": "could not verify (yt-dlp blocked); not used"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 4,
+    "fixed": 8
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

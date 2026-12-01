@@ -37,7 +37,8 @@ def _extra_pages():
     rows = lambda head, R: '<div class="tw"><table class="adv"><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in R) + '</tbody></table></div>'
     for m in X.values():
         nm = E(m['name']); path = f'/cars/{m["id"]}/'; top = m['parts'][0][0] if m['parts'] else ''; by = {int(k): v for k, v in m['by_year'].items()}; wy = max(by, key=by.get) if by and max(by.values()) else None
-        ans = f'Owners filed <b>{m["n"]:,} complaints</b> about the {m["a"]} to {m["b"]} {nm} with the government' + (f', most about {E(top)}' if top else '') + (f'. The {wy} drew the most, with {by[wy]:,}' if wy else '') + f'. It has {len(m["recalls"])} recall{"s" if len(m["recalls"]) != 1 else ""} on record.'
+        _ab = f'{m["a"]}' if m['a'] == m['b'] else f'{m["a"]} to {m["b"]}'   # 12-01: one model year reads "the 2023 Fisker Ocean", not "the 2023 to 2023"
+        ans = f'Owners filed <b>{m["n"]:,} complaints</b> about the {_ab} {nm} with the government' + (f', most about {E(top)}' if top else '') + (f'. The {wy} drew the most, with {by[wy]:,}' if wy else '') + f'. It has {len(m["recalls"])} recall{"s" if len(m["recalls"]) != 1 else ""} on record.'
         rc = {}
         for r in m.get('recalls') or []:
             for y in set(r.get('years') or []): rc[y] = rc.get(y, 0) + 1
@@ -54,7 +55,7 @@ def _extra_pages():
             MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']; dt = lambda d: (lambda a: f'{MN[int(a[1]) - 1]} {a[2]}' if len(a) == 3 and a[1].isdigit() and 1 <= int(a[1]) <= 12 else E(d))(d.split('/'))
             sec.append(f'<section class="yc" id="recalls"><h2>Recalls <span class="yc-n">{len(m["recalls"])}</span></h2><ul class="advr">' + ''.join(f'<li><p class="advh"><a href="https://www.nhtsa.gov/recalls?nhtsaId={E(r["id"])}" target="_blank" rel="noopener nofollow">{E(r["id"])}</a> <small>{dt(r["date"])}</small> <b>{E((r["part"] or "Other").replace(":", " / ").title())}</b></p><p>{E(RCUT(r["summary"]))}</p>' + (f'<p><b>Fix.</b> {E(r["fix"])}</p>' if r.get('fix') else '') + '</li>' for r in m['recalls']) + '</ul><p class="yc-cap">Recall repairs are free at any dealer. Check the exact car&#39;s VIN for open recalls.</p></section>')
         if m['quotes']: sec.append('<section class="yc"><h2>In owners&#39; words</h2>' + ''.join(f'<blockquote><p>{E(q["text"])}</p><cite>{q["y"]} {nm} owner · NHTSA complaint {q["odi"]}</cite></blockquote>' for q in m['quotes']) + '</section>')
-        faq = [(f'What are the most common {m["name"]} problems?', f'In owner complaints to the government, the top areas are {", ".join(p for p, _ in m["parts"][:3])}.' if m['parts'] else 'There are too few complaints to say.'), (f'How many recalls does the {m["name"]} have?', f'{len(m["recalls"])} safety recall{"s" if len(m["recalls"]) != 1 else ""} on record for the {m["a"]} to {m["b"]} models.')]
+        faq = [(f'What are the most common {m["name"]} problems?', f'In owner complaints to the government, the top areas are {", ".join(p for p, _ in m["parts"][:3])}.' if m['parts'] else 'There are too few complaints to say.'), (f'How many recalls does the {m["name"]} have?', f'{len(m["recalls"])} safety recall{"s" if len(m["recalls"]) != 1 else ""} on record for the {_ab} model{"s" if m["a"] != m["b"] else ""}.')]
         sec.append('<section class="yc yqa"><h2>Quick answers</h2>' + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq) + '</section>')
         def _why(m):   # 11-11: thin-sales models say so, with the sales source
             if m.get('why') == 'thin':

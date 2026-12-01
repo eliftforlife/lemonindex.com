@@ -654,11 +654,12 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if GA4_ID: beacon += f'<script src="/assets/ga.js?v=3" data-ga="{GA4_ID}" defer></script>'   # 11-24: GA4_ID, not GA (ux_c.py runs at module level and once reused GA for car data, breaking the tag on 7.4K pages)
     if ADS and ADS_ON and path not in ('/thanks/', '/alerts/'): beacon += f'<script src="/assets/ads.js?v=1" data-ads="{ADS}" defer></script>'   # 11-09: ga.js loads gtag.js (180 KB) after the page has loaded
     _CSP_GOAL = ' https://lemon-store.elift08.workers.dev' if path in ('/support/', '/coming-soon/') else ''   # 11-25: only the donation goal box pages fetch the live total (assets/goal.js)
+    _CSP_YT = G4_CSP(path) if 'G4_CSP' in globals() else ''   # 12-01 Accord pilot: click-to-play how-to videos (youtube-nocookie) on year pages with DIY cards only
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><script>{DB_JS}</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="The Lemon Index"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{img or "/assets/og.png"}"><meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com{_CSP_YT} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/lxs.css?v={LXS_V}">
 <link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><script src="/assets/gh.js?v=2" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
@@ -681,8 +682,10 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'YUX_HOOK' in globals(): doc = YUX_HOOK(path, doc)   # 11-25 (Elijah's go-live review): year page top v2, bar score, source sheet, entry cards (year_ux.py), after the date hash
     if 'HUB_HOOK' in globals(): doc = HUB_HOOK(path, doc)   # 11-26 (Elijah: "this is good to make go live"): model pages with every card get the card hub (hub_cards.py), after the date hash
     if 'LS_HOOK' in globals(): doc = LS_HOOK(path, doc)   # 11-26 Lemon Score headline on car model + year pages, 'Complaint Score' wording site-wide (lemon_score.py), after the date hash
+    if 'MR_HOOK' in globals(): doc = MR_HOOK(path, doc)   # 12-01 model page redesign: tiles, What brings you here?, engines, compare list, opinions, quick answers, one table (mr1201.py)
     if 'PARTS_HOOK' in globals(): doc = PARTS_HOOK(path, doc)   # 12-01 EPN phase 1: eBay parts search links on car year pages + the model page's year picker (ebay_parts.py), after the date hash; OFF until EPN_CAMPID is set
     if 'RD_HOOK' in globals(): doc = RD_HOOK(path, doc)   # 12-01 redesign (rd1201.py): number-first year page top, What breaks most, Ask the seller, Quick answers, engine card, one cost / value / fuel number per page, anchors; after the date hash
+    if 'G4_HOOK' in globals(): doc = G4_HOOK(path, doc)   # 12-01 Accord pilot (groups4.py): the 4 groups' new sub-sections + year-page DIY job cards; only models with data/guides4/<id>.json
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -1324,6 +1327,9 @@ def _yt_rank():
     order = sorted(m, key=lambda k: -m[k][0])
     return {fid: (i + 1, len(order), m[fid][1]) for i, fid in enumerate(order)}
 YTR = _yt_rank()
+# 12-01 (model audit: 2,162 on the hub card vs 1,069 in the score, YouTube page and compare page): ONE video count per model everywhere,
+# every video we read about it (all model years), the same number the hub card and the "How the YouTube ranks work" note already gave
+YT_NV = lambda fid: round(sum(s.get('videos') or 0 for s in (YTS.get(fid) or {}).values()))
 def rel_answer(f, c, snm, rec, kind, avoid):
     """('Yes.', one plain sentence) for 'Is the <car> reliable?', from complaints first, YouTube second."""
     li = c['li']
@@ -1352,7 +1358,7 @@ def rel_top(f, c, snm, ys, sc, rec, kind, worst, avoid, qn=None):
     vc, vw = verdict(c['li']); tiles = [f'<div class="rs {vc}"><small>Owner complaints</small><b>{E(vw)}</b><span>Lemon Index {c["li"]} · {E(c["years"].replace("-", "–"))} · 100 = average</span></div>']
     r = YTR.get(f['id'])
     if r:
-        rk, n, vids = r; cl = 'good' if rk <= n / 3 else 'bad' if rk > n * 2 / 3 else 'mid'
+        rk, n, _ = r; vids = YT_NV(f['id']); cl = 'good' if rk <= n / 3 else 'bad' if rk > n * 2 / 3 else 'mid'
         tiles.append(f'<div class="rs {cl}"><small>YouTube owners</small><b>#{rk} <i>of {n}</i></b><span>vs. cars the same age · {vids:,} videos</span></div>')
     if rec and kind == 'good': tiles.append(f'<a class="rs good rs-rec" href="{CARU(f, rec["y"])}"><small>Fewest complaints</small><b>{rec["y"]}</b><span>{E(short(rec["li"]))} · fewest per car sold</span></a>')
     elif rec: tiles.append(f'<a class="rs rs-rec" href="{CARU(f, rec["y"])}"><small>Fewest complaints</small><b>{rec["y"]}</b><span>{E(short(rec["li"]))}: no year beat the average car</span></a>')
@@ -1419,6 +1425,7 @@ exec(open('model_hero.py', encoding='utf-8').read())   # 11-19 model page top v2
 exec(open('year_ux.py', encoding='utf-8').read())   # 11-25 year page top v2 (YUX_HOOK in page(); needs model_hero's _mh_gauge)
 exec(open('hub_cards.py', encoding='utf-8').read())   # 11-26 model page hub: big cards + 4 small buttons (HUB_HOOK in page(), after YUX_HOOK)
 exec(open('lemon_score.py', encoding='utf-8').read())   # 11-26 the Lemon Score (0-100, 4 parts; the old number is now the Complaint Score): LS_HOOK in page(), last
+exec(open('mr1201.py', encoding='utf-8').read())   # 12-01 model page redesign (MR_HOOK in page(), after LS_HOOK)
 exec(open('sub_pages.py', encoding='utf-8').read())   # 11-19 card -> own page test (Integra GS-R), SUB_HOOK in page()
 exec(open('recall_alerts.py', encoding='utf-8').read())   # 11-14 growth 4a: recall alert signup box (RA_HOOK in page()), /alerts/ page, privacy text
 RIVALS = defaultdict(list); PAIRS = []
@@ -1436,6 +1443,16 @@ _oky = lambda i: {v['y'] for v in FY[i]['years'] if v.get('ok')}
 _nopair = [p for p in PAIRS if len(_oky(p[0]) & _oky(p[1])) < 2]
 for a, b in _nopair: PAIRS.remove((a, b)); RIVALS[a].remove(b); RIVALS[b].remove(a)
 CMPU = lambda a, b: f'/compare/{a}-vs-{b}/'
+def MODEL_RECALLS(fid, years=None):
+    """12-01: (campaigns, first model year, last model year): distinct NHTSA recall campaigns across this model's years (or these years),
+    each counted once: the one recall count for a model on every page (hero tile, Quick answers, compare pages, recalls page)"""
+    seen, ys = set(), []
+    for v in FY[fid]['years'] if fid in FY else []:
+        if years is not None and v['y'] not in years: continue
+        rs = extra(fid, v['y']).get('recalls') or []
+        if rs: ys.append(v['y'])
+        seen.update(r.get('id') or r.get('summary', '')[:60] for r in rs)
+    return len(seen), (min(ys) if ys else None), (max(ys) if ys else None)
 cmpu = lambda a, b: CMPU(a, b) if (a, b) in PAIRS else CMPU(b, a)
 # 11-12 internal links (research #6): year pages linked only to their own model's years. A small "Related" list at the end of every
 # model-year page, all from the data: the nearest-year cars of the same type whose top owner complaint is the same system, one same-year
@@ -1979,6 +1996,14 @@ def _ebp_info(fid, y):
     short = car[len(mk):].strip() if car.startswith(mk + ' ') else (car.split(' ', 1)[1] if ' ' in car else car)
     return car, short, extra(fid, y), ((TOPF.get(fid) or {}).get(str(y)) or {}).get('top') or []
 PARTS_HOOK = EBP.PARTS_HOOK_MAKE(_ebp_info, lambda fid: fid in FY)
+# car loan rates table (moved up 12-01 for groups4.py; the /car-loan-rates/ page below uses it). Experian State of the Automotive Finance Market, Q2 2026 (VantageScore 4.0).
+LOAN = {'as_of': 'Q2 2026', 'tiers': [
+    {'name': 'Super prime', 'range': '781–850', 'new': 4.41, 'used': 6.29, 'pay_new': 741, 'pay_used': 534},
+    {'name': 'Prime', 'range': '661–780', 'new': 6.15, 'used': 8.81, 'pay_new': 770, 'pay_used': 528},
+    {'name': 'Near prime', 'range': '601–660', 'new': 9.71, 'used': 13.93, 'pay_new': 816, 'pay_used': 555},
+    {'name': 'Subprime', 'range': '501–600', 'new': 13.52, 'used': 19.10, 'pay_new': 805, 'pay_used': 567},
+    {'name': 'Deep subprime', 'range': '300–500', 'new': 16.11, 'used': 21.62, 'pay_new': 779, 'pay_used': 570}]}
+exec(open('groups4.py', encoding='utf-8').read())   # 12-01 Accord pilot: G4_HOOK in page() (after RD_HOOK), G4_PAGES() with the seo pages
 # ---- 11-12 round 2 (Carlos: "rav4 hybrid" opened a RAV4 page that never said what the hybrid saves): a Gas or hybrid card on the model page
 # of every model sold both ways (data_hybrid_split.py: EPA mpg and yearly fuel cost per version), with a commute line (assets/commute.js)
 HYB = (_load('data/hybrid_split.json') or {}).get('models', {})
@@ -2043,13 +2068,20 @@ for f in YEARS:
     def _avoid_ans(f, b3, since):
         def g1(v):   # first model year of its generation (from the year illustrations' generation names), when we know it
             g = gen_of(f, v['y']); return bool(g) and gen_of(f, v['y'] - 1) not in (None, g)
-        one = lambda v: f'{v["y"]} ({band(v["li"])[1].lower()}, Lemon Index {v["li"]}' + (', the first year of a new generation' if g1(v) else '') + ')'
+        one = lambda v: f'{v["y"]} ({band(v["li"])[1].lower()}, Complaint Score {v["li"]}' + (', the first year of a new generation' if g1(v) else '') + ')'
         if all(v['li'] < 85 for v in b3):
             return f'No {snm} year stands out as bad{since}. Even the years with the most complaints per car sold beat the average car: ' + ', '.join(one(v) for v in b3) + '.'
         return f'The 3 years with the most complaints per car sold{since}: ' + ', '.join(one(v) for v in b3) + '. 100 is the average car; lower is better.'
     good_word = ('Yes, it is one of the most reliable models we track' if li < 50 else 'Yes, it draws fewer complaints than the average car' if li < 85 else 'It is about average' if li <= 115 else 'Not overall: it draws more complaints than the average car')
     _since = ' since 2010' if best['y'] >= 2010 and any(v['y'] < 2010 for v in sc) else ''
-    mqa = [(f'Is the {snm} a good car?', f'{good_word}, by owner complaints to the government per car sold ({c["years"]}: Lemon Index {li}; 100 is average). Some years are much better than others: '
+    # 12-01 (model audit: "Is it a good car?" was answered with the Complaint Score while the page leads with the Lemon Score): the Lemon Score
+    # answers it when the model has one; the complaints sentence follows, under the metric's one name (Complaint Score, never "Lemon Index")
+    _ls = LS(f['id']) if 'LS' in globals() else None
+    _lsw = ls_band(_ls)[1].lower() if _ls else ''
+    mqa = [(f'Is the {snm} a good car?', (f'{"Yes" if _ls >= 56 else "It is about average" if _ls >= 45 else "Not overall"}: a Lemon Score of {_ls} out of 100 ({_lsw}), for reliability, cost to own, YouTube owners and resale. ' if _ls else '')
+            + (f'{good_word}, by owner complaints to the government per car sold ({c["years"]}: Complaint Score {li}; 100 is average). ' if not _ls else
+               f'By owner complaints to the government per car sold alone, it draws {plain(li) if li < 90 or li > 110 else "about as many complaints as the average car"} ({c["years"]}: Complaint Score {li}; 100 is average). ')
+            + 'Some years are much better than others: '
             f'{best["y"]} drew the fewest complaints{_since}' + (f' and {worst["y"]} the most.' if worst and worst['y'] != best['y'] else '.')),
            (f'What are the best {snm} years to buy?', (f'By owner complaints per car sold{_since}: ' + ', '.join(str(v["y"]) for v in good3) + f'. {good3[0]["y"]} drew the fewest.') if good3 else
             f'Only {len(sc)} {snm} years have enough data to score, so we don&#39;t list best years. {best["y"]} drew the fewest complaints ({plain(best["li"])}).' if not lists else
@@ -2059,12 +2091,18 @@ for f in YEARS:
     # 11-05 keyword map: "recalls on <car>" and "<car> problems" are big searches; answer them from our own numbers
     _rc = [(v['y'], len(extra(f['id'], v['y']).get('recalls') or [])) for v in ys if 'recalls' in extra(f['id'], v['y'])]
     if _rc and sum(n for _, n in _rc):
-        _top = sorted(_rc, key=lambda t: -t[1])[:3]
-        mqa.append((f'How many recalls does the {snm} have?', f'{sum(n for _, n in _rc)} safety recalls across the {len(_rc)} model years we track. Most: ' + ', '.join(f'{y} ({n})' for y, n in _top if n) + '. Each year&#39;s page lists them.'))
+        # 12-01 (model audit: Quick answers said 230, the recalls page 75): recall CAMPAIGNS, each counted once (a campaign that covers 5 model
+        # years was counted 5 times); the per-year counts stay for "the model years with the most"
+        _top = sorted(_rc, key=lambda t: -t[1])[:3]; _nrc = MODEL_RECALLS(f['id'])[0]; _ry = sorted(y for y, n in _rc if n)
+        mqa.append((f'How many recalls does the {snm} have?', f'{_nrc} recall campaigns for the {_ry[0]}–{_ry[-1]} model years, each counted once even when it covers several years. The model years with the most: ' + ', '.join(f'{y} ({n})' for y, n in _top if n) + '. Each year&#39;s page lists them.'))
     _pt = defaultdict(float)
     for v in ys:
         for _p, _k in v['parts']: _pt[_p] += _k * v['n'] / 100
-    if _pt:
+    _iss = [(NICE(p_), k_) for p_, k_ in (c.get('issues') or [])][:3]
+    if _iss and len(_iss) >= 2:   # 12-01 (model audit: "steering, engine and airbags" here vs steering 36%, electrical 11%, brakes 10% on the compare pages): the model's own complaint shares, the numbers the compare pages show
+        mqa.append((f'What are the most common {snm} problems?', f'{_iss[0][0][0].upper() + _iss[0][0][1:]}: {_iss[0][1]}% of owners&#39; complaints to the government ({c["years"].replace("-", "–")} models), then '
+                    + ' and '.join(f'{n_} {k_}%' for n_, k_ in _iss[1:]) + '. Some years are much worse than others: see the chart above.'))
+    elif _pt:
         _tp = [NICE(x) for x, _ in sorted(_pt.items(), key=lambda kv: -kv[1])[:3]]
         mqa.append((f'What are the most common {snm} problems?', f'Across every year, owners&#39; complaints to the government name {", ".join(_tp[:-1])} and {_tp[-1]} most. Some years are much worse than others: see the chart above.'))
     _rcl = RC_LINKS(f['id']) if 'RC_LINKS' in globals() else []
@@ -2083,7 +2121,7 @@ for f in YEARS:
          f'{qn} reliability: {_mcmp}, per car sold (Lemon Index {li}, {c["years"].replace("-", "–")}). Fewest complaints: {best["y"]}. Most: {(worst or best)["y"]}.', f'''
 <div class="pg mp6"><section class="ph yph6"><div class="yh-t">{N2_CRUMB(f)}{rel_html}{f'<p class="yc-note">{SN[f["id"]][1]}</p>' if f["id"] in SN else ""}{PIN_HTML(f['id'])}
 <div class="yhero">{gauge(c["li"], 190, "All years " + c["years"].replace("-", "–"))}<div class="yverd {verdict(c["li"])[0]}"><p><b>{verdict(c["li"])[1]}.</b> <span>Whole model, {c["years"]}{"" if plain(c["li"]).lower() in verdict(c["li"])[1].lower() else ": " + E(plain(c["li"]))}.</span></p><p class="ybw">Fewest complaints <a class="{'good' if best['li'] <= 110 else ''}" href="{CARU(f, best["y"])}">{best["y"]}</a>{f' · Most complaints <a class="bad" href="{CARU(f, worst["y"])}">{worst["y"]}</a>' if worst and worst['y'] != best['y'] else ''}</p>{N2_RANK(f)}</div></div>{(globals().get('HD_ALERT') or (lambda *a: ''))(f['id'])}
-<p><button type="button" class="btn btn-ghost" data-share="{E(f'Every {snm} year ranked by owner complaints. Fewest: {best["y"]}. Most: {(worst or best)["y"]}. Free report:')}">Share ↗</button></p></div><div class="ph-v">{(YSL.year_slider_html(f['id'], f['name'], {v['y']: round(v['li']) for v in ys if v.get('ok') and v.get('li') is not None}, {y: sc_ for y, sc_ in YSL.yt_scores(f['id']).items() if y in yt_rankable(f, YTS.get(f['id'], {}))}, {v['y'] for v in ys}, start=popular_year(f), best=best['y'], hero=True, mli=c['li'], early={v['y'] for v in ys if v.get('early')}) if YSL.has(f['id']) else (YSL.model_hero_html(f['id'], f['name']) or car_hero(f, ys[-1]["y"])))}{rel_tiles}</div></section>
+<p><button type="button" class="btn btn-ghost" data-share="{E(f'Every {snm} year ranked by owner complaints. Fewest: {best["y"]}. Most: {(worst or best)["y"]}. Free report:')}">Share ↗</button></p></div><div class="ph-v">{(YSL.year_slider_html(f['id'], f['name'], {v['y']: round(v['li']) for v in ys if v.get('ok') and v.get('li') is not None}, {y: sc_ for y, sc_ in YSL.yt_scores(f['id']).items() if y in yt_rankable(f, YTS.get(f['id'], {}))}, {v['y'] for v in ys}, start=max((v['y'] for v in ys if YSL.ai_src(f['id'], v['y'])), default=popular_year(f)), best=best['y'], hero=True, mli=c['li'], early={v['y'] for v in ys if v.get('early')}) if YSL.has(f['id']) else (YSL.model_hero_html(f['id'], f['name']) or car_hero(f, ys[-1]["y"])))}{rel_tiles}</div></section>
 <section class="yyears noph" id="years"><div class="yy-ch"><h2>Every year. <span class="h2s">Lower is better. Tap a year for its full report.</span></h2>{N2_SORT}{CHART_PILLS(f, ybars(f), EMX_BTN(f), ('<p class="yc-cap">Scores before 2010 are rough: fewer owners filed complaints back then.</p>' if ys[0]["y"] < 2010 else '') + (lambda t: f'<p class="yc-cap">{t}</p>' if t else '')(two_windows(f['id'])))}</div></section>
 {ytfix("model:" + f["id"])}{picks}{gas_hybrid_html(f)}{SPECS_HOOK(f["id"])}
 {f'<section><h2>Compare the {E(f["name"])}.</h2><div class="mus">{vcards}</div>' + (f'<p class="yc-cap">{vs}</p>' if vs else '') + '</section>' if vcards or vs else N2_CMP(f)}
@@ -2185,12 +2223,6 @@ TRANS_OK = {u.split('/')[2] for u in turls}
 yurls += turls
 
 # ---- car loan rates (11-03, Elijah: "see if dealers are screwing you"). Experian State of the Automotive Finance Market, Q2 2026 (VantageScore 4.0).
-LOAN = {'as_of': 'Q2 2026', 'tiers': [
-    {'name': 'Super prime', 'range': '781–850', 'new': 4.41, 'used': 6.29, 'pay_new': 741, 'pay_used': 534},
-    {'name': 'Prime', 'range': '661–780', 'new': 6.15, 'used': 8.81, 'pay_new': 770, 'pay_used': 528},
-    {'name': 'Near prime', 'range': '601–660', 'new': 9.71, 'used': 13.93, 'pay_new': 816, 'pay_used': 555},
-    {'name': 'Subprime', 'range': '501–600', 'new': 13.52, 'used': 19.10, 'pay_new': 805, 'pay_used': 567},
-    {'name': 'Deep subprime', 'range': '300–500', 'new': 16.11, 'used': 21.62, 'pay_new': 779, 'pay_used': 570}]}
 def bars3d(rows, mx, unit='%'):
     """CSS 3D bar chart (assets/bars3d.js): rows = [(label, sub, value, color)]."""
     cols = ''.join(f'<div class="b3d-col" style="--v:{v / mx:.3f};--c:{c}"><b class="b3d-val">{v:g}{unit}</b><div class="b3d-bar"><i class="f"></i><i class="s"></i><i class="t"></i></div>'
@@ -2587,6 +2619,7 @@ exec(open('symptom_pages.py', encoding='utf-8').read())   # 11-14 growth plan 2C
 exec(open('uk_pages.py', encoding='utf-8').read())   # 11-15 growth plan 3B-3: UK MOT pass rates /uk/ + /uk/<make>-<model>/ from DVSA MOT tests (data_uk_mot.py -> data/uk_mot.json)
 exec(open('gap_pages.py', encoding='utf-8').read())   # 11-06 keyword gaps
 exec(open('seo_pages.py', encoding='utf-8').read())   # 11-06 best-of + stats pages
+if 'G4_PAGES' in globals(): G4_PAGES()   # 12-01 Accord pilot: /guides/negotiate/ + /guides/state-fees/ (noindex, not in the sitemap, until approved)
 INSX = 'pages'; exec(open('insurance_pages.py', encoding='utf-8').read())   # 11-25 /insurance/ + 51 state pages (INS_THIN: estimate-only states, noindex)
 exec(open('budget_pages.py', encoding='utf-8').read())   # 11-24 /budget/: top 10 most reliable per price range + the 'Find a car for your budget' row on car pages
 exec(open('car_value_pages.py', encoding='utf-8').read())   # 11-26 /car-value/: "What's my car worth?" (assets/carvalue.json from data_car_value.py)

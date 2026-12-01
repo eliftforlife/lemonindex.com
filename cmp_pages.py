@@ -81,12 +81,25 @@ def _cb_facts(F):
     return dict(last=last, mpg=(m['comb'] if m else None), cost=(m.get('cost') if m else None), ev=bool(m and m.get('ev')), st=int(st) if st else None)
 
 
+_CB_RCA = {'Transmission': 'transmission-replacement', 'Steering': 'steering-rack', 'Airbags': 'airbag-module', 'Brakes': 'brakes', 'Hybrid / EV battery': 'hybrid-battery', 'Engine': 'engine-replacement'}
+def _cb_rcp(fid, x):
+    """12-01 (model audit: transmission $2,800 here vs $3,000 on the model page): an area that has its own /repair-cost/ page for this model
+    shows that page's bills (its name, middle bill and middle half, and a link); other areas keep the complaint bills. -> (name, n, lo, md, hi, odi, url)"""
+    s_ = _CB_RCA.get(x[0])
+    if s_ and 'RC_LINKS' in globals():
+        hit = next((u for u, sl, _ in RC_LINKS(fid) if sl == s_), None)
+        vs = [p[5] for p in (RC_BY.get(s_) or {}).get(fid, [])]
+        if hit and len(vs) >= RCQ.MIN_N:
+            return (RC_Q(s_), len(vs), RCQ._q(vs, .25), statistics.median(vs), RCQ._q(vs, .75), x[5], hit)
+    return tuple(x) + ('',)
+
+
 def _cb_gauge(li):
     """11-19 v5: the model page's Lemon bar, small, under each car: 0-200 so 100 sits in the middle; green < 85, gray 85-115, red > 115"""
     k = 'good' if li < 85 else 'bad' if li > 115 else 'mid'
-    return (f'<span class="cb-g cb-g-{k}" style="--p:{min(max(li, 0), 200) / 2:.1f}%" aria-label="Lemon Index {li}, 100 is average">'
+    return (f'<span class="cb-g cb-g-{k}" style="--p:{min(max(li, 0), 200) / 2:.1f}%" aria-label="Complaint Score {li}, 100 is average">'
             f'<span class="cb-gt" aria-hidden="true"><i class="cb-gg"></i><i class="cb-gm"></i><i class="cb-gr"></i><em></em></span>'
-            f'<span class="cb-gn">{li}</span><small>Lemon Index · 100 is average</small></span>')
+            f'<span class="cb-gn">{li}</span><small>Complaint Score · 100 is average</small></span>')
 CB5_CSS = """<style id="cb5-css">
 .cb5 .cb-car .cb-flag { display: none; }
 .cb5 .cb-g { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 260px; margin-top: 10px; }
@@ -168,17 +181,18 @@ def cmp_page(a, b):
         cand.append((s_, 2, f'{lo}&nbsp;<small>vs&nbsp;{hi}</small>', 'fewer recalls', f'NHTSA recall campaigns, {rspan} models'))
     if lwy and twy and lwy['li'] != twy['li']:
         s_ = 'L' if lwy['li'] < twy['li'] else 'T'; P, Q = (lwy, twy) if s_ == 'L' else (twy, lwy); nP, nQ = (sL, sT) if s_ == 'L' else (sT, sL)
-        cand.append((s_, 3, f'{P["li"]}&nbsp;<small>vs&nbsp;{Q["li"]}</small>', 'a milder worst year', f'Lemon Index of its worst year: {P["y"]} {E(nP)} vs {Q["y"]} {E(nQ)}'))
+        cand.append((s_, 3, f'{P["li"]}&nbsp;<small>vs&nbsp;{Q["li"]}</small>', 'a milder worst year', f'Complaint Score of its worst year: {P["y"]} {E(nP)} vs {Q["y"]} {E(nQ)}'))
     if lw != tw:
         s_, hi, lo = ('L', lw, tw) if lw > tw else ('T', tw, lw)
         cand.append((s_, 1, f'{hi}&nbsp;<small>of&nbsp;{len(full)}</small>', 'more years with fewer complaints', f'model years {span}, head to head'))
     if lb_ and tb_ and lb_['li'] != tb_['li']:
         s_ = 'L' if lb_['li'] < tb_['li'] else 'T'; P, Q = (lb_, tb_) if s_ == 'L' else (tb_, lb_); nP, nQ = (sL, sT) if s_ == 'L' else (sT, sL)
-        cand.append((s_, 0, f'{P["li"]}&nbsp;<small>vs&nbsp;{Q["li"]}</small>', 'a better best year', f'Lemon Index of its best year: {P["y"]} {E(nP)} vs {Q["y"]} {E(nQ)}'))
-    if lf['cost'] and tf['cost'] and not (lf['ev'] or tf['ev']) and _cb_apart(lf['cost'], tf['cost']):
-        if True:
-            s_ = 'L' if lf['cost'][1] < tf['cost'][0] else 'T'; P, Q = (lf, tf) if s_ == 'L' else (tf, lf)
-            cand.append((s_, -1, f'{USD(P["cost"])}', 'a smaller fuel bill', f'a year, vs {USD(Q["cost"])} (EPA estimate, {P["last"]} vs {Q["last"]})'))
+        cand.append((s_, 0, f'{P["li"]}&nbsp;<small>vs&nbsp;{Q["li"]}</small>', 'a better best year', f'Complaint Score of its best year: {P["y"]} {E(nP)} vs {Q["y"]} {E(nQ)}'))
+    _fm = lambda F: ((LS_M.get(F['id']) or {}).get('raw') or {}).get('fuel') if 'LS_M' in globals() else None   # 12-01: $/mo, the number the model pages show
+    fmL, fmT = _fm(L), _fm(T)
+    if fmL and fmT and not (lf['ev'] or tf['ev']) and abs(fmL - fmT) >= 15:
+        s_ = 'L' if fmL < fmT else 'T'; P, Q = (fmL, fmT) if s_ == 'L' else (fmT, fmL)
+        cand.append((s_, -1, f'{_ls_usd(P)}<small>/mo</small>', 'a smaller fuel bill', f'vs {_ls_usd(Q)} a month (EPA fuel cost)'))
     if use_ls:   # the Lemon Score parts where one car is clearly ahead (5+ points) come first
         dL, dT = (LS_M[L['id']]['parts'], LS_M[T['id']]['parts'])
         _pl = {'rel': 'better reliability &amp; safety', 'cost': 'a lower cost to own', 'yt': 'better YouTube reviews', 'val': 'better resale'}
@@ -204,8 +218,8 @@ def cmp_page(a, b):
     src_ = (f'<p class="sub cmp-lede">{E(QN(A))} or {E(QN(B))}? Here is the {E(_sb)} vs {E(_sa)} question answered from owner complaints filed with the government, for every model year both were sold.</p>'
            + (f'<p>The winner is the car with the higher <a href="/lemon-score/">Lemon Score</a> (out of 100: reliability and safety, cost to own, YouTube owners and resale); within 2 points is too close to call.</p>' if use_ls else '') +
            f'<p>{WHAT_LI} A year counts toward the head-to-head only when both cars have 3 full years of complaints, so 2023 and newer show as partial. '
-           f'Recalls are NHTSA campaigns, counted once each. Fuel costs are the EPA&#39;s estimates (15,000 miles a year). YouTube: the most-watched owner reviews and buyer guides for each generation. '
-           f'<a href="/method/">How the index works</a></p>')
+           f'Recalls are NHTSA campaigns, counted once each. Fuel is the EPA&#39;s cost estimate (15,000 miles a year) per month, the same figure as on each car&#39;s page. YouTube: the most-watched owner reviews and buyer guides for each generation. '
+           f'<a href="/method/">How the Complaint Score works</a></p>')
     hero = (f'<section class="cb-hero{" cb-tie" if close else ""}"><div class="cb-cars" style="--ar:1000 / {_cbh}">{car(A, ca)}<span class="cb-vs">VS</span>{car(B, cb)}</div>{why}{other}'
             f'<div class="cb-hf">{cb_info(src_, "Where this data comes from", "Data sources")}<span class="cb-sh">{crd}{share_btn(sh_txt)}</span></div></section>')
     src = ''
@@ -227,11 +241,12 @@ def cmp_page(a, b):
             srow('Recalls', f'campaigns, {rspan} models', f'{ra[0]}', f'{rb[0]}', better(ra[0], rb[0], False))]
     if fa['st'] or fb['st']: rows.append(srow('Crash test', 'NHTSA, newest model', stv(fa), stv(fb), better(fa['st'], fb['st'], True)))
     if fa['mpg'] and fb['mpg'] and fa['ev'] == fb['ev']: rows.append(srow('MPGe' if fa['ev'] else 'MPG', 'combined, newest model', mpgv(fa), mpgv(fb), better(fa['mpg'][1], fb['mpg'][1], True)))
-    if fa['cost'] and fb['cost']: rows.append(srow('Fuel a year' if not (fa['ev'] and fb['ev']) else 'Electricity a year', 'EPA estimate, newest model', _cb_usd(fa['cost']), _cb_usd(fb['cost']), better(mid(fa), mid(fb), False) if _cb_apart(fa['cost'], fb['cost']) else ('', ''), ' cb-money'))
+    _fA, _fB = _fm(A), _fm(B)
+    if _fA and _fB: rows.append(srow('Fuel' if not (fa['ev'] and fb['ev']) else 'Electricity', 'per month (EPA)', f'{_ls_usd(_fA)}', f'{_ls_usd(_fB)}', better(round(_fA, -1), round(_fB, -1), False), ' cb-money'))
     board = (f'<div class="cb-board"><div class="cb-row cb-bh"><div class="cb-v"><a href="{CARU(A)}">{E(_sa)}</a></div><div class="cb-l"></div><div class="cb-v"><a href="{CARU(B)}">{E(_sb)}</a></div></div>{"".join(rows)}</div>')
 
     # ---- 3. years to buy (11-13 v4, Elijah: bars instead of plain numbers): each car's 3 best and 3 worst full model years (2010+,
-    # partial 2023+ scores left out) as Lemon Index bars against the average-car line; best in brand yellow, worst in red when above average
+    # partial 2023+ scores left out) as Complaint Score bars against the average-car line; best in brand yellow, worst in red when above average
     _pool = {F['id']: sorted(year_pool(F), key=lambda v: (v['li'], -v['y'])) for F in (A, B)}
     ymx = max([120] + [v['li'] * 1.04 for P in _pool.values() for v in P])
     def ybar(F, v, k):
@@ -246,7 +261,7 @@ def cmp_page(a, b):
         bests = ''.join(ybar(F, v, 'best') for v in best3) or '<span class="cb-none">Not enough scored years.</span>'
         worsts = ('<p class="cb-k2">Most complaints</p>' + ''.join(ybar(F, v, 'bad' if v['li'] > 110 else 'mid') for v in worst3)) if worst3 else ''
         return f'<div class="cb-card cb-buy"><h3><a href="{CARU(F)}">{E(F["name"])}</a></h3><p class="cb-k2">Fewest complaints</p>{bests}{worsts}{why_}</div>'
-    buy = (cb_h2('buy', 'Which years to buy', cb_info('Each bar is that model year&#39;s Lemon Index: owner complaints to NHTSA in its first 3 years, per car sold, against the average car of the same year. '
+    buy = (cb_h2('buy', 'Which years to buy', cb_info('Each bar is that model year&#39;s Complaint Score: owner complaints to NHTSA in its first 3 years, per car sold, against the average car of the same year. '
                                                       'Shorter bar = fewer complaints. The dashed line is the average car (100). Model years 2010 and newer with 3 full years of complaints; '
                                                       'partial 2023+ scores are left out. Red = worse than average. Tap a year for its full report.', 'How to read these bars'))
            + f'<div class="cb-two">{buycard(A, _sa)}{buycard(B, _sb)}</div>')
@@ -277,7 +292,7 @@ def cmp_page(a, b):
     yrs = (f'<div class="yrs cb-yrs">{yh}' + ''.join(_row(y) for y in _top)
            + (f'<details class="yrs-more"><summary>Show {len(_rest)} older year{"" if len(_rest) == 1 else "s"}</summary>' + ''.join(_row(y) for y in _rest) + '</details>' if _rest else '') + '</div>')
     _pt = ('; 2023 and newer are partial' + ('' if use_ls else ' and don&#39;t count toward the winner')) if len(full) < len(shared) else ''
-    ybys = (cb_h2('your-years', 'Year by year', cb_info(f'Lemon Index per model year, newest first: owner complaints per car sold, 100 = the average car, lower is better. '
+    ybys = (cb_h2('your-years', 'Year by year', cb_info(f'Complaint Score per model year, newest first: owner complaints per car sold, 100 = the average car, lower is better. '
                                                         f'Green = the car with fewer complaints that year{_pt}. Tap a year for its report.', 'How to read this'))
             + f'{pick}{yrs}')
 
@@ -297,12 +312,12 @@ def cmp_page(a, b):
                     f'<div class="cb-bk1">{_cb_ico(n1, "cb-bki")}<span>{E(n1[0].upper() + n1[1:])}<small>#1 problem area</small></span><b>{p1}%</b><i style="--w:{p1}%"></i></div>'
                     + (f'<ul class="cb-bkn">' + ''.join(f'<li>{_cb_ico(n_)}<span>{E(n_[0].upper() + n_[1:])}</span><b>{k}%</b></li>' for n_, k in iss[1:3]) + '</ul>' if len(iss) > 1 else ''))
         A_ = RCQ.areas(F['id'], y0, y1); tot = sum(x[1] for x in A_)
-        bills = [x for x in A_ if x[1] >= RCQ.MIN_N][:2]
+        bills = [_cb_rcp(F['id'], x) for x in A_ if x[1] >= RCQ.MIN_N][:2]
         if bills:
             _ex = (f'From {tot:,} repair costs owners wrote into their NHTSA complaints, {y0}–{y1} models. Typical = the middle (median) cost; '
                    'half of owners paid within the range under it. One repair each, in U.S. dollars, not a yearly cost.')
             paid = (f'<div class="cb-k2row"><p class="cb-k2 cb-bkp">What owners paid to fix it</p>{cb_info(_ex, "Where these costs come from")}</div>'
-                    + ''.join(f'<div class="cb-bkc">{_cb_ico(ar.lower())}<span>{E(ar)}</span><b>{RCQ._r(md)}<small>typical</small></b><em>half paid {RCQ._r(lo)}–{RCQ._r(hi)}</em></div>' for ar, n, lo, md, hi, _ in bills))
+                    + ''.join(f'<div class="cb-bkc">{_cb_ico(ar.lower())}<span>{(chr(60) + "a href=" + chr(34) + u_ + chr(34) + chr(62) + E(ar) + "</a>") if u_ else E(ar)}</span><b>{RCQ._r(md)}<small>typical</small></b><em>half paid {RCQ._r(lo)}–{RCQ._r(hi)}</em></div>' for ar, n, lo, md, hi, _, u_ in bills))
         else: paid = '<p class="cb-k2 cb-bkp">What owners paid to fix it</p><p class="cb-bkx">Not enough owners wrote down what they paid yet.</p>'
         return f'<div class="cb-card cb-bk">{top_}{paid}</div>'
     brk = (cb_h2('breaks', 'What breaks', cb_info('Percent = the share of each car&#39;s owner complaints to NHTSA about that area, model years 2010–2022. One complaint can name several areas.', 'Where these numbers come from'))
@@ -323,7 +338,7 @@ def cmp_page(a, b):
         g = next((g for g in gens if py and g['y0'] <= py <= g['y1']), gens[-1] if gens else None)
         r = YTR.get(F['id'])
         if not g and not r: return f'<div class="cb-card cb-yt"><h3>{E(F["name"])}</h3><p class="cb-none">We haven&#39;t studied {E(F["name"])} YouTube videos yet.</p></div>'
-        rk = (f'<p class="cb-ytr"><b>#{r[0]}</b> of {r[1]} models for owner tone <small>({r[2]:,} videos)</small></p>') if r else ''
+        rk = (f'<p class="cb-ytr"><b>#{r[0]}</b> of {r[1]} models for owner tone <small>({YT_NV(F["id"]):,} videos)</small></p>') if r else ''   # 12-01: the model's one video count
         chips = lambda L, k: ''.join(f'<span class="cb-tc {k}">{E(t)} <b>{p}%</b></span>' for t, p in L[:3]) or '<span class="cb-none">Nothing stands out.</span>'
         body_ = (f'<p class="cb-k">{E(g["label"])} · {g["videos"]} most-watched videos</p><p class="cb-k2">Praised for</p><div class="cb-tcs">{chips(g.get("praise") or [], "good")}</div>'
                  f'<p class="cb-k2">Complaints</p><div class="cb-tcs">{chips(g.get("trouble") or [], "bad")}</div>') if g else '<p class="cb-none">No generation study yet.</p>'
@@ -333,22 +348,22 @@ def cmp_page(a, b):
           + f'<div class="cb-two">{ytcard(A)}{ytcard(B)}</div>')
 
     # ---- 8. our pick
-    nf = full[-min(5, len(full)):]
+    nf = full[-min(5, len(full)):]; ma = mb = None
     _lsLT = (lsA, lsB) if aL else (lsB, lsA)
     pk = [('Overall', (f'Too close to call' if close else f'{E(L["name"])}'), (f'Lemon Score {_lsLT[0]} vs {_lsLT[1]} out of 100' if use_ls else
-           f'Lemon Index {ca["li"]} vs {cb["li"]}' if close else f'{fewer}% fewer complaints per car sold'))]
+           f'Complaint Score {ca["li"]} vs {cb["li"]}' if close else f'{fewer}% fewer complaints per car sold'))]
     if len(nf) >= 3:
         ma, mb = round(sum(ya[y]['li'] for y in nf) / len(nf)), round(sum(yb[y]['li'] for y in nf) / len(nf))
-        if abs(ma - mb) <= max(ma, mb) * .08: pk.append((f'Buying {nf[0]}–{nf[-1]}', 'Too close to call', f'average Lemon Index {ma} vs {mb}: compare the exact year'))
+        if abs(ma - mb) <= max(ma, mb) * .08: pk.append((f'Buying {nf[0]}–{nf[-1]}', 'Too close to call', f'average Complaint Score {ma} vs {mb}: compare the exact year'))
         else:
             P_ = A if ma < mb else B
-            pk.append((f'Buying {nf[0]}–{nf[-1]}', E(P_['name']), f'average Lemon Index for those years {min(ma, mb)} vs {max(ma, mb)}'))
+            pk.append((f'Buying {nf[0]}–{nf[-1]}', E(P_['name']), f'average Complaint Score for those years {min(ma, mb)} vs {max(ma, mb)}'))
     if bA and bB:
         P_, v_ = (A, bA) if bA['li'] <= bB['li'] else (B, bB)
-        pk.append(('Best single year', f'<a href="{CARU(P_, v_["y"])}">{v_["y"]} {E(P_["name"])}</a>', f'Lemon Index {v_["li"]}'))
-    if fa['cost'] and fb['cost'] and _cb_apart(fa['cost'], fb['cost']) and fa['ev'] == fb['ev']:
-        P_, f_ = (A, fa) if mid(fa) < mid(fb) else (B, fb)
-        pk.append(('Lowest fuel bill', E(P_['name']), f'{USD(f_["cost"])} a year (EPA, {f_["last"]})'))
+        pk.append(('Best single year', f'<a href="{CARU(P_, v_["y"])}">{v_["y"]} {E(P_["name"])}</a>', f'Complaint Score {v_["li"]}'))
+    if _fA and _fB and fa['ev'] == fb['ev'] and abs(_fA - _fB) >= 15:
+        P_, f_ = (A, _fA) if _fA < _fB else (B, _fB)
+        pk.append(('Lowest fuel bill', E(P_['name']), f'{_ls_usd(f_)} a month (EPA fuel cost)'))
     pick_ = ('<section class="cb-pick"><h2 id="our-pick">Our pick</h2><dl>' + ''.join(f'<div><dt>{k}</dt><dd><b>{v}</b><small>{s}</small></dd></div>' for k, v, s in pk) + '</dl></section>')
 
     # 11-13 (nav review): more match-ups with either car, so a reader can keep comparing
@@ -357,7 +372,7 @@ def cmp_page(a, b):
         f'<a href="{CMPU(*p)}">{E(vs_names(FY[p[0]], FY[p[1]])[0])} <i>vs</i> {E(vs_names(FY[p[0]], FY[p[1]])[1])}</a>' for p in _mu) + '</div></section>') if _mu else ''
     nav = ('<nav class="cb-jump" aria-label="On this page"><div class="cb-jin">' + ''.join(f'<a href="#{h}">{t}</a>' for h, t in (
            ('h2h', 'Head to head'), ('buy', 'Years to buy'), ('your-years', 'Year by year'), ('breaks', 'What breaks'), ('recalls', 'Recalls'), ('youtube', 'YouTube'), ('our-pick', 'Our pick'))) + '</div></nav>')
-    h2h = cb_h2('h2h', 'Head to head', cb_info('Lemon Index = owner complaints to NHTSA per car sold, against the average car of the same model years. '
+    h2h = cb_h2('h2h', 'Head to head', cb_info('Complaint Score = owner complaints to NHTSA per car sold, against the average car of the same model years. '
                                                '100 is the average car; lower is better. Green check = the better of the two on that line.', 'How to read this'))
     _ld_name = title.replace(' | Lemon Index', '')
     _lead_s, _trail_s = (_sa, _sb) if aL else (_sb, _sa)
@@ -369,7 +384,7 @@ def cmp_page(a, b):
         verdict = (f'<p class="cb-vline">Too close to call: about the same Lemon Score ({lsA} vs {lsB} out of 100).</p>' if close else
                    f'<p class="cb-vline">The <b>{E(sL)}</b> is the better buy: a Lemon Score of <b>{_lsLT[0]}</b> vs {_lsLT[1]} out of 100.{_v2}</p>')
     else:
-        verdict = (f'<p class="cb-vline">Too close to call: about the same complaints per car sold (Lemon Index {ca["li"]} vs {cb["li"]}).</p>' if close else
+        verdict = (f'<p class="cb-vline">Too close to call: about the same complaints per car sold (Complaint Score {ca["li"]} vs {cb["li"]}).</p>' if close else
                    f'<p class="cb-vline">The <b>{E(sL)}</b> drew <b>{fewer}% fewer</b> owner complaints per car sold.{_v2}</p>')
     hero2 = (f'<section class="cb-hero cb-hero2{" cb-tie" if close else ""}"><div class="cb-cars" style="--ar:1000 / {_cbh}">{car(A, ca)}<span class="cb-vs">VS</span>{car(B, cb)}</div>'
              f'{verdict}<div class="cb-hf"><span class="cb-sh">{share_btn(sh_txt)}</span></div></section>')
@@ -394,35 +409,68 @@ def cmp_page(a, b):
     rec_duo = duo(f'recall campaigns, {rspan} models', ra[0], rb[0], True, extra=(_most(ra), _most(rb)))
     _rec_top = re.search(r'<div class="cb-sha">(.*?)</div></div>', rec, re.S)
     rec_body = (f'<div class="cb-sha cb-sha2">{_rec_top.group(1)}</div>' if _rec_top else '') + rec_duo
-    fuel_duo = (duo('fuel a year (EPA)' if not (fa['ev'] and fb['ev']) else 'electricity a year (EPA)', round(mid(fa)), round(mid(fb)), True, lambda v: f'${v:,}')
-                if fa['cost'] and fb['cost'] and fa['ev'] == fb['ev'] else '')
+    fuel_duo = (duo('fuel a month (EPA)' if not (fa['ev'] and fb['ev']) else 'electricity a month (EPA)', round(_fA, -1), round(_fB, -1), True, lambda v: f'${v:,.0f}')
+                if _fA and _fB and fa['ev'] == fb['ev'] else '')
     def _strip(h):   # the section's h2 is the box title now; keep its (i) / VIN buttons
         return re.sub(r'<div class="cb-sh2"><h2[^>]*>.*?</h2><div class="cb-sha">(.*?)</div></div>', r'<div class="cb-sha cb-sha2">\1</div>', h, count=1, flags=re.S)
     def box(ic, t, sub, body, id_=''):
         return (f'<details{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#{ic}"></use></svg>'
                 f'<span><b>{t}</b>' + (f'<small>{sub}</small>' if sub else '') + f'</span>{PILL_AR}</summary><div class="cpl-b">{body}</div></details>')
-    _rsub = f'{E(_sa)} {ra[0]} · {E(_sb)} {rb[0]}'
-    _wsub = 'Too close to call' if close else f'Why the {E(sL)} comes out ahead'
-    boxes = ('<div class="cpl cb-pills">'
-             + box('chart', 'Who wins and why', _wsub, li_duo + why + other, 'h2h')
-             + box('scale', 'Head to head', 'Every number side by side', fuel_duo + board)
-             + box('calendar', 'Which years to buy', 'Best and worst years of each', _strip(buy), 'buy')
-             + box('history', 'Year by year', f'{shared[0]}–{shared[-1]}, both cars', _strip(ybys), 'your-years')
-             + box('wrench', 'What breaks', 'Top problem areas and repair bills', _strip(brk), 'breaks')
-             + box('warning', 'Recalls', _rsub, rec_body, 'recalls')
+    # 12-01 M7 (Elijah approved the Camry vs Civic mockup): "Who wins what" open as bars, the head-to-head numbers open, the pick for the
+    # newest years, then only 3 rows to open (year by year / recalls and what breaks / YouTube), and a button to each car's rivals.
+    # The sources sit behind the (i); ids your-years / breaks / recalls / youtube / our-pick stay (links and lfa.js land on them).
+    _sh = lambda F: vs_names(F, B if F is A else A)[0]
+    def bar2(lab, va, vb, hi_better=True):
+        if va is None or vb is None: return ''
+        d = va - vb; win = '' if abs(d) < 3 else (_sa if (d > 0) == hi_better else _sb)
+        tag = f'<span class="m7-tag g">{E(win)} wins</span>' if win else '<span class="m7-tag n">About even</span>'
+        row = lambda n_, v, w: (f'<div class="m7-br"><span>{E(n_)}</span><span class="m7-bt"><i class="{"on" if w else ""}" style="width:{max(2, min(100, v)):.0f}%"></i></span><b>{round(v)}</b></div>')
+        return (f'<div class="m7-w"><div class="m7-wh"><b>{lab}</b>{tag}</div>{row(_sa, va, win == _sa)}{row(_sb, vb, win == _sb)}</div>')
+    if use_ls:
+        pA, pB = LS_M[A['id']]['parts'], LS_M[B['id']]['parts']
+        wins = ''.join(bar2(E(LS_NAME[p_]), pA[p_], pB[p_]) for p_ in LS_W if p_ in pA and p_ in pB)
+        who_ = f'<div class="m7-list">{wins}</div><p class="m7-cap">Each part of the Lemon Score, out of 100. Higher is better.</p>'
+    else:
+        who_ = li_duo + why + other
+    who_sec = (f'<section class="m7-sec" id="h2h"><div class="m7-h"><h2>Who wins what</h2>{cb_info(src_, "Where this data comes from")}</div>{who_}</section>')
+    def hrow(lab, sub, va, vb, w=('', '')):
+        return (f'<div class="m7-hr"><b class="m7-hv{w[0]}">{va}</b><span class="m7-hl">{lab}<small>{sub}</small></span><b class="m7-hv m7-r{w[1]}">{vb}</b></div>')
+    def g2(x, y, high):
+        if x is None or y is None or x == y: return '', ''
+        return (' good', '') if (x > y) == high else ('', ' good')
+    _iA, _iB = (ca.get('issues') or [None])[0], (cb.get('issues') or [None])[0]
+    _tp = lambda t: f'<span class="m7-sm">{E(_cb_pn(t[0])[:1].upper() + _cb_pn(t[0])[1:])} {t[1]}%</span>' if t else '–'
+    _wy = lambda v: f'<span class="m7-bad">{v["y"]}</span>' if v else '–'
+    hrows = [hrow('Complaint Score', 'lower is better', f'{ca["li"]}', f'{cb["li"]}', g2(ca['li'], cb['li'], False)),
+             hrow('Recalls', rspan, f'{ra[0]}', f'{rb[0]}', g2(ra[0], rb[0], False))]
+    if _fA and _fB: hrows.append(hrow('Fuel' if not (fa['ev'] and fb['ev']) else 'Electricity', 'per month', _ls_usd(_fA), _ls_usd(_fB), g2(round(_fA, -1), round(_fB, -1), False)))
+    if fa['mpg'] and fb['mpg'] and fa['ev'] == fb['ev']:
+        hrows.append(hrow('MPGe' if fa['ev'] else 'MPG', 'newest model', mpgv(fa), mpgv(fb), g2(fa['mpg'][1], fb['mpg'][1], True)))
+    if _iA or _iB: hrows.append(hrow('Top problem', 'share of complaints', _tp(_iA), _tp(_iB)))
+    if wA or wB: hrows.append(hrow('Worst year', 'most complaints', _wy(wA), _wy(wB)))
+    h2h_sec = (f'<section class="m7-sec"><div class="m7-h"><h2>Head to head</h2></div><div class="m7-list m7-hh"><div class="m7-hr m7-hn"><a href="{CARU(A)}">{E(_sa)}</a><span></span><a href="{CARU(B)}">{E(_sb)}</a></div>{"".join(hrows)}</div></section>')
+    pick7 = ''
+    if len(nf) >= 3:
+        if abs(ma - mb) <= max(ma, mb) * .08: _pw, _pv = 'Too close to call', f'{ma} vs {mb}'
+        else: _pw, _pv = (_sa, f'{ma} vs {mb}') if ma < mb else (_sb, f'{mb} vs {ma}')
+        pick7 = (f'<section class="m7-pick" id="our-pick"><p class="m7-pq">Shopping {nf[0]}–{nf[-1]}?</p><div class="m7-pr"><b>{E(_pw)}</b><span>average Complaint Score<br><b>{_pv}</b></span></div>'
+                 f'<a class="mr-btn2" href="#years-pick">Pick your years</a></section>')
+    rows7 = ('<div class="cpl cb-pills m7-rows">'
+             + box('history', 'Year by year', f'{shared[0]}–{shared[-1]}, both cars', _strip(ybys).replace('<form class="lfa-yp cb-yp"', '<form id="years-pick" class="lfa-yp cb-yp"', 1), 'your-years')
+             + box('wrench', 'Recalls and what breaks', f'Recalls {E(_sa)} {ra[0]} · {E(_sb)} {rb[0]}', _strip(brk) + f'<div id="recalls" class="m7-rc"><h3 class="m7-h3">Recalls</h3>{rec_body}</div>', 'breaks')
              + box('youtube', 'What YouTube owners say', 'Owner tone and what they praise', yt_duo + _strip(yt), 'youtube')
-             + box('tag', 'Our pick', 'Overall, by years, best single year', pick_.replace('<h2 id="our-pick">Our pick</h2>', ''), 'our-pick')
-             + (box('car', 'More match-ups', f'Other cars to compare with the {E(_sa)} or {E(_sb)}', more_.replace('<h2>More match-ups</h2>', '')) if more_ else '')
-             + box('info', 'Where this data comes from', 'Sources and how to read it', f'<div class="cb-src2">{src_}<p class="cb-crd2">{crd}</p></div>')
              + '</div>')
+    btns = (f'<a class="mr-btn" href="{CARU(B)}#p-compare">Every {E(_sb)} rival</a>'
+            f'<a class="mr-btn2" href="{CARU(A)}#p-compare">Every {E(_sa)} rival</a>')
+    boxes = f'{MR_ASSET_CSS if "MR_ASSET_CSS" in globals() else ""}<div class="m7">{who_sec}{h2h_sec}{pick7}{rows7}{btns}</div>'
     page(CMPU(a, b), title,
          f'{QN(A)} vs {QN(B)} reliability: ' + ((f'about the same Lemon Score ({lsA} vs {lsB} out of 100).' if close else f'the {_lead_s} scores higher on the Lemon Score ({_lsLT[0]} vs {_lsLT[1]} out of 100).') if use_ls else
-         f'about the same owner complaints per car sold (Lemon Index {ca["li"]} vs {cb["li"]}).' if close else
-         f'the {_lead_s} drew {fewer}% fewer owner complaints per car sold than the {_trail_s} (Lemon Index {cL["li"]} vs {cT["li"]}).')
+         f'about the same owner complaints per car sold (Complaint Score {ca["li"]} vs {cb["li"]}).' if close else
+         f'the {_lead_s} drew {fewer}% fewer owner complaints per car sold than the {_trail_s} (Complaint Score {cL["li"]} vs {cT["li"]}).')
          + f' Every model year both were sold, {shared[0]}–{shared[-1]}, plus recalls, crash tests and MPG.',
          f'<article class="study cmpp cb cb5"><p class="kicker"><a href="/">All cars</a> · Compare</p><h1>{E(_sa)} vs {E(_sb)}: which is more reliable?</h1>\n'
          f'{CB_ASSET}{CB5_CSS}{hero2}\n{boxes}{LFA_JS}\n'
-         f'{CB_JS}<p class="note"><a href="{CARU(A)}">Every {E(A["name"])} year</a> · <a href="{CARU(B)}">Every {E(B["name"])} year</a> · <a href="/method/">How the index works</a></p>'
+         f'{CB_JS}<p class="note"><a href="{CARU(A)}">Every {E(A["name"])} year</a> · <a href="{CARU(B)}">Every {E(B["name"])} year</a> · <a href="/method/">How the Complaint Score works</a></p>'
          f'{share_line(sh_txt, "Know someone choosing between these two?")}</article>', kind='article',
          ld=[{"@context": "https://schema.org", "@type": "WebPage", "name": _ld_name, "url": BASE + CMPU(a, b)}])
     return CMPU(a, b)

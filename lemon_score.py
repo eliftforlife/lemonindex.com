@@ -302,7 +302,7 @@ def _ls_rows(d, year=None):
             row('yt', 'YouTube owner score', f'how positive {round(ys.get("videos") or 0):,} owner and review videos sound, 0-100 · typical car this year: {YTB[year]:.0f}',
                 f'<b>{ys["score"]}</b>', 'yt', _ls_go('yt', 'What owners say'))
         else:
-            dv = r['yt']; nv = f'{mt["yt"][0]:,} videos, ' if 'yt' in mt else ''
+            dv = r['yt']; nv = f'{(YT_NV(fid) if fid and "YT_NV" in globals() else mt["yt"][0]):,} videos, ' if 'yt' in mt else ''   # 12-01: the model's one video count (build.py YT_NV)
             row('yt', 'YouTube owner score vs typical', f'how positive owner and review videos sound ({nv}0-100), minus the typical car of the same years',
                 f'<b>{"+" if dv >= 0 else "−"}{abs(dv):.0f}</b>', 'yt', _ls_go('yt', 'What owners say'))
     vm = mt.get('val')

@@ -65,7 +65,7 @@ def _hb_price_rows(fid):
     if not M: return []
     out = []
     for y, r in M['y'].items():
-        a = r[2] if len(r) > 2 and r[2] else None
+        a = PRICEBOX.at_price(fid, y)   # 12-01: the year page's "most common" price row, so the model card and the year page agree
         if a: out.append((int(y), r[0], a[0], a[1]))
     return sorted(out, reverse=True)
 
@@ -157,7 +157,7 @@ def _hb_model_full(path, doc):
     best = years.select_one('.bw3c .bw3r.good b') or years.select_one('.bw2 .bwt h2'); worst = [c for c in years.select('.bw3c') if 'Most' in c.get_text(' ', strip=True)[:20]]
     worst = worst[0].select_one('.bw3r b') if worst else None
     ny = len(set(_hbre.findall(rf'href="/cars/{_hbre.escape(fid)}/(\d{{4}})/"', doc)))
-    sub = ' · '.join(x for x in ((f'Fewest complaints {best.get_text(strip=True).rstrip(".")}' if best else ''), (f'most {worst.get_text(strip=True)}' if worst else '')) if x) or f'All {ny} years'
+    sub = ' · '.join(x for x in ((f'Fewest complaints {best.get_text(strip=True).rstrip(".")}' if best else ''), (f'most {worst.get_text(strip=True)}' if worst else '')) if x) or (f'All {ny} years' if ny != 1 else 'One model year')
     years['class'] = [c for c in years.get('class', []) if c != 'cpl-open']
     for k in ('role', 'tabindex', 'aria-labelledby'): years.attrs.pop(k, None)
     cards.append(_hb_item('mhb-years', _hb_card('Which years to buy', sub, '/assets/icons/chart.webp', icon=True), f'<div class="cpl-b">{years}</div>'))
@@ -211,7 +211,8 @@ def _hb_model_full(path, doc):
             sl = u.strip('/').split('/')[-1]
             hit = sorted(x for x in os.listdir('assets/engines') if x.startswith(sl + '-') and x.endswith('-640.webp')) if os.path.isdir('assets/engines') else []
             if hit: im = '/assets/engines/' + hit[0]; break
-        sub = f'{len(us)} engines · every version' if len(us) > 1 else 'Every engine and version'
+        _y0 = min((min(ENGINE_USES[u][fid]['years']) for u in us if ENGINE_USES[u][fid].get('years')), default=None)   # 12-01 (model audit: 11 here vs 18 in the Engines tab): say the scope
+        sub = (f'<b>{len(us)}</b> engines since {_y0}' if _y0 else f'<b>{len(us)}</b> engines · every version') if len(us) > 1 else 'Every engine and version'
         cards.append(f'<div class="mhb-i">{_hb_card("Engines &amp; versions", sub, im or "/assets/icons/engine.webp", href="/cars/" + fid + "/engines/", icon=not im)}</div>')
     else:
         eb = eng.select_one('details > .cpl-b'); n = len(eng.select('.n3-ig .n3-c')); im = eng_img(eng)
@@ -486,7 +487,7 @@ def _hy_year(path, doc, fid, y):
     if len(ok) >= 2:
         bw = min(ok, key=lambda w: w['li']); ww = max(ok, key=lambda w: w['li'])
         sub = f'Fewest complaints {bw["y"]} · most {ww["y"]}'
-    elif F: sub = f'All {len(F["years"])} years'
+    elif F: sub = f'All {len(F["years"])} years' if len(F['years']) != 1 else 'One model year'
     else:   # heavy-duty year pages: their list shows the years either side of this one
         hh = yrs.select_one('h2'); sub = E_(hh.get_text(' ', strip=True).rstrip('.')) if hh is not None else 'The years around it'
     cards.append(_hb_item('mhb-years', _hb_card('Which years to buy' if F else 'Other model years', sub, _HY_IMG('chart'), icon=True), _hy_years_clean(yrs)))
@@ -580,7 +581,7 @@ def _hy_model(path, doc, fid):
     best = yrs.select_one('.bw3c .bw3r.good b') or yrs.select_one('.bw2 .bwt h2'); worst = [c for c in yrs.select('.bw3c') if 'Most' in c.get_text(' ', strip=True)[:20]]
     worst = worst[0].select_one('.bw3r b') if worst else None
     ny = len(set(_hbre.findall(r'<td[^>]*>(?:<a [^>]*>)?((?:19|20)\d\d)(?:</a>)?</td>', str(yrs)))) or len(set(_hbre.findall(rf'href="/cars/{_hbre.escape(fid)}/(\d{{4}})/"', doc)))
-    sub = ' · '.join(z for z in ((f'Fewest complaints {best.get_text(strip=True).rstrip(".")}' if best else ''), (f'most {worst.get_text(strip=True)}' if worst else '')) if z) or (f'All {ny} model years' if ny else 'Every model year')
+    sub = ' · '.join(z for z in ((f'Fewest complaints {best.get_text(strip=True).rstrip(".")}' if best else ''), (f'most {worst.get_text(strip=True)}' if worst else '')) if z) or (f'All {ny} model years' if ny > 1 else 'One model year' if ny else 'Every model year')
     yb = ''.join(f'<div class="cpl-b">{z}</div>' for z in (xcno, ytyrs) if z is not None) + _hy_years_clean(yrs)
     cards.append(_hb_item('mhb-years', _hb_card('Which years to buy' if best else 'Every model year', sub, _HY_IMG('chart'), icon=True), yb))
     # can you afford it? only with AI prices; without them budget + insurers become small buttons

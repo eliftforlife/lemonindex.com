@@ -1,0 +1,322 @@
+{
+ "built": "2026-12-01",
+ "states": {
+  "CA": {
+   "name": "California",
+   "cells": {
+    "sales_tax": {
+     "v": "7.25% state + local district tax (varies by address)",
+     "src": "https://cdtfa.ca.gov/taxes-and-fees/applying-tax-sales-purchases-faq.htm"
+    },
+    "private_sale_tax": {
+     "v": "Yes, buyer pays use tax at DMV, based on city and county",
+     "src": "https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-private-party/"
+    },
+    "trade_in_credit": {
+     "v": "No. Trade-in value is taxable; tax is on full price",
+     "src": "https://cdtfa.ca.gov/taxes-and-fees/applying-tax-sales-purchases-faq.htm"
+    },
+    "title_fee": {
+     "v": "$28 title fee, plus $15 transfer fee",
+     "src": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/appendix-1f-fees/"
+    },
+    "registration": {
+     "v": "$76 base (incl. $3 alt-fuel fee) plus 0.65% of value, CHP, county fees",
+     "src": "https://www.dmv.ca.gov/portal/dmv/detail/vr/vr_info/",
+     "short": "$76 base + 0.65% of value + local fees"
+    },
+    "doc_fee_cap": {
+     "v": "Yes: $85 (DMV partner dealers) or $70 for others",
+     "src": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/collection-and-payment-of-fees-and-penalties/dealers-document-preparation-and-electronic-filing-service-fee/"
+    },
+    "emissions": {
+     "v": "Smog check needed in 34 counties; seller gives cert unless car under 4 model yrs",
+     "src": "https://www.dmv.ca.gov/portal/vehicle-registration/smog-inspections/"
+    },
+    "safety_inspection": {
+     "v": null,
+     "src": null
+    },
+    "deadline": {
+     "v": "10 days for buyer to transfer ownership",
+     "src": "https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-private-party/"
+    },
+    "drive_home": {
+     "v": null,
+     "src": null
+    },
+    "used_lemon_law": {
+     "v": "Lemon law only if new-car warranty remains; dealers must offer paid 2-day (3-day from 10/1/26) cancel option on used cars",
+     "src": "https://qr.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/"
+    },
+    "seller_release": {
+     "v": "Notice of Transfer and Release of Liability (NRL), within 5 days",
+     "src": "https://www.dmv.ca.gov/portal/vehicle-registration/titles/title-transfers-and-changes/"
+    }
+   }
+  },
+  "TX": {
+   "name": "Texas",
+   "cells": {
+    "sales_tax": {
+     "v": "6.25% motor vehicle tax (no local add-on listed)",
+     "src": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php"
+    },
+    "private_sale_tax": {
+     "v": "Same 6.25%; value may use state standard presumptive value (SPV)",
+     "src": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php"
+    },
+    "trade_in_credit": {
+     "v": "Yes, price minus trade-in allowance",
+     "src": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php"
+    },
+    "title_fee": {
+     "v": "$28 (or $33 in some counties); county sets exact",
+     "src": "https://www.txdmv.gov/sites/default/files/form_files/Form-130-U.pdf",
+     "short": "$28 ($33 in some counties)"
+    },
+    "registration": {
+     "v": "$51.75 base, plus $4.75 handling and $0-$31.50 local fees",
+     "src": "https://www.txdmv.gov/motorists/register-your-vehicle"
+    },
+    "doc_fee_cap": {
+     "v": "$225 on financed sales; higher needs a cost filing with OCCC",
+     "src": "https://www.txdmv.gov/sites/default/files/body-files/Motor_Vehicle_Dealer_Manual.pdf"
+    },
+    "emissions": {
+     "v": "Yes in listed metro counties (Houston, Dallas-Fort Worth, Austin, El Paso areas)",
+     "src": "https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect"
+    },
+    "safety_inspection": {
+     "v": "No for non-commercial cars since 1/1/2025; $7.50 fee at registration",
+     "src": "https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect"
+    },
+    "deadline": {
+     "v": "30 days from date of sale",
+     "src": "https://www.txdmv.gov/faqs"
+    },
+    "drive_home": {
+     "v": "Vehicle Transit Permit for private sale where seller keeps plates; fee at county",
+     "src": "https://www.txdmv.gov/faqs",
+     "short": "Transit permit if the seller keeps the plates"
+    },
+    "used_lemon_law": {
+     "v": "No general used-car lemon law; only if maker warranty remains; dealer warranty must be in writing",
+     "src": "https://www.txdmv.gov/motorists/consumer-protection/lemon-law"
+    },
+    "seller_release": {
+     "v": "Vehicle Transfer Notification (online or form VTR-346) within 30 days",
+     "src": "https://www.txdmv.gov/faqs"
+    }
+   }
+  },
+  "FL": {
+   "name": "Florida",
+   "cells": {
+    "sales_tax": {
+     "v": "6% state plus county surtax on first $5,000 of price",
+     "src": "https://floridarevenue.com/Forms_library/gt800030.pdf"
+    },
+    "private_sale_tax": {
+     "v": "Yes, paid when titling; same 6% plus surtax",
+     "src": "https://www.flhsmv.gov/pdf/proc/tl/tl-08.pdf"
+    },
+    "trade_in_credit": {
+     "v": "Yes at a dealer; private sale only if trade is in same deal",
+     "src": "https://floridarevenue.com/Forms_library/gt800030.pdf"
+    },
+    "title_fee": {
+     "v": "$75.25 transfer (used original $85.25); +$2.50 for paper title",
+     "src": "https://www.flhsmv.gov/fees/"
+    },
+    "registration": {
+     "v": "$14.50 / $22.50 / $32.50 by weight; $225 extra on first registration",
+     "src": "https://www.flhsmv.gov/fees/"
+    },
+    "doc_fee_cap": {
+     "v": "No dollar cap found; fee must be disclosed in contract",
+     "src": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0501%2FSections%2F0501.976.html"
+    },
+    "emissions": {
+     "v": null,
+     "src": null
+    },
+    "safety_inspection": {
+     "v": null,
+     "src": null
+    },
+    "deadline": {
+     "v": "30 calendar days to avoid late fee",
+     "src": "https://www.flhsmv.gov/safety-center/consumer-education/buying-vehicle-florida/buying-private-sale/"
+    },
+    "drive_home": {
+     "v": "Plate stays with seller; buyer can buy a 30-day temp tag (pays sales tax)",
+     "src": "https://www.flhsmv.gov/safety-center/consumer-education/buying-vehicle-florida/buying-private-sale/"
+    },
+    "used_lemon_law": {
+     "v": "No used-car lemon law in Florida; get a mechanic check",
+     "src": "https://www.flhsmv.gov/safety-center/consumer-education/buying-vehicle-florida/buying-private-sale/"
+    },
+    "seller_release": {
+     "v": "Notice of sale, form HSMV 82050, within 30 days",
+     "src": "https://www.flhsmv.gov/safety-center/consumer-education/selling-vehicle-florida/"
+    }
+   }
+  },
+  "NY": {
+   "name": "New York",
+   "cells": {
+    "sales_tax": {
+     "v": "4% state plus local (3% to 4.75%); extra 0.375% in NYC-area MCTD",
+     "src": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm",
+     "short": "4% state plus 3–4.75% local"
+    },
+    "private_sale_tax": {
+     "v": "Yes, paid at DMV using form DTF-802, at buyer's home rate",
+     "src": "https://www.tax.ny.gov/pdf/current_forms/st/dtf802.pdf"
+    },
+    "trade_in_credit": {
+     "v": "Dealer sales: tax excludes trade-in allowance (private sale not confirmed)",
+     "src": "https://www.tax.ny.gov/pdf/publications/sales/pub838.pdf"
+    },
+    "title_fee": {
+     "v": "$50 title certificate fee",
+     "src": "https://dmv.ny.gov/registration/passenger-vehicle-registration-fees-use-taxes-and-supplemental-fees"
+    },
+    "registration": {
+     "v": "2-year fee by weight, $26 to $140, plus $25 plates and use tax",
+     "src": "https://dmv.ny.gov/registration/passenger-vehicle-registration-fees-use-taxes-and-supplemental-fees"
+    },
+    "doc_fee_cap": {
+     "v": "Dealer registration handling fee up to $175; no general doc-fee limit listed",
+     "src": "https://dmv.ny.gov/brochure/let-the-buyer-be-aware"
+    },
+    "emissions": {
+     "v": "OBD check at annual inspection; exempt: under 2 or over 25 model yrs, EVs",
+     "src": "https://dmv.ny.gov/inspection/inspection-requirements"
+    },
+    "safety_inspection": {
+     "v": "Yes, every 12 months and when ownership changes",
+     "src": "https://dmv.ny.gov/inspection/inspection-requirements"
+    },
+    "deadline": {
+     "v": "No set days; register within 180 days of insurance ID card date",
+     "src": "https://dmv.ny.gov/registration/register-and-title-a-vehicle"
+    },
+    "drive_home": {
+     "v": "Seller removes plates; buyer must insure, register for plates, 10-day inspection extension",
+     "src": "https://dmv.ny.gov/registration/register-and-title-a-vehicle"
+    },
+    "used_lemon_law": {
+     "v": "Yes: dealer used-car warranty 30-90 days by mileage (cars 18,001-100,000 miles, $1,500+)",
+     "src": "https://ag.ny.gov/publications/used-car-lemon-law"
+    },
+    "seller_release": {
+     "v": "Seller signs MV-912 bill of sale, removes plates; surrender with PD-7",
+     "src": "https://dmv.ny.gov/titles/buy-sell-or-transfer-vehicle-ownership"
+    }
+   }
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "cells": {
+    "sales_tax": {
+     "v": "6% state; 7% Allegheny County, 8% Philadelphia",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf",
+     "short": "6% (7% Allegheny, 8% Philadelphia)"
+    },
+    "private_sale_tax": {
+     "v": "Same tax, on price or market value, paid when titling",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf"
+    },
+    "trade_in_credit": {
+     "v": "Yes, tax on price minus trade-in value taken by seller",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf"
+    },
+    "title_fee": {
+     "v": "$72 certificate of title",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-forms/mv-70s.pdf"
+    },
+    "registration": {
+     "v": "$48 for 1 year or $96 for 2 years (passenger car)",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-forms/mv-70s.pdf"
+    },
+    "doc_fee_cap": {
+     "v": "Yes: 2026 max $490 electronic, $409 non-electronic",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/vehicle/Annual%20Fee.pdf"
+    },
+    "emissions": {
+     "v": "Yes in emissions-program counties (Philadelphia and Pittsburgh regions, more)",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-publications/pub_763.pdf"
+    },
+    "safety_inspection": {
+     "v": "Yes, buyer must inspect within 10 days of sale unless sticker is valid",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf",
+     "short": "Yes, within 10 days of sale"
+    },
+    "deadline": {
+     "v": "20 days from notarized signing for private buyer",
+     "src": "https://pa.gov/agencies/dmv/faqs/motor-vehicle-faqs/motor-vehicle-miscellaneous-faqs.html"
+    },
+    "drive_home": {
+     "v": "Seller keeps plate; buyer gets 90-day temp registration from an agent",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf"
+    },
+    "used_lemon_law": {
+     "v": "No used-car lemon law (new only); dealers must state AS IS in writing",
+     "src": "https://www.attorneygeneral.gov/advisory_type/automotive/"
+    },
+    "seller_release": {
+     "v": "No release form found; seller signs title with agent, removes plate",
+     "src": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bmv/bmv-fact-sheets/fs-buysell.pdf"
+    }
+   }
+  }
+ },
+ "federal": {
+  "F1": {
+   "v": "Dealers must post a Buyers Guide on used cars showing 'As Is - No Dealer Warranty' or 'Implied Warranties Only', or a warranty",
+   "src": "https://www.ftc.gov/business-guidance/resources/dealers-guide-used-car-rule",
+   "short": "Dealers must post a Buyers Guide on the window"
+  },
+  "F2": {
+   "v": "Federal law does not require dealers to give 3 days to cancel and return the car",
+   "src": "https://consumer.ftc.gov/articles/buying-used-car-dealer",
+   "short": "No federal 3-day right to return the car"
+  },
+  "F3": {
+   "v": "Dealers may charge more than the lender's buy rate; the difference is dealer markup/reserve",
+   "src": "https://files.consumerfinance.gov/f/201303_cfpb_march_-Auto-Finance-Bulletin.pdf"
+  },
+  "F4": {
+   "v": "NHTSA.gov/Recalls lets you enter a VIN to see open recalls, free",
+   "src": "https://www.nhtsa.gov/recalls",
+   "short": "Free VIN check at NHTSA.gov/Recalls"
+  }
+ },
+ "missing": [
+  {
+   "state": "CA",
+   "key": "safety_inspection",
+   "why": "No official page fetched that states the rule"
+  },
+  {
+   "state": "CA",
+   "key": "drive_home",
+   "why": "DMV private-party and title pages say nothing on plates or temp permit for the trip home"
+  },
+  {
+   "state": "FL",
+   "key": "emissions",
+   "why": "Only dated FLHSMV form hints; no current official statement"
+  },
+  {
+   "state": "FL",
+   "key": "safety_inspection",
+   "why": "No official source found"
+  }
+ ],
+ "minutes": 12,
+ "web_calls": 62,
+ "notes": "nhtsa.gov/recalls gave 403 to WebFetch (dropped); F4 wording is from the search result for that official page. F3 wording is from CFPB search results (PDF not text-readable). F2 URL not fetched directly. Cells for CA transfer fee $15, FL no-used-lemon-law, CA 3-day option and some TX/PA items rest partly on search summaries of official pages: re-verify before publishing."
+}
