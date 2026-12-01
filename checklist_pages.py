@@ -1,4 +1,4 @@
-# 11-25 paid before-you-buy checklists (lemon-store): /checklist/, /checklist/<generation>/, /account/, /account/signin/.
+# 11-25 before-you-buy checklists (lemon-store; free with a free account since 12-01, the Worker's FREE_FOR_ACCOUNTS): /checklist/, /checklist/<generation>/, /account/, /account/signin/.
 # exec'd from build.py (uses OUT, BASE, CONTACT, E). ON since the 11-25 launch; LEMON_CHECKLIST=0 turns it off (nothing written).
 # These are standalone app pages, not page(): no ads, no analytics, no third-party script at all, and their own strict CSP, because the
 # sign-in token lives in this origin's localStorage (the store Worker runs on workers.dev, so a cookie would be third-party).
@@ -9,7 +9,7 @@ STORE_API = os.environ.get('LEMON_STORE_API', 'https://lemon-store.elift08.worke
 TURNSTILE_KEY = os.environ.get('LEMON_TURNSTILE_SITEKEY', '')     # set together with the Worker's TURNSTILE_ON = "1"
 if not re.fullmatch(r'https://[a-z0-9-]+\.elift08\.workers\.dev|https://api\.lemonindex\.com|http://(127\.0\.0\.1|localhost):\d{2,5}', STORE_API):
     raise SystemExit('LEMON_STORE_API must be the lemon-store Worker (https://*.elift08.workers.dev) or a local wrangler dev address')
-CL_V = '1126e'
+CL_V = '1201f'
 
 
 def _cl_doc(path, title, desc, cfg, noscript):
@@ -46,7 +46,7 @@ def CL_PAGES():
               'nModels': len(models), 'home': f"/cars/{t['model']}/", 'yearPage': f"/cars/{t['model']}/{{y}}/"}
         per = ''.join(f'<li>{E(n)}: {t["per"].get(str(i), 0)} checks</li>' for i, n in enumerate(['Before you go', 'Walk around it', 'Tires and brakes', 'Under the hood', 'Start it', 'A/C, then heat', 'Inside', 'Test drive', 'Paperwork'], 1) if t['per'].get(str(i)))
         ns = (f'<div class="acc" style="padding:20px"><h1>{E(t["name"])} checklist, {yrs}</h1><p class="s">{t["checks"]} quick checks ({t["all"]} in all) for the {E(t["gen"])}, '
-              f'and your offer price at the end. Your first checklist is free.</p><ul class="note">{per}</ul><p class="note">Turn on JavaScript to use the checklist.</p></div>')
+              f'and your offer price at the end. Free with a free account.</p><ul class="note">{per}</ul><p class="note">Turn on JavaScript to use the checklist.</p></div>')
         _cl_doc(f'/checklist/{g}/', f"{t['name']} {yrs} Before-You-Buy Checklist", f"Step-by-step used {t['name']} checks for {yrs}, built from this generation's own known problems, with your offer price at the end.",
                 {'page': 'checklist', 'api': STORE_API, 'gen': g, 'teaser': tz, 'turnstile': TURNSTILE_KEY or None, 'contact': CONTACT}, ns)
     # the store: every checklist (plain HTML, no script needed; the page's CSP allows none).
@@ -78,10 +78,10 @@ def CL_PAGES():
     os.makedirs(f'{OUT}/checklist', exist_ok=True)
     open(f'{OUT}/checklist/index.html', 'w', encoding='utf-8').write(
         f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Used Car Checklists: Before You Buy | The Lemon Index</title>
-<meta name="description" content="Step-by-step used car and truck checklists for {len(models)} models, with your offer price at the end. First checklist free."><meta name="robots" content="noindex, follow"><link rel="canonical" href="{BASE}/checklist/">
+<meta name="description" content="Step-by-step used car and truck checklists for {len(models)} models, with your offer price at the end. Free with a free account."><meta name="robots" content="noindex, follow"><link rel="canonical" href="{BASE}/checklist/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="/assets/icon-64.png"><link rel="stylesheet" href="/assets/cl.css?v={CL_V}"></head><body>{idx}</body></html>''')
-    _cl_doc('/account/', 'Your Checklists | The Lemon Index', 'Your Lemon Index checklists, purchases and sign-in.', {'page': 'account', 'api': STORE_API, 'titles': titles, 'turnstile': TURNSTILE_KEY or None, 'contact': CONTACT},
+    _cl_doc('/account/', 'Your Checklists | The Lemon Index', 'Your Lemon Index checklists and sign-in.', {'page': 'account', 'api': STORE_API, 'titles': titles, 'turnstile': TURNSTILE_KEY or None, 'contact': CONTACT},
             '<div class="acc" style="padding:20px"><h1>Your account</h1><p class="note">Turn on JavaScript to sign in.</p></div>')
     _cl_doc('/account/signin/', 'Signing In | The Lemon Index', 'Sign in to your Lemon Index checklists.', {'page': 'signin', 'api': STORE_API, 'contact': CONTACT},
             '<div class="acc" style="padding:20px"><h1>Signing you in</h1><p class="note">Turn on JavaScript to sign in.</p></div>')

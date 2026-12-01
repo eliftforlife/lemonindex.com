@@ -1,6 +1,8 @@
-// lemon-store library (11-25; entry = store_worker.js). Paid before-you-buy checklists on lemonindex.com: email-link sign-in, one free
-// checklist per email, $7.99 one car checklist (one generation), $19.99 every car and truck checklist (ones added later too; motorcycles,
-// planes and dirt bikes are a separate product later). Cloudflare Worker + D1 (DB: accounts, purchases, progress) + KV (CONTENT: the paid
+// lemon-store library (11-25; entry = store_worker.js). Before-you-buy checklists on lemonindex.com behind an email-link sign-in.
+// 12-01 (Elijah): "make checklists free with email signup for now". FREE_FOR_ACCOUNTS = "1" (wrangler.toml) gives every signed-in account
+// every car and truck checklist (CATS_ALL) and turns checkout off. The paid model is kept intact behind that switch ("0" or unset brings it
+// back): one free checklist per email, $7.99 one car checklist (one generation), $19.99 every car and truck checklist (ones added later too;
+// motorcycles, planes and dirt bikes are a separate product later). Signed-out requests get no checklist content either way. Cloudflare Worker + D1 (DB: accounts, purchases, progress) + KV (CONTENT: the paid
 // checklists, uploaded by upload_content.py from the private checklist folder; never in the public repo, docs/ or any site bundle).
 // Built from the ew-store Worker (elijahwestbrook-site/worker/store_lib.js): same Stripe signature check, form encoding, D1 counters.
 //
@@ -12,9 +14,9 @@
 //   POST /auth/start  {email, next?, ts?}       -> {sent: true}: emails a single-use sign-in link (15 min). Same answer for every email.
 //   POST /auth/verify {t, dev?}                  -> {token, exp, me, claimed}: redeems the link; claims the free checklist named at sign-up.
 //   POST /auth/signout {all?}          (Bearer)  -> {ok}: deletes this session (all = every session of this account)
-//   GET  /me                           (Bearer)  -> {email, free, freeLeft, all, owned, progress, rotate?}
+//   GET  /me                           (Bearer)  -> {email, free, freeLeft, all, owned, freeAll, progress, rotate?}  (freeAll: FREE_FOR_ACCOUNTS is on)
 //   POST /free {gen, dev}              (Bearer)  -> {ok, gen}: the one free checklist (once per email, once per device, soft per-IP limit)
-//   POST /checkout {item, gen}         (Bearer)  -> {url}: a Stripe Checkout Session (the live Price ids in wrangler.toml)
+//   POST /checkout {item, gen}         (Bearer)  -> {url}: a Stripe Checkout Session (the live Price ids in wrangler.toml); 409 'free' while FREE_FOR_ACCOUNTS is on
 //   GET  /content?gen=                 (Bearer)  -> the paid checklist JSON, only if this account owns it (no price tables: those stay here)
 //   POST /answer {gen, s}              (Bearer)  -> step 10 "Your answer": the offer engine (engine.js, private) runs HERE, never in the page
 //   GET  /progress?gen= | PUT /progress {gen, data} (Bearer)
@@ -35,7 +37,9 @@ const MIN = 60, HOUR = 3600, DAY = 86400;
 export const LINK_TTL = 15 * MIN, SESSION_TTL = 7 * DAY, ROTATE_AFTER = DAY, CHAIN_MAX = 60 * DAY, GRACE = 2 * MIN;
 const TOK = /^lss_[A-Za-z0-9_-]{43}$/, LINK = /^lsl_[A-Za-z0-9_-]{43}$/, GEN = /^[a-z0-9]+(?:-[a-z0-9]+){0,6}-g\d{1,2}$/, DEV = /^[A-Za-z0-9_-]{16,64}$/;
 const EMAIL = /^[^@\s"<>(),;:\\[\]]{1,64}@[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?)*\.[a-z]{2,24}$/;
-const CATS_ALL = new Set(['car']);            // what the $19.99 'all' covers: index entries with cat 'car' (cars, SUVs, vans and pickups)
+const CATS_ALL = new Set(['car']);            // what 'all' (paid $19.99, or free for accounts) covers: index entries with cat 'car' (cars, SUVs, vans and pickups)
+// THE switch (12-01): "1" = every signed-in account opens every CATS_ALL checklist, no claim, no checkout. Anything else = the paid model.
+export const freeForAccounts = env => env.FREE_FOR_ACCOUNTS === '1';
 const MAX_PROGRESS = 16000;
 
 const enc = s => new TextEncoder().encode(s);
@@ -216,18 +220,20 @@ async function rotate(env, s) {                                     // used afte
   return n;
 }
 
-// What an account can open. Purchases are written only by the webhook.
+// What an account can open. Purchases are written only by the webhook. freeAll = FREE_FOR_ACCOUNTS (a session is required to get here).
 async function rights(env, s) {
   const { results } = await env.DB.prepare("SELECT item, gen FROM purchases WHERE uid = ? AND status = 'active'").bind(s.uid).all();
-  return { all: results.some(r => r.item === 'all'), owned: [...new Set(results.filter(r => r.item === 'one' && r.gen).map(r => r.gen))], free: s.free_gen || null };
+  return { all: results.some(r => r.item === 'all'), owned: [...new Set(results.filter(r => r.item === 'one' && r.gen).map(r => r.gen))], free: s.free_gen || null,
+    freeAll: freeForAccounts(env) };
 }
-const covers = (R, gen, cat) => (R.all && CATS_ALL.has(cat)) || R.owned.includes(gen) || R.free === gen;
+const covers = (R, gen, cat) => ((R.all || R.freeAll) && CATS_ALL.has(cat)) || R.owned.includes(gen) || R.free === gen;
 
 async function freeUsed(env, ekey) { return !!(await env.DB.prepare('SELECT 1 FROM free_used WHERE ekh = ?').bind(await pep(env, 'email:' + ekey)).first()); }
 // The free checklist: once per email (users.free_gen + a tombstone that outlives a deleted account), once per device, 3 a day per IP.
 async function claimFree(env, s, gen, dev, ip) {
   const cat = (await catalog(env))[gen];
   if (!cat || !CATS_ALL.has(cat.cat)) return { error: 'gen', status: 404 };
+  if (freeForAccounts(env)) return { ok: true, gen };             // 12-01: everything is open already; nothing written, so the one free claim stays unused
   if (s.free_gen) return s.free_gen === gen ? { ok: true, gen } : { error: 'used', status: 409 };
   if (await freeUsed(env, freeKey(s.email))) return { error: 'used', status: 409 };
   if (!DEV.test(dev || '')) return { error: 'device', status: 400 };
@@ -250,7 +256,7 @@ async function claimFree(env, s, gen, dev, ip) {
 async function me(env, s) {
   const R = await rights(env, s), used = s.free_gen ? true : await freeUsed(env, freeKey(s.email));
   const { results } = await env.DB.prepare('SELECT gen, updated FROM progress WHERE uid = ?').bind(s.uid).all();
-  return { email: s.email, free: R.free, freeLeft: !used, all: R.all, owned: R.owned, progress: results.map(r => ({ gen: r.gen, updated: r.updated })) };
+  return { email: s.email, free: R.free, freeLeft: !used, all: R.all, owned: R.owned, freeAll: R.freeAll, progress: results.map(r => ({ gen: r.gen, updated: r.updated })) };
 }
 
 // ---- email
@@ -476,7 +482,7 @@ async function route(ctx) {
     const ses = await newSession(env, u.id, t);
     const s = { uid: u.id, email: u.email, ekey: L.ekey, free_gen: u.free_gen };   // the account's own stored address, never the link's
     let claimed = null;
-    if (L.next && !u.free_gen && typeof b.dev === 'string') { const c = await claimFree(env, s, L.next, b.dev, ip); if (c.ok) claimed = c.gen; }
+    if (L.next && !u.free_gen && !freeForAccounts(env) && typeof b.dev === 'string') { const c = await claimFree(env, s, L.next, b.dev, ip); if (c.ok) claimed = c.gen; }
     return json(ctx, { token: ses.token, exp: ses.exp, next: L.next, claimed, me: await me(env, s) });
   }
 
@@ -504,6 +510,7 @@ async function route(ctx) {
     const b = await body(req); if (!b) return json(ctx, { error: 'bad' }, 400);
     const item = b.item, gen = b.gen;
     if (!(item === 'one' || item === 'all') || !GEN.test(gen || '')) return json(ctx, { error: 'item' }, 400);
+    if (freeForAccounts(env)) return json(ctx, { error: 'free' }, 409);   // 12-01: nobody pays for what an account already opens
     const cat = (await catalog(env))[gen];
     if (!cat || !CATS_ALL.has(cat.cat)) return json(ctx, { error: 'gen' }, 404);
     if (await limited(env, 'co|' + ip, 10, HOUR) || await limited(env, 'cou|' + s.uid, 10, HOUR)) return json(ctx, { error: 'busy' }, 429);

@@ -1,4 +1,4 @@
-# lemon-store Worker (11-25): paid before-you-buy checklists on lemonindex.com (email-link sign-in, Stripe Checkout, D1 + KV).
+# lemon-store Worker (11-25): before-you-buy checklists (free with an account since 12-01: FREE_FOR_ACCOUNTS below) on lemonindex.com (email-link sign-in, Stripe Checkout, D1 + KV).
 # DEPLOYED (live since 11-25; GET /feed added 11-27). Deploy: copy the private answer engine in first (build_content.py does it, or copy
 # 3 Lemon Index/checklist/store/engine.js to engine.js here; gitignored), run `node test_store.mjs`, then `npx wrangler deploy` from this folder.
 # Secrets (wrangler secret put, never in this file): STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, TOKEN_KEY, RESEND_KEY, TURNSTILE_SECRET.
@@ -10,6 +10,7 @@ preview_urls = false
 keep_vars = false
 
 [vars]
+FREE_FOR_ACCOUNTS = "1"                          # 12-01 (Elijah): every car and truck checklist free for any signed-in account; checkout off. "0" = the paid model again
 EMAIL_ON = "1"                                   # "1" once RESEND_KEY is set (lemonindex.com is already a Resend domain: lemon-alerts sends from it)
 MAIL_FROM = "Lemon Index <signin@lemonindex.com>"
 REPLY_TO = "hello@lemonindex.com"

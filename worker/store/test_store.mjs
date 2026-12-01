@@ -437,6 +437,66 @@ await test('nothing secret in the database or the mail: raw tokens, IPs and devi
   assert.ok(!all.includes(A.dev), 'a raw device id was stored');
   const m = mailBody('https://lemonindex.com/account/signin/#t="><script>'); assert.ok(!m.html.includes('"><script>'));
 });
+// ---- 12-01 (Elijah): checklists free with a free account. FREE_FOR_ACCOUNTS = "1" in wrangler.toml; the paid tests above run with it off.
+await test('free for accounts: the switch is on in wrangler.toml (the live config)', async () => {
+  assert.match(readFileSync(new URL('wrangler.toml', here), 'utf8'), /^FREE_FOR_ACCOUNTS = "1"/m);
+});
+await test('free for accounts: signed out still gets nothing (401 everywhere, no paid text in any answer)', async () => {
+  env.FREE_FOR_ACCOUNTS = '1'; clearCache();
+  const outs = [];
+  for (const g of ['toyota-corolla-g11', 'toyota-tacoma-g2', 'honda-civic-g10', 'honda-cbr600rr-g1']) {
+    outs.push(await call('GET', '/content?gen=' + g), await call('GET', '/content?gen=' + g, { token: 'lss_' + 'x'.repeat(43) }),
+      await call('POST', '/answer', { body: { gen: g, s: { y: 2012 } } }), await call('GET', '/progress?gen=' + g), await call('PUT', '/progress', { body: { gen: g, data: { a: 1 } } }));
+  }
+  outs.push(await call('GET', '/me'), await call('POST', '/free', { body: { gen: 'honda-civic-g10', dev: 'dev_' + 'q'.repeat(20) } }), await call('POST', '/checkout', { body: { item: 'all', gen: 'honda-civic-g10' } }));
+  for (const r of outs) { assert.equal(r.s, 401, r.text); assert.ok(!/PAID-|"checks"/.test(r.text), r.text); }
+});
+await test('free for accounts: a new account opens every car and truck checklist (one added later too), never motorcycles; no claim used', async () => {
+  const before = env.DB.raw.prepare('SELECT COUNT(*) n FROM free_used').get().n;
+  const u = await signin('free.for.all@gmail.com', { next: 'honda-civic-g10' });
+  assert.equal(u.j.claimed, null); assert.equal(u.j.me.freeAll, true); assert.equal(u.j.me.free, null); assert.equal(u.j.me.all, false);
+  for (const g of ['toyota-corolla-g11', 'toyota-tacoma-g2', 'honda-civic-g10', 'ford-ranger-g4']) {
+    const c = await call('GET', '/content?gen=' + g, { token: u.token }); assert.equal(c.s, 200, g); assert.equal(c.j.id, g);
+  }
+  assert.equal((await call('GET', '/content?gen=honda-cbr600rr-g1', { token: u.token })).s, 403);
+  assert.equal((await call('GET', '/content?gen=nissan-leaf-g1', { token: u.token })).s, 404);
+  const f = await call('POST', '/free', { token: u.token, body: { gen: 'toyota-tacoma-g2', dev: u.dev } }); assert.equal(f.s, 200); assert.equal(f.j.gen, 'toyota-tacoma-g2');
+  assert.equal((await call('POST', '/free', { token: u.token, body: { gen: 'honda-cbr600rr-g1', dev: u.dev } })).s, 404);
+  assert.equal(env.DB.raw.prepare('SELECT COUNT(*) n FROM free_used').get().n, before);                     // nothing written: the paid model's one free claim stays unused
+  assert.equal(env.DB.raw.prepare("SELECT free_gen FROM users WHERE ekey = 'freeforall@gmail.com'").get().free_gen, null);
+  const me = await call('GET', '/me', { token: u.token }); assert.equal(me.j.freeAll, true); assert.equal(me.j.freeLeft, true);
+  // progress and the answer screen work on any car checklist, never on a motorcycle
+  assert.equal((await call('PUT', '/progress', { token: u.token, body: { gen: 'toyota-corolla-g11', data: { y: 2016 } } })).s, 200);
+  assert.equal((await call('PUT', '/progress', { token: u.token, body: { gen: 'honda-cbr600rr-g1', data: { y: 2016 } } })).s, 403);
+  const a = await call('POST', '/answer', { token: u.token, body: { gen: 'toyota-tacoma-g2', s: { y: 2012, trim: 'TRD Off-Road', drive: '4wd', miles: 140000, seller: 'private', ask: 19500, ans: { 'u-tires-tread': 'bad' } } } });
+  assert.equal(a.s, 200, a.text); assert.ok(a.j.max > 0);
+});
+await test('free for accounts: checkout is off (no Stripe call); old purchases and free claims still show', async () => {
+  const u = await signin('no.checkout@example.com'), calls = S.calls.length;
+  for (const item of ['one', 'all']) { const r = await call('POST', '/checkout', { token: u.token, body: { item, gen: 'toyota-tacoma-g2' } }); assert.equal(r.s, 409); assert.equal(r.j.error, 'free'); }
+  assert.equal(S.calls.length, calls, 'checkout reached Stripe');
+  const b = await call('GET', '/me', { token: B.token }); assert.equal(b.j.all, true); assert.equal(b.j.free, 'toyota-tacoma-g2'); assert.equal(b.j.freeAll, true);   // Bob's paid 'all' and claim are kept
+});
+await test('free for accounts: the sign-up abuse layers still hold (throwaway domains, Gmail spellings = one account, link rate limits)', async () => {
+  for (const email of ['x@mailinator.com', 'x@sub.yopmail.com']) assert.equal((await call('POST', '/auth/start', { body: { email } })).j.error, 'disposable');
+  const a = await signin('Same.Person@gmail.com'), b = await signin('sameperson+cars@googlemail.com');
+  assert.equal(a.j.me.email, b.j.me.email); assert.equal(env.DB.raw.prepare("SELECT COUNT(*) n FROM users WHERE ekey = 'sameperson@gmail.com'").get().n, 1);
+  assert.equal((await call('POST', '/auth/start', { body: { email: 's.a.m.e.person@gmail.com' } })).s, 200);
+  assert.equal((await call('POST', '/auth/start', { body: { email: 'sameperson@gmail.com' } })).s, 429);    // 3 links an hour per inbox, any spelling
+  const ip = '192.0.2.201';
+  for (let i = 0; i < 10; i++) assert.equal((await call('POST', '/auth/start', { body: { email: `freeip${i}@example.com` }, ip })).s, 200);
+  assert.equal((await call('POST', '/auth/start', { body: { email: 'freeip10@example.com' }, ip })).s, 429);  // 10 an hour per IP
+});
+await test('free for accounts: flipping the switch off brings the paid model straight back', async () => {
+  const u = await signin('flip.back@example.com');
+  assert.equal((await call('GET', '/content?gen=honda-civic-g10', { token: u.token })).s, 200);
+  env.FREE_FOR_ACCOUNTS = '0';
+  assert.equal((await call('GET', '/content?gen=honda-civic-g10', { token: u.token })).s, 403);
+  const me = await call('GET', '/me', { token: u.token }); assert.equal(me.j.freeAll, false); assert.equal(me.j.freeLeft, true);
+  assert.equal((await call('POST', '/checkout', { token: u.token, body: { item: 'one', gen: 'honda-civic-g10' } })).s, 200);
+  delete env.FREE_FOR_ACCOUNTS;
+  assert.equal((await call('GET', '/content?gen=honda-civic-g10', { token: u.token })).s, 403);           // unset = paid (fails closed)
+});
 // ---- GET /goal: this month's donations (Payment Link sessions only), cached 5 min
 let gid = 0;
 const monthStart = () => { const d = new Date(Date.now()); return Math.floor(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) / 1000); };
