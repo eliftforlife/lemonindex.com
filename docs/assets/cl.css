@@ -33,6 +33,7 @@ h2.t{font-size:27px;line-height:1.14;font-weight:800;letter-spacing:-.022em;marg
 p.s{font-size:16px;line-height:1.4;color:var(--gray);margin:0 0 20px}
 .lab{font-size:15px;font-weight:700;margin:20px 0 10px}
 .note{font-size:13px;color:var(--gray2);line-height:1.4}
+.agree{margin:10px 0 0;text-align:center}.agree a{color:var(--ink2);text-decoration:underline}
 
 /* ---------- one button style for every choice ---------- */
 .ch{display:grid;gap:10px;grid-template-columns:repeat(var(--c,2),1fr)}

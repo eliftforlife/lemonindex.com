@@ -52,7 +52,11 @@
     if (!token()) { ME = null; return Promise.resolve(null); }
     return api('GET', '/me').then(function (j) { if (j._s !== 200) { ME = null; return null; } if (j.rotate) setToken(j.rotate.token, j.rotate.exp); ME = j; return j; });
   }
-  var owns = function (g) { return !!ME && (ME.all || ME.free === g || (ME.owned || []).indexOf(g) >= 0); };
+  // 12-01 (Elijah): every car and truck checklist is free for a signed-in account (the Worker's FREE_FOR_ACCOUNTS; /me says freeAll).
+  // The paywall below stays for when that switch goes off; while it's on, nobody signed in ever reaches it.
+  var owns = function (g) { return !!ME && (ME.freeAll || ME.all || ME.free === g || (ME.owned || []).indexOf(g) >= 0); };
+  var everyOpen = function () { return !!ME && (ME.freeAll || ME.all); };
+  var TERMS = '<p class="note agree">By creating an account you agree to the <a href="/terms/">Terms</a>.</p>';
 
   // ---------------- shells (the mockup's) ----------------
   function siteNav() {
@@ -302,10 +306,14 @@
   // ---------------- before the checklist: sign up, free, paywall, checkout, unlocked ----------------
   function signup(err) {
     var T = TEASE;
-    return sheet(hk({name: T.title, small: 'Checklist · Free', img: T.img, cls: 'mini'}) + '<h2 class="t" style="margin-top:12px">Your first checklist is free</h2><p class="s" style="color:var(--ink2)">Sign up with your email to get it. No password, no spam.</p>' +
+    // 12-01 (Elijah): free with a free account; one line + the email box. The agree line is a notice under the button, nothing pre-ticked.
+    return sheet(hk({name: T.title, small: 'Checklist · Free', img: T.img, cls: 'mini'}) + '<h2 class="t" style="margin-top:12px">Free with a free account</h2><p class="s" style="color:var(--ink2)">Enter your email to open every car and truck checklist.</p>' +
       '<form id="emf" novalidate><label class="vh" for="em">Email</label><input class="in" id="em" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required maxlength="254">' +
-      (CFG.turnstile ? '<div class="cf-turnstile" data-sitekey="' + esc(CFG.turnstile) + '"></div>' : '') + '<button class="btn y" style="margin-top:12px;width:100%" type="submit">Email me my checklist</button></form>' +
-      (err ? '<p class="note" style="color:var(--r);margin-top:10px">' + esc(err) + '</p>' : '') + '<p class="note" style="margin-top:12px">Already have an account? Use the same email: we send a sign-in link.</p>');
+      (CFG.turnstile ? '<div class="cf-turnstile" data-sitekey="' + esc(CFG.turnstile) + '"></div>' : '') + '<button class="btn y" style="margin-top:12px;width:100%" type="submit">Email me a sign-in link</button></form>' +
+      TERMS + (err ? '<p class="note" style="color:var(--r);margin-top:10px">' + esc(err) + '</p>' : ''));
+  }
+  function notOpen() {        // signed in, everything is free, but this one isn't in "every car and truck" (never happens for a car page)
+    return sheet(hk({name: TEASE.title, small: 'Checklist', img: TEASE.img, cls: 'mini'}) + '<h2 class="t" style="margin-top:12px">This checklist isn’t open yet</h2><p class="s" style="color:var(--ink2)">Every car and truck checklist is free with your account.</p><a class="btn w" style="margin-top:12px;width:100%" href="/checklist/">See every checklist</a>');
   }
   function emailSent(addr, dev) {
     return sheet('<div class="ctr"><div class="bigic">' + ic('mail', 36) + '</div><h2 class="t">Check your email</h2><p class="s">We sent a link to <b style="color:var(--ink)">' + esc(addr) + '</b>. It works once, for 15 minutes.</p>' +
@@ -331,7 +339,7 @@
     var T = TEASE, Sx = S || {}, done = Object.keys(Sx.ans || {}).length;
     var inner = '<div class="un">' + (state === 'unlocked' ? '<div class="glow"></div>' : '') + '<div class="ahr" style="position:relative;padding:6px 12px"><span class="ib"></span><span class="ct"></span><a class="ib" href="/account/" aria-label="Close">' + ic('x', 22) + '</a></div>' +
       '<div class="bd2" style="text-align:left;padding:' + (desk() ? 18 : 0) + 'px 20px 0"><h1 style="margin:0 0 18px">' + (state === 'unlocked' ? 'Unlocked' : state === 'wait' ? 'Payment received' : done ? 'Welcome back' : 'Your checklist is ready') + '</h1>' +
-      hk({name: T.title, small: state === 'wait' ? 'Unlocking…' : 'Checklist · ' + (ME && ME.free === GEN ? 'Free' : 'Paid'), img: T.img, cls: 'big', ok: state === 'unlocked'}) +
+      hk({name: T.title, small: state === 'wait' ? 'Unlocking…' : 'Checklist · ' + (ME && (ME.freeAll || ME.free === GEN) ? 'Free' : 'Paid'), img: T.img, cls: 'big', ok: state === 'unlocked'}) +
       '<div class="stats" style="justify-content:stretch;margin-top:4px"><div style="max-width:none"><b>' + T.checks + '</b><small>quick checks</small></div><div style="max-width:none"><b>' + T.mins + ' min</b><small>at the ' + (T.type === 'truck' ? 'truck' : 'car') + '</small></div></div>' +
       (state === 'wait' ? '<p class="note" style="margin-top:14px;text-align:center">Stripe is confirming your payment. This page unlocks by itself.</p>' : '') + '</div>' +
       '<div class="ft2">' + (state === 'wait' ? '' : '<a class="btn y" style="height:60px;font-size:18px" href="#run/' + (done ? (Sx.i || 0) : 0) + '">' + (done ? 'Continue checklist' : 'Start checklist') + '</a>') + '</div></div>';
@@ -345,6 +353,7 @@
     var html;
     if (H[0] === 'email') html = emailSent(decodeURIComponent(H[1] || ''), sessionStorage.getItem('lcw-dev-link'));
     else if (!token() || !ME) html = H[0] === 'paywall' ? signup() : signup(H[0] === 'err' ? decodeURIComponent(H[1] || '') : '');
+    else if (!owns(GEN) && ME.freeAll) html = notOpen();
     else if (!owns(GEN)) html = H[0] === 'checkout' ? checkoutScreen(H[1] === 'all' ? '$19.99' : '$7.99', H[2] ? decodeURIComponent(H[2]) : '') : H[0] === 'wait' ? intro('wait') : paywall(H[1] || (H[0] === 'paywall' ? '' : ''));
     else if (!DOC || !S) html = shell('<p class="s">Loading your checklist…</p>', {title: TEASE.title, close: '/account/'});
     else if (H[0] === 'run') {
@@ -433,7 +442,7 @@
 
   // ======================================================================== /account/ and /account/signin/
   // 11-26 (Elijah): signed out, the person icon lands here: a sign-up page that says what you get. Signed in: your checklists + settings.
-  var PERKS = [['check', 'Your first checklist free', 'Pick any car or truck. No card needed.'], ['user', 'Your answers on any device', 'Start at the car on your phone, finish at home.'],
+  var PERKS = [['check', 'Every car and truck checklist', 'Free with your account. No card needed.'], ['user', 'Your answers on any device', 'Start at the car on your phone, finish at home.'],
     ['tag', 'An offer price for the car', 'What to pay and what to open with, from your answers.']];
   function accWrap(inner) { return siteNav() + (desk() ? '<div class="app"><div class="wrap acw">' + inner + '</div></div>' : inner); }
   function devLink() { var d = sessionStorage.getItem('lcw-dev-link'); return d && /^http:\/\/(127\.0\.0\.1|localhost):\d+\/account\/signin\/#t=lsl_[A-Za-z0-9_-]{43}$/.test(d) ? d : ''; }
@@ -443,21 +452,21 @@
       '<p class="note" style="margin-top:14px">Didn’t get it? Check spam.</p><button class="btn w" style="margin-top:18px" data-again="1">Use a different email</button></div>');
     return accWrap('<div class="acc"><h1>Sign in or sign up</h1><p class="s">No password. We email you a link.</p>' +
       '<form id="acf" novalidate><label class="vh" for="aem">Email</label><input class="in" id="aem" name="em" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required maxlength="254">' +
-      (CFG.turnstile ? '<div class="cf-turnstile" data-sitekey="' + esc(CFG.turnstile) + '"></div>' : '') + '<button class="btn y" style="margin-top:12px" type="submit">Email me a link</button></form>' +
+      (CFG.turnstile ? '<div class="cf-turnstile" data-sitekey="' + esc(CFG.turnstile) + '"></div>' : '') + '<button class="btn y" style="margin-top:12px" type="submit">Email me a link</button></form>' + TERMS +
       (err ? '<p class="note" style="color:var(--r);margin-top:10px">' + esc(err) + '</p>' : '') +
       '<p class="sec">What you get</p><div class="pk">' + PERKS.map(function (k) { return '<div class="pki"><span class="pkc">' + ic(k[0], 20, 2.4) + '</span><span><b>' + k[1] + '</b><small>' + k[2] + '</small></span></div>'; }).join('') + '</div>' +
-      '<p class="note" style="margin-top:14px">More checklists are $7.99 a car, or $19.99 for every car and truck. We never sell or share your email.</p></div>');
+      '<p class="note" style="margin-top:14px">We never sell or share your email.</p></div>');
   }
   function accountPage() {
     var T = CFG.titles || {};
     if (!ME) return joinPage();
-    var mine = (ME.all ? Object.keys(T) : [ME.free].concat(ME.owned || [])).filter(function (g, j, a) { return g && T[g] && a.indexOf(g) === j; });
+    var every = everyOpen(), mine = (every ? Object.keys(T) : [ME.free].concat(ME.owned || [])).filter(function (g, j, a) { return g && T[g] && a.indexOf(g) === j; });
     var prog = {}; (ME.progress || []).forEach(function (p) { prog[p.gen] = p.updated; });
     mine.sort(function (a, b) { return (prog[b] || 0) - (prog[a] || 0); });
-    var list = mine.slice(0, ME.all ? 12 : 99).map(function (g) { return hk({name: T[g][0], small: (ME.free === g ? 'Free' : 'Unlocked') + (prog[g] ? ' · In progress' : ' · Start'), img: T[g][1], cls: 'mini', href: '/checklist/' + g + '/'}); }).join('');
+    var list = mine.slice(0, every ? 12 : 99).map(function (g) { return hk({name: T[g][0], small: (ME.freeAll || ME.free === g ? 'Free' : 'Unlocked') + (prog[g] ? ' · In progress' : ' · Start'), img: T[g][1], cls: 'mini', href: '/checklist/' + g + '/'}); }).join('');
     var inner = '<div class="acc"><div class="ach"><span class="ava">' + esc((ME.email || '?').charAt(0).toUpperCase()) + '</span><span><h1>Your account</h1><p class="em">' + esc(ME.email) + '</p></span></div>' +
-      '<p class="sec">My checklists' + (ME.all ? ' · every car and truck' : '') + '</p>' + (list || '<p class="note">None yet.</p>') + (ME.all && mine.length > 12 ? '<a class="btn w" style="margin-top:4px" href="/checklist/">See every checklist</a>' : '') +
-      (ME.all ? '' : '<p class="sec">Get more</p>' + hk({name: 'All cars & trucks', small: 'Every checklist · $19.99', img: ALLCARS.img, img2: ALLCARS.img2, cls: 'mini', href: '/checklist/'})) +
+      '<p class="sec">My checklists' + (every ? ' · every car and truck' : '') + '</p>' + (list || '<p class="note">None yet.</p>') + (every && mine.length > 12 ? '<a class="btn w" style="margin-top:4px" href="/checklist/">See every checklist</a>' : '') +
+      (every ? '' : '<p class="sec">Get more</p>' + hk({name: 'All cars & trucks', small: 'Every checklist · $19.99', img: ALLCARS.img, img2: ALLCARS.img2, cls: 'mini', href: '/checklist/'})) +
       '<p class="sec">Settings</p><div class="lst"><button data-out="1">Sign out <span style="color:var(--gray2)">' + ic('chev', 18) + '</span></button><button data-out="all">Sign out on every device <span style="color:var(--gray2)">' + ic('chev', 18) + '</span></button><button class="r" data-del="1">Delete my account</button></div>' +
       '<div id="delbox"></div>' +
       '<details class="pv"><summary>Privacy and refunds</summary><p class="note"><!-- needs Elijah’s OK -->We keep your email, what you bought and your checklist answers, so they’re there on any device. That’s all: no password, no card number (Stripe handles payment), and we never sell or share your email. Sign-in links are single-use and stored scrambled. Delete your account here any time, and the answers go with it; we keep only the Stripe receipt, which the law requires.</p>' +
@@ -481,7 +490,7 @@
     q('[data-again]').forEach(function (b) { b.onclick = function () { paintAcc(joinPage()); }; });
     q('[data-out]').forEach(function (b) { b.onclick = function () { api('POST', '/auth/signout', {all: b.dataset.out === 'all'}).then(function () { dropLocal(); ME = null; paintAcc(accountPage()); }); }; });
     q('[data-del]').forEach(function (b) { b.onclick = function () {
-      var box = document.getElementById('delbox'); box.innerHTML = '<form id="delf" class="cd gy" style="padding:14px 16px;margin-top:12px"><p class="note" style="margin-top:0">This deletes your account, your answers and your free checklist. Purchases can’t be restored. Type your email to confirm.</p><input class="in" name="c" type="email" autocomplete="off"><button class="btn" style="margin-top:10px;width:100%;background:var(--r)" type="submit">Delete for good</button></form>';
+      var box = document.getElementById('delbox'); box.innerHTML = '<form id="delf" class="cd gy" style="padding:14px 16px;margin-top:12px"><p class="note" style="margin-top:0">' + (ME && ME.freeAll ? 'This deletes your account and your answers.' : 'This deletes your account, your answers and your free checklist. Purchases can’t be restored.') + ' Type your email to confirm.</p><input class="in" name="c" type="email" autocomplete="off"><button class="btn" style="margin-top:10px;width:100%;background:var(--r)" type="submit">Delete for good</button></form>';
       document.getElementById('delf').onsubmit = function (e) { e.preventDefault(); api('POST', '/account/delete', {confirm: this.c.value}).then(function (j) { if (j._s === 200) { dropLocal(); ME = null; paintAcc(accountPage()); } else box.querySelector('p').textContent = 'That email doesn’t match this account.'; }); }; }; });
   }
   function bootAccount() { loadMe().then(function () { document.body.classList.toggle('desk', desk()); paintAcc(accountPage()); }); }
