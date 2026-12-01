@@ -2,6 +2,7 @@
 // (data-v = hours low,high,parts low,high per engine), recomputed when the rate changes and remembered in localStorage.
 // 2) "What did you pay?": posts one repair bill to the lemon-survey Worker (POST /price). Stored for review; nothing shows publicly from it yet.
 (() => {
+  if (window.__lemonRest) return; window.__lemonRest = 1;   // 12-01: loaded once even if a page links it twice (two copies opened and shut "What did you pay?")
   // motorcycle, supercar and plane pages (job E) carry their own default rate and their own remembered rate (data-key on the rate input)
   const R0 = document.querySelector('.rst-ri'), DEF = (R0 && +R0.defaultValue) || 140, KEY = (R0 && R0.dataset.key) || 'lemon-shop-rate', W = 'https://lemon-survey.elift08.workers.dev';
   const money = v => { v = Math.max(0, v); v = v < 1000 ? Math.round(v / 10) * 10 : Math.round(v / 50) * 50; return '$' + v.toLocaleString('en-US'); };
