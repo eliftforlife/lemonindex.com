@@ -681,6 +681,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'YUX_HOOK' in globals(): doc = YUX_HOOK(path, doc)   # 11-25 (Elijah's go-live review): year page top v2, bar score, source sheet, entry cards (year_ux.py), after the date hash
     if 'HUB_HOOK' in globals(): doc = HUB_HOOK(path, doc)   # 11-26 (Elijah: "this is good to make go live"): model pages with every card get the card hub (hub_cards.py), after the date hash
     if 'LS_HOOK' in globals(): doc = LS_HOOK(path, doc)   # 11-26 Lemon Score headline on car model + year pages, 'Complaint Score' wording site-wide (lemon_score.py), after the date hash
+    if 'PARTS_HOOK' in globals(): doc = PARTS_HOOK(path, doc)   # 12-01 EPN phase 1: eBay parts search links on car year pages + the model page's year picker (ebay_parts.py), after the date hash; OFF until EPN_CAMPID is set
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -1966,6 +1967,15 @@ RCP = 'hooks'; exec(open('repair_cost_pages.py', encoding='utf-8').read())   # 1
 CMP = 'hooks'; exec(open('code_model_pages.py', encoding='utf-8').read())   # 11-14 growth 2A-x: which model x engine code pages exist (CM_OK) + the model page chips (CM_ROW)
 exec(open('vis_fixes.py', encoding='utf-8').read())   # 11-24 visual fixes on car and bike pages: VF_HOOK in page()
 def yearx(fid, y): return extra(fid, y)
+# ---- 12-01 eBay Partner Network phase 1 (ebay_parts.py: EPN_CAMPID lives there): "Parts for your <year> <model>" card on every year page
+import ebay_parts as EBP
+def _ebp_info(fid, y):
+    f = FY.get(fid)
+    if not f: return None
+    car = SNM(f); mk = BYNAME[f['name']]['brand'] if f['name'] in BYNAME else f['name'].split(' ')[0]
+    short = car[len(mk):].strip() if car.startswith(mk + ' ') else (car.split(' ', 1)[1] if ' ' in car else car)
+    return car, short, extra(fid, y), ((TOPF.get(fid) or {}).get(str(y)) or {}).get('top') or []
+PARTS_HOOK = EBP.PARTS_HOOK_MAKE(_ebp_info, lambda fid: fid in FY)
 # ---- 11-12 round 2 (Carlos: "rav4 hybrid" opened a RAV4 page that never said what the hybrid saves): a Gas or hybrid card on the model page
 # of every model sold both ways (data_hybrid_split.py: EPA mpg and yearly fuel cost per version), with a commute line (assets/commute.js)
 HYB = (_load('data/hybrid_split.json') or {}).get('models', {})
@@ -2549,12 +2559,14 @@ legal('/terms/', 'Terms of use', f'''<p>lemonindex.com is operated by {LEGAL_NAM
 <p>Questions: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>''', 'Terms of Use: How You Can Use Lemon Index Data',
       'The terms for using lemonindex.com: where our data comes from, free accounts and checklists, quoting our rankings, scraping and AI, and donations.'.replace('&#39;', "'"))
 # 11-23 Job D (FTC; affiliate networks check for it before they approve a site): /disclosure/, linked from every footer, /terms/ and /privacy/.
-# AFF_NOTE goes right above any block of affiliate links (parts, tools, insurance quotes, history reports, loans). None exist yet.
+# AFF_NOTE goes right above any block of affiliate links (parts, tools, insurance quotes, history reports, loans). 12-01: the eBay parts card
+# (ebay_parts.py) has its own one-line note above its links.
 AFF_NOTE = ('<p class="aff-n" style="margin:0 0 8px;font-size:13px;line-height:1.45;color:#6e6e73">We may earn a commission from links here. '
             'It never changes our scores. <a href="/disclosure/">Affiliate disclosure</a></p>')
 legal('/disclosure/', 'Affiliate disclosure', f'''<p>Some links on lemonindex.com may be affiliate links. If you click one and buy something, such as a part, a tool, an insurance quote, a vehicle history report or a loan, we may earn a commission. It costs you nothing extra.</p>
 <h2>It never changes our data</h2><p>Commissions never change our data, scores or rankings. Those come only from public NHTSA complaint, recall and crash-test data, EPA fuel-economy data, what owners report, and our own repair estimates, all computed the same way for every car. No company can pay to move a car up or down.</p>
-<h2>How you can tell</h2><p>Wherever a block of affiliate links appears, it says so right above it: &ldquo;We may earn a commission from links here. It never changes our scores.&rdquo; Links without that note are not affiliate links.</p>
+<h2>How you can tell</h2><p>Wherever a block of affiliate links appears, one line right above it says so, such as &ldquo;We earn a commission if you buy through these eBay links.&rdquo; Links without that note are not affiliate links.</p>{'' if not EBP.EPN_ON else '''
+<h2>eBay</h2><p>We are a member of the eBay Partner Network. The &ldquo;Parts for your car&rdquo; buttons on our car pages are eBay searches tagged with our affiliate ID. They are search results, not parts we checked for fit, and we don&#39;t set their prices.</p>'''}
 <h2>Who runs the site</h2><p>The Lemon Index is run by Elijah Westbrook through {LEGAL_NAME}, {ADDRESS}. Questions about this page: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>''', 'Affiliate Disclosure: How Lemon Index Makes Money',
       'Some lemonindex.com links may earn a commission at no extra cost to you. It never changes our data, scores or rankings, which come from NHTSA, EPA and owner reports.')
 LEGAL_URLS = ['/contact/', '/refunds/', '/privacy/', '/terms/', '/disclosure/']
@@ -2702,4 +2714,5 @@ if not QM.ON:   # 11-17: a quick build saw only its own pages; saving would empt
         with open(_TAB_CACHE + '.tmp', 'wb') as _fh: pickle.dump(_TAB_NEW, _fh, protocol=pickle.HIGHEST_PROTOCOL)
         os.replace(_TAB_CACHE + '.tmp', _TAB_CACHE)
     except Exception as ex: print('tab cache not saved:', ex)
+print(EBP.ebp_report())   # 12-01 EPN parts: ON / OFF (campid not set) / PREVIEW
 QM.finish()   # 11-17 quick mode summary (exit 3 if files outside --only would have changed)
