@@ -15,8 +15,17 @@
     h.append(el('span', 'opn-m', meta)); const tm = el('time', '', `${MN[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`); tm.dateTime = d.toISOString().slice(0, 10); h.append(tm);
     a.append(h); for (const para of String(o.text).split(/\n+/)) a.append(el('p', '', para)); return a;
   };
+  // 12-01 redesign (#7): on a year page, opinions about this year's generation first; the rest fold under "Other <car> years" (rd1201b.py sets data-g0/g1)
+  const G0 = +box.dataset.g0 || 0, G1 = +box.dataset.g1 || 0, inG = o => o.year >= G0 && o.year <= G1;
+  const renderGen = ops => {
+    const mine = ops.filter(inG), oth = ops.filter(o => !inG(o));
+    list.replaceChildren(...(mine.length ? mine.map(item) : [el('p', 'rd-none', box.dataset.none || '')]));
+    if (oth.length) { const d = el('details', 'rd2-oth'); d.append(el('summary', '', `Other ${box.dataset.short || ''} years (${oth.length})`), ...oth.map(item)); list.append(d); }
+    head.hidden = false;
+  };
   const render = ops => {
     if (!ops.length) return;
+    if (G0) return renderGen(ops.slice().sort((a, b) => b.ts - a.ts));
     ops = ops.slice().sort((a, b) => (Y && (b.year === Y) - (a.year === Y)) || b.ts - a.ts);
     list.replaceChildren(...ops.slice(0, 8).map(item)); head.hidden = false;
     if (ops.length > 8) { const m = el('button', 'opn-more', `Show all ${ops.length}`); m.type = 'button'; m.onclick = () => { list.replaceChildren(...ops.map(item)); }; list.append(m); }
