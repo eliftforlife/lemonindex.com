@@ -682,6 +682,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'HUB_HOOK' in globals(): doc = HUB_HOOK(path, doc)   # 11-26 (Elijah: "this is good to make go live"): model pages with every card get the card hub (hub_cards.py), after the date hash
     if 'LS_HOOK' in globals(): doc = LS_HOOK(path, doc)   # 11-26 Lemon Score headline on car model + year pages, 'Complaint Score' wording site-wide (lemon_score.py), after the date hash
     if 'PARTS_HOOK' in globals(): doc = PARTS_HOOK(path, doc)   # 12-01 EPN phase 1: eBay parts search links on car year pages + the model page's year picker (ebay_parts.py), after the date hash; OFF until EPN_CAMPID is set
+    if 'RD_HOOK' in globals(): doc = RD_HOOK(path, doc)   # 12-01 redesign (rd1201.py): number-first year page top, What breaks most, Ask the seller, Quick answers, engine card, one cost / value / fuel number per page, anchors; after the date hash
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -1966,6 +1967,7 @@ RCLP = 'hooks'; exec(open('recall_pages.py', encoding='utf-8').read())   # 11-14
 RCP = 'hooks'; exec(open('repair_cost_pages.py', encoding='utf-8').read())   # 11-14 growth 2D-1: repair cost data + the links car pages show (RC_ROW, RC_LINKS)
 CMP = 'hooks'; exec(open('code_model_pages.py', encoding='utf-8').read())   # 11-14 growth 2A-x: which model x engine code pages exist (CM_OK) + the model page chips (CM_ROW)
 exec(open('vis_fixes.py', encoding='utf-8').read())   # 11-24 visual fixes on car and bike pages: VF_HOOK in page()
+exec(open('rd1201.py', encoding='utf-8').read())   # 12-01 sitewide redesign from the 2001 Civic audit (Elijah approved the 16 mockups): RD_HOOK in page(), last
 def yearx(fid, y): return extra(fid, y)
 # ---- 12-01 eBay Partner Network phase 1 (ebay_parts.py: EPN_CAMPID lives there): "Parts for your <year> <model>" card on every year page
 import ebay_parts as EBP

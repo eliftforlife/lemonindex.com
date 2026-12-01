@@ -28,7 +28,7 @@ ALIAS = {'kia-k5': 'kia-optima'}   # the 2021+ Optima pages became the K5 (k5_sp
 RATE = lambda: _data()['rate']
 TS_KEY = '0x4AAAAAAFyhvovKDo2j0cLa'   # the site's public Turnstile key (same as the opinions box)
 CSS = '<link rel="stylesheet" href="/assets/rest.css?v=3">'
-JS = '<script src="/assets/rest.js?v=3" defer></script>'
+JS = '<script src="/assets/rest.js?v=4" defer></script>'
 BAND = {'H': ('High', 'hi'), 'M': ('Medium', 'md'), 'L': ('Low', 'lo')}
 LABEL = ('Estimate: labor hours × your shop rate + parts. Owner prices are mostly dealer bills from NHTSA complaints.')
 HOW = ('<p>Labor hours and parts prices are AI estimates (written by Claude for each generation, for an independent shop with quality aftermarket parts), '

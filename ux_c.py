@@ -440,7 +440,7 @@ elif UXC == 'compare':
 <section><h2>Popular match-ups.</h2><div class="mus">{pf_cards}{ev_cards}{eco_cards}</div>
 <div class="cpl cmp-l"><details class="yd"><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#stopwatch"></use></svg><span><b>{len(PERF_PAIRS)} performance match-ups</b></span>{_CPL_AR}</summary><ul class="cmp">{pl}</ul></details>
 <details class="yd"><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#scale"></use></svg><span><b>All {len(_cp)} everyday-car match-ups</b></span>{_CPL_AR}</summary><ul class="cmp">{cl}</ul></details></div></section>
-{share_line("Compare up to 4 cars side by side: problems, recalls, mpg, EV range and specs. Free:", 'Know someone stuck between cars?')}</div><script src="/assets/compare.js?v=1126ls" defer></script>''',
+{share_line("Compare up to 4 cars side by side: problems, recalls, mpg, EV range and specs. Free:", 'Know someone stuck between cars?')}</div><script src="/assets/compare.js?v=1201rd" defer></script>''',
          ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Car comparisons", "url": BASE + '/compare/'}])
     curls.insert(0, '/compare/')
 
@@ -464,8 +464,20 @@ elif UXC == 'data':
             x = extra(f['id'], v['y']); m = x.get('mpg'); sf = x.get('safety')
             ys[str(v['y'])] = [v['li'] if v['ok'] else None, v['n'], len(x['recalls']) if 'recalls' in x else None, m['comb'][0] if m else None, m['comb'][1] if m else None,
                                sf.get('best') if sf else None, NICE(v['parts'][0][0]) if v['parts'] else None, (m.get('cost') or [None, None])[0] if m else None,
-                               (m.get('cost') or [None, None])[1] if m else None, 1 if m and m.get('ev') else 0, 1 if v.get('early') else 0]   # [10]: 2023+ partial score
+                               (m.get('cost') or [None, None])[1] if m else None, 1 if m and m.get('ev') else 0, 1 if v.get('early') else 0,   # [10]: 2023+ partial score
+                               # 12-01 redesign (rd1201.py, mockup #2): [11] the year page's Lemon Score (never for a partial year), [12] fuel a month (the score's own number)
+                               (LS_YR(f['id'], v['y']) if 'LS_YR' in globals() and not v.get('early') else None),
+                               (round(rd_fuel_mo(m) / 10) * 10 if 'rd_fuel_mo' in globals() and m and m.get('cost') else None)]
         u = f'/cars/{f["id"]}/'; e = {'i': f['id'], 'n': f['name'], 'b': BYNAME[f['name']]['brand'], 'u': u, 'k': 'ev' if f['id'] in _EVS else 'car', 'a': _al.get(u, ''), 'y': ys, 'd': _dflt(ys)}
+        try:   # 12-01: the same-year rivals the year page lists (Similar cars + its match-ups), and each year's own picture (assets/ai-cars/<id>-<year>.webp?v=N)
+            _rv = [o for o in (list(N2_LXCMP(f['id'])) + [o for o in N2_RIVALS(f['id']) if o not in N2_LXCMP(f['id'])]) if o in FY][:6]
+            if _rv: e['rv'] = _rv
+            _yi = {}
+            for _y, _im in (YSL.AIY.get(f['id']) or {}).items():
+                _mm = _re.match(r'/assets/ai-cars/(.+)-(\d{4})\.webp\?v=(\d+)$', _im.get('src') or '')
+                if _mm and _mm.group(2) == _y and _mm.group(1) == f['id'].replace('/', '-') and not YSL.no_img(f['id'], _y): _yi[_y] = int(_mm.group(3))
+            if _yi: e['yi'] = _yi
+        except Exception as _e: print('compare.json rivals/pictures skipped:', type(_e).__name__, _e)
         if f['id'] in _EVS: e['ev'] = _ev_extra(f['id'])
         CMP.append(e)
     if 'toyota-rav4' in FY and RAV4H:   # the RAV4 Hybrid: the RAV4's complaints and score (NHTSA files them together), the hybrid's own EPA mpg and cost
