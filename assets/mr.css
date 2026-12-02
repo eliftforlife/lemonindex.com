@@ -272,3 +272,14 @@ a.mr-r:hover { background: #fafafa; }
   .mr-gp > .mr-back { justify-self: start; }
   .mr-gp > a.mr-sc, .mr-gp > details.g4:not([open]) { grid-column: auto; }
 }
+
+/* 12-02: an open group shows ONE header ("‹ I'm buying one"), and its sub-cards are black like the 4 group cards */
+.mr-who.on > .mr-who-h { display: none; }
+.mr-gp .mr-gh { margin: 0 0 4px; gap: 10px; }
+.mr-gp .mr-gh h3 { font-size: 28px; line-height: 1.15; }
+.mr-gp .mr-back { width: 40px; height: 40px; padding: 0; justify-content: center; font-size: 26px; line-height: 1; flex: none; }
+.mr-gp .mr-sc { background: #1c1c1e; color: #fff; }
+.mr-gp .mr-sc:hover { background: #2c2c2e; }
+.mr-gp .mr-sc > span > b { color: var(--mr-lemon); }
+.mr-gp .mr-sc > span > small { color: #c7c7cc; }
+.mr-gp .mr-sc > span > small b { color: #fff; }
