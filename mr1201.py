@@ -152,14 +152,14 @@ def _mr_who(fid, f, c, doc, short):
     o.append(('cel', 'Check engine light on?', 'Look up the code', '/check-engine-light/', 'engine codes'))
     o.append(('vin', 'Check a VIN', 'Free decoder and recall check', '/vin/', 'VIN check'))
     if has_id('hx-opinion'): o.append(('opinion', 'Share your take', 'Tell other readers what it’s like', '#hx-opinion', 'your take'))
-    G.append(('own', 'I own one', o, False))
+    G.append(('own', 'I own one', o, True))
     # selling
     s = []
     if has_id('mhb-afford'):
         s.append(('value', 'What’s it worth?', 'Free estimate for your year and miles', f'/car-value/?m={fid}', 'What it’s worth'))
         s.append(('prices', 'Prices by year', sub_of('mhb-afford').replace('Used: ', 'Used '), '#mhb-afford', 'prices by year'))
     if m and n: s.append(('recalls', 'Open recalls', 'Fixed free at any dealer', m.group(1), 'open recalls'))
-    G.append(('sell', "I'm selling one", s, False))
+    G.append(('sell', "I'm selling one", s, True))
     # compare
     k = []
     if has_id('p-compare'):
@@ -169,7 +169,7 @@ def _mr_who(fid, f, c, doc, short):
     k.append(('rankings', 'Where it ranks', 'Every car by Lemon Score', '/rankings/', 'rankings'))
     if f'href="/cars/{fid}/youtube/"' in doc: k.append(('youtube', 'What owners say', sub_of_link(doc, f'/cars/{fid}/youtube/'), f'/cars/{fid}/youtube/', 'YouTube'))
     k.append(('vote', 'Vote', 'Most reliable brand, best years', '/vote/', 'votes'))
-    G.append(('cmp', 'Compare & fun', k, False))
+    G.append(('cmp', 'Compare & fun', k, True))
     G = [g for g in G if len(g[2]) >= 2]
     if len(G) < 2: return ''
     car = (lambda m: m.group(1) if m else '')(re.search(r'<div class="yx-stage"[^>]*><img\b[^>]*?\bsrc="([^"]+)"', doc))
