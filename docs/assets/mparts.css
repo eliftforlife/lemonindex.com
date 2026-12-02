@@ -1,0 +1,25 @@
+/* 12-02 motorcycle quick parts (moto_parts.py): "Parts for your <bike>" card on /motorcycles/<slug>/. Title-only rows, spec in small text, black Search eBay button. */
+.mpt-list { margin: 0 -2px; }
+.mpt-r { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 8px 2px; border-bottom: 1px solid #ececf0; color: #1d1d1f; text-decoration: none; }
+.mpt-r:last-child { border-bottom: 0; }
+.mpt-l { display: grid; gap: 1px; min-width: 0; }
+.mpt-l b { font-size: 16px; font-weight: 700; }
+.mpt-l small { font-size: 13px; color: #6e6e73; overflow-wrap: anywhere; }
+.mpt-b { flex: none; padding: 9px 14px; border-radius: 999px; background: #111214; color: #fff; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.mpt-r:hover .mpt-b { background: #000; }
+.mpt-r:focus-visible { outline: 3px solid var(--lemon, #ffd400); outline-offset: 2px; border-radius: 8px; }
+.mpt-g { border-top: 1px solid #ececf0; }
+.mpt-g:first-child { border-top: 0; }
+.mpt-g > summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; cursor: pointer; list-style: none; font-size: 15px; color: #1d1d1f; }
+.mpt-g > summary::-webkit-details-marker { display: none; }
+.mpt-g > summary svg { flex: none; color: #86868b; transition: transform .15s; }
+.mpt-g[open] > summary svg { transform: rotate(180deg); }
+.mpt-n { margin: 0 0 6px; font-size: 12.5px; line-height: 1.4; color: #86868b; }
+@media (min-width: 900px) {
+  .mpt-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
+  .mpt-r:last-child { border-bottom: 1px solid #ececf0; }
+}
+@media (max-width: 480px) {
+  .mpt-r { min-height: 52px; gap: 10px; }
+  .mpt-b { padding: 8px 12px; font-size: 13.5px; }
+}
