@@ -1,8 +1,8 @@
 # 12-02 DIY owner tips (Elijah: "have you done this job on your car? give other people tips", so over time owners help each other avoid
 # the same mistakes). exec'd by build.py right after groups4.py (needs G4_DIY, _G4_YEAR, FY, SNM, QM, _jl and opinions.py's _OP_TS).
 # DIYT_HOOK(path, doc) runs in page() after G4_HOOK: inside every DIY job card on a year page, under the eBay parts button, it adds
-#   - once a job has approved tips: one line ("12 owners did this · 2.8/5 · most took 30–60 min · 83% would do it again"), the 3 newest
-#     tips under "Owner tips, not instructions", the rest behind "More tips"
+#   - v2 (Elijah: the first look was "a wall of text"): from 3 owners, 4 stat tiles (owners, how hard, most took, would again); the newest
+#     tip as one light card (2 lines, tap to open) under a tiny "Owner tips, not instructions" line; the rest behind a "More tips" row
 #   - always: a full-width "Done this on your <car>? Share a tip" row that opens a tap form (how hard 1-5, how long, again yes/no, one
 #     optional line of text, max 280). assets/diy_tips.js posts it to the lemon-survey Worker (POST /diy; rules, limits and AI review live
 #     there, worker/diy_lib.js). No tips yet = only the row (no empty box).
@@ -13,7 +13,7 @@
 import html as _dth, json as _dtj, os as _dto, re as _dtr, urllib.request as _dtu
 
 DIYT_ON = True
-DIYT_V = '2'
+DIYT_V = '3'
 _DT_F = _dto.environ.get('DIY_OWNER_FILE') or 'data/diy_owner.json'
 if not QM.ON and not _dto.environ.get('DIY_OWNER_FILE'):
     try:
@@ -23,20 +23,24 @@ if not QM.ON and not _dto.environ.get('DIY_OWNER_FILE'):
         if isinstance(_dtd, dict): _dtj.dump(_dtd, open(_DT_F, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     except Exception as _ex: print('diy tips: Worker not reached, using the saved file:', type(_ex).__name__)
 DIYT = _jl(_DT_F) or {}
-_DT_MINS = {'u30': 'under 30 min', '30-60': '30–60 min', '1-2': '1–2 h', '2+': '2 h+'}
 _DT_CSS = f'<link rel="stylesheet" href="/assets/diy_tips.css?v={DIYT_V}">'
 _DT_JS = f'<script defer src="/assets/diy_tips.js?v={DIYT_V}"></script>'
 _dte = lambda s: _dth.escape(str(s), quote=True)
 
 
-def _dt_tip(t):   # review pass 1 (desktop): the tip text only; the summary line above already gives how hard and how long
-    return f'<li><p>{_dte(t["text"])}</p></li>'
+DIYT_MIN = 3   # v2 (Elijah 12-02): the stat tiles show from 3 owners; below that only the tips and the share row
+_DT_TIME = {'u30': '<30 min', '30-60': '30–60 min', '1-2': '1–2 h', '2+': '2 h+'}
 
 
-def _dt_sum(a):
-    n = a['n']; top = _DT_MINS.get(a.get('top'), '')
-    if n == 1: return f'<b>1 owner</b> did this · <b>{a["diff"]:g}/5</b> hard · took <b>{top}</b>'
-    return f'<b>{n} owners</b> did this · <b>{a["diff"]:g}/5</b> hard · most took <b>{top}</b> · <b>{a["again"]}%</b> would do it again'
+def _dt_tip(t):
+    """one tip = a light card, 2 lines until tapped (assets/diy_tips.js opens it)"""
+    return f'<button class="dt-tip" type="button" aria-expanded="false"><span>{_dte(t["text"])}</span></button>'
+
+
+def _dt_tiles(a):
+    """v2: the summary as 4 small stat tiles (big number, tiny label) instead of a sentence"""
+    t = [(a['n'], 'owners did it'), (f'{a["diff"]:g}/5', 'how hard'), (_DT_TIME.get(a.get('top'), ''), 'most took'), (f'{a["again"]}%', 'would again')]
+    return '<div class="dt-st">' + ''.join(f'<div><b>{_dte(v)}</b><small>{l}</small></div>' for v, l in t) + '</div>'
 
 
 def _dt_chips(name, opts):
@@ -47,12 +51,12 @@ def _dt_block(fid, gk, key, y, short):
     a = ((DIYT.get(fid) or {}).get(gk) or {}).get(key) or {}
     uid = f'dt-{key}'
     out = ''
-    if a.get('n'):
-        tips = a.get('tips') or []
-        out += f'<p class="dt-sum">{_dt_sum(a)}</p>'
-        if tips:
-            out += (f'<p class="dt-lab">Owner tips, not instructions</p><ul class="dt-l">{"".join(_dt_tip(t) for t in tips[:3])}</ul>'
-                    + (f'<details class="dt-more"><summary>More tips ({len(tips) - 3})</summary><ul class="dt-l">{"".join(_dt_tip(t) for t in tips[3:])}</ul></details>' if len(tips) > 3 else ''))
+    if (a.get('n') or 0) >= DIYT_MIN: out += _dt_tiles(a)
+    tips = a.get('tips') or []
+    if tips:   # v2: ONE tip shown (the newest), the rest behind a full-width "More tips" row
+        more = (f'<details class="dt-more"><summary><span>More tips ({len(tips) - 1})</span><i aria-hidden="true">›</i></summary>'
+                f'<div class="dt-tips">{"".join(_dt_tip(t) for t in tips[1:])}</div></details>') if len(tips) > 1 else ''
+        out += f'<p class="dt-lab">Owner tips, not instructions</p><div class="dt-tips">{_dt_tip(tips[0])}</div>{more}'
     form = (f'<form class="dt-f" id="{uid}-f" hidden novalidate>'
             f'<fieldset><legend>How hard was it?</legend><div class="dt-cs dt-5">{_dt_chips("diff", [(i, i) for i in range(1, 6)])}</div>'
             f'<div class="dt-ends" aria-hidden="true"><span>Easy</span><span>Hard</span></div></fieldset>'

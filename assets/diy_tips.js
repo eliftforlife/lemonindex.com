@@ -26,6 +26,8 @@
 
   const setOpen = (box, on) => { const f = box.querySelector('.dt-f'), b = box.querySelector('.dt-open'); f.hidden = !on; b.setAttribute('aria-expanded', String(on)); };
   document.addEventListener('click', e => {
+    const tp = e.target.closest('.dt-tip');   // v2: a tip shows 2 lines; a tap opens (and closes) the rest
+    if (tp) { tp.setAttribute('aria-expanded', String(tp.getAttribute('aria-expanded') !== 'true')); return; }
     const b = e.target.closest('.dt-open'); if (!b) return;
     const box = b.closest('.dt'), on = box.querySelector('.dt-f').hidden;
     setOpen(box, on); box.querySelector('.dt-msg').hidden = true;
@@ -53,9 +55,9 @@
         setOpen(box, false); form.reset(); box.querySelector('.dt-open').hidden = true; track('diy_tip_sent', { job: box.dataset.job, status: j.status });
         say(j.status === 'pending' ? 'Thanks! Your tip shows after a quick check.' : j.tip ? 'Thanks! Your tip is up.' : 'Thanks! Your answers are counted.', true);
         if (j.tip) {   // show it at the top of this card's tips right away
-          let list = box.querySelector('.dt-l');
-          if (!list) { list = el('ul', 'dt-l'); box.insertBefore(list, box.querySelector('.dt-open')); box.insertBefore(el('p', 'dt-lab', 'Owner tips, not instructions'), list); }
-          const li = el('li', 'dt-new'); li.append(el('p', '', j.tip.text)); list.prepend(li);
+          let list = box.querySelector('.dt-tips');
+          if (!list) { list = el('div', 'dt-tips'); box.insertBefore(list, box.querySelector('.dt-open')); box.insertBefore(el('p', 'dt-lab', 'Owner tips, not instructions'), list); }
+          const tp = el('button', 'dt-tip dt-new'); tp.type = 'button'; tp.setAttribute('aria-expanded', 'true'); tp.append(el('span', '', j.tip.text)); list.prepend(tp);
         }
       }
     } catch (err) { say('Couldn’t send it. Check your connection and try again.'); }

@@ -1,18 +1,26 @@
 /* 12-02 DIY owner tips (diy_tips.py + diy_tips.js): inside each DIY job card on a year page, under the parts button.
    One summary line + up to 3 tips once a job has approved tips; always a full-width "Share a tip" row that opens a tap form. */
 .dt { margin-top: 12px; }
-.dt-sum { font-size: 15px; line-height: 1.45; margin: 16px 0 6px; color: #3c4043; }
-.dt-sum b { color: #111214; font-weight: 800; }
-.dt-lab { margin: 12px 0 0; font-size: 13px; font-weight: 700; color: #5f6368; }
-.dt-l { list-style: none; margin: 0; padding: 0; }
-.dt-l li { padding: 10px 0; border-top: 1px solid #e3e5e8; }
-.dt-lab + .dt-l li:first-child { border-top: 0; }
-.dt-l li p { margin: 0; font-size: 16px; line-height: 1.45; color: #111214; }
-.dt-l li small { display: block; margin-top: 3px; font-size: 13px; color: #5f6368; }
-.dt-l li.dt-new { background: #fff6c2; border-radius: 10px; padding: 10px 12px; margin: 4px 0; border-top: 0; }
-.dt-more > summary { list-style: none; cursor: pointer; font-size: 15px; font-weight: 700; padding: 10px 0; border-top: 1px solid #e3e5e8; color: #111214; }
+/* v2 (Elijah: "a wall of text"): 4 stat tiles, ONE tip card (2 lines, tap to open), the rest behind a full-width "More tips" row */
+.dt-st { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 14px 0 4px; }
+.dt-st > div { background: #f3f4f6; border-radius: 12px; padding: 10px 6px 9px; text-align: center; min-width: 0; }
+.dt-st b { display: block; font-size: 20px; font-weight: 850; letter-spacing: -.02em; line-height: 1.1; color: #111214; white-space: nowrap; }
+.dt-st small { display: block; margin-top: 3px; font-size: 12px; font-weight: 600; color: #5f6368; }
+@media (max-width: 460px) { .dt-st { grid-template-columns: repeat(2, 1fr); } .dt-st b { font-size: 22px; } }
+.dt-lab { margin: 14px 0 6px; font-size: 12px; font-weight: 650; color: #80868b; }
+.dt-tips { display: grid; gap: 6px; }
+.dt-tip { display: block; width: 100%; padding: 12px 14px; border: 0; border-left: 4px solid #ffd400; border-radius: 10px; background: #fffbe6; color: #111214;
+  font: inherit; font-size: 16px; font-weight: 500; line-height: 1.45; text-align: left; cursor: pointer; }
+.dt-tip span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.dt-tip[aria-expanded="true"] span { display: block; -webkit-line-clamp: unset; }
+.dt-tip.dt-new { background: #fff1a8; }
+.dt-more { margin-top: 6px; }
+.dt-more > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px;
+  border-radius: 12px; border: 1.5px solid #e3e5e8; background: #fff; font-size: 15px; font-weight: 700; color: #111214; }
 .dt-more > summary::-webkit-details-marker { display: none; }
-.dt-more[open] > summary { display: none; }
+.dt-more > summary i { font-style: normal; font-size: 22px; color: #9aa0a6; transition: transform .15s; }
+.dt-more[open] > summary { margin-bottom: 6px; }
+.dt-more[open] > summary i { transform: rotate(90deg); }
 .dt-open { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; margin: 12px 0 0; padding: 14px 16px; min-height: 54px;
   border: 0; border-radius: 12px; background: #f3f4f6; color: #111214; font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; }
 .dt-open:hover { background: #ebecef; }
@@ -47,3 +55,10 @@
 .dt-rules { margin: 8px 0 0; font-size: 13px; color: #5f6368; text-align: center; }
 .dt-msg { margin: 10px 0 0; color: #b3261e; font-size: 15px; font-weight: 600; line-height: 1.4; }   /* review pass 2 (phone): one line of text, no box */
 .dt-msg.ok { color: #14632b; }
+/* v2 review pass 1 (desktop): the More row keeps its inner padding (a site-wide summary rule zeroed it); the extra tips are plain rows, so the
+   one yellow card stays the only focal point when the list is open */
+.dt .dt-more > summary { padding: 0 16px; }
+.dt-more .dt-tip { background: #fff; border-left: 0; border-radius: 0; border-top: 1px solid #e3e5e8; padding: 12px 4px; }
+.dt-more .dt-tips { gap: 0; }
+/* v2 review pass 2 (phone): smaller 2x2 tiles, so the tip stays in the first screen */
+@media (max-width: 460px) { .dt-st > div { padding: 8px 6px 7px; border-radius: 10px; } .dt-st b { font-size: 19px; } .dt-st small { font-size: 11.5px; margin-top: 2px; } }
