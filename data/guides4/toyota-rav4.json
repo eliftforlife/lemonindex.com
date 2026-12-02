@@ -1,0 +1,5060 @@
+{
+ "model": "toyota-rav4",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Toyota RAV4 press release (Toyota pressroom)",
+     "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2023 Toyota RAV4 SourceBook (specs, trims, towing, cargo, LATCH, warranty)",
+     "url": "https://engage.toyota.com/static/sourcebooks/2023_rav4_en_SourceBook.pdf",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2025 Toyota RAV4 press release (Toyota pressroom)",
+     "url": "https://pressroom.toyota.com/tackle-everyday-streets-and-weekend-retreats-in-the-2025-toyota-rav4/",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Cars.com recalls: 2019 Toyota RAV4",
+     "url": "https://www.cars.com/recalls/toyota-rav4-2019/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Cars.com recalls: 2020 Toyota RAV4",
+     "url": "https://www.cars.com/recalls/toyota-rav4-2020/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "Cars.com recalls: 2021 Toyota RAV4",
+     "url": "https://www.cars.com/recalls/toyota-rav4-2021/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Cars.com recalls: 2022 Toyota RAV4",
+     "url": "https://www.cars.com/recalls/toyota-rav4-2022/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Cars.com recalls: 2023 Toyota RAV4",
+     "url": "https://www.cars.com/recalls/toyota-rav4-2023/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "IIHS 2021 Toyota RAV4 ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2021",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl (203 hp)",
+      "2.5 L hybrid (219 hp)"
+     ],
+     "adds": [
+      "Base trim; 2023+ has an 8-inch touchscreen and Toyota Safety Sense 2.5",
+      "Hybrid LE has standard AWD"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Alloy wheels, fog lights, power moonroof (2019)",
+      "Push-button start and cargo cover (2023+)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE Premium",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "19-inch wheels, SofTex seats, power liftgate, leather-trimmed wheel (gas)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Adventure",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl (gas only)"
+     ],
+     "adds": [
+      "Torque-vectoring AWD standard",
+      "8.6 in ground clearance (2019), roof rails, over-fenders",
+      "3,500 lb tow rating"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "TRD Off-Road",
+     "years": [
+      2020,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl (gas only)"
+     ],
+     "adds": [
+      "Torque-vectoring AWD, off-road tuned; 3,500 lb tow rating (per Toyota 2023 data)"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Top trim: 19-inch wheels, power liftgate, digital rearview mirror (2019)",
+      "2025: 12.3-inch gauges, JBL audio, heated and ventilated front seats"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Hybrid SE / XSE / Woodland Edition",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L hybrid (hybrid only)"
+     ],
+     "adds": [
+      "XSE: sport-tuned suspension, 18-inch wheels (2019 on)",
+      "Woodland (2023+): TRD suspension, all-terrain tires; SE listed 2023+",
+      "Standard AWD"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "XLE Premium (gas) or Hybrid XLE",
+     "line": "XLE adds push-button start and a cargo cover; XLE Premium adds a power liftgate (moonroof is an option in 2023)",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "Hybrid",
+     "line": "Hybrid has standard AWD and 219 hp, with a higher tow rating (1,750 lb) than the gas 1,500 lb",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 37.5
+    },
+    "cargo_max_cuft": 69.8,
+    "rear_legroom_in": {
+     "SUV": 37.8
+    },
+    "length_in": {
+     "SUV": 180.9
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Toyota 2023 data: 1,500 lb gas LE/XLE, 1,750 lb hybrid, 3,500 lb Adventure/TRD Off-Road (gas); Adventure/TRD are 181.5 in long",
+    "awd": true,
+    "latch": "Lower anchors on the outboard rear seats; tether anchors on all three rear seats",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S1",
+      "S2"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "No maintenance intervals sourced here; ToyotaCare covers scheduled service for the first 2 years or 25,000 miles (2023)",
+    "minder_src": [
+     "S2"
+    ],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Engine block porosity can crack and leak coolant (recall 20V064; stall, oil leak risk)",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Coolant loss, overheating, engine warning",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Low-pressure fuel pump may fail and stall engine (recall 20V682)",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Stalling, hard starting",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Water in steering gear box can cut power steering assist (recall 20V373)",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Steering assist loss",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Front lower suspension arms may crack (recall 20V286)",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Clunks from the front end",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Brake booster pump may fail, disabling stability control and brake assist (recall 19V544; hybrid only)",
+      "years": [
+       2019
+      ],
+      "engines": [
+       "2.5 L hybrid"
+      ],
+      "watch_for": "Brake or stability warning lights",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Passenger occupant sensor short may stop airbag deploying (recalls 23V865, 22V519)",
+      "years": [
+       2020,
+       2021,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Airbag light",
+      "src": [
+       "S5",
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "Instrument panel software startup error (recall 25V595; software update)",
+      "years": [
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Gauge cluster not showing speed or warnings",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2023 (Toyota data; headlight ratings vary by trim)",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "IIHS 2021: Good small overlap, Superior front crash prevention, Good LATCH; headlights Marginal to Poor on most trims",
+     "years": [
+      2021
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Toyota Safety Sense standard; hybrid battery warranty 10 years / 150,000 miles (2023; 2019 release says 8 / 100,000)",
+     "years": [
+      2019,
+      2025
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil, spark plug, coolant, brake and transmission fluid intervals and oil grade",
+     "why": "Toyota owner's manual and maintenance guide returned 403; no sourced numbers"
+    },
+    {
+     "fact": "Timing chain vs belt for the 2.5 L",
+     "why": "no source opened that states it"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov returned 403"
+    },
+    {
+     "fact": "Consumer Reports reliability, Edmunds maintenance and specs",
+     "why": "paywall / 403"
+    },
+    {
+     "fact": "Start years of SE hybrid, and RAV4 Prime trims and years",
+     "why": "not sourced; Prime not covered here"
+    },
+    {
+     "fact": "Towing conflict",
+     "why": "search snippet showed Edmunds 3,500 for Adventure; Toyota sourcebook says 3,500 Adventure, 1,500 LE/XLE; kept Toyota"
+    },
+    {
+     "fact": "Oil dilution or other engine problems beyond recalls",
+     "why": "nothing sourced found"
+    },
+    {
+     "fact": "Hybrid-specific recalls 2024-2025",
+     "why": "Cars.com pages for 2024 and 2025 not fetched"
+    },
+    {
+     "fact": "TRD Off-Road start year 2020 and availability in 2024",
+     "why": "only 2023 sourcebook and the 2025 release (not offered 2025) seen; years unverified"
+    },
+    {
+     "fact": "Adventure AWD 'standard' wording",
+     "why": "2019 release says available/standard on AWD Adventure models; kept as sourced"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 32,
+    "removed": 2,
+    "fixed": 8
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Toyota RAV4 Warranty & Maintenance Guide (Toyota)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13RAV4/pdf/2013_Toyota_RAV4_WMG_lr.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Toyota RAV4 AWD LE specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2016/specs/380625/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2013 Toyota RAV4 LE specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2013/specs/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2016 Toyota RAV4 trims and prices (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2016/trims/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2018 Toyota RAV4 trims and prices (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2018/trims/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "IIHS 2016 Toyota RAV4 ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2016",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS 2013 Toyota RAV4 ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2013",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "2015 Toyota RAV4 recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/toyota-rav4-2015/recalls/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "NHTSA 23V734 / Toyota 23TB13 battery recall (CarComplaints)",
+     "url": "https://m.carcomplaints.com/Toyota/RAV4/2013/recalls/23v734000.shtml",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "2018 Toyota RAV4 recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/toyota-rav4-2018/recalls",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "2017 Toyota RAV4 recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/toyota-rav4-2017/recalls/",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "2016 Toyota RAV4 expert review (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2016/",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "Toyota RAV4 (XA40) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_RAV4_(XA40)",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2013,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim, front-wheel drive or AWD",
+      "About $1,400 more for AWD (2016 list price, same on every trim)"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2013,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid (2016-2018)"
+     ],
+     "adds": [
+      "Step above LE, 2016 list about $1,900 over LE (FWD)",
+      "Hybrid offered on XLE and Limited (2016-2018)"
+     ],
+     "src": [
+      "S4",
+      "S5",
+      "S12"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Sport-tuned suspension, 18-inch wheels, paddle shifters, power driver's seat, LED lights, 7.1-inch touchscreen (2016)"
+     ],
+     "src": [
+      "S4",
+      "S12"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2013,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid (2016-2018)"
+     ],
+     "adds": [
+      "Top trim until the Platinum arrived; 2016 list about $7,200 over LE (FWD)"
+     ],
+     "src": [
+      "S4",
+      "S5",
+      "S13"
+     ]
+    },
+    {
+     "name": "Adventure",
+     "years": [
+      2018,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Added to the US lineup in September 2017; sits between XLE and SE on price"
+     ],
+     "src": [
+      "S5",
+      "S13"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "years": [
+      2018,
+      2018
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "New top trim for 2018, about $35,000 FWD"
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Skip the SE unless you want the sport look",
+     "line": "Cars.com's 2016 test found the SE ride stiff and its price hard to justify; other trims ride better",
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "pick": "Forward-collision option",
+     "line": "IIHS gave 2016 'Superior' front crash prevention only with the optional system, so look for it on the car",
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 38
+    },
+    "cargo_note": "Cars.com lists 38 cu ft behind the rear seat and 73 cu ft with seats folded; labels are not explicit",
+    "rear_legroom_in": {
+     "SUV": 37
+    },
+    "length_in": {
+     "SUV": 181
+    },
+    "tow_lbs": 1500,
+    "tow_note": "1,500 lbs max trailer (2013 and 2016 spec listings); AWD hybrid 1,750 lbs per Wikipedia",
+    "awd": true,
+    "latch": "IIHS rated LATCH ease of use Marginal on 2015-17 LE (cloth) and 2016-17 Limited built before April 2017",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S2",
+      "S3"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2",
+      "S3",
+      "S13"
+     ],
+     "awd": [
+      "S2",
+      "S3"
+     ],
+     "latch": [
+      "S6"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: service every 5,000 miles or 6 months; the MAINT REQD light is reset at every 5,000 miles. Oil and filter at 10,000 mi/12 mo if 0W-20 is used. Schedule is from the 2013 guide (2.5 L gas); the hybrid schedule may differ.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter (0W-20)",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "If 0W-20 wasn't used at the last change, replace oil and filter at the next visit. Replace at 5,000 mi / 6 mo for towing or heavy loading, dirt roads, short cold trips (under 5 mi below 32F), extended idling",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter and cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "Install the same type as original",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "First at 100,000 mi / 120 mo, then every 50,000 mi / 60 mo (Toyota Super Long-Life Coolant)",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": null,
+      "note": "Inspected from 30,000 mi; Toyota lists replacement only for towing, car-top carrier or heavy loading (first at 60,000 mi)",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Rear differential oil and transfer case oil (AWD); front differential oil",
+      "every_mi": null,
+      "note": "Rear diff and transfer case inspected from 15,000 mi; front diff inspected from 30,000 mi. Replace only for towing/car-top carrier/heavy loading: rear diff and transfer case at every 15,000 mi service, front diff at 60,000 mi",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Brake pads/discs",
+      "every_mi": 5000,
+      "note": "Visual inspection at every service visit",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Coolant (first change)",
+      "at_mi": 100000,
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Power steering control unit defect (loss of assist)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Sudden heavy steering, steering warning light; recall 15V-144",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "12-volt battery may shift in the tray, short against the hold-down and cause a fire",
+      "years": [
+       2013,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Replacement batteries that sit loose; recall 23V-734, free fix, about 1.85 million vehicles",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Trailer light module wrongly cuts power",
+      "years": [
+       2013,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Trailer lights failing; only cars built Jun 2013 to Dec 2014; recall 15V-011",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Dealer-installed accessories (running boards) with loose fasteners",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Running boards or accessories that wobble; recall 14V-828",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Incorrect load-capacity label",
+      "years": [
+       2017,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Check the door-jamb label before loading heavy; recalls 17V-831 and 19V-503",
+      "src": [
+       "S10",
+       "S11"
+      ]
+     },
+     {
+      "what": "Low-pressure spare tire",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Check the spare before a trip; recall 17V-295",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (Toyota's guide ties its 10,000 mi interval to 0W-20)",
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or equal non-silicate, non-amine, non-borate hybrid organic acid ethylene glycol",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2016 (needs the optional front crash prevention)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap, side and roof strength tests, 2013-2018",
+     "years": [
+      2013,
+      2018
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "line": "Cars.com 2016: quieter interior, new front styling, hybrid that doesn't intrude on cargo space",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "Driver-side small overlap improved from Poor to Good on 2015-2018 models built after Nov 2014 (passenger-side small overlap is rated Poor on 2013-2018)",
+     "years": [
+      2015,
+      2018
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for the 2.5 L",
+     "why": "no Toyota document opened says; Toyota's guide only says 'timing chain/belt' in warranty text. cam_drive left empty"
+    },
+    {
+     "fact": "Toyota press kit specs (cargo, legroom, towing)",
+     "why": "pressroom.toyota.com page returned 404; Edmunds returned 403 and was dropped; numbers come from Cars.com listings"
+    },
+    {
+     "fact": "Cargo and legroom labels",
+     "why": "Cars.com labels are 'Seat 1 / Seat 2'; 38 and 73 cu ft are an interpretation, not stated in words"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov returned 403"
+    },
+    {
+     "fact": "Toyota Safety Sense P standard on 2017-2018 trims",
+     "why": "no opened source states it"
+    },
+    {
+     "fact": "Feature lists per trim for 2013-2015 and for LE/XLE/Limited",
+     "why": "no manufacturer feature list opened"
+    },
+    {
+     "fact": "Hybrid fuel economy and hybrid battery warranty",
+     "why": "fueleconomy.gov fetch returned the wrong vehicle; not re-tried"
+    },
+    {
+     "fact": "Automatic transmission or AWD coupling problems, reliability scores",
+     "why": "Consumer Reports paywalled; no free sourced complaint data opened"
+    },
+    {
+     "fact": "Spark plug part number for 2.5 L",
+     "why": "Toyota guide names only the 2GR-FE plug; 2AR-FE plug unsourced"
+    },
+    {
+     "fact": "Oil interval conflict",
+     "why": "Toyota guide says 10,000 mi on 0W-20; third-party sites say 5,000 mi. Toyota's figure kept"
+    },
+    {
+     "fact": "5W-20 fallback oil with 5,000 mi change; 'Toyota certified' oil wording",
+     "why": "not in the Toyota guide (S1)"
+    },
+    {
+     "fact": "AWD price gap on 2013 LE",
+     "why": "only the 2016 listing was opened"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation (XA30)",
+   "years": [
+    2006,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Toyota RAV4 Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08RAV4/pdf/T-MMS-08RAV4.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota dealer bulletin ZE7: warranty extension for 2AZ engine oil consumption (hosted by NHTSA)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10111382-9999.pdf",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "NHTSA RAV4 recalls 2006-2012 (Cars.com recall list)",
+     "url": "https://www.cars.com/research/toyota-rav4-2011/recalls",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recall 12V373 rear tie rod (Justia)",
+     "url": "https://auto-recalls.justia.com/toyota/rav4/2006/12v373000/",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "IIHS 2012 Toyota RAV4 ratings (cover 2006-12)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2012",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "2008 Toyota RAV4 specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2008/specs/291804",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2008 Toyota RAV4 specs and trims (Kelley Blue Book)",
+     "url": "https://www.kbb.com/toyota/rav4/2008/specs",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Toyota RAV4 (XA30) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_RAV4_(XA30)",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Toyota TSB T-SB-0158-14, 2AZ-FE oil consumption (CarComplaints listing)",
+     "url": "https://m.carcomplaints.com/Toyota/RAV4/2007/tsbs/tsb-t-sb-0158-14.shtml",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "2008 Toyota RAV4 specs (Autoblog)",
+     "url": "https://www.autoblog.com/buy/2008-Toyota-RAV4-Base__4x4/specs/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (2006-08)",
+      "2.5 L 4-cyl (2009-12)"
+     ],
+     "adds": [
+      "Front- or four-wheel drive",
+      "Optional third row (7 seats) on 4-cyl models"
+     ],
+     "src": [
+      "S7",
+      "S8",
+      "S6"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.5 L V6",
+      "2.5 L 4-cyl (2009-12)"
+     ],
+     "adds": [
+      "Sport trim; KBB lists the 2008 4-cyl Sport as 5-seat only"
+     ],
+     "src": [
+      "S7",
+      "S6"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6",
+      "4-cyl also offered per Cars.com"
+     ],
+     "adds": [
+      "Hill descent control",
+      "Fog lights",
+      "Power driver's seat",
+      "V6 with 5-speed auto (2008 V6 per Cars.com)"
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "V6 trims",
+     "line": "The 3.5 L V6 is the only engine above 166 hp in 2008 and carries the higher tow rating (3,500 lb)",
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "suv_seats_up": 36,
+     "suv_seats_folded": 73
+    },
+    "rear_legroom_in": {
+     "suv": 38
+    },
+    "length_in": {
+     "suv": 181
+    },
+    "tow_lbs": 3500,
+    "tow_note": "KBB: 3,500 lb on the 2008 V6 Limited, 1,500 lb on 4-cyl trims; no Toyota source opened (see dropped)",
+    "awd": true,
+    "latch": null,
+    "seats_note": "Optional third row on some 4-cyl and V6 trims in North America; 2008 4-cyl Sport is 5-seat",
+    "src": {
+     "seats": [
+      "S7",
+      "S8"
+     ],
+     "cargo_cuft": [
+      "S6"
+     ],
+     "rear_legroom_in": [
+      "S6"
+     ],
+     "length_in": [
+      "S6"
+     ],
+     "tow_lbs": [
+      "S7"
+     ],
+     "awd": [
+      "S6",
+      "S8"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: oil and filter plus tire rotation every 5,000 miles or 6 months; bigger services at 15,000-mile steps. Reset the MAINT REQD light after each oil change.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L / 2.5 L 4-cyl",
+      "type": "not stated",
+      "note": "Toyota's 2008 schedule lists no timing belt or chain replacement through 120,000 miles; engine type not sourced",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "engine": "3.5 L V6 (2GR-FE)",
+      "type": "not stated",
+      "note": "Toyota's 2008 schedule lists no timing belt or chain replacement through 120,000 miles",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "note": "whichever comes first",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "may need it sooner in dusty or heavy traffic use",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "V6 needs Denso FK20HR11 or equivalent",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "first change at 100,000 mi / 120 months, then every 50,000 mi / 60 months; Toyota Super Long-Life Coolant",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": null,
+      "note": "inspect at every 30,000 mi; replace (at 60,000 and 120,000) only when towing",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Front differential oil",
+      "every_mi": null,
+      "note": "inspect at every 30,000 mi; replace (at 60,000 and 120,000) only when towing",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Rear differential and transfer case oil (4WD)",
+      "every_mi": null,
+      "note": "inspect every 15,000 miles; replace every 15,000 only when towing",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Valve clearance (2.4 L 2AZ-FE only)",
+      "every_mi": 60000,
+      "note": "check for tappet noise and vibration and adjust if necessary, at 60,000 and 120,000 mi",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "all"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Coolant replacement",
+      "at_mi": 100000,
+      "engines": [
+       "all"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "2AZ-FE 4-cyl burns excessive engine oil; Toyota extended warranty coverage for certain VINs (piston part replacement after a dealer oil consumption test)",
+      "years": [
+       2006,
+       2008
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Low oil between changes; check the dipstick often",
+      "src": [
+       "S2",
+       "S9"
+      ]
+     },
+     {
+      "what": "Rear tie rod can corrode and fail; recall 12V373, superseded by 13V383 and 16V596",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Rear alignment change, noise from the rear suspension",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Rear outboard seat belts can be cut by seat frame in a crash (recall 16V096)",
+      "years": [
+       2006,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Confirm the recall is done by VIN",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Wiper linkage can corrode and separate (recall 15V577)",
+      "years": [
+       2009,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Wipers that stop or move oddly",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Power window master switch can overheat (recall 15V689)",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Hot or smelly driver door switch",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Aftermarket seat heaters can short (recalls 14V743, 16V396)",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Aftermarket heated seats",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Curtain airbag wrong propellant (recall 12V029), limited VIN range",
+      "years": [
+       2011
+      ],
+      "engines": [],
+      "watch_for": "VIN check, built Nov 24 to Dec 19, 2011",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine coolant",
+      "spec": "Toyota Super Long-Life Coolant or equivalent non-silicate, non-amine, non-borate",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "V6 spark plug",
+      "spec": "Denso FK20HR11 or equivalent",
+      "engines": [
+       "3.5 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS: Good for moderate overlap front (2006-12) and side (2007-12); roof strength Acceptable",
+     "years": [
+      2007,
+      2012
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Vehicle stability control standard on all US models",
+     "years": [
+      2006,
+      2012
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "3.5 L V6 makes 269 hp in 2008 (Cars.com/KBB)",
+     "years": [
+      2008
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade (viscosity) per engine",
+     "why": "Toyota guide refers to the owner's manual; manual not opened"
+    },
+    {
+     "fact": "Timing chain vs belt per engine, V6 chain issues",
+     "why": "no Toyota or NHTSA source found"
+    },
+    {
+     "fact": "Towing: Edmunds showed 3,500 on one 2008 base page and 1,500 elsewhere",
+     "why": "Edmunds returned 403 and was dropped; KBB figure kept; no Toyota source"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "search budget ran out"
+    },
+    {
+     "fact": "US trims by year, 2012 details, 2009 4-cyl hp",
+     "why": "Wikipedia excerpt only, truncated; Toyota newsroom not found"
+    },
+    {
+     "fact": "Brake fluid interval, third-row seat dimensions",
+     "why": "not in Toyota schedule found; no source"
+    },
+    {
+     "fact": "Whether 2AZ oil warranty program has expired",
+     "why": "program terms table unreadable"
+    },
+    {
+     "fact": "Seats: 5 vs 7 conflict",
+     "why": "KBB lists 7-seat for some trims; Cars.com measurements say 5; set to 5 with note"
+    },
+    {
+     "fact": "Decimal cargo/legroom/length figures (36.4, 73.0, 38.3, 181.1 in)",
+     "why": "Autoblog (S10) returns 403 and was dropped; Cars.com rounded figures kept"
+    },
+    {
+     "fact": "2012 / 2009-11 Limited V6 transmission and seats listed by KBB for Limited and Base as 7-seat",
+     "why": "Seating kept at 5 with third-row note"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation (XA20)",
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Toyota RAV4 brochure and specifications (Toyota Motor Sales, 8/02)",
+     "url": "https://xr793.com/wp-content/uploads/2022/01/2003-Toyota-RAV4-Specs.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota safety recall F0L remedy notice, 2004-2005 RAV4 driver airbag inflator (NHTSA 15V-284)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2015/RCMN-15V284-3045.pdf",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "Toyota owner notice, NHTSA recall 19V-741, 2004-2005 RAV4 driver airbag inflator",
+     "url": "https://static.nhtsa.gov/odi/rcl/2019/RCONL-19V741-0325.pdf",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "IIHS 2004 Toyota RAV4 crash ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2004",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "CarGurus Toyota RAV4 buying guide (second generation)",
+     "url": "https://www.cargurus.com/Cars/articles/toyota-rav4-buying-guide",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "Cars.com 2001 Toyota RAV4 recalls (NHTSA results)",
+     "url": "https://www.cars.com/research/toyota-rav4-2001/recalls/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Wikipedia: Toyota AZ engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_AZ_engine",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Wikipedia: Toyota RAV4",
+     "url": "https://en.wikipedia.org/wiki/Toyota_RAV4",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "The Weekly Driver: 2001-2005 RAV4 problems (NHTSA owner complaints)",
+     "url": "https://theweeklydriver.com/reliability/toyota/rav4/2001-2005/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "KBB 2003 Toyota RAV4 specs",
+     "url": "https://www.kbb.com/toyota/rav4/2003/specs/",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "Auto123 2003 Toyota RAV4 Limited road test (spec sheet, Canadian)",
+     "url": "https://www.auto123.com/en/news/2003-toyota-rav4-limited-road-test/43647/?page=4",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (2001-2003)",
+      "2.4 L 4-cyl (2004-2005)"
+     ],
+     "adds": [
+      "Deluxe AM/FM CD, 4 speakers",
+      "Full-size spare",
+      "Rear defogger",
+      "ABS optional"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "Quick Order Package",
+     "years": [
+      2003,
+      2003
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Air conditioning",
+      "Cruise control",
+      "Power windows, locks, mirrors",
+      "6-speaker cassette/CD"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Sport Package",
+     "years": [
+      2003,
+      2003
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Fender flares, hood scoop, sport grille",
+      "Tubular roof rack",
+      "A/C, cruise, power windows and locks",
+      "Sport seat fabric"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "L Package",
+     "years": [
+      2003,
+      2003
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "A/C, cruise, power windows and locks",
+      "Fog lamps, rear privacy glass",
+      "Color-keyed bumpers and mirrors",
+      "Tonneau cover"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Quick Order, Sport or L package",
+     "line": "Every 2003 package adds A/C, cruise control and power windows and locks, which the base car lacks",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "2004-2005 model years",
+     "line": "2004 adds the 2.4 L (161 hp); A/C, power mirrors and stability control are standard from 2004",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 68.3
+    },
+    "cargo_cuft_note": "29.2 cu ft behind the rear seat, 68.3 cu ft with it removed (2003 Toyota sheet)",
+    "rear_legroom_in": {
+     "suv": 32.6
+    },
+    "length_in": {
+     "suv": 166.2
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Toyota lists 1,500 lbs for 2WD and 4WD (2003 sheet; 2004-2005 not sourced)",
+    "awd": true,
+    "awd_note": "Optional: front-wheel drive or full-time 4WD with a viscous-coupling center differential",
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota's Scheduled Maintenance Guide for this generation was not opened (certificate error); no schedule type is stated here",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L 4-cyl (1AZ-FE, 2001-2003)",
+      "type": "chain",
+      "note": "Wikipedia describes the AZ engine family as roller-chain driven",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "engine": "2.4 L 4-cyl (2AZ-FE, 2004-2005)",
+      "type": "chain",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Takata driver airbag inflator can rupture (recalls 15V-284 and 19V-741)",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at toyota.com/recall or nhtsa.gov/recalls; the fix is free",
+      "src": [
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "what": "Toyota ran an oil-consumption warranty program for the 2.4 L (2AZ-FE); it ended Oct 31, 2016",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Check the oil level between changes; the program is over, so repairs are on you",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Coolant loss and overheating; owners blame stripped cylinder head bolt threads (owner reports, not a recall)",
+      "years": [
+       2004
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Falling coolant level, overheating",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Slipping, harsh shifts and hesitation pulling from a stop in NHTSA owner complaints (automatic, owner reports, not a recall)",
+      "years": [
+       2001,
+       2003
+      ],
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "watch_for": "Harsh engagement or slipping pulling away from a stop; test drive in D and R",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Side impact rated Poor without the optional side airbags",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Look for the optional side and curtain airbags; IIHS rates 2004-05 Good with them",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Side-hinged tailgate opens toward the curb",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Check the tailgate latch and hinges; awkward to load on the street side",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front: Good for 2004-05 built after Dec 2003",
+     "years": [
+      2004,
+      2005
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS side impact: Good with the optional side airbags (2004-05)",
+     "years": [
+      2004,
+      2005
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "CarGurus: a rock-solid reliability record, very little to go wrong",
+     "years": [
+      2001,
+      2005
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Toyota's 2003 estimate: 25 city / 31 highway mpg manual FWD, 24/29 automatic (preliminary)",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil change interval and fluid specs (oil grade, ATF, coolant, gear oil)",
+     "why": "Toyota guide and manual not opened (certificate error); the pages with values did not cite Toyota"
+    },
+    {
+     "fact": "Timing chain replacement interval",
+     "why": "no Toyota source"
+    },
+    {
+     "fact": "Other service intervals (air filter, brake fluid, tire rotation)",
+     "why": "no opened Toyota source"
+    },
+    {
+     "fact": "2004-2005 trim structure, dimensions and tow rating",
+     "why": "only the 2003 Toyota sheet was found"
+    },
+    {
+     "fact": "2-door vs 4-door US body styles",
+     "why": "Wikipedia says the US got only the 5-door; no Toyota source opened"
+    },
+    {
+     "fact": "Cargo volume conflict",
+     "why": "Auto123 (Canada) lists 14.1 / 23.9 cu ft; the US Toyota sheet's 29.2 / 68.3 was kept"
+    },
+    {
+     "fact": "2.4 L EPA mpg and 2004-05 specs",
+     "why": "no fueleconomy.gov page found"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "web search limit reached; not fetched"
+    },
+    {
+     "fact": "Recalls for 2002-2003",
+     "why": "Cars.com shows none for 2001; later years not checked"
+    },
+    {
+     "fact": "Number of LATCH positions",
+     "why": "no source"
+    },
+    {
+     "fact": "Edmunds and Consumer Reports verdicts",
+     "why": "Edmunds returned 403 and was dropped; Consumer Reports not reached"
+    },
+    {
+     "fact": "Head bolt thread failure as a confirmed defect",
+     "why": "Wikipedia marks it uncited; only owner reports found"
+    },
+    {
+     "fact": "90,000 mi spark plug interval",
+     "why": "only seen in a search snippet of Toyota's guide; the page has a certificate error and was never opened"
+    },
+    {
+     "fact": "Toyota fixed-schedule (no minder) statement",
+     "why": "same unopened guide"
+    },
+    {
+     "fact": "Child seat anchors standard",
+     "why": "cited KBB page was not opened; the Toyota sheet does not mention them"
+    },
+    {
+     "fact": "Stalling at low speed",
+     "why": "S9 lists slipping, harsh shifts, hesitation; stalling not stated"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 4,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation",
+   "years": [
+    2000,
+    2000
+   ],
+   "sources": {
+    "S1": {
+     "title": "2000 Toyota RAV4 specs (Kelley Blue Book)",
+     "url": "https://www.kbb.com/toyota/rav4/2000/specs",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2000 Toyota RAV4 4dr specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2000/specs/5524",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2000 Toyota RAV4 overview and expert review (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-rav4-2000/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recalls for 2000 Toyota RAV4 (recallsByVehicle)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=rav4&modelYear=2000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA safety ratings, 2000 RAV4 4-DR 4x4 (VehicleId 4052)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4052",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS 2000 Toyota RAV4 moderate overlap front rating",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/rav4-4-door-suv/2000",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "fueleconomy.gov 2000 Toyota RAV4 by model",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2000_Toyota_RAV4.shtml",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "2000 Toyota RAV4 review (The Auto Channel)",
+     "url": "https://www.theautochannel.com/vehicles/new/reviews/2000/heilig_toyota_rav4.html",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "Used Toyota RAV4 review 1994-2000 (CarsGuide, Australia)",
+     "url": "https://www.carsguide.com.au/car-reviews/used-car-review-toyota-rav4-1994-2000-13353",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "2000 Toyota RAV4 owner complaints (CarComplaints.com)",
+     "url": "https://www.carcomplaints.com/Toyota/RAV4/2000/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "1996-2000 RAV4 timing belt kit listing (Go-Parts); used only for belt-driven, not an interval",
+     "url": "https://www.go-parts.com/garage/ps-1996-2000-toyota-rav4-engine-timing-belt-kit-with-water-pump",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "2000 RAV4 timing belt replacement (KBB)",
+     "url": "https://www.kbb.com/toyota/rav4/2000/timing-belt-replacement/",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "2000 Toyota RAV4 specs (Edmunds, seen in search result only)",
+     "url": "https://www.edmunds.com/toyota/rav4/2000/features-specs",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "4-door wagon, front-wheel drive",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "5-speed manual or 4-speed automatic",
+      "All Weather Guard Package standard for 2000",
+      "Base curb weight 2,712 lb (auto)"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S7"
+     ]
+    },
+    {
+     "name": "4-door wagon, 4WD",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Permanent 4WD",
+      "5-speed manual or 4-speed automatic"
+     ],
+     "src": [
+      "S3",
+      "S7",
+      "S1"
+     ]
+    },
+    {
+     "name": "2-door Soft Top, 2WD or 4WD",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "soft top (2-door)"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Shorter body, about 35 cu ft cargo vs 58 in the 4-door",
+      "5-speed manual or 4-speed automatic"
+     ],
+     "src": [
+      "S3",
+      "S7"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "4-door wagon",
+     "line": "The 4-door has the longer wheelbase and 58 cu ft of cargo vs 35 for the 2-door",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "Skip the 2-door soft top",
+     "line": "A road tester found rear access and cargo room limited and called it a step backward from the 4-door",
+     "src": [
+      "S8"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "wagon",
+     "soft top (2-door)"
+    ],
+    "cargo_cuft": {
+     "wagon_4door": 57.9,
+     "wagon_4door_behind_rear_seat": 27,
+     "soft_top_2door": 35
+    },
+    "rear_legroom_in": {
+     "wagon_4door": 34
+    },
+    "length_in": {
+     "wagon_4door": 163.8
+    },
+    "tow_lbs": 1500,
+    "tow_note": "KBB and Edmunds list 1,500 lb max; Cars.com shows none; Toyota's own figure not reached",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S2",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S13"
+     ],
+     "awd": [
+      "S3",
+      "S7"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule from Toyota's Scheduled Maintenance Guide; the guide's mileage rows were not reachable, so no intervals are listed here",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L 4-cyl (3S-FE)",
+      "type": "belt",
+      "note": "Belt-driven per parts-catalog listings; no Toyota interval reached, so none is given. Ask for proof of the last belt and water pump job",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Driver airbag inflator may rupture or underinflate (recall 20V033000)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check recall status by VIN; dealer replaces the inflator free",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Parking lock rod can break if you park in P without the parking brake (recall 00V211000, automatic)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Use the parking brake every time; ask a dealer if this recall covers the gas RAV4 VIN",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Manual 5-speed jumping out of fifth gear at high mileage (one mechanic's report)",
+      "years": [],
+      "engines": [],
+      "watch_for": "Pops out of 5th on a test drive",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Minor engine oil leaks on older, high-mileage cars",
+      "years": [],
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "watch_for": "Oil on the engine or drips under the car",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Water pump failure reported by owners (about $1,200 repair, about 80,000 mi)",
+      "years": [
+       2000
+      ],
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "watch_for": "Coolant leak, overheating; check when the timing belt was done",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Cooling system total capacity",
+      "spec": "8.1 qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "NHTSA side crash rating 5 stars for driver and passenger",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Mechanics report few problems; engine basically a Camry's (Australian-market review)",
+     "years": [],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Owners rate reliability 4.9 out of 5 across 11 Cars.com reviews",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "EPA 23 mpg combined for 2WD, 21-22 for 4WD",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil grade and capacity for the 2000 3S-FE",
+     "why": "owner's manual blocked (403); only a 1996 listing and a retailer found"
+    },
+    {
+     "fact": "All service intervals (oil, plugs, coolant, brake fluid, transmission, differentials)",
+     "why": "Toyota maintenance guide on ManualOwl returned 403; the 2001 manual is the redesigned RAV4, not this one"
+    },
+    {
+     "fact": "Timing belt interval confirmed by Toyota",
+     "why": "Go-Parts says 90,000 mi; AutoDoc (Europe) says 70,000 km; no Toyota source reached"
+    },
+    {
+     "fact": "Trim names and per-trim equipment (e.g. L Special Edition)",
+     "why": "Edmunds 403; no sourced equipment list"
+    },
+    {
+     "fact": "Soft top existence conflict",
+     "why": "Edmunds/CarGurus snippets say soft top ended; EPA and The Auto Channel list a 2000 Soft Top, kept the government source"
+    },
+    {
+     "fact": "Seat count conflict",
+     "why": "Cars.com 4dr page says 4 seats; KBB says 5, kept 5"
+    },
+    {
+     "fact": "LATCH / child seat anchors",
+     "why": "only the 2001 (new-generation) manual found; not applicable"
+    },
+    {
+     "fact": "Rear legroom and length for the 2-door",
+     "why": "no source"
+    },
+    {
+     "fact": "Recall 00V212000 (front rotors, steel wheels)",
+     "why": "NHTSA text says electric SUVs (RAV4 EV), not the gas RAV4; left out of weak points"
+    },
+    {
+     "fact": "Towing rating from Toyota",
+     "why": "KBB/Edmunds 1,500 lb; Cars.com N/A; Toyota source not reached"
+    },
+    {
+     "fact": "Cargo 35 cu ft for the 2-door",
+     "why": "only the Cars.com review; Toyota figure not found"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "no sourced prices"
+    },
+    {
+     "fact": "Timing belt 90,000 mi interval, non-interference claim and 'timing belt + water pump' big job",
+     "why": "only source was a parts seller (Go-Parts, KBB repair-estimate page); no Toyota or reputable written source; removed on review"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 12,
+    "removed": 3,
+    "fixed": 1
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2000
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2000 RAV4 spark plugs (90919-01194, replaces 90919-01195; 2.0L 3S-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-rav4-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2000 RAV4 oil filter (90915-10003 / 90915-10001, 2.0L 3S-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-rav4-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2000 RAV4 engine air filter (17801-74020, 2.0L 3S-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-rav4-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2000 RAV4 front brake pad kit (04465-42060, 2.0L 3S-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-rav4-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2000 RAV4 wiper blades (85222-42040, 85212-60090, rear 85242-30040)",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-rav4-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Interstate Batteries: M-35 (group 35, 450 CCA) for 2000 Toyota RAV4 L4/2.0L",
+     "url": "https://www.interstatebatteries.com/products/m-35/2000-toyota-rav4-l420l",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Cararac: recommended engine oil, Toyota RAV4 (1996-2000 2.0L: 5W-30, 5,000 mi / 4 months USA)",
+     "url": "https://cararac.com/engine_oil/toyota/rav4.html",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2001 RAV4 has a cabin air filter (88568-52010); no 2000 RAV4 cabin filter page (404) and the 2000 air-filter page lists none",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-rav4-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Toyota 2001 maintenance guide (SUVs): oil and filter every 5,000 or 7,500 miles; inspect pads/discs",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "oem"
+    },
+    "V1": {
+     "title": "LOUIS LAI: Oil Change on a 1998 Toyota RAV4 (1996-2000); description lists 14 mm drain plug socket, filter wrench",
+     "url": "https://www.youtube.com/watch?v=axqSUsnTDhM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "KAHZ: 2000 Toyota RAV4 Spark Plug Replacement (plug socket, anti-seize in description)",
+     "url": "https://www.youtube.com/watch?v=9wnCIEVV5VM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Lab Coat Paul: Replacing the battery in my first generation RAV4 (1:54)",
+     "url": "https://www.youtube.com/watch?v=L19pnXhTeUQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "lL7ecrM_9EQ",
+      "title": "Air filter replacement 2000 Toyota Rav4 Install Remove Replace How to",
+      "channel": "Fixing cars and stuff",
+      "views": 5154,
+      "duration_s": 167,
+      "upload": "20150601",
+      "match": "Title says 2000 Toyota RAV4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Video does the swap in under 3 minutes; padded for a first-timer",
+     "risk": {
+      "level": "low",
+      "what": "Housing lid or clips not seated, letting unfiltered air in",
+      "how_bad": "Dirt reaches the engine if the lid isn't sealed",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-74020 (now 17801-74020-83), 2.0L 3S-FE",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 1996-2000 engine air filter",
+     "skip_if": "Rarely; if the airbox is cracked or oily, have it looked at.",
+     "note": "No written tool list found; watch the video first."
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": "No cabin air filter found in Toyota's parts catalog for the 2000 RAV4; no matching gen-1 video found",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "S8: Toyota lists a cabin filter for 2001 RAV4 only; the 2000 catalog pages list none. Not stated outright in a written source",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "toyota rav4 cabin air filter",
+     "skip_if": "Not applicable: Toyota's catalog lists no cabin filter for a 2000 RAV4.",
+     "note": "Likely no cabin filter on a 2000; Toyota's catalog has none (not stated outright). Do not offer the 2001 part. Hide this card."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "YKhyxrIE_8c",
+      "title": "Toyota RAV 4 1994 2000  - how to fit wiper blades",
+      "channel": "Less4Spares",
+      "views": 1420,
+      "duration_s": 32,
+      "upload": "20160728",
+      "match": "Title says RAV4 1994-2000, covers the 1st gen"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Video is 32 seconds long",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping back onto the glass",
+      "how_bad": "Can crack a windshield; lower the arm gently",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front driver blade",
+       "spec": "Toyota 85222-42040 (now 85222-42041)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front passenger blade",
+       "spec": "Toyota 85212-60090 (now 85212-47021)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "Toyota 85242-30040",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 1996-2000 wiper blades",
+     "skip_if": "Rarely. Compare lengths with your old blades before buying.",
+     "note": "Parts page lists sizes without saying which is length, so no inches are given."
+    },
+    "battery": {
+     "video": {
+      "id": "L19pnXhTeUQ",
+      "title": "Replacing the battery in my first generation RAV4",
+      "channel": "Lab Coat Paul",
+      "views": 6343,
+      "duration_s": 114,
+      "upload": "20231221",
+      "match": "Title says first generation RAV4; description says 1996-2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Video is under 2 minutes; terminals and hold-down need basic hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting the wrench across the positive terminal, or reversing cables",
+      "how_bad": "Sparks or blown fuses; clock and radio presets reset",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35, 12V flooded top-post (Interstate M-35: 450 CCA)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "Terminals badly corroded or the tray rusted through.",
+     "note": "Batteries are heavy; a local store is usually a better buy than eBay."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "4EIW-SYsqQo",
+      "title": "FRONT BARKE PADS & ROTORS (1995-2000 TOYOTA RAV4)",
+      "channel": "BARRICADE GARAGE",
+      "views": 24686,
+      "duration_s": 228,
+      "upload": "20191024",
+      "match": "Title names 1995-2000 RAV4; description says 1999"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Video is under 4 minutes but needs jack, stands and caliper work",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts not re-tightened, or pedal not pumped before driving",
+      "how_bad": "Brake failure; this is a safety job",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-42060 (now 04465-42120), 2.0L 3S-FE",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 1996-2000 front brake pads",
+     "skip_if": "First brake job, or grinding, soft pedal or fluid leaks: use a shop.",
+     "note": "Bolt sizes and torque left out: no written source found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9wnCIEVV5VM",
+      "title": "2000 Toyota RAV4 Spark Plug Replacement (Easy DIY",
+      "channel": "KAHZ",
+      "views": 4931,
+      "duration_s": 310,
+      "upload": "20200403",
+      "match": "Title says 2000 Toyota RAV4"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Video is about 5 minutes; description lists plug socket and anti-seize",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping debris into the cylinder",
+      "how_bad": "Stripped aluminum head is an expensive repair",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "t": "Anti-seize",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed)",
+       "spec": "Toyota 90919-01194 (replaces 90919-01195), 2.0L 3S-FE",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 1996-2000 spark plugs 2.0L",
+     "skip_if": "Plugs never changed at 100K+ miles: a seized plug can strip the head.",
+     "note": "Gap and torque not found in a written source; check the plug box."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No 1996-2000 RAV4 bulb-change video found; results were 2001+ or upgrade videos",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "No sourced fitment or matching video",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "toyota rav4 1996-2000 headlight bulb",
+     "skip_if": "Not enough sourced data; keep the card generic.",
+     "note": "Bulb type and part number unconfirmed."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "axqSUsnTDhM",
+      "title": "Oil Change on a 1998 Toyota RAV4 (1996-2000)",
+      "channel": "LOUIS LAI",
+      "views": 36490,
+      "duration_s": 208,
+      "upload": "20200226",
+      "match": "Title says 1998 Toyota RAV4 (1996-2000)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Video is 3.5 minutes; needs a socket, drain pan and filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Old filter gasket stuck on the engine (double gasket), or overfilling",
+      "how_bad": "Leak or low oil can wreck the engine",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket (drain plug)",
+       "src": [
+        "V1"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V1"
+       ]
+      },
+      {
+       "t": "Drain pan",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "5W-30, about 3.9-4.1 L service fill; check the dipstick",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 or 90915-10001, 2.0L 3S-FE",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 1996-2000 oil filter",
+     "skip_if": "Stripped drain plug or an oil leak: see a shop.",
+     "note": "Toyota's 2001 guide lists oil and filter every 5,000 or 7,500 miles (S9)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "4.3 qt fill and drain plug torque",
+     "why": "video description only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt sizes and torque",
+     "why": "video-only / no written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source states it; no gen-1 video"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "video 'rav4 cabin filter' (Rns4paT1h7s)",
+     "why": "conflicts with Toyota catalog; unverified"
+    },
+    {
+     "job": "battery",
+     "fact": "Toyota part 28800-74120 / 46B24L(S)",
+     "why": "listing mixes gen-1 and gen-2 engines"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths in inches",
+     "why": "parts page does not label length"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Toyota 90080-81041 bulb part",
+     "why": "not on the cited S1 page; unverified"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g2": {
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2003 RAV4 spark plugs (90919-01210 / 90919-01237, 1AZ-FE and 2AZ-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2003 RAV4 oil filter (90915-10004, superseded by 90915-YZZF1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2003 RAV4 engine air filter (17801-28010, 2.0L and 2.4L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2003 RAV4 cabin air filter (88568-52010)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2003 RAV4 batteries (listing mixes sizes; not used for specs)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2003 RAV4 headlight bulbs (90981-13055 listed as 12V 60/55W halogen)",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-rav4-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Cararac: RAV4 2001-2005 oil (not used; dropped)",
+     "url": "https://cararac.com/engine_oil/toyota/rav4.html",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Wikipedia: Toyota AZ engine (1AZ-FE in 2000-2003 RAV4, 2AZ-FE from 2004)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_AZ_engine",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Stumpr1: 2001-2005 RAV4 engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=EzjufJtYkIc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "DIYGuy: 2001-2005 RAV4 cabin filter (video + description, shown on a 2004)",
+     "url": "https://www.youtube.com/watch?v=Bl-Ducr_Mu8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIYBigGuy: RAV4 2001-2005 wiper blades (video + description)",
+     "url": "https://www.youtube.com/watch?v=GZmV2iB0rEE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Gearmo Auto: 2001-2004 RAV4 battery replacement (video + description)",
+     "url": "https://www.youtube.com/watch?v=UUzx0Jo-h4E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "The Burnout Show: front brakes on a 2003 RAV4 (video + captions)",
+     "url": "https://www.youtube.com/watch?v=wLT_s1GIExg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Legit Racecraft: 00-05 RAV4 spark plug change (video + description)",
+     "url": "https://www.youtube.com/watch?v=mv5CKfJQgOU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Second Hand TV: 2001-2005 RAV4 headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=PHj2E2SItFQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DIYBigGuy: 2001-2005 RAV4 oil change (video + description)",
+     "url": "https://www.youtube.com/watch?v=DXrqbaF-vBI",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "Cars You Can Fix: 2004-2005 RAV4 2.4L oil and filter change (video + description)",
+     "url": "https://www.youtube.com/watch?v=LmHFZLIpDlA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "EzjufJtYkIc",
+      "title": "2001-2005 Toyota Rav4. How to change the Engine Air Filter, Transmission SL2 Solenoid Information.",
+      "channel": "Stumpr1",
+      "views": 8849,
+      "duration_s": 532,
+      "upload": "20210402",
+      "match": "Title says 2001-2005 Toyota RAV4"
+     },
+     "video_note": "Video does not say which engine; both use one filter number per S3.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: two spring clips on the left, cover pops forward, filter slides out; no tools named",
+     "risk": {
+      "level": "low",
+      "what": "Cover not clipped fully shut, or dirt left in the airbox",
+      "how_bad": "Unfiltered air; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (two spring clips)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-28010 (2.0L and 2.4L)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "Almost never; this is a no-tools job.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Bl-Ducr_Mu8",
+      "title": "2001-2005 Toyota RAV4 -How to change the Cabin Filter",
+      "channel": "DIYGuy",
+      "views": 5703,
+      "duration_s": 189,
+      "upload": "20220108",
+      "match": "Title and description say 2001-2005 RAV4 (shown on a 2004)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: no tools needed; filter is behind the passenger-side glove compartment",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or buying an engine filter by mistake",
+      "how_bad": "A cracked tab; buy the cabin type",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 88568-52010 (2003 listing); video uses FRAM CF10139",
+       "src": [
+        "S4",
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "Almost never; this is a no-tools job.",
+     "note": "Part is listed for 2003; other years not checked."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GZmV2iB0rEE",
+      "title": "Toyota Rav4 2001-2005 Changing out windshield wiper blades. Easy DIY. Front and rear blades.",
+      "channel": "DIYBigGuy",
+      "views": 4482,
+      "duration_s": 188,
+      "upload": "20241124",
+      "match": "Title says RAV4 2001-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: front and rear blades in about 3 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Sizes not sourced; measure your old blades or check the fitment guide",
+       "src": []
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Almost never; this is a no-tools job.",
+     "note": "Front and rear blades; sizes not confirmed in a written source, so compare to your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "UUzx0Jo-h4E",
+      "title": "2001-2004 rav 4 battery replacement",
+      "channel": "Gearmo Auto",
+      "views": 89358,
+      "duration_s": 125,
+      "upload": "20151222",
+      "match": "Title says 2001-2004 RAV4; description says 2001-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: short 2-minute video; our time estimate adds terminal cleaning and hold-down removal",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a tool between both terminals, or losing radio and clock memory",
+      "how_bad": "Sparks or a reset radio; remove the negative cable first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size not sourced; match your old battery or check the fitment guide",
+       "src": []
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are corroded or the hold-down is rusted through, let a shop handle it.",
+     "note": "Match your old battery before buying; no written size source found."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "wLT_s1GIExg",
+      "title": "Replacing Front Brakes on a 2003 Toyota Rav4 - Burnout Tutorials",
+      "channel": "The Burnout Show",
+      "views": 8246,
+      "duration_s": 571,
+      "upload": "20230614",
+      "match": "Title says 2003 Toyota RAV4"
+     },
+     "video_note": "Shows pads and rotors together on a 2003 (2.0L); later years not confirmed to match.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 9-minute video with jack, wheel off, caliper and bracket bolts, and rotor swap",
+     "risk": {
+      "level": "high",
+      "what": "Bolts not tightened right, pads in backwards, or caliper left hanging by the hose",
+      "how_bad": "Brake failure or a damaged brake line; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket (caliper slide bolts)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "17 mm socket (caliper bracket bolts)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack, jack stands, lug wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease for the slide pins",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Pad number not sourced; match by VIN or old pad",
+       "src": []
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have not done brakes before, or a bolt or pin is seized, pay a shop.",
+     "note": "Torque for caliper and wheel bolts not sourced from a manual; use a repair manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mv5CKfJQgOU",
+      "title": "00 - 05 Rav4 Spark Plug Change",
+      "channel": "Legit Racecraft",
+      "views": 67335,
+      "duration_s": 633,
+      "upload": "20150930",
+      "match": "Title says 00-05 RAV4"
+     },
+     "video_note": "Video does not say which engine (2.0L 1AZ-FE in 2001-03, 2.4L 2AZ-FE in 2004-05); check yours.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      120
+     ],
+     "basis": "V6: 10-minute video that removes parts to reach the plugs",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug in the aluminum head",
+      "how_bad": "A stripped head can cost hundreds to fix",
+      "src": [
+       "V6",
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and ratchet (size not sourced)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90919-01210 or 90919-01237 (both listed for 1AZ-FE and 2AZ-FE, 2003); 4 cylinders so 4 plugs",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs have never been changed and are 100K+ miles old, a shop can handle a stuck plug.",
+     "note": "Gap and torque not found in a written source; check a manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PHj2E2SItFQ",
+      "title": "2001-2005 Toyota RAV4 Headlight Bulb Replacement",
+      "channel": "Second Hand TV",
+      "views": 64914,
+      "duration_s": 53,
+      "upload": "20190618",
+      "match": "Title says 2001-2005 RAV4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V7: 53-second video",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "Oil from skin shortens bulb life; buy a new bulb",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "12V 60/55W halogen (Toyota 90981-13055); trim and engine may differ",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12V 60/55W headlight bulb",
+     "skip_if": "If the housing is cracked or fogged, replace the lamp, not the bulb.",
+     "note": "Toyota lists several bulb numbers by trim; compare to your old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DXrqbaF-vBI",
+      "title": "2001-2005 RAV4 Fast Oil Change DIY. Amazingly easy - love the Engineering in these Cars!",
+      "channel": "DIYBigGuy",
+      "views": 1607,
+      "duration_s": 341,
+      "upload": "20251229",
+      "match": "Title says 2001-2005 RAV4"
+     },
+     "video_note": "For the 2.4L (2004-05) there is also a longer video: Cars You Can Fix, LmHFZLIpDlA, 19K views.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 6-minute video, 14 mm socket and a 64 mm filter wrench; our time adds draining",
+     "risk": {
+      "level": "medium",
+      "what": "Overtight or loose drain plug, or a double gasket on the filter",
+      "how_bad": "An oil leak or engine damage if it runs low",
+      "src": [
+       "V8",
+       "V9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "64 mm oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan and fresh oil (grade and amount: see owner's manual)",
+       "src": [
+        "V8",
+        "V9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10004 (now 90915-YZZF1)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter 90915-YZZF1",
+     "skip_if": "If you cannot lift the car safely, a quick-lube shop is cheap.",
+     "note": "Drain plug torque, oil grade and capacity not sourced from a manual; use the owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter torque",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper, bracket and wheel torque, pad part number",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal and hold-down socket sizes",
+     "why": "No source found"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota maintenance schedule PDFs for 2001-2005",
+     "why": "403 or unreadable PDF"
+    },
+    {
+     "job": "all",
+     "fact": "Captions for spark plug, battery, oil videos",
+     "why": "YouTube rate-limited captions (429) or none"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "22 in / 19 in / 12 in sizes",
+     "why": "Only source was a product listing in a video description"
+    },
+    {
+     "job": "battery",
+     "fact": "JIS 65D23L / 46B24L(S) / 80D26L sizes",
+     "why": "Source listing mixes sizes for different trims; no single size confirmed"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "5W-30 and 4.2 L / 3.8 L fill",
+     "why": "Only a reference site (Cararac); fill amount is buyer-actionable, needs owner's manual"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "01210 alone as the 2.0L/2.4L plug",
+     "why": "Parts listing shows two numbers (01210 and 01237); both kept"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 4,
+    "fixed": 2
+   }
+  },
+  "g3": {
+   "years": [
+    2006,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2010 RAV4 spark plugs (90919-01247, 90919-01233)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2010 RAV4 oil filter (04152-31090, now 04152-YZZA1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2010 RAV4 engine air filter by engine",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2010 RAV4 cabin air filter (87139-02090)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2010 RAV4 wiper blades (85222-24080, 85212-35071, rear 85242-02040)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2010 RAV4 front brake pads (04465-xxxxx kits)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2010 RAV4 headlamp bulbs (90981-13047, 90981-13075)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2010 RAV4 batteries (28800-54020, 28800-28080)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-rav4-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "This Guy Productions: 2009-2012 RAV4 air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=NipbqYyyngQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2006-2012 RAV4 (video + description: no tools)",
+     "url": "https://www.youtube.com/watch?v=2tOqjth80F4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: wiper blade 2006-2012 RAV4 (video + description: no tools)",
+     "url": "https://www.youtube.com/watch?v=cIuNoQTrB2g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Homeowner Repair: battery 2006-2012 RAV4 (video + description: simple hand tools)",
+     "url": "https://www.youtube.com/watch?v=VLFt_JS8UD4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Valley Mobile Automotive: front pads and rotors 2006-2012 RAV4 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=wmHvBM1W1qE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MasterJacks: 2006-2012 RAV4 4-cyl spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=f2uBP8F3Gdo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: headlight assemblies 2006-2012 RAV4 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=ok_Y_rEaWXo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Espanglish Garage: 2.5L RAV4 oil and filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=uV5GYWyJOBE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NipbqYyyngQ",
+      "title": "2009 to 2012 Toyota Rav4 Air Filter Change",
+      "channel": "This Guy (This Guy Productions)",
+      "views": 96492,
+      "duration_s": 313,
+      "upload": "20170129",
+      "match": "Title says 2009 to 2012 RAV4 (3rd gen, 2.5L years)"
+     },
+     "video_note": "Video covers 2009-2012 only; 2006-2008 (2.4L) uses a different filter number, check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: a 5-minute video; the airbox is a simple clip-and-lift job (our rating)",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut or a clip left loose",
+      "how_bad": "Unfiltered air gets in; reseat it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.4L (2006-2008)",
+       "spec": "Toyota 17801-31120",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2.5L and 3.5L",
+       "spec": "Toyota 17801-AD010 or 17801-31120 (page lists both)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 engine air filter 17801-31120",
+     "skip_if": "If the airbox is cracked or the clips are broken, have it checked.",
+     "note": "Part numbers are from the 2010 listing; the page says to confirm by VIN.",
+     "torque": []
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2tOqjth80F4",
+      "title": "How To Replace Cabin Air Filter 2006-2012 Toyota RAV4",
+      "channel": "TRQ",
+      "views": 95002,
+      "duration_s": 196,
+      "upload": "20211026",
+      "match": "Title and description say 2006-2012 RAV4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: 3-minute video; description says no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or installing the filter backwards",
+      "how_bad": "Weak airflow or a bent clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-02090 (listed for 2.4L, 2.5L, 3.5L on the 2010 page)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 cabin air filter 87139-02090",
+     "skip_if": "Almost never; a shop charges more than the part.",
+     "note": null,
+     "torque": []
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "cIuNoQTrB2g",
+      "title": "How to Replace Wiper Blade 2006-2012 Toyota Rav4",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 76749,
+      "duration_s": 126,
+      "upload": "20190917",
+      "match": "Description says 2006-2012 RAV4, done on a 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 2-minute video; no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Letting the arm snap back onto the glass",
+      "how_bad": "Can crack the windshield, so hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front driver blade",
+       "spec": "Toyota 85222-24080 (OEM)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front passenger blade",
+       "spec": "Toyota 85212-35071 (OEM)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "Toyota 85242-02040 (OEM)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 wiper blades 2006-2012",
+     "skip_if": "Almost never; this is not a shop job.",
+     "note": "Blade lengths in inches not sourced; use the OEM numbers or a fitment finder.",
+     "torque": []
+    },
+    "battery": {
+     "video": {
+      "id": "VLFt_JS8UD4",
+      "title": "How To change Toyota Rav4 Battery 2006-2012",
+      "channel": "Homeowner Repair",
+      "views": 59842,
+      "duration_s": 346,
+      "upload": "20220307",
+      "match": "Title says 2006-2012 RAV4"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 6-minute video; description says simple hand tools in a driveway (our rating)",
+     "risk": {
+      "level": "medium",
+      "what": "Touching tools across terminals or reversing the cables",
+      "how_bad": "Sparks or electronics damage; radio and clock reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Simple hand tools (the description does not name sizes)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "OEM battery",
+       "spec": "Toyota 28800-28080 (listing note: 80D26L) or 28800-54020; group size not stated",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 battery 2006-2012",
+     "skip_if": "If terminals are corroded solid or the battery is swollen or leaking.",
+     "note": "Group size not sourced; confirm with a store fitment lookup.",
+     "torque": []
+    },
+    "brake-pads": {
+     "video": {
+      "id": "wmHvBM1W1qE",
+      "title": "2006-2012 Toyota Rav4 Front Brakes Pads and Rotor Replacement How To",
+      "channel": "Valley Mobile Automotive",
+      "views": 58164,
+      "duration_s": 344,
+      "upload": "20240314",
+      "match": "Title says 2006-2012 RAV4, done on a 2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 6-minute video; description lists a caliper piston tool and torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pads fitted wrong",
+      "how_bad": "Brake failure risk; the car must be on stands",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet and socket set, impact wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner, caliper grease, anti-seize",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-42180 (listed for 2.4L, 2.5L, 3.5L); others 04465-02230, 04465-42160",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 front brake pads 2006-2012",
+     "skip_if": "If you have never done brakes, a shop is the safe call, or if rotors are worn out.",
+     "note": "Torque specs left out: no written source found.",
+     "torque": []
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "f2uBP8F3Gdo",
+      "title": "2006-2012 Rav4: Spark Plug Replacement",
+      "channel": "MasterJacks",
+      "views": 72022,
+      "duration_s": 215,
+      "upload": "20180214",
+      "match": "Description says 2006-2012 RAV4 with a 4-cyl engine"
+     },
+     "video_note": "Video is for the 4-cylinder only. The 3.5L V6 is not covered.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: 3.5-minute video; plugs are easy to reach on the 4-cyl",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or damaging a coil",
+      "how_bad": "A stripped head is a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket (magnetic), ratchet, anti-seize, dielectric grease",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90919-01247 or 90919-01233 (both listed for 2.4L, 2.5L, 3.5L; confirm by VIN)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 spark plugs 90919-01233",
+     "skip_if": "If it is the V6, or the plugs have never been changed (stuck plugs can strip the head).",
+     "note": "Gap and torque are only in video text, so left out.",
+     "torque": []
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ok_Y_rEaWXo",
+      "title": "How To Replace Headlights 2006-2012 Toyota Rav4",
+      "channel": "TRQ",
+      "views": 180730,
+      "duration_s": 623,
+      "upload": "20210628",
+      "match": "Title and description say 2006-2012 RAV4"
+     },
+     "video_note": "This video replaces the whole headlight assembly, not just the bulb.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "V7: 10-minute video; description lists 10 mm socket, trim tools, screwdriver",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a trim clip or touching the bulb glass",
+      "how_bad": "A few dollars of clips",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket with extensions, extendable magnet",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Flat blade screwdriver and trim tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Headlamp bulbs (OEM)",
+       "spec": "Toyota 90981-13047 and 90981-13075; page does not say low or high",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 headlight bulb 2006-2012",
+     "skip_if": "If the lens is hazy or cracked (replace the assembly) or the bulb socket is melted.",
+     "note": "Bulb type codes (9005/9006 etc.) not sourced.",
+     "torque": []
+    },
+    "oil-filter": {
+     "video": {
+      "id": "uV5GYWyJOBE",
+      "title": "2006-2012 Toyota RAV4 Oil & Filter Replacement - Dirty Oil? Complete DIY Guide 2.5L",
+      "channel": "Espanglish Garage",
+      "views": 24886,
+      "duration_s": 490,
+      "upload": "20251031",
+      "match": "Title and description say 2.5L RAV4 (2009-2012)"
+     },
+     "video_note": "Video is the 2.5L (2009-2012); the 2006-2008 2.4L and the 3.5L V6 differ, check your engine.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 8-minute video; description lists 14 mm socket, filter wrench, drain pan",
+     "risk": {
+      "level": "medium",
+      "what": "A loose drain plug or a double gasket on the filter",
+      "how_bad": "A leak; engine damage if oil runs out",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket and wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, torque wrench, gloves",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil filter element",
+       "spec": "Toyota 04152-31090 (now 04152-YZZA1); listed for 2.4L, 2.5L, 3.5L",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 oil filter 04152-YZZA1",
+     "skip_if": "If you cannot get under the car safely or cannot dispose of the old oil.",
+     "note": "Oil grade, capacity and drain plug torque are only in the video, so left out.",
+     "torque": []
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Toyota maintenance PDF (T-MMS-10RAV4)",
+     "why": "403 from assets.sia.toyota.com"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade, capacity, drain plug torque",
+     "why": "only stated in a video description"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "only in video descriptions"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque",
+     "why": "no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size and CCA",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type codes",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths in inches",
+     "why": "no written source; web search cap reached"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 40,
+    "removed": 0,
+    "fixed": 6
+   }
+  },
+  "g4": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2015 RAV4 spark plugs (90919-01233, 90919-01259)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2015 RAV4 oil filter (04152-31090, 04152-0V010, now 04152-YZZA1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2015 RAV4 engine air filter (17801-0V020, 17801-37021)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2015 RAV4 cabin air filter (87139-07020, 87139-50100)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2015 RAV4 wiper blades (85222-42120, 85212-42130, rear 85242-42040)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2015 RAV4 front brake pad kits (04465-42200, 04465-0R031 and others)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2015 RAV4 headlamp bulbs (90981-13092, 90981-13102)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2015 RAV4 12V battery (28800-21171, S46B24R)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-rav4-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Cararac: recommended engine oil, Toyota RAV4 (2.5 L XA40: 0W-20 only, 4.4 L service fill)",
+     "url": "https://cararac.com/engine_oil/toyota/rav4.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "SkyShadow Media: RAV4 2013-2018 engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=_0-Kra-BGdo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive: 2014-2018 RAV4 cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=9v_dnTVhtmI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: RAV4 2013-2018 wiper blades front and rear (video + description, sizes 26/16/10 in)",
+     "url": "https://www.youtube.com/watch?v=uNZs00JWIjU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Hawk83rd: 2015 RAV4 battery replacement (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=kGYrfgoLC2c",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Dan the Fix it Man: 2013-2018 RAV4 front brake pads and rotors (video + description)",
+     "url": "https://www.youtube.com/watch?v=AlbUn-fJkDw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Talking Shop 716: 2013-2018 RAV4 2.5L spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=nufIL4qrcwQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mike Barker: 2013-2018 RAV4 headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=TGe7qiflDqQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: engine oil change 2013-2018 RAV4 (video + description tool list, 48 min pro estimate)",
+     "url": "https://www.youtube.com/watch?v=9GNy1CeOnn8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "_0-Kra-BGdo",
+      "title": "How To Change Engine Air Filter | Toyota RAV4 (2013-2018) - EASY DIY",
+      "channel": "SkyShadow Media",
+      "views": 75233,
+      "duration_s": 201,
+      "upload": "20200610",
+      "match": "Title and description say 2013-2018 RAV4 (filmed on a 2018)"
+     },
+     "video_note": "Shows a 2018; Toyota lists more than one filter number, so match yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: a 3.5 min video of a simple housing swap; the description lists only a generic tool set.",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully latched, or the lid left loose",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed in the video (a generic tool set is only linked in the description)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0V020 or 17801-37021 for the 2015 RAV4 (list varies by engine); the video uses a Fram CA10677 for 2013-2018",
+       "src": [
+        "S3",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0V020 engine air filter",
+     "skip_if": "If the housing is cracked or the filter is oily, have a shop look.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "9v_dnTVhtmI",
+      "title": "How To Replace 2014 - 2018 Toyota RAV4 Cabin Air filter - Change Replacement Filter Location",
+      "channel": "PYR Automotive",
+      "views": 45272,
+      "duration_s": 209,
+      "upload": "20231017",
+      "match": "Title and description list 2014-2018 RAV4"
+     },
+     "video_note": "Does not list 2013; the steps should match, but that was not confirmed.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 3.5 min video; the filter sits behind the glovebox.",
+     "risk": {
+      "level": "low",
+      "what": "Pulling the glovebox too hard or putting the filter in backwards",
+      "how_bad": "A broken glovebox clip or weak airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown; the filter is behind the glovebox",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-07020 (4-cyl 2.5 L, 2015) or 87139-50100 (more engines incl. V6); match by VIN",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07020 cabin air filter",
+     "skip_if": "Never; it is the easiest job on the list.",
+     "note": "Mind the airflow arrow when you install it."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "uNZs00JWIjU",
+      "title": "Toyota RAV4 (2013-2018): How To Replace Windshield Wiper Blades (Front And Rear)?",
+      "channel": "Morozov Automotive",
+      "views": 346819,
+      "duration_s": 103,
+      "upload": "20201118",
+      "match": "Title says 2013-2018 RAV4, front and rear"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: a 1.7 min video covering front and rear, no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Dropping the bare arm on the glass",
+      "how_bad": "A chipped or cracked windshield; lay a towel under the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wipers",
+       "spec": "Toyota driver 85222-42120, passenger 85212-42130 (match by VIN)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "Toyota 85242-42040",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 wiper blades 2013-2018",
+     "skip_if": "If the arm itself is bent or rusty, a shop can swap it.",
+     "note": "Blade lengths are left out: the only source for them was a video description. Measure your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "kGYrfgoLC2c",
+      "title": "2015 Toyota RAV4 Battery Replacement",
+      "channel": "Hawk83rd (The Repairman)",
+      "views": 56448,
+      "duration_s": 451,
+      "upload": "20200216",
+      "match": "Title says 2015 RAV4 (in this generation)"
+     },
+     "video_note": "Another video (Virar Automotive, 2013-2018) says Group 35. Check your old battery.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "V4: 7.5 min video; the description lists a nut driver, 10 mm wrench and terminal cleaning brush.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a wrench between the positive terminal and metal, or reversing the cables",
+      "how_bad": "Sparks or a short; take the negative off first, put it on last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm ratcheting wrench and nut driver (description)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Terminal cleaning brush",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12 V battery",
+       "spec": "Toyota 28800-21171 (2.5 L, 2015; manufacturer note S46B24R) or 28800-28100; match by VIN",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 battery 28800-21171",
+     "skip_if": "If it is a Hybrid, or you need the radio and clock settings kept, ask a shop.",
+     "note": "Radio and clock settings may reset. Which listing fits which trim was not stated; match by VIN."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AlbUn-fJkDw",
+      "title": "2013 - 2018 TOYOTA RAV4 - Replacing Front Brake Pads & Rotors - Easy DIY!",
+      "channel": "Dan the Fix it Man",
+      "views": 133855,
+      "duration_s": 1017,
+      "upload": "20230418",
+      "match": "Title says 2013-2018 RAV4"
+     },
+     "video_note": "The channel says Japan-built and XLE AWD cars have 296 mm rotors; Canada/China-built have 275 mm, with different pads. Check yours.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 17 min video by someone who has done it; jack stands, 14 mm and 17 mm sockets, torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Under-tightened caliper bolts, a stuck bolt, or a jack-stand slip",
+      "how_bad": "Brake failure or injury; use the manual's torque numbers",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket or wrench (caliper slide pin bolts)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "17 mm socket or breaker bar (caliper bracket bolts)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack stands, caliper hanger, brake pad spreader",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-42200, 04465-0R031 (2.5 L only) and others; fitment varies, so match by VIN",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "RAV4 front brake pads 2013-2018",
+     "skip_if": "If this is your first brake job, or the bolts are stuck or rusty, pay a shop.",
+     "note": "Torque numbers are left out: no manual or written source was found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "nufIL4qrcwQ",
+      "title": "Toyota Rav4 Spark Plug Replacement 2013-2018 2.5L",
+      "channel": "Talking Shop 716",
+      "views": 27975,
+      "duration_s": 426,
+      "upload": "20240721",
+      "match": "Title says 2013-2018 RAV4 2.5L"
+     },
+     "video_note": "2.5 L four-cylinder only.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: description says under 10 min start to finish; 10 mm and 5/8 in plug socket. First-timers take longer.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one",
+      "how_bad": "Damaged head threads; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (coil bolts)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket with ratchet",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Medium extension",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5 L (need 4)",
+       "spec": "Toyota 90919-01233 or 90919-01259 (2.5 L only)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01233 spark plug",
+     "skip_if": "If the plugs have never been changed on a high-mileage car, a stuck plug can strip the head.",
+     "note": "Plug torque is left out: no non-video source was found."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "TGe7qiflDqQ",
+      "title": "How to Change 2013-2018 Toyota Rav4 Headlight Bulb!",
+      "channel": "Mike Barker",
+      "views": 917292,
+      "duration_s": 262,
+      "upload": "20170731",
+      "match": "Title says 2013-2018 RAV4"
+     },
+     "video_note": "Description links different bulbs for 2013-2015 and 2016-2018. Check which you have.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: 4.4 min video; the description says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb",
+      "how_bad": "Bulb can burn out sooner; wipe it with a clean cloth",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulbs (sold in pairs)",
+       "spec": "Toyota 90981-13092 (low beam, 12 V 60 W halogen) and 90981-13102 (12 V 55 W; beam not stated), 2015 LE, Limited, SE, XLE 2.5 L",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota RAV4 headlight bulb 2013-2018",
+     "skip_if": "If your trim has LED headlights, there is no bulb to swap; see a dealer.",
+     "note": "Which beam each Toyota number is was not stated. LED trims were not checked."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9GNy1CeOnn8",
+      "title": "How to Change Engine Oil 2013-2018 Toyota RAV4",
+      "channel": "TRQ",
+      "views": 75385,
+      "duration_s": 505,
+      "upload": "20241010",
+      "match": "Title says 2013-2018 RAV4 (2.5 L)"
+     },
+     "video_note": "Gas 2.5 L only. The Hybrid is not covered.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V8: 8.4 min video; TRQ's pro estimate is 48 min; needs a 14 mm socket and an oil filter socket.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the drain plug or filter cap, or a doubled seal",
+      "how_bad": "Oil leak or engine damage; check the level after",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket/wrench (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter socket (cartridge housing)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "3/8 in ratchet and torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "0W-20, about 4.4 L (about 4.65 qt) service fill with filter",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter element",
+       "spec": "Toyota 04152-YZZA1 (replaces 04152-31090 and 04152-0V010)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "04152-YZZA1 oil filter",
+     "skip_if": "If the drain plug is stuck or stripped, a shop is cheaper than a new pan.",
+     "note": "Cartridge filter in a housing, not a spin-on can. Plug and cap torque left out: no written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Drain plug, brake caliper, wheel, plug and battery clamp torque numbers",
+     "why": "only in videos; no manual or written source opened (Toyota guide PDF returned 403)"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 35 vs S46B24R conflict",
+     "why": "only Toyota's S46B24R is a listed spec; the video number is a note"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type names (H11, 9005) per year",
+     "why": "no source opened names them"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad and rotor sizes by build plant",
+     "why": "kept as a video note only"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Haynes step guide",
+     "why": "URL 404"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths 26 / 16 / 10 in",
+     "why": "only in a video description; Toyota Parts Deal page lists no lengths"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g5": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2021 RAV4 Warranty & Maintenance Guide (official; intervals, 0W-16 oil note)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-21RAV4/pdf/T-MMS-21RAV4.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2019 RAV4 spark plugs (90919-01289, 2.5L, qty 4)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2019 RAV4 oil filter (90915-10009, superseded by 90915-YZZN1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2019 RAV4 engine air filter (17801-F0050 / F0020 / 77050)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2019 RAV4 cabin air filter (87139-0R030 / 87139-58010)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2019 RAV4 wiper blades and refills (part numbers, no lengths)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2019 RAV4 brake pad sets (front 04465-0E060, rear 04466-02380)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2019 RAV4 bulbs (fog 90981-13090; no headlight bulb listed)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Toyota Parts Deal: 2019 RAV4 batteries (28800-xxxxx, no group size stated)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-rav4-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Morozov Automotive: RAV4 2019-2025 engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=37qMcXMbFPo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Morozov Automotive: RAV4 2019-2025 cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=WMoo2bKGxEw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: RAV4 2019-2025 wiper blades (video + description, sizes)",
+     "url": "https://www.youtube.com/watch?v=fBeDPmlV6CI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Morozov Automotive: RAV4 2019-2025 12V battery, non-hybrid (video + description)",
+     "url": "https://www.youtube.com/watch?v=KkWaO9JawGA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Morozov Automotive: RAV4 2019-2025 front brake pads and rotors (video + description)",
+     "url": "https://www.youtube.com/watch?v=i04Kfrin7xc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Morozov Automotive: RAV4 2019-2025 spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=u5-nbitMu98",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Montuams Auto Service: 2019 Toyota RAV4 headlight replacement (video; empty description)",
+     "url": "https://www.youtube.com/watch?v=zRP3b1sYVrU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Throttle-On John: oil change 2019-2025 RAV4 (video + description)",
+     "url": "https://www.youtube.com/watch?v=qzsWd00Drxg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "37qMcXMbFPo",
+      "title": "Toyota RAV4 (2019-2025): Engine Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 153139,
+      "duration_s": 91,
+      "upload": "20190601",
+      "match": "Title and description list 2019-2025 RAV4"
+     },
+     "video_note": "Gas and hybrid use different filters (see parts); the video does not show tools.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in 91 seconds. S1: Toyota says replace at 30,000 miles / 36 months.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not latched or air sensor plug left loose",
+      "how_bad": "Unfiltered air or a check-engine light; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, non-hybrid",
+       "spec": "Toyota 17801-F0050",
+       "src": [
+        "V1",
+        "S4"
+       ]
+      },
+      {
+       "p": "Engine air filter, hybrid",
+       "spec": "Toyota 17801-F0020 (video says hybrid; S4 lists it for CNZ/CNX codes)",
+       "src": [
+        "V1",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "17801-F0050 engine air filter",
+     "skip_if": "If the filter is oily or the box is cracked, have a shop look.",
+     "note": "Video says F0050 is non-hybrid and F0020 is hybrid; S4 does not say. Confirm by VIN before buying."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WMoo2bKGxEw",
+      "title": "Toyota RAV4 (2019-2025): Cabin Air Filter Replacement. Easy DIY!",
+      "channel": "Morozov Automotive",
+      "views": 344592,
+      "duration_s": 71,
+      "upload": "20190601",
+      "match": "Title and description list 2019-2025 RAV4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video does it in 71 seconds. S1: replace every 30,000 miles / 36 months.",
+     "risk": {
+      "level": "low",
+      "what": "Filter put in backwards or glovebox clip forced",
+      "how_bad": "Weak airflow or a cheap clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-0R030 (standard)",
+       "src": [
+        "V2",
+        "S5"
+       ]
+      },
+      {
+       "p": "Cabin air filter, charcoal",
+       "spec": "Toyota 87139-58010",
+       "src": [
+        "V2",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "87139-0R030 cabin air filter",
+     "skip_if": "If airflow stays weak with a new filter, the blower needs a shop.",
+     "note": "S1: heavy traffic or dusty roads may need it sooner."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "fBeDPmlV6CI",
+      "title": "Toyota RAV4 (2019-2025): Windshield Wiper Blades Removal And Installation.",
+      "channel": "Morozov Automotive",
+      "views": 333218,
+      "duration_s": 150,
+      "upload": "20191008",
+      "match": "Title and description list 2019-2025 RAV4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in 2.5 minutes. S1: Toyota says inspect wipers at every service.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass",
+      "how_bad": "A cracked windshield, so hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wipers",
+       "spec": "Driver 26 in, passenger 16 in (video description)",
+       "src": [
+        "V3"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "12 in (video description)",
+       "src": [
+        "V3"
+       ]
+      },
+      {
+       "p": "OEM blade numbers",
+       "spec": "Driver 85222-42180, passenger 85212-42190, rear 85242-0R070",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Only if the arm is bent or the motor is slow.",
+     "note": "Sizes come from the video description; check the old blade's length."
+    },
+    "battery": {
+     "video": {
+      "id": "KkWaO9JawGA",
+      "title": "Toyota RAV4 (2019-2025): 12-Volt Battery Replacement (Non-hybrid).",
+      "channel": "Morozov Automotive",
+      "views": 194361,
+      "duration_s": 248,
+      "upload": "20201003",
+      "match": "Title and description list 2019-2025 non-hybrid RAV4"
+     },
+     "video_note": "Non-hybrid only; the hybrid 12V is a different job.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: video is 4 minutes; steps use 10 mm and 12 mm sockets.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a tool across both terminals, or losing radio and clock settings",
+      "how_bad": "Sparks or a shorted tool; reset settings",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and ratchet (terminals)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "12 mm socket with extension (base bracket bolt)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery, non-hybrid",
+       "spec": "BCI group 47 (H5), type 375LN2-MF, 60Ah, 563 CCA (video description)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "p": "Hold-down clamp and bolt",
+       "spec": "Toyota 74482-06050 and 90105-A0356 (video description)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "group 47 H5 battery",
+     "skip_if": "If the car is a hybrid or the battery case is cracked or leaking, use a shop.",
+     "note": "Group size comes from the video description; S9 does not state one."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "i04Kfrin7xc",
+      "title": "Toyota RAV4 (2019-2025): How To Replace Front Brake Pads And Rotors In The Gen 5 Toyota RAV4?",
+      "channel": "Morozov Automotive",
+      "views": 255651,
+      "duration_s": 945,
+      "upload": "20210414",
+      "match": "Title and description list 2019-2025 RAV4"
+     },
+     "video_note": "Shows pads and rotors together. Rear pads are a separate job.",
+     "difficulty": 3,
+     "minutes": [
+      120,
+      240
+     ],
+     "basis": "V5: the video runs 16 minutes with a jack, stands, torque wrench and spreader.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper or bracket bolts, or unlubed pad contact points",
+      "how_bad": "Brake failure or squeal; torque to the dealer spec",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "21, 14 and 17 mm sockets, 17 mm wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack, jack stands, brake pad spreader, torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads",
+       "spec": "Toyota 04465-0E060 (2.5L)",
+       "src": [
+        "S7",
+        "V5"
+       ]
+      },
+      {
+       "p": "Rear pads",
+       "spec": "Toyota 04466-02380 (2.5L)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front pad hardware kit",
+       "spec": "Toyota 04945-0E071",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "04465-0E060 front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, pay a shop; brakes are safety gear.",
+     "note": "Torque specs are not shown: they were only in the video. Use the dealer or manual figure by VIN."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "u5-nbitMu98",
+      "title": "Toyota RAV4 (2019-2025): How To Replace Spark Plugs?",
+      "channel": "Morozov Automotive",
+      "views": 31150,
+      "duration_s": 540,
+      "upload": "20250823",
+      "match": "Title and description list 2019-2025 RAV4 and RAV4 Hybrid"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: the video is 9 minutes and uses a torque wrench, deep plug socket and gap gauge.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or cracking a coil or plug",
+      "how_bad": "Damaged cylinder head, a big repair bill",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm (9/16 in) deep spark plug socket, extension, ratchet",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench and plug gap gauge",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L (4 needed)",
+       "spec": "Toyota 90919-01289; Denso FC16HR-Q8 / 3524 per video",
+       "src": [
+        "S2",
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01289 spark plugs",
+     "skip_if": "If the plugs have gone past 120,000 miles unchanged, a seized plug can strip the head; use a shop.",
+     "note": "S1: Toyota replaces plugs at 120,000 miles."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "zRP3b1sYVrU",
+      "title": "2019 Toyota RAV4 headlight replacement",
+      "channel": "Montuams Auto Service",
+      "views": 13970,
+      "duration_s": 169,
+      "upload": "20230410",
+      "match": "Title says 2019 RAV4; description empty, so trim and bulb type are not confirmed"
+     },
+     "video_note": "Video content not confirmed to match your trim; some RAV4s have LED headlights.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V7: the video is under 3 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or an unseated connector",
+      "how_bad": "Short bulb life; redo it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Fog lamp bulb only (not the headlight bulb)",
+       "spec": "Toyota 90981-13090 (order 2)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "toyota rav4 headlight bulb",
+     "skip_if": "If your headlights are LED, this card may not apply; check your owner's manual or a dealer.",
+     "note": "Headlight bulb type and which trims have LED are unsourced; only the fog bulb is listed (S8)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qzsWd00Drxg",
+      "title": "Oil Change on 2019-2025 Toyota RAV4 plus a few extra tips you should know!",
+      "channel": "Throttle-On John",
+      "views": 435930,
+      "duration_s": 1109,
+      "upload": "20211228",
+      "match": "Title and description list 2019-2025 RAV4"
+     },
+     "video_note": "About 18 minutes long.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video is 18 minutes. S1: Toyota lists oil and filter as routine service.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, drain plug washer reused, or wrong fill",
+      "how_bad": "Oil leak or engine damage; check the dipstick",
+      "src": [
+       "V8",
+       "S1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil grade",
+       "spec": "0W-16 (Toyota certifies the engine for it)",
+       "src": [
+        "S1",
+        "V8"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10009 (now 90915-YZZN1)",
+       "src": [
+        "S3",
+        "V8"
+       ]
+      },
+      {
+       "p": "Drain plug washer",
+       "spec": "Toyota 90430-12031 (video description)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "0W-16 oil and 90915-YZZN1 filter",
+     "skip_if": "If you can't safely get the car up on ramps or stands, use a shop.",
+     "note": "S1: 10,000 mi / 12 mo with 0W-16; 5,000 mi / 6 mo with 0W-20 or hard driving. Video description names filter 90915-YZZF2; S3 lists 90915-YZZN1: match by VIN."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket, caliper bolt and lug nut torque",
+     "why": "Video description only; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug and coil bolt torque, gap",
+     "why": "Video description only; no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity (4.8 qt) and drain plug torque",
+     "why": "Video only; no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Low and high beam bulb types, halogen vs LED by trim",
+     "why": "No source loaded; parts site lists only fog bulb"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Tool list and housing steps",
+     "why": "Video shows no tool list; no written how-to loaded"
+    },
+    {
+     "job": "all",
+     "fact": "Haynes, CarCareKiosk, Toyota owner's manual pages",
+     "why": "404, 500 or 403; dropped, no retry"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

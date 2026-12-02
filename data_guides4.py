@@ -23,7 +23,7 @@ def build(src, model, costs=None):
         n = _gn(name)
         if n is None: continue
         d = json.load(open(os.path.join(src, name), encoding='utf-8'))
-        if d.get('model') != model: continue
+        if d.get('model') not in (model, 'mazda-' + model): continue   # a few research files say mazda-mazda3
         sc = (d.get('review') or {}).get('score') or 0
         if sc < PASS: skipped.append((name, sc)); continue
         if name.startswith('diy_'):

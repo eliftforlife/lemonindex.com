@@ -1,0 +1,6231 @@
+{
+ "model": "toyota-camry",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g9",
+   "label": "9th generation",
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Camry Goes Exclusively Hybrid Plus a New Look and More Technology (2025 Camry press release)",
+     "url": "https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota Unveils the Powerful and Purely Hybrid Next Generation Camry",
+     "url": "https://pressroom.toyota.com/toyota-unveils-the-powerful-and-purely-hybrid-next-generation-camry/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "fueleconomy.gov: 2025 Toyota Camry hybrid models",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Toyota&baseModel=Camry&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS 2025 Toyota Camry 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2025",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls API, 2025 Toyota Camry (no records returned)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2025/make/toyota/model/camry",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid (THS 5)"
+     ],
+     "adds": [
+      "16-inch alloys",
+      "8-inch touchscreen, wireless CarPlay and Android Auto",
+      "7-inch digital gauge cluster",
+      "Qi wireless charging",
+      "Dual-zone climate",
+      "Push-button start",
+      "Best mpg: 51 combined FWD"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid (THS 5)"
+     ],
+     "adds": [
+      "Sport suspension",
+      "18-inch black alloys",
+      "SofTex seats",
+      "Paddle shifters",
+      "Sport-mesh grille and rear spoiler/diffuser (SE and XSE)",
+      "Heated seats optional"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid (THS 5)"
+     ],
+     "adds": [
+      "18-inch alloys",
+      "12.3-inch digital cluster",
+      "Standard heated front seats and heated steering wheel",
+      "8-way power front seats",
+      "Acoustic laminated front glass"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "XSE",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid (THS 5)"
+     ],
+     "adds": [
+      "19-inch alloys",
+      "Leather-trimmed sport interior",
+      "12.3-inch digital cluster",
+      "Color-matched front grille, front side canards and rear diffuser",
+      "Standard heated front seats and heated steering wheel"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "Best fuel economy of the lineup (51 mpg combined FWD) and still has wireless CarPlay and Android Auto",
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "pick": "XLE",
+     "line": "Adds standard heated front seats and steering wheel, 8-way power front seats and a 12.3-inch cluster over the SE (heated seats optional on SE)",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "Any trim",
+     "line": "Toyota Safety Sense 3.0, blind spot monitor, rear cross-traffic alert and safe exit alert are standard on all four trims",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": null,
+    "tow_lbs": null,
+    "tow_note": "The Toyota press releases read give no tow rating",
+    "awd": true,
+    "latch": "2 rear seating positions with complete LATCH hardware + 1 tether-only position; IIHS rates LATCH ease of use Good (tested on LE with cloth seats)",
+    "src": {
+     "seats": [],
+     "awd": [
+      "S1",
+      "S2"
+     ],
+     "latch": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "ToyotaCare covers normal factory-scheduled maintenance for 2 years or 25,000 miles, whichever comes first; Service Connect (up to 10-year trial) gives maintenance alerts and reminders. Toyota's printed schedule PDF could not be read.",
+    "minder_src": [
+     "S2"
+    ],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ label on the 2025 Camry page (ratings apply to 2025-27 models)",
+     "years": [
+      2025
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS crash tests all Good (small overlap, moderate overlap, side); front crash prevention Good",
+     "years": [
+      2025
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Up to 51 mpg combined (EPA) on the LE FWD",
+     "years": [
+      2025
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals (oil, plugs, filters, fluids) and oil grade",
+     "why": "Toyota T-MMS-25Camry and 26Camry PDFs contain only a logo image, no text; owner's manual not reachable"
+    },
+    {
+     "fact": "Cargo volume, rear legroom, length",
+     "why": "not in the Toyota releases read; Product Information PDF returned 403"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not in sources read"
+    },
+    {
+     "fact": "Cam drive (chain/belt)",
+     "why": "no source found"
+    },
+    {
+     "fact": "NHTSA recalls, complaints, 5-star rating",
+     "why": "nhtsa.gov page 403; API returned no ratings and 400 on recalls; web search cap reached"
+    },
+    {
+     "fact": "Reliability weak points and review verdicts",
+     "why": "web search cap reached; none sourced"
+    },
+    {
+     "fact": "IIHS headlight rating Acceptable",
+     "why": "seen but left out of praise (not a plus)"
+    },
+    {
+     "fact": "AWD as 'true' on every trim",
+     "why": "reworded: AWD is available on all trims (optional), not standard"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 8
+   }
+  },
+  {
+   "gen": "g8",
+   "label": "8th generation (XV70)",
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Toyota Warranty and Maintenance Guide (Camry, official PDF)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Camry/pdf/T-MMS-20Camry.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Cars.com 2018 Toyota Camry research page (trims, MPG, verdict)",
+     "url": "https://www.cars.com/research/toyota-camry-2018/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2018 Toyota Camry specs",
+     "url": "https://www.cars.com/research/toyota-camry-2018/specs/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Kelley Blue Book 2018 Toyota Camry specs",
+     "url": "https://www.kbb.com/toyota/camry/2018/specs/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Cars.com 2021 Toyota Camry research page",
+     "url": "https://www.cars.com/research/toyota-camry-2021/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "Wikipedia: Toyota Camry (XV70)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV70)",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "EPA fueleconomy.gov 2018 Toyota Camry",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2018_Toyota_Camry.shtml",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS 2018 Toyota Camry ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2018",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "IIHS 2021 Toyota Camry ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2021",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls for 2018 Toyota Camry (api.nhtsa.gov)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2018",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA 5-star ratings, 2018 Toyota Camry 4 DR FWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/12323",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "EPA fueleconomy.gov 2021 Toyota Camry",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2021_Toyota_Camry.shtml",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "L",
+     "years": [
+      2018,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim, dropped for 2021",
+      "Smaller trunk: 14.1 cu ft"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2018,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "Hybrid (LE Hybrid)"
+     ],
+     "adds": [
+      "Core trim; Hybrid LE rated 51/53 mpg (2018)",
+      "Apple CarPlay added for 2019; Android Auto added for 2021 (standard on the base screen); optional AWD on the 4-cyl"
+     ],
+     "src": [
+      "S2",
+      "S5",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2018,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "Hybrid (SE Hybrid)"
+     ],
+     "adds": [
+      "Sportier look; 192.7 in long vs 192.1 in on LE",
+      "2021+: SE Nightshade package"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2018,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "3.5 L V6 (XLE V6)",
+      "Hybrid (XLE Hybrid)"
+     ],
+     "adds": [
+      "Comfort trim; panoramic moonroof on the 2018 test car",
+      "V6 rated 22/33 mpg"
+     ],
+     "src": [
+      "S2",
+      "S5",
+      "S7"
+     ]
+    },
+    {
+     "name": "XSE",
+     "years": [
+      2018,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "3.5 L V6 (XSE V6)",
+      "Hybrid XSE (from 2021)"
+     ],
+     "adds": [
+      "Top sport trim",
+      "XSE V6 rated 22/32 mpg (2018)"
+     ],
+     "src": [
+      "S2",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "name": "TRD",
+     "years": [
+      2020,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Based on SE, V6 only, sport suspension, sport exhaust, body kit",
+      "2021: blind spot warning and rear cross-traffic alert standard"
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2021 or newer LE/SE",
+     "line": "Apple CarPlay came in for 2019 and Android Auto for 2021; the 2018 test car had neither",
+     "src": [
+      "S2",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "pick": "Hybrid LE",
+     "line": "Best fuel economy: 51 city / 53 highway mpg (EPA, 2018) vs 28/39 for the 4-cyl LE",
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "pick": "AWD 4-cyl",
+     "line": "AWD is optional on 4-cyl trims (2020 per Wikipedia, confirmed on 2021 Cars.com): 25/34 mpg vs 28/39 for FWD LE/SE (EPA 2021)",
+     "src": [
+      "S5",
+      "S6",
+      "S12"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 15.1
+    },
+    "rear_legroom_in": {
+     "sedan": 38
+    },
+    "length_in": {
+     "sedan": 192.1
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists no tow rating for the 2018 Camry; no Toyota source opened",
+    "awd": true,
+    "awd_note": "FWD only in 2018-19; AWD optional on the 4-cyl from 2020 (Wikipedia); Cars.com confirms it on the 2021",
+    "latch": "IIHS LATCH ease of use Good+ (2018-24); Cars.com Car Seat Check Honor Roll (2018 model)",
+    "cargo_note": "15.1 cu ft on LE/SE/XLE/XSE, 14.1 on L; SE/XSE are 192.7 in long",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S3"
+     ],
+     "length_in": [
+      "S3",
+      "S4"
+     ],
+     "tow_lbs": [
+      "S3"
+     ],
+     "awd": [
+      "S5",
+      "S6"
+     ],
+     "latch": [
+      "S8",
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota uses a fixed schedule: service every 5,000 miles or 6 months. Reset the MAINT REQD oil light after service.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.5 L 4-cyl and 3.5 L V6",
+      "type": "not stated",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toyota's guide schedules no timing belt or chain replacement. Chain vs belt was not sourced",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "Only with 0W-16 (2.5 L) or 0W-20 (V6) oil; other oil means 5,000 mi / 6 months",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "note": "Replace item appears at the 30,000 mi visit and later",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs (V6)",
+      "every_mi": 60000,
+      "note": "Toyota lists plugs at 60,000 mi for the 3.5 L",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs (4-cyl)",
+      "every_mi": 120000,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "First at 100,000 mi / 120 months, then every 50,000 mi / 60 months",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": null,
+      "note": "Inspect at 60,000 and 120,000 mi; replace only for towing, heavy load or taxi-type use",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "note": "Toyota's schedule only says inspect level and condition",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "First coolant change",
+      "at_mi": 100000,
+      "engines": [
+       "2.5 L 4-cyl",
+       "3.5 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Brake booster vacuum pump (V6)",
+      "at_mi": 120000,
+      "engines": [
+       "3.5 L V6"
+      ],
+      "note": "Listed as a replacement item at 120,000 mi",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Oversized pistons may stall the engine (recall 18V-200)",
+      "years": [
+       2018
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Check the VIN for an open recall",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "In-tank fuel pump can fail and stall the engine (recalls 20V-012, 20V-682, 25V-028)",
+      "years": [
+       2018,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open fuel-pump recalls; 25V-028 covers 2018",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Brake booster vacuum pump can lose assist (recalls 18V-211, 21V-890)",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN; a stiff brake pedal is the sign",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "V6 fuel delivery pipes may not connect properly to the hoses (recall 18V-108)",
+      "years": [
+       2018
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Check the VIN; fuel smell",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Unverified owner reviews on Cars.com report hesitation, hunting and failed 8-speed transmissions (not confirmed by any recall or TSB)",
+      "years": [
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Test drive for hesitant or delayed shifts; ask for service records",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Unverified owner reviews on Cars.com mention intermediate steering shaft replacement (only a couple of reports)",
+      "years": [
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Clunk or looseness when turning the wheel",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "IIHS updated side test is Poor for 2018-23 cars built before Feb 2023",
+      "years": [
+       2018,
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Not a defect; a safety-score gap vs newer cars",
+      "src": [
+       "S9",
+       "S8"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-16",
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "3.5 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or equal non-silicate, non-amine, non-borate ethylene glycol",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2018 (only with specific headlights); Good in small overlap, moderate overlap and roof",
+     "years": [
+      2018,
+      2018
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ for 2021 (only with specific headlights); same Good ratings",
+     "years": [
+      2021,
+      2021
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall (front, side and rollover all 5 stars)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "Cars.com Car Seat Check Honor Roll (2018); IIHS LATCH ease of use Good+ (2018-24)",
+     "years": [
+      2018,
+      2024
+     ],
+     "src": [
+      "S2",
+      "S8"
+     ]
+    },
+    {
+     "line": "Cars.com comparison: strong engine and transmission, smart handling, excellent visibility; owners rate it 4.7/5",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Hybrid LE rated 52 mpg combined (EPA)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for each engine",
+     "why": "Toyota's guide shows no replacement item; no source stating chain opened"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "No Toyota source opened; Cars.com shows N/A"
+    },
+    {
+     "fact": "Toyota-published rear legroom and cargo",
+     "why": "Toyota pressroom pages 404/403; used Cars.com (38 in) and KBB (15.1 cu ft)"
+    },
+    {
+     "fact": "Hybrid oil spec and hybrid battery warranty",
+     "why": "2020 guide covers only the gas engines; hybrid guide not opened"
+    },
+    {
+     "fact": "Trim changes for 2022-2024",
+     "why": "Only Wikipedia (Nightshade, TRD color); no manufacturer page opened"
+    },
+    {
+     "fact": "Maintenance guides for 2018-19 and 2021-24",
+     "why": "Only the 2020 guide opened; assumed the same for the generation"
+    },
+    {
+     "fact": "Edmunds and Car and Driver specs",
+     "why": "403 / blocked, dropped"
+    },
+    {
+     "fact": "More reviews and awards",
+     "why": "WebSearch cap reached, no searches possible"
+    },
+    {
+     "fact": "AWD start year",
+     "why": "Wikipedia says 2020; Cars.com 2021 only confirms it exists in 2021. Shown as 2020 (Wikipedia)"
+    },
+    {
+     "fact": "Remedy for recall 18V-200 (engine replaced)",
+     "why": "NHTSA summary only says pistons may be oversized and the engine may stall"
+    },
+    {
+     "fact": "IIHS Top Safety Pick+ for years other than 2018 and 2021",
+     "why": "Only those two years confirmed; other years not claimed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 9
+   }
+  },
+  {
+   "gen": "g7",
+   "label": "7th generation",
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Toyota Camry Warranty & Maintenance Guide (Toyota)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-16Camry/pdf/T-MMS-16Camry.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2015 Toyota Camry specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-camry-2015/specs/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2012 Toyota Camry review and owner reports (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-camry-2012/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2017 Toyota Camry review (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-camry-2017/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "fueleconomy.gov 2015 Toyota Camry variants",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2015&year2=2015&make=Toyota&baseModel=Camry&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2014 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2014",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2012 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2012",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2015 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2015",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2016 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2016",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2017 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2017",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA 5-star ratings, 2015 Camry",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/9121",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "IIHS ratings, 2014 Toyota Camry",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2014",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "Toyota Camry (XV50) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV50)",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "NHTSA recalls, 2013 Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2013",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "L",
+     "years": [
+      2012,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim when the generation launched in 2012; later-year availability not verified"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2012,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Touchscreen radio"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4",
+      "S13"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2012,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "3.5 L V6 (2012 only per sources)",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Sport-tuned suspension",
+      "17-inch alloys (18 on V6)",
+      "Fog lamps",
+      "Paddle shifters",
+      "Leather wheel and shifter"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S13"
+     ]
+    },
+    {
+     "name": "SE Sport Limited Edition",
+     "years": [
+      2012,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Special SE package, 2012 only"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2012,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "3.5 L V6",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Navigation",
+      "Dual-zone climate",
+      "Rear seat vents",
+      "Heated seats"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S13"
+     ]
+    },
+    {
+     "name": "XSE",
+     "years": [
+      2015,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Sport-styled trim above SE, listed from the 2015 refresh"
+     ],
+     "src": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "The LE is the lowest-priced trim in 2015 and adds a touchscreen radio; Cars.com owners report cars running past 200,000 miles",
+     "src": [
+      "S3",
+      "S13"
+     ]
+    },
+    {
+     "pick": "V6",
+     "line": "The 3.5 L V6 makes 268 hp versus 178 hp for the 4-cyl, and the Cars.com 2012 review says it passes cars with ease",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 15
+    },
+    "rear_legroom_in": {
+     "sedan": 39
+    },
+    "length_in": {
+     "sedan": 191
+    },
+    "tow_lbs": null,
+    "tow_note": "The spec source lists no tow rating for this Camry",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S4"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S2"
+     ]
+    },
+    "awd_note": "2015 Cars.com spec page lists front-wheel drive; sedan numbers are the 2015 LE"
+   },
+   "maintenance": {
+    "minder": "Fixed schedule every 5,000 mi or 6 months; the car shows a MAINT REQD light that is reset after service",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.5 L 4-cyl and 3.5 L V6",
+      "type": "no scheduled replacement",
+      "note": "Toyota schedule lists no timing belt job to 120,000 mi",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "10,000 mi or 12 months with 0W-20; 5,000 mi or 6 months if 0W-20 is not used or for severe use",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "first replacement at 100,000 mi, then inspect; Toyota Super Long-Life Coolant",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": null,
+      "note": "inspect for leaks only; replace if you tow or load heavily (at 60,000 mi steps)",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Drive belt inspection",
+      "every_mi": 15000,
+      "note": "first at 60,000 mi/72 months, then every 15,000 mi",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "2.5 L 4-cyl",
+       "3.5 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "at_mi": 100000,
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Transmission failure or torque converter shudder at 40-50 mph (owner reports)",
+      "years": [
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Shudder at steady 40-50 mph, harsh shifts",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Recall: left front lower control arm bolt can let the arm separate from the ball joint",
+      "years": [
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V-715 covers certain 2014 cars with 16- or 17-inch wheels; check it is done",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Recall: fuel delivery pipe can leak fuel in the engine bay",
+      "years": [
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell; check recall 14V-576 is done",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Recall: A/C condenser drain hose can clog and drip water on the airbag module",
+      "years": [
+       2012,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Water can leak onto the airbag control module; check recall 13V-442 is done",
+      "src": [
+       "S7",
+       "S14"
+      ]
+     },
+     {
+      "what": "Recall: wiper switch short circuit can disable the wipers",
+      "years": [
+       2013,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Wipers that stop working; check recall 13V-505 is done",
+      "src": [
+       "S14",
+       "S6"
+      ]
+     },
+     {
+      "what": "Recall: damaged electric power steering control unit can cause power steering failure",
+      "years": [
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Steering assist loss; check recall 15V-144 is done",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Recall: occupant sensor miscalibrated so passenger and knee airbags may not deploy",
+      "years": [
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Covers cars built Nov 30 2015 to Mar 4 2016; check recall 16V-215 is done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Recall: knee airbag fasteners incorrect on cars built Aug-Sep 2016",
+      "years": [
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Check recall 16V-906 is done",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "2012-2014 cars built before January 2014 scored Poor in the IIHS small overlap crash test",
+      "years": [
+       2012,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Cars built after December 2013 scored Acceptable",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (5W-20 only as a stopgap)",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or similar non-silicate, non-amine, non-borate ethylene glycol",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick on 2014 cars built after December 2013 (small overlap Acceptable)",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap, side and roof strength for 2012-17",
+     "years": [
+      2012,
+      2017
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall (2015)",
+     "years": [
+      2015
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate it 4.8/5 for 2017; pros are roominess, visibility and build quality",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "2015 EPA: 28 mpg combined for the 2.5 L, 25 for the V6, 39-40 for the hybrid",
+     "years": [
+      2015
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Official maintenance PDFs for 2012-2015 (assets.sia.toyota.com 14/15Camry, toyota.com)",
+     "why": "403, dropped; 2016 guide used and applied to the whole generation"
+    },
+    {
+     "fact": "Timing chain stated outright",
+     "why": "no source says chain; only that the schedule has no belt job"
+    },
+    {
+     "fact": "Brake fluid interval",
+     "why": "not in Toyota schedule"
+    },
+    {
+     "fact": "Tow rating, LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Trim years for L (2013-14), SE V6 after 2012, and hybrid trim list",
+     "why": "sources give only partial year lists"
+    },
+    {
+     "fact": "Torque converter/transmission TSB",
+     "why": "Cars.com shows only headlines and owner reports; no NHTSA bulletin opened"
+    },
+    {
+     "fact": "Cargo/legroom/length per model year",
+     "why": "only the 2015 Cars.com numbers (rounded) were found; no Toyota spec sheet (pressroom 404)"
+    },
+    {
+     "fact": "Conflict: base 2012 price",
+     "why": "Cars.com gives $21,955 in text and $22,055 in table"
+    },
+    {
+     "fact": "Web searches",
+     "why": "search budget used up; only direct fetches used"
+    },
+    {
+     "fact": "Hybrid SE existing 2012-2016",
+     "why": "Cars.com and EPA show a hybrid SE only in later years; Wikipedia lists hybrid LE and XLE only"
+    },
+    {
+     "fact": "'regular care' wording for 200,000+ mile owners",
+     "why": "not in the source"
+    },
+    {
+     "fact": "'Clunks' and 'airbag light' symptoms on recalls 14V-715 and 16V-215, 'wet passenger floor' on 13V-442",
+     "why": "symptoms not stated by NHTSA; replaced with what NHTSA says"
+    },
+    {
+     "fact": "Maintenance intervals for 2012-2015 and for hybrid",
+     "why": "only the 2016 guide was readable; schedule is 2016 and may differ for earlier years or the hybrid"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 48,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation (XV40)",
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Toyota Camry Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Camry/pdf/T-MMS-08Camry.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2011 Toyota Camry press release (Toyota Pressroom)",
+     "url": "https://pressroom.toyota.com/2011-toyota-camry/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "IIHS ratings: 2010 Toyota Camry 4-door (apply to 2007-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2010",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS ratings: 2011 Toyota Camry 4-door",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2011",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, 2010 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2010",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2007 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2007",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2009 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2009",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2011 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2011",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA safety ratings, 2010 Toyota Camry",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/5461",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA complaints, 2007 Toyota Camry",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=toyota&model=camry&modelYear=2007",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "EPA fueleconomy.gov: 2010 Camry 2.5 L automatic",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/26422",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "EPA fueleconomy.gov: 2010 Camry 3.5 L V6 automatic",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/26423",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "EPA fueleconomy.gov: 2009 Camry 2.4 L automatic",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/25276",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "EPA fueleconomy.gov: 2010 Camry Hybrid",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/26424",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "Cars.com: 2010 Toyota Camry research page",
+     "url": "https://www.cars.com/research/toyota-camry-2010/",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "Wikipedia: Toyota Camry (XV40)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV40)",
+     "kind": "reference"
+    },
+    "S17": {
+     "title": "IIHS ratings: 2007 Toyota Camry 4-door (applies 2007-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2007",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "CE",
+     "years": [
+      2007,
+      2008
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Entry trim, dropped after the 2008 model year"
+     ],
+     "src": [
+      "S16"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (2007-09)",
+      "2.5 L 4-cyl (2010-11)",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Core trim; tilt/telescopic wheel standard (2011)"
+     ],
+     "src": [
+      "S2",
+      "S16"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (2007-09)",
+      "2.5 L 4-cyl, 179 hp (2010-11)",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Sport suspension, firmer ride",
+      "Center pass-through instead of a folding rear seat"
+     ],
+     "src": [
+      "S2",
+      "S15"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (2007-09)",
+      "2.5 L 4-cyl (2010-11)",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "JBL audio (2011)",
+      "Rear seatbacks recline 8 degrees, no folding rear seat (2011)"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl hybrid, 187 hp combined (2011)"
+     ],
+     "adds": [
+      "Hybrid powertrain with CVT-type transmission",
+      "Smart Key push-button start (2011)",
+      "Smaller trunk, 10.6 cu ft (2011)"
+     ],
+     "src": [
+      "S2",
+      "S14",
+      "S16"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE or XLE with the 4-cylinder",
+     "line": "EPA rates the 2010 4-cyl at 26 mpg combined and the V6 at 23, and the V6 is optional on most trims",
+     "src": [
+      "S11",
+      "S12",
+      "S16"
+     ]
+    },
+    {
+     "pick": "2009 or newer",
+     "line": "Wikipedia says stability control was standardized for 2009 (optional 2007-08); confirm it is on the car you test drive",
+     "src": [
+      "S16"
+     ]
+    },
+    {
+     "pick": "Hybrid",
+     "line": "The Hybrid gets 34 mpg combined (EPA, 2010) but its trunk is 10.6 cu ft versus about 15 for the gas cars (2011)",
+     "src": [
+      "S14",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 15.0,
+     "sedan_xle": 14.5,
+     "hybrid": 10.6
+    },
+    "rear_legroom_in": {
+     "sedan": 38.3
+    },
+    "length_in": {
+     "sedan": 189.2
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources opened",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S15"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S16"
+     ],
+     "awd": [
+      "S15"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: oil and filter every 5,000 mi or 6 months; a MAINT REQD reminder light is reset after each oil change",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "All engines (2.4 L, 2.5 L, 3.5 L V6, hybrid)",
+      "type": "not listed in schedule",
+      "note": "Toyota's schedule has no timing belt or chain service through 120,000 mi; the guide does not name the drive type",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "note": "whichever comes first; reset MAINT REQD light after",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "cleaned at 15,000 and 45,000; replaced at 30,000",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "150,000 mi for PZEV 2.4 L cars in CA, NY, MA, ME, VT; V6 needs Denso FK20HR11 or equivalent",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant (Toyota Super Long-Life)",
+      "every_mi": 50000,
+      "every_yr": 5,
+      "note": "first change at 100,000 mi or 120 months, then every 50,000 mi or 60 months",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Valve clearance inspection (not V6)",
+      "every_mi": 60000,
+      "every_yr": 6,
+      "note": "inspect, adjust if noisy; shown at 60,000 and 120,000; guide covers the 2008 Camry (2.4 L), not stated for the 2.5 L",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "inspect at 30,000 and each 30,000 after; replace only if towing, at 60,000 and 120,000",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Drive belts",
+      "every_mi": 15000,
+      "every_yr": 1.5,
+      "note": "first inspection at 60,000 mi, then every 15,000",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Brake pads and discs",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "visual check each service, measurement and runout check at 30,000 steps",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "all"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "First coolant change",
+      "at_mi": 100000,
+      "engines": [
+       "all"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Valve clearance check",
+      "at_mi": 60000,
+      "engines": [
+       "2.4 L"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Oil consumption on the 2.4 L four-cylinder",
+      "years": [
+       2007,
+       2009
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Low oil between changes; check the dipstick often. 13 of the first 105 listed 2007 NHTSA complaints (3,617 total) describe oil burning or consumption; Wikipedia says the first three 4-cyl years had it",
+      "src": [
+       "S10",
+       "S16"
+      ]
+     },
+     {
+      "what": "Accelerator pedal can trap on a floor mat or stick (recalls 09V388, 10V017)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Confirm both recalls were done; use only the right mat",
+      "src": [
+       "S5",
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "Brake tube can wear and leak fluid on 2010 four-cylinder cars (recall 10V040)",
+      "years": [
+       2010
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Brake fluid loss, soft pedal",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Front lower control arm ball joint (recall 14V732), cars built Mar 8 to Jul 20, 2011",
+      "years": [
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Clunks or loose steering; ask for recall proof",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Power window master switch can overheat (recalls 12V491, 15V689)",
+      "years": [
+       2007,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Hot or melted switch, burning smell",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "Stop lamp switch grease can fail brake lights or cause no-start (recall 12V091)",
+      "years": [
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Brake lights out, car will not start or shift",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "2007 V6 transmission rated below average by Consumer Reports, later average",
+      "years": [
+       2007
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Shift problems; ask for service records",
+      "src": [
+       "S16"
+      ]
+     },
+     {
+      "what": "Rear whiplash protection rated Marginal by IIHS",
+      "years": [
+       2007,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "IIHS dynamic head restraint rating Marginal; the seat design parameters test failed on power cloth seats built after March 2007",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine coolant",
+      "spec": "Toyota Super Long-Life or equal non-silicate, non-amine, non-borate ethylene-glycol",
+      "engines": [
+       "all"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Spark plugs (V6)",
+      "spec": "Denso FK20HR11 or equivalent",
+      "engines": [
+       "3.5 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS: Good in moderate-overlap front, side and roof strength, covering 2007-2011",
+     "years": [
+      2007,
+      2011
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S17"
+     ]
+    },
+    {
+     "line": "NHTSA 2010: 5 stars driver and passenger front and side; rollover 4 stars",
+     "years": [
+      2010
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate reliability 4.7 out of 5 (2010)",
+     "years": [
+      2010
+     ],
+     "src": [
+      "S15"
+     ]
+    },
+    {
+     "line": "Hybrid is EPA rated 33 city / 34 highway / 34 combined (2010)",
+     "years": [
+      2010
+     ],
+     "src": [
+      "S14"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade (5W-30 vs 0W-20) by engine",
+     "why": "Toyota maintenance PDFs for 2009-2011 returned 403 and the 2008 guide says only see the owner's manual"
+    },
+    {
+     "fact": "Toyota maintenance guides for 2009, 2010, 2011",
+     "why": "403 Forbidden, dropped"
+    },
+    {
+     "fact": "Timing chain vs belt per engine",
+     "why": "no source opened names it; schedule lists no belt service"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no Toyota or NHTSA source found; search budget was used up"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Brake fluid, differential and fluid specs",
+     "why": "not in the 2008 schedule; no other source"
+    },
+    {
+     "fact": "Toyota warranty enhancement for oil consumption",
+     "why": "only Wikipedia (reference) mentions the program; no Toyota or NHTSA document found"
+    },
+    {
+     "fact": "Dashboard stickiness, 2.4 L head bolt pull-out, MIL/VSC faults",
+     "why": "no source found"
+    },
+    {
+     "fact": "Length differences for SE/hybrid",
+     "why": "only the Wikipedia 189.2 in figure found; no spec sheet"
+    },
+    {
+     "fact": "Exact SAE trunk volume",
+     "why": "press release says about 15 cu ft"
+    },
+    {
+     "fact": "CE trim end year",
+     "why": "Wikipedia only; Cars.com lists a base trim for 2010"
+    },
+    {
+     "fact": "MSRP and trim price steps",
+     "why": "not sourced; not given"
+    },
+    {
+     "fact": "2007-2008 cargo, legroom and hybrid specs",
+     "why": "2007 press page had no data; 2011 numbers used and may differ"
+    },
+    {
+     "fact": "XLE dual-zone climate control and power moonroof",
+     "why": "not on the 2011 press page or Cars.com page"
+    },
+    {
+     "fact": "LE standard air conditioning and power windows/locks",
+     "why": "not stated in S2 or S15"
+    },
+    {
+     "fact": "2008 schedule applied to the 2.5 L (valve clearance)",
+     "why": "2008 guide covers the 2.4 L and 3.5 L; 2.5 L intervals not sourced"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 7
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation (XV30)",
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S2": {
+     "title": "NHTSA recalls: 2002 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2002",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls: 2003 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2003",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls: 2004 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2004",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls: 2005 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2005",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls: 2006 Toyota Camry",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=camry&modelYear=2006",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS ratings: 2005 Toyota Camry 4-door",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2005",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "EPA fueleconomy.gov: 2005 Camry 2.4 L auto (ID 20930)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/20930",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "EPA fueleconomy.gov: 2005 Camry 3.3 L auto (ID 20933)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/20933",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA 5-star ratings: 2005 Toyota Camry 4-DR",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/1534",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "Toyota Camry (XV30), Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV30)",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "EPA fueleconomy.gov: 2005 Camry 3.0 L auto (ID 20932)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/20932",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Entry trim after the CE was dropped for 2002"
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6",
+      "3.3 L V6"
+     ],
+     "adds": [
+      "Sport trim, reintroduced for 2002 after the CE was dropped",
+      "The SE V6 became the 3.3 L in 2004"
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [],
+     "adds": [
+      "Alloy wheels, JBL audio, leather standard",
+      "Side airbags and VSC optional"
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "name": "Standard / Limited Edition",
+     "years": [
+      2004,
+      2004
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [],
+     "adds": [
+      "Added for the US in 2004"
+     ],
+     "src": [
+      "S11"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 189.8
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating sourced",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S9"
+     ],
+     "length_in": [
+      "S11"
+     ],
+     "awd": [
+      "S8"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Crankshaft pulley with too little adhesive (recall 11V539, built Jun 2004-Mar 2005): outer ring can slip, power steering belt may come off, steering assist lost",
+      "years": [
+       2004,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Check the recall by VIN; dealer replaces the pulley free if it came from the affected supplier",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Curtain airbag twisted near the inflator, may deploy late (recall 04V346)",
+      "years": [
+       2002,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Ask a Toyota dealer to confirm the recall was done by VIN",
+      "src": [
+       "S2",
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Driver airbag horn-pad cover bottom seam can tear and detach in deployment (recall 01V372)",
+      "years": [
+       2002,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check the recall by VIN",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Passenger airbag may not deploy fully (recall 01V306)",
+      "years": [
+       2002,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check the recall by VIN",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Passenger buckle switch can come loose with some rear-facing infant seat bases at high belt tension, airbag may not suppress (safety improvement campaign 04V595)",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Cars with a power passenger seat; check by VIN",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "721 owner complaints on file for the 2005 model",
+      "years": [
+       2005,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Count only; no breakdown read",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Tires installed at the Jacksonville port on some 2002 cars did not meet the speed rating (recall 01V302), dealer replaces all five",
+      "years": [
+       2002,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check the recall by VIN",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "IIHS side crash without the optional side airbags: Poor (applies 2002-06); front seat head restraints Marginal",
+      "years": [
+       2002,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Look for the side airbag option when shopping",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front crash: Good (applies to 2002-06)",
+     "years": [
+      2002,
+      2006
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "IIHS side crash: Good only with the optional side airbags (2004-06); Poor without",
+     "years": [
+      2004,
+      2006
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "NHTSA frontal 5 stars driver and passenger (2005)",
+     "years": [
+      2005,
+      2005
+     ],
+     "src": [
+      "S10"
+     ]
+    },
+    {
+     "line": "EPA 25 mpg combined for the 2005 4-cyl auto, 21 for the V6",
+     "years": [
+      2005,
+      2005
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "All maintenance intervals (oil, coolant, ATF, air filter, spark plugs) and the schedule description",
+     "why": "only source was the 2001 guide (previous generation); Toyota T-MMS-05Camry PDF returned 403"
+    },
+    {
+     "fact": "Timing belt vs chain per engine, belt interval",
+     "why": "no 2002-06 Toyota source opened; the 2001 guide says belt every 90,000 mi but does not name engines"
+    },
+    {
+     "fact": "Oil grades, fluid specs, 2002-06 maintenance guide",
+     "why": "assets.sia.toyota.com returned 403; owner's manual not reached"
+    },
+    {
+     "fact": "2.4 L oil consumption complaints",
+     "why": "search budget exhausted; no source"
+    },
+    {
+     "fact": "Trim prices, sweet-spot trim, press-kit features",
+     "why": "pressroom.toyota.com 404; Edmunds 403; no price source"
+    },
+    {
+     "fact": "Rear legroom, LATCH layout, tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "3.0 L listed by EPA for 2005",
+     "why": "Wikipedia says 3.0 L V6 210 hp 2005-06 but EPA/Wikipedia disagree on which V6 sits in which trim; not resolved"
+    },
+    {
+     "fact": "Awards and review verdicts",
+     "why": "Edmunds 403; no other source"
+    },
+    {
+     "fact": "NHTSA rollover: 2005 rated 4 stars on one record, other not rated",
+     "why": "ambiguous API fields"
+    },
+    {
+     "fact": "Cargo 17 cu ft",
+     "why": "EPA lv4 field meaning not defined"
+    },
+    {
+     "fact": "LE/XLE engine lists beyond Wikipedia text",
+     "why": "Wikipedia gives LE as 2.4 only and no XLE engines; SE 2.4 unsupported"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 9,
+    "fixed": 7
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation (XV20)",
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "2000 Toyota Camry XLE specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-camry-2000/specs/7627",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2000 Toyota Camry specs (Kelley Blue Book)",
+     "url": "https://www.kbb.com/toyota/camry/2000/specs/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "NHTSA recall 01V072000, 2001 Camry front subframe weld (via Justia)",
+     "url": "http://auto-recalls.justia.com/toyota/camry/2001/01v072000/",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS Camry 4-door moderate overlap front: Good, applies 1997-2001",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/camry-4-door-sedan/2000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "Center for Auto Safety: Toyota sludge, 8-year coverage, 1997-2002 3.0 V6 and 1997-2001 2.2",
+     "url": "https://www.autosafety.org/toyota_sludge",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "2000 Toyota Camry recalls (Cars.com, from NHTSA)",
+     "url": "https://www.cars.com/research/toyota-camry-2000/recalls",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "Toyota 2001 Scheduled Maintenance Guide (official booklet, Cars & Sienna log, pp. 17-39)",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "Toyota 2001 Scheduled Maintenance Guide, Explanation of Maintenance Items (timing belt, coolant, valve clearance)",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "CE",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.2 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim, 2.2 L 4-cyl"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.2 L 4-cyl",
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Offered with the 4-cyl or the V6 (V6 listed by Cars.com)"
+     ],
+     "src": [
+      "S2",
+      "S1"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.2 L 4-cyl",
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Top trim (highest price on Cars.com 2000 list); Value Pkg 2 option: leather, power driver seat, power moonroof, JBL 6-speaker stereo, side airbags"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "XLE with Value Pkg 2",
+     "line": "The 2000 package bundles side airbags, leather, power driver seat, moonroof and JBL stereo",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.1
+    },
+    "rear_legroom_in": {
+     "sedan": 36
+    },
+    "length_in": {
+     "sedan": 188.5
+    },
+    "tow_lbs": 2000,
+    "tow_note": "Max trailer weight 2,000 lb, 200 lb tongue weight (dead-weight hitch only), as listed on the XLE 2.2 L page",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota fixed schedule, no oil-life minder: service every 5,000 mi/4 mo (severe) or 7,500 mi/6 mo (normal), full service every 15,000 mi/12 mo.",
+    "minder_src": [
+     "S7"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.2 L 4-cyl and 3.0 L V6",
+      "type": "belt",
+      "interval_mi": 90000,
+      "interval_yr": 6,
+      "note": "Toyota's 2001 Cars log says 'Replace timing belt (Avalon, Camry, Camry Solara, Sienna)' at 90,000 mi/72 mo, with no engine exception (the SUV log excepts some 4-cyl engines, the car log does not). The guide is for 2001 and names no engines; the 2000 year is not covered by it",
+      "src": [
+       "S7",
+       "S8"
+      ],
+      "years": [
+       2001
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "7,500 mi/6 mo normal use; 5,000 mi/4 mo for dusty roads, towing or short winter trips",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "Done at each oil service (5,000 mi on the severe schedule)",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "note": "Replace at 30,000 and every 30,000 mi after (60k, 90k, 120k); inspect on dusty roads",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "note": "Drain, flush, refill with ethylene-glycol type; 30,000 mi then every 30,000 mi per the log",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 60000,
+      "every_yr": 4,
+      "note": "Camry log lists plugs at 60,000 mi and again at 120,000 mi (Toyota notes the emission warranty)",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid inspection",
+      "every_mi": 15000,
+      "every_yr": 1,
+      "note": "Inspect at 15,000 mi/12 mo; Toyota lists replacing it only for towing or camper/car-top carrier use (30,000 mi and every 30,000 after)",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Differential oil (A140E automatic)",
+      "every_mi": 15000,
+      "every_yr": 1,
+      "note": "Camry with A140E automatic: inspect at 15,000 mi/12 mo; replace only for towing or camper use (Toyota guide footnotes)",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Timing belt",
+      "every_mi": 90000,
+      "every_yr": 6,
+      "note": "2001 Toyota guide: Camry, 'replace every 90,000 miles' (72 months), no engine split; 2000 model year not covered by this source",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "job": "Engine valve clearance",
+      "every_mi": 60000,
+      "every_yr": 4,
+      "note": "Inspect at 60,000 mi, adjust only if lifter noise or vibration",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "job": "Drive belts",
+      "every_mi": 60000,
+      "every_yr": 4,
+      "note": "First inspection at 60,000 mi, then every 15,000 mi",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Brake pads, discs, lines and hoses",
+      "every_mi": 15000,
+      "every_yr": 1,
+      "note": "Inspect every 15,000 mi/12 mo",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Ball joints, steering gear box, exhaust, drive shaft boots",
+      "every_mi": 15000,
+      "every_yr": 1,
+      "note": "Inspect every 15,000 mi/12 mo",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt replacement",
+      "at_mi": 90000,
+      "engines": [
+       "2.2 L 4-cyl",
+       "3.0 L V6"
+      ],
+      "src": [
+       "S7",
+       "S8"
+      ],
+      "note": "Per Toyota 2001 guide (Camry, all engines as listed); 2000 not verified"
+     },
+     {
+      "job": "Coolant flush, spark plugs, air filter and valve clearance check together at 60,000 mi",
+      "at_mi": 60000,
+      "engines": [],
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Engine oil sludge: Toyota covers sludge repairs for 8 years from first sale on 3.0 V6 (1MZ) and 2.2 L 5S-FE engines",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [
+       "3.0 L V6",
+       "2.2 L 4-cyl"
+      ],
+      "watch_for": "Missed oil changes, oil leaks, no maintenance records; the 8-year coverage has long expired. Source names the engines, not the Camry",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Front subframe not adequately welded (recall 01V072000, cars built Jan 20-23, 2001)",
+      "years": [
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; dealer inspects and replaces subframe",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Accelerator cable housing can deform at the cruise control actuator; cable wears and can break (recall 01V012, Kentucky-built cars)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; throttle may stay open or fail to return to idle",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Rear axle shafts: improper heat treatment may weaken them (recall 00V154, June 2000)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN; dealer inspects and replaces rear axle hub assemblies",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Speed control clip can fail in Gulf States cars and stick the accelerator (recall 00V252)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN, mainly for cars from AR, LA, MS, OK, TX",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front crash test: Good (rating applies to 1997-2001 models)",
+     "years": [
+      2000,
+      2001
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Per-trim standard equipment (CE vs LE vs XLE)",
+     "why": "Edmunds 403; KBB and Cars.com pages did not split features by trim"
+    },
+    {
+     "fact": "Engine horsepower: 2.2 L 133 hp (KBB) vs 136 hp (Cars.com); V6 hp",
+     "why": "sources conflict and V6 hp not stated clearly; omitted"
+    },
+    {
+     "fact": "2.2 L 5S-FE chain vs belt",
+     "why": "no source opened (the 5S-FE is commonly a chain engine but not verified)"
+    },
+    {
+     "fact": "Non-interference status of the V6",
+     "why": "only a parts-retailer claim; not used"
+    },
+    {
+     "fact": "LATCH layout, fuel economy (EPA), AWD",
+     "why": "no source opened; fueleconomy.gov lookup did not match a Camry"
+    },
+    {
+     "fact": "Cargo and legroom conflict",
+     "why": "Cars.com says 14 ft3 / 36 in rounded; KBB 14.1; TrueDelta 35.5 (search snippet). Kept 14.1 and 35.5"
+    },
+    {
+     "fact": "Web search budget ran out before trim and maintenance searches finished",
+     "why": "tool limit"
+    },
+    {
+     "fact": "Rear legroom 35.5 in",
+     "why": "Reviewer: only a TrueDelta search snippet; Cars.com (S1) lists 36 in, used instead"
+    },
+    {
+     "fact": "Engine oil grade and capacity (e.g. 5W-30)",
+     "why": "Toyota guide says see the owner's manual; no opened page states it; web search budget exhausted"
+    },
+    {
+     "fact": "Brake fluid interval",
+     "why": "not listed in Toyota's 2001 maintenance log"
+    },
+    {
+     "fact": "Timing belt interval split by engine; water pump advice",
+     "why": "Toyota guide says Camry only, no engine split and no pump note"
+    },
+    {
+     "fact": "NHTSA frontal 4/5 stars (old S7)",
+     "why": "Autoblog page returned 403; dropped, no other NHTSA source opened"
+    },
+    {
+     "fact": "Recall list completeness",
+     "why": "Cars.com lists 3 for 2000 (00V252, 01V012, 00V154); 2001 list limited to 01V072 subframe"
+    },
+    {
+     "fact": "Wheel-bearing, valve-clearance spec numbers, torque specs",
+     "why": "not in Toyota maintenance guide"
+    },
+    {
+     "fact": "'Only trim sold with side airbags'",
+     "why": "Review: Cars.com shows airbags only in the XLE Value Pkg 2 but does not say other trims lacked them; claim removed"
+    },
+    {
+     "fact": "Timing belt 90,000 mi for the 2000 model year",
+     "why": "Toyota guide is 2001 only; kept for 2001, unverified for 2000"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2001 Camry spark plugs (90919-01194 replaces 90919-01195; fits 2.2L and 3.0L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-camry-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2001 Camry engine air filter (17801-03010, replaces 17801-74060)",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-camry-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2001 Camry oil filter (90915-10003, 90915-20003)",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-camry-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2001 Camry wiper blades (driver 85222-AA010/AA030, passenger 85212-AA010/AA030; lengths unlabeled)",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-camry-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2001 Camry batteries (28800-xxxxx list, no group size given)",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-camry-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota 2001 Scheduled Maintenance Guide (A/C filter listed for Avalon only; air filter every 30,000 mi)",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "1A Auto: engine air filter 97-01 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=U71MSvBXaMA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: wipers 97-01 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=MlpH-6xJlnY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIY with Michael Borders: Camry battery 1997-2008 (video)",
+     "url": "https://www.youtube.com/watch?v=rHNmGztyIOI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Peter Zafra: 97-01 Camry brake pad change, done on a 2001 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Twn9Qk4fOZs",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: spark plugs 97-01 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=EntNazGjqX4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "jaykay18: 2000 Camry headlight replacement (video + description: 9006 bulb)",
+     "url": "https://www.youtube.com/watch?v=ivoDSM6u3aw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: oil and filter 97-01 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=6yGiy5QOJtU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Marcie Walko: 2000 Camry cabin air filter (description says 2000-01 had none)",
+     "url": "https://www.youtube.com/watch?v=s4aZj0DVivA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "U71MSvBXaMA",
+      "title": "How to Replace Engine Air Filter 97-01 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 32716,
+      "duration_s": 111,
+      "upload": "20160822",
+      "match": "Description lists 2000 and 2001 Camry (done on a 1998)"
+     },
+     "video_note": "Video does not say which engine; the parts listing shows one filter number for 2.2L and 3.0L.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in under 2 minutes, no tools. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut, or dirt dropped in the intake",
+      "how_bad": "Dirty air reaches the engine; redo the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video description)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "17801-03010 (replaces 17801-74060); listed for 2.2L and 3.0L",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry air filter 17801-03010",
+     "skip_if": "Almost never; a shop charges more than the filter.",
+     "note": "Toyota schedule: replace engine air filter at the 30,000-mile steps (S6)."
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": "No video: most 2000-2001 Camrys appear to have no cabin air filter, so no how-to is shown.",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "S6: Toyota's 2001 maintenance log lists an air conditioning filter replacement for Avalon only, not Camry.",
+     "risk": {
+      "level": "low",
+      "what": "Buying a filter for a car that has none",
+      "how_bad": "Wasted money",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "Not applicable unless your car has a filter housing; ask a shop to check.",
+     "note": "Toyota's 2001 schedule has no cabin filter item for Camry. A video (V8) says 2000-01 Japanese-built cars had none; video-only, so not stated as fact. Hide this row or show 'no filter'."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "MlpH-6xJlnY",
+      "title": "How to Replace Wipers 97-01 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 52607,
+      "duration_s": 63,
+      "upload": "20160824",
+      "match": "Description lists 2000 and 2001 Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      5
+     ],
+     "basis": "V2: the video does it in about a minute with no tools. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass and cracking the windshield",
+      "how_bad": "A new windshield, so hold the arm",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video description)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Toyota listing shows several part numbers (driver 85222-AA010/AA030, passenger 85212-AA010/AA030); length not labeled, check your old blades",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry wiper blades 2000 2001",
+     "skip_if": "Never; keep the arm lifted and do not let it drop.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "rHNmGztyIOI",
+      "title": "Replace Toyota Camry battery (1997-2008) - DIY",
+      "channel": "DIY with Michael Borders",
+      "views": 58009,
+      "duration_s": 239,
+      "upload": "20220418",
+      "match": "Title says Camry 1997-2008, covers 2000-01"
+     },
+     "video_note": "Video covers many Camry years; its description is about a headlight bulb.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V3: video runs 4 minutes. Our rating; wrench size not sourced.",
+     "risk": {
+      "level": "low",
+      "what": "Radio and clock memory resetting; touching the two terminals together",
+      "how_bad": "Radio may need a code; sparks if shorted",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size not sourced; Toyota battery numbers vary by trim (S5); match your old battery label",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry battery",
+     "skip_if": "If the terminals are corroded onto the posts or the radio needs a code you do not have.",
+     "note": "Group size dropped: no written source found."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Twn9Qk4fOZs",
+      "title": "97-01 Toyota Camry brake pad change.",
+      "channel": "Peter Zafra",
+      "views": 82332,
+      "duration_s": 1231,
+      "upload": "20151219",
+      "match": "Description: 2001 Toyota Camry disc brakes"
+     },
+     "video_note": "Video runs 20 min; no tool list in its description.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V4: video is 20 minutes for one axle; needs a jack and stands. Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Bolts not tight or pads fitted wrong way round",
+      "how_bad": "Brake failure; crash risk",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands (any brake job)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "toyota camry front brake pads 2000 2001",
+     "skip_if": "If you have never done brakes or the caliper bolts are rusted; brakes are a safety system.",
+     "note": "Torque, tool sizes and pad part number dropped: no non-video source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "EntNazGjqX4",
+      "title": "How to Replace Spark Plugs 97-01 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 127744,
+      "duration_s": 437,
+      "upload": "20160718",
+      "match": "Description lists 2000 and 2001 Camry"
+     },
+     "video_note": "Video does not say which engine. The 2.2L 4-cyl is easier; the 3.0L V6 has hard-to-reach rear plugs.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "V5: video is 7 minutes on one engine. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug, or dropping one into the cylinder",
+      "how_bad": "Damaged cylinder head",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, ratchet, extensions, torque wrench (video description)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90919-01194 listed for 2.2L and 3.0L; gap not sourced",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry spark plugs 90919-01194",
+     "skip_if": "On the V6, or if plugs have never been changed; seized plugs strip the head.",
+     "note": "Gap and torque dropped: no non-video source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ivoDSM6u3aw",
+      "title": "2000 Toyota Camry Headlight Replacement Procedure",
+      "channel": "jaykay18",
+      "views": 72545,
+      "duration_s": 198,
+      "upload": "20130611",
+      "match": "Title says 2000 Camry"
+     },
+     "video_note": "Video description names a bulb type, but no written fitment source loaded, so it is not shown.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V6: video is 3 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "Bulb burns out early",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Hand tools (see video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "Bulb type not sourced in writing; match your old bulb",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry headlight bulb 2000 2001",
+     "skip_if": "If the bulb socket or wiring is melted.",
+     "note": "Bulb type dropped: only a video description says it."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "6yGiy5QOJtU",
+      "title": "How to Change Oil and Filter on 97-01 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 136994,
+      "duration_s": 335,
+      "upload": "20161111",
+      "match": "Description lists 2000 and 2001 Camry"
+     },
+     "video_note": "Done on one engine; drain plug and filter work the same on both.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: video is 5.5 minutes; needs jack and stands. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or drain plug stripped",
+      "how_bad": "Oil leak, engine damage if it runs dry",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket, ratchet, extensions, torque wrench, drain pan, jack and stands (video description)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 (listed for CE, LE, XLE; 2.2L and 3.0L); 90915-20003 also listed",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry oil filter 90915-10003",
+     "skip_if": "If the drain plug is stripped or you cannot get under the car safely.",
+     "note": "Drain-plug torque, oil grade and capacity dropped: no manual/OEM source loaded (check the owner's manual)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no written source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "tool sizes, torque, pad part number",
+     "why": "only in video or not found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "gap, torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "that 2000-01 Camrys have no filter (as fact)",
+     "why": "only a video says so; schedule evidence is indirect"
+    },
+    {
+     "job": "all",
+     "fact": "video tool lists for brakes, battery, headlight",
+     "why": "not in descriptions; captions not pulled"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type 9006",
+     "why": "only in a video description; no written fitment source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths (20 / 20.3 in)",
+     "why": "parts page does not label which dimension is blade length"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil grade 5W-30 and capacities 3.6 L / 4.7 L",
+     "why": "only a reference website (Cararac), not OEM or manual"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 26,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  "g5": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2005 Camry spark plugs (90080-91180, fits 2.4L and 3.0L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2005 Camry oil filters (90915-YZZF1 supersedes 90915-TA002 / 90080-91210 / 90915-10004)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2005 Camry engine air filters (17801-20040, 17801-0H010, 17801-0H020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2005 Camry cabin air filter (87139-06030)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2005 Camry batteries (28800-xxxxx list; one lists 80D26L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2005 Camry wiper blades (driver 85222-AA070, passenger 85212-0C011; lengths unlabeled)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-camry-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Toyota Camry 2002-2006 (5W-30; service fill 3.8 L 2.4L, 4.7 L V6)",
+     "url": "https://cararac.com/engine_oil/toyota/camry.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Duncan's Garage: Camry 2002-2006 engine air filter, 2.4L (video + description)",
+     "url": "https://www.youtube.com/watch?v=UFWe0tgwf7E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Mechanical Malarkey: 2002-2006 Camry cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=Zp8Xpg9XZIU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Tony The Truck Guy: Camry wiper replacement 2002-2006 (video + description)",
+     "url": "https://www.youtube.com/watch?v=dthtVMgrjF0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Khan XO: 2005 Camry battery replacement, 2AZ-FE (video + description with tool list)",
+     "url": "https://www.youtube.com/watch?v=pzNqlvsI6GE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2002-06 Camry, done on a 2005 LE 2.4L (video + description with tool list)",
+     "url": "https://www.youtube.com/watch?v=Dk-kbMnI8zA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2002-06 Camry, done on a 2005 LE 2.4L (video + description with tool list)",
+     "url": "https://www.youtube.com/watch?v=-adjxj5PS-U",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "RB The Mechanic: headlight bulb Camry 2003 to 2006 (video)",
+     "url": "https://www.youtube.com/watch?v=24pxlnaGZeE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2002-2006 Camry 2.4L (video + description with tool list)",
+     "url": "https://www.youtube.com/watch?v=YIPoGDyIItc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "UFWe0tgwf7E",
+      "title": "How to change your Toyota Camry 2002-2006 engine air filter",
+      "channel": "Duncan's Garage",
+      "views": 89810,
+      "duration_s": 174,
+      "upload": "20160226",
+      "match": "Title says 2002-2006 Camry; description says 2.4L 4-cylinder"
+     },
+     "video_note": "Video is for the 2.4L 4-cylinder only. V6 owners need a V6 video (e.g. Yo! DIY Videos, id MQfSKE2zKHk, not checked in detail).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the whole video runs 3 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tool list not given in the video description",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-20040 (fits 2.4L and 3.0L/3.3L V6 per listing); 17801-0H010 / -0H020 also listed; all replaced by 17801-YZZ01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Aftermarket option",
+       "spec": "Duncan's Garage says Denso makes the filters for Toyota",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 engine air filter",
+     "skip_if": "Rarely. If the air box or sensor plug looks cracked or loose, have a shop look.",
+     "note": "Listing is for 2005; other years in the gen were not checked separately. Confirm by VIN."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Zp8Xpg9XZIU",
+      "title": "2002-2006 Toyota Camry Cabin Air Filter Replacement",
+      "channel": "Mechanical Malarkey",
+      "views": 58079,
+      "duration_s": 170,
+      "upload": "20231030",
+      "match": "Title and description say 2002-2006 Toyota Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video runs under 3 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a glovebox clip or fitting the filter the wrong way round",
+      "how_bad": "A cheap clip or weaker airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tool list not given in the video description",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-06030 (replaces 87139-06040 and 87139-28010); about 10.1 x 8.1 x 1.5 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 cabin air filter",
+     "skip_if": "Rarely needed. Same filter on 4-cyl and V6 per the listing.",
+     "note": "Listing is for 2005; other years not checked separately."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "dthtVMgrjF0",
+      "title": "Toyota Camry Wiper Replacement (2002-2006)",
+      "channel": "Tony The Truck Guy",
+      "views": 61102,
+      "duration_s": 292,
+      "upload": "20200104",
+      "match": "Title and description say 2002-2006 Toyota Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video runs under 5 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back on the glass",
+      "how_bad": "Cracked windshield (rare); fold the arm gently",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver-side wiper blade",
+       "spec": "Toyota 85222-AA070 (Denso) or 85222-AA050 (Valeo); length not stated in sources",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Passenger-side wiper blade",
+       "spec": "Toyota 85212-0C011 (Denso) or 85212-AA050 (Valeo); length not stated in sources",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 wiper blades set",
+     "skip_if": "Rarely. Check the length on your old blades before buying.",
+     "note": "Wiper lengths were not found in a written source, so none are shown."
+    },
+    "battery": {
+     "video": {
+      "id": "pzNqlvsI6GE",
+      "title": "2005 Toyota Camry Battery Replacement 2AZFE - Quick and Easy",
+      "channel": "Khan XO",
+      "views": 51259,
+      "duration_s": 363,
+      "upload": "20171101",
+      "match": "Description: 2005 Camry, generation 5, 2.4L 2AZ-FE"
+     },
+     "video_note": "Done on a 2.4L 4-cylinder. V6 battery access may differ.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 6-minute video with a ratchet, 10 mm and 13 mm sockets. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench between the + terminal and metal, or mixing up the terminals",
+      "how_bad": "Sparks, a blown fuse or damaged electronics; clocks and radio settings may reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet with extension",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "13 mm socket",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Flathead screwdriver, gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Toyota lists 28800-64132 with note '80D26L' for 2005 LE/SE/XLE; other OEM battery numbers on the page give no size",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 car battery",
+     "skip_if": "If the terminals are badly corroded or the hold-down is rusted through, a shop is easier.",
+     "note": "Group size could not be confirmed from a second written source; check the label on your battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Dk-kbMnI8zA",
+      "title": "How to Replace Front Brakes 2002-06 Toyota Camry",
+      "channel": "TRQ",
+      "views": 84437,
+      "duration_s": 732,
+      "upload": "20220112",
+      "match": "Title and description say 2002-06 Camry; done on a 2005 LE 2.4L"
+     },
+     "video_note": "Video does pads and rotors together. Done on a 2.4L LE.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 12-minute video for one pair with a caliper compressor and torque wrench; needs jack and stands. Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, missing grease or pads fitted wrong",
+      "how_bad": "Weak or failing brakes; crash risk",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm and 21 mm sockets, ratchet",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Single-piston caliper compressor, pry bar, flat screwdriver",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench, brake grease, brake cleaner, bungee cord",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and jack stands (video shows removing the wheel)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Part number not found in a written source; buy by VIN",
+       "src": []
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, or brakes feel soft, use a shop.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "-adjxj5PS-U",
+      "title": "How to Replace Spark Plugs 2002-06 Toyota Camry",
+      "channel": "TRQ",
+      "views": 69397,
+      "duration_s": 172,
+      "upload": "20220112",
+      "match": "Title and description say 2002-06 Camry; done on a 2005 LE 2.4L"
+     },
+     "video_note": "Video is the 2.4L 4-cylinder only. The 3.0L and 3.3L V6 plugs sit differently; use a V6 video.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: 3-minute video with a torque wrench and plug socket; plug threads can strip if forced. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "Damaged cylinder head thread; repair costs hundreds",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "9/16 inch spark plug socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket driver and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Silicone paste",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90080-91180 (replaces 90919-01210 and others); listing says it fits both 2.4L and 3.0L; need 4 or 6",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 spark plugs",
+     "skip_if": "If the plugs have never been changed on a high-mileage car, a seized plug can strip the head.",
+     "note": "Plug gap and torque are not shown (no written source)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "24pxlnaGZeE",
+      "title": "How to replace head light Bulb on Toyota Camry 2003 to 2006",
+      "channel": "RB The Mechanic",
+      "views": 95504,
+      "duration_s": 208,
+      "upload": "20210403",
+      "match": "Title says Camry 2003 to 2006"
+     },
+     "video_note": "Title covers 2003-2006. The 2002 Camry has the same body style but the video does not mention it.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video runs 3.5 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb or leaving the connector loose",
+      "how_bad": "Bulb burns out early or lamp cuts out; redo it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tool list not given in the video description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "Bulb type not found in a written source; check your owner's manual or old bulb",
+       "src": []
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 headlight bulb",
+     "skip_if": "If the lens is foggy or cracked or the new bulb keeps failing, a shop should check the lamp or wiring.",
+     "note": "No written source loaded for bulb type or part number."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "YIPoGDyIItc",
+      "title": "How to Change Oil 2002-2006 Toyota Camry 2.4L L4",
+      "channel": "TRQ",
+      "views": 16359,
+      "duration_s": 256,
+      "upload": "20251216",
+      "match": "Title says 2002-2006 Camry 2.4L; done on a 2005 Camry Base 2.4L"
+     },
+     "video_note": "2.4L only. V6 differs in oil volume and filter location.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 4-minute video needing a 14 mm socket and filter wrench; includes draining and disposal. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the drain plug or filter, or a double gasket",
+      "how_bad": "Oil leak; low oil can wreck the engine",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket and ratchet",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter socket or filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench, drain pan, funnel, rags, brake cleaner",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "5W-30 for 2.4L and 3.0L/3.3L V6",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil amount, 2.4L",
+       "spec": "3.8 L (about 4.0 US qt) service fill",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil amount, V6",
+       "spec": "4.7 L (about 5.0 US qt) service fill",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZF1 (replaces 90915-TA002, 90080-91210, 90915-10004); fits 2.4L and 3.0L per listing",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "toyota camry 2002-2006 oil filter 90915-YZZF1",
+     "skip_if": "If you cannot get the car safely off the ground or cannot dispose of old oil, use a shop.",
+     "note": "Drain plug torque is not shown (no written source)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no written source (parts page lists no lengths; only a video title)"
+    },
+    {
+     "job": "battery",
+     "fact": "confirmed group size",
+     "why": "only one listing note (80D26L); no second source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type (9005/9006)",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part number and all torque specs",
+     "why": "page not found; torque only in video"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug and filter torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota maintenance schedule intervals",
+     "why": "Toyota maintenance PDF returned 403"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Toyota 90981-13047 / 90981-13046 part numbers",
+     "why": "cited page (toyotapartsdeal headlight_bulbs) returned 404 on review; could not verify"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "parts page gives unlabeled dimensions (about 20-21 in) with no stated length; kept dropped"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 31,
+    "removed": 2,
+    "fixed": 1
+   }
+  },
+  "g6": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2009 Camry spark plugs (OEM list, qty and trims)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2009 Camry engine air filters (17801-0H050, -28030, -AD010, -31120, -20040)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2009 Camry oil filters (04152-31090, 90915-TA002, 90915-10004)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2009 Camry wiper parts (no blade length labeled)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2009 Camry batteries (manufacturer notes 80D26L, S65D26R)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2009 Camry cabin air filters (87139-07010, -50060, -30040)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2009 Camry headlight and other bulbs (90981-13085 low beam)",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-camry-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: air filter, 2.4L Camry 2007-2011 (video + description)",
+     "url": "https://www.youtube.com/watch?v=wf-nEbE6Ypc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Adam Bedz: cabin air filter, 2011 Camry, same steps 2007-2011 (video + description)",
+     "url": "https://www.youtube.com/watch?v=ACO4e4DsBsg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: wiper blades 2007-2011 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=ufKixHKhT8o",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Amer Khaqan: Camry 2010-11 battery replacement (video, title only; no description)",
+     "url": "https://www.youtube.com/watch?v=KVe9DzOgGC4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2007-2011 Camry (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=LrR9KpTUyRI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: spark plugs, done on a 2009 Camry (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=ONSVlIlWGnQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Dennis Coffey: headlight bulbs 2007-2011 Camry SE (video + description)",
+     "url": "https://www.youtube.com/watch?v=f1JHnW8Ruek",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2007-2011 Camry 2.4L (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=ceT8NFq0i6o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "wf-nEbE6Ypc",
+      "title": "HOW TO REPLACE AN AIR FILTER! - Toyota Camry 2007-2011",
+      "channel": "2CarPros",
+      "views": 66787,
+      "duration_s": 91,
+      "upload": "20160803",
+      "match": "Title and description say 2.4L Camry 2007-2011"
+     },
+     "video_note": "Description says 2.4L Camry 2007-2011. Unsourced whether the V6 uses the same filter; check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 90 s. Our rating, no tools listed in the description.",
+     "risk": {
+      "level": "low",
+      "what": "Clips or housing not fully closed after the swap",
+      "how_bad": "Unfiltered air gets in; reseat and redo",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L and V6 numbers both listed)",
+       "spec": "Toyota 17801-0H050 or 17801-28030 (listed for the 2AZ-FE/2GR-FE/2AR-FE codes); 17801-AD010 and -31120 are bigger panel filters. Confirm by VIN.",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry engine air filter",
+     "skip_if": "Never really; shops charge for a 5 minute job. Skip only if the air box is cracked.",
+     "note": "The parts page lists several filter shapes (about 8x14 in and 11x10 in) and does not pair them with engines. Match by VIN or the old filter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ACO4e4DsBsg",
+      "title": "2011 Toyota Camry How to change or replace cabin air filter cleaner DIY Maintenance 2007 - 2011",
+      "channel": "Adam Bedz",
+      "views": 334954,
+      "duration_s": 110,
+      "upload": "20140611",
+      "match": "Title and description: steps same for 2007-2011 Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video finishes in under 2 minutes. Our rating; description lists no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Fitting the filter in backwards or breaking a glovebox stop",
+      "how_bad": "Weaker airflow; a cheap plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-07010 (listed for 2.4L and 3.5L trims LE, SE, XLE); also 87139-50060 and 87139-30040",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry cabin air filter",
+     "skip_if": "Only if the glovebox or filter housing is broken.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ufKixHKhT8o",
+      "title": "How to Replace Windshield Wiper Blades 2007-2011 Toyota Camry",
+      "channel": "TRQ",
+      "views": 39195,
+      "duration_s": 67,
+      "upload": "20240215",
+      "match": "Description: done on a 2007 Camry SE, same for 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video is 67 s; the description lists only gloves and safety glasses.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down on the glass",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves and safety glasses (no other tools)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2009 toyota camry wiper blades",
+     "skip_if": "Never; do it yourself.",
+     "note": "Blade lengths not sourced: the parts page shows dimensions with no label for length, so none are given. Compare with your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "KVe9DzOgGC4",
+      "title": "Camry 2010-11 Battery replacement | The right way",
+      "channel": "Amer Khaqan",
+      "views": 16570,
+      "duration_s": 332,
+      "upload": "20221007",
+      "match": "Title says Camry 2010-11 (no description to confirm)"
+     },
+     "video_note": "Title says Camry 2010-11 (inside this generation) but the video has no description; check it is not the hybrid.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs about 5.5 minutes. Our rating; no tool list available.",
+     "risk": {
+      "level": "medium",
+      "what": "Hooking the terminals up backwards, or losing radio and clock memory",
+      "how_bad": "Wrong polarity can damage electronics (our rating, not from the video)",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas Camry)",
+       "spec": "Toyota part 28800-64132 carries the manufacturer note 80D26L; the page does not call it a group size",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "12 V battery (hybrid)",
+       "spec": "28800-28090 / 28800-28060 carry the note S65D26R (2AZ-FXE hybrid)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry battery",
+     "skip_if": "On a hybrid, the high-voltage pack is a shop job; only the small 12 V battery is DIY.",
+     "note": "No written group size found; confirm size on your old battery before buying."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LrR9KpTUyRI",
+      "title": "How to Replace Front Brakes 2007-2011 Toyota Camry",
+      "channel": "TRQ",
+      "views": 132614,
+      "duration_s": 591,
+      "upload": "20231211",
+      "match": "Description: done on a 2007 Camry SE 2.4L, same for 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "V5: the video is about 10 minutes with a jack, caliper hanger and torque wrench. Our estimate for a first-timer.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, or pads and hardware put in wrong",
+      "how_bad": "Reduced braking; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "14, 17 and 21 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Floor jack",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper hanger and large locking pliers",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Hammer",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease, brake cleaner, copper anti-seize, silicone brake lube",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Drain pan and rags",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Wire brush, gloves and safety glasses",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2009 toyota camry front brake pads",
+     "skip_if": "If you have never done brakes, or the rotors are deeply grooved or the bolts are seized, use a shop.",
+     "note": "Torque specs and a pad part number were not found in a written source, so none are shown."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ONSVlIlWGnQ",
+      "title": "How to Replace Spark Plugs 06-11 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 272974,
+      "duration_s": 220,
+      "upload": "20171009",
+      "match": "Description: done on a 2009 Camry, similar for 2007-2011"
+     },
+     "video_note": "Description says a 2009 Camry, similar for 2007-2011, but not which engine. The V6 plugs sit under the intake and take longer (our note).",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: about 4 minutes on video with a torque wrench and 5/8 in plug socket; our estimate for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or cracking a coil boot",
+      "how_bad": "Damaged cylinder head threads; a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 inch spark plug socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Flat blade screwdriver",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90919-01233 (replaces 90919-A1003) or 90919-01247 (note FK20HR11). The page lists both for 2.4L, 2.5L and 3.5L; quantity is one per cylinder. Confirm by VIN.",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry spark plugs",
+     "skip_if": "If the plugs have never been out, or a plug is stuck, a seized plug can strip the head.",
+     "note": "Gap and torque not found in a written source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "f1JHnW8Ruek",
+      "title": "Change Headlight Bulbs in 2007-2011 Toyota Camry",
+      "channel": "Dennis Coffey - Let's Fix it",
+      "views": 578918,
+      "duration_s": 335,
+      "upload": "20160201",
+      "match": "Title says 2007-2011 Camry (SE shown)"
+     },
+     "video_note": "Shows halogen bulbs; HID-equipped cars are different.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: about 5.5 minutes on video; our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb",
+      "how_bad": "Oils shorten bulb life; a $20 bulb",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (OEM)",
+       "spec": "Toyota 90981-13085, listed 'Low Beam Bulb', quantity 2, for trims LE and XLE (SE not listed on that page)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry headlight bulb",
+     "skip_if": "If the car has HID or LED headlights, a shop is the better call.",
+     "note": "Bulb type not in a written source (only the video description), so none is stated. SE fitment unconfirmed; check the old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ceT8NFq0i6o",
+      "title": "How to Change Oil 2007-2011 Toyota Camry 2.4L 4L",
+      "channel": "TRQ",
+      "views": 47961,
+      "duration_s": 195,
+      "upload": "20240124",
+      "match": "Title and description: 2007-2011 Camry 2.4L"
+     },
+     "video_note": "2.4L only; the V6 filter and oil amount differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: about 3 minutes on video with jack, drain pan and torque wrench; our estimate for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the drain plug or filter cap, or a double gasket",
+      "how_bad": "A leak, or damaged pan threads that need a repair",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket and 14 mm wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ratchet and extensions",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Floor jack and wheel chocks",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 04152-31090 (element kit) or 90915-TA002 (cartridge-style listing), both listed for 4-cyl and V6; confirm by VIN",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2009 toyota camry oil filter",
+     "skip_if": "If you cannot safely lift the car or reach the drain plug, use a quick-lube shop.",
+     "note": "Oil grade, capacity and drain plug torque were not found in a written source, so they are not shown; check the owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "oil grade and capacity (2.4L and V6)",
+     "why": "no written source loaded; Toyota maintenance PDF returned 403"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "only in a video; no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "parts page does not label length; no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Toyota wiper blade part numbers",
+     "why": "numbers listed span Camry generations; not confirmed for 2007-2011"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb types (H11 low, 9005 high)",
+     "why": "only in video descriptions and titles; no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "parts page gives only manufacturer notes; no written group size"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt and other torque specs; pad part number",
+     "why": "only in a video or not found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no written source"
+    },
+    {
+     "job": "all",
+     "fact": "service intervals from Toyota maintenance guide",
+     "why": "assets.sia.toyota.com returned 403"
+    },
+    {
+     "job": "all",
+     "fact": "Haynes, Carwitter, Auxito, NGK, Sylvania guides",
+     "why": "404, blocked, or not found; web search cap reached"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "V6 uses a different air box",
+     "why": "not in a written source"
+    },
+    {
+     "job": "battery",
+     "fact": "reversed polarity blows fuses",
+     "why": "only the video title backed the card; softened and marked as our rating"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 9
+   }
+  },
+  "g7": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2015 Camry spark plugs (90919-01259 etc., fitment by engine)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2015 Camry oil filter element kit 04152-31090",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2015 Camry engine air filter (17801-0P051, 17801-0V020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2015 Camry cabin air filter (87139-50100, 87139-07020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2015 Camry batteries (28800-28100, 28800-36050)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2015 Camry headlight and other bulbs (OEM part list)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2015 Camry wiper blades (85222-06131 driver, 85212-06130 passenger)",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-camry-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil and capacity, Toyota Camry 2012-2017 (0W-20)",
+     "url": "https://cararac.com/engine_oil/toyota/camry.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: engine air filter 2012-2017 Camry 2.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=zqPYywknarc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2012-2017 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=ImDyLVYnaeY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: wiper blades 2012-2017 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=yVXPczcFHNk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: battery 2012-2017 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=X62Hmp9rnSA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2012-2017 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=KXBtqMxgTj4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: spark plugs 2012-2017 Camry 2.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=Fyeqhb1Q5m8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: headlight bulbs 2012-2017 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=5Lk-S6Kt2C0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: oil change 2012-2017 Camry 2.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=8vSEp_cmhUw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "zqPYywknarc",
+      "title": "How to Replace Engine Air Filter 2012-2017 Toyota Camry (2.5L)",
+      "channel": "1A Auto",
+      "views": 23955,
+      "duration_s": 125,
+      "upload": "20240318",
+      "match": "Title and description: 2012-2017 Camry 2.5L"
+     },
+     "video_note": "Video is the 2.5L 4-cyl; the 3.5L V6 differs, so check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 2 min and lists no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed (gloves and safety glasses only)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P051 (replaces 17801-31131) or 17801-0V020; page lists 2.5L and 3.5L engine codes",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 engine air filter",
+     "skip_if": "Never: it is one of the easiest jobs on the car.",
+     "note": "S3 lists the same part numbers for the 2.5L and 3.5L 2015 Camry (engine codes 2ARFE, 2ARFXE, 2GRFE)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ImDyLVYnaeY",
+      "title": "How to Replace Cabin Air Filter 2012-2017 Toyota Camry",
+      "channel": "TRQ",
+      "views": 40457,
+      "duration_s": 139,
+      "upload": "20221129",
+      "match": "Title and description: 2012-2017 Camry (3.5L shown)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video does it in about 2 min and lists no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox past its stops",
+      "how_bad": "A cracked glovebox damper or clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100 or 87139-07020 (same fitment: 2.5L and 3.5L engine codes)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter 87139-07020",
+     "skip_if": "Never: no tools and a few minutes.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "yVXPczcFHNk",
+      "title": "How to Replace Wiper Blades 2012-2017 Toyota Camry",
+      "channel": "TRQ",
+      "views": 12901,
+      "duration_s": 105,
+      "upload": "20240319",
+      "match": "Title and description: 2012-2017 Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: the video does it in under 2 min and lists no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap down onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "Toyota 85222-06131 (full blade); refill 85214-0T050",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "Toyota 85212-06130 (full blade)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Camry wiper blades 2012-2017",
+     "skip_if": "Never: hold the arm so it cannot snap back.",
+     "note": "Blade lengths not stated in a written source; check the part or the manual."
+    },
+    "battery": {
+     "video": {
+      "id": "X62Hmp9rnSA",
+      "title": "How to Replace Battery 2012-2017 Toyota Camry",
+      "channel": "1A Auto",
+      "views": 52253,
+      "duration_s": 321,
+      "upload": "20240320",
+      "match": "Title and description: 2012-2017 Camry"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: about 5 min on video; the tools shown are a 10 mm wrench, socket and ratchet",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the two terminals together, or wiring it wrong",
+      "how_bad": "Sparks, a blown fuse; the radio and clock reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm socket and ratchet",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 3.5L)",
+       "spec": "Toyota 28800-28100 (14.2 x 12.6 x 11.6 in) or 28800-36050 (17.0 x 12.9 x 12.7 in); check which your car uses",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Camry 2012-2017 battery",
+     "skip_if": "Hybrid: the high-voltage pack is a shop job (this card is the 12 V battery).",
+     "note": "Group size not given in a written source, so match your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KXBtqMxgTj4",
+      "title": "How to Replace Front Brakes 2012-2017 Toyota Camry",
+      "channel": "TRQ",
+      "views": 196797,
+      "duration_s": 407,
+      "upload": "20201104",
+      "match": "Title and description: 2012-2017 Camry (3.5L SE shown)"
+     },
+     "video_note": "Pad and rotor kit shown is a TRQ part, so the video is partly a parts ad.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: about 7 min on video, but it needs a jack, stands and a torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "A caliper left hanging or a wheel bolt not tightened",
+      "how_bad": "Brake loss or a wheel coming loose",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Ratchet, sockets and extensions, 1/2 in impact gun",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper compressor tool, pry bar, large locking pliers, caliper hanger",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease, brake cleaner, copper anti-seize, thread locker",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Pad part number not confirmed from a written source",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Camry 2012-2017 front brake pads",
+     "skip_if": "First brake job, grooved rotors or stuck bolts: pay a shop.",
+     "note": "All torque values removed: only given in the video."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Fyeqhb1Q5m8",
+      "title": "How to Replace Spark Plugs 2012-2017 Toyota Camry (2.5L)",
+      "channel": "1A Auto",
+      "views": 122786,
+      "duration_s": 318,
+      "upload": "20240318",
+      "match": "Title and description: 2012-2017 Camry 2.5L"
+     },
+     "video_note": "Video is the 2.5L 4-cyl; the 3.5L V6 differs, so check yours.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: about 5 min on video; tools are a 10 mm socket, 5/8 in plug socket, extensions and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening it",
+      "how_bad": "A damaged cylinder head thread; costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (coil bolts)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Silicone paste",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L (4 needed)",
+       "spec": "Toyota 90919-01259 (page lists it for 2.5L and 3.5L, qty 4; not the 2.4L)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01259 spark plugs",
+     "skip_if": "Plugs not changed in 100K+ miles can seize or strip; let a shop do it.",
+     "note": "The V6 is a different job; this card is the 2.5L (4 plugs). Gap and torque dropped (no written source)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5Lk-S6Kt2C0",
+      "title": "How to Replace Headlight Bulbs 2012-2017 Toyota Camry",
+      "channel": "TRQ",
+      "views": 144790,
+      "duration_s": 286,
+      "upload": "20240319",
+      "match": "Title and description: 2012-2017 Camry (2.5L SE shown)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V7: about 5 min on video with no tools listed",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a bulb with bare fingers",
+      "how_bad": "The bulb burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed (gloves and safety glasses)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low-beam bulb",
+       "spec": "Toyota 90981-13085 (low beam, qty 2, 2.5L/3.5L); HID trim uses 90981-20024",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Headlamp bulb (beam not stated)",
+       "spec": "Toyota 90981-13046 (broadest fitment; page does not say which beam)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Camry headlight bulb",
+     "skip_if": "HID headlights: the high voltage makes this a shop job.",
+     "note": "Bulb type name (e.g. H11) not given in a written source; match the part number."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8vSEp_cmhUw",
+      "title": "How to Change Engine Oil 2012-2017 Toyota Camry (2.5L / 2AR-FE)",
+      "channel": "1A Auto",
+      "views": 182387,
+      "duration_s": 689,
+      "upload": "20240320",
+      "match": "Title and description: 2012-2017 Camry 2.5L (2AR-FE)"
+     },
+     "video_note": "Video is the 2.5L 4-cyl; the 3.5L V6 differs, so check yours.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 11 min on video; needs a jack, stands, wrenches and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-filling, a loose drain plug, or a double gasket",
+      "how_bad": "Engine damage or a leak",
+      "src": [
+       "V8",
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Toyota oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ratchets and extensions",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, floor jack, jack stands, chocks",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 04152-31090 element kit (page lists 2.4L, 2.5L and 3.5L); replaced by 04152-YZZA1",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.5L",
+       "spec": "0W-20, about 4.4 L service fill (S8 gives liters)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Engine oil, 3.5L V6",
+       "spec": "0W-20, about 6.1 L service fill",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If you cannot lift the car safely, a quick-lube or shop is fine.",
+     "note": "Drain plug and filter torque dropped (only in the video)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Driver/passenger blade lengths",
+     "why": "no written source loaded (parts sites 404, search cap)"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery group size and CCA",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type name (H11/9005 etc.)",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "video-only or unsourced"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper, bracket and wheel torque values",
+     "why": "only in the video"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter torque",
+     "why": "only in the video"
+    },
+    {
+     "job": "all",
+     "fact": "'Hybrid' fitment wording for air filter, cabin filter, oil filter",
+     "why": "S2-S4 list engine code 2ARFXE but never label it hybrid"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "'Halogen' label for 90981-13085/13046",
+     "why": "S6 does not state bulb type (only 20024 is stated HID)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "V6 uses 6 plugs",
+     "why": "S1 gives qty 6 only for a different plug number; not stated for this part"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  "g8": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2019 Camry engine air filter (17801-F0050 / F0020 / 77050; 2.5L and 3.5L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2019 Camry cabin air filter (87139-58010 LE/SE 2.5L; 87139-0E040 all)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2019 Camry wiper blades (85212/85222 numbers; no lengths shown)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2019 Camry batteries (28800-25010 LE/SE 2.5L; no group size shown)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2019 Camry front brake pads (04465-0E060, 04465-33480, 04465-33500)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2019 Camry spark plugs (90919-01289 x4, 90919-01263 x6)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2019 Camry bulbs (only small bulbs listed; no H11/9005 headlight bulb)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2019 Camry oil filter (90915-10009 / 04152-31090)",
+     "url": "https://www.toyotapartsdeal.com/oem-2019-toyota-camry-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Toyota 2020 Camry Maintenance Guide (T-MMS-20Camry): schedule, oil grade, plug intervals",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Camry/pdf/T-MMS-20Camry.pdf",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "603 Mechanic vids: 2018-2023 Camry engine air filter, 2.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=T8gTr6Z4Ra0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Friendly Mechanic: Camry cabin air filter 2018-2023, done on a 2020 XLE (video + description)",
+     "url": "https://www.youtube.com/watch?v=tqkHUNRfyno",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Camry 2018-2024 wiper blades (video)",
+     "url": "https://www.youtube.com/watch?v=zshPBwu8m4g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "603 Mechanic vids: 2018-2023 Camry battery, 2.5L and 3.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=btxHMrd7sWE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "603 Mechanic vids: front pads and rotors 2018-2024 Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=ocQuRgMCzM4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "603 Mechanic vids: 2018-2023 Camry 2.5L spark plugs and coils (video + description)",
+     "url": "https://www.youtube.com/watch?v=PZaSEr-i2hE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Honda Abe: Camry (2017-2021) headlight; says an LED failure means replacing the whole assembly (video + description)",
+     "url": "https://www.youtube.com/watch?v=_ix4OKWuLR4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "603 Mechanic vids: 2018-2023 Camry 2.5 oil change (video + description)",
+     "url": "https://www.youtube.com/watch?v=udIAjEA_fq4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "T8gTr6Z4Ra0",
+      "title": "Air filter replacement Toyota Camry 2018 - 2023",
+      "channel": "603 Mechanic vids",
+      "views": 98139,
+      "duration_s": 122,
+      "upload": "20230620",
+      "match": "Description says 2018-2023 Camry with the 2.5L"
+     },
+     "video_note": "2.5L only. The V6 shares the same listed part numbers, but the video does not cover it.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 2 minutes. S9: Toyota says replace every 30,000 miles.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or a hose left off",
+      "how_bad": "Unfiltered air or a check-engine light; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-F0050, 17801-F0020 or 17801-77050 (check by VIN); fits 2.5L and 3.5L",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry engine air filter",
+     "skip_if": "Rarely; if the box looks different from the video, check your engine first",
+     "note": "Tools are not stated in any written source we could open."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "tqkHUNRfyno",
+      "title": "Toyota Camry How To Replace Cabin Air Filter 2018 - 2023",
+      "channel": "Friendly Mechanic",
+      "views": 159179,
+      "duration_s": 168,
+      "upload": "20231016",
+      "match": "Title 2018-2023 Camry; description says 2020 Camry XLE"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: about 3 minutes and no tools. S9: Toyota says replace every 10,000 miles.",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards or snapping a glovebox clip",
+      "how_bad": "Weak airflow, or a cheap clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed (video description)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-0E040 (all trims), or 87139-58010 (LE/SE 2.5L only)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry cabin air filter",
+     "skip_if": "Not worth a shop trip; it is a 3-minute job",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "zshPBwu8m4g",
+      "title": "Toyota Camry (2018-2024): Wiper Blades Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 151827,
+      "duration_s": 140,
+      "upload": "20240729",
+      "match": "Title says 2018-2024 Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in about 2 minutes. Toyota's guide says inspect wipers every 5,000 miles (S9).",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap back on the glass",
+      "how_bad": "A cracked windshield is possible; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Toyota driver 85222-06250, passenger 85212-06250 (all trims); length not given by the parts page",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry wiper blades front pair",
+     "skip_if": "Not needed; just check the length before buying",
+     "note": "Blade lengths left out: only a video description gave them."
+    },
+    "battery": {
+     "video": {
+      "id": "btxHMrd7sWE",
+      "title": "2018 - 2023 Toyota Camry Battery Replacement",
+      "channel": "603 Mechanic vids",
+      "views": 146691,
+      "duration_s": 239,
+      "upload": "20230727",
+      "match": "Description says 2018-2023 Camry, 2.5L and 3.5L"
+     },
+     "video_note": "Gas Camrys only. Hybrids also have a big hybrid battery you should never touch.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs about 4 minutes. Basic hand tools loosen the terminals (our rating).",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the clamps together, or losing radio and clock settings",
+      "how_bad": "Sparks or a blown fuse; settings reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery",
+       "spec": "Toyota 28800-25010 listed for LE/SE 2.5L; group size not stated by the parts page",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry battery",
+     "skip_if": "If it is a hybrid or the terminals are badly corroded, ask a shop",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ocQuRgMCzM4",
+      "title": "Front pads & rotors replacement 2018 - 2024 Toyota Camry",
+      "channel": "603 Mechanic vids",
+      "views": 94092,
+      "duration_s": 329,
+      "upload": "20240831",
+      "match": "Description says 8th generation Camry, 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video is under 6 minutes but needs a jack and stands. Time is our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pads in the wrong places",
+      "how_bad": "Brake failure; get torque specs from the manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Toyota 04465-0E060 (LE to XSE, 2.5L/V6), 04465-33480 (LE/SE 2.5L only); 04465-33500 is marked TRD package",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, pay a shop",
+     "note": "Torque and socket sizes dropped: only the video showed them."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "PZaSEr-i2hE",
+      "title": "2018 - 2023 Toyota Camry spark plug and ignition coils replacement how to",
+      "channel": "603 Mechanic vids",
+      "views": 129099,
+      "duration_s": 262,
+      "upload": "20231222",
+      "match": "Description says 2.5L Camry 2018-2023"
+     },
+     "video_note": "2.5L four-cylinder only. The V6 plugs are a different job.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: the video runs about 4 minutes. S9: Toyota lists the 2.5L plugs at 120,000 miles.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "Damaged cylinder head; expensive",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4 for the 2.5L)",
+       "spec": "Toyota 90919-01289 (replaces 90919-A1001), quantity 4; the V6 uses 90919-01263, quantity 6",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry 2.5L spark plugs",
+     "skip_if": "If the plugs are past 100K miles and never changed, a shop is safer",
+     "note": "Plug gap and torque not shown: no written source opened."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "_ix4OKWuLR4",
+      "title": "How to Change a Toyota Camry Headlight (2017-2021)",
+      "channel": "Honda Abe",
+      "views": 91451,
+      "duration_s": 306,
+      "upload": "20210914",
+      "match": "Description: 2018 Camry headlight assembly; LED bulbs cannot be replaced alone"
+     },
+     "video_note": "This video swaps the whole headlight assembly, not a bulb.",
+     "difficulty": 4,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V7: the video is about 5 minutes, but the assembly job is bigger than a bulb. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cracking clips or plastic parts when removing front trim",
+      "how_bad": "Cheap clips, or a pricey bumper part",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight assembly (no separate bulb)",
+       "spec": "Toyota's parts page lists no H11/9005 headlight bulb for the 2019 Camry; only small lamps",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "2018 2019 2020 Toyota Camry headlight assembly",
+     "skip_if": "If a headlight is out, a shop or dealer is usually the better call",
+     "note": "Camry headlights are LED on the trims we checked, so a bulb swap is not a DIY job. Base trims not confirmed."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "udIAjEA_fq4",
+      "title": "2018 - 2023 Toyota Camry Oil Change & Maintenance Reset How To",
+      "channel": "603 Mechanic vids",
+      "views": 98437,
+      "duration_s": 306,
+      "upload": "20230926",
+      "match": "Description says 2018-2023 Camry 2.5"
+     },
+     "video_note": "2.5L only. Includes the reminder light reset.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video runs about 5 minutes. Basic tools plus a ramp or jack (our rating).",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or an overtight or loose drain plug",
+      "how_bad": "A leak, and engine damage if the oil is lost",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter wrench and drain pan shown (video description)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.5L",
+       "spec": "0W-16 (A25A-FKS)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Engine oil, 3.5L V6",
+       "spec": "0W-20 (2GR-FKS)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10009 (replaced by 90915-YZZN1) or element kit 04152-31090",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Camry 0W-16 oil filter kit",
+     "skip_if": "If you can not safely lift the car, a quick-lube shop is cheap",
+     "note": "Toyota says 10,000 miles/12 months on the right oil, 5,000 otherwise (S9). Oil capacity left out: see the manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths (a video says 26 in driver, 20 in passenger)",
+     "why": "only in a video description; no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "parts page shows no group size; no maker lookup found"
+    },
+    {
+     "job": "battery",
+     "fact": "V6 battery part number",
+     "why": "not shown on the parts page"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt torque and socket sizes",
+     "why": "no non-video source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "gap and plug torque",
+     "why": "parts page states no gap; no written torque source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have halogen bulbs and their bulb types",
+     "why": "no written source opened; WebSearch cap reached"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug and filter torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "tool sizes",
+     "why": "not in any written source opened"
+    },
+    {
+     "job": "all",
+     "fact": "hybrid parts and specs",
+     "why": "not covered; hybrids differ"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil capacities (4.5 L + 0.3 L 2.5L; 5.4 L + 0.1 L V6)",
+     "why": "only source was Cararac reference site; Toyota's maintenance guide gives no capacity, no written maker source agreed"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number 87139-YZZ93",
+     "why": "only shown in a video"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  "g9": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Camry Goes Exclusively Hybrid Plus a New Look and More Technology (2025 Camry press release; all grades have LED headlights)",
+     "url": "https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: Camry parts pages (newest model year listed is 2024, so no 2025 fitment can be sourced)",
+     "url": "https://www.toyotapartsdeal.com/2024-toyota-camry-parts.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "PYR Automotive: 2025 TOYOTA CAMRY Hybrid Engine Air Filter - How to Change Remove Replace 2.5L Motor Air Filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=oTU5WBRMay0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive: How To Change 2025 TOYOTA CAMRY Cabin Air Filter - Replace AC Filter Replacement Location (video + description)",
+     "url": "https://www.youtube.com/watch?v=11nI8Ax7GYo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Matt's Toyota Reviews: How to change the wiper blades on a 2025 Toyota Camry (video + description)",
+     "url": "https://www.youtube.com/watch?v=fMHY2gwqpsg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Rich Ideates: How To Remove / Replace 2025-2027 Toyota Camry Headlight. Full Removal Video. (video + description)",
+     "url": "https://www.youtube.com/watch?v=_-1kb0PQ0pY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "yoopercharged: How to Change the Oil in a 2025+ Toyota Camry | Step-by-Step DIY Tutorial (video + description)",
+     "url": "https://www.youtube.com/watch?v=AcvGphbwQNM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "oTU5WBRMay0",
+      "title": "2025 TOYOTA CAMRY Hybrid Engine Air Filter - How to Change Remove Replace 2.5L Motor Air Filter",
+      "channel": "PYR Automotive",
+      "views": 14121,
+      "duration_s": 112,
+      "upload": "20250402",
+      "match": "Title and description say 2025 Toyota Camry Hybrid, 2.5L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in under 2 minutes; steps are unplug 3 connectors, release 2 clips, swap the filter.",
+     "risk": {
+      "level": "low",
+      "what": "Cover clips not seated or connectors left unplugged (our rating)",
+      "how_bad": "Unfiltered air or a check-engine light; redo it",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools named in the video description (3 connectors, 2 clips)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry hybrid engine air filter",
+     "skip_if": "If the airbox cover will not seat or a sensor plug breaks, have a shop look.",
+     "note": "No written 2025 fitment source found (toyotapartsdeal lists only up to 2024); check your VIN at a Toyota parts counter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "11nI8Ax7GYo",
+      "title": "How To Change 2025 TOYOTA CAMRY Cabin Air Filter - Replace AC Filter Replacement Location",
+      "channel": "PYR Automotive",
+      "views": 36494,
+      "duration_s": 204,
+      "upload": "20250403",
+      "match": "Description says 2025 Toyota Camry hybrid"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video does it in about 3.5 minutes; filter sits behind the glovebox.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or access panel and snapping a clip (our rating)",
+      "how_bad": "A cheap plastic clip",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools named; access panel behind the glovebox",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry cabin air filter",
+     "skip_if": "If the access panel clips are stuck or broken, a shop can fix it fast.",
+     "note": "No written 2025 fitment source found (toyotapartsdeal lists only up to 2024); check your VIN at a Toyota parts counter."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "fMHY2gwqpsg",
+      "title": "How to change the wiper blades on a 2025 Toyota Camry",
+      "channel": "Matt's Toyota Reviews",
+      "views": 16683,
+      "duration_s": 60,
+      "upload": "20250514",
+      "match": "Title says 2025 Toyota Camry"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in 60 seconds.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass (our rating)",
+      "how_bad": "A cracked windshield",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools shown (a 1-minute video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry wiper blades",
+     "skip_if": "None; this is a no-tool job.",
+     "note": "Blade lengths not sourced from a written page, so the card lists none. Toyota says the XLE has available rain-sensing wipers (S1)."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No 2025 video of the actual battery swap; only location and jump-start videos exist (Oil Light Reset, 2025-2026). The 2016 swap video is another generation and was not used.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "No sourced time; OUR rating for a hybrid 12V swap.",
+     "risk": {
+      "level": "medium",
+      "what": "Disconnecting the 12V on a hybrid in the wrong order or without a memory saver",
+      "how_bad": "Warning lights or a shop reset",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry hybrid 12V battery",
+     "skip_if": "Hybrid 12V location and procedure are not documented in a source we could read; use a shop or the owner's manual.",
+     "note": "Group size and location dropped: no written source. No written 2025 fitment source found (toyotapartsdeal lists only up to 2024); check your VIN at a Toyota parts counter."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "2025 is a brand-new generation; no right-generation how-to video found (only 2018-2024 8th-gen videos, which are not used). Toyota's press release also says the 2025 uses a newly adopted braking system (S1).",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "No sourced time; OUR rating for a pads job.",
+     "risk": {
+      "level": "high",
+      "what": "Brakes are safety-critical and the 2025 system differs from earlier Camrys",
+      "how_bad": "Reduced stopping power",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry brake pads",
+     "skip_if": "Unless you have a 2025 service manual and torque specs, have a shop do it.",
+     "note": "Torque specs and pad part numbers dropped: no written source."
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "No clearly matched 2025 video: one 2018-2025 hybrid video (Pro Tips Plus) names the A25A-FXS engine, and we could not confirm the 2025 engine code in writing, so it was not used.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "No sourced time; OUR rating for a 4-cyl plug job.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug",
+      "how_bad": "A damaged head or a misfire",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry hybrid spark plugs",
+     "skip_if": "No 2025 service interval or gap was sourced; a shop should do it when due.",
+     "note": "Plug part, gap and torque dropped: no written 2025 source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "_-1kb0PQ0pY",
+      "title": "How To Remove / Replace 2025-2027 Toyota Camry Headlight. Full Removal Video.",
+      "channel": "Rich Ideates",
+      "views": 11560,
+      "duration_s": 482,
+      "upload": "20250810",
+      "match": "Title and description say 2025-2027 Camry"
+     },
+     "video_note": "The video removes the bumper to reach the whole headlight assembly; there is no bulb to swap.",
+     "difficulty": 4,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "V4: the video is about 8 minutes and the bumper has to come off.",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking bumper clips or the sealed LED headlight",
+      "how_bad": "A very pricey assembly (V4 sells a full headlight)",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Bumper removal required (video); tool list not confirmed",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry headlight assembly",
+     "skip_if": "A failed LED unit is a whole-assembly job; get a shop or warranty quote first.",
+     "note": "S1: all 2025 grades have LED headlights, so there is no halogen bulb type to buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AcvGphbwQNM",
+      "title": "How to Change the Oil in a 2025+ Toyota Camry | Step-by-Step DIY Tutorial",
+      "channel": "yoopercharged",
+      "views": 42504,
+      "duration_s": 484,
+      "upload": "20250322",
+      "match": "Description: applies to all 2025 model year Camrys and later"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V5: the video is about 8 minutes; the rest is OUR rating for an oil change.",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket or a loose drain plug (our rating)",
+      "how_bad": "An oil leak that can damage the engine",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video description); drain pan and filter wrench not confirmed",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2025 Toyota Camry hybrid oil filter",
+     "skip_if": "If you cannot get the car level and safe, or lack a torque wrench, use a shop.",
+     "note": "Oil grade, capacity, filter part and drain-plug torque dropped: no written source (toyotapartsdeal has no 2025 page)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Parts fitment for 2025",
+     "why": "toyotapartsdeal.com lists parts only through 2024; 2025 year pages return 404"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota 2025 maintenance guide PDF",
+     "why": "URL returned a logo PDF with no maintenance text"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade, capacity, filter part number, drain plug torque",
+     "why": "no written source; video-only specs are not allowed"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper lengths driver/passenger",
+     "why": "no written source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type",
+     "why": "2025 uses sealed LED headlights; no replaceable bulb"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size, location, swap steps",
+     "why": "no written source and no swap video"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers and torque specs",
+     "why": "no written source (ALI FIX torque video is video-only)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part, gap, torque",
+     "why": "no written 2025 source"
+    },
+    {
+     "job": "all",
+     "fact": "Further web searches",
+     "why": "search budget was used up before written specs could be found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Change interval (10,000-15,000 mi or yearly)",
+     "why": "only source is a video description, not Toyota's schedule"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Change interval (10,000-15,000 mi or yearly)",
+     "why": "only source is a video description, not Toyota's schedule"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 5
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

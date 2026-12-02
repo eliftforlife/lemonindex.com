@@ -1,0 +1,3157 @@
+{
+ "model": "mazda6",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g3",
+   "label": "3rd generation (GJ/GL)",
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Mazda6 owner's manual: Scheduled Maintenance (U.S. flexible/Schedule 1)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07020201.html",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Mazda6 owner's manual: Scheduled Maintenance (fixed oil, severe conditions)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07020202.html",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2016 Mazda6 owner's manual: Scheduled Maintenance intro and oil monitor",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07020200.html",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2016 Mazda6 owner's manual: Lubricant quality (fluids)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020103.html",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2016 Mazda6 owner's manual: Capacities",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020104.html",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2016 Mazda6 owner's manual: Dimensions",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020105.html",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2016 Mazda6 owner's manual: Weights",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020106.html",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "2016 Mazda6 owner's manual: Spark plugs and battery",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020102.html",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "2016 Mazda6 owner's manual: Trailer Towing",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/04100200.html",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "2016 Mazda6 owner's manual: Child-restraint installation",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/03030400.html",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "2016 Mazda6 owner's manual: i-ELOOP",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/05070100.html",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "2016 Mazda6 owner's manual: Engine specifications",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020101.html",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "NHTSA recalls for 2014 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2014",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "NHTSA recalls for 2015 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2015",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "NHTSA recalls for 2016 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2016",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "NHTSA recalls for 2017 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2017",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "NHTSA recalls for 2018 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2018",
+     "kind": "government"
+    },
+    "S18": {
+     "title": "NHTSA recalls for 2019 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2019",
+     "kind": "government"
+    },
+    "S19": {
+     "title": "NHTSA 5-star ratings, 2014 Mazda6 (vehicle 8499)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/8499",
+     "kind": "government"
+    },
+    "S20": {
+     "title": "NHTSA 5-star ratings, 2018 Mazda6 (vehicle 12053)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/12053",
+     "kind": "government"
+    },
+    "S21": {
+     "title": "IIHS Top Safety Picks 2014: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2014/all/mazda",
+     "kind": "government"
+    },
+    "S22": {
+     "title": "IIHS Top Safety Picks 2015: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2015/all/mazda",
+     "kind": "government"
+    },
+    "S23": {
+     "title": "IIHS Top Safety Picks 2016: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2016/all/mazda",
+     "kind": "government"
+    },
+    "S24": {
+     "title": "IIHS Top Safety Picks 2017: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2017/all/mazda",
+     "kind": "government"
+    },
+    "S25": {
+     "title": "IIHS Top Safety Picks 2018: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2018/all/mazda",
+     "kind": "government"
+    },
+    "S26": {
+     "title": "IIHS Top Safety Picks 2019: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2019/all/mazda",
+     "kind": "government"
+    },
+    "S27": {
+     "title": "EPA fueleconomy.gov 2014 Mazda6 automatic (id 33400)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/33400",
+     "kind": "government"
+    },
+    "S28": {
+     "title": "EPA fueleconomy.gov 2016 Mazda6 automatic (35981) and i-ELOOP (35982)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/35981",
+     "kind": "government"
+    },
+    "S29": {
+     "title": "EPA fueleconomy.gov 2018 Mazda6 automatic (39846), turbo (39847), manual (39845)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/39846",
+     "kind": "government"
+    },
+    "S30": {
+     "title": "Cars.com 2014 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2014/",
+     "kind": "review"
+    },
+    "S31": {
+     "title": "Cars.com 2016 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2016/",
+     "kind": "review"
+    },
+    "S32": {
+     "title": "Cars.com 2017 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2017/",
+     "kind": "review"
+    },
+    "S33": {
+     "title": "Cars.com 2018 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2018/",
+     "kind": "review"
+    },
+    "S34": {
+     "title": "Cars.com 2019 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2019/",
+     "kind": "review"
+    },
+    "S35": {
+     "title": "Wikipedia: Mazda6 (third generation)",
+     "url": "https://en.wikipedia.org/wiki/Mazda6_(third_generation)",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "Sport (i Sport in 2014-2016)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "6-speed manual or automatic through 2018",
+      "2019: Cars.com lists only automatics"
+     ],
+     "src": [
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34"
+     ]
+    },
+    {
+     "name": "Touring (i Touring in 2014-2016)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Manual or automatic through 2017",
+      "2018-2019: Cars.com lists automatic only"
+     ],
+     "src": [
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34"
+     ]
+    },
+    {
+     "name": "Grand Touring (i Grand Touring in 2014-2016)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl",
+      "2.5 L turbo (2018-2019)"
+     ],
+     "adds": [
+      "Automatic only",
+      "2014 Technology Package: i-ELOOP regenerative braking",
+      "2016: LED headlamps, LED daytime lights and fog lights",
+      "2016 Technology Package: Smart Brake Support",
+      "2017: optional Premium Package with Nappa leather and heated steering wheel",
+      "2018-2019: 2.5 L turbo, 227 hp on regular, 250 hp on premium"
+     ],
+     "src": [
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34",
+      "S35"
+     ]
+    },
+    {
+     "name": "Grand Touring Reserve",
+     "years": [
+      2018,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L turbo"
+     ],
+     "adds": [
+      "New for 2018, above the Grand Touring (turbo, automatic)"
+     ],
+     "src": [
+      "S33",
+      "S34",
+      "S35"
+     ]
+    },
+    {
+     "name": "Signature",
+     "years": [
+      2018,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L turbo"
+     ],
+     "adds": [
+      "New for 2018, top trim (turbo, automatic)"
+     ],
+     "src": [
+      "S33",
+      "S34",
+      "S35"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2017 or newer, any trim",
+     "line": "2017 added G-Vectoring Control, a forward camera with pedestrian detection, lane keeping and sign recognition",
+     "src": [
+      "S32"
+     ]
+    },
+    {
+     "pick": "2018-2019 Sport or Touring",
+     "line": "187 hp 2.5 L; Cars.com notes weak low-end power on the base engine, so test drive first",
+     "src": [
+      "S33",
+      "S34"
+     ]
+    },
+    {
+     "pick": "2018-2019 Grand Touring",
+     "line": "First trim with the turbo: 227 hp on regular, 250 hp on premium; 26 mpg combined vs 29 for the base engine (EPA)",
+     "src": [
+      "S34",
+      "S29"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.8
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 191.5
+    },
+    "wheelbase_in": 111.4,
+    "width_in": 72.4,
+    "height_in": 57.1,
+    "gvwr_lbs": {
+     "manual": 4226,
+     "automatic": 4288
+    },
+    "tow_lbs": null,
+    "tow_note": "Mazda's manual says the car is not designed for towing and to never tow a trailer",
+    "awd": false,
+    "latch": "Top-tether child seats fit only the three rear positions that have tether anchors; manual page does not say which seats have lower anchors",
+    "src": {
+     "seats": [
+      "S30"
+     ],
+     "cargo_cuft": [
+      "S30",
+      "S31"
+     ],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S6"
+     ],
+     "tow_lbs": [
+      "S9"
+     ],
+     "awd": [
+      "S19",
+      "S20",
+      "S33"
+     ],
+     "latch": [
+      "S10"
+     ],
+     "gvwr_lbs": [
+      "S7"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "2016 manual, 2.5 L non-turbo: flexible schedule = change oil when the wrench light comes on, at most 10,000 mi or 12 months. Fixed schedule (monitor set to Fixed) = oil at every 7,500 mi/6 months. Turbo (2018-2019) and other years may differ.",
+    "minder_src": [
+     "S1",
+     "S2"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.5 L 4-cyl (SKYACTIV-G, non-turbo)",
+      "type": "not stated",
+      "note": "The schedule lists no timing belt job, but Mazda's manual doesn't say belt or chain, so no type is claimed",
+      "src": [
+       "S1",
+       "S2"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter (flexible schedule)",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "Replace when the wrench light is on, at most 10,000 mi or 12 months. The page for the monitor says Mazda Genuine 0W-20 or Castrol 0W-20 is required for the monitor calculation. 2016 manual, non-turbo 2.5 L",
+      "src": [
+       "S1",
+       "S3"
+      ]
+     },
+     {
+      "job": "Engine oil and filter (fixed schedule)",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "2016 US fixed-interval chart: oil marked replace at each interval starting at 7,500 mi/6 months (the chart image only gave this; Mazda says fixed mode is for extended idling, low-speed or dusty use). The 5,000 mi/4 months figure is the Canada severe chart, not US. 2016 manual, non-turbo 2.5 L",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "note": "Every 5,000 mi on the flexible and severe charts; 7,500 mi on the fixed chart. 2016 manual",
+      "src": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 37500,
+      "every_yr": 3,
+      "note": "Replace with the oil change timing, at most 3 years or 37,500 mi (60,000 km), flexible chart. Fixed/severe charts show it only as a table mark with no readable interval. 2016 manual",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "note": "Flexible chart: at the oil change timing, at most 2 years or 30,000 mi (48,000 km). Severe chart: every 25,000 mi (40,000 km) or 2 years. 2016 manual",
+      "src": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 75000,
+      "note": "Every 75,000 mi (120,000 km). Mazda Genuine iridium plugs PE5R-18-110 or PE5S-18-110, matched to SKYACTIV-G. 2016 manual, non-turbo 2.5 L; turbo plugs not covered",
+      "src": [
+       "S1",
+       "S8"
+      ]
+     },
+     {
+      "job": "Engine coolant (FL-22)",
+      "every_mi": 60000,
+      "every_yr": 5,
+      "note": "First change at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Use FL-22. 2016 manual",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Exhaust system and heat shields inspection",
+      "every_mi": 45000,
+      "every_yr": 5,
+      "note": "Inspect only. Severe/fixed chart: every 45,000 mi or 5 years; the flexible chart marks inspection with no interval. 2016 manual",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 75000,
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "First coolant change",
+      "at_mi": 120000,
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Parking brake caliper can corrode and bind (recall 17V393)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Parking brake that won't fully set or release; check the VIN for an open recall",
+      "src": [
+       "S13",
+       "S14"
+      ]
+     },
+     {
+      "what": "Alternator belt can slip in heavy rain on 2.5 L cars with regenerative braking, stopping charging (recall 14V173)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Lost power steering assist, wipers or poor acceleration after driving through water; check the VIN",
+      "src": [
+       "S13",
+       "S14"
+      ]
+     },
+     {
+      "what": "Tire pressure monitor may not warn if all four tires leak slowly (recall 14V675)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; check tire pressures by hand",
+      "src": [
+       "S13",
+       "S14"
+      ]
+     },
+     {
+      "what": "Fuel tank can be overfilled, flooding the charcoal canister (recall 14V170)",
+      "years": [
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell near the car after fill-ups; check the VIN",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "what": "Passenger seat frame welding debris can damage occupant sensor wiring (recall 17V546)",
+      "years": [
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Lost power steering assist or passenger airbag light; check the VIN",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Turn signals may not self-cancel on 2017 cars with accessory fog lights, built Aug 12 to Sep 28, 2016 (recall 16V753)",
+      "years": [
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Turn signal that keeps flashing after a turn; check the VIN",
+      "src": [
+       "S16"
+      ]
+     },
+     {
+      "what": "Software error can stall the engine (recall 19V497)",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall and the software update",
+      "src": [
+       "S17",
+       "S18"
+      ]
+     },
+     {
+      "what": "Low-pressure fuel pump impeller can crack and fail (recall 21V875)",
+      "years": [
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Stalling; check the VIN for an open recall",
+      "src": [
+       "S17"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (Mazda Genuine or Castrol, required for the oil monitor); 4.8 US qt with filter, 4.5 without",
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S3",
+       "S5"
+      ]
+     },
+     {
+      "what": "Engine coolant",
+      "spec": "Mazda FL-22; 7.6 US qt (automatic), 7.3 US qt (manual)",
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Automatic transaxle fluid",
+      "spec": "Mazda Genuine ATF FZ; 8.2 US qt",
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Manual transaxle oil",
+      "spec": "API GL-4, SAE 75W-80; 1.74 US qt",
+      "engines": [
+       "2.5 L 4-cyl, non-turbo (2016 manual)"
+      ],
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Brake and clutch fluid",
+      "spec": "DOT 3",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2014 (with optional front crash prevention)",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S21"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ for 2015, 2016 and 2017 (with optional front crash prevention)",
+     "years": [
+      2015,
+      2016,
+      2017
+     ],
+     "src": [
+      "S22",
+      "S23",
+      "S24"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2018; Top Safety Pick+ for 2019 (built after June 2019, specific headlights)",
+     "years": [
+      2018,
+      2019
+     ],
+     "src": [
+      "S25",
+      "S26"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall for 2014 and 2018 (rollover 4 stars)",
+     "years": [
+      2014,
+      2018
+     ],
+     "src": [
+      "S19",
+      "S20"
+     ]
+    },
+    {
+     "line": "Cars.com 2016: excites with dynamic looks, sophisticated interior and agile road manners",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S31"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for the 2.5 L",
+     "why": "Mazda manual and schedule do not say; no official source opened"
+    },
+    {
+     "fact": "Rear legroom and curb weight",
+     "why": "No source opened gave them (Cars.com omits rear legroom); manual gives GVWR only"
+    },
+    {
+     "fact": "LATCH lower anchor positions",
+     "why": "Manual page 'Using LATCH Lower Anchor' returned no body text"
+    },
+    {
+     "fact": "Trim feature lists by year",
+     "why": "Mazda newsroom not reachable and WebSearch cap was reached; trims come from Cars.com and Wikipedia only"
+    },
+    {
+     "fact": "Manual transmission end year",
+     "why": "Cars.com 2019 lists only automatics; no Mazda confirmation found"
+    },
+    {
+     "fact": "Brake fluid and transmission fluid replacement intervals",
+     "why": "Pages that loaded show inspection only"
+    },
+    {
+     "fact": "Cargo volume for 2018-2019",
+     "why": "14.8 cu ft is from the Cars.com 2014 and 2016 pages; the 2018 page gave none"
+    },
+    {
+     "fact": "IIHS crash test details (small overlap, headlights, LATCH rating)",
+     "why": "Vehicle rating pages returned 404; only Top Safety Pick lists opened"
+    },
+    {
+     "fact": "Known-problem reports beyond recalls (turbo, i-ELOOP, cylinder deactivation)",
+     "why": "No NHTSA TSB or reliability source opened"
+    },
+    {
+     "fact": "2018 i-ACTIVSENSE standard on all trims",
+     "why": "Only Wikipedia says it; not used in any line"
+    },
+    {
+     "fact": "Later-year (2020-2021) differences",
+     "why": "Out of scope, not researched"
+    },
+    {
+     "fact": "i-ELOOP mpg conflict",
+     "why": "Wikipedia says 28/40; EPA says 28/38 and EPA was kept"
+    },
+    {
+     "fact": "Turbo (2018-2019) maintenance intervals",
+     "why": "2016 manual has no turbo; turbo oil, plug and other intervals may differ and were not sourced"
+    },
+    {
+     "fact": "Fixed-schedule air filter interval",
+     "why": "Chart text gave a mark with no readable interval"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 2,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation (GH)",
+   "years": [
+    2009,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2009 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2009/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com 2010 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2010/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2011 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2011/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Cars.com 2012 Mazda6 research page",
+     "url": "https://www.cars.com/research/mazda-mazda6-2012/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Cars.com 2012 Mazda6 specs",
+     "url": "https://www.cars.com/research/mazda-mazda6-2012/specs/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2010 Mazda6 (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2010",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2012 Mazda6 (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2012",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2009 Mazda6 (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2009",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Cars.com 2012 Mazda6 consumer reviews",
+     "url": "https://www.cars.com/research/mazda-mazda6-2012/consumer-reviews/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Wikipedia: Mazda6 (second generation, GH)",
+     "url": "https://en.wikipedia.org/wiki/Mazda6",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "IIHS Top Safety Picks 2011: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2011/all/mazda",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "i Sport (i SV in 2009-2010)",
+     "years": [
+      2009,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base four-cylinder trim; 2009-2010 pages also list an i SV (manual only); 2011-12 list i Sport only",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "i Touring",
+     "years": [
+      2009,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Step up from i Sport; exact equipment not sourced",
+      "2009 also had V6 s Sport and s Touring trims (Cars.com 2009)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "i Touring Plus",
+     "years": [
+      2010,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Sits between i Touring and i Grand Touring; exact equipment not sourced"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "i Grand Touring",
+     "years": [
+      2009,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Top four-cylinder trim; exact equipment not sourced"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "s Touring Plus",
+     "years": [
+      2010,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.7 L V6"
+     ],
+     "adds": [
+      "272 hp 3.7 L V6 with six-speed automatic (automatic only; manual is 4-cyl only)"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "s Grand Touring",
+     "years": [
+      2009,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.7 L V6"
+     ],
+     "adds": [
+      "Top trim; 272 hp 3.7 L V6 with six-speed automatic"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "V6 (s trims) if you can live with the fuel bill",
+     "line": "Cars.com's reviewer praises the V6's pep (272 hp, regular gas); the cost is 18/27 mpg vs 22/31 for the 4-cyl",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "pick": "Any trim",
+     "line": "Reviewer: 'the flaws are minuscule when compared with the overall value you get with the right trim level'",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16.6
+    },
+    "rear_legroom_in": {
+     "sedan": 38
+    },
+    "length_in": {
+     "sedan": 193.7
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists no tow rating for the 2012 Mazda6; Mazda's own figure not found",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S4",
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S5"
+     ],
+     "length_in": [
+      "S5",
+      "S10"
+     ],
+     "tow_lbs": [
+      "S5"
+     ],
+     "awd": [
+      "S4"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed mileage and time schedule from Mazda's owner maintenance guide; the guide could not be opened, so no intervals are listed",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Front cross member rust (road salt) can weaken the passenger-side lower control arm mount; recalls 18V-631 and 19V-323",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Rust on the front subframe; steering alignment changes; check the recall is done (salt-belt cars)",
+      "src": [
+       "S6",
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Passenger air bag inflator may rupture; recalls 17V-429, 17V-457, 18V-018, 18V-717, 19V-782 (several say do not drive until fixed)",
+      "years": [
+       2009,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Run the VIN on nhtsa.gov/recalls; confirm the inflator was replaced",
+      "src": [
+       "S6",
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Spiders block the fuel tank vent hose, tank can crack; recalls 11V-134 (2009-2010) and 14V-114 (2010-2012, 2.5 L only)",
+      "years": [
+       2009,
+       2012
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Fuel smell or a dented tank; recall done?",
+      "src": [
+       "S6",
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Door latch mounting screws can loosen; recall 13V-425",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Door that does not latch; recall done?",
+      "src": [
+       "S6",
+       "S8"
+      ]
+     },
+     {
+      "what": "Air bag control unit coating, air bag light may come on; recall 16V-594 (built Feb 2008 to Dec 2009)",
+      "years": [
+       2009,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Air bag warning light",
+      "src": [
+       "S6",
+       "S8"
+      ]
+     },
+     {
+      "what": "Outer door handles may stick so the door does not latch; recall 09V-043 (about 29,000 2009 cars)",
+      "years": [
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Door that does not latch; recall done?",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5 out of 5 in every crash and rollover category (base trim, 2009-2010 pages); Cars.com's 2012 page shows lower star scores",
+     "years": [
+      2009,
+      2010
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS Good in frontal offset and side tests, Acceptable roof strength (rear whiplash Marginal); not a Top Safety Pick",
+     "years": [
+      2010,
+      2011
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "line": "Cars.com: 'biggest trunk in the class' at 16.6 cu ft, rear legroom beats the Accord",
+     "years": [
+      2009,
+      2012
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate reliability 4.7 out of 5; 91% recommend (2012, 48 reviews)",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule, oil/plug/coolant/fluid intervals and specs",
+     "why": "Mazda owner maintenance PDFs returned 404; no official source opened; web search budget was used up"
+    },
+    {
+     "fact": "Timing chain vs belt per engine",
+     "why": "no source opened"
+    },
+    {
+     "fact": "Exact equipment per trim and the 2009 Sport/Touring V6 split",
+     "why": "Mazda press kits not reachable (insidemazda redirects); Cars.com lists trim names only"
+    },
+    {
+     "fact": "2009 trim list consistency",
+     "why": "Cars.com 2009 lists SV/Sport/Touring/Grand Touring; 2010 adds i/s naming; 2011-12 drop SV"
+    },
+    {
+     "fact": "Four-cylinder horsepower for 2009-2012",
+     "why": "Cars.com spec page shows 170 hp, 167 lb-ft for the 2012 2.5 L; Mazda's own sheet not opened"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Mazda's US tow rating",
+     "why": "not published in sources opened"
+    },
+    {
+     "fact": "IIHS Top Safety Pick for Mazda6",
+     "why": "not listed in 2011 small-car page; IIHS Mazda6 vehicle pages returned 404"
+    },
+    {
+     "fact": "NHTSA 5-star ratings from NHTSA itself",
+     "why": "API returned no ratings; relied on Cars.com quoting NHTSA"
+    },
+    {
+     "fact": "EPA mpg from fueleconomy.gov",
+     "why": "API returned empty; Cars.com EPA figures only: 4-cyl 21-22/30-31, V6 17-18/25-27"
+    },
+    {
+     "fact": "Transmission slipping at 75k miles and subframe rust (single owner reports)",
+     "why": "one review each, not a pattern"
+    },
+    {
+     "fact": "2010 NHTSA recall 09V-043 details",
+     "why": "summary not retrieved"
+    },
+    {
+     "fact": "Mazda6 skipped 2013 model year",
+     "why": "Wikipedia lists 2009-2013 for North America; NHTSA lists 2013 recalls; the brief says skipped, left as site-year choice"
+    },
+    {
+     "fact": "Blind spot warning by trim",
+     "why": "Cars.com 2011 page contradicts itself (optional vs standard) and names no trim"
+    },
+    {
+     "fact": "Cars.com 2012 NHTSA scores (4 overall, 3 frontal passenger) vs 5/5 on 2009-2010 pages",
+     "why": "likely NHTSA's tougher 2011+ test method; not verified at nhtsa.gov"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 8
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation",
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2003/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2004 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2004/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2005 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2005/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2006 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2006/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2007 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2007/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2008 Mazda6 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda6-2008/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2003 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2003",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2004 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2004",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2007 Mazda6",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2007",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2008 Mazda6 (airbag inflators 17V474, 18V402, 19V781)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda6&modelYear=2008",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA 5-star ratings, 2008 Mazda6 4-door",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/2456",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "NHTSA 5-star ratings, 2005 Mazda6 4-door",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/1623",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "EPA fueleconomy.gov 2008 Mazda6 2.3 L auto",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/24384",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "EPA fueleconomy.gov 2008 Mazda6 3.0 L auto",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/24386",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "Wikipedia: Mazda6",
+     "url": "https://en.wikipedia.org/wiki/Mazda6",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "Wikipedia: Mazda L engine",
+     "url": "https://en.wikipedia.org/wiki/Mazda_L_engine",
+     "kind": "reference"
+    },
+    "S17": {
+     "title": "Wikipedia: Ford Duratec V6 engine",
+     "url": "https://en.wikipedia.org/wiki/Ford_Duratec_V6_engine",
+     "kind": "reference"
+    },
+    "S18": {
+     "title": "NHTSA owner complaints, 2006 Mazda6",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=mazda6&modelYear=2006",
+     "kind": "government"
+    },
+    "S19": {
+     "title": "NHTSA owner complaints, 2004 Mazda6",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=mazda6&modelYear=2004",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "i",
+     "years": [
+      2003,
+      2008
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.3 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim with the 2.3 L 4-cyl (160 hp in 2003, 156 hp in 2007)",
+      "Sold as i Sport, i Sport VE, i Touring and i Grand Touring in 2007-08"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "name": "s",
+     "years": [
+      2003,
+      2008
+     ],
+     "body": [
+      "sedan",
+      "hatchback",
+      "wagon"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "3.0 L V6 (220 hp in 2003-05, 212 hp in 2007)",
+      "2004 Sport Wagon came with the V6 (220 hp)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport / Touring",
+     "years": [
+      2005,
+      2008
+     ],
+     "body": [
+      "sedan",
+      "hatchback",
+      "wagon"
+     ],
+     "engines": [
+      "2.3 L 4-cyl",
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Mid trims: Sport (2005-06), Sport VE and Touring (2007-08)"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Grand Touring",
+     "years": [
+      2005,
+      2008
+     ],
+     "body": [
+      "sedan",
+      "wagon"
+     ],
+     "engines": [
+      "2.3 L 4-cyl",
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Top trim, offered with either engine; 2006 lists Grand Touring as sedan (i) or sedan and wagon (s)"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2007-08 (side curtain airbags standard)",
+     "line": "2007 lists side curtain and seat side airbags, ABS and traction control as standard on every trim",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "V6 hatchback or wagon",
+     "line": "Cars.com praises V6 power and the cargo room; EPA 2008 combined is 24 mpg for the 4-cyl and 20 for the V6",
+     "src": [
+      "S3",
+      "S4",
+      "S13",
+      "S14"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback",
+     "wagon"
+    ],
+    "cargo_cuft": {
+     "sedan": 15.2,
+     "hatchback": 22,
+     "wagon": 33.7
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 186.8,
+     "hatchback": 186.8,
+     "wagon": 187.8
+    },
+    "tow_lbs": null,
+    "tow_note": "No Mazda tow rating found for this generation",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1",
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S5",
+      "S3",
+      "S2"
+     ],
+     "length_in": [
+      "S6",
+      "S15"
+     ],
+     "awd": [
+      "S1",
+      "S15"
+     ]
+    },
+    "cargo_note": "Hatchback about 22 cu ft seats up, about 58 folded (reviewer estimate, 2005). Wagon 33.7 up, 60.5 folded (2004). Sedan trunk 15.2.",
+    "awd_note": "Cars.com lists the US Mazda6 as front-wheel drive; the 2006-07 Mazdaspeed6 had AWD"
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.3 L 4-cyl",
+      "type": "chain",
+      "src": [
+       "S16"
+      ]
+     },
+     {
+      "engine": "3.0 L V6",
+      "type": "chain",
+      "src": [
+       "S17"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Airbag inflator recalls (driver and passenger; 'do not drive' advice)",
+      "years": [
+       2003,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at nhtsa.gov/recalls: 17V474 driver side, 18V402 and 19V781 passenger side. Parts were scarce",
+      "src": [
+       "S10",
+       "S8"
+      ]
+     },
+     {
+      "what": "Fuel sender unit improperly installed, possible fuel leak",
+      "years": [
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell; recall 03V531, confirm it was done",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Rear seat belt retractors may not lock (missing pins)",
+      "years": [
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Recall 04V582; check the rear belts lock",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Fuel tank protective coating damaged (California-spec cars)",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Recall 08V412, about 7,200 California-spec cars; tank corrosion or fuel leak",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Rust on subframe and structure (owner reports)",
+      "years": [
+       2004,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "NHTSA owner complaints: rusted subframe (2006: control arm broke off at about 86,000 mi; 2004: subframe 'almost completely rusted out'). Inspect underneath",
+      "src": [
+       "S18",
+       "S19"
+      ]
+     },
+     {
+      "what": "Transmission slipping or hard shifts (owner reports)",
+      "years": [
+       2004,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Complaints of slipping out of gear and hard downshifts; test drive through all gears",
+      "src": [
+       "S19",
+       "S18"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Cars.com 2003: sporty alternative to Accord and Camry; praised steering, braking, engine power",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "NHTSA frontal crash test: 5 stars driver and passenger",
+     "years": [
+      2005,
+      2008
+     ],
+     "src": [
+      "S12",
+      "S11"
+     ]
+    },
+    {
+     "line": "Cars.com 2007 editors: quite refined, excellent panel fit; 2008 owners rate reliability 4.8 of 5",
+     "years": [
+      2007,
+      2008
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "line": "V6 wagon and hatchback praised for cargo space and V6 performance",
+     "years": [
+      2005,
+      2006
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule and system (minder), service items and big jobs",
+     "why": "Mazda manuals and schedules not reachable (404/403); nothing quoted from Mazda"
+    },
+    {
+     "fact": "Fluid specs (oil grade and capacity)",
+     "why": "no Mazda or reputable quote opened"
+    },
+    {
+     "fact": "Rear legroom per body",
+     "why": "no figure on opened pages"
+    },
+    {
+     "fact": "Tow rating, LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS ratings",
+     "why": "IIHS pages 404"
+    },
+    {
+     "fact": "MSRP and price premiums per trim",
+     "why": "only 2003 starting prices seen; no premiums sourced"
+    },
+    {
+     "fact": "Mazdaspeed6 (2006-07 turbo, AWD)",
+     "why": "separate performance model, not researched as a trim"
+    },
+    {
+     "fact": "Edmunds review",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "NHTSA side ratings differ by year",
+     "why": "2005 shows driver 3 / passenger 4 stars; 2008 shows 4 / 4; overall not rated"
+    },
+    {
+     "fact": "TSBs and NHTSA investigations (3 on record for 2008)",
+     "why": "web search budget exhausted; details not opened"
+    },
+    {
+     "fact": "Timing chain tension loss on the 2.3 L",
+     "why": "only source was Wikipedia, tagged 'citation needed' there; removed by reviewer"
+    },
+    {
+     "fact": "8-way power driver seat on s models",
+     "why": "not found on the cited Cars.com page; removed by reviewer"
+    },
+    {
+     "fact": "Wagon with V6 only for 2004-2008",
+     "why": "only 2004 wagon engine confirmed (V6); removed by reviewer"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 4,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "V1": {
+     "title": "1A Auto: Replace cabin air filter 03-08 Mazda 6 (title)",
+     "url": "https://www.youtube.com/watch?v=4l_r6mDFr-Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Replace battery 02-07 Mazda 6 (title)",
+     "url": "https://www.youtube.com/watch?v=H7Qv8OpXGgw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Front brake pads and rotors 2006-07 Mazda 6, shot on a 2007 2.3L (title, description)",
+     "url": "https://www.youtube.com/watch?v=WgxAC9kLyhs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "RodsShop: Mazda6 3.0L spark plug change, 2004 V6, says 04-08 V6 (title, description)",
+     "url": "https://www.youtube.com/watch?v=ahJ32yPTf8c",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Replace headlight bulbs 02-07 Mazda 6 (title)",
+     "url": "https://www.youtube.com/watch?v=y1WdJxXrQyc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Oil change 02-07 Mazda 6 (title)",
+     "url": "https://www.youtube.com/watch?v=oQwy44TAino",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": "Best hit (Danny Johnson's Garage) names no year or generation, so it is not used.",
+     "difficulty": null,
+     "minutes": null,
+     "basis": null,
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": null,
+     "note": "No written source found for the filter part."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "4l_r6mDFr-Y",
+      "title": "How to Replace a Cabin Air Filter 03-08 Mazda 6",
+      "channel": "1A Auto",
+      "views": 46571,
+      "duration_s": 294,
+      "upload": "20180924",
+      "match": "Title says 03-08 Mazda 6; description lists 2003-2008, shot on a 2007 2.3L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video runs under 5 minutes (our estimate for a first-timer)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": null,
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "Best hit (Arty's Garage) names no generation; the rest are 2014+ cars. Not used.",
+     "difficulty": null,
+     "minutes": null,
+     "basis": null,
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": null,
+     "note": "Blade lengths dropped: no written source."
+    },
+    "battery": {
+     "video": {
+      "id": "H7Qv8OpXGgw",
+      "title": "How to Replace Battery 02-07 Mazda 6",
+      "channel": "1A Auto",
+      "views": 38628,
+      "duration_s": 299,
+      "upload": "20180919",
+      "match": "Title says 02-07 Mazda 6; description lists 2003-2008, shot on a 2007 2.3L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V2: the video runs 5 minutes (our estimate for a first-timer)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery",
+     "skip_if": null,
+     "note": "Group size dropped: no written source."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "WgxAC9kLyhs",
+      "title": "How to Install Front Brake Pads Rotors 2006-07 Mazda 6",
+      "channel": "1A Auto",
+      "views": 79920,
+      "duration_s": 1569,
+      "upload": "20180914",
+      "match": "Title says 2006-07; description lists 2003-2008, shot on a 2007 2.3L"
+     },
+     "video_note": "Shows pads and rotors together; the 2.3L car. 26 minutes long.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V3: the video runs 26 minutes with pads and rotors (our estimate for a first-timer)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never done brakes, a shop is safer: this is a safety job.",
+     "note": "Caliper bolt torque dropped: video only."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ahJ32yPTf8c",
+      "title": "Mazda6 3.0L V6 Spark Plug Change (V6 only)",
+      "channel": "RodsShop",
+      "views": 213932,
+      "duration_s": 891,
+      "upload": "20150716",
+      "match": "Description: 2004 Mazda 6 3.0L V6, says applies to 04-08 V6 engines",
+      "engine": "3.0 L V6 only"
+     },
+     "video_note": "V6 ONLY: not for the 2.3 L four. Plenum comes off. No 2.3 L four video verified.",
+     "difficulty": 4,
+     "minutes": [
+      120,
+      240
+     ],
+     "basis": "V4: the V6 video takes the plenum off and runs 15 minutes (our estimate)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "V6 only: plenum and coils come off, a shop job for most. The 2.3 L four is not covered.",
+     "note": "Video covers the 3.0 L V6 only; the 2.3 L four is different. Plug part numbers, gap and torque dropped: no written source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "y1WdJxXrQyc",
+      "title": "How to Replace Headlight Bulbs 02-07 Mazda 6",
+      "channel": "1A Auto",
+      "views": 232172,
+      "duration_s": 1468,
+      "upload": "20180910",
+      "match": "Title says 02-07 Mazda 6; description lists 2003-2008, shot on a 2007 2.3L"
+     },
+     "video_note": "24 minutes long; shot on the 2.3L car; bulb type is not stated by any written source.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "V5: the video runs 24 minutes (our estimate for a first-timer)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulbs",
+     "skip_if": null,
+     "note": "Bulb types dropped: no written source. Some trims may have HID; unchecked."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "oQwy44TAino",
+      "title": "How to Perform Oil Change 02-07 Mazda 6",
+      "channel": "1A Auto",
+      "views": 106779,
+      "duration_s": 678,
+      "upload": "20180831",
+      "match": "Title says 02-07 Mazda 6; description lists 2003-2008, shot on a 2007 2.3L"
+     },
+     "video_note": "Shot on the 2.3L four; the 3.0 L V6 may differ. Oil specs not sourced.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: the video runs 11 minutes (our estimate for a first-timer)",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": null,
+     "note": "Oil grade, capacity and filter number dropped: no written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Wiper sizes, bulb types, oil grade/capacity, plug models/gap, battery group size, filter part numbers",
+     "why": "web search budget was used up and guessed parts-maker URLs returned 404/blocked; no written source read"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper/bracket torque",
+     "why": "video only, no written source"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "video",
+     "why": "no result names the generation"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "no result names the generation"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.3 L four video",
+     "why": "no result clearly names the engine and years"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 9
+   }
+  },
+  "g2": {
+   "years": [
+    2009,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Mazda Parts Now: spark plugs for Mazda6 (ZZJ1-18-110 3.7L, LFJD-18-110-9U 2.3/2.5L)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-spark_plug",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Mazda Parts Now: oil filters (LF05-14-302B 2.5L, YF09-14-302A 3.7L)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-oil_filter",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Mazda Parts Now: engine air filter L518-13-Z40A (2.5L)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-air_filter",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Mazda Parts Now: cabin air filter GS3L-61-148 (2.5L and 3.7L)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-cabin_air_filter",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Mazda Parts Now: front brake pad set GPYB-33-23ZG (2011-2013)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-brake_pads",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Mazda Parts Now: headlight bulbs (H11, H9 2009-2010, 9005 2011+, D2S HID)",
+     "url": "https://www.mazdapartsnow.com/oem-mazda-headlight_bulb",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Cararac: engine oil, Mazda6 GH (2.5 USA 5 L, 0W-20; 3.7 USA 5.2 L, no grade listed)",
+     "url": "https://cararac.com/engine_oil/mazda/6.html",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "CarCareKiosk: 2010 Mazda 6 battery replacement (radio presets, transmission relearn, ~4 years)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/battery/replace_battery",
+     "kind": "how_to"
+    },
+    "S9": {
+     "title": "CarCareKiosk: 2010 Mazda 6 headlight (disconnect power, no bare-glass touching, replace in pairs)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/lights/headlight",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "CarCareKiosk: 2010 Mazda 6 oil change (jack stands, oil filter wrench)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/oil/change_oil_and_oil_filter",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "CarCareKiosk: 2010 Mazda 6 engine air filter (yearly or every 20,000 miles)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/air_filter_engine/replace",
+     "kind": "how_to"
+    },
+    "S12": {
+     "title": "CarCareKiosk: 2010 Mazda 6 cabin air filter (yearly or every 20,000 miles)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/air_filter_cabin/replace",
+     "kind": "how_to"
+    },
+    "S13": {
+     "title": "CarCareKiosk: 2010 Mazda 6 wiper blades (replace both, at least yearly)",
+     "url": "https://www.carcarekiosk.com/video/2010_Mazda_6_S_3.7L_V6/windshield_wiper_blade_front/replace_wiper_blades",
+     "kind": "how_to"
+    },
+    "S14": {
+     "title": "Blue Collar Garage: 2009-2012 Mazda 6 2.5L oil change (description: 13 mm socket, 6 mm Allen, filter cap wrench)",
+     "url": "https://www.youtube.com/watch?v=COEw4P16rhc",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "DrewTalks: 2009-2011 Mazda 6 oil change (13 mm drain plug; cartridge filter on 2010-11, some 2009 spin-on)",
+     "url": "https://www.youtube.com/watch?v=O0Q2wWwIAF8",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "Blue Collar Garage: 2006-12 Mazda 6 2.3/2.5L spark plugs (description: plug socket, gap tool, torque wrench, anti-seize)",
+     "url": "https://www.youtube.com/watch?v=pZk6zHUyrZE",
+     "kind": "video"
+    },
+    "S17": {
+     "title": "Filterheads: 2012 Mazda 6 2.5L engine air filter (chapters: disconnect sensor, undo fasteners)",
+     "url": "https://www.youtube.com/watch?v=cvmolxIkTGw",
+     "kind": "video"
+    },
+    "S18": {
+     "title": "Filterheads: 2010 Mazda 6 cabin filter AQ1152 (fits 2009-2013)",
+     "url": "https://www.youtube.com/watch?v=nhnfXrc2H9E",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "cvmolxIkTGw",
+      "title": "How to Replace Engine Air Filter 2012 Mazda 6 L4 2.5L | TA16202, AF2785",
+      "channel": "Filterheads",
+      "views": 31071,
+      "duration_s": 172,
+      "upload": "20170407",
+      "match": "Title says 2012 Mazda 6 2.5L (2009-2013 generation)"
+     },
+     "video_note": "Video is the 2.5L four. The 3.7L V6 airbox was not covered by any source.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S17: the whole job is about 2 min of steps (unplug sensor, undo fasteners, swap filter)",
+     "risk": {
+      "level": "low",
+      "what": "Forgetting to plug the airflow sensor back in, or a loose airbox lid",
+      "how_bad": "Rough running or a check-engine light until fixed",
+      "src": [
+       "S17"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Video shows only a sensor connector and the lid fasteners; no tool list is given",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.5L four",
+       "spec": "Mazda L518-13-Z40A (i trim, 2009-2013) or equivalent; Purolator TA16202 shown in the video",
+       "src": [
+        "S3",
+        "S17"
+       ]
+      }
+     ],
+     "ebay_q": "L518-13-Z40A air filter",
+     "skip_if": "Never really; check it yearly or every 20,000 miles and swap it if dirty.",
+     "note": "Mazda's catalog lists this filter for the 2.5L only. A 3.7L V6 part number was not found, so check the old filter before buying. Interval source: S11."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "nhnfXrc2H9E",
+      "title": "How to Replace Cabin Air Filter 2010 Mazda 6 | AQ1152",
+      "channel": "Filterheads",
+      "views": 30443,
+      "duration_s": 134,
+      "upload": "20160824",
+      "match": "Title says 2010 Mazda 6; description says it fits 2009-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S18: video is 2 min 14 s with three steps (find it, remove old, install new)",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a plastic tab or fitting the new filter backwards",
+      "how_bad": "A rattle or weak airflow; no cost if you refit it",
+      "src": [
+       "S18"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (both engines)",
+       "spec": "Mazda GS3L-61-148 (2009-2013, 2.5L and 3.7L); aftermarket Air Qualitee AQ1152 shown in the video",
+       "src": [
+        "S4",
+        "S18"
+       ]
+      }
+     ],
+     "ebay_q": "GS3L-61-148 cabin air filter",
+     "skip_if": "Never; change yearly or every 20,000 miles, sooner in dust or heavy traffic.",
+     "note": "Interval source: S12."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "fpqd494cwBk",
+      "title": "Windshield wipers replacement Mazda 6 2009-2013",
+      "channel": "Emil Carlover",
+      "views": 34850,
+      "duration_s": 81,
+      "upload": "20170512",
+      "match": "Title says Mazda 6 2009-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Video is 81 s; S13 says swap both blades",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "Can chip or crack the glass (our estimate, not sourced)",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools needed for a standard blade (video is 81 s)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Blade lengths not confirmed by a written source; measure the old blades (driver side is longer on most Mazdas)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "2009-2013 Mazda 6 wiper blades set",
+     "skip_if": "Never; replace both at least once a year.",
+     "note": "No written source for blade lengths loaded, so no sizes are given."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "The top results did not name a model year or generation in the title or description, so none was used.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S8: terminals only, but the air box or covers may need to come off; our estimate",
+     "risk": {
+      "level": "medium",
+      "what": "Radio presets lost and radio code needed; transmission relearns your driving",
+      "how_bad": "Annoying; Mazda can give the radio code free",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic wrenches or sockets for the terminals (sizes not sourced)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size not confirmed by a written source; check the label on your old battery",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Mazda 6 battery",
+     "skip_if": "If the radio is code-locked and you cannot find the code, get it first or have a shop do it.",
+     "note": "CarCareKiosk suggests replacing about every four years."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "VguRrSGz5QI",
+      "title": "How to replace 2006-2012 Mazda 6 front brake pads",
+      "channel": "WrenchTheory501",
+      "views": 9903,
+      "duration_s": 585,
+      "upload": "20180721",
+      "match": "Title says 2006-2012 Mazda 6, which covers this generation"
+     },
+     "video_note": "Title spans two generations; it includes 2009-2012 but compare the calipers to yours.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Video is about 10 min of work; first-timers need jacking time. Our estimate",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or pads put back wrong (our rating)",
+      "how_bad": "Reduced braking; this is a safety job",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Floor jack and jack stands (never work under a car on a jack alone)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Mazda GPYB-33-23ZG listed for 2011-2013 (2.5L and 3.7L); 2009-2010 number not found",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2009-2012 Mazda 6 front brake pads",
+     "skip_if": "If you have never done brakes, a shop is safer; no written torque values were found.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "pZk6zHUyrZE",
+      "title": "2006-12 Mazda 6 Spark Plug Replacement How-To",
+      "channel": "Blue Collar Garage",
+      "views": 15316,
+      "duration_s": 606,
+      "upload": "20240630",
+      "match": "Title and description: 2006-2012 Mazda 6 with the 2.3 and 2.5L engine"
+     },
+     "video_note": "Video covers the 2.5L four only. No V6 plug video was used.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "S16: 10 min video with coil removal and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or cracking a coil boot",
+      "how_bad": "A stripped head costs hundreds",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket with rubber grommet, extension, ratchet",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "Gap tool or feeler gauge, torque wrench",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "Anti-seize and dielectric grease",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L four (4 plugs)",
+       "spec": "Mazda LFJD-18-110-9U (2.3L/2.5L, 2006-2013); NGK Iridium IX used in the video",
+       "src": [
+        "S1",
+        "S16"
+       ]
+      },
+      {
+       "p": "Spark plugs, 3.7L V6 (6 plugs)",
+       "spec": "Mazda ZZJ1-18-110, replaced by CY02-18-110",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "LFJD-18-110-9U spark plug",
+     "skip_if": "If the plugs have never been out and the car has 100K+ miles, a seized plug can strip the head.",
+     "note": "Plug gap and torque were not found in a written source; check the box or manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "pLqcNrETgcE",
+      "title": "How To Replace 2012 Mazda 6 Headlight Bulbs | No Jacking Required!",
+      "channel": "Jay Rules",
+      "views": 419074,
+      "duration_s": 453,
+      "upload": "20171023",
+      "match": "Title says 2012 Mazda 6"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      40
+     ],
+     "basis": "Video is 7.5 min; S9 says liner removal may be needed",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the bulb glass; HID ballasts stay live",
+      "how_bad": "Short bulb life; shock risk on HID cars",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video title says no jacking needed)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulbs",
+       "spec": "Bulb type not confirmed by a maker or manual source; the catalog lists conflicting H11, H9 and 9005 for the same years. Match your old bulb.",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Mazda 6 headlight bulb 2009-2012",
+     "skip_if": "If the car has xenon (HID) lights, use a shop or follow the ballast safety steps.",
+     "note": "Some trims have xenon (HID, D2S per the Mazda catalog); those are not a normal bulb swap."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "COEw4P16rhc",
+      "title": "2009-2012 Mazda 6 2.5l Oil Change How-To",
+      "channel": "Blue Collar Garage",
+      "views": 15015,
+      "duration_s": 746,
+      "upload": "20220701",
+      "match": "Title says 2009-2012 Mazda 6 2.5L"
+     },
+     "video_note": "Video is the 2.5L four. No V6 video was used.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S14: video is 12 min; needs jack, stands and a cap wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Overfilling, or a drain plug left loose or cross-threaded",
+      "how_bad": "Leak or engine damage",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "13 mm socket for the drain plug",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      },
+      {
+       "t": "6 mm Allen socket and oil filter cap wrench for the cartridge filter",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel, jack and jack stands",
+       "src": [
+        "S14",
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L four",
+       "spec": "Mazda LF05-14-302B (catalog: 2009-2013 i trim, 2.5L)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.7L V6",
+       "spec": "Mazda YF09-14-302A (catalog: 2009-2013 S trim, 3.7L)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "Grade and capacity not confirmed by a maker source; check the owner's manual or oil cap",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "LF05-14-302B oil filter",
+     "skip_if": "If you cannot get the car safely on stands, a shop oil change is cheap and faster.",
+     "note": "Filter type varies: video says some 2009 cars use spin-on, 2010-2011 cartridge, so match your old filter."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Driver/passenger blade lengths",
+     "why": "No written source loaded (carwitter and Mazda parts pages had no 2009-2012 entry)"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery group size",
+     "why": "Only a video description says 35; Interstate page gave no size"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap, torque, and socket size",
+     "why": "No written source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque",
+     "why": "No written source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "2009-2010 front pad part number",
+     "why": "Catalog lists GPYB-33-23ZG only for 2011-2013"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "3.7L oil grade; 5W-20 vs 0W-20 on the 2.5L",
+     "why": "Cararac lists no 3.7 grade; owner's manual not loaded"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "3.7L V6 air filter part number",
+     "why": "Not in the catalog results loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Exact low/high bulb type by year",
+     "why": "Catalog listing ambiguous (H11, H9, 9005); no owner's manual loaded"
+    },
+    {
+     "job": "all",
+     "fact": "Owner's manual specs",
+     "why": "Mazda USA does not link the 2009-2012 manual; WebSearch budget was exhausted"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade 0W-20 (2.5L) and capacities 5 L / 5.2 L",
+     "why": "Only source was Cararac (reference site); no maker or manual source; Cararac also unclear on filter included"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "H11 / H9 / 9005 bulb types by year",
+     "why": "Single catalog source with conflicting entries; no manual or second maker source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 6,
+    "fixed": 6
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Mazda6 owner's manual: Specifications, light bulb wattages and types",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020108.html",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Mazda6 owner's manual: Spark plugs and battery (PE5R-18-110 / PE5S-18-110, Q-85 for i-ELOOP)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020102.html",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2016 Mazda6 owner's manual: Capacities (oil 4.8 qt with filter, 4.5 without)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020104.html",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2016 Mazda6 owner's manual: Tires (lug nut torque 80-108 ft-lbf, 108-147 N-m)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/10020109.html",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2016 Mazda6 owner's manual: Owner Maintenance, Light Bulbs (halogen warnings; says to contact a dealer to replace)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07031500.html",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2016 Mazda6 owner's manual: Owner Maintenance, Wiper Blades (care notes; no sizes, no steps)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07031100.html",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2016 Mazda6 owner's manual: Owner Maintenance, Battery (safety warnings, remove cover first)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07031200.html",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "2016 Mazda6 owner's manual: Scheduled Maintenance (oil, plugs 75,000 mi, filters); oil monitor page names 0W-20",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07020201.html",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "2016 Mazda6 owner's manual: Engine Oil (says an Authorized Mazda Dealer should change it)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07030400.html",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "2016 Mazda6 owner's manual: Oil monitor page (0W-20 requirement, read via the research file g3.json S3)",
+     "url": "https://www.mazdausa.com/static/manuals/2016/mazda6/contents/07020200.html",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "MusicDudeTom: 2014-2021 Mazda 6 Engine Air Filter Change in under 2 minutes (description: same filter 2014-2021, cover changed in 2018)",
+     "url": "https://www.youtube.com/watch?v=mlpn8VGKswo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Undercar Experts: Mazda 6 Cabin Air Filter Replacement (2014-2021, shown on a 2016)",
+     "url": "https://www.youtube.com/watch?v=H9bALPfV3Po",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Windshield Wiper Blades 2014-2021 Mazda 6 (pro time 12 min; pocket screwdriver)",
+     "url": "https://www.youtube.com/watch?v=9xr_VtCB9N8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "MeCoWhy?: How to Replace a Battery on 2015 Mazda 6 (car WITHOUT i-ELOOP)",
+     "url": "https://www.youtube.com/watch?v=r86hCRgIMYE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2014-2021 Mazda 6 (tools: 14, 17, 21 mm, caliper compressor, torque wrench)",
+     "url": "https://www.youtube.com/watch?v=b8Apf33vs8E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Homeowner Repair: How To Replace Spark Plugs 2014-2017 Mazda 6 2.5",
+     "url": "https://www.youtube.com/watch?v=BwGQIhYx4I4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Ultimate DIY Guy: 2014 Mazda 6 Headlight Bulb Replacement (description: H11)",
+     "url": "https://www.youtube.com/watch?v=ABgtobPWuOM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2014-2021 Mazda 6 (pro time 36 min; 8 mm, T50, jack and stands)",
+     "url": "https://www.youtube.com/watch?v=ASYlb9Y7Ls4",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "Homeowner Repair: 2018-2021 Mazda 6 spark plug replacement (2.5 Turbo)",
+     "url": "https://www.youtube.com/watch?v=i5GYfE5EIIU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "mlpn8VGKswo",
+      "title": "2014-2021 Mazda 6 Engine Air Filter Change in under 2 minutes!",
+      "channel": "MusicDudeTom",
+      "views": 36145,
+      "duration_s": 120,
+      "upload": "20210922",
+      "match": "Title says 2014-2021 Mazda 6; shown on a 2017"
+     },
+     "video_note": "Description says the filter is the same 2014-2021 but the cover changed slightly in 2018, so part numbers differ for 2018-2019",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 2 minutes by releasing clips",
+     "risk": {
+      "level": "low",
+      "what": "Cover not clipped fully shut, letting unfiltered air in",
+      "how_bad": "Dirt in the intake; re-clip and check",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools: the cover is held by clips",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Same filter 2014-2017; 2018-2019 uses a different part number (new cover). Check your year",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "mazda 6 engine air filter",
+     "skip_if": "Never really; stop only if the airbox cover is cracked or will not close",
+     "note": "Interval from Mazda's manual: at most 3 years or 37,500 mi, 2016 non-turbo (S8)"
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "H9bALPfV3Po",
+      "title": "Mazda 6 Cabin Air Filter Replacement ( 2014 2015 2016 2017 2018 2019 2020 2021 )",
+      "channel": "Undercar Experts",
+      "views": 86753,
+      "duration_s": 79,
+      "upload": "20221020",
+      "match": "Title lists 2014-2021; shown on a 2016 Mazda 6"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video is 79 seconds long",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or filter door and snapping a tab",
+      "how_bad": "A cheap plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Video description lists no tools; plan on none or a basic screwdriver",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mazda 6 2014-2021 buyer's guide in the video description; exact part number not sourced",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "mazda 6 cabin air filter 2014-2021",
+     "skip_if": "Never; this is the easiest job on the car",
+     "note": "Interval from Mazda's manual: at most 2 years or 30,000 mi (S8)"
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9xr_VtCB9N8",
+      "title": "How to Replace Windshield Wiper Blades 2014-2021 Mazda 6",
+      "channel": "TRQ",
+      "views": 32242,
+      "duration_s": 74,
+      "upload": "20240705",
+      "match": "Title says 2014-2021 Mazda 6; done on a 2014 Grand Touring"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V3: TRQ gives a 12 minute pro time and lists a pocket screwdriver",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back and crack the windshield",
+      "how_bad": "A cracked windshield, hundreds of dollars",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Pocket screwdriver",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Driver and passenger lengths not sourced; match the old blades",
+       "src": []
+      }
+     ],
+     "ebay_q": "mazda 6 wiper blades",
+     "skip_if": "Never; hold the arm so it cannot slam the glass",
+     "note": "Mazda's manual says to set the wiper lever to OFF when servicing, and keep solvents and hot wax off the blades (S6). The manual gives no sizes."
+    },
+    "battery": {
+     "video": {
+      "id": "r86hCRgIMYE",
+      "title": "How to Replace a Battery on 2015 Mazda 6. It Started Hard So I Replaced the Battery",
+      "channel": "MeCoWhy?",
+      "views": 60564,
+      "duration_s": 494,
+      "upload": "20190211",
+      "match": "Title says 2015 Mazda 6; the owner says the car has NO i-ELOOP"
+     },
+     "video_note": "Only for cars WITHOUT i-ELOOP. No video of an i-ELOOP (Q-85) swap was checked in detail",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V4: about an 8 minute video with hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Fitting the wrong battery type on a car with i-ELOOP, or touching a tool across the terminals",
+      "how_bad": "Mazda says only a Q-85 works with i-ELOOP; a wrong one can stop it working. Sparks and acid are a burn risk",
+      "src": [
+       "S2",
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video shows the swap; sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, cars WITH i-ELOOP",
+       "spec": "Q-85 only (Mazda: only Q-85 ensures correct i-ELOOP operation)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Battery, cars WITHOUT i-ELOOP",
+       "spec": "12V 60 Ah or 65 Ah (20 hr) per the manual; group size not sourced",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Q-85 battery mazda",
+     "skip_if": "If the car has i-ELOOP and you are not sure which battery it needs, let a shop confirm",
+     "note": "Mazda's manual says remove the battery cover first, wear eye protection and gloves, and never let a tool bridge the terminals (S7). Which trims have i-ELOOP is not confirmed here; the manual says use Q-85 on cars with it."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "b8Apf33vs8E",
+      "title": "How to Replace Front Brakes 2014-2021 Mazda 6",
+      "channel": "TRQ",
+      "views": 40518,
+      "duration_s": 726,
+      "upload": "20240722",
+      "match": "Title says 2014-2021 Mazda 6; done on a 2014 Grand Touring 2.5L"
+     },
+     "video_note": "Front brakes only; rear pads not researched",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 12 minute video with jack, stands, 3 socket sizes, caliper compressor and torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Wrong torque or a missed step leaves loose caliper or wheel bolts",
+      "how_bad": "Brake or wheel problems at speed; this is a safety job",
+      "src": [
+       "V5",
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm, 17 mm and 21 mm sockets, 14 mm wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Single-piston caliper compressor, torque wrench, floor jack and stands",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Wheel lug nuts",
+       "value": "80-108 lbf-ft (108-147 N-m)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Not sourced by trim; match your VIN",
+       "src": []
+      }
+     ],
+     "ebay_q": "mazda 6 front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, or the pedal feels soft, use a shop",
+     "note": "Caliper bolt torque was only given in video form, so it is left out. Use a service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "BwGQIhYx4I4",
+      "title": "How To Replace Spark Plugs 2014-2017 Mazda 6 2.5",
+      "channel": "Homeowner Repair",
+      "views": 72326,
+      "duration_s": 875,
+      "upload": "20200404",
+      "match": "Title says 2014-2017 Mazda 6 2.5 (non-turbo)"
+     },
+     "video_note": "Non-turbo only. For the 2018-2019 2.5 L turbo see Homeowner Repair i5GYfE5EIIU (2018-2021 Turbo); its plug spec is not sourced",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 14.5 minute video; plugs sit under 4 ignition coils",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug in the aluminum head, or breaking a coil boot",
+      "how_bad": "A damaged head thread is a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and extension, plus dielectric grease (video description)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5 L SKYACTIV-G (non-turbo)",
+       "spec": "Mazda Genuine plug PE5R-18-110 or PE5S-18-110; replace every 75,000 mi (2016 manual)",
+       "src": [
+        "S2",
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5 L turbo (2018-2019)",
+       "spec": "Not covered by the 2016 manual; not sourced",
+       "src": []
+      }
+     ],
+     "ebay_q": "PE5R-18-110 spark plug",
+     "skip_if": "If the plugs are far past 75,000 mi or you have no torque wrench, a shop avoids a stripped plug hole",
+     "note": "Plug gap and tightening torque were not found in a written source and are left out."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ABgtobPWuOM",
+      "title": "2014 Mazda 6 Headlight Bulb Replacement, The Easy Way",
+      "channel": "Ultimate DIY Guy",
+      "views": 99168,
+      "duration_s": 183,
+      "upload": "20230520",
+      "match": "Title says 2014 Mazda 6; description says H11"
+     },
+     "video_note": "Halogen cars only. A video of LED trims was not checked",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: a 3 minute video",
+     "risk": {
+      "level": "low",
+      "what": "Touching the halogen glass or breaking it",
+      "how_bad": "Oil from fingers can make the bulb overheat and burst; clean with alcohol (Mazda)",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Not stated in the video description; plan on basic hand tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Halogen low beam",
+       "spec": "H11, 55 W",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Halogen high beam",
+       "spec": "HB3 / 9005, 60 W",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Fog light (some trims)",
+       "spec": "H11, 55 W",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If your car has LED headlights, there is no bulb to swap; see a dealer",
+     "note": "The manual lists LED as an option for low, high, fog and daytime lights with no replaceable bulb. Mazda's manual page says to contact an Authorized Mazda Dealer to replace the bulb (S5)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ASYlb9Y7Ls4",
+      "title": "How to Change Oil 2014-2021 Mazda 6",
+      "channel": "TRQ",
+      "views": 64237,
+      "duration_s": 349,
+      "upload": "20240722",
+      "match": "Title says 2014-2021 Mazda 6; done on a 2014 Grand Touring 2.5L"
+     },
+     "video_note": "Non-turbo 2.5 L. The turbo (2018-2019) oil spec is not sourced",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      75
+     ],
+     "basis": "V8: TRQ gives a 36 minute pro time with jack, stands and under-cover tools",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or a loose drain plug or cover",
+      "how_bad": "A leak that can empty the engine; check the level after",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm socket and T50 socket for the under cover",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, ratchet, floor jack, jack stands and wheel chocks",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.5 L non-turbo",
+       "spec": "0W-20 (Mazda Genuine or Castrol 0W-20 named for the oil monitor); 4.8 US qt with filter, 4.5 without (approx.)",
+       "src": [
+        "S3",
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Part number not sourced",
+       "src": []
+      }
+     ],
+     "ebay_q": "0W-20 oil mazda 6 oil filter",
+     "skip_if": "If you cannot get the car up safely on stands, a shop is faster",
+     "note": "Mazda's manual page says an Authorized Mazda Dealer should change the oil (S9). Interval: at most 10,000 mi or 12 months by the oil monitor (2016 non-turbo, S8). Drain plug torque not sourced."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Driver and passenger blade lengths",
+     "why": "Manual gives none; the written size pages tried returned 404"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size for non-i-ELOOP cars",
+     "why": "Manual gives only 60/65 Ah; no written source loaded"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Part numbers for 2014-2017 and 2018-2019",
+     "why": "Parts-site pages returned 404"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Part number",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter part number and drain plug torque",
+     "why": "No non-video source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and slide bolt torque",
+     "why": "Only given in video form; torque rule applies"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and plug torque",
+     "why": "Not in manual; no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.5 L turbo plug part number",
+     "why": "Not in the 2016 manual"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Turbo oil grade and capacity",
+     "why": "Not in the 2016 manual"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Which trims and years have LED headlights",
+     "why": "Only the manual's general LED option listing opened; the research file says LED headlamps on the 2016 Grand Touring"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

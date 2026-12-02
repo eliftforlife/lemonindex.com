@@ -1,0 +1,4674 @@
+{
+ "model": "lexus-es",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g7",
+   "label": "7th generation",
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus ES (Wikipedia, seventh generation section)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "2019 Lexus ES 350 (Cars.com research)",
+     "url": "https://www.cars.com/research/lexus-es_350-2019/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2019 Lexus ES 350 specs (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2019/specs/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2022 Lexus ES 350 (Cars.com research)",
+     "url": "https://www.cars.com/research/lexus-es_350-2022/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2024 Lexus ES 350 specs (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2024/specs/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2020 Lexus ES 300h specs (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_300h-2020/specs/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "fueleconomy.gov Lexus ES 2019-2025 list",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2019&year2=2025&make=Lexus&baseModel=ES&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS 2019 Top Safety Picks: Lexus",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2019/all/lexus",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2019 Lexus ES350 (fuel pump 20V-012, 20V-682)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2019",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2020 Lexus ES300h (engine casting porosity 20V-064)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES300h&modelYear=2020",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "Toyota GR engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_GR_engine",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "ES 350",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6, 302 hp, 8-speed auto, front-wheel drive"
+     ],
+     "adds": [
+      "Base trim; 8-inch touchscreen standard from 2022",
+      "Lexus Safety System+ 2.0 on the 2019 ES 350 (lane-tracing assist, pedestrian and bicyclist detection, sign reading)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "ES 350 F Sport",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Sportier look; firmer ride",
+      "Optional adjustable-firmness shocks (2022); sold as F Sport Design and F Sport Handling by 2024"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "ES 350 Luxury",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Step above the base trim; Cars.com does not itemize its equipment"
+     ],
+     "src": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "ES 350 Ultra Luxury",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Top trim; 12.3-inch screen seen on a 2022 Ultra Luxury test car"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "ES 300h (hybrid)",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid, 215 hp combined"
+     ],
+     "adds": [
+      "EPA 43 city / 44-45 hwy / 44 combined mpg",
+      "1.6 kWh NiMH battery to 2020, lithium-ion from 2021 (per Wikipedia)"
+     ],
+     "src": [
+      "S1",
+      "S7"
+     ]
+    },
+    {
+     "name": "ES 250 AWD",
+     "years": [
+      2022,
+      2024
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl, all-wheel drive"
+     ],
+     "adds": [
+      "First AWD ES: EPA 25 city / 34 hwy / 28 combined mpg",
+      "fueleconomy.gov list was truncated, so the exact first and last year is not confirmed"
+     ],
+     "src": [
+      "S7",
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "ES 350 (non-F Sport)",
+     "line": "Cars.com says the ES 350 is best in its non-F Sport versions; the F Sport is not especially engaging",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "pick": "2022 or newer",
+     "line": "2022 added a touchscreen, standard blind spot monitor and rear cross-traffic alert (Safety System+ 2.5)",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "pick": "ES 300h",
+     "line": "Same cabin as the V6 with 44 mpg combined from EPA, versus 26 combined for the ES 350",
+     "src": [
+      "S7",
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 17
+    },
+    "rear_legroom_in": {
+     "sedan": 39
+    },
+    "length_in": {
+     "sedan": 195.9
+    },
+    "tow_lbs": 1000,
+    "tow_note": "Cars.com lists 1,000 lb max trailer and 100 lb tongue weight for the ES 350; no tow rating listed for the ES 300h",
+    "awd": false,
+    "awd_note": "Front-wheel drive only until the ES 250 AWD arrived (2022-24 per fueleconomy.gov)",
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S3",
+      "S6"
+     ],
+     "rear_legroom_in": [
+      "S3",
+      "S6"
+     ],
+     "length_in": [
+      "S3"
+     ],
+     "tow_lbs": [
+      "S3",
+      "S5"
+     ],
+     "awd": [
+      "S2",
+      "S7"
+     ],
+     "latch": []
+    },
+    "cargo_note": "17 cu ft per Cars.com 2019 ES 350 and 2020 ES 300h pages; the 2024 ES 350 page lists 14 cu ft, so later years may be smaller"
+   },
+   "maintenance": {
+    "minder": "Lexus publishes a fixed mileage/time schedule in the Warranty and Services Guide, but its PDF could not be opened (403), so no intervals are listed.",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "3.5 L V6",
+      "type": "chain",
+      "note": "Wikipedia lists the Toyota GR engine family as timing-chain; it does not confirm the 2GR-FKS specifically, so treat as likely, not Lexus-confirmed",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Low-pressure fuel pump in the tank can fail and stall the engine",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Check the VIN for open recalls 20V-012 and 20V-682; dealer replaces the pump free",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Engine casting porosity can crack and leak coolant or oil",
+      "years": [
+       2020
+      ],
+      "engines": [
+       "2.5 L hybrid"
+      ],
+      "watch_for": "2020 ES 300h only: check the VIN for open recall 20V-064 (engine inspect/replace)",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for the 2019-20 ES 350 (with the specified headlights)",
+     "years": [
+      2019,
+      2020
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall for the base trim (2022 listing)",
+     "years": [
+      2022
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Cars.com: comfortable, quiet, roomy for the money; interior quality and minimal road and wind noise",
+     "years": [
+      2022
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Cars.com consumer reviews average 4.6 for reliability (2019 page)",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals (oil, plugs, brake fluid, coolant, filters, trans fluid)",
+     "why": "Lexus/Toyota maintenance PDFs returned 403 and WebSearch budget was used up"
+    },
+    {
+     "fact": "Oil spec and capacity, fluid specs",
+     "why": "no source opened"
+    },
+    {
+     "fact": "ES 300h cam drive and ES 250 cam drive",
+     "why": "no source found"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no Cars.com/IIHS/Lexus source opened"
+    },
+    {
+     "fact": "Cargo volume for 2024",
+     "why": "Cars.com 2024 page says 14 cu ft but 2019 and 2020 hybrid pages say 17; conflict, kept 17 and unexplained (possible page error)"
+    },
+    {
+     "fact": "Exact ES 250 AWD start year",
+     "why": "Wikipedia says 2021, fueleconomy.gov list (truncated) shows 2022-24; range kept at 2022-24"
+    },
+    {
+     "fact": "Wikipedia claims on mirror cameras and 2024 facelift",
+     "why": "Japan/China items, not US; left out"
+    },
+    {
+     "fact": "NHTSA recalls for 2021-2025 ES",
+     "why": "NHTSA API returned 400 for those queries"
+    },
+    {
+     "fact": "NHTSA star ratings for 2019-2025, IIHS ratings for other years",
+     "why": "IIHS pages 404 or only 2019 award found"
+    },
+    {
+     "fact": "Lexus press kit/spec sheets (pressroom.lexus.com)",
+     "why": "2019 pages 404 or missing; Edmunds and Car and Driver blocked"
+    },
+    {
+     "fact": "2022 Cars.com pros/cons mention V6 needs AWD, no folding rear seat",
+     "why": "reviewer opinion only; not used as fit data"
+    },
+    {
+     "fact": "Backup camera, AEB, lane departure warning, Bluetooth as base-trim standard",
+     "why": "2019 Cars.com page does not confirm it; replaced with Safety System+ 2.0 line it does state"
+    },
+    {
+     "fact": "Owner-reported leather, wood, head-up display, heated and cooled seats on Ultra Luxury",
+     "why": "not found on the cited Cars.com page"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation",
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus ES (Wikipedia, sixth generation XV60)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "IIHS 2015 Lexus ES 350 ratings (apply 2013-18)",
+     "url": "https://www.iihs.org/ratings/vehicle/lexus/es-350-4-door-sedan/2015",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls: 2015 Lexus ES350 (15V728000)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=es350&modelYear=2015",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls: 2017 Lexus ES350 (17V415000)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=es350&modelYear=2017",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "EPA fueleconomy.gov 2016 Lexus ES 350",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=36750",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "EPA fueleconomy.gov 2016 Lexus ES 300h",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/36749",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "Cars.com 2016 Lexus ES 300h research page",
+     "url": "https://www.cars.com/research/lexus-es_300h-2016/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Cars.com 2016 Lexus ES 350 research page",
+     "url": "https://www.cars.com/research/lexus-es_350-2016/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "CarComplaints.com 2013 Lexus ES 350",
+     "url": "https://www.carcomplaints.com/Lexus/ES_350/2013/",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "ES 350",
+     "years": [
+      2013,
+      2018
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6, 6-speed automatic"
+     ],
+     "adds": [
+      "Backup camera came with the Display Audio or navigation options (2013)",
+      "Blind spot monitor, lane departure alert and Pre-Collision System only on the top Technology package (2013)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "ES 300h (hybrid)",
+     "years": [
+      2013,
+      2018
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl hybrid, 200 hp combined, CVT"
+     ],
+     "adds": [
+      "Built in Japan (Kyushu); Kentucky production of the ES began October 2015"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 192.7
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any source opened",
+    "awd": false,
+    "latch": "IIHS rates LATCH ease Poor (2015); the middle rear seat has no lower anchors",
+    "src": {
+     "seats": [
+      "S7"
+     ],
+     "cargo_cuft": [],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S5"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Lexus publishes a fixed Scheduled Maintenance guide for this generation; I could not open it (Toyota PDF host returned 403), so no intervals are listed.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Pre-Collision System can brake unexpectedly when radar mistakes a steel joint or plate in the road for an object",
+      "years": [
+       2013,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Only cars with the optional Pre-Collision System; check the VIN for recall 15V728000",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Right tie rod lock nut may loosen over time",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Check the VIN for recall 17V415000",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Owner complaints: water leaking into the cabin and sunroof glass exploding (2013 ES 350)",
+      "years": [
+       2013,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Damp carpet, stained headliner; owner reports only, not a recall",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS rates the ES 350 Good in moderate overlap, side, roof strength and head restraints (applies 2013-18)",
+     "years": [
+      2013,
+      2018
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Optional Pre-Collision System rated Advanced for front crash prevention by IIHS (2013-15)",
+     "years": [
+      2013,
+      2015
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "NHTSA overall 5 stars for the 2016 ES 350 and ES 300h",
+     "years": [
+      2016,
+      2016
+     ],
+     "src": [
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "line": "EPA 2016: ES 350 21 city / 31 hwy / 24 combined; ES 300h 40 / 39 / 40",
+     "years": [
+      2016,
+      2016
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule, oil spec, spark plug and fluid intervals",
+     "why": "Toyota maintenance PDF returned 403; WebSearch cap reached; no other official source opened"
+    },
+    {
+     "fact": "Timing chain vs belt for the 3.5 L 2GR-FE and 2.5 L hybrid",
+     "why": "no source opened states it"
+    },
+    {
+     "fact": "Trunk cargo volume (sedan and hybrid) and rear legroom",
+     "why": "pressroom.lexus.com URLs 404, Edmunds 403, Cars.com pages omit them"
+    },
+    {
+     "fact": "Trim names and feature lists (Premium, Luxury, Ultra Luxury, Crafted Line, hybrid trims)",
+     "why": "no manufacturer or review source opened lists them"
+    },
+    {
+     "fact": "2016 facelift changes and Lexus Safety System+ standard/optional by year",
+     "why": "Lexus release URL 404; Cars.com text not year-specific"
+    },
+    {
+     "fact": "Towing rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Hybrid battery warranty, battery trunk intrusion size",
+     "why": "only an unsourced owner comment that the battery takes trunk space"
+    },
+    {
+     "fact": "IIHS small overlap rating",
+     "why": "not shown on the IIHS page opened"
+    },
+    {
+     "fact": "Awards and reliability rankings (J.D. Power, Consumer Reports)",
+     "why": "no source reached"
+    },
+    {
+     "fact": "ES 350 272 hp",
+     "why": "no opened source states it"
+    },
+    {
+     "fact": "ES 350 built in Kentucky, hybrid only in Japan",
+     "why": "Wikipedia says the ES was built in Japan and Kentucky (US production from Oct 2015); model split not sourced"
+    },
+    {
+     "fact": "LATCH outer-seat anchors deep/hard to reach and tether anchor ease",
+     "why": "IIHS page only says Poor and no middle lower anchors"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation (XV40)",
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus ES (Wikipedia): fifth generation XV40",
+     "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "2010 Lexus ES 350 specs (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2010/specs/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2010 Lexus ES 350 overview (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2010/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2007 Lexus ES 350 overview (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2007/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2012 Lexus ES 350 overview (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_350-2012/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "EPA fueleconomy.gov: 2010 ES 350",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/29503",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "EPA fueleconomy.gov: 2007 ES 350",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/22813",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA safety ratings, 2010 ES350 (VehicleId 5798)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/5798",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2010 Lexus ES350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2010",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2007 Lexus ES350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2007",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA recalls, 2009 Lexus ES350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2009",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "NHTSA recalls, 2012 Lexus ES350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2012",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "IIHS ratings, 2010 Lexus ES 350 (applies 2007-12)",
+     "url": "https://www.iihs.org/ratings/vehicle/lexus/es-350-4-door-sedan/2010",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "Toyota GR engine family (Wikipedia): 2GR-FE",
+     "url": "https://en.wikipedia.org/wiki/Toyota_GR_engine",
+     "kind": "reference"
+    },
+    "S15": {
+     "title": "CarComplaints: 2007 Lexus ES 350",
+     "url": "https://www.carcomplaints.com/Lexus/ES_350/2007/",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "CarComplaints: 2008 Lexus ES 350",
+     "url": "https://www.carcomplaints.com/Lexus/ES_350/2008/",
+     "kind": "review"
+    },
+    "S17": {
+     "title": "CarComplaints: 2010 Lexus ES 350",
+     "url": "https://www.carcomplaints.com/Lexus/ES_350/2010/",
+     "kind": "review"
+    },
+    "S18": {
+     "title": "NHTSA recalls, 2008 Lexus ES350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES350&modelYear=2008",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "ES 350",
+     "years": [
+      2007,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (2GR-FE)"
+     ],
+     "adds": [
+      "One trim level, front-wheel drive, 6-speed automatic",
+      "Keyless entry and push-button start, dual-zone climate, 10-way power front seats",
+      "Moonroof standard by 2012; leather and memory seat via Premium Package early on"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "ES 350 Pebble Beach Edition",
+     "years": [
+      2008,
+      2008
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (2GR-FE)"
+     ],
+     "adds": [
+      "Special colors (Truffle Mica, Pearl Silver, Obsidian Black)",
+      "Golf or cookware accessories"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "ES 350 Touring Edition",
+     "years": [
+      2012,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (2GR-FE)"
+     ],
+     "adds": [
+      "Limited run of 2,000",
+      "17-inch wheels, wood and leather trim, full-size spare"
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2010 or newer ES 350",
+     "line": "The 2010 refresh made memory seating, rain-sensing wipers and rear side airbags standard",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "Navigation or Mark Levinson cars",
+     "line": "Mark Levinson 14-speaker audio, navigation with backup camera and the panoramic roof were the main options",
+     "src": [
+      "S1",
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 15
+    },
+    "rear_legroom_in": {
+     "sedan": 36
+    },
+    "length_in": {
+     "sedan": 191.7
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists the trailer weight limit as not available; no tow rating found",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S6"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Lexus publishes a fixed mileage/month schedule for this car; the official schedule PDF could not be opened, so intervals are not listed here",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "3.5 L V6 (2GR-FE)",
+      "type": "chain",
+      "src": [
+       "S14"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Melting or sticky dashboard",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Shiny, sticky or tacky dash surface; owners report it from about 82,000 to 109,000 miles",
+      "src": [
+       "S15",
+       "S16",
+       "S17"
+      ]
+     },
+     {
+      "what": "Oil leak at timing chain cover",
+      "years": [
+       2007,
+       2007
+      ],
+      "engines": [
+       "3.5 L V6 (2GR-FE)"
+      ],
+      "watch_for": "Oil spots under the front of the engine; owner reports average about 74,000 miles, about $4,000 repair",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Passenger air bag inflator recalls (propellant degradation)",
+      "years": [
+       2007,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN on nhtsa.gov/recalls: campaigns 16V340, 17V006, 18V024, 19V005 and 19V741 cover various 2007-2012 cars (not every campaign covers every year)",
+      "src": [
+       "S9",
+       "S10",
+       "S11",
+       "S12",
+       "S18"
+      ]
+     },
+     {
+      "what": "Accelerator pedal can stick on unsecured floor mat",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Recall 09V388 changed the pedal and floor and added brake-override software on certain models; confirm it was done and use correct mats",
+      "src": [
+       "S10",
+       "S11",
+       "S9"
+      ]
+     },
+     {
+      "what": "Optional all-weather floor mats can slide into the pedal",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Equipment recall 07E082 on the optional rubber mats; do not stack mats",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Power door lock failures and valve gasket leaks (single owner reports, not a documented pattern)",
+      "years": [
+       2007,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Locks that stop working; oil seepage around the valve covers",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5 stars for front driver, front passenger and side driver; 4 for rear side and rollover (2010)",
+     "years": [
+      2010
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap front, side and roof strength",
+     "years": [
+      2007,
+      2012
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate reliability 4.9 of 5 for 2010 and 2012; 4.7 for 2007",
+     "years": [
+      2007,
+      2010,
+      2012
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "line": "Cars.com expert called the ride one of its greatest strengths and the cabin among the quietest in class",
+     "years": [
+      2007
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals (oil, plugs, coolant, ATF, brake fluid, filters)",
+     "why": "Toyota/Lexus maintenance PDFs returned 403; no other official source found"
+    },
+    {
+     "fact": "Fluid specs (oil grade, ATF type)",
+     "why": "no source opened"
+    },
+    {
+     "fact": "Child seat LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Official Lexus tow rating",
+     "why": "Cars.com lists it as not available; no Lexus source"
+    },
+    {
+     "fact": "Lexus press spec sheets and owner manual",
+     "why": "pressroom page had no 2012 ES content; web search quota used up"
+    },
+    {
+     "fact": "Edmunds review and NHTSA vehicle page",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "2007 fuel economy",
+     "why": "Cars.com says 21/30, EPA current figure is 19/27 (EPA kept; the older number is the pre-2008 test method)"
+    },
+    {
+     "fact": "2012 NHTSA ratings",
+     "why": "Cars.com shows 3 stars overall under the newer test method; not comparable with 2007-2010 ratings, not used as praise"
+    },
+    {
+     "fact": "Timing chain / VVT-i oil line TSBs and water pump known issues",
+     "why": "no source found"
+    },
+    {
+     "fact": "Dashboard warranty extension",
+     "why": "no source found"
+    },
+    {
+     "fact": "Rear legroom and cargo for 2007 and 2012 separately",
+     "why": "only 2010 spec page opened; EPA lists 15 cu ft for 2007 and 2010"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus ES (fourth generation section)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Cars.com 2003 Lexus ES 300 research page",
+     "url": "https://www.cars.com/research/lexus-es_300-2003/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2005 Lexus ES 330 research page",
+     "url": "https://www.cars.com/research/lexus-es_330-2005/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Cars.com 2006 Lexus ES 330 research page",
+     "url": "https://www.cars.com/research/lexus-es_330-2006/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "NHTSA recalls for 2004 Lexus ES330 (11V539)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES330&modelYear=2004",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls for 2005 Lexus ES330 (11V539, 04V595)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES330&modelYear=2005",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls for 2002 Lexus ES300 (01V372, 01V371)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=ES300&modelYear=2002",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "EPA fueleconomy.gov 2004 Lexus ES 330 (3.3 L, auto 5-spd)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/19769",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "EPA fueleconomy.gov 2004 Lexus ES 330 side-by-side (volumes)",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=19769",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "ES 300",
+     "years": [
+      2002,
+      2003
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6 (210 hp)"
+     ],
+     "adds": [
+      "5-speed automatic",
+      "Optional anti-skid control (about $650 in 2003)",
+      "Optional leather and six-disc CD changer (Premium Package)",
+      "Power-adjustable pedals optional from 2003"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "ES 330",
+     "years": [
+      2004,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.3 L V6 (225 hp at launch, later rated 218 hp)"
+     ],
+     "adds": [
+      "Bigger 3.3 L V6 with the same 5-speed automatic",
+      "2005 facelift: new fascias, projector headlights, clear taillights",
+      "2005: steering-wheel audio controls, power pedals, heated and ventilated front seats, optional satellite radio"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "ES 330 SportDesign (limited)",
+     "years": [
+      2004,
+      2004
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.3 L V6"
+     ],
+     "adds": [
+      "Adaptive Variable Suspension",
+      "17-inch alloys",
+      "Mark Levinson audio"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "ES 330 2005-2006",
+     "line": "Latest facelift adds ventilated front seats and steering-wheel audio controls over earlier years",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 15
+    },
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 191.1
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any opened source",
+    "awd": false,
+    "latch": "2 LATCH connectors",
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S9"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S8"
+     ],
+     "latch": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Crankshaft pulley can separate, power steering belt can come off (recall 11V539)",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [
+       "3.3 L V6"
+      ],
+      "watch_for": "Noise from the front of the engine, battery light, sudden heavy steering; built June 2004 to March 2005",
+      "src": [
+       "S5",
+       "S6"
+      ]
+     },
+     {
+      "what": "Passenger seat belt buckle switch can dislodge with rear-facing infant seat bases, airbag may not switch off (recall 04V595)",
+      "years": [
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Only cars with the power passenger seat; check the recall was done",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Driver airbag cover can tear on 3-spoke steering wheel (recall 01V372)",
+      "years": [
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check the recall was done on 2002 cars",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Left front brake tube bent at the factory, can wear through and leak (recall 01V371)",
+      "years": [
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Brake fluid leak near the left front wheel; check the recall was done",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Power steering leak and worn column/ball joints reported by owners",
+      "years": [
+       2003
+      ],
+      "engines": [
+       "3.0 L V6"
+      ],
+      "watch_for": "Fluid under the car, loose steering (owner reports, not a recall)",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Valve cover gasket leaks, oil pressure sender, alternator, struts and starter wear reported by owners",
+      "years": [
+       2005
+      ],
+      "engines": [
+       "3.3 L V6"
+      ],
+      "watch_for": "Oil smell or seepage at the valve covers; alternator around 100,000 mi (owner reports)",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Hesitation under acceleration traced by one owner to a dirty throttle body",
+      "years": [
+       2005
+      ],
+      "engines": [
+       "3.3 L V6"
+      ],
+      "watch_for": "Jerky throttle response (single owner report)",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "J.D. Power best entry luxury car in Initial Quality for 2003 (also 2001)",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Intellichoice Best Overall Value in the near-luxury segment for 2004 and 2005",
+     "years": [
+      2004,
+      2005
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "NHTSA: 5 stars frontal driver and passenger and side driver, 4 stars rear side and rollover",
+     "years": [
+      2003,
+      2005,
+      2006
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "line": "Cars.com editors call the 2003 ES 300 essentially viceless, with a rich, comfortable interior",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Owner ratings 4.8/5 for 2005 and 4.9/5 for reliability, 97% recommend",
+     "years": [
+      2005
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule: oil, plugs, belt vs chain, fluids, minder",
+     "why": "Toyota T-MMS PDF returned 403 for 2005 and 2006 ES330; the archive 2001 Toyota PDF had no readable text; no search left. 1MZ/3MZ engines are widely known as timing belt engines but not sourced here."
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "no source gave a number"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "ES 330 start year",
+     "why": "NHTSA and EPA list ES 330 for 2004; Wikipedia text also says 2003-2006 in one place. Kept 2004."
+    },
+    {
+     "fact": "Cargo volume conflict",
+     "why": "Cars.com says 14.5 cu ft (2003 ES 300), EPA lists 15 cu ft (2004); kept EPA 15"
+    },
+    {
+     "fact": "IIHS ratings",
+     "why": "IIHS page 404"
+    },
+    {
+     "fact": "Edmunds review",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "Recalls for 2003 ES300 and 2006 ES330",
+     "why": "NHTSA API returned 400 for those queries"
+    },
+    {
+     "fact": "Trim names/price premiums, ventilated seat package details",
+     "why": "Cars.com lists one trim; no feature-by-package source"
+    },
+    {
+     "fact": "Oil sludge issue",
+     "why": "Wikipedia ties it to the 3rd generation only; not attributed to this one"
+    },
+    {
+     "fact": "Recall 04V595 model year",
+     "why": "NHTSA lists it under 2005 ES330 only (not the 2004 query); builder had it as 2004. Moved to 2005."
+    },
+    {
+     "fact": "Engine tag on 2002 recalls and ES 300 power-steering/ball-joint owner reports",
+     "why": "2002 recalls are listed by model only, engine tag removed; owner reports on cars.com are anecdotal and years vary (2019-2024 reviews)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation (ES 300)",
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Lexus ES 300 specs (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_300-2001/specs/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2001 Lexus ES 300 overview and reviews (Cars.com)",
+     "url": "https://www.cars.com/research/lexus-es_300-2001/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2001 Lexus ES summary and owner reviews (Kelley Blue Book)",
+     "url": "https://www.kbb.com/lexus/es/2001/es-300/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Lexus ES, third generation (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "2001 Toyota Scheduled Maintenance Guide (Toyota; covers Camry/Avalon/Sienna, not Lexus) (NOT USED: Toyota-brand models only, not applicable to Lexus)",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "NHTSA safety ratings, 2001 Lexus ES300 (vehicle 4274)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4274",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "EPA fueleconomy.gov, 2001 Lexus ES 300 (vehicle 16651)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/16651",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "EPA fueleconomy.gov, 2000 Lexus ES 300 (vehicle 15801)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/15801",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Toyota MZ engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_MZ_engine",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Engine sludge (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Engine_sludge",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "ES 300",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "One trim only: leather, power front seats, walnut trim",
+      "Options come as packages, not trims"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Lexus Value Package",
+     "years": [
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Leather trim",
+      "In-dash 6-CD changer",
+      "Power tilt/slide moonroof"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Nakamichi Audio Value Package",
+     "years": [
+      2001
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Premium Nakamichi audio",
+      "Leather trim",
+      "Power tilt/slide moonroof"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Platinum Edition",
+     "years": [
+      2000
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L V6"
+     ],
+     "adds": [
+      "Power moonroof",
+      "Unique interior trim",
+      "Custom alloy wheels"
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "line": "There is one ES 300 trim, so the pick is the options: a moonroof and the 6-CD changer came in the Value Package",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Xenon HID headlights and a power moonroof were optional on 2000-01 cars, so check which one you are looking at",
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 13.0
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 190
+    },
+    "tow_lbs": 2000,
+    "tow_note": "Cars.com lists 2,000 lb max trailer, 200 lb tongue weight (Lexus original not opened)",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed mileage schedule per Lexus; no Lexus-applicable written 2000-01 schedule could be opened, so no intervals are given here",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Oil gelling and sludge in the 3.0 L V6 (MZ engine family 'notorious for excess oil consumption, oil gelling or engine sludge', per Wikipedia)",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [
+       "3.0 L V6"
+      ],
+      "watch_for": "Oil use, blue-grey smoke, sludge under the oil cap; skipped oil changes make it worse",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "One owner calls the 4-speed automatic a weaker part of 1999-2001 cars (a single review, not a pattern)",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [
+       "3.0 L V6"
+      ],
+      "watch_for": "Harsh or late shifts, slipping, flare between gears",
+      "src": [
+       "S3",
+       "S2"
+      ]
+     },
+     {
+      "what": "One 189k-mile owner reports a rebuilt motor, axles, alternators and cooling system (over $5k) and a transmission 'clearly giving out'; a single report",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Service records; coolant leaks; transmission behaviour on the test drive",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Owners rate it 4.8 out of 5 for reliability, some report 300,000+ miles",
+     "years": [
+      2000,
+      2001
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "NHTSA side crash: driver 5 stars, passenger 4 stars (NHTSA does not state front or rear seat)",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Cars.com reviewer: excellent ride and handling, appealing leather and walnut interior, a good solid family car",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "210 hp 3.0 L V6, 0-60 mph in about 7.8 seconds",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Lexus-specific maintenance schedule (oil, spark plugs, timing belt)",
+     "why": "Lexus guide not found; Toyota's 2001 guide for the same 3.0 L V6 used as a stand-in, flagged in the notes"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "Cars.com lists 34 in, which looks too low for this car and has no second source"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "2000-01 cars predate LATCH; no source"
+    },
+    {
+     "fact": "Oil type, fluid specs and capacities",
+     "why": "owner's manual not found"
+    },
+    {
+     "fact": "NHTSA recall list by campaign number",
+     "why": "NHTSA recall API returned errors; ratings page shows 0 recalls for 2001, 2000 not checked"
+    },
+    {
+     "fact": "IIHS crash ratings",
+     "why": "IIHS page 404"
+    },
+    {
+     "fact": "Toyota sludge warranty-extension terms (years/miles)",
+     "why": "no official source opened"
+    },
+    {
+     "fact": "MSRP is $31,505 (2001)",
+     "why": "Cars.com only, original price; not used for buyer claims"
+    },
+    {
+     "fact": "Edmunds, Car and Driver reviews",
+     "why": "403 or blocked, dropped"
+    },
+    {
+     "fact": "EPA mpg conflict",
+     "why": "Cars.com says 19/26, EPA says 17/24; kept EPA"
+    },
+    {
+     "fact": "Coach Edition details",
+     "why": "only a passing mention in Wikipedia"
+    },
+    {
+     "fact": "Web search",
+     "why": "search budget used up, so fewer reviews and TSBs checked"
+    },
+    {
+     "fact": "Timing belt 90,000 mi / 6 yr (and water pump at same visit)",
+     "why": "Only source was Toyota's 2001 guide for Camry/Avalon/Sienna, not Lexus; no Lexus-applicable written source confirms it. Wikipedia MZ page does not state belt vs chain."
+    },
+    {
+     "fact": "Oil 7,500 mi, air filter 30k, coolant 30k, spark plugs 60k, ATF 30k, '5k/7.5k with 30/60/90k steps' schedule",
+     "why": "Same Toyota-brand-only guide (S5); not Lexus-applicable"
+    },
+    {
+     "fact": "Toyota agreed to fix sludge-damaged engines for free after a class action",
+     "why": "Not confirmed in S9/S10 fetch; terms already dropped; removed claim"
+    },
+    {
+     "fact": "Rear passenger 4 stars side crash",
+     "why": "NHTSA page says passenger side 4, seat not specified"
+    },
+    {
+     "fact": "Lexus 2000-01 ES 300 maintenance schedule (rebuild attempt 12-01)",
+     "why": "Tried: Toyota T-MMS-01ES300 PDF (HTTP 403), lexus.com and toyota.com owner pages (403), archive.org search/listing (3FEREPAIRMANUAL has Toyota 2001 only; Lexus hits were 2003 ES 300, a different generation; Chilton 2001 import manual text not readable). WebSearch cap reached."
+    },
+    {
+     "fact": "Automatic climate control and cruise control listed as standard",
+     "why": "Cars.com page has no feature list; only owner comments. Removed."
+    },
+    {
+     "fact": "'Neglected car' framing of the 189k-mile owner report",
+     "why": "Source doesn't say the car was neglected"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 4
+   }
+  }
+ ],
+ "diy": {
+  "g3": {
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2001 ES300 spark plugs (90919-01194 / 01195 / 01210, 1MZ-FE)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2001 ES300 engine air filter (17801-03010, replaces 17801-74060)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2001 ES300 oil filter (90915-20003)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2001 ES300 cabin air filter (88880-33020 / 88880-33040)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: 2001 ES300 headlight bulbs (90981-13059 halogen 12V 55W; HID 90981-20001 35W)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2001 ES300 wiper blades (85222-33180 driver, 85212-33160 passenger)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2001 ES300 brake pad kits (front 04465-33230 / 04465-33180, rear 04466-32030)",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-es300-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Hayk Samvelyan: 97-01 ES300 cabin air filter (video + description, WIX 24895)",
+     "url": "https://www.youtube.com/watch?v=_ZwJVKfsndA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "RB The Mechanic: change air filter on ES300 (video captions say 2001 model)",
+     "url": "https://www.youtube.com/watch?v=hXNNQQM5fKY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: wiper blades 1997-2001 ES300 (video + description)",
+     "url": "https://www.youtube.com/watch?v=SghDEM36D_g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 1997-2001 ES300 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=FI2095onLUs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 1997-2001 ES300 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=_1dR1ZsA77g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Shocking Tips: ES300 headlight bulb 1997-2001 (video)",
+     "url": "https://www.youtube.com/watch?v=Z3DI6s4WRIw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Clint Holland: oil change 1997-2001 ES300 (video + description)",
+     "url": "https://www.youtube.com/watch?v=XzDIgJggdHA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hXNNQQM5fKY",
+      "title": "How to change air filter on Lexus ES300",
+      "channel": "RB The Mechanic",
+      "views": 19121,
+      "duration_s": 284,
+      "upload": "20181119",
+      "match": "Captions say 2001 model ES 300"
+     },
+     "video_note": "Video moves the intake duct and a harness aside; no tool sizes stated.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 4.7 min video, lifts the intake duct and unplugs a harness to reach the filter. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Cracking the old plastic intake duct or leaving the harness unplugged",
+      "how_bad": "A new duct or a check-engine light",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools only (video names none)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus 17801-03010 (replaces 17801-74060), 3.0L 1MZ-FE",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es300 engine air filter 17801-03010",
+     "skip_if": "If the intake duct is brittle and cracks when moved, have a shop replace it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_ZwJVKfsndA",
+      "title": "97-01 Lexus ES300 Cabin Air Filter Replacement",
+      "channel": "Hayk Samvelyan",
+      "views": 84840,
+      "duration_s": 344,
+      "upload": "20160606",
+      "match": "Title and description say 1997-2001 ES300"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V1: 5.7 min video; description shows WIX 24895. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a trim clip while reaching the filter",
+      "how_bad": "A small plastic clip",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (description lists none)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 88880-33020 (hybrid filter) or 88880-33040; confirm by VIN",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Aftermarket example",
+       "spec": "WIX 24895 (used in the video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter WIX 24895",
+     "skip_if": "If the trim or filter housing is cracked or won't open, let a shop do it.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "SghDEM36D_g",
+      "title": "How to Replace Wiper Blades 1997-2001 Lexus ES 300",
+      "channel": "TRQ",
+      "views": 13785,
+      "duration_s": 100,
+      "upload": "20220603",
+      "match": "Description lists 2000 and 2001 ES300"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 100 s video; description says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver-side blade",
+       "spec": "Lexus 85222-33180 OEM (page lists 20.3 in package size; measure your blade)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Passenger-side blade",
+       "spec": "Lexus 85212-33160 OEM (page lists 18.3 in package size; measure your blade)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es300 wiper blades 2001",
+     "skip_if": "If the arm is bent or the wiper motor is weak, a shop is the better call.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": "Only 97-01 match was a 2003 ES300 (4th gen) in its captions; no right-generation video found.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "Our rating: standard under-hood battery swap; no gen-matched video.",
+     "risk": {
+      "level": "medium",
+      "what": "Reversing the cables or losing radio and clock settings",
+      "how_bad": "Blown fuses or a radio code prompt",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery lexus es300 2001",
+     "skip_if": "If the terminals are corroded solid or the cable ends crumble, a shop is safer.",
+     "note": "Tool sizes, group size and video not sourced; check your old battery label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "FI2095onLUs",
+      "title": "How to Replace Front Brakes 1997-2001 Lexus ES300",
+      "channel": "TRQ",
+      "views": 24623,
+      "duration_s": 705,
+      "upload": "20220603",
+      "match": "Description lists 2000 and 2001 ES300 (done on a 2001 ES300 3.0L)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 11.8 min video, long tool list (sockets, pry bar, hammer, caliper compressor). Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Skipping bolt tightening or grease, or not pumping the pedal after",
+      "how_bad": "Poor stopping power or a brake failure",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17, 21 mm sockets and ratchet",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Pry bar, large hammer, wire brush, sanding disc",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake caliper compressor (dual piston)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench, brake grease, copper anti-seize, brake cleaner",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad kit",
+       "spec": "Lexus 04465-33230 or 04465-33180",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear pad kit",
+       "spec": "Lexus 04466-32030",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es300 front brake pads 2001",
+     "skip_if": "If you have never done brakes, or the car pulls or has a soft pedal, use a shop.",
+     "note": "Torque values are not shown because no written source was found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_1dR1ZsA77g",
+      "title": "How to Replace Spark Plugs 1997-2001 Lexus ES 300",
+      "channel": "TRQ",
+      "views": 38627,
+      "duration_s": 344,
+      "upload": "20220607",
+      "match": "Description lists 2000 and 2001 ES300 3.0L (V6 1MZ-FE)"
+     },
+     "video_note": "V6 only; the tool list includes a drill, so expect it to be longer than the video.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: 5.7 min edited video, long tool list with a drill and silicone paste. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil or plug in the head",
+      "how_bad": "A stripped head and a big repair bill",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 5 mm sockets, ratchet, flat screwdriver",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Spark plug sockets (video lists several sizes)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench, silicone paste, drill",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (set of 6)",
+       "spec": "Lexus OEM 90919-01194 / 90919-01195 / 90919-01210, 1MZ-FE V6",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01194 spark plugs",
+     "skip_if": "If the plugs have 100K+ miles on them, a stuck plug can strip the head.",
+     "note": "Plug gap and torque not shown: no written source found."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Z3DI6s4WRIw",
+      "title": "Lexus ES300 Headlight Bulb Replacement (1997-2001)",
+      "channel": "Shocking Tips",
+      "views": 3738,
+      "duration_s": 82,
+      "upload": "20250111",
+      "match": "Title says 1997-2001 ES300 lower headlight bulb"
+     },
+     "video_note": "Low-view video; the other 97-01 headlight video swaps the whole housing.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: 82 s video of the low-beam bulb. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or not seating the socket",
+      "how_bad": "A bulb that burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video names none)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Halogen headlight bulb",
+       "spec": "Lexus 90981-13059 (12V 55W halogen, sold as 2)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "HID bulb (if equipped)",
+       "spec": "Lexus 90981-20001 (35W discharge)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es300 headlight bulb 90981-13059",
+     "skip_if": "If your car has HID headlights, a shop should do the bulb because of the high voltage.",
+     "note": "Generic bulb code (like H11) not stated by a written source; the OEM part number is listed instead."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XzDIgJggdHA",
+      "title": "How to Change the Oil in a Lexus ES300",
+      "channel": "Clint Holland",
+      "views": 71339,
+      "duration_s": 524,
+      "upload": "20170916",
+      "match": "Description says 1997-2001 ES300"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 8.7 min video using ramps, a drain pan and filter pliers. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket from the old filter or a loose drain plug",
+      "how_bad": "An oil leak and engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ramps or jack stands, oil drain pan",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter pliers",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 90915-20003 (3.0L 1MZ-FE)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20003 oil filter",
+     "skip_if": "If the drain plug is stuck or stripped, a shop can fix it before it leaks.",
+     "note": "Oil grade and capacity not shown: no written source loaded."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (brake caliper bolts, spark plugs, drain plug, battery clamp)",
+     "why": "video-only or none found; no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery group size and CCA",
+     "why": "Lexus Parts Now page did not list it for this car; Interstate page 404"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade and capacity",
+     "why": "cararac page 404, no other written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths in inches",
+     "why": "carwitter page 404; parts site shows package size only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap",
+     "why": "NGK finder blocked; no written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Generic bulb code (H-number)",
+     "why": "no written source; OEM numbers listed instead"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Tool sizes",
+     "why": "video does not state them"
+    },
+    {
+     "job": "all",
+     "fact": "Extra lookups",
+     "why": "web search budget was used up; toyotapartsdeal URLs 404"
+    },
+    {
+     "job": "battery",
+     "fact": "RB The Mechanic video LuZz2k9h13M",
+     "why": "captions say 2003 ES (different generation)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  "g4": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2004 ES330 spark plug (90919-01210)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2004 ES330 oil filter (90915-20003)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2004 ES330 engine air filters (17801-0H020, 17801-20040)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2004 ES330 cabin air filters (87139-32010, 87139-33010)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: 2004 ES330 wiper blades and refills",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2004 ES330 brake pad sets (front 04465-33280)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2004 ES330 headlight bulbs (HID 90981-20001, halogen 90981-13063/-13075)",
+     "url": "https://www.lexuspartsnow.com/oem-2004-lexus-es330-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Lexus ES 2002-2006 (5W-30, 4.7 L + 0.2 L filter)",
+     "url": "https://cararac.com/engine_oil/lexus/es.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Viktor G Automotive: 2002-2006 ES300 ES330 engine air filter (video)",
+     "url": "https://www.youtube.com/watch?v=KT8oZBSiZ0c",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Viktor G Automotive: 2002-2006 ES300 ES330 cabin air filter (video)",
+     "url": "https://www.youtube.com/watch?v=ZFmBluJ2c44",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Shann: wipers, 2002 Lexus ES300, Bosch Icon (video)",
+     "url": "https://www.youtube.com/watch?v=MuJ8oraQi5A",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Viktor G Automotive: 2002-2006 ES300 ES330 battery replacement (video)",
+     "url": "https://www.youtube.com/watch?v=_H_rADqT-L4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Bradleys Garage: ES330 front brake replacement 2002-2006 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=zm2kxjy6BNg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "How to Automotive: spark plugs, 2002 Lexus ES300 (video + description, est. 1.5 h)",
+     "url": "https://www.youtube.com/watch?v=vRhzRBmBl2U",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Viktor G Automotive: 2002-2006 ES300 ES330 low beam HID bulb (video)",
+     "url": "https://www.youtube.com/watch?v=J4kS_Z25gl0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Viktor G Automotive: 1994-2006 ES300/ES330 oil and filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=v4X91GGYBDQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "KT8oZBSiZ0c",
+      "title": "2002-2006 Lexus ES300 ES330 Engine Air Filter Inspection And Replacement Instruction",
+      "channel": "Viktor G Automotive",
+      "views": 15283,
+      "duration_s": 188,
+      "upload": "20240125",
+      "match": "Title says 2002-2006 ES300 ES330"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 3-minute video. Our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully latched, letting unfiltered air in",
+      "how_bad": "Dirty air reaches the engine; redo the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Impact driver with socket adapter (Viktor G's affiliate list); a plain screwdriver or socket may do",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter element",
+       "spec": "Lexus 17801-0H020 (16.7 x 12.4 x 3.1 in) or 17801-20040 (17.3 x 12.2 x 3.1 in); both listed for 2004 ES330, so match your old one",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 engine air filter 17801-20040",
+     "skip_if": "Almost never; this is a first-timer job.",
+     "note": "Parts page checked for 2004 only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ZFmBluJ2c44",
+      "title": "2002-2006 Lexus ES300 ES330 Cabin Air Filter Inspection And Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 10785,
+      "duration_s": 354,
+      "upload": "20240109",
+      "match": "Title says 2002-2006 ES300 ES330"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V2: 6-minute video. Our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a trim clip while removing panels",
+      "how_bad": "A cheap clip; no effect on driving",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools / trim tool (check the video)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, standard",
+       "spec": "Lexus 87139-32010 (3.3 L ES330 only)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Cabin air filter, charcoal/deodorant",
+       "spec": "Lexus 87139-33010 (3.0 L and 3.3 L)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 cabin air filter 87139-33010",
+     "skip_if": "Almost never.",
+     "note": "Parts page checked for 2004 only."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "MuJ8oraQi5A",
+      "title": "How To Change Windshield Wipers (Lexus ES300 2002) BOSCH Icon | Easy Hook Installation",
+      "channel": "Shann",
+      "views": 26637,
+      "duration_s": 139,
+      "upload": "20170828",
+      "match": "Title says 2002 Lexus ES300 (3.0 L; same generation)"
+     },
+     "video_note": "Shows a Bosch Icon hook install; the OEM arm may differ slightly from other brands.",
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "V3: video is 2 min 19 s with no tools shown.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap onto the glass",
+      "how_bad": "Could chip or crack the windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver (left) wiper blade",
+       "spec": "Lexus 85222-33190 (both engines)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Passenger (right) wiper blade",
+       "spec": "Lexus 85212-33200 (both engines)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 wiper blades",
+     "skip_if": "Almost never.",
+     "note": "Blade lengths in inches not found in a written source; check old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "_H_rADqT-L4",
+      "title": "2002-2006 Lexus ES300 ES330 Vehicle Battery Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 1764,
+      "duration_s": 534,
+      "upload": "20260912",
+      "match": "Title says 2002-2006 ES300 ES330"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V4: 9-minute video with a trim tool and sockets. Our estimate.",
+     "risk": {
+      "level": "medium",
+      "what": "Reversing the cables or touching a wrench across both posts",
+      "how_bad": "Sparks, blown fuses, or damaged electronics",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket set and trim clip tool (from the video's tool list)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "lexus es330 battery",
+     "skip_if": "If unsure about cable order or the terminals are corroded, get it installed at a parts store.",
+     "note": "Group size not found in a written source (only a video description said 24F), so no size is shown."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zm2kxjy6BNg",
+      "title": "LEXUS ES330 Front Brake Replacement 2002-2006",
+      "channel": "Bradleys Garage",
+      "views": 10086,
+      "duration_s": 832,
+      "upload": "20250429",
+      "match": "Title says ES330 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 14-minute video; needs jack, stands and a torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Unsecured caliper, bolts not torqued, or a car left on a jack",
+      "how_bad": "Brake failure or injury",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "21 mm, 17 mm and 13 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Floor jack, jack stands, torque wrench, caliper tool",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner, anti-seize, silicone brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Lexus 04465-33280 or 04465-33320 (3.0 L and 3.3 L); 04465-33350 (3.3 L)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear brake pads",
+       "spec": "Lexus 04466-33130 or 04466-33090 (3.0 L and 3.3 L); 04466-33140 (3.3 L)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 front brake pads 04465-33280",
+     "skip_if": "If you have never used jack stands or can't torque caliper bolts, pay a shop.",
+     "note": "Torque specs left out: no written source found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "vRhzRBmBl2U",
+      "title": "How to Replace Spark Plugs on a 2002 Lexus ES300",
+      "channel": "How to Automotive",
+      "views": 139626,
+      "duration_s": 896,
+      "upload": "20160130",
+      "match": "Title says 2002 ES300 (3.0 L 1MZ-FE, same generation)"
+     },
+     "video_note": "ES300 (3.0 L) video. The ES330 3.3 L is a different V6, so steps for the rear bank may differ.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: author estimates 1.5 hours with hand tools.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a brittle plastic connector",
+      "how_bad": "A stripped head means a repair bill",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Hand tools and ratchet (per video description)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed)",
+       "spec": "Lexus 90919-01210, listed for 3.0 L 1MZ-FE and 3.3 L 3MZ-FE (2004 listing)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 spark plugs 90919-01210",
+     "skip_if": "If the plugs are original or 100K+ miles, seized plugs can strip the head; a shop is safer.",
+     "note": "Plug gap, socket size and torque not found in a written source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "J4kS_Z25gl0",
+      "title": "2002-2006 Lexus ES300 ES330 Low Beam HID Headlight Bulb Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 32406,
+      "duration_s": 361,
+      "upload": "20240108",
+      "match": "Title says 2002-2006 ES300 ES330 low beam HID"
+     },
+     "video_note": "Covers HID low beams. High beams and halogen-equipped cars use a different bulb.",
+     "difficulty": 3,
+     "minutes": [
+      15,
+      40
+     ],
+     "basis": "V7: 6-minute video. Our estimate.",
+     "risk": {
+      "level": "high",
+      "what": "Touching a live HID system or the glass bulb with bare fingers",
+      "how_bad": "HID systems carry high voltage (shock risk, per the video); a smudged bulb fails early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID low beam bulb (2 needed)",
+       "spec": "Lexus 90981-20001, discharge, 85 V 35 W; fits 3.0 L and 3.3 L",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Halogen low beam, if your car is not HID",
+       "spec": "Lexus 90981-13063, 12 V 55 W halogen; fits 3.0 L and 3.3 L",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "Lexus 90080-81041 (3.0 L and 3.3 L); 90981-13075 (3.3 L only)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 HID headlight bulb 90981-20001",
+     "skip_if": "HID systems carry high voltage; if you're unsure, a shop is the safer call.",
+     "note": "Standard bulb codes (D2R/H11) were only in video descriptions, so left out."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "v4X91GGYBDQ",
+      "title": "1994-2006 Lexus ES300 ES330 1998-2006 RX300 RX330 Engine Oil And Filter Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 13366,
+      "duration_s": 700,
+      "upload": "20240102",
+      "match": "Title says ES300 ES330 through 2006; description says ES330 same filter and capacity"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 11-minute video; needs jack stands and a drain pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Draining the transmission plug by mistake, or stripping the oil pan threads",
+      "how_bad": "Lost transmission fluid or a costly pan repair",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter removal tool, drain pan, jack stands, funnel (Viktor G's list)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 90915-20003 (3.0 L and 3.3 L)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "5W-30; service fill listed as 4.7 L, filter 0.2 L (source doesn't say if 4.7 L includes the filter)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "lexus es330 oil filter 90915-20003",
+     "skip_if": "If you can't safely lift the car or dispose of old oil, a quick-lube shop is fine.",
+     "note": "Drain plug torque not found in a written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Group size 24F",
+     "why": "only in a video description"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths in inches",
+     "why": "no written source found; parts page gives only blade assembly dimensions"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and bolt torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap, socket size, torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "D2R / H11 bulb codes",
+     "why": "only in video descriptions"
+    },
+    {
+     "job": "all",
+     "fact": "toyotapartsdeal.com pages and extra web searches",
+     "why": "guessed URLs 404'd and search budget was used up; lexuspartsnow.com used instead; 2004 listings only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g5": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2010 ES350 spark plug 90919-01247 (same plug listed 2008 and 2012)",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2010 ES350 oil filter kit 04152-31090",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2010 ES350 engine air filter 17801-31120",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2010 ES350 cabin air filters 87139-50060 / 87139-30040",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: 2010 ES350 wiper blades 85222-33241 (driver) / 85212-33231 (passenger)",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2010 ES350 batteries 86777-0W060 / 28800-54020",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2010 ES350 brake pad kits (front 04465-33450 / 04465-33470, rear 04466-33180)",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Lexus Parts Now: 2010 ES350 headlight bulbs (HID 90981-20024, halogen 90981-13063 etc.)",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-es350-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "RQs Garage: 2008-2012 ES350 engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=kfeI6-5Am64",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: 2010 ES350 cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=BTzAlaj_OY0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Average Car: 2007-2012 ES350 battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=SRfRvr_YE10",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Valley Mobile Automotive: 2007-2012 ES350 front brake pads and rotors (video + description)",
+     "url": "https://www.youtube.com/watch?v=ezBXSbgS-2U",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Sundae Drive: 2GR-FE coils and plugs, 2006-18 ES350, done on a 2007 (video + description)",
+     "url": "https://www.youtube.com/watch?v=9tLxoyHtuGI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Quick help and tips: 2008 ES350 headlight bulb (video)",
+     "url": "https://www.youtube.com/watch?v=RcAOBBKYSlk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Striker 50: 2007-2012 ES350 oil change (video + description)",
+     "url": "https://www.youtube.com/watch?v=9ZoMWlFnphs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "kfeI6-5Am64",
+      "title": "2008-2012 Lexus ES350 Engine Air Filter Replacment! EASY JOB",
+      "channel": "RQs Garage",
+      "views": 10172,
+      "duration_s": 191,
+      "upload": "20240716",
+      "match": "Title says 2008-2012 ES350; description says a 2009 ES350"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in about 3 minutes with a screwdriver set and trim tool. Our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Box not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; reopen and redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Screwdriver set and a trim tool (as listed in the video description)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus 17801-31120 (3.5L 2GR-FE)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 engine air filter 2007-2012",
+     "skip_if": "Almost never; this is a good first job.",
+     "note": "Part page lists the 2010 model year; the 2GR-FE 3.5L is the only engine in these years."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "BTzAlaj_OY0",
+      "title": "How to Replace Cabin Air Filter 2010 Lexus ES350 | AQ1102",
+      "channel": "Filterheads",
+      "views": 13415,
+      "duration_s": 83,
+      "upload": "20160503",
+      "match": "Title says 2010 Lexus ES350"
+     },
+     "video_note": "The video's audio at 0:55 is wrong about arrows (a pinned note says arrows point up for orientation, not airflow).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video is 83 s. Our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Filter put in upside down or sideways",
+      "how_bad": "Weaker airflow; take it out and flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown in the video",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-50060 or 87139-30040 (8.8 x 1.8 x 14.7 in)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 cabin air filter 2007-2012",
+     "skip_if": "Almost never; this is a good first job.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No video clearly says an ES350 year inside 2007-2012. Found ones were 2018, 2019+ (7th gen) or no year.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our estimate: wiper swaps are a no-tool arm clip job on most cars; no gen-5 source found.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass and cracking it",
+      "how_bad": "A cracked windshield; hold the arm when you swap",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools (our estimate)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "Lexus 85222-33241",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "Lexus 85212-33231",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Driver refill rubber",
+       "spec": "Lexus 85214-30380 (now 85214-06140)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Passenger refill rubber",
+       "spec": "Lexus 85214-30390",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 wiper blades",
+     "skip_if": "Almost never; this is a good first job.",
+     "note": "Blade lengths in inches are not stated by a written source we could open, so none are shown. Match the old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "SRfRvr_YE10",
+      "title": "How To Change Battery on 2007-2012 Lexus ES350",
+      "channel": "The Average Car",
+      "views": 271,
+      "duration_s": 149,
+      "upload": "20261119",
+      "match": "Title says 2007-2012 ES350; filmed on a 2011"
+     },
+     "video_note": "Low view count (271).",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video is 2.5 minutes. Our estimate adds time for terminals and clock/radio reset.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the terminals together, or wrong cable order; settings reset",
+      "how_bad": "Sparks, a blown fuse, or radio/clock/window memory lost",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see the video)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Lexus 86777-0W060 or 28800-54020 (3.5L); group size not stated by the page",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 car battery",
+     "skip_if": "If the terminals are corroded or seized, a shop is safer.",
+     "note": "Group size could not be sourced in writing, so none is shown; match the old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ezBXSbgS-2U",
+      "title": "2007-2012 Lexus ES350 Front Brakes Pads and Rotors Replacement How To DIY",
+      "channel": "Valley Mobile Automotive",
+      "views": 13404,
+      "duration_s": 361,
+      "upload": "20250915",
+      "match": "Title says 2007-2012 ES350 (description says a 2009 Toyota Camry is shown)"
+     },
+     "video_note": "The description says the car shown is a 2009 Toyota Camry, which shares this platform. Brake parts here are Lexus-listed.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video is 6 minutes cut; it uses jack stands, impact tools and a torque wrench. Our estimate for a first-timer.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper or wheel nuts, pads in backwards, or no brake grease",
+      "how_bad": "Brake failure or a wheel coming off",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, socket set, screwdrivers, torque wrench, caliper grease (video description)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Lexus 04465-33450 or 04465-33470 (now 04465-33471)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit",
+       "spec": "Lexus 04466-33180",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 front brake pads",
+     "skip_if": "If you have never used jack stands or the caliper bolts are seized, have a shop do it.",
+     "note": "Torque specs are not shown: no written source loaded."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9tLxoyHtuGI",
+      "title": "How To Change 2GR-FE Coils & Spark Plugs 2006-18 Lexus ES350 / 2006-17 Toyota Camry - Under 1 Hour",
+      "channel": "The Sundae Drive",
+      "views": 377971,
+      "duration_s": 800,
+      "upload": "20191011",
+      "match": "Title says 2006-18 ES350; done on a 2007 ES350 3.5L 2GR-FE"
+     },
+     "video_note": "Done without removing the intake manifold, per the description.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: about 13 minutes on video and 'under an hour' per the description. Six plugs, some tight spots.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or cracking a coil boot",
+      "how_bad": "A damaged cylinder head or a misfire; costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket set, extensions and a plug socket (see the video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (6)",
+       "spec": "Lexus 90919-01247 (FK20HR11); gap not stated by the page",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 spark plugs 3.5L V6",
+     "skip_if": "If the plugs are original and over 100K miles, they can seize; a shop has the right fix.",
+     "note": "Gap and torque not shown: no written source loaded."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "RcAOBBKYSlk",
+      "title": "How to change a headlight bulb change for a 2008 ES350 Lexus",
+      "channel": "Quick help and tips",
+      "views": 60192,
+      "duration_s": 266,
+      "upload": "20211203",
+      "match": "Title says 2008 ES350"
+     },
+     "video_note": "Description is empty. Your car may have HID (xenon) headlights.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      45
+     ],
+     "basis": "V7: the video is 4.5 minutes. Our estimate; HID bulbs add care with high voltage.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a bulb with bare fingers, or HID high voltage",
+      "how_bad": "A burned-out bulb or a shock from an HID unit",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "See the video; none confirmed in writing",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (HID)",
+       "spec": "Lexus 90981-20024 (sold as a pair)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb (halogen)",
+       "spec": "Lexus 90981-13063 (12V 55W, lower beam)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 headlight bulb",
+     "skip_if": "If yours has HID bulbs, a shop is safer because of high voltage and cost.",
+     "note": "Bulb type names (D4S, H11, etc.) not stated by a written source, so none are shown."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9ZoMWlFnphs",
+      "title": "Engine OIL Change Lexus ES 350 (2007-2012)",
+      "channel": "Striker 50",
+      "views": 128271,
+      "duration_s": 644,
+      "upload": "20220311",
+      "match": "Title says ES 350 (2007-2012)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video is about 11 minutes. Our estimate for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightened drain plug, a doubled filter gasket, or leaving the cap off",
+      "how_bad": "A stripped pan or oil leak, and engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands or ramps, drain pan, funnel, filter wrench, crush washer (video description)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit",
+       "spec": "Lexus 04152-31090 (now 04152-YZZA1)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES350 2007-2012 oil filter 04152-31090",
+     "skip_if": "If you cannot get the car up safely, or the drain plug will not budge, a shop is the better call.",
+     "note": "Oil grade and capacity not shown: no maker or manual source. Check the cap/dipstick or owner's manual. Drain plug torque not shown."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths (driver/passenger inches)",
+     "why": "Only the parts page's unlabeled 19.8 in item size for the driver blade; no written source opened"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper video",
+     "why": "No video states a year in 2007-2012"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size and CCA",
+     "why": "Lexus parts page and Interstate page do not list it"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and tightening torque",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and wheel nut torque",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type codes (D4S, H11, 9005, etc.)",
+     "why": "No written source loaded; Auxito 404, Toyota PDF 403"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque, quart capacity",
+     "why": "No written source; 6.1 L only from Cararac"
+    },
+    {
+     "job": "all",
+     "fact": "ES 300h",
+     "why": "ES 300h started with the 2013 model (6th gen), not in 2007-2012"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota maintenance schedule PDF (T-MMS-10Camry)",
+     "why": "HTTP 403"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil spec 5W-30, 6.1 L (6.4 qt) fill",
+     "why": "Only source was Cararac (reference site); no maker/manual source agreed (Toyota PDF 403, search limit hit)"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Aftermarket AQ1102 fitment",
+     "why": "Only source was a video description"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 1
+   }
+  },
+  "g6": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus 2015 ES 350 Warranty and Services Guide (maintenance schedule, 0W-20 oil, intervals)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15ES350/pdf/L-MMS-15ES350.pdf",
+     "kind": "oem"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2015 ES 350 spark plugs (90919-01247 V6 FK20HR11; 90919-01259 2.5L FK16HR-A8)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "LexusPartsNow: 2015 ES 350 oil filter (04152-31090, now 04152-YZZA1)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "LexusPartsNow: 2015 ES 350 engine air filter (17801-31131 V6, 17801-38011 2.5L)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2015 ES 350 cabin air filter (87139-50100, 87139-52040)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2015 ES 350 batteries (28800-38080 80D26L V6; 28800-36050 S65D26R 2.5L)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "LexusPartsNow: 2015 ES 350 wiper blades (85222-33280 left, 85212-33270 right; no lengths listed)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2015 ES 350 bulbs (HID 90981-20024; No.1 90981-13046; No.2 90981-13075; high beam 90981-13084)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "LexusPartsNow: 2015 ES 350 brake pad kits (front 04465-33471, rear 04466-33200)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-es350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "netman88: engine air filter 2013-2018 ES350 (video + description)",
+     "url": "https://www.youtube.com/watch?v=wqFCWcqJrFI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Friendly Mechanic: cabin air filter 2012-2018 ES 350 (video + description)",
+     "url": "https://www.youtube.com/watch?v=D_ODYSHl6Ro",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: wiper blades 2017 ES 350 (video)",
+     "url": "https://www.youtube.com/watch?v=4KXyOvfVssY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "masguapoako: battery 2013 ES350 (video + description)",
+     "url": "https://www.youtube.com/watch?v=WJ7FJ6sMzCA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "All Tsab: front brakes and rotors 2013-2018 ES350 (video)",
+     "url": "https://www.youtube.com/watch?v=XOEEK9ei7F8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Friendly Mechanic: spark plugs 2012-2018 ES 350 V6 (video + description)",
+     "url": "https://www.youtube.com/watch?v=mWeSPJensus",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Friendly Mechanic: oil and filter 2012-2018 ES 350 V6 (video + description)",
+     "url": "https://www.youtube.com/watch?v=V94jVlxA8GI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "wqFCWcqJrFI",
+      "title": "How to change the Engine Air filter on 2013-2018 LEXUS ES350",
+      "channel": "netman88",
+      "views": 25461,
+      "duration_s": 254,
+      "upload": "20190824",
+      "match": "Title says 2013-2018 ES350; filmed on a 2016 ES350"
+     },
+     "video_note": "ES 350 (V6) only; the ES 300h has a different filter part, so check yours.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V1: the description says it takes under 3 minutes. Our rating for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; redo it in a minute",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools stated in the video",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, V6 (ES 350)",
+       "spec": "Lexus 17801-31131, now 17801-0P051",
+       "src": [
+        "S4",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2.5L (ES 300h)",
+       "spec": "Lexus 17801-38011, now 17801-0V020",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter Lexus ES 350 17801-0P051",
+     "skip_if": "Rarely; only if the box is cracked or a clip is broken.",
+     "note": "Lexus schedule: replace engine air filter at 30,000 miles (S1, 2015 ES 350 guide). Part numbers checked on the 2015 page."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "D_ODYSHl6Ro",
+      "title": "Lexus ES 350 How To Replace Cabin Air Filter 2012 - 2018",
+      "channel": "Friendly Mechanic",
+      "views": 11082,
+      "duration_s": 226,
+      "upload": "20251112",
+      "match": "Title says 2012-2018 ES 350; description says 2015 ES 350"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the description says no tools needed; the video runs about 4 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a plastic tab or putting the filter in backward",
+      "how_bad": "A cheap clip, or redo the filter",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-50100 (2.5L and 3.5L); 87139-52040 also listed, now replaced by 87139-07020",
+       "src": [
+        "S5",
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter Lexus ES 350 87139-50100",
+     "skip_if": "Rarely; this one is easy.",
+     "note": "Lexus schedule lists a cabin filter swap at every 12 months or 10,000 miles (S1, 2015 ES 350 guide)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "4KXyOvfVssY",
+      "title": "How to replace windshield wipers on a 2017 Lexus ES 350",
+      "channel": "Acura Atlas",
+      "views": 4803,
+      "duration_s": 299,
+      "upload": "20240501",
+      "match": "Title says 2017 Lexus ES 350"
+     },
+     "video_note": "Video has no description; blade lengths not given in any written source we could open.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video runs 5 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "Cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade, driver side",
+       "spec": "Lexus 85222-33280 (2015 catalog; length not stated)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front wiper blade, passenger side",
+       "spec": "Lexus 85212-33270 (2015 catalog; length not stated)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades Lexus ES 350",
+     "skip_if": "Rarely; just match the lengths printed on your old blades.",
+     "note": "Measure your old blades or check the owner's manual for the driver and passenger lengths."
+    },
+    "battery": {
+     "video": {
+      "id": "WJ7FJ6sMzCA",
+      "title": "How To Change The Car Battery On A Lexus ES350  2013",
+      "channel": "masguapoako",
+      "views": 18457,
+      "duration_s": 604,
+      "upload": "20220110",
+      "match": "Title says 2013 Lexus ES350"
+     },
+     "video_note": "ES 350 only. The ES 300h catalog lists a different battery (S65D26R).",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs about 10 minutes. Our rating for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong order on the terminals, or losing radio and window settings",
+      "how_bad": "Sparks or blown fuse; re-set settings",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery, 3.5L V6 (ES 350)",
+       "spec": "Lexus 28800-38080, catalog code 80D26L",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "12V battery, 2.5L hybrid (ES 300h)",
+       "spec": "Lexus 28800-36050, catalog code S65D26R",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "battery Lexus ES 350 80D26L",
+     "skip_if": "If the car has a hybrid system warning, or you are unsure of the terminal order.",
+     "note": "Group size (24F) appears only in the video description, so it is left out."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "XOEEK9ei7F8",
+      "title": "2013-2018 Lexus es350 front brake and rotor replacement",
+      "channel": "All Tsab",
+      "views": 35706,
+      "duration_s": 365,
+      "upload": "20180612",
+      "match": "Title says 2013-2018 Lexus es350"
+     },
+     "video_note": "Front only. No tools or specs written in the description.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "V5: the video runs 6 minutes and does pads and rotors. Our rating; jack and stands needed.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, pads in wrong, or no pedal after",
+      "how_bad": "Reduced braking; this is safety critical",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Lexus 04465-33471 (2015 ES 350)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit",
+       "spec": "Lexus 04466-33200 (2015 ES 350)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Lexus ES 350",
+     "skip_if": "If you have never done brakes, or the rotors are scored or the bolts are rusted tight.",
+     "note": "Bolt torque is left out: no written source. Front kit 04465-33471 is not listed for every 2015 submodel code; confirm by VIN."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mWeSPJensus",
+      "title": "Lexus ES 350 How To Replace Spark Plugs 2012 - 2018 V6",
+      "channel": "Friendly Mechanic",
+      "views": 30874,
+      "duration_s": 1460,
+      "upload": "20251117",
+      "match": "Title says 2012-2018 ES 350 V6; description says 2015 ES 350 V6"
+     },
+     "video_note": "V6 only (3.5L 2GR-FE). The ES 300h (2.5L) uses a different plug.",
+     "difficulty": 4,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V6: the video runs 24 minutes and the description lists intake manifold and throttle body gaskets, so parts come off. Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading a plug or a leaking manifold gasket",
+      "how_bad": "A ruined cylinder head thread or a vacuum leak; a shop job",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, 3/8 ratchet and extensions, 10 mm and 12 mm sockets, 5 mm hex, torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 3.5L V6 (qty 6)",
+       "spec": "Lexus 90919-01247 (FK20HR11)",
+       "src": [
+        "S2",
+        "V6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L hybrid (qty 4)",
+       "spec": "Lexus 90919-01259 (FK16HR-A8)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs Lexus ES 350 90919-01247",
+     "skip_if": "If the plugs have never been changed, or you do not own a torque wrench.",
+     "note": "Lexus lists plug replacement at 120,000 miles (S1, 2015 ES 350 guide). Plug torque is left out: no written source."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No video clearly named a 2013-2018 ES 350, so none is used.",
+     "difficulty": 3,
+     "minutes": [
+      15,
+      45
+     ],
+     "basis": "Our rating; no video or how-to source was checked.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a bulb, or HID high voltage",
+      "how_bad": "Short bulb life or a shock; HID is a shop job",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, HID (discharge) trims",
+       "spec": "Lexus 90981-20024",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, No. 1 and No. 2 (type not stated on the page)",
+       "spec": "Lexus 90981-13046 and 90981-13075",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High-beam bulb",
+       "spec": "Lexus 90981-13084",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb Lexus ES 350",
+     "skip_if": "If your car has HID or LED lamps; high voltage and costly parts.",
+     "note": "Page labels only 90981-20024 as HID; the other bulbs' type and the trim split are not stated. Bulb names (H11, D4S) left out."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "V94jVlxA8GI",
+      "title": "Lexus ES 350 How To Replace Engine Oil and Filter 2012 - 2018 V6",
+      "channel": "Friendly Mechanic",
+      "views": 13232,
+      "duration_s": 616,
+      "upload": "20251124",
+      "match": "Title says 2012-2018 ES 350 V6; description says 2015 ES 350 V6"
+     },
+     "video_note": "V6 only; for the ES 300h check its own steps.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: the video runs 10 minutes with basic hand tools listed. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Old filter gasket stuck on, or a loose drain plug",
+      "how_bad": "A leak or oil loss; engine damage",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 ratchet and extensions, 10 mm deep socket, Toyota oil filter wrench, funnel, drain pan, torque wrench",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 (Lexus schedule: replace oil with 0W-20)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 04152-YZZA1 (replaces 04152-31090)",
+       "src": [
+        "S3",
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter Lexus ES 350 04152-YZZA1",
+     "skip_if": "If you can't safely lift the car or dispose of the old oil.",
+     "note": "Lexus schedule: oil change every 12 months or 10,000 miles on 0W-20 (S1). Capacity and drain plug torque are left out: no written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity (video says 7 quarts)",
+     "why": "video description only"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plug torque and gap",
+     "why": "no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver and passenger blade lengths",
+     "why": "no written source opened (catalog gives no lengths)"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size 24F",
+     "why": "video description only; catalog gives 80D26L / S65D26R"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque, tool sizes",
+     "why": "no written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb names (H11/D4S) and trim split HID vs halogen",
+     "why": "no written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "How-to video",
+     "why": "no video clearly for the 2013-2018 ES"
+    },
+    {
+     "job": "all",
+     "fact": "Parts per other model years (2013, 2014, 2016-2018)",
+     "why": "only the 2015 pages were read"
+    },
+    {
+     "job": "all",
+     "fact": "ES 300h how-to videos",
+     "why": "not searched in depth; ES 350 videos used"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gasket part numbers 17176-0P021 (x3) and 22271-0P020",
+     "why": "video description only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g7": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus 2020 ES 350 Warranty and Services Guide (0W-20 oil, intervals, spark plugs 60,000 mi)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20ES350/pdf/L-MMS-20ES350.pdf",
+     "kind": "oem"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2020 ES 350 spark plugs (90919-01263 V6 FK20HBR8; 90919-A1001 2.5L FC16HR-Q8)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "LexusPartsNow: 2023 ES 350 spark plugs (same parts; 90919-A1001 now replaced by 90919-01289)",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-es350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "LexusPartsNow: 2020 ES 350 oil filter (04152-31090 both engines; 90915-10009 2.5L only)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2020 ES 350 engine air filter (17801-F0050, 17801-77050, 17801-F0020)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2020 ES 350 cabin air filter (87139-0E040)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "LexusPartsNow: 2020 ES 300h batteries (12V 28800-31570 LN2 2.5L; HV packs G9510-xxxxx)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es300h-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2020 ES 350 batteries (page lists only hybrid HV packs, no 12V, no group size)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "LexusPartsNow: 2020 ES 350 wiper blades (85222-06240 left, 85212-06240 right; no lengths)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "LexusPartsNow: 2020 ES 350 headlight bulb page (lists only turn-signal bulb 90981-15024, 12V 28/8W)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "LexusPartsNow: 2020 ES 350 brake pad kits (front 04465-0E060, rear 04466-0E070)",
+     "url": "https://www.lexuspartsnow.com/oem-2020-lexus-es350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "LexusPartsNow: 2019 ES 350 headlight bulb page (same single turn-signal bulb)",
+     "url": "https://www.lexuspartsnow.com/oem-2019-lexus-es350-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Sarai Garage: engine air filter 2019-2023 ES 300h/350/250 (video + description)",
+     "url": "https://www.youtube.com/watch?v=FAn1EvPhxZU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Sarai Garage: cabin air filter 2019-2024 ES 300h/350 (video + description)",
+     "url": "https://www.youtube.com/watch?v=TAsITq8Q3gU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Joe's Garage: wiper blades + service mode 2019-2024 ES 350 (video)",
+     "url": "https://www.youtube.com/watch?v=Jp98bgbB-uk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Automotive Dysfunction: battery 2019+ ES 350 7th gen (video + description, 2020 V6)",
+     "url": "https://www.youtube.com/watch?v=VPYufcRAKQU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Viktor G Automotive: 12V battery 2019-2024 ES 300h (video + description)",
+     "url": "https://www.youtube.com/watch?v=aI58rJn-F6w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Singh Auto: front pads and rotors 2019-2021 ES 350 (video)",
+     "url": "https://www.youtube.com/watch?v=AOZaC7w-gf4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "AR Mobile Auto Repair: 2019 ES 350 spark plugs, 2GR-FKS (video + description)",
+     "url": "https://www.youtube.com/watch?v=FF8c9LfGpOw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Viktor G Automotive: oil and filter, RX 350 / 2019-2024 ES 350 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Chayj_fuETw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FAn1EvPhxZU",
+      "title": "HOW TO: Change Engine Air Filter for 2019-2023 Lexus ES300h, ES350, and ES250",
+      "channel": "Sarai Garage",
+      "views": 20694,
+      "duration_s": 200,
+      "upload": "20220415",
+      "match": "Title names 2019-2023 ES 300h, ES 350 and ES 250"
+     },
+     "video_note": "Video says the ES 350 (V6) box is placed the same as the ES 300h; clip positions may differ a little.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 200 s video, described as a very simple job for beginners; no tools listed.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; reopen and reseat",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 3.5L V6 (ES 350) and 2.5L ES 250",
+       "spec": "Lexus 17801-F0050 (replaces 17801-25020)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2.5L hybrid (ES 300h)",
+       "spec": "Lexus 17801-77050 or 17801-F0020",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES engine air filter",
+     "skip_if": "Nothing here needs a shop; do it yourself.",
+     "note": "Lexus schedule: inspect at each service, replace at 30,000 miles (2020 ES 350 guide, S1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "TAsITq8Q3gU",
+      "title": "HOW TO Change the Cabin Air Filter for 2019-2024 Lexus ES 300h, ES 350, and ES 350 F-Sport!!",
+      "channel": "Sarai Garage",
+      "views": 50406,
+      "duration_s": 361,
+      "upload": "20220527",
+      "match": "Title names 2019-2024 ES 300h, ES 350, ES 350 F Sport"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 361 s video, sold as quick and easy for anyone; no tools listed.",
+     "risk": {
+      "level": "low",
+      "what": "Filter put in backwards or glovebox stops snapped",
+      "how_bad": "A cheap filter or clip; redo",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video description",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all engines",
+       "spec": "Lexus 87139-0E040 (replaces 87139-48050)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES cabin air filter",
+     "skip_if": "Nothing here needs a shop; do it yourself.",
+     "note": "Lexus schedule: replace the cabin filter every 12 months or 10,000 miles (2020 ES 350 guide, S1)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Jp98bgbB-uk",
+      "title": "Lexus ES 350 Windshield Wiper Blade Change and Service Mode to make it easier 2019-2024 & F Sport",
+      "channel": "Joe's Garage Mod it, Fix it, Love it, C8 Corvette",
+      "views": 31360,
+      "duration_s": 146,
+      "upload": "20240529",
+      "match": "Title says 2019-2024 ES 350 and F Sport"
+     },
+     "video_note": "Video shows the ES 350; the ES 300h/250 arms are likely the same but not checked.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 146 s video using the car's wiper service mode; no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping down on the glass if released without a towel",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade assembly, driver side",
+       "spec": "Lexus 85222-06240 (blade lengths not stated by the catalog)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Front wiper blade assembly, passenger side",
+       "spec": "Lexus 85212-06240 (length not stated)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Replacement rubber insert, driver (85214-0T050) / passenger (85214-33180)",
+       "spec": "Lexus 85214-0T050 / 85214-33180 (passenger one replaced by 85214-0E130)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES wiper blades",
+     "skip_if": "Nothing here needs a shop; do it yourself.",
+     "note": "Check blade lengths on the old blades before ordering; no written length source was found."
+    },
+    "battery": {
+     "video": {
+      "id": "VPYufcRAKQU",
+      "title": "How To | 2019 + Lexus Es350 | Battery Replacement | 7th Gen |",
+      "channel": "Automotive Dysfunction",
+      "views": 22524,
+      "duration_s": 154,
+      "upload": "20231006",
+      "match": "Title says 2019+ ES 350 7th Gen; description says 2020 ES 350 V6 3.5L"
+     },
+     "video_note": "For the ES 300h, use the Viktor G 12V video aI58rJn-F6w (2019-2024 ES 300h, 49K views, 329 s).",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 154 s video, 10 mm and 12 mm sockets with an extension. V5 (ES 300h) runs 329 s.",
+     "risk": {
+      "level": "medium",
+      "what": "Clock, radio and settings reset; terminals put on the wrong post",
+      "how_bad": "A reset car, or a fried fuse or module if reversed",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 12 mm socket or wrench with an extension (video description)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Small flat screwdriver set and 1/4 in impact driver kit (linked in the ES 300h video description)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (28800 series), ES 300h 2.5L",
+       "spec": "Lexus 28800-31570 (maker code LN2; replaced by 28800-31572); page does not label it 12V",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "12V battery, ES 350 3.5L",
+       "spec": "Group size not found; the 2020 ES 350 catalog lists only hybrid HV packs",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES battery",
+     "skip_if": "On the ES 300h the big G9510 pack is the hybrid battery, not this job; send that to a Lexus shop.",
+     "note": "The ES 350 12V battery is in the engine bay (V4). The 300h catalog also lists 28800-38160 under the 3.5L, which looks odd; check by VIN."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AOZaC7w-gf4",
+      "title": "How to replace front brake pads and rotors on 19 20 21 Lexus ES350",
+      "channel": "Singh Auto",
+      "views": 10522,
+      "duration_s": 366,
+      "upload": "20240316",
+      "match": "Title says 19 20 21 Lexus ES350"
+     },
+     "video_note": "Covers pads and rotors together; the video has no description, so tools and torque were not sourced.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: 367 s edited video of the front pad and rotor job; needs lifting the car and removing the caliper.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts not tightened right, or the caliper hanging by the hose",
+      "how_bad": "Reduced braking or a damaged hose",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands and a lug wrench (needed to take the wheel off; not listed in the video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit, all engines",
+       "spec": "Lexus 04465-0E060 (maker mark D6994H)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit, all engines",
+       "spec": "Lexus 04466-0E070 (maker mark NS554)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES front brake pads",
+     "skip_if": "If you have never done brakes or have no torque wrench, have a shop do it.",
+     "note": "Lexus schedule only says to visually inspect pads at each service (S1). Wheel and caliper bolt torque specs were not sourced."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FF8c9LfGpOw",
+      "title": "2019 Lexus ES350 Spark Plug Replacement",
+      "channel": "AR Mobile Auto Repair",
+      "views": 8984,
+      "duration_s": 1202,
+      "upload": "20231218",
+      "match": "Title says 2019 ES 350; description says 2GR-FKS engine (3.5L V6)"
+     },
+     "video_note": "V6 only. For the ES 250 and ES 300h (2.5L 4-cyl) no matching video was checked.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V7: 20 min video on the V6, which has 6 plugs and parts to move out of the way.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or a broken ignition coil connector",
+      "how_bad": "A stripped head or a misfire",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set and a spark plug socket (sizes not sourced)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (ES 350), 6 needed",
+       "spec": "Lexus 90919-01263 (maker code FK20HBR8)",
+       "src": [
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.5L 4-cyl (ES 250, ES 300h), 4 needed",
+       "spec": "Lexus 90919-A1001 (FC16HR-Q8), now replaced by 90919-01289",
+       "src": [
+        "S2",
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES 350 FK20HBR8 spark plugs",
+     "skip_if": "If the plugs were never changed and the car is at 100K+ miles, a shop is the safer call.",
+     "note": "Lexus schedule: replace spark plugs at 60,000 miles (2020 ES 350 guide, S1). Gap and torque were not sourced."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No clearly matching bulb video: the 2019-2025 ES results found were LED headlight swaps/mods, and the bulb video is a 2018 upload.",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "No sourced method or time for the 2019-2025 ES headlights.",
+     "risk": {
+      "level": "medium",
+      "what": "Unknown: headlight type and access were not sourced",
+      "how_bad": "Do not guess; check the owner's manual",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front turn signal / parking bulb (not the headlight), 2 needed",
+       "spec": "Lexus 90981-15024, 12V 28/8W",
+       "src": [
+        "S10",
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "2019 Lexus ES headlight bulb",
+     "skip_if": "Have a shop or the owner's manual confirm the headlight type before buying anything.",
+     "note": "Lexus's catalog lists no headlight bulb for the 2019-2023 ES 350, only the turn-signal bulb. Whether a trim has a replaceable headlight bulb is not sourced."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Chayj_fuETw",
+      "title": "2016-2022 Lexus RX350 RX450h, 2019-2024 ES350 Engine Oil Change And Filter Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 52836,
+      "duration_s": 452,
+      "upload": "20230917",
+      "match": "Title names 2019-2024 ES350; description says the ES 350 has the same engine and is done the same way as the RX 350 shown"
+     },
+     "video_note": "Filmed on an RX 350, not an ES. It covers the 3.5L V6 only; the 2.5L ES 250 and ES 300h differ.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 452 s video with jack stands, a drain pan and an oil filter tool.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-filling, a double drain-plug gasket or a loose cartridge cap",
+      "how_bad": "Oil leak or engine damage if run low",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter removal tool, 3-ton jack stands, drain pan, funnel, new drain plug gasket (video description)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 (Lexus schedule says to replace oil and filter with 0W-20); capacity not sourced",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter element kit, 3.5L V6 and 2.5L",
+       "spec": "Lexus 04152-31090 (replaced by 04152-YZZA1)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spin-on oil filter, 2.5L only (ES 250 / ES 300h)",
+       "spec": "Lexus 90915-10009 (replaced by 90915-YZZN1)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus ES 350 04152-31090 oil filter",
+     "skip_if": "If you cannot lift the car safely on stands or ramps, pay for a shop oil change.",
+     "note": "Lexus schedule: change oil and filter every 12 months or 10,000 miles, or when the reminder appears (S1)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Driver and passenger blade lengths",
+     "why": "catalog lists no lengths; no written length source opened"
+    },
+    {
+     "job": "battery",
+     "fact": "12V group size for ES 350 / ES 250",
+     "why": "catalog lists only hybrid HV packs; Interstate page gave no group"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Headlight bulb type and which trims have replaceable bulbs",
+     "why": "no written source; catalog lists only the turn-signal bulb"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "How-to video",
+     "why": "no video clearly matches bulb replacement for 2019-2025"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity (V6 and 2.5L)",
+     "why": "no written source opened"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter cap torque",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap, torque and socket size",
+     "why": "no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Tool sizes and caliper bolt torque",
+     "why": "no written source; video has no description"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery hold-down and terminal torque",
+     "why": "no written source"
+    },
+    {
+     "job": "all",
+     "fact": "Extra web sources (carwitter, auxito, Interstate fitment)",
+     "why": "WebSearch budget used up; guessed URLs 404 or gave no group size"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 42,
+    "removed": 0,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

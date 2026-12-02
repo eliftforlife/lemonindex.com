@@ -1,0 +1,6425 @@
+{
+ "model": "honda-cr-v",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g6",
+   "label": "6th generation",
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2025 Honda CR-V specs (Cars.com, EX-L 2WD)",
+     "url": "https://www.cars.com/research/honda-cr_v-2025/specs/458161",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2025 Honda CR-V Hybrid specs (Cars.com, Sport FWD)",
+     "url": "https://www.cars.com/research/honda-cr_v_hybrid-2025/specs",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2025 Honda CR-V specs (KBB)",
+     "url": "https://www.kbb.com/honda/cr-v/2025/specs/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2025 CR-V feature highlights (Honda info center)",
+     "url": "https://www.hondainfocenter.com/2025/cr-v/feature-guide/feature-highlights/",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2023 Honda CR-V choosing the right trim (Autotrader, via search)",
+     "url": "https://www.autotrader.com/car-reviews/2023-honda-cr-v-choosing-the-right-trim",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2023-2025 CR-V trims (Edmunds, via search)",
+     "url": "https://www.edmunds.com/honda/cr-v/2023/trims",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2024 CR-V overview and trim verdict (Edmunds, via search)",
+     "url": "https://www.edmunds.com/honda/cr-v/2024/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "NHTSA 24V-744 steering gearbox (Justia mirror)",
+     "url": "http://auto-recalls.justia.com/honda/cr-v/2023/24v744000/",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA 24V-745 CR-V Hybrid battery (Justia mirror)",
+     "url": "http://auto-recalls.justia.com/honda/cr-v-hybrid/2023/24v745000/",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Honda 2023 CR-V seat frame weld recall (23V-092)",
+     "url": "https://hondanews.com/en-US/honda-corporate/releases/release-74895511bca6e7abc42504d758042393-2023-honda-cr-v-seat-frame-weld-recall",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "IIHS 2025 Honda CR-V ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v/2025",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Honda: 2024 Car and Driver 10Best awards",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-takes-home-more-2024-car-and-driver-10best-awards-than-any-other-brand-civic-accord-and-cr-v-honored",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "2023-2025 CR-V maintenance guide (Firestone, via search; page now redirects) + Honda owner's manual 0W-20",
+     "url": "https://services.firestonecompleteautocare.com/honda/crv-2023-2025",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "2023 CR-V recalls list (Cars.com, via search)",
+     "url": "https://www.cars.com/research/honda-cr_v-2023/recalls",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "2025 CR-V hybrid cargo and towing (Capital One, via search)",
+     "url": "https://capitalone.com/cars/overview/honda/cr-v-hybrid/2025",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl (190 hp)"
+     ],
+     "adds": [
+      "Base gas trim",
+      "7-inch touchscreen"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl (190 hp)"
+     ],
+     "adds": [
+      "Dual-zone climate control",
+      "USB-C charging"
+     ],
+     "src": [
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl (190 hp)"
+     ],
+     "adds": [
+      "9-inch touchscreen",
+      "Wireless CarPlay/Android Auto",
+      "15-watt wireless charger"
+     ],
+     "src": [
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "name": "Sport Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 2-motor hybrid (204 hp)"
+     ],
+     "adds": [
+      "Hybrid powertrain",
+      "Black-accented styling and wheels"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "name": "Sport-L Hybrid",
+     "years": [
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 2-motor hybrid (204 hp)"
+     ],
+     "adds": [
+      "9-inch touchscreen",
+      "15-watt wireless charger"
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "name": "Sport Touring Hybrid",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 2-motor hybrid (204 hp)"
+     ],
+     "adds": [
+      "12-speaker Bose audio",
+      "9-inch touchscreen",
+      "AWD available"
+     ],
+     "src": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Sport Hybrid FWD",
+     "line": "Hybrid Sport FWD is rated 40 mpg combined (43 city / 36 highway); Sport-L adds the 9-inch screen and wireless charger",
+     "src": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV gas": 39,
+     "SUV gas max": 77
+    },
+    "rear_legroom_in": {
+     "SUV": 41
+    },
+    "length_in": {
+     "SUV": 184.8
+    },
+    "tow_lbs": 1500,
+    "tow_note": "1,500 lb on gas models; 1,000 lb on hybrids",
+    "awd": true,
+    "latch": "IIHS rates the LATCH anchors Acceptable (EX, cloth seats)",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1",
+      "S3"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S2",
+      "S6"
+     ],
+     "latch": [
+      "S11"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda Maintenance Minder tells you when service is due; on hybrids, sub-code 3 means e-CVT fluid",
+    "minder_src": [
+     "S13"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil (0W-20)",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "Minder decides when; check the owner's manual",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "job": "Hybrid e-CVT fluid (Honda HCF-2 only)",
+      "every_mi": null,
+      "note": "due when the Minder shows sub-code 3; wrong fluid damages the transmission",
+      "src": [
+       "S13"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Steering gearbox built with excess friction; hard steering (recall 24V-744, 1.69 million Hondas/Acuras)",
+      "years": [
+       2023,
+       2024,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Heavy or stiff steering; dealer replaces worm gear spring and regreases, free",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Hybrid battery module may break a terminal and spark (recall 24V-745, about 98 cars)",
+      "years": [
+       2023
+      ],
+      "engines": [
+       "2.0 L 2-motor hybrid (204 hp)"
+      ],
+      "watch_for": "Loss of drive power; built Oct 2022 - Jan 2023",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Front passenger seat frame weld may be incomplete (recall 23V-092, about 98 cars)",
+      "years": [
+       2023
+      ],
+      "engines": [
+       "1.5 L turbo 4-cyl (190 hp)"
+      ],
+      "watch_for": "Seat back may not hold in a crash; free frame replacement",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Hybrid e-CVT fluid",
+      "spec": "Honda HCF-2 only",
+      "engines": [
+       "2.0 L 2-motor hybrid (204 hp)"
+      ],
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (Honda owner's manual)",
+      "engines": [
+       "1.5 L turbo 4-cyl (190 hp)"
+      ],
+      "src": [
+       "S13"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Car and Driver 10Best Trucks and SUVs, 2024",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "IIHS Good in small overlap, side and headlights; applies 2023-27",
+     "years": [
+      2023,
+      2024,
+      2025
+     ],
+     "src": [
+      "S11"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Hybrid cargo behind seats and max",
+     "why": "sources conflict: 36.3 / 34.7 / 39 cu ft; Honda spec sheet 403/unreached"
+    },
+    {
+     "fact": "Timing chain vs belt",
+     "why": "no source found (1.5 L and 2.0 L)"
+    },
+    {
+     "fact": "Spark plug, brake fluid, coolant, air filter intervals",
+     "why": "owner's manual unreachable (certificate error); third parties disagree"
+    },
+    {
+     "fact": "Honda spec sheet and press kit",
+     "why": "automobiles.honda.com and Edmunds returned 403; dropped"
+    },
+    {
+     "fact": "NHTSA 5-star overall rating",
+     "why": "only a Honda sales sheet claim, not CR-V-specific"
+    },
+    {
+     "fact": "IIHS moderate overlap rating",
+     "why": "IIHS fetch read Poor (updated test); a search summary said Acceptable; unresolved"
+    },
+    {
+     "fact": "Whether a 2023 LX existed",
+     "why": "Edmunds lists LX for 2023 but another source said base LX dropped; kept LX"
+    },
+    {
+     "fact": "MSRP premiums between trims",
+     "why": "prices differ by source and year; not stated"
+    },
+    {
+     "fact": "Hybrid fuel economy beyond 40 mpg combined Sport FWD",
+     "why": "other trims not sourced"
+    },
+    {
+     "fact": "Rear legroom, length for hybrids vs gas separately",
+     "why": "Cars.com lists same figures; no Honda sheet"
+    },
+    {
+     "fact": "Other recalls (tire TIN 24V-508, fuel pump 23V-858)",
+     "why": "only search snippets, not opened"
+    },
+    {
+     "fact": "Edmunds EX-L trim pick, 8.1 rating, Sport-L leather/power liftgate, Sport-L 2024 start",
+     "why": "Edmunds returned 403; only S7 supported them"
+    },
+    {
+     "fact": "Minder code 4 = spark plugs; oil every 1 yr / 7,500-10,000 mi; 'full synthetic'",
+     "why": "no official source confirmed"
+    },
+    {
+     "fact": "Sport Touring navigation; AWD standard; Car and Driver 2023 category",
+     "why": "not in fetched sources (S2 says AWD offered)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 9,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Honda CR-V - Overview",
+     "url": "https://www.hondanews.com/en-US/honda-automobiles/releases/release-40fde7e3aa47477f86c3d735579e6a5a-2017-honda-cr-v-overview",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2017 Honda CR-V body and exterior",
+     "url": "https://hondanews.com/en-US/releases/2017-honda-cr-v-body-exterior",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2020 CR-V specifications and features",
+     "url": "https://hondanews.com/en-US/releases/release-168a00342ac55d54baad38f03e0073e2-2020-cr-v-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2020 Honda CR-V Hybrid arriving at dealerships",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/2020-honda-cr-v-hybrid-arriving-at-dealerships-as-the-most-powerful-refined-and-fuel-efficient-cr-v-yet",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "Which 2017 Honda CR-V trim should I buy? (Cars.com)",
+     "url": "https://www.cars.com/articles/which-2017-honda-cr-v-trim-should-i-buy-1420694671740",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "Honda extends warranty on CR-V, Civic for 1.5-liter turbo oil issue (Cars.com)",
+     "url": "https://cars.com/articles/honda-extends-warranty-on-cr-v-civic-for-1-5-liter-turbo-oil-issue-402938",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "IIHS ratings: 2022 Honda CR-V (applies 2017-22 unless noted)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v/2022",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Honda recall: 2017-2022 CR-V certification label",
+     "url": "https://hondanews.com/en-US/honda-corporate/releases/release-5003aaa39c009393f5d06d620f0372dd-2017-2022-honda-cr-v-certification-label-recall",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "NHTSA recall 23V-858 (fuel pump module, 2017-2022 CR-V)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V858-6913.pdf",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Honda Canada: Keeping maintenance on schedule (Maintenance Minder)",
+     "url": "https://www.honda.ca/en/service-parts/maintenance-schedules",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "2017 Honda CR-V again Top Safety Pick+ (Cars.com)",
+     "url": "https://www.cars.com/articles/2017-honda-cr-v-again-top-safety-pick-plus-1420694575616",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "2022 Honda CR-V: the one we recommend (Edmunds)",
+     "url": "https://www.edmunds.com/car-news/2022-honda-cr-v-the-one-we-recommend.html",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "Honda 1.5L engine suffers cold weather oil dilution problem (Wards)",
+     "url": "https://www.wardsauto.com/engines/honda-15l-engine-suffers-cold-weather-oil-dilution-problem",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2017,
+      2022
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (2017 sheet)",
+      "1.5 L turbo 4-cyl (2020 sheet)"
+     ],
+     "adds": [
+      "17-inch alloys",
+      "Backup camera",
+      "Cruise control",
+      "Honda Sensing standard by 2020 (EX and up only in 2017)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2017,
+      2022
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "18-inch alloys",
+      "Power moonroof",
+      "Push-button start",
+      "Remote start",
+      "Heated front seats",
+      "7-inch touchscreen with CarPlay and Android Auto",
+      "Blind spot and cross traffic alert (2020 sheet)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2017,
+      2022
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Power passenger seat",
+      "Power tailgate",
+      "Auto-dimming mirror",
+      "HomeLink"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2017,
+      2022
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Navigation",
+      "9-speaker premium audio",
+      "LED headlights",
+      "Roof rails",
+      "Hands-free tailgate",
+      "Rain-sensing wipers"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "Hybrid (LX, EX, EX-L, Touring)",
+     "years": [
+      2020,
+      2022
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 4-cyl + two electric motors, 212 hp"
+     ],
+     "adds": [
+      "AWD standard on all",
+      "EPA 40 city / 35 hwy / 38 combined",
+      "Same trim ladder as the gas CR-V"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Cars.com and Edmunds both pick the EX as best value; it is the first trim with blind spot alert in 2020",
+     "src": [
+      "S5",
+      "S12",
+      "S3"
+     ]
+    },
+    {
+     "pick": "Touring",
+     "line": "Touring (and Hybrid Touring) have the only Good IIHS headlights (2020-22); LX, EX and EX-L halogens rate Marginal, Hybrid EX/EX-L Acceptable",
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV gas, seats up": 39.2,
+     "SUV gas, seats folded": 75.8,
+     "SUV hybrid, seats up": 33.2,
+     "SUV hybrid, seats folded": 68.7
+    },
+    "rear_legroom_in": {
+     "SUV": 40.4
+    },
+    "length_in": {
+     "SUV 2017": 180.6,
+     "SUV 2020 gas and hybrid": 182.1
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Honda lists 1,500 lbs on gas trims (2020 sheet); no tow rating listed for the hybrid",
+    "awd": true,
+    "latch": "Lower anchors and tether at all second-row seats; IIHS LATCH ease of use: Acceptable",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S3"
+     ],
+     "length_in": [
+      "S2",
+      "S3"
+     ],
+     "tow_lbs": [
+      "S3"
+     ],
+     "awd": [
+      "S1",
+      "S3"
+     ],
+     "latch": [
+      "S3",
+      "S7"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda Maintenance Minder (Schedule A/0 for 2017 and later CR-V): the dash shows codes, A or 0/B for oil and filter.",
+    "minder_src": [
+     "S10"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "when the Maintenance Minder shows A (oil) or 0/B (oil and filter)",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Fuel in the oil (oil dilution) on the 1.5 L turbo",
+      "years": [
+       2017,
+       2018
+      ],
+      "engines": [
+       "1.5 L turbo 4-cyl"
+      ],
+      "watch_for": "Oil level rising, gas smell from oil, worst in cold weather. Honda extended the powertrain warranty to 6 years, unlimited miles (announced May 2019).",
+      "src": [
+       "S6",
+       "S13"
+      ]
+     },
+     {
+      "what": "Fuel pump module may fail (recall 23V-858)",
+      "years": [
+       2018,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Engine cranks but will not start, or stalls. Free dealer fix; check VIN. NHTSA lists 2018-2020 CR-V and 2020 CR-V Hybrid (not all years).",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Certification label shows wrong weight and tire data (recall)",
+      "years": [
+       2017,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Door jamb label; dealer replaces it free",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "IIHS updated moderate overlap front test: Poor",
+      "years": [
+       2021,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Safety rating, not a defect; seat belt reminder also rated Poor",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Halogen headlights rated Marginal by IIHS (LX, EX, EX-L)",
+      "years": [
+       2017,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Low beams create some glare; Touring LEDs rate Good from 2020",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating for 2017",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ for 2017 (with Honda Sensing and LED headlights)",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S1",
+      "S11"
+     ]
+    },
+    {
+     "line": "IIHS small overlap front, original moderate overlap, roof strength all Good (updated side test Acceptable); front crash prevention Superior (2020-22)",
+     "years": [
+      2017,
+      2022
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "Hybrid is EPA rated 38 mpg combined with AWD standard",
+     "years": [
+      2020,
+      2022
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt per engine",
+     "why": "no Honda source opened (honda techinfo manuals fail certificate check)"
+    },
+    {
+     "fact": "Oil viscosity, coolant, CVT fluid spec and intervals, spark plug interval",
+     "why": "owner's manual unreachable; third-party sources conflicted (HCF-2 vs ATF-Z1)"
+    },
+    {
+     "fact": "Maintenance Minder sub-item code meanings",
+     "why": "Schedule A/0 PDF not opened"
+    },
+    {
+     "fact": "Exact year the LX moved from 2.4 L to 1.5 L turbo",
+     "why": "not stated in sources opened (2017 sheet shows 2.4; 2020 sheet shows 1.5 T only)"
+    },
+    {
+     "fact": "Special Edition trim details",
+     "why": "only seen as a name on the IIHS page"
+    },
+    {
+     "fact": "2018-2019 low-pressure fuel pump recall 21V-215",
+     "why": "seen in a search snippet only, no page opened"
+    },
+    {
+     "fact": "Hybrid 2020-2022 missing fuse recall (about 106,000 vehicles)",
+     "why": "seen in a search snippet only, no source URL"
+    },
+    {
+     "fact": "Rear legroom and cargo for every trim; Touring seats-up cargo 37.6 vs 39.2 cu ft",
+     "why": "Honda's own 2017 pages conflict; kept 39.2 spec table"
+    },
+    {
+     "fact": "MSRP and price premiums",
+     "why": "sources disagree (Honda vs Cars.com for hybrid); not used"
+    },
+    {
+     "fact": "Consumer Reports oil dilution article and Edmunds page",
+     "why": "403, source dropped (Edmunds verdict seen only in a search snippet)"
+    },
+    {
+     "fact": "Brake or AC condenser problems",
+     "why": "no CR-V source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2012,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "All-new 2012 Honda CR-V press release",
+     "url": "https://hondanews.com/en-US/releases/release-6103539c6e7546a1bd7dc9975f414856-all-new-completely-redesigned-2012-honda-cr-v-becomes-sleeker-more-efficient-and-technologically-savvy",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2015 Honda CR-V Overview (press kit)",
+     "url": "https://hondanews.com/en-US/releases/release-68e1b3fc42af42a9a3cd90cc1d99c9d2-2015-honda-cr-v-overview",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "IIHS 2016 Honda CR-V ratings (2015-16)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v-4-door-suv/2016",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS 2014 Honda CR-V ratings (2012-14)",
+     "url": "https://www.iihs.org/ratings/vehicle/Honda/cr-v-4-door-suv/2014",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "Honda Canada: Maintenance Minder schedules (CR-V 2007-2016, Schedule A/B)",
+     "url": "https://www.honda.ca/en/service-parts/maintenance-schedules",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "NHTSA recall 15V121 (2015 CR-V connecting rod bolts), via Justia",
+     "url": "http://auto-recalls.justia.com/honda/cr-v/2015/15v121000/",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recall 23V858 (fuel pump), via CarComplaints",
+     "url": "https://carcomplaints.com/Honda/CR-V/2013/recalls/23v858000.shtml",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls for the 2015 CR-V (Cars.com list)",
+     "url": "https://www.cars.com/research/honda-cr_v-2015/recalls",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "NHTSA recalls for the 2012 CR-V (Cars.com list)",
+     "url": "https://www.cars.com/research/honda-cr_v-2012/recalls",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Honda ServiceNews 2015: 2012-14 CR-V VTC actuator cold-start rattle",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10100175-9340.pdf",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "Honda Tech Line Dec 2015: VTC rattle, no dealer repair yet",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10100042-9340.pdf",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "KBB 2015 Honda CR-V specs (length, tow)",
+     "url": "https://www.kbb.com/honda/cr-v/2015/specs/",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "CarMax 2015 Honda CR-V research (rear legroom)",
+     "url": "https://www.carmax.com/research/honda/cr-v/2015",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "Honda owner's manual search result: CR-V oil 0W-20, CVT HCF-2, coolant Type 2",
+     "url": "https://manualslib.com/manual/720375/Honda-Cr-V.html?page=346",
+     "kind": "manufacturer"
+    },
+    "S15": {
+     "title": "Cars.com 2012 CR-V trim list and equipment",
+     "url": "https://www.cars.com/research/honda-cr_v-2012/trims",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "Honda ServiceNews 2018: 2015-16 CR-V, no countermeasure for VTC rattle",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10127348-9999.pdf",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2012,
+      2016
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "16-inch steel wheels",
+      "Backup camera",
+      "Bluetooth HandsFreeLink",
+      "Real Time AWD optional (all trims)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2012,
+      2016
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "17-inch alloy wheels",
+      "2015-16: push-button start, heated front seats, 7-inch display audio"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2012,
+      2016
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Roof rails (standard on EX-L and Touring, 2015)",
+      "Navigation optional (EX-L Navi)"
+     ],
+     "src": [
+      "S2",
+      "S15"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2015,
+      2016
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Forward collision warning and auto braking",
+      "Lane keeping assist",
+      "Adaptive cruise control",
+      "Power tailgate",
+      "18-inch wheels",
+      "Driver's memory seat"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Touring (2015-16) if you want the crash-avoidance gear",
+     "line": "Only trim with forward collision braking and adaptive cruise; IIHS rates that system Superior",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "EX (2015-16)",
+     "line": "2015-16 EX adds alloy wheels, push-button start, heated front seats and a 7-inch display over the LX",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 35.2
+    },
+    "cargo_note": "35.2 cu ft seats up for 2015-16 (Honda). Honda's 2012 launch release lists 37.2 seats up and 70.9 seats down.",
+    "rear_legroom_in": {},
+    "length_in": {
+     "SUV": 179.4
+    },
+    "tow_lbs": 1500,
+    "tow_note": "2015: up to 1,500 lb, only with the dealer-installed towing package",
+    "awd": "optional",
+    "latch": "LATCH lower anchors at both rear outboard seats, top tether anchors incl. rear center (2015, Honda)",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S2",
+      "S12"
+     ],
+     "tow_lbs": [
+      "S2",
+      "S12"
+     ],
+     "awd": [
+      "S1",
+      "S2"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda Maintenance Minder: dash codes A (oil), B (oil and filter) and 1-9 (other items) instead of a fixed schedule",
+    "minder_src": [
+     "S5"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "src": [
+       "S1"
+      ],
+      "note": "Honda's pages do not say so outright; a timing chain is the usual K24 answer, treat as unconfirmed"
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "when the Maintenance Minder shows A or B",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Loud rattle at cold start (VTC actuator); replacing the actuator may not fix it",
+      "years": [
+       2012,
+       2016
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Rattle for a few seconds after a cold start",
+      "src": [
+       "S10",
+       "S11",
+       "S16"
+      ]
+     },
+     {
+      "what": "Fuel pump may fail and stall the engine (recall 23V858)",
+      "years": [
+       2013,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Hard start or stalling; check the VIN for the open recall",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Connecting rod bolts not torqued right (recall 15V121); short block replaced",
+      "years": [
+       2015
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Built Sept 9 2014 to Feb 6 2015; power loss or oil leak",
+      "src": [
+       "S6",
+       "S8"
+      ]
+     },
+     {
+      "what": "Replacement engines may have wrong pistons (recall 17V305)",
+      "years": [
+       2015,
+       2016
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Only cars that had an engine replaced",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Door may not latch if lock is used while the inside handle is pulled (recall 12V338)",
+      "years": [
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Door that does not latch fully",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Shifter can leave Park without the brake in freezing weather (recall 13V143)",
+      "years": [
+       2012,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Selector moves out of Park with no brake pedal",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Weak small-overlap crash result before the 2015 update",
+      "years": [
+       2012,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "IIHS small overlap: Marginal, structure Poor",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S14"
+      ],
+      "note": "from a manualslib copy of the owner's manual; confirm year in your own manual"
+     },
+     {
+      "what": "Coolant",
+      "spec": "Honda Long-Life Antifreeze/Coolant Type 2",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S14"
+      ],
+      "note": "from a manualslib copy of the owner's manual; confirm year in your own manual"
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2016, only with the optional front crash prevention (Touring package); Good in all crash tests",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "IIHS moderate overlap, side and roof strength all Good",
+     "years": [
+      2012,
+      2016
+     ],
+     "src": [
+      "S4",
+      "S3"
+     ]
+    },
+    {
+     "line": "Small overlap improved to Good from 2015 after structural changes",
+     "years": [
+      2015,
+      2016
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt from Honda",
+     "why": "only owner Q&A and maintenance guides said chain; no Honda page found"
+    },
+    {
+     "fact": "Spark plug, coolant, CVT fluid change intervals",
+     "why": "Honda's Schedule A/B PDF could not be opened; only a parts retailer said ~100,000 mi"
+    },
+    {
+     "fact": "Maintenance Minder sub-code meanings (1-9)",
+     "why": "not on pages I could read"
+    },
+    {
+     "fact": "Seats-down cargo for 2015-16",
+     "why": "Honda press kit lists TBD"
+    },
+    {
+     "fact": "Rear legroom from Honda",
+     "why": "only CarMax/Autoblog (38.3 in); Honda release did not state it"
+    },
+    {
+     "fact": "Length conflict",
+     "why": "Honda 2015 kit says 179.4 in in the table and 178.3 in in the text; 2012 EX 178.5 in"
+    },
+    {
+     "fact": "A/C compressor clutch warranty extension",
+     "why": "Honda bulletin covers 2007-11 CR-V only, not this generation"
+    },
+    {
+     "fact": "Oil consumption and starter failures",
+     "why": "owner reports only, no Honda or NHTSA source"
+    },
+    {
+     "fact": "Reliability scores and trim price premiums",
+     "why": "Consumer Reports paywalled; prices conflict across sources"
+    },
+    {
+     "fact": "Owner's manual page text for fluids",
+     "why": "manualowl returned 403; dropped that source"
+    },
+    {
+     "fact": "Rear legroom 38.3 in",
+     "why": "only CarMax, which returned 403; dropped"
+    },
+    {
+     "fact": "CVT fluid HCF-2 for 2015-16",
+     "why": "manual page cited shows ATF DW-1 for the 2012-14 automatic and nothing on CVT fluid; not verified"
+    },
+    {
+     "fact": "EX sunroof, privacy glass, fog lights; EX-L leather, dual-zone climate",
+     "why": "not on Honda 2012/2015 pages or the Cars.com trim list I could read"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 34,
+    "removed": 8,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Honda CR-V specifications",
+     "url": "https://hondanews.com/en-US/releases/release-ede2f6c64ea4db8c30615f004c34badd-2010-honda-cr-v-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2007 Honda CR-V (Cars.com launch coverage)",
+     "url": "https://www.cars.com/articles/2006/09/2007_honda_crv_",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2010 Honda CR-V boosts power, mileage (Cars.com)",
+     "url": "https://www.cars.com/articles/2010-honda-cr-v-boosts-power-mileage-1420663235172",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Honda CR-V 2007-2011: problems, engine, pros and cons (Samarins)",
+     "url": "https://www.samarins.com/reviews/cr-v_07.html",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Honda TSB A12-089: warranty extension for piston rings, 2010-11 CR-V (CarComplaints, NHTSA TSB 10158734)",
+     "url": "https://m.carcomplaints.com/Honda/CR-V/2011/tsbs/tsb-a12-089-.shtml",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recall 17V-417 (2007-2011 CR-V passenger airbag inflator repair kit)",
+     "url": "https://auto-recalls.justia.com/honda/cr-v/2007/17v417000",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS ratings, Honda CR-V (applies to 2007-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v/2010",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "2011 Honda CR-V owner's manual: fluid specifications (p. 346)",
+     "url": "https://www.manualslib.com/manual/720375/Honda-Cr-V.html?page=346",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "2011 Honda CR-V owner's manual: Maintenance Minder sub-items (p. 275)",
+     "url": "https://www.manualslib.com/manual/720375/Honda-Cr-V.html?page=275",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "Honda Canada: Maintenance Minder schedule, 2007-2016 CR-V",
+     "url": "https://www.honda.ca/en/service-parts/maintenance-schedules",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "2007 Honda CR-V and Pilot earn IIHS Top Safety Pick (Honda)",
+     "url": "https://hondanews.com/en-US/releases/release-845924821c1fc3f3abefdd004c34bf1d-2007-honda-cr-v-and-pilot-earn-insurance-institute-for-highway-safety-top-safety-pick-award",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "Honda 2010 CR-V owner's manual: specifications (p. 414)",
+     "url": "https://www.manualsdir.com/manuals/771916/honda-2010-cr-v.html?page=414",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "2007 Honda CR-V Review (Edmunds)",
+     "url": "https://www.edmunds.com/honda/cr-v/2007/comparison-test.html",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "IIHS 2008 Top Safety Picks: Honda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2008/all/honda",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Stability control, ABS and side curtain airbags standard",
+      "Steel wheels (17 in)",
+      "Front or Real Time 4WD"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Moonroof",
+      "17 in alloy wheels",
+      "Steering wheel audio controls",
+      "Upgraded sound system"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "Satellite radio",
+      "Optional navigation"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Adds the moonroof, alloy wheels and steering wheel audio controls over the LX",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "EX-L",
+     "line": "The only trim with leather and heated front seats; in 2010 Bluetooth and USB were available only on EX and EX-L (Bluetooth only with navigation)",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 35.7
+    },
+    "cargo_cuft_seats_down": {
+     "SUV": 72.9
+    },
+    "rear_legroom_in": {
+     "SUV": 38.5
+    },
+    "length_in": {
+     "SUV": 179.3
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Honda lists 1,500 lbs for the 2010 CR-V",
+    "awd": true,
+    "awd_note": "Real Time 4WD optional on LX, EX and EX-L; front-wheel drive otherwise",
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S1",
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda's Maintenance Minder shows oil life and codes 1-6 for other service; the car tells you when each is due.",
+    "minder_src": [
+     "S9",
+     "S10"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "note": "no scheduled replacement interval",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "note": "when the Maintenance Minder says; the display warns at 15% oil life",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "job": "Rotate tires (code 1)",
+      "every_mi": null,
+      "note": "when the Minder says",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Air cleaner, dust and pollen filter, inspect drive belt (code 2)",
+      "every_mi": null,
+      "note": "every 15,000 mi in dusty or sooty driving",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Transmission fluid (code 3)",
+      "every_mi": null,
+      "note": "when the Minder says; every 2 years or 30,000 mi if towing behind a motorhome",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Spark plugs and valve clearance check (code 4)",
+      "every_mi": null,
+      "note": "when the Minder says; adjust valves if noisy",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Engine coolant (code 5)",
+      "every_mi": null,
+      "note": "when the Minder says",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Rear differential fluid, 4WD (code 6)",
+      "every_mi": null,
+      "note": "when the Minder says",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "High oil consumption from sticking piston rings; Honda extended piston ring and piston coverage to 8 years or 125,000 mi",
+      "years": [
+       2010,
+       2011
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Check the oil level often and ask for the VIN's warranty status",
+      "src": [
+       "S5",
+       "S4"
+      ]
+     },
+     {
+      "what": "Passenger airbag inflator repair kit may have wrong wire harness (recall 17V-417, small number of cars)",
+      "years": [
+       2007,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall on nhtsa.gov",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "A/C compressor clutch failures",
+      "years": [
+       2007,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "A/C blows warm; clutch does not engage",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Driver door lock actuator failures",
+      "years": [
+       2007,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Door will not lock, or cycles when unlocking",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Premature tire wear and TPMS sensor failures reported by owners",
+      "years": [
+       2007,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Uneven wear, TPMS light",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "note": "2011 manual; 2007-2009 reported as 5W-20 by a secondary source",
+      "src": [
+       "S8",
+       "S4"
+      ]
+     },
+     {
+      "what": "Automatic transmission fluid",
+      "spec": "Honda ATF DW-1",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "note": "2011 manual; other sources list ATF-Z1 for 2009 and earlier",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Rear differential (4WD)",
+      "spec": "Honda Dual Pump Fluid II; not ATF",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Engine coolant",
+      "spec": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Brake fluid",
+      "spec": "Honda Heavy Duty Brake Fluid DOT 3",
+      "engines": [],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Spark plugs",
+      "spec": "NGK ILZKR7B-11S or Denso SXU22HCR11S",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S12"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2007 (also on the 2008 list)",
+     "years": [
+      2007,
+      2008
+     ],
+     "src": [
+      "S11",
+      "S14"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap front, side and head restraints (applies 2007-11)",
+     "years": [
+      2007,
+      2011
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "Stability control, ABS and side curtain airbags standard on every trim",
+     "years": [
+      2007,
+      2011
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Edmunds: way up in practicality and refinement after the 2007 redesign",
+     "years": [
+      2007
+     ],
+     "src": [
+      "S13"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Official Honda Maintenance Minder mileage intervals for spark plugs, coolant, transmission fluid",
+     "why": "manual and Honda Canada page give codes only, no mileages"
+    },
+    {
+     "fact": "Spark plug interval of 105,000 mi",
+     "why": "only a forum and an unnamed manual; not confirmed for this gen"
+    },
+    {
+     "fact": "Cargo, legroom, length for 2007-2009",
+     "why": "numbers are from the 2010 Honda sheet; earlier years not checked"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "no readable source found"
+    },
+    {
+     "fact": "IIHS roof strength is Marginal (2.80 ratio)",
+     "why": "found, not placed in praise; a caution for safety-minded buyers"
+    },
+    {
+     "fact": "Oil consumption years: Samarins says 2008-2011, Honda TSB lists 2010-11",
+     "why": "conflict; kept the Honda TSB years"
+    },
+    {
+     "fact": "ATF spec conflict (DW-1 in 2011 manual vs ATF-Z1 elsewhere)",
+     "why": "kept the manual; earlier years may differ"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "launch MSRP sources conflicted; left out"
+    },
+    {
+     "fact": "Timing chain interval from Honda",
+     "why": "no Honda statement found; chain claim is from a review site"
+    },
+    {
+     "fact": "Consumer Reports reliability scores",
+     "why": "paywalled"
+    },
+    {
+     "fact": "Door lock TSB numbers 14-083/14-084 and A/C bulletin 12-072",
+     "why": "cited only by a review site; bulletin pages not opened"
+    },
+    {
+     "fact": "Piston-ring symptoms (blue smoke, hesitation)",
+     "why": "no cited source describes symptoms"
+    },
+    {
+     "fact": "FWD new for 2007",
+     "why": "not supported by cited sources"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 28,
+    "removed": 2,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Honda CR-V specifications",
+     "url": "https://hondanews.com/en-US/releases/release-199c5b5152258254520134004c34c33a-2005-honda-cr-v-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2002 Honda CR-V introduction (press release)",
+     "url": "https://hondanews.com/en-US/releases/release-c9b5bc245f997c654b7dcf004c34c80a-2002-honda-cr-v-introduction",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2002-06 Honda CR-V (Consumer Guide used car review)",
+     "url": "https://consumerguide.com/used/2002-06-honda-cr-v",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2002 Honda CR-V earns Best Pick rating in IIHS crash test",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-752c85c80016cb15ad943e004c34c6f6-2002-honda-cr-v-earns-best-pick-rating-in-iihs-crash-test",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "IIHS ratings: 2005 Honda CR-V",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v/2005",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Recall alert: 2002-2006 Honda CR-V power window switch (Cars.com)",
+     "url": "https://www.cars.com/articles/recall-alert-2002-2006-honda-cr-v-1420663101617",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2002 Honda CR-V problems (CarComplaints)",
+     "url": "https://www.carcomplaints.com/Honda/CR-V/2002/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "2006 Honda CR-V trims and pricing (Autoblog search summary)",
+     "url": "https://www.autoblog.com/buy/2006-Honda-CR_V/review/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Power windows",
+      "LATCH anchors",
+      "4-speaker AM/FM/CD/cassette",
+      "2WD or Real Time 4WD"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Real Time 4WD",
+      "Alloy wheels",
+      "Power moonroof",
+      "6-disc CD changer",
+      "Rear privacy glass",
+      "Side airbags (2002)",
+      "ABS (2002 launch release)"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "name": "SE (Special Edition)",
+     "years": [
+      2005,
+      2006
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "Leather-wrapped steering wheel",
+      "4WD, automatic only"
+     ],
+     "src": [
+      "S3",
+      "S8"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Adds 4WD, alloys, moonroof, 6-disc changer and side airbags (2002) over the LX",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "2005-2006 any trim",
+     "line": "ABS, antiskid system and curtain airbags became standard for 2005, so these years are the safer buy",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 33.5
+    },
+    "cargo_cuft_seats_folded": {
+     "SUV": 72.0
+    },
+    "rear_legroom_in": {
+     "SUV": 39.4
+    },
+    "length_in": {
+     "SUV": 181.0
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Honda's 2005 spec sheet lists 1,500 lb towing for all trims",
+    "awd": true,
+    "latch": "LATCH child-seat anchors, all trims (exact positions not sourced)",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S2"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda's 2002 press release says there is no tune-up before 110,000 miles, only routine inspections and fluid changes",
+    "minder_src": [
+     "S2"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "note": "Honda calls the silent-chain cam drive maintenance-free",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "First scheduled tune-up",
+      "every_mi": 110000,
+      "note": "per Honda's 2002 launch release",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Real Time 4WD fluid change",
+      "every_mi": 90000,
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "A/C stops working",
+      "years": [
+       2002,
+       2006
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Warm air from the vents; average $1,700 repair in owner reports at about 115,000 miles (2002)",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Power window switch can overheat and melt (recall)",
+      "years": [
+       2002,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Build dates Feb 2002 to Jul 2006; park outside until repaired, check VIN for the free fix",
+      "src": [
+       "S6",
+       "S3"
+      ]
+     },
+     {
+      "what": "Airbag inflator recall (driver and passenger side)",
+      "years": [
+       2002,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open airbag recalls before buying",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Stalling or stumbling when stopping with the tank about 3/4 full",
+      "years": [
+       2002,
+       2003
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Fixed by a computer reprogram",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Throttle body replacement",
+      "years": [
+       2002
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Owner reports average about 60,000 miles and $800",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Paint fading",
+      "years": [
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Faded or peeling paint on 2002 models",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Shift cable corrosion on automatics (recall)",
+      "years": [
+       2002,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Car may not shift into Park",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Brake clicking when shifting between forward and reverse",
+      "years": [
+       2002,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Fixed with revised pad clips",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity with filter",
+      "spec": "5.3 qt",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Cooling system capacity",
+      "spec": "7.1 qt",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Best Pick among small SUVs in 2002, Good in every frontal sub-category",
+     "years": [
+      2002,
+      2006
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Good in the side test for 2005-06 models",
+     "years": [
+      2005,
+      2006
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "NHTSA five stars in all frontal and side tests for the 2002 CR-V (per Honda)",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Consumer Guide calls it efficient and well-built, with praise for comfort, refinement and reliability",
+     "years": [
+      2002,
+      2006
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Spark plug, coolant, brake fluid and ATF intervals",
+     "why": "Honda's 2002-06 owner's manual PDF would not load (certificate error, third-party copies blocked); only the 2011 manual was readable, a different generation"
+    },
+    {
+     "fact": "Engine oil viscosity (0W-20 / 5W-20 / 5W-30)",
+     "why": "no source found for this generation"
+    },
+    {
+     "fact": "Valve adjustment interval",
+     "why": "no Honda source found for this generation; 30,000 mile claims came only from generated guides"
+    },
+    {
+     "fact": "Exact LATCH positions",
+     "why": "press release only says LATCH is standard"
+    },
+    {
+     "fact": "Conflict: length 178.6 in (2002 release) vs 181.0 in (2005 spec sheet)",
+     "why": "kept 181.0 in; the length differs by year (2005 refresh), so the 2002-04 figure is 178.6"
+    },
+    {
+     "fact": "EX-L trim",
+     "why": "US trim list shows only LX, EX and SE; no EX-L found"
+    },
+    {
+     "fact": "Transmission names: 4-speed auto 2002-04, 5-speed auto 2005-06",
+     "why": "Honda's 2005 sheet lists a 5-speed auto but labels it 4-speed in the mpg table; kept the 5-speed per the Consumer Guide"
+    },
+    {
+     "fact": "Official Honda A/C compressor warranty extension",
+     "why": "none found for 2002-06; the extension found covers 2007-11 only"
+    },
+    {
+     "fact": "NHTSA recall numbers (20V-768, 15V-320) and NHTSA site pages",
+     "why": "NHTSA recall PDF returned 404; recall facts rest on Cars.com and Consumer Guide"
+    },
+    {
+     "fact": "Edmunds trim and review pages",
+     "why": "403 blocked, source dropped"
+    },
+    {
+     "fact": "MSRP and price premium between trims",
+     "why": "no reliable launch-era prices for every trim found"
+    },
+    {
+     "fact": "Front seat belt pretensioners on LX",
+     "why": "not in the fetched S2/S3 text"
+    },
+    {
+     "fact": "Airbag wiring recall and 2004 year",
+     "why": "Consumer Guide covers inflator recall for 2002-03 only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation",
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 CR-V specifications (Honda press chart)",
+     "url": "https://hondanews.com/en-US/releases/release-14f619215a981282a7e0ef004c34c897-2001-honda-cr-v-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2000 Honda CR-V Review (Edmunds, search snippet)",
+     "url": "https://edmunds.com/honda/cr-v/2000/review",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2001 Honda CR-V SE specs (Cars.com)",
+     "url": "https://www.cars.com/research/honda-cr_v-2001/specs/12895/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "IIHS 2000 Honda CR-V (covers 1997-2001)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/cr-v-4-door-suv/2000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "2000 Honda CR-V recalls (Center for Auto Safety, from NHTSA)",
+     "url": "https://www.autosafety.org/vehicle-safety-check/2000-honda-cr-v",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Honda CR-V problems (CarsGuide, search snippet: B-series uses rubber timing belt)",
+     "url": "https://www.carsguide.com.au/honda/cr-v/problems",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "CR-V timing belt replacement (KBB)",
+     "url": "https://www.kbb.com/honda/cr-v/1997/timing-belt-replacement",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Edmunds forum: 1st gen CR-V ATF interval quoting Honda service manual",
+     "url": "https://forums.edmunds.com/discussion/comment/353357",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "2001 Honda CR-V 4WD EPA ratings (California Air Resources Board mirror of EPA data)",
+     "url": "https://driveclean.ca.gov/taxonomy/term/36439?page=2",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "2001 Honda CR-V trim notes (KBB, search snippet)",
+     "url": "https://www.kbb.com/honda/cr-v/2001/specs/",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "2000 Honda CR-V trims (Cars.com, search snippet)",
+     "url": "https://www.cars.com/research/honda-cr_v-2000",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX 2WD",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Front-wheel drive",
+      "Automatic only (no manual)",
+      "15-inch steel wheels"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "LX 4WD",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Real Time 4WD",
+      "5-speed manual or 4-speed automatic",
+      "15-inch steel wheels"
+     ],
+     "src": [
+      "S1",
+      "S11"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "15-inch alloy wheels",
+      "Four-wheel ABS"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S11"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2000,
+      2001
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Four-wheel ABS",
+      "4WD with automatic only"
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "The only mainstream trim with standard four-wheel ABS plus alloy wheels",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "LX 4WD",
+     "line": "Cheapest way to get Real Time 4WD, with a 5-speed manual or 4-speed automatic",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 29.6
+    },
+    "cargo_note": "29.6 cu ft seats up, 67.2 cu ft seats folded",
+    "rear_legroom_in": {
+     "suv": 36.7
+    },
+    "length_in": {
+     "suv": 177.6
+    },
+    "tow_lbs": 1000,
+    "tow_note": "Honda lists 1,000 lb for all trims",
+    "awd": true,
+    "awd_note": "Real Time 4WD on LX 4WD, EX and SE; the 2WD LX is front-drive",
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "No Maintenance Minder on this generation; Honda uses a fixed time and distance schedule in the owner's manual (intervals not sourced here).",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L 4-cyl",
+      "type": "belt",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "KBB says start thinking about it past 90,000 mi (can last to about 100,000); Honda's own interval not found. Check the owner's manual.",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter (refill capacity)",
+      "every_mi": null,
+      "note": "Takes 4.6 L (4.86 qt) with filter",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt",
+      "at_mi": null,
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "note": "Mileage is a rule of thumb (about 90,000 mi), not a Honda figure",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Driver air bag inflator recall (non-azide inflators can rupture in moisture)",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN on NHTSA for an open recall; dealer replaces the inflator free",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Replacement driver air bag module may have the same inflator defect",
+      "years": [
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Applies if the air bag was replaced after a repair; check the VIN",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Weak crash test result in the IIHS moderate overlap frontal test",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Marginal overall; poor left leg and foot protection",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity",
+      "spec": "4.6 L (4.86 qt) with filter",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant capacity",
+      "spec": "6.0 L manual, 5.9 L automatic",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Fuel",
+      "spec": "Regular unleaded, 15.3 gal tank",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Standard 146 hp, 133 lb-ft 2.0 L engine on every trim, with 8.1 in ground clearance",
+     "years": [
+      2000,
+      2001
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Edmunds: well equipped even in base LX form",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "EPA 19 city / 23 highway mpg on 4WD",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil viscosity grade",
+     "why": "owner's manual pages blocked (403); Honda techinfo PDF failed certificate"
+    },
+    {
+     "fact": "Honda's timing belt interval and spark plug, valve, coolant, brake fluid intervals",
+     "why": "no Honda schedule reachable; third parties disagree"
+    },
+    {
+     "fact": "ATF and rear differential fluid spec",
+     "why": "no Honda source reachable"
+    },
+    {
+     "fact": "NHTSA star crash ratings 2000-2001",
+     "why": "values not shown in any source opened"
+    },
+    {
+     "fact": "IIHS side rating",
+     "why": "not shown"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Known problems (oil consumption, valve clearance, rear diff)",
+     "why": "only anecdotal blog/complaint sites; no NHTSA TSB or investigation found"
+    },
+    {
+     "fact": "2001 recall list",
+     "why": "only the 2000 recalls were opened"
+    },
+    {
+     "fact": "Price premium per trim",
+     "why": "MSRP not sourced"
+    },
+    {
+     "fact": "Whether the SE had a manual",
+     "why": "Cars.com says 4WD automatic; Autoblog snippet disagreed on LX/EX automatic being standard"
+    },
+    {
+     "fact": "Consumer Reports reliability",
+     "why": "paywalled"
+    },
+    {
+     "fact": "ATF change interval (90,000 mi / 30,000 severe)",
+     "why": "only source was an Edmunds forum post (403, unverifiable)"
+    },
+    {
+     "fact": "No ABS on LX; CD player and remote entry on EX; SE leather and privacy glass",
+     "why": "Honda chart and Cars.com don't state them"
+    },
+    {
+     "fact": "Water pump replaced with the belt",
+     "why": "KBB page does not say it"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 5,
+    "fixed": 3
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2000 CR-V engine air filter (17220-P2N-A01, replaced by 17220-P2J-003)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2000 CR-V cabin air filter (80291-ST3-515 / -505, assembly 80290-ST3-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2000 CR-V wiper blades (76620-SH2-A02 driver, 76630-SH2-G02 passenger, 76730-S10-305 rear)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "WiperSizeChart: 2001 Honda CR-V (20 in driver, 19 in passenger; no rear listed)",
+     "url": "https://wipersizechart.com/make/honda/cr-v/2001",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2000 CR-V battery 31500-SR1-100M (51R, 500 amp)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: Honda CR-V battery size (2000 and 2001 = group 51R)",
+     "url": "https://www.autopadre.com/battery-size/honda-cr-v",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2000 CR-V front brake pad set 45022-S10-A03 (replaces -A02/-A01/-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Honda workshop manual (1998 CR-V LX 2.0L, same generation): brake caliper torque specs",
+     "url": "https://workshop-manuals.com/honda/cr-v_lx_2wd/l4-1972cc_2.0l_dohc_mfi/brakes_and_traction_control/disc_brake_system/brake_caliper/component_information/specifications/",
+     "kind": "honda"
+    },
+    "S9": {
+     "title": "Honda Parts Now: 2000 CR-V spark plugs (NGK ZFR6F-11 = 98079-5614G, Denso KJ20CR-L11 = 98079-5615G)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Honda 1999 CR-V owner's manual, spark plug gap 1.1 mm, 13 lbf-ft (read from search excerpt; page blocked)",
+     "url": "https://www.manualowl.com/am/Honda/1999-CR-V/Manual/6984?page=206",
+     "kind": "honda"
+    },
+    "S11": {
+     "title": "Honda Parts Now: 2000 CR-V headlight bulb HB2 (33111-SR3-A01, qty 2)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Honda Parts Now: 2000 CR-V oil filter (15400-P0H-305 / 15400-PT7-005, replaced by 15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "AMSOIL lookup: 2000 CR-V 2.0L B20Z2, 5W-30, 4.0 qt (read from search excerpt; page blocked)",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2000/honda/cr-v/2-0l-4-cyl-engine-code-b20z2-5/",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Jerry: 2001 Honda CR-V engine oil capacity, 4.0 qt (3.8 L) with filter (read from search excerpt)",
+     "url": "https://getjerry.com/car-repair/2001-honda-crv-oil-capacity",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Wrenching On Cars: 1997-2001 CR-V air filter (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=idAPiWkgYR8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Honda Resource: 1997-2001 CR-V cabin air filter (video, captions)",
+     "url": "https://www.youtube.com/watch?v=yge4TIqV-s0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: battery, Civic 96-00 / CR-V 97-01 (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=CqcKj-lebrg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Honda Resource: 97-01 CR-V front brake pads and rotors (video, captions)",
+     "url": "https://www.youtube.com/watch?v=OKNtTIXZ96Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Honda Resource: 1997-2001 CR-V spark plugs, B20Z2 (video, title, description)",
+     "url": "https://www.youtube.com/watch?v=js7BLET9Xg8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Mike Simon: 2001 CR-V headlight bulb (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=JPf4St-vMGM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: oil change 1997-2001 CR-V (video, description tool list)",
+     "url": "https://www.youtube.com/watch?v=S7kQoQPaIFA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "idAPiWkgYR8",
+      "title": "1997-2001 Honda CRV Air filter replacement",
+      "channel": "Wrenching On Cars",
+      "views": 11417,
+      "duration_s": 97,
+      "upload": "20190301",
+      "match": "Title says 1997-2001 CR-V; narrator says 2001 CR-V"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: video takes 97 s; narrator calls it a 5-10 minute job with two clips on the airbox.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox tabs not lined up, so the lid doesn't seal",
+      "how_bad": "Unfiltered air gets in; reseat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (two airbox clips)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-P2N-A01 (now 17220-P2J-003); Fram CA7764 shown in video",
+       "src": [
+        "S1",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "CA7764 air filter",
+     "skip_if": "Rarely; a shop charges more than the part.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "yge4TIqV-s0",
+      "title": "1997 - 2001 Honda CR-V Cabin Air Filter Replacement | RD1 RD2 DIY",
+      "channel": "Honda Resource",
+      "views": 102547,
+      "duration_s": 367,
+      "upload": "20201023",
+      "match": "Title and narrator: 1997-2001 first-gen CR-V, done on a 1999"
+     },
+     "video_note": "Filter sits behind the glovebox, so this takes a few bolts, not just a flap.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V2: 6 min on camera with glovebox bolts, sockets and a screwdriver; first-timer time is our estimate.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking the small glovebox clips or tabs",
+      "how_bad": "A cheap clip; glovebox may rattle",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm socket or nut driver, 10 mm and 12 mm sockets, Phillips screwdriver",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-ST3-515 (replaces -505); fitment page is for 2000, 2001 not checked",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the glovebox bolts are stripped or the clips are brittle, a shop does it fast.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "Only any-Honda or other-generation videos found; none specific to the 1997-2001 CR-V.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "Our estimate: blades clip on and off by hand; no how-to for this car was sourced.",
+     "risk": {
+      "level": "low",
+      "what": "Wrong length, or the wiper arm snapping back on the glass",
+      "how_bad": "A scratched or cracked windshield",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front blades",
+       "spec": "Driver 20 in, passenger 19 in (Honda part sizes 21.0 and 19.9 in overall)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "Honda 76730-S10-305; size not confirmed (charts disagree), so match your old blade",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch 19 inch wiper blades",
+     "skip_if": "Never; this is the easiest job here.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CqcKj-lebrg",
+      "title": "How to replace the battery on a Honda Civic (96-00), CR-V (97-01), Acura Integra (94-00)",
+      "channel": "Haynes Manuals",
+      "views": 11438,
+      "duration_s": 175,
+      "upload": "20190724",
+      "match": "Title and description name the 1997-2001 CR-V"
+     },
+     "video_note": "Haynes covers three cars in one video; steps are the same for the CR-V.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V3: 3 min video, cable nuts, a hold-down clamp and lifting the battery out.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the hold-down clamp, or wrong cable order",
+      "how_bad": "Cracked battery case or sparks; new battery",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the cable nuts and hold-down clamp (sizes not stated)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (Honda 31500-SR1-100M is a 51R, 500 amp)",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are corroded or the clamp seized, get a shop to do it.",
+     "note": "Take off the negative cable first and put it back on last (Haynes)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OKNtTIXZ96Q",
+      "title": "97 - 01 Honda CRV Front Brake Pads and Rotor Replacement | RD1 RD2",
+      "channel": "Honda Resource",
+      "views": 31186,
+      "duration_s": 513,
+      "upload": "20200713",
+      "match": "Title says 97-01 CR-V"
+     },
+     "video_note": "Video also replaces a worn rotor; pads alone skip those steps.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V4: 8.5 min on camera with lug nuts, caliper bolts and bracket off; needs a jack and stands.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pads fitted wrong",
+      "how_bad": "Reduced braking power; a real crash risk",
+      "src": [
+       "V4",
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "19 mm socket (lug nuts), 14 mm (caliper bolts), 17 mm (bracket bolts)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Jack and jack stands, torque wrench",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Caliper mounting bolt",
+       "lbf_ft": 36,
+       "n_m": 49,
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "what": "Caliper bracket bolts",
+       "lbf_ft": 83,
+       "n_m": 113,
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-S10-A03 (replaces A02/A01/A00)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you've never used jack stands or a bolt is seized, a shop is the safer call.",
+     "note": "Torque specs are from the 1998 CR-V manual (same generation); N-m converted by us. Check yours."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "js7BLET9Xg8",
+      "title": "1997-2001 Honda CRV Spark Plug Replacement | B20B B20Z B20B4 B20Z2 RD1",
+      "channel": "Honda Resource",
+      "views": 30354,
+      "duration_s": 246,
+      "upload": "20200720",
+      "match": "Title lists 1997-2001 and B20Z2 (the 2000-01 engine)"
+     },
+     "video_note": "Captions were rate-limited; tools and steps not read.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V5: 4 min video; our estimate for a first-timer since the plugs sit deep in the head.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping dirt into the cylinder",
+      "how_bad": "Stripped head threads; costly repair",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet, torque wrench (sizes not sourced)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Spark plug",
+       "lbf_ft": 13,
+       "n_m": 18,
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs (4, 2.0L)",
+       "spec": "NGK ZFR6F-11 or Denso KJ20CR-L11, gap 1.1 mm (0.043 in)",
+       "src": [
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "NGK ZFR6F-11 spark plugs",
+     "skip_if": "If the plugs were never changed past 100K miles, a seized plug can strip the head.",
+     "note": "The 2.0L is the only engine in 2000-01."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "JPf4St-vMGM",
+      "title": "2001 Honda CR-V Headlamp Replacement",
+      "channel": "Mike Simon",
+      "views": 19405,
+      "duration_s": 366,
+      "upload": "20210118",
+      "match": "Title and description: 2001 CR-V headlight bulb"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V6: bulb pulls out of the lamp, boot and snap ring come off by hand; no tools shown.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the new halogen glass with bare fingers",
+      "how_bad": "Bulb may burn out early; a $14 redo",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (low and high beam, one bulb per side)",
+       "spec": "HB2 (9003/H4), Honda 33111-SR3-A01",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "9003 H4 headlight bulb",
+     "skip_if": "If the lens is cloudy or cracked, you need the whole lamp.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "S7kQoQPaIFA",
+      "title": "How to Change Oil 1997-2001 Honda CR-V",
+      "channel": "TRQ",
+      "views": 66180,
+      "duration_s": 312,
+      "upload": "20220920",
+      "match": "Description lists 2000 and 2001 CR-V (done on a 1999)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: 5 min video; needs a drain pan, 17 mm socket and a filter wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or a double gasket on the filter",
+      "how_bad": "Stripped oil pan or an oil leak",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket, oil filter wrench, drain pan, funnel, rags",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "5W-30, 4.0 US qt (3.8 L) with filter",
+       "src": [
+        "S13",
+        "S14"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (replaces 15400-P0H-305 / PT7-005)",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you can't safely lift the car, a quick-lube shop is cheap.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque",
+     "why": "Only the video mentions a torque wrench; no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "0W-20 oil from a UK parts site",
+     "why": "Conflicts with 5W-30 US sources"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug socket size",
+     "why": "No source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "16-18 lbf-ft plug torque",
+     "why": "Conflicting secondary source; manual excerpt says 13"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "How-to video",
+     "why": "Only any-Honda or other-generation videos found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Rear wiper size",
+     "why": "Sources disagree (12, 13, 14 in or none)"
+    },
+    {
+     "job": "battery",
+     "fact": "Cable and clamp socket sizes",
+     "why": "Not stated in sources"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Honda owner's manual PDF, K&N, AMSOIL, manualowl pages",
+     "why": "Cert error or 403; dropped"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "2001 fitment for 80291-ST3-515",
+     "why": "Parts page checked for 2000 only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Video captions for tools",
+     "why": "YouTube rate-limited (429)"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Rear blade 'about 13 in'",
+     "why": "Size not stated by the cited Honda parts page; sources disagree"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2005 CR-V wiper blades (525 mm driver, 500 mm passenger, 300 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2005 CR-V spark plugs (NGK IZFR6K11 / Denso SKJ20DR-M11)",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2005 CR-V battery 31500-SR1-100M (51R)",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2005 CR-V oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2005 CR-V engine air filter 17220-PNB-505",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2005 CR-V cabin air filter 80292-S5D-406 / -A01",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2005 CR-V headlight bulb listing (HB4 33116-TA0-A01; H1 34901-SZ3-000)",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-cr_v-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Haynes: change front brake pads, Honda CR-V 2002-2007 K24A1 (Easy, 2/5, about 1h30)",
+     "url": "https://us.haynes.com/pages/repair-guides-change-front-brake-pads-car-honda-cr-v",
+     "kind": "how_to"
+    },
+    "S12": {
+     "title": "Nalley Honda: 2005 CR-V oil change (2.4L typically 4.2-4.5 qt with filter; grade 5W-20 or 5W-30 'commonly'; says check manual)",
+     "url": "https://www.nalleyhonda.com/2005-honda-cr-v-oil-change.htm",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: engine air filter 2005 CR-V 2.4L (video + description)",
+     "url": "https://www.youtube.com/watch?v=2daz_bQQPrY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=vIYXVGeP_Qw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: wiper blades 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=ixYp3O4mbFM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: battery 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=lChvH4zCQp0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=vnPYZcRoAtQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2002-2006 CR-V 2.4L (video + description)",
+     "url": "https://www.youtube.com/watch?v=H5AlqY4-5Ko",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Brooklyn Maker: headlight bulb 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=9FQ7xlffU_w",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2002-2006 CR-V (video + description)",
+     "url": "https://www.youtube.com/watch?v=GjJhRzbQ36U",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "Honda 2005 CR-V 4WD L4-2.4L service manual (charm.li mirror): spark plug specs, gap 1.0-1.1 mm (0.039-0.043 in), torque 18 Nm (13 lbf-ft)",
+     "url": "https://charm.li/Honda/2005/CR-V%204WD%20L4-2.4L/Repair%20and%20Diagnosis/Maintenance/Tune-up%20and%20Engine%20Performance%20Checks/Spark%20Plug/Specifications/",
+     "kind": "service_manual"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2daz_bQQPrY",
+      "title": "How to Replace Engine Air Filter 2005 Honda CR-V L4 2.4L | TA25456, AF9098",
+      "channel": "Filterheads",
+      "views": 36438,
+      "duration_s": 270,
+      "upload": "20190326",
+      "match": "Title says 2005 CR-V 2.4L; description says install is similar on other models"
+     },
+     "video_note": "2.4L is the only US engine this generation.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video runs 4.5 minutes and shows the whole swap (filter location, remove, install)",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; reopen and reseat",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Video does not list tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-PNB-505 (fits 2005 EX, LX, SE) or equivalent",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter 17220-PNB-505",
+     "skip_if": "Never really; if the box is cracked or full of debris, have a shop check the intake.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "vIYXVGeP_Qw",
+      "title": "How to Replace Cabin Air Filter 2002-2006 Honda CR-V",
+      "channel": "TRQ",
+      "views": 51036,
+      "duration_s": 284,
+      "upload": "20220503",
+      "match": "Title and description say 2002-2006 CR-V (done on a 2002 EX)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video runs under 5 minutes and lists pliers as the only tool",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a plastic tab on the cover or putting the filter in backwards",
+      "how_bad": "A rattle or weak airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Pliers",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-S5D-406 or 80292-S5D-A01 (fits 2005 EX, LX, SE; Honda now supersedes both to 80292-S5D-416) or equivalent",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter 80292-S5D-406",
+     "skip_if": "Never really; skip only if the filter slot is jammed shut.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ixYp3O4mbFM",
+      "title": "How to Replace Wiper Blades 2002-2006 Honda CR-V",
+      "channel": "TRQ",
+      "views": 36792,
+      "duration_s": 118,
+      "upload": "20220516",
+      "match": "Title and description say 2002-2006 CR-V"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: the video is 2 minutes and lists only cloth rags",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down on the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Cloth rags (pad the glass)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Driver 525 mm (about 21 in), passenger 500 mm (about 20 in)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "300 mm (about 12 in), Honda 76730-S10-305",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades 21 inch 20 inch",
+     "skip_if": "Never really; just fold a towel under the arm.",
+     "note": "Honda's page also lists item sizes of 21.5 and 20.4 in that do not match its mm titles; check the old blade."
+    },
+    "battery": {
+     "video": {
+      "id": "lChvH4zCQp0",
+      "title": "How to Replace Battery 2002-2006 Honda CR-V",
+      "channel": "TRQ",
+      "views": 10183,
+      "duration_s": 268,
+      "upload": "20250502",
+      "match": "Title and description say 2002-2006 CR-V (done on a 2006 LX 2.4L)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs under 5 minutes with a 10 mm socket and ratchet; slower for a first-timer",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrong terminals together or dropping a heavy battery; radio and clock may reset",
+      "how_bad": "Sparks or a burn; retype the radio code if it asks",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and ratchet",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (Honda 31500-SR1-100M, listed 500 amp); check the label on yours",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are fused with corrosion or the tray is rusted through, let a shop do it.",
+     "note": "Honda's listing shows the battery at about 30 lb."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vnPYZcRoAtQ",
+      "title": "How to Replace Front Brakes 2002-2006 Honda CR-V",
+      "channel": "TRQ",
+      "views": 70226,
+      "duration_s": 940,
+      "upload": "20220510",
+      "match": "Title and description say 2002-2006 CR-V (done on a 2002 EX)"
+     },
+     "video_note": "The video does pads and rotors together.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S8: Haynes rates it 2/5, about 1h30 for the front pads. V5: the video is 15.7 minutes with jack stands and a long tool list",
+     "risk": {
+      "level": "high",
+      "what": "Wrong reassembly, a caliper bolt left loose, or pads not seated",
+      "how_bad": "Weak or failed braking; it is a safety job",
+      "src": [
+       "S8",
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Brake caliper piston tool and torque wrench",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "14, 17 and 19 mm sockets (from the video's tool list)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease, parts cleaner, wire brush, pry bar",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Set for 2002-2006 CR-V single-piston sliding calipers; match the old pads",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads 2002-2006 Honda CR-V",
+     "skip_if": "If you have never done brakes, or a bolt or caliper is seized, pay a shop.",
+     "note": "No torque value is given here: the only ones found were in a video, so use the Honda service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "H5AlqY4-5Ko",
+      "title": "How to Replace Spark Plugs 2002-2006 Honda CR-V 2.4L L4",
+      "channel": "TRQ",
+      "views": 19158,
+      "duration_s": 266,
+      "upload": "20250513",
+      "match": "Title says 2002-2006 CR-V 2.4L (done on a 2006 LX)"
+     },
+     "video_note": "2.4L 4-cylinder, the only engine in this generation.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: TRQ says about 24 minutes for a pro; the video is 4.5 minutes and needs extensions and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening in the aluminum head",
+      "how_bad": "A stripped head means an expensive repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket, extensions, torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "t": "Spark plug: 13 lbf-ft (18 N-m)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "NGK IZFR6K11 or Denso SKJ20DR-M11 (Honda 9807B-5617W / 9807B-5615W)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Plug gap",
+       "spec": "1.0-1.1 mm (0.039-0.043 in) per Honda service manual; do not adjust iridium plugs",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "NGK IZFR6K11 spark plugs",
+     "skip_if": "If the plugs have never been changed on a high-mileage car, a seized plug can strip the head.",
+     "note": "Torque is from Honda's service manual text, not the video."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "9FQ7xlffU_w",
+      "title": "How to replace Honda Crv 2002-2006 Headlight bulb, no tools",
+      "channel": "Brooklyn Maker",
+      "views": 16953,
+      "duration_s": 191,
+      "upload": "20200106",
+      "match": "Title says 2002-2006 CR-V; description says no tools needed"
+     },
+     "video_note": "The description links a seller's bulb; the video itself is a plain how-to.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V7: the video runs about 3 minutes and its title says no tools",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or not seating the plug",
+      "how_bad": "A bulb that burns out early or flickers",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Not confirmed: Honda lists HB4 (33116-TA0-A01) and H1 (34901-SZ3-000) for 2005; other guides say 9003/H4 for 2002-04, H1 for 2005-06; match the old bulb",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Honda parts list",
+       "spec": "HB4 33116-TA0-A01 and H1 34901-SZ3-000 (page also calls the H1 a fog lamp bulb)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the housing is cracked or fogged inside, a new bulb will not fix it.",
+     "note": "Bulb type is unconfirmed, so use the generic search and match the old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "GjJhRzbQ36U",
+      "title": "How to Change Oil 2002-2006 Honda CR-V",
+      "channel": "TRQ",
+      "views": 32031,
+      "duration_s": 249,
+      "upload": "20250516",
+      "match": "Title and description say 2002-2006 CR-V (done on a 2006 LX 2.4L)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: TRQ says about 24 minutes for a pro; the video is 4 minutes and needs a jack, stands and a filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket from an old filter, or a drain bolt left loose or overtightened",
+      "how_bad": "A fast oil leak can wreck the engine",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket, ratchet, extensions",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, funnel",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (fits 2005 EX, LX, SE) or equivalent",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "About 4.2-4.5 US qt with filter (dealer page, range only); confirm grade and exact amount in the owner's manual",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter 15400-PLM-A02",
+     "skip_if": "If you cannot safely get under the car or the drain bolt is rounded, use a quick-lube shop.",
+     "note": "No drain bolt torque is given here: the only value found was in an unclear excerpt."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and caliper bolt torque values",
+     "why": "Only in the TRQ video/app; no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain bolt torque (33 lbf-ft seen in an unlabeled Honda manual excerpt)",
+     "why": "Excerpt did not say which model; Honda manual PDF failed a certificate check"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade (5W-20) from Honda's owner's manual",
+     "why": "Honda manual unreadable and AMSOIL 403; only reference-site excerpts, so grade left as confirm-in-manual"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Confirmed bulb type and low/high beam mapping",
+     "why": "Sources conflict (H4, H1, HB4); AutoZone 403, Honda manual unreadable"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery hold-down bolt torque",
+     "why": "No source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap 0.044 in (eBay fitment table excerpt)",
+     "why": "Honda service manual says 1.0-1.1 mm (0.039-0.043 in); replaced with the manual range"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "About 4.4 US qt with filter (Jerry search excerpt)",
+     "why": "Page 404 on review; sources disagree (4.2-4.5 vs 4.7 qt); left as a range, confirm in manual"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "AUXITO row: 2005-06 is H4/9003",
+     "why": "Page not readable; other guides say H1 for 2005-06, so the claim was dropped"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 4,
+    "fixed": 5
+   }
+  },
+  "g3": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2009 CR-V spark plugs (Denso SKJ20DR-M11 / NGK IZFR6K11)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2009 CR-V oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2009 CR-V engine air filter (17220-RZA-000)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2009 CR-V cabin air filter (80292-SDA-407)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2009 CR-V battery (31500-SR1-100M, 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2008 CR-V wiper blades (650 mm / 425 mm front, 350 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-cr_v-windshield_wiper.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: wiper sizes, Honda CR-V by year (2007-09 26/16, 2010-11 26/17, rear 14 in)",
+     "url": "https://www.autopadre.com/wiper-size/honda-cr-v",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Honda Parts Now: 2009 CR-V headlight bulbs (HB2 / H11 listings)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Honda Parts Now: 2009 CR-V brake pad sets (front 45022-SHJ-406 line, rear 43022-SXS-010)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-cr_v-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "2011 Honda CR-V owner manual: fluid specifications (p. 346)",
+     "url": "https://www.manualslib.com/manual/720375/Honda-Cr-V.html?page=346",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "2010 Honda CR-V owner manual: specifications (p. 414, oil capacity, spark plugs)",
+     "url": "https://www.manualsdir.com/manuals/771916/honda-2010-cr-v.html?page=414",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "TRQ/1A Auto: How to Replace Cabin Air Filter, 2007-2011 CR-V (no tools)",
+     "url": "https://www.youtube.com/watch?v=HQrmAPPvmL0",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "TRQ/1A Auto: How To Replace Spark Plugs 2007-11 CR-V (tool list in description)",
+     "url": "https://www.youtube.com/watch?v=wSwMPYUjV6I",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "1A Auto: How to Replace Battery 07-11 CR-V (10 mm socket)",
+     "url": "https://www.youtube.com/watch?v=lGgL5JK8Wm8",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "Mechanical Malarkey: 2007-2011 CR-V Engine Air Filter Replacement (one tool)",
+     "url": "https://www.youtube.com/watch?v=4UUYBTKAFj0",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "1A Auto: How to Replace Front Brakes 07-11 CR-V (25 min video)",
+     "url": "https://www.youtube.com/watch?v=QT7lw5t-VrY",
+     "kind": "video"
+    },
+    "S17": {
+     "title": "1A Auto: How to Change Oil 07-11 CR-V",
+     "url": "https://www.youtube.com/watch?v=K3TmYHTrUmY",
+     "kind": "video"
+    },
+    "S18": {
+     "title": "Mitch Cox: 2007-2014 CR-V headlight bulb replacement (9003 bulb in description)",
+     "url": "https://www.youtube.com/watch?v=J1s0IfKOm5s",
+     "kind": "video"
+    },
+    "S19": {
+     "title": "Steve DeThample: changing the wipers on a 2008 CR-V",
+     "url": "https://www.youtube.com/watch?v=oeBJu5xv8Ck",
+     "kind": "video"
+    },
+    "S20": {
+     "title": "CarCareKiosk: 2009 CR-V oil change (oil filter wrench, drain pan, jack stands)",
+     "url": "https://www.carcarekiosk.com/video/2009_Honda_CR-V_EX-L_2.4L_4_Cyl./oil/change_oil_and_oil_filter",
+     "kind": "how_to"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "4UUYBTKAFj0",
+      "title": "2007-2011 Honda CR-V Engine Air Filter Replacement",
+      "channel": "Mechanical Malarkey",
+      "views": 46564,
+      "duration_s": 133,
+      "upload": "20210726",
+      "match": "Title says 2007-2011 CR-V (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S15: the video does it in 2 min and says it needs one tool",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips or cover not seated, letting dirty air past the filter",
+      "how_bad": "Dirt in the intake; re-seat the lid, no cost",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "One basic hand tool (the video says one; size not stated)",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter element",
+       "spec": "Honda 17220-RZA-000 or equivalent",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2007-2011 Honda CR-V engine air filter",
+     "skip_if": "Never; if the filter is oily or the housing is cracked, have a shop look.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "HQrmAPPvmL0",
+      "title": "How to Replace Cabin Air FIlter Honda CR-V 2007-2011",
+      "channel": "TRQ",
+      "views": 39198,
+      "duration_s": 118,
+      "upload": "20210218",
+      "match": "Title and description: 2007-2011 CR-V (done on 2011 EX 2.4L)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S12: the video takes 2 min and lists no tools",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards or breaking a plastic tab on the cover",
+      "how_bad": "Weak airflow or a cheap cover to replace",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407 or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2007-2011 Honda CR-V cabin air filter",
+     "skip_if": "Never; this is the easiest job on the car.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oeBJu5xv8Ck",
+      "title": "Changing the wipers on a 2007 - 2012 Honda CRV",
+      "channel": "Steve DeThample",
+      "views": 76184,
+      "duration_s": 173,
+      "upload": "20170426",
+      "match": "Title says 2007-2012 CRV; description says 2008 CR-V (3rd gen)"
+     },
+     "video_note": "Title range runs to 2012; the description shows a 2008.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S19: the video takes under 3 min and shows no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap back and crack the windshield",
+      "how_bad": "A cracked windshield, hundreds of dollars",
+      "src": [
+       "S19"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools stated",
+       "src": [
+        "S19"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver front blade",
+       "spec": "26 in (650 mm); Honda 76620-SWA-A02",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger front blade",
+       "spec": "2007-09: 16 in; 2010-11: 17 in (425 mm; Honda 76630-SWA-A02)",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "14 in (350 mm); Honda 76730-SFA-003",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch 14 inch wiper blades Honda CR-V",
+     "skip_if": "Never; hold the arm so it cannot slam the glass.",
+     "note": "Passenger blade is 16 in on 2007-09 and 17 in on 2010-11 per AutoPadre; Honda lists 425 mm."
+    },
+    "battery": {
+     "video": {
+      "id": "lGgL5JK8Wm8",
+      "title": "How to Replace Battery 07-11 Honda CR-V",
+      "channel": "1A Auto",
+      "views": 76104,
+      "duration_s": 347,
+      "upload": "20180716",
+      "match": "Title and description: 2007-2011 CR-V (done on 2009)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S14: the video runs under 6 min and uses a 10 mm socket and ratchet",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting a wrench across the terminals, or reversing the cables; radio and clock settings may reset",
+      "how_bad": "Sparks or a blown fuse; radio may ask for a code",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and ratchet",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (Honda 31500-SR1-100M, labeled 51R/500Amp85)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the battery has a swollen case or is leaking, have a shop handle it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "QT7lw5t-VrY",
+      "title": "How to Replace Front Brakes 07-11 Honda CR-V",
+      "channel": "1A Auto",
+      "views": 143749,
+      "duration_s": 1533,
+      "upload": "20180719",
+      "match": "Title and description: 2007-2011 CR-V (done on 2009)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S16: the video runs 25 min for pads and rotors, with the car on jack stands",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper or bracket bolts, a pinched caliper hose, or not pumping the pedal before driving",
+      "how_bad": "Brake failure, a safety problem; do not skip torque specs",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands; basic sockets (sizes not confirmed in a written source)",
+       "src": [
+        "S16"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Honda 45022-SHJ-406 (replaces -405 and -415)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear brake pads",
+       "spec": "Honda 43022-SXS-010",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "2007-2011 Honda CR-V front brake pads",
+     "skip_if": "If you have never had a wheel off, or the brake pedal is soft or the car pulls, use a shop.",
+     "note": "Torque numbers are not listed because no written source for these years was found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "wSwMPYUjV6I",
+      "title": "How To Replace Spark Plugs 2007-11 Honda CRV",
+      "channel": "TRQ",
+      "views": 90930,
+      "duration_s": 214,
+      "upload": "20210216",
+      "match": "Title and description: 2007-2011 CR-V (done on 2011 2.4L)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "S13: the video runs 3.5 min; its description lists 6 tools including a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug in the aluminum head, or cracking a coil or plug boot",
+      "how_bad": "A stripped head is a $1,000+ repair (our estimate)",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and wrench, 5/8 in spark plug socket, ratchet, extensions",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.4L, 4 needed)",
+       "spec": "2009 list: Denso SKJ20DR-M11 / NGK IZFR6K11 (Honda 9807B-5615W / 9807B-5617W)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2010 manual",
+       "spec": "NGK ILZKR7B-11S or Denso SXU22HCR11S",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "NGK IZFR6K11 spark plug",
+     "skip_if": "If the plugs have never been out and the car is past 100K miles, a seized plug can strip the head.",
+     "note": "Plug model differs by year: 2009 lists IZFR6K11, the 2010 manual lists ILZKR7B-11S. Check your owner manual. Gap and torque not listed (no written source)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "J1s0IfKOm5s",
+      "title": "2007 - 2014 Honda CR-V Headlight Bulb Replacement",
+      "channel": "Mitch Cox Videos",
+      "views": 887325,
+      "duration_s": 430,
+      "upload": "20130405",
+      "match": "Title and description name 2007-2011 (range runs to 2014)"
+     },
+     "video_note": "Range runs past this generation to 2014; the description lists 2007-2011.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S18: the video runs 7 min; the bulb plugs in behind the headlight",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb with bare fingers, or not seating the connector",
+      "how_bad": "Bulb burns out early; a new one is cheap",
+      "src": [
+       "S18"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (low and high beam)",
+       "spec": "9003 / HB2 (Honda 33111-SR3-A01 is listed)",
+       "src": [
+        "S8",
+        "S18"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the new bulb will not seat or the wiring plug is melted, a shop should check it.",
+     "note": "Honda Parts Now also lists an H11 (33165-SAA-003) labeled low beam/fog; that is likely the fog lamp. Confirm by reading your old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "K3TmYHTrUmY",
+      "title": "How to Change Oil 07-11 Honda CR-V",
+      "channel": "1A Auto",
+      "views": 187969,
+      "duration_s": 513,
+      "upload": "20180813",
+      "match": "Title and description: 2007-2011 CR-V (done on 2009)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S17: the video runs 8.5 min; S20 lists a drain pan, jack stands and a filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter, over-tightening the drain plug, or under-filling",
+      "how_bad": "An oil leak or engine damage if it runs low",
+      "src": [
+       "S20"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan, safety glasses, jack stands if too low; filter wrench if it won't turn by hand",
+       "src": [
+        "S20"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 (2011 manual); 4.4 US qt with filter (2010 manual); check your owner manual for your year",
+       "src": [
+        "S10",
+        "S11"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (A01 also listed)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Honda 15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or you lack jack stands, use a shop.",
+     "note": "Drain plug size and torque not listed (no written source). Fill, then check the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and bracket bolt torque",
+     "why": "no written source for 2007-2011"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque and gap",
+     "why": "only secondary sources that disagree"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug socket size and torque",
+     "why": "no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil viscosity for 2007-2009 (5W-20 vs 0W-20)",
+     "why": "sources conflict; manual seen is 2011"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Tool size",
+     "why": "video only says one tool"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal and hold-down torque",
+     "why": "no source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2012,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2013 CR-V spark plugs (12290-R40-A01 NGK ILZKR7B-11S / A02 Denso)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2015 CR-V spark plugs (12290-5A2-A02, 12290-RDF-A01 NGK DILKAR7H11GS)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2013 CR-V oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2015 CR-V oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2013 CR-V engine air filter (17220-R5A-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2015 CR-V engine air filter (17220-5LA-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2015 CR-V cabin air filter (80292-SDA-407)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Honda Parts Now: 2013 CR-V battery (31500-SR1-100M, group 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Honda Parts Now: 2015 CR-V battery (31500-SR1-100M, group 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Interstate Batteries: M-51R for 2015 CR-V L4/2.4L (425 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-51r/2015-honda-cr-v-l424l",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "AutoPadre wiper sizes, Honda CR-V 2012-2016 (26 in driver, 16 in passenger, 13 in rear)",
+     "url": "https://www.autopadre.com/wiper-size/honda-cr-v",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Auxito bulb size guide, Honda CR-V (2012-2014 H4/9003; 2015-2016 H11 low, 9005 high)",
+     "url": "https://auxito.com/pages/honda-cr-v-bulb-size-guide",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "Cararac: recommended engine oil, Honda CR-V 2011-2016 2.4L (0W-20, 4.0 or 4.4 L, filter 0.2 L)",
+     "url": "https://cararac.com/engine_oil/honda/cr-v.html",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "iFixit: 2012-2016 Honda CR-V cabin air filter replacement (easy, 10-20 min, CF10134)",
+     "url": "https://www.ifixit.com/Guide/2012+2013+2014+2015+2016+Honda+CR-V+Cabin+Air+Filter+Replacement/164772",
+     "kind": "how_to"
+    },
+    "S15": {
+     "title": "Honda Parts Now: front brake pad set 45022-T0A-A01 (2012-2016 CR-V)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~pad~set~fr~45022-t0a-a01.html",
+     "kind": "parts_maker"
+    },
+    "S16": {
+     "title": "CarCareKiosk: 2012 CR-V headlight (replace both bulbs; do not touch the glass)",
+     "url": "https://www.carcarekiosk.com/video/2012_Honda_CR-V_LX_2.4L_4_Cyl./lights/headlight",
+     "kind": "how_to"
+    },
+    "S17": {
+     "title": "PartCatalog: NGK 5787 plug for 2013 CR-V 2.4L (gap 0.044 in; read from search excerpt, page 429)",
+     "url": "https://www.partcatalog.com/products/ngk-5787-spark-plug",
+     "kind": "parts_maker"
+    },
+    "S18": {
+     "title": "Honda Parts Connection: 2015-2016 CR-V front pad set 45022-T0A-A01 (read from search excerpt)",
+     "url": "https://www.hondapartsconnection.com/oem-parts/honda-2015-2016-honda-cr-v-pad-set-front-45022t0aa01",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=PoO_CHCUojg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "How to Automotive: cabin air filter CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=aWboFoVWkf0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIYHonda: wiper blade CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=FXZMbK7-Q-A",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Ciq_0HIrpKA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Backyard Chevy: front brake pads CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=n5jaP3ds6yc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Tim Wong: spark plugs CR-V 2012-2016 (2013 EX-L) (video + description)",
+     "url": "https://www.youtube.com/watch?v=XztUnT_BerQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: headlight bulbs CR-V 2012-2014 (video + description)",
+     "url": "https://www.youtube.com/watch?v=F3fJsjU4oQ8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Gibby's Garage: oil change CR-V 2012-2016 (video + description)",
+     "url": "https://www.youtube.com/watch?v=L4oP3wdOuWY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "PoO_CHCUojg",
+      "title": "How to Replace Engine Air Filter - Honda CR-V (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 46702,
+      "duration_s": 271,
+      "upload": "20231012",
+      "match": "Title and description name 2012-2016 CR-V"
+     },
+     "video_note": "Description says no tools.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: description calls it a 3-4 minute job with no tools; the video runs 4.5 min.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; reopen and reseat",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (per video description)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter 2012-2014",
+       "spec": "Honda 17220-R5A-A00 or equivalent",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Engine air filter 2015-2016",
+       "spec": "Honda 17220-5LA-A00 or equivalent",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "honda cr-v engine air filter 2012-2016",
+     "skip_if": "Almost never; this is the easiest job on the car.",
+     "note": "Part number changed for 2015-2016, so match your year."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "aWboFoVWkf0",
+      "title": "A Step-by-step Guide To Replacing Your Cabin Air Filter On A 2012-2016 Honda CR-V",
+      "channel": "How to Automotive",
+      "views": 43230,
+      "duration_s": 99,
+      "upload": "20170908",
+      "match": "Title names 2012-2016 Honda CR-V"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S14: iFixit rates it Easy, 10-20 minutes, no tools; V2 runs 1:39.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glove box down and snapping a stop or tab",
+      "how_bad": "A cheap plastic part; the glove box still works",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407 (Honda Parts Now, 2015); iFixit says CF10134 fits 2012-2016",
+       "src": [
+        "S7",
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter CF10134",
+     "skip_if": "Almost never; it sits behind the glove box.",
+     "note": "Match the airflow arrow on the filter to the one on the housing (S14)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FXZMbK7-Q-A",
+      "title": "2012- 2016 Honda CRV How to Replace your Wiper Blade Remove Windshield Wiper Install",
+      "channel": "DIYHonda",
+      "views": 132723,
+      "duration_s": 76,
+      "upload": "20190419",
+      "match": "Title says 2012-2016 Honda CRV"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "V3: the whole swap runs 76 seconds on camera.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "Can chip or crack the glass (our caution); hold the arm up",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "26 in",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "16 in",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "13 in",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades honda cr-v",
+     "skip_if": "Almost never.",
+     "note": "Rear size varies by blade brand in some listings; check the box."
+    },
+    "battery": {
+     "video": {
+      "id": "Ciq_0HIrpKA",
+      "title": "How to [EASILY] Replace the Battery - Honda CR-V (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 80006,
+      "duration_s": 369,
+      "upload": "20231024",
+      "match": "Title and description name 2012-2016 CR-V (2.4L)"
+     },
+     "video_note": "Uploader is Canadian; description says Group 51R / 35. US parts lists show 51R.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: about 6 min on camera with common hand tools.",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong terminal order or a loose clamp; the radio may ask for its code (our caution)",
+      "how_bad": "A short or a no-start; have the radio code ready",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Common hand tools (video description; sizes not stated)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (Honda 31500-SR1-100M, listed 500Amp85); Interstate M-51R, 425 CCA",
+       "src": [
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If a dead battery has no clear cause, get the charging system tested first.",
+     "note": "Interstate says some 2015 cars have other battery setups; check the tag near the spare tire."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "n5jaP3ds6yc",
+      "title": "2016 Honda CR-V Front Brake Pad Replacement 2012-2016",
+      "channel": "Backyard Chevy",
+      "views": 56245,
+      "duration_s": 614,
+      "upload": "20220319",
+      "match": "Title says 2012-2016 Honda CRV front pads"
+     },
+     "video_note": "Torque numbers in the video are not used (no written source).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 10 min on camera by an experienced DIYer; a first-timer needs jack, stands and wheel off.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, or pad hardware or grease left out",
+      "how_bad": "Brake noise or, worst case, brake failure",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, lug wrench (video shows these)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper spreader and brake grease (video description links)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench (look up the spec first)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-T0A-A01 (listed for 2012-2016 CR-V; Honda Parts Now lists AWD trims only, check fit by VIN)",
+       "src": [
+        "S15",
+        "S18"
+       ]
+      }
+     ],
+     "ebay_q": "honda cr-v front brake pads 2012-2016",
+     "skip_if": "If rotors are grooved, a caliper sticks or the pedal feels soft, go to a shop.",
+     "note": "Torque specs left out: no written source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "XztUnT_BerQ",
+      "title": "Replacing spark plugs on a Honda CRV 2012 2013 2014 2015 2016",
+      "channel": "Tim Wong",
+      "views": 249657,
+      "duration_s": 260,
+      "upload": "20181211",
+      "match": "Title names 2012-2016 CR-V, shown on a 2013 EX-L 2.4L"
+     },
+     "video_note": "Done on a 2013; 2015-2016 uses a different plug number (see parts).",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 4:20 on camera; description says it is as easy as an oil change.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening in the aluminum head",
+      "how_bad": "A stripped plug hole means a costly head repair (our estimate)",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and extension; torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "2012-2014 plugs (2.4L)",
+       "spec": "NGK ILZKR7B-11S (Honda 12290-R40-A01) or Denso SXU22HCR11S; check the gap before install",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "2015-2016 plugs",
+       "spec": "NGK DILKAR7H11GS (12290-RDF-A01) or Honda 12290-5A2-A02; gap not found",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "NGK ILZKR7B-11S spark plug",
+     "skip_if": "If plugs have never been out past 100K miles, a seized plug can strip the head.",
+     "note": "4 plugs per car (S1, S2)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "F3fJsjU4oQ8",
+      "title": "How to Replace Headlight Bulbs - Honda CR-V (2012-2014)",
+      "channel": "Virar Automotive",
+      "views": 196660,
+      "duration_s": 304,
+      "upload": "20231027",
+      "match": "Title says 2012-2014 CR-V; description says 9003/HB2/H4"
+     },
+     "video_note": "Video covers 2012-2014 only. Virar's 2015-2016 video was not checked, so none is linked.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: description says under 10 min; video runs 5 min.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers or forcing the connector",
+      "how_bad": "Bulb burns out early; a $15 bulb",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools stated; gloves help (do not touch the glass)",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "2012-2014 headlight (high and low)",
+       "spec": "H4 / 9003 / HB2",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "2016 headlight",
+       "spec": "H11 low beam, 9005 (HB3) high beam; 2015 not confirmed, check your bulb",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "H4 9003 headlight bulb",
+     "skip_if": "If a bulb keeps failing or the housing is cloudy or wet, see a shop.",
+     "note": "Replace both bulbs together (S16). 2015 bulb type not confirmed; one site disagreed on 2012; check your car."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "L4oP3wdOuWY",
+      "title": "Honda CR-V Oil Change | How To Change Your Oil DIY | 2012 to 2016",
+      "channel": "Gibby's Garage",
+      "views": 37503,
+      "duration_s": 244,
+      "upload": "20250301",
+      "match": "Title says 2012 to 2016 CR-V; K-series 2.4L"
+     },
+     "video_note": "Video warns to use jack stands even on ramps; its drain plug size and torque are not used.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 4 min on camera; a first-timer needs ramps or stands, a wrench set and a filter wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or a drain plug left loose or over-tightened (our caution)",
+      "how_bad": "Oil leak; could ruin the engine",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Ramps or jack stands, ratchet set, oil filter wrench (video description)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20; about 4.0-4.4 L (sources vary); video says add 4 qt then check the dipstick",
+       "src": [
+        "S13",
+        "V8"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 or A01",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "With no stands or ramps, or a stripped drain plug, a shop is cheap and safer.",
+     "note": "Fill by dipstick, not by the number alone."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque (13 ft-lb)",
+     "why": "Only a video description plus one retailer; no OEM source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gap for NGK DILKAR7H11GS (2015-2016)",
+     "why": "No source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and bracket bolt torque",
+     "why": "No written source found; hcrv.net manual is the 2006-2011 gen"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug size and torque",
+     "why": "Honda manual page had a certificate error; no checked source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Exact oil capacity",
+     "why": "Sources disagree (4.0, 4.4, 4.6 qt)"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal clamp socket size",
+     "why": "Video only"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Honda owner's manual and O'Reilly how-to pages",
+     "why": "Certificate error / 403"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gap 1.1 mm (0.044 in) for ILZKR7B-11S",
+     "why": "Only a search excerpt from a page that returned 429"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 1,
+    "fixed": 6
+   }
+  },
+  "g5": {
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2018 CR-V spark plugs (12290-5PA-A01 NGK ILZKAR8J8SY for EX/EX-L/Touring; 12290-5A2-A02 for LX)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2018 CR-V oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2018 CR-V engine air filter (17220-5PH-A00 LX, 17220-5AA-A00 EX and up)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2018 CR-V cabin air filter (80291-T5R-A01, replaced by 80291-TF3-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Honda CR-V wiper sizes 2017-2022 (26 in driver, 17 in passenger, 12 in rear)",
+     "url": "https://www.autopadre.com/wiper-size/honda-cr-v",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "FridayParts: wiper sizes for Honda (CR-V 2017-2022 rear 12 in; read from search excerpt)",
+     "url": "https://www.fridayparts.com/blog/what-size-windshield-wipers-do-i-need-honda",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Interstate Batteries: MT-51R for 2017 CR-V 2.4L (group 51R)",
+     "url": "https://www.interstatebatteries.com/products/mt-51r/2017-honda-cr-v-l424l",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Optima Batteries: Honda CR-V battery size (most CR-Vs use group 51R; Canadian-market cars may differ)",
+     "url": "https://www.optimabatteries.com/experience/blog/honda-cr-v-battery-size",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Auxito bulb size guide: Honda CR-V 2017-2022 (H11 low, 9005/HB3 high, halogen capsule 2017-2020)",
+     "url": "https://auxito.com/pages/honda-cr-v-bulb-size-guide",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Motorcodex: 2015-2024 Honda CR-V oil specs, compiled from Honda owner's manuals (3.7 qt 1.5T, 4.7 qt 2.4L 2017-2019, 0W-20, drain plug 30 lb-ft)",
+     "url": "https://motorcodex.pages.dev/vehicles/2015-2024-honda-cr-v/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "The Mechanic: Honda CR-V specs (lug nuts 80 lb-ft, 19 mm socket; cites no outside source)",
+     "url": "https://sd2-studio.github.io/the-mechanic/vehicles/honda-crv.html",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Autopartsprime: 2018 CR-V brake pad set (front 45022-TLA-A02, all trims)",
+     "url": "https://autopartsprime.com/p/2018-honda-cr-v-brake-pad-set",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "Honda Parts Now: rear pad set 43022-TLA-A00 (2017-2019 CR-V; read from search excerpt)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~pad~set~rr~43022-tla-a00.html",
+     "kind": "parts_maker"
+    },
+    "S15": {
+     "title": "Honda Parts Now: 15400-PLM-A02 oil filter page (A01/A02 are the same filter)",
+     "url": "https://www.hondapartsnow.com/genuine/honda~filter~oil~15400-plm-a02.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Paul Naylor: 2017-2022 CR-V engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=0wfMAg6PvMY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "JJ Central: 2017-2021 CR-V cabin air filter (video + description: just hands, 5 min)",
+     "url": "https://www.youtube.com/watch?v=9u3B2Cm2MkY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIYHonda: CR-V front wiper blades 2017-2022 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Umd5xndHLjQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "603 Mechanic vids: 2017-2022 CR-V battery (video + captions: ratchet, 10 mm deep socket)",
+     "url": "https://www.youtube.com/watch?v=3F5VF3LrDXU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "The Honda Technician: 2017-2022 CR-V front brake pads (video + captions)",
+     "url": "https://www.youtube.com/watch?v=F23oRuiCVtY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Spencer's Garage: 2017-2022 CR-V 1.5L turbo spark plugs (video + captions + description)",
+     "url": "https://www.youtube.com/watch?v=li72HnX-j-U",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "603 Mechanic vids: 2017-2022 CR-V headlight bulbs (video + description)",
+     "url": "https://www.youtube.com/watch?v=xtRqXZtRjBo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "MINUTE DIY VIDEOS: CR-V oil and filter 2017-2021 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=OFAN_BOhOXo",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "Paul Naylor: 2017-2022 CR-V battery replacement and clearing instrument cluster warning lights (video title)",
+     "url": "https://www.youtube.com/watch?v=4fY32WLWiJk",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "The Mobile Oil Change Blog: Honda CR-V oil change (1.5T drain plug 39 N-m, about 29-30 lb-ft; 3.7 qt)",
+     "url": "https://oilchangeblog.momsoilchange.com/2026/08/28/honda-cr-v-oil-change-how-to-change-the-oil-filter-location-capacity-torque-specs/",
+     "kind": "reference"
+    },
+    "S17": {
+     "title": "CRV Guide: lug nut torque, citing the owner's manual (80 lbf-ft, 108 N-m)",
+     "url": "https://crvguide.com/honda-cr-v-lug-nut-torque-specifications-all-model-years/",
+     "kind": "reference"
+    },
+    "S18": {
+     "title": "21 Cylinders: CR-V lug nut specs 2017-2020 (80 lbf-ft, 108 N-m, M12 x 1.5)",
+     "url": "https://21cylinders.com/honda-crv-lug/",
+     "kind": "reference"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "0wfMAg6PvMY",
+      "title": "2017-2022 Honda CR-V Engine Air Filter Change",
+      "channel": "Paul Naylor",
+      "views": 126337,
+      "duration_s": 153,
+      "upload": "20180804",
+      "match": "Title says 2017-2022 CR-V; description says 2017 CR-V (5th gen)"
+     },
+     "video_note": "Video shows the 2017 car; the 1.5T and 2.4L use different filters, so match your engine.",
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: done in about 2.5 min; description says the screws are JIS, not Phillips.",
+     "risk": {
+      "level": "low",
+      "what": "Stripping the JIS-head screws with a Phillips driver",
+      "how_bad": "Ruined screw heads; a $10 screwdriver set avoids it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "JIS screwdriver (video says the screws look Phillips but are JIS)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, LX (2.4L)",
+       "spec": "Honda 17220-5PH-A00",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, EX/EX-L/Touring (1.5T)",
+       "spec": "Honda 17220-5AA-A00",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "Rarely; skip DIY only if the housing is cracked or oily inside.",
+     "note": "Trim split is from the 2018 catalog; check by VIN for other years."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "9u3B2Cm2MkY",
+      "title": "2017 - 2021 Honda CR-V cabin air filter change for under $15 | DIY How to step by step video",
+      "channel": "JJ Central",
+      "views": 175818,
+      "duration_s": 273,
+      "upload": "20210822",
+      "match": "Description says CR-V 2017-2021, 5th generation"
+     },
+     "video_note": "Video covers 2017-2021; 2022 should be the same but is not named.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: description says no tools needed and total time 5 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards",
+      "how_bad": "Weaker airflow; just flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools, just hands",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-T5R-A01 (replaced by 80291-TF3-E01)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "Rarely; do it yourself.",
+     "note": "Part number is from the 2018 catalog."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Umd5xndHLjQ",
+      "title": "Honda CRV How to Replace Front Wiper Blades 2017 2018 2019 2020 2021 2022 Replacement Install DIY",
+      "channel": "DIYHonda",
+      "views": 156455,
+      "duration_s": 272,
+      "upload": "20230807",
+      "match": "Title and description name 2017-2022 CR-V"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: video runs 4.5 min for the front pair.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap onto the glass",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "26 in driver, 17 in passenger",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Rarely; do it yourself.",
+     "note": "One site gave 13 in for the rear; two others say 12 in."
+    },
+    "battery": {
+     "video": {
+      "id": "3F5VF3LrDXU",
+      "title": "2017 - 2022 Honda CRV battery replacement how to",
+      "channel": "603 Mechanic vids",
+      "views": 194236,
+      "duration_s": 151,
+      "upload": "20220715",
+      "match": "Title and description say 5th generation CR-V 2017-2022"
+     },
+     "video_note": "Another video (Paul Naylor, 4fY32WLWiJk) covers clearing the dash warnings after a battery swap.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: ratchet and 10 mm deep socket, about 2.5 min on screen.",
+     "risk": {
+      "level": "medium",
+      "what": "Dash warning lights after the battery is disconnected",
+      "how_bad": "Warnings may need clearing; the radio and clock may reset",
+      "src": [
+       "V9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet and 10 mm deep socket",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas models)",
+       "spec": "Group 51R",
+       "src": [
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "Hybrid (2020-2022) or a Canadian-market car: sizes may differ, check first.",
+     "note": "Group size sourced for gas CR-Vs only; hybrid not confirmed."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "F23oRuiCVtY",
+      "title": "2017-2022 Honda CR-V How To Replace Front Brake Pads",
+      "channel": "The Honda Technician",
+      "views": 67578,
+      "duration_s": 536,
+      "upload": "20230326",
+      "match": "Title says 2017-2022 CR-V; description says 2019 CR-V"
+     },
+     "video_note": "Video also resurfaces the rotors. It says to torque to spec but gives no numbers, so none are used.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: about 9 min on screen with a pro's tools; captions say two 14 mm caliper bolts.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper or bracket bolts, or pads installed wrong",
+      "how_bad": "Brake failure; a mistake here is a safety problem",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket for the caliper bolts (from video captions)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "19 mm socket for lug nuts",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Jack and stands, torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Lug nuts",
+       "value": "80 lbf-ft (108 N-m), star pattern; confirm in your owner's manual",
+       "src": [
+        "S17",
+        "S18",
+        "S11"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Honda 45022-TLA-A02 (2018, all trims); 2021-2022 listed as A10/A50",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Rear brake pads",
+       "spec": "Honda 43022-TLA-A00 (2017-2019)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have no torque wrench or stands, or any bolt is stuck, go to a shop.",
+     "note": "Front pads shown; check by VIN for 2020-2022."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "li72HnX-j-U",
+      "title": "2017-2022 CR-V Spark Plug Removal/Install | 1.5L Turbo",
+      "channel": "Spencer's Garage",
+      "views": 103460,
+      "duration_s": 418,
+      "upload": "20220620",
+      "match": "Title says 2017-2022 CR-V 1.5L Turbo; description NGK 95660"
+     },
+     "video_note": "Video is the 1.5L turbo only. The 2.4L (LX, 2017-2019) has a different plug.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: about 7 min on screen; captions show 10 mm bolts, a 14 mm deep socket and four coils.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it in the aluminum head",
+      "how_bad": "A stripped head can cost thousands",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket for the coil bolts (video captions)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "14 mm deep socket for the plugs (video captions)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.5T (EX, EX-L, Touring; all 2020-2022)",
+       "spec": "Honda 12290-5PA-A01 (NGK ILZKAR8J8SY); video says NGK 95660",
+       "src": [
+        "S1",
+        "V6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.4L (LX 2017-2019)",
+       "spec": "Honda 12290-5A2-A02",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK ILZKAR8J8SY spark plugs",
+     "skip_if": "If a plug fights you coming out, or you can't find Honda's torque spec, let a shop do it.",
+     "note": "Plug gap and tightening torque are not listed: sources disagreed. Use the Honda service manual and buy pre-gapped plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "xtRqXZtRjBo",
+      "title": "2017 - 2022 Honda Crv headlight bulb replacement how to",
+      "channel": "603 Mechanic vids",
+      "views": 154410,
+      "duration_s": 98,
+      "upload": "20220815",
+      "match": "Title and description say 5th generation CR-V 2017-2022 high and low beam"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video shows both bulbs in under 2 min.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or not seating the plug",
+      "how_bad": "Short bulb life or a flickering light",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H11 halogen",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "9005 (HB3) halogen",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 9005 headlight bulb",
+     "skip_if": "If your trim has sealed LED headlights, a shop or dealer must fix them.",
+     "note": "Source lists halogen capsules for 2017-2020; LED trims are not confirmed here, so check yours."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OFAN_BOhOXo",
+      "title": "Honda CR-V - Oil & Oil Filter Change - 2017-2021",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 151001,
+      "duration_s": 270,
+      "upload": "20210416",
+      "match": "Title says 2017-2021 CR-V; description says same for all 2017-2021"
+     },
+     "video_note": "Video shows a 2017 EX (1.5T); 2022 not named.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: video runs 4.5 min; description lists tools and a 6 qt pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or reusing the washer",
+      "how_bad": "A stripped oil pan can be a costly repair",
+      "src": [
+       "V8",
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket wrench with 17 mm socket",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Flat and Phillips screwdrivers",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "6 qt drain pan, optional torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Oil drain plug",
+       "value": "About 29-30 lbf-ft (39-40 N-m); sources round it either way",
+       "src": [
+        "S10",
+        "S16"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "0W-20; 3.7 qt with filter (1.5T); 4.7 qt (2.4L)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (A01 is the same filter)",
+       "src": [
+        "S2",
+        "S15"
+       ]
+      },
+      {
+       "p": "Drain plug washer",
+       "spec": "Honda 94109-14000",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the car is under warranty and you want records, or you have no way to raise it safely.",
+     "note": "Capacities are from a reference site; check your owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket bolt torque",
+     "why": "no non-video source found; video says only 'to spec'"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap",
+     "why": "sources disagreed (0.030/0.032 vs 0.044 vs 0.028-0.031 in)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Honda owner's manual capacity and drain torque",
+     "why": "Honda techinfo page failed a certificate check; reference sites used and flagged"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "2.4L vs 1.5T cabin filter difference",
+     "why": "only one number found"
+    },
+    {
+     "job": "battery",
+     "fact": "Hybrid battery group and CCA",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plug torque (13 lbf-ft, NGK 10.8-14.5 range)",
+     "why": "only reference site with no source plus an unverified search excerpt; other sites say 12, 14-15 or 16 lbf-ft"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Lug nut torque from The Mechanic alone",
+     "why": "kept only because two other written sources, one citing the owner's manual, agree on 80 lbf-ft"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  "g6": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2024 CR-V spark plug (12290-6A0-A01, NGK DILKAR8P8SY, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid spark plug (12290-6MA-J01, DILZKAR7G11Y)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2024 CR-V oil filter (15400-PLM-A02, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2024 CR-V engine air filter (17220-64A-A00, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid engine air filter (17220-6MA-J01)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2024 CR-V cabin air filter (80291-TF3-E01, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid cabin air filter (80291-TF3-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Honda Parts Now: 2024 CR-V wiper blades (600 mm / 475 mm front, 250 mm rear)",
+     "url": "https://hondapartsnow.com/oem-2024-honda-cr_v-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Interstate Batteries: MTX-47/H5-EFB for 2024 CR-V L4/1.5L (650 CCA)",
+     "url": "https://www.interstatebatteries.com/products/mtx-47/h5-efb/2024-honda-cr-v-l415l",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "Honda Parts Now: 2024 CR-V batteries (31500-TLA-EFB100M, H5EFB, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid 12V battery (31500-SB2-100M)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "Honda Parts Now: 2024 CR-V brake pads (front 45022-TLA-A10, rear 43022-TLA-A11, 1.5T)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S14": {
+     "title": "Honda Parts Now: 2024 CR-V Hybrid brake pads (front 45022-3D4-A50, rear 43022-TLA-A11)",
+     "url": "https://www.hondapartsnow.com/oem-2024-honda-cr_v_hybrid-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S15": {
+     "title": "Motorcodex: 2015-2024 CR-V oil capacity (1.5T 3.7 qt, Hybrid 4.2 qt, 0W-20; page itself says confirm in owner's manual)",
+     "url": "https://motorcodex.pages.dev/vehicles/2015-2024-honda-cr-v/",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "Aftermarket CR-V 2023-2025 LED headlight assembly listings (Amazon): sold as complete assemblies with LED units included",
+     "url": "https://www.amazon.com/Headlight-Replacement-Headlamp-Assembly-Compliant/dp/B0DSQ1XLCW",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "ZoomGas: 2023-2026 CR-V air filter change, 1.5T (video + description)",
+     "url": "https://www.youtube.com/watch?v=PJDO1PVmTWo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "ZoomGas: 2023-2026 CR-V cabin filter replacement (video + description)",
+     "url": "https://www.youtube.com/watch?v=TXwMntQjpsk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Matt's Garage: 2023-2024 CR-V front wiper blades (video + description with chapters)",
+     "url": "https://www.youtube.com/watch?v=_dNBl3R45v0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Car Batteries DIY: 2023 CR-V battery replacement (video)",
+     "url": "https://www.youtube.com/watch?v=o6bGuQgu_jQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Dr Honda: oil change CR-V 2023-2026 (video + description)",
+     "url": "https://www.youtube.com/watch?v=wD7cP8oK60U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "PJDO1PVmTWo",
+      "title": "2023-2024-2025-2026 Honda CR-V Air Filter Change",
+      "channel": "ZoomGas",
+      "views": 90786,
+      "duration_s": 99,
+      "upload": "20240202",
+      "match": "Title says 2023-2026 CR-V; description says it shows the 1.5T gas engine"
+     },
+     "video_note": "Shows the 1.5T gas engine. The hybrid uses a different filter, so check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 100 s; the description lists only a vacuum and a paint brush",
+     "risk": {
+      "level": "low",
+      "what": "Leaving the filter crooked so the lid does not seal",
+      "how_bad": "Dirty air gets past the filter; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools for the swap; a small vacuum and brush to clean the box",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 1.5T",
+       "spec": "Honda 17220-64A-A00",
+       "src": [
+        "S5",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine air filter, Hybrid",
+       "spec": "Honda 17220-6MA-J01",
+       "src": [
+        "S6",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-64A-A00 air filter",
+     "skip_if": "Never. It is the easiest job on the car; just buy the right filter for gas or hybrid.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "TXwMntQjpsk",
+      "title": "2023 2024 2025 2026 Honda CR-V Cabin Filter Replacement",
+      "channel": "ZoomGas",
+      "views": 80715,
+      "duration_s": 158,
+      "upload": "20230219",
+      "match": "Title says 2023-2026 CR-V"
+     },
+     "video_note": "Video does not say which engine; Honda lists the same filter number for gas and hybrid.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video does it in under 3 minutes; the description lists only a label printer (not needed)",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards or forcing the glovebox damper (our rating)",
+      "how_bad": "Weak airflow or a cracked plastic tab; redo it",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools needed in the video (description lists only a label printer)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-TF3-E01 (same number listed for 1.5T and Hybrid, 2024)",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "Never. Do it yourself.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_dNBl3R45v0",
+      "title": "2023-2024 Honda CR-V Front Wiper Blades Replacement | Rain-X Latitude Wiper Blades",
+      "channel": "Matt's Garage & Misc. DIY",
+      "views": 62604,
+      "duration_s": 203,
+      "upload": "20250913",
+      "match": "Title says 2023-2024 CR-V; description says 24 in driver, 19 in passenger"
+     },
+     "video_note": "Covers the front blades. The video also puts the car in wiper maintenance mode first.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V3: chapters show about 3 minutes of work, including trimming a universal adapter",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield (rare); hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools; Rain-X blades needed a small adapter trimmed by hand",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front driver blade",
+       "spec": "600 mm (about 24 in), Honda 76620-3A0-A01",
+       "src": [
+        "S9",
+        "V3"
+       ]
+      },
+      {
+       "p": "Front passenger blade",
+       "spec": "475 mm (about 19 in), Honda 76630-3A0-A01",
+       "src": [
+        "S9",
+        "V3"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "250 mm (about 10 in), Honda 76730-TG4-T01",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Never. Do it yourself.",
+     "note": "Honda page checked lists sizes for the 1.5T trims; Hybrid sizes not separately sourced."
+    },
+    "battery": {
+     "video": {
+      "id": "o6bGuQgu_jQ",
+      "title": "DIY 2023 Honda CRV how to remove and replace the battery yourself",
+      "channel": "CAR BATTERIES DIY",
+      "views": 9308,
+      "duration_s": 646,
+      "upload": "20240905",
+      "match": "Title says 2023 CR-V (engine not stated)"
+     },
+     "video_note": "Uploader does not say gas or hybrid. The hybrid 12V battery is a different part, so check yours.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "Our rating: a battery swap with basic hand tools; V4's description has no tools or steps, so the video is only a visual guide",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting the terminals with a wrench, or losing radio and window settings (our rating)",
+      "how_bad": "Sparks or a blown fuse; reset the settings",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sizes not sourced; the video description lists none)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery, 1.5T gas",
+       "spec": "Group H5 EFB, Honda 31500-TLA-EFB100M; Interstate MTX-47/H5-EFB, 650 CCA",
+       "src": [
+        "S10",
+        "S11"
+       ]
+      },
+      {
+       "p": "Battery, Hybrid (Honda listing)",
+       "spec": "Honda 31500-SB2-100M, listed as '51/500Amp85'; page does not say group size, confirm by VIN",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "H5 EFB battery",
+     "skip_if": "If you are unsure which battery your car (gas or hybrid) takes, a shop can match it.",
+     "note": "Match the battery type (EFB) when you buy; a plain flooded battery is not what Honda lists."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "No how-to video found that names a 2023-2025 CR-V. Results were 2017-2022 (5th gen), so none used.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "Our rating: a standard pad swap needs a jack and stands. Rear pads use an electric parking brake (service mode steps not sourced).",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the parking-brake service mode on the rear, or a poor reassembly",
+      "how_bad": "Weak or noisy brakes; a safety risk if done wrong",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, 1.5T",
+       "spec": "Honda 45022-TLA-A10",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Rear pads, 1.5T",
+       "spec": "Honda 43022-TLA-A11",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Front pads, Hybrid",
+       "spec": "Honda 45022-3D4-A50",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "p": "Rear pads, Hybrid",
+       "spec": "Honda 43022-TLA-A11",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "Honda CR-V 2023 brake pads",
+     "skip_if": "If you have never done brakes, a shop is the better call; brakes are a safety item.",
+     "note": "Part numbers are Honda OEM listings; confirm by VIN."
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "Only a 2017-2025 L15BE video (shown on a 2019 CR-V) turned up. That is the 5th-gen car, so not used.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our rating: four plugs and coils on a turbo engine; no gen-6 source for time.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A damaged cylinder head costs a lot to fix",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.5T (4)",
+       "spec": "Honda 12290-6A0-A01, NGK DILKAR8P8SY",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, Hybrid",
+       "spec": "Honda 12290-6MA-J01, DILZKAR7G11Y",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "NGK DILKAR8P8SY spark plug",
+     "skip_if": "We found no sourced torque or gap; get the Honda spec from a dealer or the service manual first.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No bulb swap is sold for these headlights, so no matching video.",
+     "difficulty": 5,
+     "minutes": [],
+     "basis": "Our rating: aftermarket listings for 2023-2025 sell the complete LED headlight assembly, not bulbs (S16); no Honda service source loaded",
+     "risk": {
+      "level": "high",
+      "what": "Trying to swap a bulb that is not sold separately",
+      "how_bad": "A new headlight assembly can cost a lot; ask a dealer for a quote",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight assembly",
+       "spec": "Complete LED headlight assembly, e.g. Honda 33100-3A0-A03 (right) / 33150-3A0-A03 (left) as listed in S16",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "ebay_q": "2023 Honda CR-V headlight assembly",
+     "skip_if": "Always. A shop or dealer should do it; do not try to swap a bulb.",
+     "note": "Aftermarket sellers list the 2023-2025 CR-V headlight only as a full LED assembly. Honda service info not checked."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wD7cP8oK60U",
+      "title": "HOW TO CHANGE YOUR OIL - HONDA CRV 2023-2024-2025-2026",
+      "channel": "Dr Honda",
+      "views": 102012,
+      "duration_s": 736,
+      "upload": "20241222",
+      "match": "Title says 2023-2026 CR-V; description gives both gas and hybrid oil amounts"
+     },
+     "video_note": "Covers both engines; the oil amounts are in the description.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V5: the video is 12 minutes; its description lists a pan, filter wrench, torque wrench, ramps, crush washers",
+     "risk": {
+      "level": "medium",
+      "what": "Leaving the old filter gasket stuck on, or a loose drain plug (our rating)",
+      "how_bad": "A double gasket or loose plug can dump the oil; engine damage if it runs dry",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Oil drain pan, oil filter wrench, torque wrench, ramps",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "New crush washer for the drain plug",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 full synthetic; 1.5T gas 3.7 qt, Hybrid about 4.2 qt with filter (one source says 3.9; check dipstick)",
+       "src": [
+        "S15",
+        "V5"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (gas and hybrid)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Drain plug crush washer",
+       "spec": "Replace each change (listed in the video)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you cannot lift the car safely or dispose of the old oil, a shop is a few dollars more.",
+     "note": "Hybrid oil amount differs between sources; fill to 3.7 qt / 4.2 qt then check the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and tightening torque",
+     "why": "Only a low-quality site gave 0.028-0.031 in marked verify; no Honda or maker source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter torque",
+     "why": "Specs only in the video; no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Tools, caliper bolt torque, parking-brake service mode steps",
+     "why": "No gen-6 source found; no gen-6 video"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal socket sizes and torque",
+     "why": "Not sourced"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 51R for gas models",
+     "why": "Motorcodex claim conflicts with Interstate and Honda (H5 EFB); dropped"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual pages (techinfo.honda.com)",
+     "why": "Certificate error; dropped"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bumper cover must come off; all trims full LED (GoParts)",
+     "why": "GoParts returned 403 on review; claim not otherwise sourced"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Hybrid oil capacity exact figure",
+     "why": "AMSOIL 403; Costa Oil says 3.9 qt vs 4.2; kept as 'about 4.2' with a dipstick check"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 10
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

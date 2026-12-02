@@ -16,7 +16,7 @@
 # Pilot pages /guides/* are noindex and stay out of the sitemap until Elijah approves.
 import html as _g4h, json as _g4j, math as _g4m, os as _g4o, re as _g4r, statistics as _g4s
 
-G4_V = '3'
+G4_V = '4'
 G4 = {}
 if _g4o.path.isdir('data/guides4'):
     for _g4fn in sorted(_g4o.listdir('data/guides4')):
@@ -39,6 +39,19 @@ G4_STAT = {'used': 0}
 def _g4_usd(v, r=1):
     v = int(round(v / r) * r) if r > 1 else int(round(v))
     return f'${v:,}'
+
+
+def _g4_yrs(ys):
+    """'2025' or '2000–2001' (some research rows carry a one-year list)"""
+    return f'{ys[0]}' if len(ys) < 2 or ys[0] == ys[-1] else f'{ys[0]}–{ys[-1]}'
+
+
+def _g4_n(v):
+    """a spec number for a tile: 15.8, a range list -> '182–182.8', a text like '177.4-178.7 (4,506 mm)' -> '177.4–178.7'"""
+    if isinstance(v, bool) or v is None: return ''
+    if isinstance(v, (int, float)): return f'{v:g}'
+    if isinstance(v, (list, tuple)): return '–'.join(_g4_n(x) for x in (v[0], v[-1]) if x is not None) if len(v) > 1 and v[0] != v[-1] else _g4_n(v[0])
+    return _g4r.sub(r'\s*\(.*?\)', '', str(v)).replace('-', '–').strip()
 
 
 def _g4_gi(text, body):
@@ -235,7 +248,7 @@ def _g4_sec_price(fid, short, py):
         panes.append(f'<div class="g4-p" data-t="price-{y}"{"" if y == py else " hidden"}><p class="g4-hero"><b>{_g4_usd(t[0])}–{t[1]:,}</b>'
                      f'<span>fair private price, {y} {_g4_at_lab(fid, y)} <i class="ls-est">EST</i></span></p>'
                      f'<p class="g4-line">At a dealer: <b>{_g4_usd(t[2])}–{t[3]:,}</b></p>{rows}'
-                     f'<a class="g4-btn" href="/guides/negotiate/?y={y}">How to negotiate a {y} {_ge(short)} ›</a></div>')
+                     f'<a class="g4-btn" href="/guides/negotiate/?c={fid}&y={y}">How to negotiate a {y} {_ge(short)} ›</a></div>')
     body = (f'<label class="g4-sel">Model year <select data-g4sel="price">{opts}</select></label>{"".join(panes)}'
             + _g4_gi('Where the prices come from', '<p>AI estimates for the US market, private party and dealer, by mileage band (not listings or an appraisal). '
                   'The big number is the band most cars of that year are in now, the same price as on the year&#39;s own page. '
@@ -373,10 +386,12 @@ def _g4_sec_gens(fid, short):
 def _g4_sec_trims(fid, short, py):
     def r(g):
         # 12-01 visual pass: one pick as the hero, the other picks and every trim behind a tap (each trim's adds as chips)
-        P = g.get('trim_picks') or []
+        P = [p for p in (g.get('trim_picks') or []) if p.get('pick')]
+        Pl = [p for p in (g.get('trim_picks') or []) if not p.get('pick') and p.get('line')]   # a note with no pick name (e.g. one trim only)
         pk = (f'<p class="g4-hero g4-hw"><b>{_ge(P[0]["pick"])}</b><span>the sweet spot</span></p><p class="g4-line">{_ge(P[0]["line"])}</p>' if P else '')
         pk += ''.join(_g4_tap(f'Also good: {_ge(p["pick"])}', '', f'<p class="g4-line">{_ge(p["line"])}</p>') for p in P[1:])
-        tr = ''.join(_g4_tap(_ge(t['name']), f'{t["years"][0]}–{t["years"][1]}' + (' · ' + _ge(', '.join(t.get('engines') or [])) if t.get('engines') else ''),
+        pk += ''.join(f'<p class="g4-line">{_ge(p["line"])}</p>' for p in Pl)
+        tr = ''.join(_g4_tap(_ge(t['name']), _g4_yrs(t.get('years') or g['years']) + (' · ' + _ge(', '.join(t.get('engines') or [])) if t.get('engines') else ''),
                              '<div class="g4-chips">' + ''.join(f'<span>{_ge(a)}</span>' for a in t.get('adds') or []) + '</div>') for t in g.get('trims') or [])
         if not (pk or tr): return ''
         return pk + (f'<p class="g4-lab">Every trim: tap for what it adds</p>{tr}' if tr else '') + _g4_gi('Sources', _g4_srcs_block(g, _g4_all_src_ids({'a': g.get('trims'), 'b': g.get('trim_picks')})))
@@ -405,7 +420,7 @@ def _g4_fits(fid, g, s):
     if 'tow_lbs' in ft:
         out.append(('Towing', 'bad' if not ft.get('tow_lbs') else 'good', f'{ft["tow_lbs"]:,} lb' if ft.get('tow_lbs') else (ft.get('tow_note') or 'No tow rating published')))
     hy = [t for t in g.get('trims') or [] if 'ybrid' in t.get('name', '') or any('ybrid' in e or 'motor' in e for e in t.get('engines') or [])]
-    if hy: out.append(('Hybrid', 'good', ', '.join(f'{t["years"][0]}–{str(t["years"][1])[2:]}' for t in hy[:2])))
+    if hy: out.append(('Hybrid', 'good', ', '.join(dict.fromkeys(_g4_yrs(t['years']) for t in hy))))
     return out
 
 
@@ -421,11 +436,11 @@ def _g4_sec_fit(fid, short, py):
         for d_, unit in (('cargo_cuft', 'cu ft trunk'), ('rear_legroom_in', 'in rear legroom'), ('length_in', 'in long')):
             dd = ft.get(d_) or {}
             k_ = main if main in dd else next(iter(dd), None)
-            if k_: tiles.append((f'{dd[k_]:g}', unit + (f' ({k_})' if k_ != main else '')))
+            if k_: tiles.append((f'{_g4_n(dd[k_])}', unit + (f' ({k_.replace("_range", "").replace("_", " ")})' if k_ != main else '')))
         if not tiles: return ''
         th = '<div class="g4-tiles g4-t2">' + ''.join(f'<div><b>{_ge(a)}</b><small>{_ge(b)}</small></div>' for a, b in tiles) + '</div>'
         for k_ in [b for b in bodies if b != main]:
-            bits = [f'{(ft.get(d_) or {})[k_]:g} {u}' for d_, u in (('cargo_cuft', 'cu ft trunk'), ('rear_legroom_in', 'in legroom'), ('length_in', 'in long')) if k_ in (ft.get(d_) or {})]
+            bits = [f'{_g4_n((ft.get(d_) or {})[k_])} {u}' for d_, u in (('cargo_cuft', 'cu ft trunk'), ('rear_legroom_in', 'in legroom'), ('length_in', 'in long')) if k_ in (ft.get(d_) or {})]
             if bits and any((ft.get(d_) or {}).get(main) is not None for d_ in ('cargo_cuft', 'rear_legroom_in', 'length_in') if k_ in (ft.get(d_) or {})):
                 th += f'<p class="g4-line g4-small">{_ge(k_.capitalize())}: {_ge(" · ".join(bits))}</p>'
         fs = _g4_fits(fid, g, s)
@@ -436,7 +451,7 @@ def _g4_sec_fit(fid, short, py):
     if not body: return ''
     g = _g4_gen_of(fid, py) or {}
     cg = ((g.get('fit') or {}).get('cargo_cuft') or {}).get('sedan')
-    return _g4_det('fit', 'buy', 'Will it fit your life?', f'{py}: <b>{cg:g}</b> cu ft trunk · seats {g["fit"].get("seats") or 5}' if cg else 'Seats, trunk, car seats, towing', body)
+    return _g4_det('fit', 'buy', 'Will it fit your life?', f'{py}: <b>{_g4_n(cg)}</b> cu ft trunk · seats {g["fit"].get("seats") or 5}' if cg else 'Seats, trunk, car seats, towing', body)
 
 
 def _g4_sec_maint(fid, short, py):
@@ -444,11 +459,13 @@ def _g4_sec_maint(fid, short, py):
         # 12-01 visual pass: the timing chain/belt as the focal rows; service, fluids and weak points each one tap row (details behind it)
         m = g.get('maintenance') or {}
         out = ''
-        if m.get('minder'): out += f'<p class="g4-line">{_ge(m["minder"])}</p>'
+        _mi = m.get('minder') or ''
+        if _g4r.search(r'403|this run|task brief|not (?:be )?(?:opened|read|reachable|sourced|listed)|could not|not stated|no interval|intervals? (?:is|are) not|sourced here|certificate|none is listed', _mi, _g4r.I): _mi = ''   # research notes about sources we couldn't open stay out of the page
+        out += f'<p class="g4-line">{_ge(_mi)}</p>' if _mi else '<p class="g4-line">Follow the car&#39;s own maintenance reminder and the owner&#39;s manual: we found no sourced schedule for this generation.</p>'
         cams = m.get('cam_drive') or []
         if cams:
             out += '<p class="g4-lab">Timing chain or belt</p><div class="g4-kvs">' + ''.join(
-                f'<div class="g4-kv"><span>{_ge(c["engine"])}</span><b>{_ge(c["type"].capitalize())}<small>{(f"replace at {c["interval_mi"]:,} mi" if c.get("interval_mi") else ("no change scheduled" if c["type"] == "chain" else "no sourced interval"))}</small></b></div>'
+                f'<div class="g4-kv"><span>{_ge(c["engine"])}</span><b>{_ge((c.get("type") or "not stated").capitalize())}<small>{(f"replace at {c["interval_mi"]:,} mi" if c.get("interval_mi") else ("no change scheduled" if c.get("type") == "chain" else ("no sourced interval" if c.get("type") == "belt" else "")))}</small></b></div>'
                 for c in cams) + '</div>'
         sv = [(b['job'], f'at {b["at_mi"]:,} mi' if b.get('at_mi') else (b.get('note') or '')) for b in m.get('big_jobs') or []]
         sv += [(i['job'], (f'every {i["every_mi"]:,} mi' if i.get('every_mi') else '') + (' · ' if i.get('every_mi') and i.get('note') else '') + (i.get('note') or '')) for i in m.get('items') or []]
@@ -468,12 +485,12 @@ def _g4_sec_maint(fid, short, py):
             nv = sum(1 for j in dz[1]['jobs'].values() if j.get('video'))
             out += f'<a class="g4-btn" href="{CARU(FY[fid], yy)}#parts">{len(dz[1]["jobs"])} do-it-yourself jobs for a {yy} ›</a>'
         nd = [d for d in g.get('dropped') or [] if _g4r.search(r'interval|plug|coolant|fluid|belt|oil|minder|brake', d.get('fact', ''), _g4r.I)]
-        return out + _g4_gi(f'{len(nd)} service facts we couldn’t source', '<p>Honda&#39;s owner&#39;s manual site would not load for our research, and we never guess an interval. Missing: '
-                         + _ge('; '.join(d['fact'] for d in nd[:6])) + '. Follow the Maintenance Minder on the dash.</p>' + _g4_srcs_block(g, _g4_all_src_ids(m)))
+        return out + _g4_gi(f'{len(nd)} service fact{"" if len(nd) == 1 else "s"} we couldn’t source', '<p>The maker&#39;s owner&#39;s manual was not available to our research, and we never guess an interval. Missing: '
+                         + _ge('; '.join(d['fact'] for d in nd[:6])) + '. Follow the car&#39;s maintenance reminder and owner&#39;s manual.</p>' + _g4_srcs_block(g, _g4_all_src_ids(m)))
     body = _g4_tabs(fid, 'mnt', r, (_g4_gen_of(fid, py) or {}).get('gen'))
     if not body: return ''
     g = _g4_gen_of(fid, py) or {}
-    cams = (g.get('maintenance') or {}).get('cam_drive') or []
+    cams = [c for c in ((g.get('maintenance') or {}).get('cam_drive') or []) if c.get('type')]
     sub = (f'{py}: timing <b>{_ge(cams[0]["type"])}</b>' + (f' ({_ge(cams[0]["engine"])})' if len(cams) > 1 else '')) if cams else 'Weak points, fluids, timing chain or belt'
     return _g4_det('maint', 'own', 'Maintenance to 200K', sub, body)
 
@@ -539,7 +556,7 @@ def _g4_model(fid, doc):
     if not _g4_pe(fid, py): py = max(y for y in _g4_yv(fid) if _g4_pe(fid, y))
     fo = _g4_at(fid, py)
     buy = (_g4_sec_cost(fid, short, py) + _g4_sec_price(fid, short, py) + _g4_sec_trims(fid, short, py) + _g4_sec_fit(fid, short, py)
-           + _g4_link(f'/guides/negotiate/?y={py}', 'buy', 'negotiate', 'Negotiate', f'First offer for a {py}: <b>{_g4_usd(_g4_first(fo[0]))}</b>' if fo else 'What to say, when to walk')
+           + _g4_link(f'/guides/negotiate/?c={fid}&y={py}', 'buy', 'negotiate', 'Negotiate', f'First offer for a {py}: <b>{_g4_usd(_g4_first(fo[0]))}</b>' if fo else 'What to say, when to walk')
            + (_g4_link('/guides/state-fees/', 'buy', 'state', 'Tax, title & inspection', 'Your state’s rules, from the state') if G4_ST else ''))
     doc = _g4_insert(doc, 'buy', buy, after='afford')
     own = _g4_sec_running(fid, short, py) + _g4_sec_maint(fid, short, py) + _g4_sec_diy_pick(fid, short, py) + _g4_sec_keep(fid, short, py)
@@ -586,14 +603,16 @@ def _g4_torque(j, key, S):
     out = []
     for t in j.get('torque') or []:
         if not isinstance(t, dict): continue
-        what = t.get('what') or t.get('bolt') or ''
-        lb = t.get('lbft', t.get('lbf_ft')); nm = t.get('nm', t.get('n_m')); spec = t.get('spec')
+        what = t.get('what') or t.get('bolt') or t.get('part') or ''
+        lb = t.get('lbft', t.get('lbf_ft')); nm = t.get('nm', t.get('n_m')); spec = t.get('spec') or t.get('value') or t.get('t')
         src = t.get('src') or []
         vid_only = bool(src) and all(_g4_is_video(S, i) for i in src)
         if lb is not None:
             if safety and (vid_only or not src): continue
             val = f'{lb:g} lb-ft' + (f' ({nm:g} N·m)' if nm is not None else '')
-        elif spec: val = spec
+        elif spec:
+            if safety and not t.get('spec') and (vid_only or not src): continue
+            val = spec
         else: continue
         out.append((what, val, vid_only))
     return out, bool(safety)
@@ -655,6 +674,17 @@ def _g4_job_card(fid, y, car, key, j, d, a_html):
     return body, ' · '.join(b for b in bits if b)
 
 
+def _g4_q(q, car):
+    """the research's eBay words without the car name and years (the button adds '<year> <car>' itself): '2007-2011 Honda CR-V front brake pads' -> 'front brake pads'"""
+    if not q: return q
+    q = _g4r.sub(r'(?<!\d)(?:19|20)\d\d(?:\s*[-\u2013]\s*(?:19|20)\d\d)?(?!\d)', ' ', q)
+    ws = car.replace('-', ' ').split()
+    q = _g4r.sub(r'(?<![\w-])' + r'[\s-]*'.join(_g4r.escape(w) for w in ws) + r'(?![\w-])', ' ', q, flags=_g4r.I)   # the whole name ("Mazda 3", "CR-V")
+    for w in ws[1:] + ws[:1]:
+        if len(w) > 2: q = _g4r.sub(r'(?<![\w-])' + _g4r.escape(w) + r'(?![\w-])', ' ', q, flags=_g4r.I)
+    return ' '.join(q.split()) or None
+
+
 def _g4_year(fid, y, doc):
     got = G4_DIY(fid, y)
     if not got or 'id="parts"' not in doc: return doc
@@ -667,7 +697,7 @@ def _g4_year(fid, y, doc):
         j = d['jobs'].get(key)
         if not j: return a
         lab = _g4r.search(r'<b>(.*?)</b>', a); lab = lab.group(1) if lab else key
-        q = j.get('ebay_q')
+        q = _g4_q(j.get('ebay_q'), car)
         a2 = a
         generic = next((w for k, w, _, _ in EBP.EBP_WEAR if k == key), None)
         if q and generic and q.lower() != generic.lower():
@@ -791,32 +821,50 @@ def G4_TOP_FAILS(fid, y):
     return [(t['t'], t['n']) + _g4_fail_money(fid, y, t) for t in tops]
 
 
-def _g4_negotiate_page(fid='honda-accord'):
-    if fid not in G4 or fid not in FY: return
-    f = FY[fid]; car = SNM(f); short = car.split(' ', 1)[1] if ' ' in car else car
-    yrs = [y for y in sorted(_g4_yv(fid), reverse=True) if _g4_pe(fid, y)]
-    py = popular_year(f) if _g4_pe(fid, popular_year(f)) else yrs[0]
-    opts = ''.join(f'<option value="{y}"{" selected" if y == py else ""}>{y} {_ge(short)}</option>' for y in yrs)
+def _g4_prob_href(f, y):
+    """the year's problems page when the site builds one for this car (Civic-level cars), else the Problems section of the year page"""
+    u = f'{CARU(f, y)}problems/'
+    return u if u in set(globals().get('SUB_URLS', ())) else f'{CARU(f, y)}#problems'
+
+
+def _g4_negotiate_page(fids=('honda-accord',)):
+    """one page for every model with data: a "Your car" select of model years (optgroup per model); value = model_id_with_underscores + '_' + year"""
+    fids = [f for f in fids if f in G4 and f in FY]
+    if not fids: return
+    cars = []
+    for fid in fids:
+        f = FY[fid]; car = SNM(f); short = car.split(' ', 1)[1] if ' ' in car else car
+        yrs = [y for y in sorted(_g4_yv(fid), reverse=True) if _g4_pe(fid, y)]
+        if yrs: cars.append((fid, f, car, short, yrs, popular_year(f) if _g4_pe(fid, popular_year(f)) else yrs[0]))
+    if not cars: return
+    k = lambda fid, y: f"{fid.replace('-', '_')}_{y}"
+    first_fid = cars[0][0]
+    opts = ''
+    for fid, f, car, short, yrs, py in cars:
+        o = ''.join(f'<option value="{k(fid, y)}"{" selected" if (fid == first_fid and y == py) else ""}>{y} {_ge(short)}</option>' for y in yrs)
+        opts += f'<optgroup label="{_ge(car)}">{o}</optgroup>' if len(cars) > 1 else o
     panes = ''
-    for y in yrs:
+    for fid, f, car, short, yrs, py in cars:
+      for y in yrs:
         t = _g4_at(fid, y)   # the same price as the model page's "Is the price fair?" and the year page
         first = _g4_first(t[0])
         mid = round((t[0] + t[1]) / 2 / 250) * 250
         probs = G4_TOP_FAILS(fid, y)
         ph = ''.join(f'<div class="g4-pf"><span><b>{_ge(p)}</b><small>{n:,} complaints</small></span><span><b>{m}</b><small>{s}</small></span></div>' for p, n, m, s in probs)
-        panes += (f'<div class="g4-p" data-t="neg-{y}"{"" if y == py else " hidden"}>'
+        panes += (f'<div class="g4-p" data-t="neg-{k(fid, y)}"{"" if (fid == first_fid and y == py) else " hidden"}>'
                   f'<div class="g4-tiles g4-t3"><div><b>{_g4_usd(first)}</b><small>first offer</small></div><div><b>{_g4_usd(mid)}</b><small>fair middle</small></div>'
                   f'<div><b>{_g4_usd(t[1])}</b><small>walk away above</small></div></div>'
-                  f'<p class="g4-line g4-small">Private seller, {y} {_g4_at_lab(fid, y)} <i class="ls-est">EST</i> · dealer: walk away above {_g4_usd(t[3])}</p>'
-                  + (f'<p class="g4-lab">What breaks most on the {y}</p>{ph}<a class="g4-more-l" href="{CARU(f, y)}problems/">Every {y} problem ›</a>' if ph else '') + '</div>')
+                  f'<p class="g4-line g4-small">Private seller, {y} {_ge(short)} {_g4_at_lab(fid, y)} <i class="ls-est">EST</i> · dealer: walk away above {_g4_usd(t[3])}</p>'
+                  f'<p class="g4-line g4-small">Every mileage band is on the <a href="/cars/{fid}/">{_ge(short)} page</a> under "Is the price fair?".</p>'
+                  + (f'<p class="g4-lab">What breaks most on the {y}</p>{ph}<a class="g4-more-l" href="{_g4_prob_href(f, y)}">Every {y} problem ›</a>' if ph else '') + '</div>')
     step = lambda n, t, b, o=False: f'<details class="g4-step"{" open" if o else ""}><summary><em>{n}</em><b>{t}</b></summary><div>{b}</div></details>'
     sc = lambda s: f'<p class="g4-script">{s}</p>'
     body = (f'<div class="pg g4g">{_G4_CSS}{_G4_JS}<h1>How to negotiate a used car</h1>'
-            f'<p class="g4-lede">Know three numbers before you go. Here they are for the {_ge(car)}.</p>'
+            '<p class="g4-lede">Know three numbers before you go. Pick your car and year to see them.</p>'
             f'<label class="g4-sel">Your car <select data-g4sel="neg">{opts}</select></label>{panes}'
             + '<h2 class="g4-h2">8 steps</h2>'
             + step(1, 'Get the price right first', '<p class="g4-line">The fair range above is for the miles most of these cars have now. More miles, take more off; fewer, pay a little more. '
-                   f'Every mileage band is on the <a href="/cars/{fid}/">{_ge(short)} page</a> under "Is the price fair?".</p>')
+                   'Every mileage band is on the car&#39;s page under "Is the price fair?".</p>')
             + step(2, 'Find what’s wrong, then price it', '<p class="g4-line">Do the walk-around and test drive, then a mechanic&#39;s inspection (about an hour). '
                    'Every problem they find gets a dollar number. That number is your reason for a lower offer, not a feeling.</p>'
                    + '<p class="g4-line">Cheap for a reason? A price far under the fair range usually means a problem, a salvage title or a scam.</p>')
@@ -837,13 +885,13 @@ def _g4_negotiate_page(fid='honda-accord'):
             + _g4_gi('Where these numbers come from', '<p>Prices: our AI estimates by model year and mileage band (the band most cars of that year are in now), not listings or an appraisal. '
                   'Problems and repair costs: the same list and costs as each year&#39;s "What breaks most" (owner complaints to NHTSA; what owners paid where enough bills exist, else our estimate at $140/hour). '
                   'First offer = about 5% under the bottom of the fair private range. General information, not legal or financial advice.</p>') + '</div>')
-    page('/guides/negotiate/', f'How to Negotiate a Used Car (with {car} Prices) | The Lemon Index',
-         f'Your first offer, the fair middle and your walk-away price for every {car} year, plus what to say to a private seller or a dealer.', body)
+    page('/guides/negotiate/', 'How to Negotiate a Used Car (with Prices by Model Year) | The Lemon Index',
+         'Your first offer, the fair middle and your walk-away price for every model year of the cars we cover, plus what to say to a private seller or a dealer.', body)
     _g4_noindex('/guides/negotiate/')
 
 
 def G4_PAGES():
     if not G4: return
     _g4_state_page()
-    _g4_negotiate_page('honda-accord')
-    print(f'groups4 (Accord pilot): {len(G4)} model(s) with data; /guides/negotiate/ + /guides/state-fees/ (noindex)')
+    _g4_negotiate_page(tuple(sorted(G4, key=lambda m: (m != 'honda-accord', m))))
+    print(f'groups4 ({len(G4)} model(s) with data; /guides/negotiate/ + /guides/state-fees/ (noindex)')

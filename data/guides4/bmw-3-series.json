@@ -1,0 +1,4214 @@
+{
+ "model": "bmw-3-series",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g7",
+   "label": "7th generation (G20)",
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NHTSA recalls: 2020 BMW 330i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=330i&modelYear=2020",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls: 2023 BMW 330i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=330i&modelYear=2023",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls: 2021 BMW M340i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=m340i&modelYear=2021",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls: 2021 BMW 330e",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=330e&modelYear=2021",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "IIHS BMW 3 Series 4-door sedan ratings (2020 page)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2020",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS BMW 3 Series 4-door sedan ratings (2023 page)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2023",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS BMW 3 Series 4-door sedan ratings (2025 page)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2025",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS BMW 3 Series 4-door sedan ratings (2021 page, headlights)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2021",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Kelley Blue Book: 2021 BMW 3 Series",
+     "url": "https://www.kbb.com/bmw/3-series/2021/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "EPA fueleconomy.gov: 2021 BMW 330i (30 mpg combined)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/43038",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "Wikipedia: BMW 3 Series (G20)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(G20)",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Wikipedia: BMW B48 engine",
+     "url": "https://en.wikipedia.org/wiki/BMW_B48",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "Wikipedia: BMW B58 engine",
+     "url": "https://en.wikipedia.org/wiki/BMW_B58",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "NHTSA ratings entry, 2020 BMW 3 Series RWD (not rated)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/14467",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "330i / 330i xDrive",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl, 255 hp"
+     ],
+     "adds": [
+      "Base car; xDrive adds all-wheel drive",
+      "EPA 26/36/30 mpg (2021 330i RWD)"
+     ],
+     "src": [
+      "S9",
+      "S10",
+      "S12"
+     ]
+    },
+    {
+     "name": "330e / 330e xDrive",
+     "years": [
+      2021,
+      2021
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl plug-in hybrid, 288 hp total"
+     ],
+     "adds": [
+      "Plug-in hybrid, about 20 to 22 miles electric range (2021)"
+     ],
+     "src": [
+      "S9",
+      "S4"
+     ]
+    },
+    {
+     "name": "M340i / M340i xDrive",
+     "years": [
+      2019,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L turbo inline-6, 382 hp"
+     ],
+     "adds": [
+      "Inline-six instead of the four",
+      "Most powerful non-M 3 Series"
+     ],
+     "src": [
+      "S9",
+      "S13"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "330i",
+     "line": "KBB calls the 3 Series an outstanding compact sports sedan; the 330i is the base 255 hp turbo four",
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "pick": "Executive package (headlights)",
+     "line": "IIHS rates headlights Good only with the Executive package (2019-22); base 330i is Poor (2021-22)",
+     "src": [
+      "S5",
+      "S8"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 17
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 185.4
+    },
+    "tow_lbs": null,
+    "tow_note": "No US tow rating found in a source opened",
+    "awd": true,
+    "latch": "2 full LATCH positions + tether-only in the middle (IIHS: Good)",
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S11"
+     ],
+     "length_in": [
+      "S11"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S9"
+     ],
+     "latch": [
+      "S5",
+      "S6"
+     ]
+    },
+    "note": "Cargo and length are Wikipedia only (reference); wheelbase 112.2 in also from S11"
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L turbo 4-cyl (B48)",
+      "type": "chain",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "engine": "3.0 L turbo inline-6 (B58)",
+      "type": "chain",
+      "src": [
+       "S13"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Counterbalance shaft bearings improperly installed, severe engine damage possible (recall 19V732)",
+      "years": [
+       2020
+      ],
+      "engines": [
+       "2.0 L turbo 4-cyl"
+      ],
+      "watch_for": "Check the VIN for a completed recall",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Rear seat belt pretensioners may not lock (recall 19V912)",
+      "years": [
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for a completed recall",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Headlight control unit failure, one or both lights out (recall 19V850)",
+      "years": [
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Headlights going out; check recall status",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Steering tie rods may fracture in heat and rough roads (recall 20V355)",
+      "years": [
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for a completed recall",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "48-volt battery to starter-generator connection, fire risk (recall 20V761)",
+      "years": [
+       2021
+      ],
+      "engines": [
+       "3.0 L turbo inline-6"
+      ],
+      "watch_for": "M340i; check recall status",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Hybrid battery cell debris or weld beads, short circuit and fire risk (recalls 20V601, 20V490)",
+      "years": [
+       2021
+      ],
+      "engines": [
+       "330e plug-in hybrid"
+      ],
+      "watch_for": "330e only; confirm both recalls are done",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Seat frame not properly welded to seat rails (recall 23V211)",
+      "years": [
+       2020,
+       2021,
+       2022,
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for a completed recall",
+      "src": [
+       "S1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "what": "Starter may overheat and catch fire (recall 26V056); 2021-2024 vehicles",
+      "years": [
+       2021,
+       2022,
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for a completed recall",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Good in small overlap, moderate overlap, side, roof and head restraints (tested on 2019)",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "line": "IIHS front crash prevention vehicle-to-vehicle: Superior (standard system)",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "IIHS child seat anchors (LATCH): Good",
+     "years": [
+      2019,
+      2025
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "line": "KBB: an outstanding compact sports sedan, sporty and quick without being overly large",
+     "years": [
+      2021
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance system (Condition Based Service), service intervals, oil change interval",
+     "why": "bmwusa.com maintenance pages timed out; no BMW schedule source opened; WebSearch cap exhausted"
+    },
+    {
+     "fact": "Fluids (oil grade, brake fluid, coolant, trans fluid)",
+     "why": "no owner manual or BMW source reachable"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "Edmunds 403, Cars.com spec page had no data, BMW press site moved"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Detailed US trim packages by year (Sport Line, M Sport, Executive etc.)",
+     "why": "Wikipedia list not US-specific; BMW pages unreachable"
+    },
+    {
+     "fact": "330i horsepower change (Wikipedia B48 lists 241 hp from 2022)",
+     "why": "conflicts with KBB 255 hp for US 2021; not verified for US 2022-25, left out"
+    },
+    {
+     "fact": "330e exact US model years",
+     "why": "seen in 2021 sources only; 2020 and 2022-25 availability not verified"
+    },
+    {
+     "fact": "NHTSA overall star rating",
+     "why": "NHTSA lists the 2020 3 Series as Not Rated (S14)"
+    },
+    {
+     "fact": "Recalls for model years 2019, 2022, 2024, 2025",
+     "why": "only 2020, 2021 and 2023 queries run"
+    },
+    {
+     "fact": "Car and Driver / MotorTrend / Consumer Reports verdicts",
+     "why": "blocked (403 or fetch refused)"
+    },
+    {
+     "fact": "M340i 375 hp from 2025",
+     "why": "Wikipedia only (S13), not verified for US cars; left out"
+    },
+    {
+     "fact": "2019 recalls 19V732 and 19V912 for 2019 model year",
+     "why": "NHTSA query was run for 2020 only; 2019 not confirmed"
+    },
+    {
+     "fact": "330e model years 2022-2025",
+     "why": "only 2021 sourced (S4, S9)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation (F30/F31/F34)",
+   "years": [
+    2012,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "NHTSA recalls, 2014 BMW 328i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=328i&modelYear=2014",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls, 2013 BMW 335i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=335i&modelYear=2013",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls, 2012 BMW 335i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=335i&modelYear=2012",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls, 2012 BMW 328i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=328i&modelYear=2012",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, 2016 BMW 328i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=328i&modelYear=2016",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2015 BMW 328d",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=328d&modelYear=2015",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2015 BMW 320i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bmw&model=320i&modelYear=2015",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recall 14V176000 (VANOS housing bolts)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V176000",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA 5-star ratings, 2014 BMW 328i sedan RWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/8003",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "IIHS ratings, 2014 BMW 3 Series sedan",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2014",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "IIHS ratings, 2017 BMW 3 Series sedan",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2017",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "EPA 2014 BMW 328i (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/34155",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "EPA 2014 BMW 335i (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/34048",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "EPA 2016 BMW 340i (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/36888",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "EPA 2014 BMW 328d (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/34050",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "EPA 2014 BMW ActiveHybrid 3 (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/34431",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "EPA 2017 BMW 330i listing (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2017&make=BMW&model=330i",
+     "kind": "government"
+    },
+    "S18": {
+     "title": "fueleconomy.gov 2014 BMW 328i sedan: passenger and luggage volume",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=34155",
+     "kind": "government"
+    },
+    "S19": {
+     "title": "BMW 3 Series (F30) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)",
+     "kind": "reference"
+    },
+    "S20": {
+     "title": "BMW N20 engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N20",
+     "kind": "reference"
+    },
+    "S21": {
+     "title": "BMW N55 engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N55",
+     "kind": "reference"
+    },
+    "S22": {
+     "title": "EPA 2016 BMW 328i listing (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2016&make=BMW&model=328i",
+     "kind": "government"
+    },
+    "S23": {
+     "title": "EPA 2015 BMW 320i listing (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2015&make=BMW&model=320i",
+     "kind": "government"
+    },
+    "S24": {
+     "title": "EPA 2014 BMW 328i xDrive listing (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2014&make=BMW&model=328i%20xDrive",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "320i",
+     "years": [
+      2015,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Entry model; EPA lists a 2015 320i with the 2.0 L turbo, automatic or 6-speed manual"
+     ],
+     "src": [
+      "S23",
+      "S7"
+     ]
+    },
+    {
+     "name": "328i / 328i xDrive",
+     "years": [
+      2012,
+      2016
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl (N20), 241 hp"
+     ],
+     "adds": [
+      "Rear drive, or xDrive all-wheel drive (xDrive on sale from summer 2012)",
+      "2014 EPA: 23/34/27 mpg (RWD, 8-speed auto)"
+     ],
+     "src": [
+      "S19",
+      "S12",
+      "S22",
+      "S24",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "328d / 328d xDrive",
+     "years": [
+      2014,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L turbo diesel 4-cyl, 181 hp"
+     ],
+     "adds": [
+      "First 4-cyl diesel BMW sold in the US",
+      "2014 EPA: 31/43/36 mpg"
+     ],
+     "src": [
+      "S19",
+      "S15",
+      "S6"
+     ]
+    },
+    {
+     "name": "335i / 335i xDrive",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L turbo 6-cyl (N55), 302 hp"
+     ],
+     "adds": [
+      "302 hp inline six, 300 lb-ft",
+      "2014 EPA: 22/32/25 mpg (RWD, 8-speed auto)"
+     ],
+     "src": [
+      "S19",
+      "S13",
+      "S21",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "ActiveHybrid 3",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L turbo 6-cyl plus electric motor, 335 hp combined"
+     ],
+     "adds": [
+      "Hybrid six; 2014 EPA: 25/32/28 mpg"
+     ],
+     "src": [
+      "S19",
+      "S16"
+     ]
+    },
+    {
+     "name": "340i / 340i xDrive",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L turbo 6-cyl (B58), 322 hp"
+     ],
+     "adds": [
+      "New inline six; 2016 EPA: 22/32/25 mpg (RWD, 8-speed auto)"
+     ],
+     "src": [
+      "S19",
+      "S14"
+     ]
+    },
+    {
+     "name": "330i",
+     "years": [
+      2017,
+      2018
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl (B48), 248 hp"
+     ],
+     "adds": [
+      "Replaces the 328i; EPA lists a 2017 330i with the 2.0 L turbo"
+     ],
+     "src": [
+      "S17",
+      "S19"
+     ]
+    },
+    {
+     "name": "Gran Turismo (F34) and Sports Wagon (F31)",
+     "years": [
+      2012,
+      2018
+     ],
+     "body": [
+      "hatchback",
+      "wagon"
+     ],
+     "engines": [
+      "same engine family as the sedan"
+     ],
+     "adds": [
+      "Gran Turismo: 115.0 in wheelbase, 189.9 in long",
+      "BMW recalls name 3 Series Sports Wagon models"
+     ],
+     "src": [
+      "S19",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Lighting package (any trim)",
+     "line": "IIHS headlights: best result is Acceptable, only with the Lighting package (LED curve-adaptive) on the 328d, 330i and 340i; halogen base lights are Poor, and the 320i with the Lighting package is also Poor",
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "pick": "Driver Assistance Plus (2014-17)",
+     "line": "Only this package gets IIHS Advanced front crash prevention; the Active Cruise Control package alone scored Basic",
+     "src": [
+      "S10",
+      "S11"
+     ]
+    },
+    {
+     "pick": "2017-18 built after November 2016",
+     "line": "Best IIHS small overlap result (Good); the 2014 car was rated Marginal",
+     "src": [
+      "S10",
+      "S11"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": null,
+    "bodies": [
+     "sedan",
+     "wagon",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 13
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan_or_wagon_range": [
+      182.0,
+      182.8
+     ],
+     "gran_turismo": 189.9
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found from an opened source",
+    "awd": true,
+    "awd_note": "xDrive all-wheel drive offered on the 328i, 335i and 328d",
+    "latch": "IIHS LATCH ease: Marginal for the 328xi (2015-18), Poor for the 328i (2016-18)",
+    "src": {
+     "seats": [],
+     "cargo_cuft": [
+      "S18"
+     ],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S19"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S19",
+      "S24"
+     ],
+     "latch": [
+      "S11"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "BMW's own schedule system was not sourced this run (BMW service pages timed out); the generation uses Condition Based Service per the task brief",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L turbo 4-cyl (N20)",
+      "type": "chain",
+      "note": "Plastic timing chain guides failed on early engines",
+      "src": [
+       "S20"
+      ]
+     },
+     {
+      "engine": "3.0 L turbo 6-cyl (N55)",
+      "type": "chain",
+      "note": "Wikipedia says the valvetrain drive is a chain; no interval",
+      "src": [
+       "S21"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "N20 timing chain: Wikipedia says thousands of early-production N20 engines had faulty plastic timing chain guides; a failed guide can let the chain skip teeth and damage the engine",
+      "years": [],
+      "engines": [
+       "2.0 L turbo 4-cyl (N20)"
+      ],
+      "watch_for": "Reference-only source (Wikipedia); no model years given. Wikipedia reports a 2017 owner class action; no NHTSA recall appears in the lists checked. Ask for service records on early 2012-13 cars",
+      "src": [
+       "S20"
+      ]
+     },
+     {
+      "what": "Water pump electrical connector can short out and cause a fire (recall 24V608, replaced by 26V733)",
+      "years": [
+       2012,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 26V733; BMW tells owners to park outside until the remedy exists. 24V608 covered 2012-2016",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Brake vacuum pump can fail from poor lubrication, so brake assist is lost (recalls 13V454, 14V627)",
+      "years": [
+       2012,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Hard brake pedal. Check the VIN for these recalls",
+      "src": [
+       "S4",
+       "S1"
+      ]
+     },
+     {
+      "what": "VANOS housing bolts can loosen and break, cutting power or stalling the engine (recall 14V176)",
+      "years": [
+       2012,
+       2012
+      ],
+      "engines": [
+       "3.0 L turbo 6-cyl"
+      ],
+      "watch_for": "Recall lists the 2012 335i sedan; check the VIN",
+      "src": [
+       "S8",
+       "S3"
+      ]
+     },
+     {
+      "what": "Driver airbag inflator recalls: Takata interim non-desiccated inflators (20V017, 2006-2013 BMWs, listed under the 2012 328i) and a manufacturing defect in 2013-15 cars (24V527)",
+      "years": [
+       2012,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open airbag recalls; inflators can explode",
+      "src": [
+       "S2",
+       "S7",
+       "S4",
+       "S1"
+      ]
+     },
+     {
+      "what": "Head airbag inflator weld can fail (recall 24V288)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 24V288",
+      "src": [
+       "S7",
+       "S1"
+      ]
+     },
+     {
+      "what": "Fuel pump plating defect can stall the car (recall 15V189)",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Listed under the 2014 328i; check the VIN",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "328d recalls: EGR cooler leak that can melt the intake manifold (18V755, 21V907) and high-pressure fuel pump failure (21V586)",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [
+       "2.0 L turbo diesel"
+      ],
+      "watch_for": "Coolant loss, stalling; check the VIN. All listed under the 2015 328d",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall for the 2014 328i (5 side, 5 rollover, 4 front)",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap front (2012-18), roof strength and head restraints",
+     "years": [
+      2012,
+      2018
+     ],
+     "src": [
+      "S10",
+      "S11"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ on 2017-18 sedans built after November 2016, only with optional front crash prevention and specific headlights",
+     "years": [
+      2017,
+      2018
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "IIHS small overlap Good on 2017-18 models built after November 2016 (the 2014 car was Marginal)",
+     "years": [
+      2017,
+      2018
+     ],
+     "src": [
+      "S10",
+      "S11"
+     ]
+    },
+    {
+     "line": "328d is rated 31/43/36 mpg by the EPA (2014)",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S15"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Condition Based Service rules, oil change, plug, brake fluid and coolant intervals",
+     "why": "bmwusa.com service pages timed out and no owner's manual PDF was found; nothing guessed"
+    },
+    {
+     "fact": "Engine oil spec and fluid specs",
+     "why": "no manufacturer source opened"
+    },
+    {
+     "fact": "Chain or belt for the 328d diesel, B48 and B58 engines",
+     "why": "no source found"
+    },
+    {
+     "fact": "US trim lines (Sport, Modern, Luxury, M Sport) and what each adds",
+     "why": "cars.com page gave no trim data and Edmunds returned 403"
+    },
+    {
+     "fact": "Rear legroom, wagon and GT cargo volume, seats",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "US sales years for 320i (2013-14, 2016-18), exact 328i span, Gran Turismo and Sports Wagon years",
+     "why": "only partly sourced; 320i limited to 2015 from the EPA listing"
+    },
+    {
+     "fact": "Review verdicts (Car and Driver, Edmunds, Consumer Reports), reliability scores",
+     "why": "Car and Driver fetch blocked, Edmunds 403, web search cap reached"
+    },
+    {
+     "fact": "N55 problems (oil filter housing gasket, charge pipe, water pump) and N20 oil consumption",
+     "why": "no non-forum source found"
+    },
+    {
+     "fact": "Years affected by N20 timing chain guide failures",
+     "why": "Wikipedia says only early engines"
+    },
+    {
+     "fact": "Recalls for 2017-2018 models (330i, 340i)",
+     "why": "NHTSA API returned HTTP 400 for those queries; 26V733 text covers 2012-2018 only"
+    },
+    {
+     "fact": "US 340i start year (Wikipedia says 2015-2019 globally)",
+     "why": "EPA listing shows 2016; 2015 US not confirmed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 1,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation (E90/E91/E92/E93)",
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "EPA 2009 BMW 328i (fueleconomy.gov vehicle 25899)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/25899",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "EPA 2009 BMW 335i (fueleconomy.gov vehicle 25903)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/25903",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "IIHS 2011 BMW 3 Series 4-door ratings (apply 2006-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2011",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS 2008 BMW 3 Series 4-door ratings (apply 2006-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2008",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, BMW 328i 2010",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=328i&modelYear=2010",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, BMW 335i 2007",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=335i&modelYear=2007",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, BMW 328i 2007",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=328i&modelYear=2007",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "BMW 3 Series (E90) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E90)",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "BMW N54 engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N54",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "BMW N52 engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N52",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "325i / 325xi",
+     "years": [
+      2006,
+      2006
+     ],
+     "body": [
+      "sedan",
+      "wagon",
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "2.5 L 6-cyl (N52)"
+     ],
+     "adds": [
+      "US base 3 Series for 2006 only; replaced by the 328i for 2007"
+     ],
+     "src": [
+      "S8",
+      "S10"
+     ]
+    },
+    {
+     "name": "328i / 328xi",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "wagon",
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.0 L 6-cyl (N52)"
+     ],
+     "adds": [
+      "Replaced the 325i; the wagon came as 328i and 328xi from 2007"
+     ],
+     "src": [
+      "S8",
+      "S10"
+     ]
+    },
+    {
+     "name": "335i",
+     "years": [
+      2007,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "wagon",
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.0 L twin-turbo 6-cyl (N54); Wikipedia lists 225 kW 2007, 243 kW 2008-09, 250 kW 2010"
+     ],
+     "adds": [
+      "Twin-turbo engine in place of the naturally aspirated six"
+     ],
+     "src": [
+      "S9",
+      "S2"
+     ]
+    },
+    {
+     "name": "335is",
+     "years": [
+      2011,
+      2011
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.0 L twin-turbo 6-cyl (N54)"
+     ],
+     "adds": [
+      "Higher-output twin-turbo, coupe and convertible only (output figure conflicts in source, not given)"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "wagon",
+     "coupe",
+     "convertible"
+    ],
+    "cargo_cuft": {
+     "sedan": 12
+    },
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "No source found for a US tow rating",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [],
+     "length_in": [],
+     "tow_lbs": [],
+     "awd": [
+      "S8"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "VANOS housing bolts can loosen or break (NHTSA 14V-176, listed for the 2010 328i)",
+      "years": [
+       2010,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Reduced power or stalling; ask if the recall was done",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Positive battery cable connector can degrade (NHTSA 13V-044)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Power loss or stalling; ask if the recall was done",
+      "src": [
+       "S5",
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "Passenger occupant-detection mat can crack and switch off the passenger airbag (NHTSA 13V-564)",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Passenger airbag warning light",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "HVAC airflow control wiring and connectors can overheat (NHTSA 17V-676)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Burning smell, melted blower connector; ask if the recall was done",
+      "src": [
+       "S5",
+       "S6",
+       "S7"
+      ]
+     },
+     {
+      "what": "PCV valve heater can short and melt (NHTSA 17V-683, listed for the 328i)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [
+       "3.0 L 6-cyl (N52)"
+      ],
+      "watch_for": "Fire risk; ask if the recall was done",
+      "src": [
+       "S5",
+       "S7"
+      ]
+     },
+     {
+      "what": "Driver airbag inflator replacement parts can explode (NHTSA 20V-017)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN on nhtsa.gov/recalls",
+      "src": [
+       "S5",
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS rates the sedan Good in the moderate overlap front test (applies to 2006-11)",
+     "years": [
+      2006,
+      2011
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "IIHS rates the sedan Good in the side test, with head curtain and torso airbags (2006-11)",
+     "years": [
+      2006,
+      2011
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "EPA: 2009 328i is 22 mpg combined (18 city / 28 highway)",
+     "years": [
+      2009,
+      2009
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Condition Based Service / maintenance schedule (minder)",
+     "why": "no written BMW source reachable; bmwusa.com PDF timed out, no search budget left"
+    },
+    {
+     "fact": "Cam drive (chain vs belt), service intervals, fluids and big jobs",
+     "why": "no BMW or reputable source opened; Wikipedia N52 and N54 pages do not cover them"
+    },
+    {
+     "fact": "Trim picks / what extras are worth it",
+     "why": "Edmunds and Car and Driver blocked, Cars.com page had no review"
+    },
+    {
+     "fact": "Rear legroom, length, wagon/coupe/convertible cargo, LATCH, tow rating",
+     "why": "no manufacturer spec sheet found; web search budget exhausted"
+    },
+    {
+     "fact": "Sedan trunk figure 12 cu ft is an EPA luggage-volume field; applies to sedan only",
+     "why": "EPA data lists it as lv4; other bodies not sourced"
+    },
+    {
+     "fact": "335i switch from N54 to N55",
+     "why": "conflict: Wikipedia E90 says 2010, Wikipedia N54 says N54 ran through 2010; N55 not sourced, 335i 2011 engine not listed"
+    },
+    {
+     "fact": "2009 IIHS head restraint rating",
+     "why": "2008 page says Acceptable (dynamic), 2011 page says Good for a different seat; not used"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov vehicle page 403; SafetyRatings API returned empty for 2009 328i"
+    },
+    {
+     "fact": "N52 known problems (valve cover, water pump, oil filter housing)",
+     "why": "no reputable source opened"
+    },
+    {
+     "fact": "Recall years are from NHTSA's by-vehicle listing, which attaches campaigns that cover several models",
+     "why": "some entries may not apply to every year; years are the listing years searched"
+    },
+    {
+     "fact": "High-pressure fuel pump failures / Oct 2010 recall on 335i",
+     "why": "only source is Wikipedia (N54 page); none of the NHTSA recall lists searched (2007 335i, 2007/2010 328i) contains a fuel pump campaign, so the recall claim is unverified"
+    },
+    {
+     "fact": "Horsepower figures (325i 215, 328i 228, 335i 306/326/335, 335is 320)",
+     "why": "not in cited Wikipedia pages as hp: N54 page gives kW (225/243/250 kW), which mixes PS and hp; N52 page gives only a 130-200 kW range"
+    },
+    {
+     "fact": "Recall years 2006 and 2011 for several campaigns",
+     "why": "NHTSA was only queried for model years 2007 and 2010; ranges narrowed to 2007-2010"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation (E46)",
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMW 3 Series (E46) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E46)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "BMW M54 engine - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/BMW_M54",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "NHTSA recalls, 2001 BMW 330i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=330i&modelYear=2001",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls, 2003 BMW 325i",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=325i&modelYear=2003",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, 2004 BMW 325xi",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=325xi&modelYear=2004",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS ratings, 2003 BMW 3 Series 4-door",
+     "url": "https://www.iihs.org/ratings/vehicle/bmw/3-series-4-door-sedan/2003",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "fueleconomy.gov 2003 BMW 325i automatic",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/18468",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "323i / 328i",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "convertible",
+      "wagon"
+     ],
+     "engines": [],
+     "adds": [
+      "US 323i and 328i end with the 2000 model year (S1 lists 1998-2000); 330i is listed from 2000 in S1"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "325i / 325xi / 325Ci",
+     "years": [
+      2002,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "convertible",
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L 6-cyl (M54)"
+     ],
+     "adds": [
+      "325xi adds all-wheel drive",
+      "Coupe and convertible are the Ci"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "330i / 330xi / 330Ci",
+     "years": [
+      2000,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.0 L 6-cyl (M54), 225 hp"
+     ],
+     "adds": [
+      "Bigger engine than the 325i",
+      "330xi adds all-wheel drive"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "330i ZHP Performance Package",
+     "years": [
+      2003,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.0 L 6-cyl, 235 hp"
+     ],
+     "adds": [
+      "235 hp instead of 225 (S1, S2)",
+      "Sedan 2003-2005; 330Ci coupe and convertible 2004-2006 (S1)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "M3",
+     "years": [
+      2000,
+      2006
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "3.2 L 6-cyl (S54)"
+     ],
+     "adds": [
+      "333 hp, 6-speed manual or SMG-II automated manual"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe",
+     "convertible",
+     "wagon"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 176.0,
+     "wagon": 176.4,
+     "coupe": 176.8
+    },
+    "wheelbase_in": 107.3,
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any opened source",
+    "awd": true,
+    "awd_note": "AWD only on the xi models: 325xi and 330xi sedans, and the wagon",
+    "latch": null,
+    "src": {
+     "seats": [],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Cooling fan motor failure can overload the fan control unit: overheating and fire risk (recalls 01V-206, 02V-138)",
+      "years": [
+       2001,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Overheating, fan not running; check recall status by VIN (NHTSA lists it on the 2001 330i; other years not confirmed)",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Takata driver airbag inflator can rupture from moisture (recalls 19V-853, 21V-401, 15V-318)",
+      "years": [
+       2000,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Open airbag recall on the VIN; get it done before buying",
+      "src": [
+       "S3",
+       "S5"
+      ]
+     },
+     {
+      "what": "Takata passenger airbag inflator can rupture (recalls 14V-428, 13V-172, 20V-018)",
+      "years": [
+       2000,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Do-not-drive notice history; confirm repair on the VIN",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Rear lamps can intermittently stop working from contact resistance (recall 11V-438)",
+      "years": [
+       2002,
+       2005
+      ],
+      "engines": [
+       "325i",
+       "325xi",
+       "330i",
+       "330xi"
+      ],
+      "watch_for": "Tail, brake or turn lights cutting out",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Idle can rise to about 1,300 rpm at rest on automatics (recall 03V-124)",
+      "years": [
+       2003
+      ],
+      "engines": [
+       "325i"
+      ],
+      "watch_for": "Car feels pushed forward in gear; fix is an ECU update",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Power window anti-pinch device may not work (recall 03V-160)",
+      "years": [
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Window does not reverse on an obstruction",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Wheels damaged at the factory could lose air suddenly (recall 00V-383)",
+      "years": [
+       2000,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Slow leaks at the rim; check recall status",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front test: Good, applies to 2000-05 cars built after November 1999",
+     "years": [
+      2000,
+      2005
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "BMW maintenance schedule / Condition Based Service for the E46",
+     "why": "No BMW written source opened (search budget ran out, no known official PDF URL); minder left null"
+    },
+    {
+     "fact": "Cam drive (chain vs belt) for the M54",
+     "why": "Wikipedia pages opened do not say; not stated without a source"
+    },
+    {
+     "fact": "Service items, intervals, fluid specs, big jobs",
+     "why": "No owner's manual or BMW schedule reached"
+    },
+    {
+     "fact": "Known E46 weak points (cooling system plastics, rear subframe, VANOS, window regulators)",
+     "why": "Only forum-level sources seen in memory; no reputable source opened, so left out"
+    },
+    {
+     "fact": "Trunk cargo volume and rear legroom",
+     "why": "Edmunds 403, Car and Driver blocked, NHTSA page 403; none opened"
+    },
+    {
+     "fact": "Wagon and hatchback (325ti, E46/5) details",
+     "why": "Wikipedia names a 2000-2004 325ti compact; US trim detail unsourced"
+    },
+    {
+     "fact": "Trim sweet-spot picks and price premiums",
+     "why": "No review verdict opened"
+    },
+    {
+     "fact": "NHTSA star ratings",
+     "why": "Ratings API returned no results for the 2003 vehicle id"
+    },
+    {
+     "fact": "Award praise (10Best etc.)",
+     "why": "Not found in opened sources"
+    },
+    {
+     "fact": "2000-2001 engine sizes for the 323i and 328i",
+     "why": "not given in opened sources"
+    },
+    {
+     "fact": "Power conflict: 325i 184 hp (E46 page) vs 189 hp (M54 page)",
+     "why": "Reference sources disagree; no manufacturer figure; omitted"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "No source"
+    },
+    {
+     "fact": "ZHP shorter final drive",
+     "why": "Not stated in S1 or S2 text opened; removed"
+    },
+    {
+     "fact": "Exact start year of the 325i and M3 in the US",
+     "why": "S1/S2 list 325i (M54) and M3 from 2000 but conflict with common US model-year start; 325i kept at 2002-2005 (supported by recall 11V-438 and NHTSA 2003/2004 entries); M3 set to the source range"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 26,
+    "removed": 1,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Wikipedia: BMW 3 Series (E46) engine list (323i/328i M52 to 2000, 325i M54 2001-2006, 330i M54 2000-2006)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E46)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Wikipedia: BMW M54 (M54B25 in 325i/325xi/325Ci, M54B30 in 330i/330xi/330Ci, 2000-2006)",
+     "url": "https://en.wikipedia.org/wiki/BMW_M54",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "CarCareKiosk: engine air filter, 2003 BMW 325i (change yearly or every 20,000 miles; lists 1999-2006)",
+     "url": "https://www.carcarekiosk.com/video/2003_BMW_325i_2.5L_6_Cyl._Sedan/air_filter_engine/replace",
+     "kind": "how_to"
+    },
+    "S4": {
+     "title": "CarCareKiosk: cabin air filter, 2003 BMW 325i (yearly or 20,000 miles; filter about $10-30)",
+     "url": "https://www.carcarekiosk.com/video/2003_BMW_325i_2.5L_6_Cyl._Sedan/air_filter_cabin/replace",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "Benjamin Weiser: BMW E46 air filter replacement (description: only a flat-head screwdriver)",
+     "url": "https://www.youtube.com/watch?v=r_IxnsYGSZI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "George Austers: BMW E46 cabin air filter replacement (7:24)",
+     "url": "https://www.youtube.com/watch?v=87YtueGwiCI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: wiper blade, 97-06 BMW 325Xi (1:17, description: no tools needed)",
+     "url": "https://www.youtube.com/watch?v=IpAtMYm9tAo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: battery, 97-06 BMW 325Xi and other 3 Series (5:21)",
+     "url": "https://www.youtube.com/watch?v=IvibMHiO-jc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Cars You Can Fix: E46 330i/330ci/330xi front pads and rotors (12:42, also 325i/325Ci)",
+     "url": "https://www.youtube.com/watch?v=wnNtFf7HnGU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "50sKid: change spark plugs on an E46 330i/325i (6:15)",
+     "url": "https://www.youtube.com/watch?v=F7OCtMY-zfk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "SwaysterDrives: E46 headlight bulb replacement, halogen (5:48)",
+     "url": "https://www.youtube.com/watch?v=ZUdmCIvzsuI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "piercedasian: E46 330xi engine oil and filter change (11:44)",
+     "url": "https://www.youtube.com/watch?v=UjMQ2iuPOps",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "r_IxnsYGSZI",
+      "title": "BMW E46 AIR FILTER REPLACEMENT INSTALLATION - DIY HOW TO GUIDE",
+      "channel": "Benjamin Weiser",
+      "views": 109546,
+      "duration_s": 303,
+      "upload": "20140908",
+      "match": "Title and description say E46 3 Series; narrator says it fits any 1999-2005 E46 (his is a 325 convertible)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 5-minute video, only a screwdriver and five clips; S3 says change yearly or every 20,000 miles",
+     "risk": {
+      "level": "low",
+      "what": "Forgetting the sensor plug or hose clamp, or a lid not fully clipped",
+      "how_bad": "Unfiltered air or a rough idle; recheck the five clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flat-head screwdriver (hose clamp; five clips lift by hand)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter for E46 3 Series",
+       "spec": "Part number not confirmed in a written source; match by year and engine (2.5L or 3.0L)",
+       "src": [
+        "S1",
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 engine air filter",
+     "skip_if": "If the filter housing is cracked or won't seal, have a shop look",
+     "note": "US E46s are all six-cylinder (2.5L or 3.0L); the video says the same filter fits any E46."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "87YtueGwiCI",
+      "title": "BMW E46 Cabin Air Filter / Pollen Filter Replacement",
+      "channel": "George Austers",
+      "views": 11109,
+      "duration_s": 444,
+      "upload": "20201214",
+      "match": "Title says E46 cabin filter"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2 calls it one of the easiest E46 jobs (7:24); the trim panel uses turn-by-hand fasteners (V2, V6); S4: yearly or 20,000 miles",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the trim panel instead of turning its spring fasteners first",
+      "how_bad": "A broken trim fastener",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Trim fasteners turn a quarter turn (V6 shows this by hand); no sizes stated in writing",
+       "src": [
+        "V2",
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin (pollen) filter for E46",
+       "spec": "Part number not confirmed in a written source; S4 prices filters at about $10-30",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 cabin air filter",
+     "skip_if": "If the filter tray is full of leaves or the drains are clogged, clean it before fitting the new filter",
+     "note": "V2 also cleans the filter tray and its two drains; the filter number is not sourced, so it is left out."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "IpAtMYm9tAo",
+      "title": "How to Replace Wiper Blade 01-03 BMW 325Xi",
+      "channel": "1A Auto",
+      "views": 5240,
+      "duration_s": 77,
+      "upload": "20190531",
+      "match": "Description says 97-06 BMW 325Xi, shot on a 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      5
+     ],
+     "basis": "V3: 77-second video, no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Blade not clicked fully into the arm's locking clip",
+      "how_bad": "A loose blade that can fly off",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Driver/passenger lengths not sourced; measure your old blades",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 wiper blades",
+     "skip_if": "If an arm is bent or new blades still chatter, a shop can check the arm",
+     "note": "Wiper lengths were dropped (no written source loaded)."
+    },
+    "battery": {
+     "video": {
+      "id": "IvibMHiO-jc",
+      "title": "How to Replace Battery 97-06 BMW 325Xi",
+      "channel": "1A Auto",
+      "views": 33695,
+      "duration_s": 321,
+      "upload": "20190619",
+      "match": "Description says 97-06 BMW 325Xi and other 3 Series; shot on a 2001 325xi (battery in trunk)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V4: 5-minute video; battery is in the trunk, 10 mm terminals and 13 mm hold-down",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong terminal order, or leaving the battery vent hose off",
+      "how_bad": "Sparks at the terminals; battery gas not vented outside",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 13 mm sockets, ratchet, extension, Phillips screwdriver",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size and CCA not sourced; check your old battery label",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 battery",
+     "skip_if": "If the terminals or hold-down are corroded or won't loosen, a shop is easier",
+     "note": "V4: remove negative first, reconnect positive first; reconnect the vent hose. Group size was dropped (no written source)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "wnNtFf7HnGU",
+      "title": "BMW E46 2001-2006 330i 330ci 330xi Front Pads and Rotors",
+      "channel": "Cars You Can Fix",
+      "views": 10292,
+      "duration_s": 762,
+      "upload": "20240630",
+      "match": "Title says E46 2001-2006 330i/330ci/330xi; filmed on a 2006 330ci"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 12-minute video with jack and stands; a first-timer needs far longer",
+     "risk": {
+      "level": "high",
+      "what": "Pads or wear sensor seated wrong, bolts not tightened right",
+      "how_bad": "Brake failure risk; a safety item",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, ratchet, 7 mm Allen (caliper slide pins), 16 mm box-end wrench (caliper bracket bolts), 6 mm Allen (rotor set screw), hammer, torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, rotors and wear sensor",
+       "spec": "Part numbers not sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 front brake pads rotors",
+     "skip_if": "Skip DIY if you have never done brakes, or if the pedal is soft",
+     "note": "V5 (330 pads/rotors) says 325i/325Ci pads and rotors are shaped differently, so buy by trim. Torque values dropped (video only)."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "F7OCtMY-zfk",
+      "title": "How To Change Spark Plugs on an E46 BMW 330i 325i DIY",
+      "channel": "50sKid",
+      "views": 297040,
+      "duration_s": 375,
+      "upload": "20161010",
+      "match": "Title says E46 330i 325i (six-cylinder)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 6-minute video; engine covers and cabin filter housing come off first, then six coils",
+     "risk": {
+      "level": "medium",
+      "what": "Stripping the aluminum head threads by over-tightening or using power tools to install",
+      "how_bad": "Damaged head threads, a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket or 16 mm (5/8 in) deep socket, ratchet and extension, 10 mm socket for coil bolts, T30 Torx for the cabin-filter housing",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Six spark plugs (every US E46 is six-cylinder)",
+       "spec": "Plug type, gap and torque not sourced (video description only); dropped",
+       "src": [
+        "S1",
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 spark plugs",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head",
+     "note": "V6 is a 325i/330i (M54). The 2.5L and 3.0L M54 both have six plugs (S2); 2000 323i/328i (M52) not confirmed."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZUdmCIvzsuI",
+      "title": "Step-by-Step Headlight Bulb Replacement on BMW E46!",
+      "channel": "SwaysterDrives",
+      "views": 24834,
+      "duration_s": 348,
+      "upload": "20241227",
+      "match": "Title says E46 323i/325i/328i/330i/M3; description says 1999-2005; filmed on a 2003 E46"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V7: 6-minute video; twist-lock housing and plug-in bulb by hand",
+     "risk": {
+      "level": "low",
+      "what": "Pulling on the bulb glass instead of its base, or forcing the housing out",
+      "how_bad": "A broken bulb or damaged housing",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools; gloves optional",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Bulb type not sourced in writing (video description only); dropped",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 headlight bulb",
+     "skip_if": "If your car has xenon (HID) lights, use a shop; the video is for halogen",
+     "note": "Xenon cars use a different bulb and a high-voltage system; not covered."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "UjMQ2iuPOps",
+      "title": "BMW E46 Engine Oil and Filter Change",
+      "channel": "piercedasian",
+      "views": 606688,
+      "duration_s": 704,
+      "upload": "20130909",
+      "match": "Title says E46; description says 3.0L six-cylinder 330xi (the 2.5L is not shown)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V8: 12-minute video on a 330xi; undertray, drain, filter cap, refill",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug (aluminum oil pan) or leaving the cap o-ring damaged",
+      "how_bad": "Stripped pan threads (video calls it very costly) or an oil leak",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench for the drain plug, 36 mm socket on 1/2 in ratchet for the filter cap, Phillips screwdriver for the undertray screws, drain pan, jack and stands",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (filter, cap o-ring, drain plug washer)",
+       "spec": "V8 replaces the cap o-ring and drain-plug washer; oil grade, capacity and part number not written-sourced",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "bmw e46 oil filter kit",
+     "skip_if": "If oil is leaking at the filter housing, the gasket is a bigger repair",
+     "note": "Shown on a 3.0L 330xi; same steps for the 2.5L are not confirmed."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper lengths driver/passenger",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "H7 bulb type (video description only)",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "NGK BKR6EQUP plug and gap (video description only)",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque",
+     "why": "no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil spec, capacity, filter part number, drain plug torque",
+     "why": "no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery group size, CCA",
+     "why": "no written source (Interstate page needs VIN or search)"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers, caliper bolt torques",
+     "why": "video-only or none"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Filter part number 13721730946 (seller link in video description)",
+     "why": "not a written spec"
+    },
+    {
+     "job": "all",
+     "fact": "US four-cylinder E46",
+     "why": "not confirmed; Wikipedia lists US ratings only for 325i/330i (six-cylinder)"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Lug nut torque 90 ft-lb (spoken in video)",
+     "why": "video only, safety spec"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity (~7.5 L) and 0W-30 vs 5W-30 choice (spoken in video)",
+     "why": "video only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plugs not gapped (video says)",
+     "why": "video only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 44,
+    "removed": 4,
+    "fixed": 14
+   }
+  },
+  "g5": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "FCP Euro: Mann HU816X oil filter kit (N52/N54; 2006-2011 3 Series fitment list)",
+     "url": "https://www.fcpeuro.com/products/bmw-engine-oil-filter-325i-328i-525i-528i-530i-535i-x5-330xi-x3-041-8195",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FCP Euro: Liqui Moly 5W-30 Special Tec LL oil change kit, 7 L, BMW LL-01 (E90 fitment, 6.5 L capacity Q&A)",
+     "url": "https://www.fcpeuro.com/products/bmw-oil-change-kit-5w30-e60-e90-e82-f30-11427566327kt-lm",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FCP Euro: NGK PLZFR6A11S spark plug 12122158253 (N52, 2006-2010)",
+     "url": "https://www.fcpeuro.com/products/bmw-spark-plug-high-power-plzfr6a11s",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FCP Euro: Bosch FR7SPP302U spark plug 12120037663 (328i 2010-2013)",
+     "url": "https://www.fcpeuro.com/products/bmw-spark-plug-bosch-12120037663",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FCP Euro: Bosch ZGR6STE2 spark plug 12120037244 (N54 335i 2007-2010)",
+     "url": "https://www.fcpeuro.com/products/bmw-spark-plug-12120037244",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FCP Euro blog: BMW E90 spark plug replacement (tools; 16 mm socket, T47 Torx; cross-threading warning)",
+     "url": "https://www.fcpeuro.com/blog/bmw-e90-spark-plug-replacement-diy-video",
+     "kind": "how_to"
+    },
+    "S7": {
+     "title": "FCP Euro: Bosch 5528WS engine air filter 13717542294 (328i 2007-2011, 325i/330i 2006)",
+     "url": "https://www.fcpeuro.com/products/bmw-air-filter-bosch-13717542294",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FCP Euro: Hengst E1186L engine air filter 13717556961 (335i 2007-2010, 335xi, 335i xDrive 2009-10)",
+     "url": "https://www.fcpeuro.com/products/bmw-air-filter-hengst-13717556961",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FCP Euro: Micronair cabin air filter 64319313519 (cars with automatic A/C S534A; 2006-2011 3 Series)",
+     "url": "https://www.fcpeuro.com/products/bmw-cabin-air-filter-64319313519",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "FCP Euro: wiper blade set 61610427668, 19 in/24 in (325i-335i 2006-2009, 2010 up to 12/2009)",
+     "url": "https://www.fcpeuro.com/products/bmw-windshield-wiper-blade-set-oem-61610427668",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "FCP Euro: wiper blade set 61612159627, 24 in/19 in (328i/335i 2009 on)",
+     "url": "https://www.fcpeuro.com/products/bmw-windshield-wiper-blade-set-oem-61612159627",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "FCP Euro: Textar 2331301 front brake pads, 328i/328xi/328i xDrive 2007-2011 (N51/N52)",
+     "url": "https://www.fcpeuro.com/products/bmw-brake-pads-set-front-textar-d81260t",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "FCP Euro: Textar 2331303 front brake pads, 335i 2007-2011",
+     "url": "https://www.fcpeuro.com/products/bmw-brake-pad-set-front-2331303",
+     "kind": "parts_maker"
+    },
+    "S14": {
+     "title": "FCP Euro: brake pad search results (separate wear sensors Bowa 34356792560 fits 328i/335i)",
+     "url": "https://www.fcpeuro.com/products?keywords=E90+brake+pads",
+     "kind": "parts_maker"
+    },
+    "S15": {
+     "title": "FCP Euro: Genuine BMW H7 55W headlamp bulb 63217160780 (2006-08 halogen headlamp, xenon high beam)",
+     "url": "https://www.fcpeuro.com/products/bmw-bulb-h7-55w-63217160780",
+     "kind": "parts_maker"
+    },
+    "S16": {
+     "title": "FCP Euro: headlight bulb search results (D1S xenon bulbs, H7 halogen bulbs)",
+     "url": "https://www.fcpeuro.com/products?keywords=E90+headlight+bulb",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "FCP Euro: BMW E90 engine air filter replacement (2006 325xi; title lists 328i, 328xi)",
+     "url": "https://www.youtube.com/watch?v=0BCWPdFl56M",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Jason Carton: BMW E90 microfilter replacement (E91, E92, E93; description: 8 mm socket)",
+     "url": "https://www.youtube.com/watch?v=5IhM0fz996I",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Justin Buice: How to replace E90 BMW windshield wipers (description: one 19 in, one 24 in)",
+     "url": "https://www.youtube.com/watch?v=Ez9vUDTk_fk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "SimpleCarGuy: BMW 3 Series (E90, E92) battery replacement, coding and registration (description, 335i)",
+     "url": "https://www.youtube.com/watch?v=XYUfLLE_aEc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW E90 front brake rotor and pad replacement (325i; also 328i, 328xi)",
+     "url": "https://www.youtube.com/watch?v=qT2NhQUmeBs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: BMW E90 spark plug DIY (2006 325xi, N52)",
+     "url": "https://www.youtube.com/watch?v=adwPdshUTYg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Auto Cam: change spark plugs on a BMW 335i (E90, E92, E93) N54 (description: 14 mm thin wall socket)",
+     "url": "https://www.youtube.com/watch?v=okNKRW3kW6g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Build and Drive: easy headlight bulb replacement on a BMW 3 Series E90 (H7 55W, no special tools)",
+     "url": "https://www.youtube.com/watch?v=TFHTvM7NEDE",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "2CarPros: change oil and filter BMW 328i 2007-2011 (3.0L I6; description: oil filter socket, 7 qt)",
+     "url": "https://www.youtube.com/watch?v=gvZ14RQqrM8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "0BCWPdFl56M",
+      "title": "BMW E90 Engine Air Filter Replacement (325xi, 128i, 325i, 325xi, 328i, 328i xDrive, 328xi) FCP Euro",
+      "channel": "FCP Euro",
+      "views": 52401,
+      "duration_s": 362,
+      "upload": "20140422",
+      "match": "Title lists E90 328i; description says 2006 325xi (N52 six)"
+     },
+     "video_note": "Shows the N52 six (328i). The 335i (N54 turbo) has a different filter, so check which one you have.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V1: the full job runs about 6 minutes on camera; first-timers need longer to find the clips.",
+     "risk": {
+      "level": "low",
+      "what": "Box not closed tight or air sensor plug left loose",
+      "how_bad": "Dirty air gets in or a check-engine light; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 328i (N52 six)",
+       "spec": "BMW 13717542294 (Bosch 5528WS); listed for 328i 2007-2011, 325i/330i 2006",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Engine air filter, 335i (N54 turbo)",
+       "spec": "BMW 13717556961 (Hengst E1186L); listed for 335i 2007-2010, 335i xDrive 2009-2010",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "BMW E90 engine air filter 13717542294",
+     "skip_if": "If the airbox is cracked or you cannot open it, a shop can sort it out.",
+     "note": "The 2011 335i uses the N55, not the N54, so its filter is not covered here. The listing does not say if the 335i takes one filter or two."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "5IhM0fz996I",
+      "title": "BMW E90 Microfilter Replacement and Service Light Reset (E91,E92,E93)",
+      "channel": "Jason Carton",
+      "views": 109105,
+      "duration_s": 360,
+      "upload": "20121226",
+      "match": "Title names BMW E90/E91/E92/E93 (the whole 5th gen); same job on 328i and 335i"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: about 6 minutes in the video; description lists only an 8 mm socket and a new filter.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking the housing clips or putting the filter in backwards",
+      "how_bad": "A rattle or weak airflow; reseat it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm socket and driver",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin (micro) air filter",
+       "spec": "BMW 64319313519 (Micronair); for cars with automatic A/C (S534A); fits N52 and N54 328i/335i, 325i/330i 2006",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "BMW E90 cabin air filter 64319313519",
+     "skip_if": "If you have manual A/C, check the filter number before you buy.",
+     "note": "The same filter works on both the 328i and the 335i. The video also resets the service light."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Ez9vUDTk_fk",
+      "title": "How To Replace E90 BMW Windshield Wipers",
+      "channel": "Justin Buice",
+      "views": 140906,
+      "duration_s": 200,
+      "upload": "20190210",
+      "match": "Title says E90 BMW; description says one 19 in and one 24 in blade"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "V3: 3 minutes on camera; description calls it extremely easy.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the arm snap back on the glass",
+      "how_bad": "A cracked windshield is possible; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "One 24 in and one 19 in (sold as a set); BMW sets 61610427668 (2006-2009) and 61612159627 (2009 on)",
+       "src": [
+        "S10",
+        "S11",
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades BMW E90",
+     "skip_if": "Never. Check which blade goes on which side against your old ones.",
+     "note": "The listings give the two lengths but not which side takes which. The rear wiper blade (wagon) is not covered."
+    },
+    "battery": {
+     "video": {
+      "id": "XYUfLLE_aEc",
+      "title": "BMW 3 Series (E90, E92) Battery Replacement, Coding and Registration",
+      "channel": "SimpleCarGuy",
+      "views": 314706,
+      "duration_s": 648,
+      "upload": "20220610",
+      "match": "Title says E90/E92; description says 335i; same trunk battery job on the 328i"
+     },
+     "video_note": "Shows a 335i. Registration (coding) is needed after a swap, so you need a scan tool.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V4: video is 11 minutes and the description says it should not take more than an hour; needs a scan tool for registration.",
+     "risk": {
+      "level": "medium",
+      "what": "Skipping battery registration or coding the wrong size",
+      "how_bad": "The charging system can mis-charge and shorten the new battery's life",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "OBD scan tool that can register a BMW battery (video links several)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "AGM battery",
+       "spec": "Match your old battery's label and your owner's manual; group size not confirmed by a written source",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "AGM battery BMW 3 series",
+     "skip_if": "If you have no scan tool to register the new battery, a shop or parts store with a tool is the better call.",
+     "note": "No written source names a 3 Series battery group size, so none is listed. Check your old battery first."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "qT2NhQUmeBs",
+      "title": "BMW E90 - Front Brake Rotor and Pad Replacement - (325i, 328xi, 325xi, 328i, 128i)",
+      "channel": "FCP Euro",
+      "views": 116913,
+      "duration_s": 781,
+      "upload": "20120211",
+      "match": "Title says BMW E90, 325i, 328i, 328xi; same front job on the 335i with its own pad set"
+     },
+     "video_note": "Shows a 325i/328i-size brake. The 335i has its own pads.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 13 minutes on camera for pads and rotors with shop tools; needs a jack, stands and a torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, a missed wear sensor or a pedal that sinks",
+      "how_bad": "Brake failure, so use a torque wrench and test the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, 328i (N52)",
+       "spec": "Textar 2331301 (OE 34116780711); 328i, 328xi, 328i xDrive 2007-2011",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Front pads, 335i (N54)",
+       "spec": "Textar 2331303 (OE 34116794920); 335i 2007-2011",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Brake pad wear sensor (sold separately)",
+       "spec": "Bowa 34356792560 listed for 328i and 335i front",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "BMW E90 front brake pads Textar",
+     "skip_if": "If you have never worked on brakes or have no torque wrench, let a shop do it. Rotors are often changed with the pads.",
+     "note": "Some years are split by build date (about 09/2007, 08/2009, 09/2009), so check your door-jamb date. The pad listings do not include the wear sensor."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "adwPdshUTYg",
+      "title": "BMW E90 Spark Plug DIY(325xi, 328xi, X3, X5,528i, 328i, Z4 & More)",
+      "channel": "FCP Euro",
+      "views": 202544,
+      "duration_s": 784,
+      "upload": "20140422",
+      "match": "Description says 2006 325xi (N52, same six as the 328i); title lists 328i and 328xi"
+     },
+     "video_note": "Shows the N52 six (328i). The 335i (N54 turbo) uses different plugs: Auto Cam's video okNKRW3kW6g (5:55, 335i E90/E92/E93, 11,902 views) covers it.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: 13 minutes on camera; S6 lists a torque wrench, 16 mm plug socket with a long extension and a T47 Torx bit.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or a coil not seated all the way",
+      "how_bad": "A damaged cylinder head thread is a costly repair",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "16 mm spark plug socket with a long extension (N52)",
+       "src": [
+        "S3",
+        "S6"
+       ]
+      },
+      {
+       "t": "T47 Torx bit for the engine cover; 8 mm socket for the cowl nuts",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 328i (N52), 2006 to about 11/2009 builds",
+       "spec": "NGK PLZFR6A11S (OE 12122158253), gap 0.044 in (1.11 mm), pre-gapped; one per cylinder, six needed",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs, 328i (N52), builds from 12/2009 and 2011",
+       "spec": "Bosch FR7SPP302U (OE 12120037663), pre-gapped; one per cylinder, six needed",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs, 335i (N54 turbo), 2007-2010",
+       "spec": "Bosch ZGR6STE2 (OE 12120037244), pre-gapped 0.027 in (0.7 mm); one per cylinder, six needed",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "BMW E90 spark plugs set of 6",
+     "skip_if": "If the plugs have not been out in 100K+ miles or a plug will not turn, a shop is safer.",
+     "note": "The 335i takes a different plug than the 328i. The 2011 335i is the N55 and is not covered here. FCP's Q&A on the NGK plug gives two torque numbers, so check a service manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "TFHTvM7NEDE",
+      "title": "[DIY] Easy Headlight Bulb Replacement on a BMW 3 Series E90",
+      "channel": "Build & Drive",
+      "views": 147046,
+      "duration_s": 482,
+      "upload": "20240418",
+      "match": "Title says BMW 3 Series E90; description lists Osram H7 55W halogen bulbs"
+     },
+     "video_note": "Shows halogen H7 headlights. Xenon cars use a different low-beam bulb (see parts).",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V8: 8 minutes on camera; description says no special tools.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass or not seating the bulb and cap",
+      "how_bad": "A short bulb life or moisture in the lamp; redo it",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No special tools",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Halogen headlight bulb (2006-08 halogen cars)",
+       "spec": "H7 55W, BMW 63217160780",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "p": "Xenon cars: high beam",
+       "spec": "H7 55W, same bulb",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "p": "Xenon cars: low beam",
+       "spec": "D1S xenon (HID) bulb",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If you have xenon (HID) lights, a shop is the safer pick: D1S bulbs run on high voltage.",
+     "note": "The written bulb listing covers 2006-2008 only. 2009-2011 headlamps were not confirmed, so check your owner's manual. Coupe and convertible lamps may differ."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gvZ14RQqrM8",
+      "title": "How to Change Oil and Filter BMW 328i 2007-2011 | EASY and FUN!",
+      "channel": "2CarPros",
+      "views": 204197,
+      "duration_s": 491,
+      "upload": "20220910",
+      "match": "Title says BMW 328i 2007-2011 3.0L I6 (N52 six)"
+     },
+     "video_note": "Shows the N52 six (328i). The 335i (N54 turbo) uses the same filter, but its oil capacity was not sourced.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V9: 8 minutes on camera; description lists an oil filter socket and about 7 quarts of oil.",
+     "risk": {
+      "level": "medium",
+      "what": "Old filter O-ring left behind or the filter cap not tightened right",
+      "how_bad": "A leak or low oil can wreck the engine; check the level and look for drips",
+      "src": [
+       "S1",
+       "V9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter socket (size not stated)",
+       "src": [
+        "V9"
+       ]
+      },
+      {
+       "t": "Jack and stands or ramps; drain pan",
+       "src": [
+        "V9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit",
+       "spec": "Mann HU816X (BMW 11427953129 / 11427566327): filter, 2 O-rings, drain-plug washer; fits N52 and N54 328i/335i",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine oil, 328i (N52)",
+       "spec": "5W-30 meeting BMW Longlife-01 (LL-01); capacity about 6.5 L (the 7 L kit covers it)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 5W-30 LL-01 oil and Mann HU816X filter",
+     "skip_if": "If you cannot get the car up safely or the filter cap is stuck, a shop is cheaper than a leak.",
+     "note": "One FCP reviewer says the kit's drain-plug washer was too small, so check it. The N54 335i capacity is not given here."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs (brake caliper, plug torque)",
+     "why": "Plug torque has two conflicting written numbers (23 N-m blog, 30-31 N-m Q&A); brake torque only in videos"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Which blade (24 in or 19 in) goes on driver vs passenger",
+     "why": "No written source says"
+    },
+    {
+     "job": "battery",
+     "fact": "Written source for E90 battery group size",
+     "why": "Parts listing does not name the E90; group sizes come from the video description"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "N54 (335i) oil capacity and drain plug size",
+     "why": "No written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "N54 plug socket size",
+     "why": "Only in the Auto Cam video description"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Tools and number of filters on the 335i",
+     "why": "FCP blog page has no steps; listing does not say"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2009-2011 bulb types",
+     "why": "The written listing only covers 2006-2008"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front pad numbers for 2006 325i/330i",
+     "why": "Not listed on the pages read"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 48 (H6) 70 Ah / 94R / 49 sizes and the Bosch S6585B",
+     "why": "Only from a video description; the Bosch page does not list a 3 Series"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  "g6": {
+   "years": [
+    2012,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "FCP Euro: how to replace the engine air filter on a BMW F30/F31 (tools, 20 min, part numbers)",
+     "url": "https://www.fcpeuro.com/blog/how-to-replace-the-engine-air-filter-on-a-bmw-f30-f31-328i-330i-more",
+     "kind": "how_to"
+    },
+    "S2": {
+     "title": "FCP Euro: how to perform a BMW F30 oil change, N20 (4.5 L, cap 25 Nm, 10 mm drain plug, under 20 min)",
+     "url": "https://www.fcpeuro.com/blog/how-to-perform-a-bmw-f30-oil-change-bmw-n20-engine",
+     "kind": "how_to"
+    },
+    "S3": {
+     "title": "FCP Euro: Liqui Moly 5W30 oil change kit, Mann HU816Z filter (fitment 2012-2016 328i, N20B20A/N26B20A)",
+     "url": "https://www.fcpeuro.com/products/bmw-oil-change-kit-liqui-moly-11427640862kt-lm",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FCP Euro: BMW long-life oil specification guide (LL-01 covers almost all BMW gasoline engines)",
+     "url": "https://www.fcpeuro.com/blog/BMW-Oil-Specifications",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FCP Euro: how to replace BMW F30 spark plugs and coils, N20/N26 (23 Nm, 14 mm plug socket, 2012-2016 328i)",
+     "url": "https://www.fcpeuro.com/blog/how-to-replace-bmw-f30-spark-plugs-ignition-coils-bmw-n20-n26-engine",
+     "kind": "how_to"
+    },
+    "S6": {
+     "title": "FCP Euro: BMW ignition service kit N20/N26 (NGK SILZKBR8D8S plugs, Delphi coils; fitment list)",
+     "url": "https://www.fcpeuro.com/products/bmw-ignition-service-kit-f10-f30-n20-n26-delphi-12138616153kt2",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FCP Euro: how to replace spark plugs on a BMW N55 (14 mm thin-wall socket, 23 Nm, about 2 hours)",
+     "url": "https://www.fcpeuro.com/blog/how-to-replace-spark-plugs-bmw-n55-engine-x5-x3-335i",
+     "kind": "how_to"
+    },
+    "S8": {
+     "title": "FCP Euro: definitive guide to the BMW N55 (LL-01 oil, 6.5 L, plug interval, 2011-2015 F30/F31 335i)",
+     "url": "https://www.fcpeuro.com/blog/the-definitive-guide-to-the-bmw-n55-engine-common-faults-tech-specs-upgrades",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "FCP Euro: how to replace BMW F30 front brake pads and discs (tools and sizes, about 30 min per corner)",
+     "url": "https://www.fcpeuro.com/blog/how-to-replace-bmw-f30-front-brake-pad-disc-bmw-2-series-3-series-4-series",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "FCP Euro: how to replace low beam headlight bulbs on a BMW F30/F31 (H7 12V 55W, wheel off, about 30 min)",
+     "url": "https://www.fcpeuro.com/blog/how-to-replace-low-beam-headlight-bulbs-on-a-bmw-f30-f31-328i-330i",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "FCP Euro: BMW wiper blade set 61612241375 (24/19 inch per Q&A; fitment 2012-2018 F30 models)",
+     "url": "https://www.fcpeuro.com/products/bmw-set-of-wiper-blades-61612241375",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "FCP Euro: BMW air filter 13718511668 (fitment list; Q&A says it is the M Sport filter and does not fit B48)",
+     "url": "https://www.fcpeuro.com/products/bmw-air-filter-13718511668",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "CarCareKiosk: cabin air filter, 2013 BMW 328i 2.0L (yearly or every 20,000 miles; filter $10-30)",
+     "url": "https://www.carcarekiosk.com/video/2013_BMW_328i_2.0L_4_Cyl._Turbo_Sedan/air_filter_cabin/replace",
+     "kind": "how_to"
+    },
+    "S14": {
+     "title": "CarCareKiosk: engine air filter, 2013 BMW 328i 2.0L (yearly or every 20,000 miles)",
+     "url": "https://www.carcarekiosk.com/video/2013_BMW_328i_2.0L_4_Cyl._Turbo_Sedan/air_filter_engine/replace",
+     "kind": "how_to"
+    },
+    "S15": {
+     "title": "Wikipedia: BMW 3 Series (F30) engine table (N20 320i/328i 2012-2015, N55 335i, B58 340i 2015-2019)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "Wikipedia: BMW N20 (320i 2012-2015, 328i 2011-2016)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N20",
+     "kind": "reference"
+    },
+    "S17": {
+     "title": "Wikipedia: BMW N55 (F30 335i 2011-2015, ActiveHybrid 3 2013-2015)",
+     "url": "https://en.wikipedia.org/wiki/BMW_N55",
+     "kind": "reference"
+    },
+    "S18": {
+     "title": "Wikipedia: BMW B58 (F30 340i 2015-2019)",
+     "url": "https://en.wikipedia.org/wiki/BMW_B58",
+     "kind": "reference"
+    },
+    "S19": {
+     "title": "Wikipedia: BMW B48 (F30 320i and 330i 2015-2019)",
+     "url": "https://en.wikipedia.org/wiki/BMW_B48",
+     "kind": "reference"
+    },
+    "S20": {
+     "title": "Interstate Batteries: AGM lines and PR-code note (generic page, no BMW group size)",
+     "url": "https://www.interstatebatteries.com/",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "FCP Euro: F30 engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=-zXQhzqKiHQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NoNonsenseKnowHow: 12-17 BMW 320i/328i cabin filter (video + description, T20 Torx)",
+     "url": "https://www.youtube.com/watch?v=T8rQVX-gptU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "RANDOMFIX: BMW wiper blades 335i 328i F30 2012-2016 (video + description, no tools)",
+     "url": "https://www.youtube.com/watch?v=y46bpvZbWMo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Ultimate DIY Guy: 2012-2017 BMW F30 328i battery replacement and registration (video + description)",
+     "url": "https://www.youtube.com/watch?v=WfjlOuY7sGk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: F30 front brake pads and discs, standard brakes (video + description)",
+     "url": "https://www.youtube.com/watch?v=HZSJ1j21un8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: F30 spark plugs and coils N20/N26 (video + chapters)",
+     "url": "https://www.youtube.com/watch?v=m4rXwROtLYI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "BimmerTech: F30 headlight bulb replacement (video + description)",
+     "url": "https://www.youtube.com/watch?v=U_HUf8XLiCo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: F30 oil change, 328i (video + description)",
+     "url": "https://www.youtube.com/watch?v=hdJMKjp0AsU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "-zXQhzqKiHQ",
+      "title": "How To Replace a BMW F30 Engine Air Filter (BMW 3-Series F30 F31 320i 328i 330i xDrive & More)",
+      "channel": "FCP Euro",
+      "views": 194236,
+      "duration_s": 507,
+      "upload": "20210120",
+      "match": "Title says BMW F30/F31 320i 328i 330i; description lists 2012-2016 328i"
+     },
+     "video_note": "Shown on a 328i (N20). The 335i (N55) airbox and filter differ; check your old filter first.",
+     "difficulty": 1,
+     "minutes": [
+      15,
+      25
+     ],
+     "basis": "S1: FCP says about 20 minutes for a first-timer, 'as easy as it gets', only a flathead screwdriver. V1 runs 8.5 min.",
+     "risk": {
+      "level": "low",
+      "what": "Leaving the air-flow sensor unplugged or the cover not seated on its clamps",
+      "how_bad": "Check-engine light or unfiltered air; just redo it",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flathead screwdriver (intake tube clamp and airbox clamps)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "t": "Pick (listed by FCP)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 328i/320i with N20/N26",
+       "spec": "BMW 13718511668 (FCP lists it as the standard filter; its Q&A says M Sport cars only). FCP also links a Mahle LX20773 as the M-Division filter. Match your old filter",
+       "src": [
+        "S1",
+        "S12",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2016-2018 B48 and 335i/340i",
+       "spec": "Not sourced. FCP Q&A says 13718511668 does not fit a B48 car",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "BMW F30 328i engine air filter 13718511668",
+     "skip_if": "Rarely; if the cover will not seat or the sensor plug is stiff, stop and look it up first.",
+     "note": "BMW's own N55 interval: filter at 15,000 miles then every third oil change (S8). CarCareKiosk says yearly or 20,000 miles (S14)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "T8rQVX-gptU",
+      "title": "'12-'17 BMW 320i, 328i, 428i, M4, etc CABIN FILTER Replacement FAST 3 and 4 series",
+      "channel": "NoNonsenseKnowHow",
+      "views": 86489,
+      "duration_s": 130,
+      "upload": "20180815",
+      "match": "Title says '12-'17 320i/328i (F30 years); description lists a T20 Torx bit"
+     },
+     "video_note": "Covers the F30 3 and 4 Series; the video is 2 minutes. The filter sits behind the glovebox.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: the video does it in about 2 minutes and the description asks for a T20 Torx bit. S13: CarCareKiosk lists the filter at $10-30, change yearly or every 20,000 miles.",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a plastic trim clip or putting the filter in backwards",
+      "how_bad": "A few dollars of clips; redo it",
+      "src": [
+       "V2",
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "T20 Torx bit (from the video description)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (BMW microfilter)",
+       "spec": "Part number not sourced in writing; match the old one or the eBay fitment for your year",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "BMW F30 328i cabin air filter microfilter",
+     "skip_if": "If the glovebox will not release or clips are broken, a shop does it in minutes.",
+     "note": "Two filter types exist (plain or charcoal); not sourced, so no part number is given."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "y46bpvZbWMo",
+      "title": "How To Change BMW Wiper Blades 335i 328i F30 435i 428i F32 2012-2016",
+      "channel": "RANDOMFIX",
+      "views": 71933,
+      "duration_s": 163,
+      "upload": "20180124",
+      "match": "Title says 335i 328i F30 2012-2016; description: no tools needed"
+     },
+     "video_note": "Covers up to 2016. FCP's fitment page (S11) lists the same set through 2018.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: description says no tools needed and the video is under 3 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap down on the glass",
+      "how_bad": "A cracked windshield is possible; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade set (driver + passenger)",
+       "spec": "FCP set 61612241375 lists 24 in and 19 in for the left-hand-drive set; FCP does not say which side is which, so measure your old blades",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades BMW F30",
+     "skip_if": "Rarely. If the arm will not lift to the service position, use the car's wiper-service mode first.",
+     "note": "Right-hand-drive cars use a different set (S11). Rear wiper size on the wagon and GT is not sourced."
+    },
+    "battery": {
+     "video": {
+      "id": "WfjlOuY7sGk",
+      "title": "2012-2017 BMW F30 328i Battery Replacement & Registration",
+      "channel": "Ultimate DIY Guy",
+      "views": 44677,
+      "duration_s": 773,
+      "upload": "20240327",
+      "match": "Title says 2012-2017 F30 328i"
+     },
+     "video_note": "Shown on a 2016 328i; battery is in the trunk. The new battery must be registered with the car.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V4: the video runs 13 min, with registration at 9:16, and needs BimmerCode and BimmerLink to register.",
+     "risk": {
+      "level": "medium",
+      "what": "Skipping battery registration, or a dead battery that triggers fault messages",
+      "how_bad": "Wrong charging, early death of the new battery, or warning lights; registration needs a scan app",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Metric socket set (sizes not sourced in writing)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "OBD adapter + BimmerCode/BimmerLink app to register the battery",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, trunk-mounted",
+       "spec": "Group size: one video description says H8 (not confirmed in writing, see dropped). Interstate sells AGM (MTZ) lines; match type to the old battery",
+       "src": [
+        "V4",
+        "S20"
+       ]
+      }
+     ],
+     "ebay_q": "BMW F30 328i battery AGM",
+     "skip_if": "If you have no scan app/adapter, have the shop register it; skipping registration shortens battery life.",
+     "note": "Group size H8 is from the video description only; check the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HZSJ1j21un8",
+      "title": "BMW F30 Front Brake Pad & Disc Replacement DIY (BMW 2-Series, 3-Series, & 4-Series)",
+      "channel": "FCP Euro",
+      "views": 237384,
+      "duration_s": 597,
+      "upload": "20210412",
+      "match": "Title says BMW F30; description says standard brakes on a 328i xDrive"
+     },
+     "video_note": "Shows the standard front brakes. M Sport and 340i big-brake cars differ (FCP has a separate M Sport video).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S9: FCP says about 30 minutes per corner with simple hand tools; V5 runs 10 min. Needs jack stands and a torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, caliper left hanging by the hose, or forgetting the pad wear sensor",
+      "how_bad": "Brake failure or a torn hose; this is safety critical",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket (lug bolts)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "18 mm socket (caliper bracket bolts)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "6 mm hex bit socket (rotor set screw)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "8 mm hex bit socket (guide pins)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "Caliper compressor, torque wrench, jack stands",
+       "src": [
+        "S9",
+        "V5"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Caliper guide pins",
+       "spec": "28 Nm. FCP also prints '12 lbf-ft', which does not match 28 Nm; trust the Nm and confirm in the manual",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pad set + pad wear sensor",
+       "spec": "FCP used TRW ceramic pads, Zimmermann rotor 34116792219, wear sensor 34356792289 (standard front brakes)",
+       "src": [
+        "V5",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "BMW F30 328i front brake pads rotors",
+     "skip_if": "No jack stands or torque wrench, or M Sport/340i brakes: use a shop.",
+     "note": "Bracket-bolt and lug torques are not given: FCP's article contradicts itself (see dropped). Check the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "m4rXwROtLYI",
+      "title": "BMW 3 Series - F30 Spark Plug & Ignition Coil Replacement DIY (BMW N20/N26 Ignition Service)",
+      "channel": "FCP Euro",
+      "views": 167730,
+      "duration_s": 553,
+      "upload": "20210218",
+      "match": "Title says F30 and N20/N26; kit lists 2012-2016 328i"
+     },
+     "video_note": "N20/N26 4-cylinder only (2012-2016 328i/320i). The 335i (N55) and 2016-2018 B48/B58 cars are different jobs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6 runs 9 min with chapters for cover, strut brace, plugs and coils. S5: article says set aside about 45 minutes. S7: N55 plugs take about 2 hours.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or leaving a coil not fully seated",
+      "how_bad": "Damaged cylinder head thread; misfire",
+      "src": [
+       "S5",
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (cowl and cover fasteners)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "E18 socket (strut brace)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "14 mm thin-wall 12-point plug socket + extension",
+       "src": [
+        "S5",
+        "S7"
+       ]
+      },
+      {
+       "t": "Torque wrench, flathead screwdriver, plug installation tool",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Spark plugs (N20/N26 and N55)",
+       "spec": "23 Nm (17 lbf-ft)",
+       "src": [
+        "S5",
+        "S7"
+       ]
+      },
+      {
+       "what": "Strut brace bolts (N20/N26)",
+       "spec": "56 Nm (41 lbf-ft) plus 90 degrees",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Plugs, N20/N26 328i/320i",
+       "spec": "NGK SILZKBR8D8S (FCP kit with 4 Delphi coils); sold pre-gapped",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Plugs, N55 335i",
+       "spec": "Bosch OE plugs (part number not confirmed in writing); M3/M4 plug is one step colder",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Plugs, B48 (2016-2018 320i/330i) and B58 (340i)",
+       "spec": "Not sourced; do not buy from this card",
+       "src": []
+      }
+     ],
+     "ebay_q": "NGK SILZKBR8D8S spark plug",
+     "skip_if": "If your car is a 335i (about 2 hours, intake pipe off) or has 100K+ miles on the original plugs, a shop is safer.",
+     "note": "N20: the kit includes coils; FCP says replace plugs about every 100,000 miles. N55: BMW says 60,000 miles (S8)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "U_HUf8XLiCo",
+      "title": "BMW F30 Headlight Bulb Replacement",
+      "channel": "BimmerTech",
+      "views": 304148,
+      "duration_s": 176,
+      "upload": "20210201",
+      "match": "Title says BMW F30; description says it covers the F30's halogen headlight bulbs"
+     },
+     "video_note": "Halogen headlights only. Cars with xenon or LED headlights do not use this bulb.",
+     "difficulty": 3,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "S10: FCP says both bulbs in no more than half an hour, wheel off. V7 runs about 3 min.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the new bulb glass or the bulb not seating right",
+      "how_bad": "A bulb that dies early; a new $11-25 bulb",
+      "src": [
+       "S10",
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and 17 mm lug socket (wheel comes off)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Flathead screwdriver",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Torque wrench for the wheel (wheel torque not given, see dropped)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low-beam bulb, halogen cars",
+       "spec": "H7, 12V 55W (BMW 63217160781 linked by FCP)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "High beam, fog, xenon and LED cars",
+       "spec": "Not sourced",
+       "src": []
+      }
+     ],
+     "ebay_q": "H7 headlight bulb BMW 3 series F30",
+     "skip_if": "If your car has xenon or LED headlights, skip DIY; those are not a plain bulb swap.",
+     "note": "Many US F30s have halogen low beams; xenon was optional. Check that yours is halogen."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "hdJMKjp0AsU",
+      "title": "BMW F30 Oil Change DIY - (BMW 320i, 328i, 335i, & More)",
+      "channel": "FCP Euro",
+      "views": 391423,
+      "duration_s": 617,
+      "upload": "20210208",
+      "match": "Title says BMW F30; description says it is done on a 328i; kit fits 2012-2016 328i"
+     },
+     "video_note": "Shown on a 328i (N20). The 335i (N55) has a different capacity; B48/B58 not covered.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S2: FCP says under 20 minutes to drain and fill with the right cap socket, plus 10-15 for warm-up and level check; V8 runs 10 min.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening the plastic-threaded drain plug or cracking the filter cap",
+      "how_bad": "A stripped housing or a leak; a repair bill",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm hex wrench or bit (drain plug)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "t": "BMW oil filter cap socket (size not stated by FCP)",
+       "src": [
+        "S2",
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, rags, flat blade screwdriver, pick, jack stands",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Oil filter cap",
+       "spec": "25 Nm (18 lbf-ft)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine oil, N20/N26 328i/320i",
+       "spec": "5W-30 synthetic (Liqui Moly Special Tec LL kit); 4.5 L change per FCP; the kit's 5 L jug covers it; BMW LL-01 class",
+       "src": [
+        "S2",
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter, N20/N26",
+       "spec": "Mann HU816Z (OE number 11427640862), cap-style cartridge",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil, N55 335i",
+       "spec": "LL-01 or LL-01 FE, 0W-30 or 5W-30 for M0 engines, 6.5 L (6.9 qt)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil, 2016-2018 B48 and 340i B58",
+       "spec": "Not sourced; check the owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "BMW N20 oil change kit 5W30 LL-01 HU816Z",
+     "skip_if": "If you cannot jack the car safely or reach the cap, a shop oil change is cheap.",
+     "note": "Check the level in iDrive after warming up. FCP's service interval is about 7,500 miles."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Group size H8",
+     "why": "Only in a video description (Ultimate DIY Guy); no written source loaded, so kept as a note, not a spec"
+    },
+    {
+     "job": "battery",
+     "fact": "Socket sizes and terminal torque",
+     "why": "No written source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Filter part numbers, interval specific to BMW",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket bolt and lug bolt torques",
+     "why": "FCP brake article says 50 Nm + 90 degrees in the list but 110 Nm in the steps; lug torque 120 Nm there vs 140 Nm in FCP's headlight article. Conflicting, so dropped"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque",
+     "why": "FCP article says 8 Nm max; FCP kit page says 6 Nm; they disagree"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity and viscosity for B48 (2016-2018) and B58 (340i)",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "N20 LL-01 approval stated directly",
+     "why": "FCP's guide says LL-01 covers almost all BMW gasoline engines; N20 not named, so worded as class only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap for N20 and N55; B48/B58 plug part and torque",
+     "why": "No written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam, fog and xenon bulb types; wheel torque",
+     "why": "No written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver vs passenger length and rear wiper size",
+     "why": "FCP page gives 24/19 in without sides"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "N55, B48 and B58 filter numbers",
+     "why": "No written source"
+    },
+    {
+     "job": "all",
+     "fact": "Haynes, Bosch, NGK, AutoZone, Interstate BMW-specific pages",
+     "why": "Pages 404, 403 or dynamic; WebSearch budget was exhausted"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "BMW part number 13718507320",
+     "why": "Not found on any cited FCP page"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Bosch N55 plug number 12120037580",
+     "why": "Not confirmed in the cited article text; link only"
+    },
+    {
+     "job": "battery",
+     "fact": "H8 in eBay search",
+     "why": "Group size is from a video description only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 46,
+    "removed": 3,
+    "fixed": 4
+   }
+  },
+  "g7": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NGK 94201 spark plug page at FCP Euro (gap, 12x1.25, 14 mm 12-pt, 23+/-3 Nm; lists B46 330i 2017-2019, B58 340i/440i/M240i, no G20 M340i)",
+     "url": "https://www.fcpeuro.com/products/bmw-silzkgr8b8s-spark-plug-ngk-94201",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FCP Euro Hengst E4980LC cabin air filter (OE 64119382885/86; 330i 2019-2026, M340i 2020-2026)",
+     "url": "https://www.fcpeuro.com/products/bmw-cabin-air-filter-hengst-e4980lc",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FCP Euro Hengst E1778L engine air filter (OE 13718580428; 330i B46 2019-2024, B48 2025-26)",
+     "url": "https://www.fcpeuro.com/products/air-filter-hengst-e1778l",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FCP Euro Odyssey 48-720 battery page (group 48 / H6, AGM, 760 CCA; page lists only old BMWs, no G20 fitment)",
+     "url": "https://www.fcpeuro.com/products/automotive-battery-group-48-odyssey-48-720",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FCP Euro Zimmermann/ATE front brake kit 330x24 mm (330i 2019-2024; not for M Sport brakes)",
+     "url": "https://www.fcpeuro.com/products/bmw-brake-kit-zimmermann-34106880072kt",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Wikipedia: BMW 3 Series (G20) (full LED standard, LaserLight optional, facelift 2022)",
+     "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(G20)",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: cabin filter, G20 330i (video + description)",
+     "url": "https://www.youtube.com/watch?v=1sMfRYGuWH8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: engine air filter, G20 330i (video + description)",
+     "url": "https://www.youtube.com/watch?v=APiPON78y5I",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: wiper blades, G20 330i (video + description)",
+     "url": "https://www.youtube.com/watch?v=2eeaqW6hel8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FCP Euro: battery, G20 330i (video + description)",
+     "url": "https://www.youtube.com/watch?v=uCj6WDP1jy8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: front pads and rotors, G20 330i (video + description)",
+     "url": "https://www.youtube.com/watch?v=3uebF_sHgYw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: coils and spark plugs, G20 330i B48 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Go3s18ZTFFQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FCP Euro: oil change and filter, G20 330i B48 (video + description)",
+     "url": "https://www.youtube.com/watch?v=e9Tef0Tr9yk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "APiPON78y5I",
+      "title": "BMW 330i Engine Air Filter Replacement DIY (2019-Present BMW G20 330i, 330e, 430i)",
+      "channel": "FCP Euro",
+      "views": 28490,
+      "duration_s": 220,
+      "upload": "20241108",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": "Video shows the 330i; the M340i has a different engine, so check yours.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: video runs 3:40, the swap is about 2 min; description says BMW interval is 30,000-45,000 mi",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped fully shut",
+      "how_bad": "Unfiltered air or a rattle; redo the clips",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video has a Tools Needed chapter; sizes not listed)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hengst E1778L, OE 13718580428 (page lists 330i and 330i xDrive 2019-2026)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 330i engine air filter 13718580428",
+     "skip_if": "Never. If the airbox looks cracked, a shop should look.",
+     "note": "Match the number on your old filter; the M340i has a different engine and filter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "1sMfRYGuWH8",
+      "title": "BMW 330i Cabin Filter Replacement DIY (2019-Present BMW G20 330i, 330e, 340i, M340i)",
+      "channel": "FCP Euro",
+      "views": 64588,
+      "duration_s": 238,
+      "upload": "20241107",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V1: video is 4 min with a short tools list",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a plastic trim clip under the cowl",
+      "how_bad": "A few dollars for a clip",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video has a Tools Needed chapter; sizes not listed)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hengst E4980LC, OE 64119382885 / 64119382886 (330i 2019-2026; M340i 2020-2026)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 330i cabin air filter 64119382885",
+     "skip_if": "If the cowl panel is cracked or you cannot reach the housing, a shop does it fast.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "2eeaqW6hel8",
+      "title": "BMW 330i Wiper Blade Replacement DIY (2019-Present BMW G20 330i, M340i, 330e, G22 430i, M440i)",
+      "channel": "FCP Euro",
+      "views": 58910,
+      "duration_s": 384,
+      "upload": "20241203",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V3: video is 6:24 and includes a wiper service position step",
+     "risk": {
+      "level": "low",
+      "what": "Letting the arm snap back onto the glass",
+      "how_bad": "A cracked windshield is hundreds of dollars",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools or basic hand tools (video has a Tools Needed chapter)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Lengths not confirmed in writing (the FCP video description names Bosch 24 in and 19 in blades)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 330i wiper blades",
+     "skip_if": "Never. Put the arms in service position and pad the glass.",
+     "note": "Driver/passenger lengths left unconfirmed: no written fitment chart loaded."
+    },
+    "battery": {
+     "video": {
+      "id": "uCj6WDP1jy8",
+      "title": "BMW 330i Battery Replacement DIY (2019-Present BMW G20 330i, M340i, G22 430i, M440i)",
+      "channel": "FCP Euro",
+      "views": 65009,
+      "duration_s": 487,
+      "upload": "20241210",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V4: 8 min video plus a battery registration (coding) step the description says takes a few minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Skipping the battery registration step",
+      "how_bad": "Charging problems or a shorter battery life",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools plus a way to register the battery (video covers New Battery Adaptation)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) AGM; FCP's video uses an Odyssey 48-720 (760 CCA) on a G20 330i; match your old battery",
+       "src": [
+        "S4",
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "BMW group 48 AGM battery",
+     "skip_if": "If you have no way to register the new battery, have a shop do it.",
+     "note": "Group size comes from the FCP video's parts link and the Odyssey page; no written G20 fitment chart loaded. Registration tool name left out."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "3uebF_sHgYw",
+      "title": "BMW 330i Front Brake Rotor & Pad Replacement DIY (2019-Present BMW G20 330i, 330e, G22 430i, xDrive)",
+      "channel": "FCP Euro",
+      "views": 56601,
+      "duration_s": 847,
+      "upload": "20241207",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      120,
+      240
+     ],
+     "basis": "V5: 14 min video; its description says a couple of hours if you take your time",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the new wear sensor or the hardware",
+      "how_bad": "Noisy or poorly seated pads; brakes are safety-critical",
+      "src": [
+       "V5",
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, stands and basic hand tools (video has a Tools Needed chapter)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads and rotors",
+       "spec": "Kit: Zimmermann rotors 330x24 mm, ATE pads, wear sensor; not for M Sport brakes (330i 2019-2024)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 330i front brake pads rotors kit",
+     "skip_if": "If you have not done brakes before or have M Sport brakes, use a shop.",
+     "note": "Bolt and wheel torques left out: no written source loaded. Follow BMW service data."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Go3s18ZTFFQ",
+      "title": "BMW 330i Ignition Coil & Spark Plug Replacement DIY (2019-Present BMW G20 330i, G22 430i B48 Engine)",
+      "channel": "FCP Euro",
+      "views": 45223,
+      "duration_s": 473,
+      "upload": "20241201",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": "Video is the 4-cyl 2.0L 330i; the M340i 6-cyl is a different job.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 8 min video; plugs and coils sit on top of the engine",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug",
+      "how_bad": "A damaged head thread is a major repair",
+      "src": [
+       "V6",
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, 14 mm 12-point hex; torque wrench",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "part": "Spark plug",
+       "value": "23 +/- 3 Nm (about 17 lbf-ft)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "NGK 94201, 12x1.25 mm thread, pre-gapped .030 in (0.76 mm); FCP says do not regap",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK 94201 spark plug BMW",
+     "skip_if": "If the plugs have 100K+ miles on them or you have no torque wrench, use a shop.",
+     "note": "NGK page lists the B46 330i only to 2019 and B48 only for hybrids; the FCP video links this plug for the G20 B48. Check your engine code. A buyer reported .035 in out of the box, so check the gap."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "Not a bulb job: G20 headlights are sealed LED units, so there is no bulb how-to.",
+     "difficulty": 5,
+     "minutes": [
+      0,
+      0
+     ],
+     "basis": "S6: Wikipedia says full LED headlights are standard and LaserLight is optional",
+     "risk": {
+      "level": "high",
+      "what": "Taking off the bumper and headlight to replace a lamp unit",
+      "how_bad": "A shop job; the lamp is a sealed unit",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "BMW 330i headlight",
+     "skip_if": "Any headlight failure: take it to BMW or a body shop.",
+     "note": "LED/laser headlights with no replaceable bulb (LED standard, LaserLight optional; 2022 facelift uses adaptive LED)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "e9Tef0Tr9yk",
+      "title": "BMW 330i Oil Change & Filter Replacement DIY (2019-Present BMW G20 330i, 330e, B48 Engine)",
+      "channel": "FCP Euro",
+      "views": 92555,
+      "duration_s": 648,
+      "upload": "20241102",
+      "match": "Title says 2019-Present BMW G20 330i; FCP Euro pro DIYer on a G20"
+     },
+     "video_note": "Video is the 330i; the M340i has a different engine and oil capacity.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V7: 11 min video, including the service light reset",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket or a loose drain plug or filter cap",
+      "how_bad": "An oil leak, or engine damage if it runs low",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools, drain pan (video has a Tools Needed chapter)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil change kit",
+       "spec": "Oil grade and capacity not in a loaded written source; use the owner's manual",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "BMW 330i oil change kit",
+     "skip_if": "If you cannot get the car safely off the ground, use a shop.",
+     "note": "Oil spec, capacity, filter number and drain plug torque dropped (no written source loaded)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Driver and passenger lengths",
+     "why": "no written source (only a video description)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil spec, capacity, filter number, drain plug torque",
+     "why": "no written source loaded; search budget used up"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and wheel torque",
+     "why": "no written source"
+    },
+    {
+     "job": "all",
+     "fact": "Exact tool sizes",
+     "why": "video tool lists not in descriptions or captions"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Exact G20 B48 fitment for NGK 94201 in written form",
+     "why": "NGK page fitment list stops at 2019 for the 330i; only the video links it"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 0,
+    "fixed": 8
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    300
+   ],
+   [
+    50000,
+    600
+   ],
+   [
+    100000,
+    950
+   ],
+   [
+    150000,
+    1150
+   ],
+   [
+    200000,
+    1350
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

@@ -1,0 +1,4037 @@
+{
+ "model": "mazda3",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g4",
+   "label": "4th generation (BP)",
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NHTSA recalls for 2019 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2019",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls for 2020 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2020",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls for 2021 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2021",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls for 2024 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2024",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls for 2025 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2025",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA complaints for 2019 Mazda3 (74 filed)",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=mazda3&modelYear=2019",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "Cars.com 2019 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2019/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Cars.com 2021 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2021/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "Cars.com 2024 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2024/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Kelley Blue Book 2021 Mazda3",
+     "url": "https://www.kbb.com/mazda/mazda3/2021/",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "Mazda USA newsroom: 2024 Mazda3",
+     "url": "https://news.mazdausa.com/2024-Mazda3",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "Mazda USA newsroom: 2025 Mazda3",
+     "url": "https://news.mazdausa.com/2025-Mazda3",
+     "kind": "manufacturer"
+    },
+    "S13": {
+     "title": "IIHS Top Safety Picks 2019: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2019/all/mazda",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "IIHS Top Safety Picks 2021: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2021/all/mazda",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "IIHS Top Safety Picks 2022: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2022/all/mazda",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "IIHS Top Safety Picks 2024: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2024/all/mazda",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "IIHS Top Safety Picks 2025: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2025/all/mazda",
+     "kind": "government"
+    },
+    "S18": {
+     "title": "EPA fueleconomy.gov: 2019 Mazda3 4-door 2WD",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/41301",
+     "kind": "government"
+    },
+    "S19": {
+     "title": "Mazda USA: Warranty",
+     "url": "https://www.mazdausa.com/owners/warranty",
+     "kind": "manufacturer"
+    },
+    "S20": {
+     "title": "Mazda USA: Service FAQ",
+     "url": "https://www.mazdausa.com/owners/service",
+     "kind": "manufacturer"
+    },
+    "S21": {
+     "title": "Mazda3 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mazda3",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base / Select / Preferred / Premium packages",
+     "years": [
+      2019,
+      2023
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl 186 hp"
+     ],
+     "adds": [
+      "Three packages (Select, Preferred, Premium) over the base car",
+      "Manual only on the top hatchback",
+      "AWD optional"
+     ],
+     "src": [
+      "S7",
+      "S21"
+     ]
+    },
+    {
+     "name": "2.5 Turbo / Turbo Premium Plus",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L turbo 4-cyl 250 hp (227 hp on 87 octane)"
+     ],
+     "adds": [
+      "Standard AWD",
+      "Automatic only",
+      "Premium Plus adds Bose audio, 360 view and Traffic Jam Assist (2024)"
+     ],
+     "src": [
+      "S8",
+      "S11"
+     ]
+    },
+    {
+     "name": "2.5 S",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl 191 hp"
+     ],
+     "adds": [
+      "Blind spot monitoring, rear cross-traffic alert and rear door alert standard (2024)",
+      "8.8 in display (Mazda Connect)",
+      "Hatchback base 2.5 S added for 2025"
+     ],
+     "src": [
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "name": "2.5 S Select Sport / Preferred",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl 191 hp"
+     ],
+     "adds": [
+      "Select Sport new for 2024",
+      "Preferred adds power moonroof, heated seats, power driver seat",
+      "Alexa built-in on Select Sport and up (2025)"
+     ],
+     "src": [
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "name": "2.5 S Carbon Edition",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl 191 hp"
+     ],
+     "adds": [
+      "AWD",
+      "Wireless CarPlay and Android Auto, Qi wireless charging"
+     ],
+     "src": [
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "name": "2.5 S Premium (hatchback, 6-speed manual)",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl 191 hp"
+     ],
+     "adds": [
+      "Only trim with the 6-speed manual",
+      "Front-wheel drive",
+      "Bose 12-speaker audio"
+     ],
+     "src": [
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "name": "2.5 Carbon Turbo",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Turbo with standard AWD",
+      "Carbon Turbo is new for 2024",
+      "10.25 in display (all 2024 Turbo models)",
+      "Wireless CarPlay and Android Auto, Qi charging"
+     ],
+     "src": [
+      "S11",
+      "S12"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2.5 S Preferred (2024-25)",
+     "line": "Preferred is where the power moonroof, heated seats and power driver seat start in the 2024-25 lineup",
+     "src": [
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "pick": "Turbo (2021+)",
+     "line": "The turbo gives 250 hp on premium and standard AWD, but reviewers say the higher trims get pricey",
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "pick": "Any 2024-25",
+     "line": "Blind spot monitoring and rear cross-traffic alert are standard from 2024, not an add-on",
+     "src": [
+      "S11"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 13,
+     "hatchback": 20
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 183.5,
+     "hatchback": 175.6
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any source opened",
+    "awd": true,
+    "awd_note": "Optional from 2019 on the 2.5; standard on turbo and on Carbon Edition (2024-25)",
+    "latch": null,
+    "src": {
+     "seats": [
+      "S7"
+     ],
+     "cargo_cuft": [
+      "S10"
+     ],
+     "length_in": [
+      "S21"
+     ],
+     "awd": [
+      "S7",
+      "S8",
+      "S11"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Mazda gives no schedule on its web pages; it says timing depends on the model, driving and temperature, so use the owner's manual",
+    "minder_src": [
+     "S20"
+    ],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Recall: false automatic emergency braking (Smart Brake System stops the car for no reason)",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Sudden hard braking with nothing ahead; 9 NHTSA complaints on the 2019 car cite it",
+      "src": [
+       "S1",
+       "S2",
+       "S6"
+      ]
+     },
+     {
+      "what": "Recall: software error can stall the engine (19V497)",
+      "years": [
+       2019
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Stall or loss of power; check the recall was done",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Recall: wheel lug nuts may loosen (19V425)",
+      "years": [
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Wheel wobble or noise; confirm the recall is closed",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Recall: front brake caliper bolts not tightened (20V346)",
+      "years": [
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Brake noise, reduced braking, wheel drag",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Recall: tire valve can leak air (21V101)",
+      "years": [
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Tire that keeps losing air",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Recall: forward camera fault can disable emergency braking and lane-keep (24V649)",
+      "years": [
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Driver-assist warning lights; camera replaced free",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Recall: low battery can switch off the air bags (25V357)",
+      "years": [
+       2024,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Air bag light or error code; dealer reprograms the unit free",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Owner complaints: driver-assist systems cutting out, brake and electrical issues (individual reports, not confirmed defects)",
+      "years": [
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Check that all driver-assist systems work on a test drive",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for the 2019-20 hatchback (sedan only with front crash prevention, 2019)",
+     "years": [
+      2019,
+      2020
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ for both bodies: 2021-22 and 2024-25 model years",
+     "years": [
+      2021,
+      2022,
+      2024,
+      2025
+     ],
+     "src": [
+      "S14",
+      "S15",
+      "S16",
+      "S17"
+     ]
+    },
+    {
+     "line": "Cars.com: delightfully athletic handling and a premium-feeling cabin",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Kelley Blue Book 2021: superb ride and handling, quiet cabin, owner reliability 4.2 of 5",
+     "years": [
+      2021
+     ],
+     "src": [
+      "S10"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids, oil spec, spark plug and timing drive type",
+     "why": "Mazda owner's manual and maintenance PDFs not reachable (Mazda pages 404 or need a vehicle picker); not guessed"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "no source found (reviews only say the back seat is snug)"
+    },
+    {
+     "fact": "Sedan length 183.5 in / hatchback 175.6 in",
+     "why": "only from Wikipedia (reference); low confidence"
+    },
+    {
+     "fact": "Cargo 13.2 / 20.1 cu ft",
+     "why": "KBB says about 13 (sedan) and about 20 (hatchback); file now shows the rounded values"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "2.0 L engine (155 hp)",
+     "why": "Cars.com and KBB list it, but Wikipedia says not sold in the US and EPA lists only 2.5 L for 2019; left out"
+    },
+    {
+     "fact": "Horsepower 186 vs 191",
+     "why": "Cars.com/Wikipedia say 186 hp, Mazda 2024-25 releases say 191 hp; kept Mazda for 2024-25, 186 for 2019-23"
+    },
+    {
+     "fact": "2019 mpg: Cars.com says 26/35 FWD, EPA says 27/36",
+     "why": "kept EPA"
+    },
+    {
+     "fact": "NHTSA star ratings",
+     "why": "NHTSA lists the 2019 as Not Rated; Cars.com says 5 of 5 for 2021 and 2024, not verified on NHTSA"
+    },
+    {
+     "fact": "Recalls for 2022-2023 model years",
+     "why": "NHTSA API returned 400 for those years; 23V718 (rear camera software) is listed for 2024 only per the 2024 query"
+    },
+    {
+     "fact": "Edmunds, Car and Driver, NHTSA website ratings page",
+     "why": "blocked (403) or unavailable; dropped"
+    },
+    {
+     "fact": "Exact trim names for 2022-2023",
+     "why": "no source beyond the Select/Preferred/Premium packages and Turbo"
+    },
+    {
+     "fact": "Press spec decks (2019, 2024, 2025)",
+     "why": "2019 deck 404; 2024 deck is an image-only PDF with no extractable text"
+    },
+    {
+     "fact": "IIHS award for the 2023 model year",
+     "why": "IIHS pages checked cover 2021-22 and 2024-25 only; 2023 removed from praise"
+    },
+    {
+     "fact": "Other 2019 recalls (19V514 head restraint, 19V558 mirror, 19V363 indicator lights) and 2024 recall 23V718 camera software",
+     "why": "real NHTSA recalls, not listed by the builder; reviewer did not add them"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation (BM/BN)",
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2016 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2016/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com 2017 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2017/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2014 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2014/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Wikipedia: Mazda3 (third generation section)",
+     "url": "https://en.wikipedia.org/wiki/Mazda3",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "IIHS 2014 Top Safety Picks: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2014/all/mazda",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS 2016 Top Safety Picks: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2016/all/mazda",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS 2018 Top Safety Picks: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2018/all/mazda",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls for 2016 Mazda3 (api.nhtsa.gov)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2016",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "i SV (2014-15) / Sport (2016-18 base)",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 155 hp"
+     ],
+     "adds": [
+      "Base trim; SV was sedan only (2014-15)",
+      "Backup camera standard for 2016 (S1)",
+      "Sport and up: Bluetooth, cruise, wheel audio controls"
+     ],
+     "src": [
+      "S3",
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "i Sport (2014-15)",
+     "years": [
+      2014,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 155 hp"
+     ],
+     "adds": [
+      "Steering-wheel audio controls",
+      "Bluetooth and streaming audio",
+      "Cruise control"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "i Touring / Touring",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 155 hp"
+     ],
+     "adds": [
+      "Blind-spot warning on Touring and Grand Touring (2014 listing)",
+      "2017: 7-inch screen and two USB ports (standard across trims)"
+     ],
+     "src": [
+      "S3",
+      "S2"
+     ]
+    },
+    {
+     "name": "s Touring / Touring 2.5",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl, 184 hp"
+     ],
+     "adds": [
+      "184 hp engine in place of 155 hp",
+      "Real leather on s trims (2014)",
+      "2017: named Touring 2.5 on Cars.com"
+     ],
+     "src": [
+      "S3",
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "Grand Touring (i or s)",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 155 hp",
+      "2.5 L 4-cyl, 184 hp"
+     ],
+     "adds": [
+      "Top trim",
+      "Optional i-ELOOP energy system (2014 s Grand Touring, with $1,600 Technology Package)",
+      "2017: Bose audio optional; adaptive cruise and heated front seats available on higher trims"
+     ],
+     "src": [
+      "S3",
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Touring (2.0 L)",
+     "line": "Touring and up add blind-spot warning (2014 listing); backup camera is standard from 2016",
+     "src": [
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "pick": "2.5 L trims (s Touring / Touring 2.5)",
+     "line": "The 2.5 L makes 184 hp against 155 hp for the 2.0 L; Cars.com lists transmission gearing that makes for slow starts as a drawback of the 2016 car overall, and 2017 mpg is lower on the 2.5 trims (about 25-26 city / 33-35 hwy)",
+     "src": [
+      "S1",
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.4,
+     "hatchback": 20.2
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 180.3,
+     "hatchback": 175.6
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in sources opened",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S4"
+     ],
+     "tow_lbs": [],
+     "awd": [],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Mazda publishes a fixed-interval maintenance schedule in the warranty and maintenance booklet; no interval could be opened, so none is listed.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Fuel tank inlet check valve weld can fail and leak fuel (recall 16V684); 2016 tanks can also leak at the recirculation pipe weld (16V685)",
+      "years": [
+       2014,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell; check VIN for open recalls 16V684 (built Jan 4 2014-Sep 18 2015) and 16V685 (2016 cars, Sep 24-Oct 16 2015)",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Fuel tank shut-off valve can let fuel into the emissions system (recall 15V621)",
+      "years": [
+       2015,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Fuel leak or engine stall; built May-Aug 2015; check VIN",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Water can corrode the parking brake actuator shaft so it binds (recall 17V393)",
+      "years": [
+       2014,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Parking brake not fully engaging or releasing",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Windshield wiper relay defect can stop the wipers (recall 19V272)",
+      "years": [
+       2016,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Wipers not working; check VIN for open recall",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Rearview camera may flicker or distort (recall 23V487)",
+      "years": [
+       2014,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Flickering or distorted backup camera image; check VIN",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for the 2014 sedan and hatchback (with optional front crash prevention, built after Oct 2013)",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick+ for the 2016 sedan and hatchback (with optional front crash prevention)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for the 2018 sedan and hatchback (with specific headlights)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "NHTSA overall 5 of 5 stars (2016, as shown by Cars.com)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com lists fuel economy up to 30 city / 41 highway mpg (2016 manual i Sport/i Touring)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids, timing chain statement (oil, plugs, brake fluid, coolant)",
+     "why": "Mazda schedule PDFs returned 404; web search budget exhausted. Skyactiv engines use a chain (not sourced here)"
+    },
+    {
+     "fact": "Rear legroom, LATCH layout",
+     "why": "no source opened (Cars.com seat check 404)"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Sedan and hatchback length figures",
+     "why": "Wikipedia gave 4,580 mm sedan / 4,460 mm hatch (about 180.3 / 175.6 in, converted); no manufacturer sheet opened"
+    },
+    {
+     "fact": "NHTSA complaints, investigations, TSBs",
+     "why": "nhtsa.gov pages returned 403, dropped; only the recalls API worked"
+    },
+    {
+     "fact": "Hatchback as a trim body for SV and 2016 trim names",
+     "why": "Cars.com 2016 lists i Sport/Touring/s Touring/Grand Touring; Wikipedia says 2017 renamed to Sport/Touring/Grand Touring; Cars.com 2017 shows Touring 2.5 too; conflict kept as listed"
+    },
+    {
+     "fact": "Skyactiv diesel never sold in US; 2.5 L 184 hp 2014 year ratings",
+     "why": "no US-specific source"
+    },
+    {
+     "fact": "IIHS awards for 2015 and 2017",
+     "why": "not checked"
+    },
+    {
+     "fact": "Cars.com 'driver's car with handling strengths'; 2017 keyless access and heated steering wheel; AWD false",
+     "why": "not found on the cited pages by reviewer"
+    },
+    {
+     "fact": "2.5 L as cause of slow starts",
+     "why": "Cars.com ties it to transmission gearing generally, not to the 2.5 L"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 4,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation (BL)",
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Mazda3 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda3-2010/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2012 Mazda3 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda3-2012/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2013 Mazda3 (Cars.com research)",
+     "url": "https://www.cars.com/research/mazda-mazda3-2013/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recalls, 2010 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2010",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, 2012 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2012",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA 5-star ratings, 2012 Mazda3 sedan",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/6140",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA owner complaints, 2012 Mazda3",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=mazda3&modelYear=2012",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS 2012 Top Safety Picks: Mazda",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2012/all/mazda",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Mazda3 (Wikipedia, second generation)",
+     "url": "https://en.wikipedia.org/wiki/Mazda3",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Mazda L engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mazda_L_engine",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Skyactiv (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Skyactiv",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "NHTSA recalls, 2013 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2013",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "i SV",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (148 hp)"
+     ],
+     "adds": [
+      "Base trim; manual standard, automatic optional (2013)"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "i Sport",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (148 hp)"
+     ],
+     "adds": [
+      "Sedan only; Cars.com lists the 148 hp 2.0 L for SV and Sport (its 2013 mpg table shows Sport at the SkyActiv 27/39, 28/40, so check the engine by VIN/window sticker)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "i Touring",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (148 hp)",
+      "2.0 L SkyActiv (155 hp, 2012-13)"
+     ],
+     "adds": [
+      "Hatchback offered from 2012 (hatch starts at Touring in 2012-13); 2010 i Touring is sedan only per Cars.com"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "s Sport / s Touring",
+     "years": [
+      2010,
+      2012
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.5 L 4-cyl (167 hp)"
+     ],
+     "adds": [
+      "2.5 L engine; 2010 lists s Sport, 2012 lists s Touring"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "i / s Grand Touring",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L SkyActiv (i, 2012-13)",
+      "2.5 L 4-cyl (s)"
+     ],
+     "adds": [
+      "Top trim; optional blind-spot monitoring is listed for the line in 2013"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Mazdaspeed3",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.3 L turbo 4-cyl (263 hp per Cars.com; Wikipedia says 267)"
+     ],
+     "adds": [
+      "Manual only, premium fuel, hatchback only"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "i Touring or i Grand Touring (2012-13)",
+     "line": "The 2012-13 SkyActiv 2.0 L sedan is rated 27/39 manual, 28/40 automatic (hatchback 27/38 and 28/39), best of the line",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "s Grand Touring (2.5 L)",
+     "line": "Choose it for the stronger midrange; it costs fuel economy at 20/28 manual, 22/29 automatic (2013)",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "Hatchback",
+     "line": "17 cu ft behind the rear seat and 42.8 cu ft folded, against 11.8 cu ft in the sedan trunk",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 11.8,
+     "hatchback": 17.0
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 180.9,
+     "hatchback": 177.4
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources opened",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S9"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S1"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Mazda publishes a fixed-mileage maintenance schedule; no official schedule PDF could be opened, so intervals are not listed here.",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L / 2.5 L MZR (L-series)",
+      "type": "chain",
+      "note": "Wikipedia: the L engine is chain-driven DOHC. Not from Mazda",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "engine": "2.0 L SkyActiv-G (2012-13)",
+      "type": "chain",
+      "note": "Wikipedia: chain-driven DOHC. Not from Mazda",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Driver seat lifter links can break, tilting the seat (recall 17V-082)",
+      "years": [
+       2010,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; manual-lifter seats only. Seat rocks or sags",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Corroded liftgate support struts can break and drop the hatch (recall 16V-644)",
+      "years": [
+       2010,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Hatchbacks and Mazdaspeed3: check the VIN; both struts are replaced free",
+      "src": [
+       "S5",
+       "S12"
+      ]
+     },
+     {
+      "what": "Engine harness can rub the starter housing and short, stalling the engine (recall 09V-126)",
+      "years": [
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; stalling that will not restart",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Headlights and dash lights flicker or dim when braking (owner complaints; a Mazda bulletin is cited)",
+      "years": [
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Among the most common 2012 NHTSA complaints (about 23 records tie it to braking); ask whether the dealer fixed it",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Owner complaints of fuel smell or leaks near the tank",
+      "years": [
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Unverified reports; smell fuel after filling and check under the car",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Sticky or warping dashboard top",
+      "years": [
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Unverified owner reports; look for tacky film or gaps",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for the 2012-13 sedan and hatchback",
+     "years": [
+      2012,
+      2013
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "NHTSA 4 stars overall and 5 stars frontal for the 2012 sedan (side crash only 3 stars, rollover 4)",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Cars.com expert: still wins for outright fun, sharp steering and linear braking; lists manual shifter feel as a strength (ride is firm)",
+     "years": [
+      2012,
+      2013
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate the 2013 4.7/5 with 98% recommending it, reliability 4.8/5",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Mazda maintenance intervals (oil, plugs, fluids, coolant)",
+     "why": "Mazda schedule PDF URLs returned 404; no search budget left"
+    },
+    {
+     "fact": "Oil and fluid specs per engine",
+     "why": "no Mazda or reputable source opened"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "no source found"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found (Cars.com 2010 page has none)"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Mazdaspeed3 horsepower",
+     "why": "Cars.com says 263 hp, Wikipedia says 267; Cars.com kept, Mazda figure not opened"
+    },
+    {
+     "fact": "Hatchback cargo for 2010-11 and sedan length from Mazda",
+     "why": "cargo from the 2012 Cars.com review only; length is Wikipedia (reference)"
+    },
+    {
+     "fact": "Sedan trim list year by year (s Sport vs s Touring)",
+     "why": "Cars.com lists differ by year; no Mazda press release opened"
+    },
+    {
+     "fact": "Mazda press kits (news.mazdausa.com)",
+     "why": "guessed URL 404; search budget exhausted"
+    },
+    {
+     "fact": "NHTSA investigation (1 listed for 2012 sedan)",
+     "why": "topic not retrievable from opened pages"
+    },
+    {
+     "fact": "Car and Driver / NHTSA site pages",
+     "why": "blocked (403 / not allowed), dropped"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation (BK)",
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "NHTSA recalls API, 2008 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2008",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls API, 2007 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2007",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls API, 2004 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2004",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls API, 2009 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2009",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA safety ratings, 2008 Mazda3 4-door (vehicle 2454)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/2454",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "fueleconomy.gov 2008 Mazda3 2.3 L automatic (id 24296)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/24296",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "fueleconomy.gov 2008 Mazda3 2.3 L manual (id 24295)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/24295",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Cars.com 2008 Mazda3 research page",
+     "url": "https://www.cars.com/research/mazda-mazda3-2008/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "Mazda3 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mazda3",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Mazda L engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mazda_L_engine",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "NHTSA complaints API, 2008 Mazda3 (first 107 of 303 records tallied)",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=mazda&model=mazda3&modelYear=2008",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "NHTSA recalls API, 2005 Mazda3",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mazda&model=mazda3&modelYear=2005",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "i (Sport, Touring; Touring Value from 2008)",
+     "years": [
+      2004,
+      2009
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "148 hp (144 hp PZEV)",
+      "5-speed manual, optional 4-speed automatic"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "name": "s (Sport, Touring, GT, Grand Touring)",
+     "years": [
+      2004,
+      2009
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.3 L 4-cyl"
+     ],
+     "adds": [
+      "156 hp per Cars.com (160 hp per Wikipedia)",
+      "Optional 5-speed automatic (4-speed before 2006)"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "name": "Mazdaspeed3",
+     "years": [
+      2007,
+      2009
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.3 L DISI turbo 4-cyl"
+     ],
+     "adds": [
+      "263 hp, 280 lb-ft",
+      "6-speed manual only"
+     ],
+     "src": [
+      "S9",
+      "S10"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "s (2.3 L)",
+     "line": "Cars.com says the 2.3 L trails some sporty compacts but will satisfy most drivers",
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "pick": "Mazdaspeed3 (2007-2009)",
+     "line": "The only trim with the 263 hp turbo; six-speed manual is the only gearbox",
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": "177.4-178.7 (4,506-4,540 mm)",
+     "hatchback": "176.6-176.8 (4,485-4,491 mm)"
+    },
+    "tow_lbs": null,
+    "tow_note": "No source found for a US tow rating",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [],
+     "cargo_cuft": [],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S9"
+     ],
+     "tow_lbs": [],
+     "awd": [],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": null,
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L / 2.3 L (MZR L-engines)",
+      "type": "chain",
+      "note": "Chain-driven DOHC per Wikipedia (reference-only, uncited there; no maker interval or failure claim made)",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Power steering assist can suddenly be lost (recall 10V374; replace pump and lines free)",
+      "years": [
+       2007,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Built Apr 2, 2007 to Nov 30, 2008. Sudden heavy steering; check VIN for open recall",
+      "src": [
+       "S2",
+       "S4"
+      ]
+     },
+     {
+      "what": "Steering wheel airbag cover emblem can shatter in deployment (recall 21V494)",
+      "years": [
+       2004,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Check VIN for open recall; dealer replaces the cover free",
+      "src": [
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "what": "ESC failed a federal yaw-rate test on about 7,100 cars (recall 09V187)",
+      "years": [
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Check VIN for open recall",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Bent wiper motor ground terminal can stop the wipers (recall 11V329)",
+      "years": [
+       2008,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Includes Mazdaspeed3. Wipers dying; dealer adds a ground harness",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Crash zone sensor housing crack can let water in and light the airbag warning (recall 04V468)",
+      "years": [
+       2004,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Airbag light on; check VIN for open recall",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Steering is the most-mentioned system in 2008 owner complaints",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "In the first 107 of 303 NHTSA complaints: steering 23, wheels 17, engine 15",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Cars.com editors: handles more adeptly than most rivals",
+     "years": [
+      2008,
+      2008
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate the 2008 4.4 of 5 (107 reviews), 93% would recommend",
+     "years": [
+      2008,
+      2008
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "NHTSA 2008 sedan: 4 stars frontal (driver and passenger); secondary rollover rating 4 stars (NHTSA overall rollover field is Not Rated)",
+     "years": [
+      2008,
+      2008
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "EPA 2008 2.3 L: 22 city / 29 highway; 24 combined automatic, 25 combined manual",
+     "years": [
+      2008,
+      2008
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume, rear legroom, tow rating, LATCH layout, AWD/FWD statement",
+     "why": "no manufacturer spec sheet reachable; web search budget was exhausted"
+    },
+    {
+     "fact": "Mazda maintenance schedule, oil spec, fluid specs, service intervals",
+     "why": "mazdausa.com schedule/manual URLs returned 404; no official source opened"
+    },
+    {
+     "fact": "Timing chain tension failure on pre-2010 2.3 L",
+     "why": "Wikipedia marks it citation needed"
+    },
+    {
+     "fact": "Rust in rear wheel arches / motor mount wear",
+     "why": "searches blocked; no source opened"
+    },
+    {
+     "fact": "IIHS ratings",
+     "why": "IIHS pages returned 404"
+    },
+    {
+     "fact": "Trim-by-year availability and prices",
+     "why": "only Wikipedia and Cars.com give trim names; no official year table; 2.3 L hp differs 156 vs 160"
+    },
+    {
+     "fact": "NHTSA 'Overall' star rating and side-crash stars",
+     "why": "NHTSA lists overall Not Rated; side driver/passenger 3 stars, not used as praise"
+    },
+    {
+     "fact": "Edmunds, Consumer Reports, NHTSA vehicle page",
+     "why": "403, dropped"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "Wikipedia: Mazda3 (US first generation: i = 2.0 L, s = 2.3 L)",
+     "url": "https://en.wikipedia.org/wiki/Mazda3",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Wikipedia: Mazda L engine (2.3 L listed for 2004-2007 Mazda3; 2.0 L LF listed 2003-2013 Mazda3)",
+     "url": "https://en.wikipedia.org/wiki/Mazda_L_engine",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "Cararac: engine oil, Mazda 3 BK 2003-2009 (4.3 L service fill, filter 0.4 L; no US grade shown)",
+     "url": "https://cararac.com/engine_oil/mazda/3.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Replace air intake filter 03-09 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=FKWeFU7xjOM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: Replace cabin filters 2004-2009 Mazda 3 2.3L (video + description)",
+     "url": "https://www.youtube.com/watch?v=6sMMm4NJS0o",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: Replace wiper blades 2004-2009 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Qa6kr4loaRw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Replace battery 03-09 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=0obfm9EYjcE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: Replace front brakes 2004-2009 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=g_Ix_kHD2BQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: Replace spark plugs 2004-2009 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=en4Q7a_WWGo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Replace headlight bulbs 03-09 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=L1WZQuInpI8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Change oil 03-09 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=LVQ9-bG0pnE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FKWeFU7xjOM",
+      "title": "How to Replace Air Intake Filter 03-09 Mazda 3",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 67454,
+      "duration_s": 293,
+      "upload": "20180926",
+      "match": "Description lists 2004-2009 Mazda 3; done on a 2007"
+     },
+     "video_note": "Video does not say which engine; same car covers 2.0 L and 2.3 L.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: 5-minute video, only a flat screwdriver and trim tools listed.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a plastic air-box clip or leaving the lid unsealed",
+      "how_bad": "A cheap clip, or dusty unfiltered air; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flat-blade screwdriver",
+       "src": [
+        "V1"
+       ]
+      },
+      {
+       "t": "Trim tool set",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2004-2009 Mazda3",
+       "spec": "Part number not sourced; match by year and engine (2.0 L or 2.3 L) at the counter",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the air box is cracked or the clips are broken, let a shop replace it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "6sMMm4NJS0o",
+      "title": "How to Replace Cabin Filters 2004-2009 Mazda 3 2.3L L4",
+      "channel": "TRQ",
+      "views": 30315,
+      "duration_s": 609,
+      "upload": "20250709",
+      "match": "Title and description say 2004-2009 Mazda 3; done on a 2006 Mazda 3 S 2.3 L"
+     },
+     "video_note": "Done on the 2.3 L car; whether the 2.0 L housing is identical was not verified.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V2: 10-minute video using screwdriver, 8 mm and 12 mm tools and trim tools.",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a dash trim clip or panel while removing the glovebox area",
+      "how_bad": "A cheap plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "t": "8 mm wrench",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "t": "12 mm socket, ratchet and extension",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "t": "Trim tool set",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2004-2009 Mazda3",
+       "spec": "Part number not sourced; match by year at the counter",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the dash panels will not release without force, a shop can do it quickly.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Qa6kr4loaRw",
+      "title": "How to Replace Wiper Blades 2004-2009 Mazda 3",
+      "channel": "TRQ",
+      "views": 9783,
+      "duration_s": 79,
+      "upload": "20250602",
+      "match": "Title and description say 2004-2009 Mazda 3"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      5
+     ],
+     "basis": "V3: the video takes 79 seconds with no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "Can crack the windshield; lower the arm gently",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (gloves and safety glasses suggested)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never a shop job; just check the lengths before you buy.",
+     "note": "Driver, passenger and rear lengths dropped: no written parts-maker source loaded."
+    },
+    "battery": {
+     "video": {
+      "id": "0obfm9EYjcE",
+      "title": "How to Replace Battery 03-09 Mazda 3",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 94659,
+      "duration_s": 548,
+      "upload": "20180926",
+      "match": "Description lists 2004-2009 Mazda 3; done on a 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 9-minute video with a 10 mm socket, ratchet, extension and terminal cleaner.",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting a wrench across the terminals, or losing radio and clock settings",
+      "how_bad": "Sparks or a blown fuse; reset radio and clock",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket, ratchet, extension",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Terminal cleaner or wire brush",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery",
+     "skip_if": "If the terminals are corroded onto the posts or the tray is rusted out, use a shop.",
+     "note": "Battery group size dropped: no written source loaded (Interstate page gave no size)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "g_Ix_kHD2BQ",
+      "title": "How to Replace Front Brakes 2004-2009 Mazda 3",
+      "channel": "TRQ",
+      "views": 10369,
+      "duration_s": 719,
+      "upload": "20250610",
+      "match": "Title and description say 2004-2009 Mazda 3; done on a 2006 Mazda 3 S 2.3 L (pads and rotors)"
+     },
+     "video_note": "Front brakes only. The video does pads and rotors together.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 12-minute video, jack and stands, torque wrench; description says a pro takes about 1 h 12 min.",
+     "risk": {
+      "level": "high",
+      "what": "Leaving caliper bolts or lug nuts loose, or fighting a stuck caliper bolt",
+      "how_bad": "Brake failure risk; do not drive until redone",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm, 21 mm and 9 mm sockets; 7 mm hex socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper compressor tool and caliper hanger",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Floor jack, jack stands, wheel chocks, torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner, rust penetrant, brake lube, copper anti-seize",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (rotors optional), 2004-2009 Mazda3",
+       "spec": "Part number not sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never torqued brake or wheel bolts, or the pedal feels soft, use a shop.",
+     "note": "Torque specs dropped: given only in the video, no written source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "en4Q7a_WWGo",
+      "title": "How to Replace Spark Plugs 2004-2009 Mazda 3",
+      "channel": "TRQ",
+      "views": 9614,
+      "duration_s": 202,
+      "upload": "20250612",
+      "match": "Title and description say 2004-2009 Mazda 3; done on a 2006 Mazda 3 S 2.3 L"
+     },
+     "video_note": "Video is the 2.3 L. The 2.0 L is also a 4-cyl but was not checked against this video.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: 3-minute video; description says a pro takes about 36 min and lists a torque wrench and 5/8 in plug socket.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one",
+      "how_bad": "Damaged cylinder-head threads; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, ratchet, extension",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "15 mm and 8 mm sockets",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench and dielectric grease",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 4-cyl (2.0 L or 2.3 L; need 4)",
+       "spec": "Plug model and gap not sourced; match by engine at the counter",
+       "src": [
+        "V6",
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs have not been out in a long time, a seized plug can strip the head.",
+     "note": "Plug model, gap and torque dropped: no written source loaded. The 2.0 L and 2.3 L may use different plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "L1WZQuInpI8",
+      "title": "How to Replace Headlight Bulbs 03-09 Mazda 3",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 360669,
+      "duration_s": 348,
+      "upload": "20181001",
+      "match": "Description lists 2004-2009 Mazda 3; done on a 2007"
+     },
+     "video_note": "The description text wrongly says license plate bulb; the title and video are headlights.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V7: 6-minute video; no tool list given.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb with bare fingers",
+      "how_bad": "Shortens bulb life; buy a spare",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tool list stated in the video description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If your car has aftermarket HIDs or the housing is cracked, see a shop.",
+     "note": "Bulb types dropped: no written source loaded."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "LVQ9-bG0pnE",
+      "title": "How to Change Oil  03-09 Mazda 3",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 196351,
+      "duration_s": 471,
+      "upload": "20181001",
+      "match": "Description lists 2004-2009 Mazda 3; done on a 2007"
+     },
+     "video_note": "Same car covers both engines.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 8-minute video; oil and filter change with the car raised.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or over- or under-filling",
+      "how_bad": "Oil leak, or engine damage if run low",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tool list not stated in the video description",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.0 L and 2.3 L (non-turbo)",
+       "spec": "About 4.3 L (about 4.5 US qt) service fill with filter; same for both engines",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter, 2004-2009 Mazda3",
+       "spec": "Part number not sourced; filter holds about 0.4 L",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stuck or stripped, a shop can fix it before it leaks.",
+     "note": "Oil grade dropped: Cararac showed no US grade. Capacity excludes the Mazdaspeed3, which holds more."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade (e.g. 5W-20 / 5W-30)",
+     "why": "Cararac showed no US grade; no OEM page loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug models, gap and torque for 2.0 L and 2.3 L",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver / passenger / rear lengths",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Low, high and fog bulb types",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size and CCA",
+     "why": "Interstate page gave no size; no other source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and lug nut torque; rear pads",
+     "why": "video-only or not covered"
+    },
+    {
+     "job": "all",
+     "fact": "Filter part numbers",
+     "why": "no parts page loaded"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g2": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Paul's Travel Pictures: 2010-2013 Mazda3 windshield wiper blades guide (24 in / 19 in, 18 in 2010)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Windshield-Wiper-Blades-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S2": {
+     "title": "Paul's Travel Pictures: 2010-2013 Mazda3 headlight bulbs guide (H11 low, 9005 high)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Headlight-Bulbs-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S3": {
+     "title": "Paul's Travel Pictures: 2012-2014 Mazda3 Skyactiv-G 2.0L oil change guide (0W-20, 4.4 qt)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Skyactiv-G-2L-I4-Engine-Oil-Change-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S4": {
+     "title": "Paul's Travel Pictures: 2012-2014 Mazda3 Skyactiv-G 2.0L spark plugs guide (NGK/Denso, 12-14 lb-ft)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Skyactiv-G-2L-I4-Engine-Spark-Plugs-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S5": {
+     "title": "Paul's Travel Pictures: 2010-2013 Mazda3 front brake pads guide (tools, torque, pad numbers)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Front-Brake-Pads-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S6": {
+     "title": "Paul's Travel Pictures: 2010-2013 Mazda3 engine air filter guide (no tools, filter numbers)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Engine-Air-Filter-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S7": {
+     "title": "Paul's Travel Pictures: 2010-2013 Mazda3 cabin air filters guide (two filters, Phillips screwdriver)",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-HVAC-Cabin-Air-Filters-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S8": {
+     "title": "Interstate Batteries: M-35 battery page, fits Mazda3 2010-2013 (group 35, 450 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-35",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "CarArac: recommended engine oil, Mazda3 BL 2009-2013 (USA 2.0 and 2.5: 0W-20, capacities)",
+     "url": "https://cararac.com/engine_oil/mazda/3.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter Mazda 3 2010-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=gSZLVQnPXwg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FaRKle0079: Mazda 3 cabin air filter 2nd gen 2010-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=cWTi6t0Vtr4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Oliver Porter: replace Mazda 3 wiper blades, 2012 2.0L sedan (video + description)",
+     "url": "https://www.youtube.com/watch?v=ZYxQhrhFo2w",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: replace battery Mazda 3 2010-2013 (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=xgkcKMSob7k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: front brakes 2009-13 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=uG5bdyDLodw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Random Repair and Review: 2012 Mazda 3 Skyactiv 2.0 spark plugs (video)",
+     "url": "https://www.youtube.com/watch?v=p25cNn301Cg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: headlight bulbs Mazda 3 2010-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=GO7PhUuHlu8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Enrique Osorio: oil change 2012 Mazda 3 2.0 Skyactiv (video + description)",
+     "url": "https://www.youtube.com/watch?v=8-cTFOojANg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "gSZLVQnPXwg",
+      "title": "How to Replace Engine Air Filter - Mazda 3 (2010-2013)",
+      "channel": "Virar Automotive",
+      "views": 33105,
+      "duration_s": 140,
+      "upload": "20221223",
+      "match": "Title and description say 2010-2013 Mazda 3"
+     },
+     "video_note": "Video does not say which engine; check your filter against the part list.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: described as a 3-4 minute job with no tools. S6: only two latches, no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Air box halves not sitting flush, so the seal fails",
+      "how_bad": "Dirty air reaches the engine; redo it",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (two latches); shop vacuum optional",
+       "src": [
+        "S6",
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0 L)",
+       "spec": "Ecogard XA6280, Purolator A44688, Wix 49247, Fram CA11259 or similar (guide covers 2.0 L only)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.5 L)",
+       "spec": "Not sourced; check the old filter's number",
+       "src": []
+      }
+     ],
+     "ebay_q": "mazda 3 engine air filter 2010-2013",
+     "skip_if": "No real reason to; it is the easiest job here. Check the filter number first on a 2.5 L.",
+     "note": "The written guide covers the 2.0 L only. The 2.5 L may use a different filter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cWTi6t0Vtr4",
+      "title": "Mazda 3 Cabin Air Filter Change (2nd gen, 2010-2013)",
+      "channel": "FaRKle0079",
+      "views": 121611,
+      "duration_s": 275,
+      "upload": "20211101",
+      "match": "Title says 2nd gen, 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V2: about 4.5 minutes on video with chapters, panels to remove. S7: Phillips screwdriver, two filters.",
+     "risk": {
+      "level": "low",
+      "what": "Mixing up the upper and lower filter or breaking a trim clip",
+      "how_bad": "Weak airflow or a $5 clip",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver; shop vacuum optional",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filters (two per car)",
+       "spec": "Mazda BBM4-61-J6X; Beck Arnley 042-2180, Wix 24046, Purolator C16098 or similar",
+       "src": [
+        "S7",
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "mazda 3 cabin air filter BBM4-61-J6X",
+     "skip_if": "Rarely needed. Skip DIY only if the kick panel clips are brittle on a very old car.",
+     "note": "This car has two cabin filters; the arrows on the upper one point toward the rear."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZYxQhrhFo2w",
+      "title": "How to Replace Mazda 3 Wiper Blades in Under 2 Minutes",
+      "channel": "Oliver Porter",
+      "views": 198375,
+      "duration_s": 107,
+      "upload": "20181112",
+      "match": "Description says 2012 Mazda 3 2.0L sedan"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: done in under 2 minutes on video. S1: no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping back onto the windshield",
+      "how_bad": "A cracked windshield; put a towel on the glass",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools; a towel on the windshield",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, sedan and hatchback 2011-2013",
+       "spec": "Driver 24 in, passenger 19 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blades, 2010",
+       "spec": "Driver 24 in, passenger 18 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Rear wiper (hatchback)",
+       "spec": "14 in (Trico 14-A)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades mazda 3",
+     "skip_if": "Never needed; no reason to pay a shop.",
+     "note": "2010 cars take an 18 in passenger blade, not 19."
+    },
+    "battery": {
+     "video": {
+      "id": "xgkcKMSob7k",
+      "title": "How to [EASILY] Replace the Battery - Mazda 3 (2010-2013)",
+      "channel": "Virar Automotive",
+      "views": 61234,
+      "duration_s": 216,
+      "upload": "20221224",
+      "match": "Title and description say 2010-2013 Mazda 3, 2.0 L and 2.5 L"
+     },
+     "video_note": "Same group size for both engines per the video; the written source confirms group 35.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: about 4 minutes on video with a wrench and 10 mm nuts; the battery is heavy.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench between the terminals, or radio/clock settings resetting",
+      "how_bad": "Sparks and a reset radio and clock; wear gloves and loosen the negative first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench or socket for terminals and hold-down",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35 (Interstate M-35, 450 CCA, lists Mazda3 2010-2013)",
+       "src": [
+        "S8",
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If your car has stop-start (i-stop), a shop should reset it; not sourced in writing here.",
+     "note": "Interstate warns some cars have more than one battery setup; match the label on your battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "uG5bdyDLodw",
+      "title": "How to Replace Front Brakes 2009-13 Mazda 3",
+      "channel": "TRQ",
+      "views": 96633,
+      "duration_s": 408,
+      "upload": "20210208",
+      "match": "Description: done on a 2010 Mazda 3 S 2.5L; applies 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: about 7 minutes on video, jack stands, caliper off. S5: 14 steps, jack stands and torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Loose lug nuts or caliper bolts, or a pinched piston boot",
+      "how_bad": "Brake or wheel failure; torque everything and pump the pedal before driving",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, 2 jack stands, tire iron, torque wrench",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "7 mm hex socket or Allen key, C-clamp, flathead screwdriver",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "Brake grease and brake cleaner",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Fit code 1044: ACDelco 14D1044C, Bendix D1044CT, Wagner QC1044, Bosch BC1044, Power Stop 16-1044",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "mazda 3 front brake pads D1044",
+     "skip_if": "If you have never used jack stands, or the pedal feels soft or the caliper bolts are seized.",
+     "note": "Fluid is DOT 3 per the guide. Torque values: use your owner's or service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "p25cNn301Cg",
+      "title": "2012 Mazda 3 Spark Plugs Change (SkyActiv 2.0, 4 Cylinder)",
+      "channel": "Random Repair and Review",
+      "views": 39956,
+      "duration_s": 345,
+      "upload": "20170125",
+      "match": "Title says 2012 Mazda 3, SkyActiv 2.0"
+     },
+     "video_note": "This video is the 2.0 L Skyactiv only. For the 2.5 L (2010-2013) see Ontario Autos, id 2h_YC-22hIw.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: about 6 minutes on video for four plugs. S4: coil packs off, torque wrench, one cylinder at a time.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening or cross-threading a plug, or cracking a coil",
+      "how_bad": "A stripped aluminum head or a cracked coil",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm spark plug socket, 10 mm deep socket, 6 in extension, 3/8 in ratchet",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "t": "Torque wrench, gap gauge (optional)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.0 L Skyactiv (2012-2013)",
+       "spec": "Factory: NGK DILKAR7F8 (Mazda PE01-18110). Also NGK LKAR7BIX-11S, Denso IXEH20TT",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.0 L MZR (2010-2011) and 2.5 L",
+       "spec": "Not sourced in writing; check the old plug",
+       "src": []
+      }
+     ],
+     "ebay_q": "mazda 3 spark plugs 2.0 skyactiv",
+     "skip_if": "If the plugs have never been out in 100K+ miles, a seized plug can strip the head. Gap value not sourced.",
+     "note": "The guide says to check the 8th VIN digit and the old plug size before buying. Torque values: use your owner's or service manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "GO7PhUuHlu8",
+      "title": "How to Replace Headlight Bulbs - Mazda 3 (2010-2013)",
+      "channel": "Virar Automotive",
+      "views": 184027,
+      "duration_s": 252,
+      "upload": "20221225",
+      "match": "Title and description say 2010-2013 Mazda 3"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V7: described as under 10 minutes. S2: no tools for the low or high beam bulbs.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the halogen glass or not clicking the plug on",
+      "how_bad": "A bulb that burns out early; wipe it with alcohol",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools for low and high beam bulbs",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H11 (55 W)",
+       "src": [
+        "S2",
+        "V7"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "9005 / HB3 (60 W)",
+       "src": [
+        "S2",
+        "V7"
+       ]
+      },
+      {
+       "p": "Front turn signal",
+       "spec": "7444NA amber (needs the wheel-well liner pulled back)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H11 9005 headlight bulb mazda 3",
+     "skip_if": "Hardly ever. Trims with HID or LED lamps are not covered by the source.",
+     "note": "Source covers the halogen bulbs; fog light bulbs were not found."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8-cTFOojANg",
+      "title": "How to Change Oil on 2012 Mazda 3",
+      "channel": "Enrique Osorio",
+      "views": 95899,
+      "duration_s": 335,
+      "upload": "20180604",
+      "match": "Description says 2012 Mazda 3 with 2.0 Skyactiv engine"
+     },
+     "video_note": "This is the 2.0 L Skyactiv. The 2.5 L uses a different filter and more oil.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: about 5.5 minutes on video with a jack. S3: jack stands or ramps, 8 mm hex drain bolt.",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter, overtightening, or an overfill",
+      "how_bad": "An oil leak or a damaged engine; recheck the dipstick",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and 2 jack stands (or ramps), drain pan, funnel",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "t": "8 mm hex (Allen) key or socket for the drain bolt, 8 mm socket for the access panel screw",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "t": "Oil filter wrench (optional)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil, 2.0 L Skyactiv (2012-2013)",
+       "spec": "0W-20, 4.4 US qt (4.2 L) with filter",
+       "src": [
+        "S3",
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil, 2.0 L MZR (2010-2011), US",
+       "spec": "0W-20 per CarArac; 4.3 L service fill",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil, 2.5 L, US",
+       "spec": "0W-20 per CarArac; about 5 L with filter (listed 5 L)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.0 L Skyactiv",
+       "spec": "Mazda LF05-14-302B, Fram PH6607, Wix 51348, Purolator PL14612",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "mazda 3 oil filter LF05-14-302B",
+     "skip_if": "If you cannot get the car up safely, or the drain bolt is stuck.",
+     "note": "CarArac lists 0W-20 for 2.0 and 2.5 USA; check the cap or your manual. Torque values: use your owner's or service manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "2.5 L plug number and gap, and 2.0 L MZR plug number",
+     "why": "NGK 90083 appears only in a video description; no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap value",
+     "why": "Guide gives no number; no other written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "12-14 lbf·ft torque for the 2.5 L",
+     "why": "Guide only covers the 2.0 L Skyactiv"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "2.5 L and 2.0 L MZR oil filter part numbers",
+     "why": "no written source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "2.5 L air filter part number",
+     "why": "guide covers the 2.0 L only"
+    },
+    {
+     "job": "battery",
+     "fact": "i-stop / stop-start battery type and reset steps",
+     "why": "only in a video title; no written source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Fog light bulb type",
+     "why": "not on the written source"
+    },
+    {
+     "job": "all",
+     "fact": "Mazda owner's manual pages",
+     "why": "mazdausa manual URLs tried returned 404; WebSearch was unavailable"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolts: 19-22 lbf·ft (25-30 N·m), per the service manual as quoted by the guide",
+     "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Lug nuts: 65-87 lbf·ft (88-118 N·m), per the owner's manual as quoted by the guide",
+     "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Bracket bolts (rotor job): 61-74 lbf·ft (82-101 N·m)",
+     "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plugs, 2.0 L Skyactiv only: 12-14 lbf·ft (15-20 N·m), per the service manual as quoted by the guide",
+     "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain bolt, 2.0 L Skyactiv: 23-30 lbf·ft (30-41 N·m), per the service manual as quoted by the guide",
+     "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 5,
+    "fixed": 2
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Paul's Travel Pictures: 2012-2014 Mazda3 Skyactiv-G 2.0L oil change guide (0W-20, 4.4 qt, drain bolt 23-30 lb-ft; covers 2014, the first g3 year, 2.0 L only) [used for how-to steps and risks only]",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Skyactiv-G-2L-I4-Engine-Oil-Change-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S2": {
+     "title": "Paul's Travel Pictures: 2012-2014 Mazda3 Skyactiv-G 2.0L spark plugs guide (12-14 lb-ft citing service manual; covers 2014, 2.0 L only) [used for how-to steps only]",
+     "url": "https://www.paulstravelpictures.com/Mazda-Mazda3-Skyactiv-G-2L-I4-Engine-Spark-Plugs-Replacement-Guide/index.html",
+     "kind": "how_to"
+    },
+    "S3": {
+     "title": "Interstate Batteries: M-35 page, fitment list includes 2014 and 2015 Mazda 3 (group 35, 450 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-35",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter Mazda 3 2014-2018 (video + description, filter CA11259)",
+     "url": "https://www.youtube.com/watch?v=jxX9-ONX5lw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2014-2018 Mazda 3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=dmrJHP4TKoM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Bob Kovacs: replacing wipers 2014-2018 Mazda3 (video + description)",
+     "url": "https://www.youtube.com/watch?v=L7COBN656JE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery Mazda 3 2014-2018 (video + description, Group 26R / 35)",
+     "url": "https://www.youtube.com/watch?v=dFyOca2SoXY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2014-2018 Mazda 3 (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=ZPvDZLZRQsw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2014-2018 Mazda 3 2.0L (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=RZMxHLSgr9g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: headlight bulbs Mazda 3 2014-2018 (video + description, H11 / 9005, not for HID)",
+     "url": "https://www.youtube.com/watch?v=mBW5WXStGDU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2014-2018 Mazda 3 2.0L (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=xU4E_edGtgg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "jxX9-ONX5lw",
+      "title": "How to Replace Engine Air Filter - Mazda 3 (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 73717,
+      "duration_s": 214,
+      "upload": "20201225",
+      "match": "Title and description list 2014-2018 Mazda 3"
+     },
+     "video_note": "Video does not say which engine; 2.0 L and 2.5 L filters may differ, so match the part to your car.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: description calls it a 3-4 minute job with no tools; the video runs 3.5 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not seated or clips left open",
+      "how_bad": "Unfiltered air gets in; redo the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video description)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Part number not confirmed; match to your car and engine",
+       "src": []
+      }
+     ],
+     "ebay_q": "2014-2018 Mazda 3 engine air filter",
+     "skip_if": "If the airbox looks cracked or full of debris, have a shop check it.",
+     "note": "No part number: the only one found (a video description) was dropped. 2.0 L vs 2.5 L fitment not sourced."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dmrJHP4TKoM",
+      "title": "How to Replace Cabin Air Filter 2014-2018 Mazda 3",
+      "channel": "TRQ",
+      "views": 6935,
+      "duration_s": 166,
+      "upload": "20250925",
+      "match": "Title and description: 2014-2018 Mazda 3, done on a 2017 2.0 L hatch"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: TRQ lists about 18 minutes for a pro and the video is 2.8 minutes; the only tools listed are gloves and glasses.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or filter door and snapping a tab",
+      "how_bad": "A broken plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves and safety glasses; no hand tools listed",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "No part number found in a written source",
+       "src": []
+      }
+     ],
+     "ebay_q": "2014-2018 Mazda 3 cabin air filter",
+     "skip_if": "If the housing is broken or won't close, a shop is cheaper than guessing.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "L7COBN656JE",
+      "title": "2014-2018 Mazda3 - Replacing Windshield Wipers (in 4K)",
+      "channel": "Bob Kovacs",
+      "views": 194740,
+      "duration_s": 115,
+      "upload": "20180510",
+      "match": "Title says 2014-2018 Mazda3"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the whole swap is under 2 minutes of video and shows no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Sizes not found in a written source for this generation (driver/passenger left out)",
+       "src": []
+      }
+     ],
+     "ebay_q": "2014-2018 Mazda 3 wiper blades",
+     "skip_if": "If the arm is bent or the wipers are dead, new blades won't fix it.",
+     "note": "Wiper lengths dropped: no written source opened."
+    },
+    "battery": {
+     "video": {
+      "id": "dFyOca2SoXY",
+      "title": "How to [EASILY] Replace the Battery - Mazda 3 (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 135945,
+      "duration_s": 333,
+      "upload": "20210906",
+      "match": "Title and description list 2014-2018 Mazda 3"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: video is 5.5 minutes with common hand tools; description says commonly available tools.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a wrench between the + terminal and metal, or reversing the cables",
+      "how_bad": "Sparks, blown fuses or a damaged computer; clocks and radio presets may reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Common hand tools (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35 for 2014-2015 (Interstate M-35, 450 CCA)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Mazda 3 battery group 35",
+     "skip_if": "If the terminals are badly corroded or you don't want to reset the radio, let a parts store swap it.",
+     "note": "Group size sourced for 2014-2015 only (Interstate lists no 2017-2018 and only a 2016 Sport); check your car."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ZPvDZLZRQsw",
+      "title": "How to Replace Front Brakes 2014-2018 Mazda 3",
+      "channel": "TRQ",
+      "views": 36198,
+      "duration_s": 837,
+      "upload": "20250922",
+      "match": "Title and description: 2014-2018 Mazda 3, done on a 2017 2.0 L hatch"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: video runs 14 minutes and needs a jack, stands and sockets; pads and rotors together.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts not tightened right or pads installed backwards",
+      "how_bad": "Reduced braking; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm, 17 mm and 21 mm sockets, ratchet",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Flat screwdriver, pry bar, trim tool set",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and jack stands (needed to lift the car)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (rotors optional)",
+       "spec": "No written fitment source opened",
+       "src": []
+      }
+     ],
+     "ebay_q": "2014-2018 Mazda 3 front brake pads",
+     "skip_if": "If you haven't done brakes before, or the caliper bolts won't budge, use a shop.",
+     "note": "Caliper and wheel-lug torque are not listed: only the TRQ app gave them, and a spec seen only in a video is dropped."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "RZMxHLSgr9g",
+      "title": "How to Replace Spark Plugs 2014-2018 Mazda 3 2.0L",
+      "channel": "TRQ",
+      "views": 14001,
+      "duration_s": 248,
+      "upload": "20250922",
+      "match": "Title says 2014-2018 Mazda 3 2.0L"
+     },
+     "video_note": "This video is the 2.0 L only. No 2.5 L video was checked, so 2.5 L owners should not treat it as theirs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 4-minute video, needs socket, extension and a torque wrench; S2: 11 steps, one cylinder at a time.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug, over-tightening, or dropping debris into the cylinder",
+      "how_bad": "A stripped head means a costly repair",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "9/16 in spark plug socket, ratchet, extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "8 mm socket, pocket screwdriver, air blow gun",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench and dielectric grease",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.0 L)",
+       "spec": "Plug model and gap not confirmed; check your owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "Mazda 3 2.0L spark plugs",
+     "skip_if": "If the plugs have 100K+ miles on them, a seized plug can strip the head; use a shop.",
+     "note": "Torque and plug spec left out: only a blog for 2012-2014 gave them. Use the owner's manual or a shop."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mBW5WXStGDU",
+      "title": "How to Replace Headlight Bulbs - Mazda 3 (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 62420,
+      "duration_s": 222,
+      "upload": "20251120",
+      "match": "Title and description list 2014-2018 Mazda 3"
+     },
+     "video_note": "Not for cars with HID lights; the video says it does not apply.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: description says under 10 minutes; the video is 3.7 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb with bare fingers",
+      "how_bad": "The bulb can burn out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools named in the description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulbs (halogen)",
+       "spec": "Bulb types not confirmed; check your owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "2014-2018 Mazda 3 headlight bulb",
+     "skip_if": "If your car has HID or LED headlights, bulb swaps are for a shop.",
+     "note": "Bulb types dropped: video description only. HID or LED trims differ."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "xU4E_edGtgg",
+      "title": "How to Change Oil 2014-2018 Mazda 3 2.0L L4",
+      "channel": "TRQ",
+      "views": 13644,
+      "duration_s": 491,
+      "upload": "20250930",
+      "match": "Title says 2014-2018 Mazda 3 2.0L L4"
+     },
+     "video_note": "2.0 L only. The 2.5 L has a different engine; its oil capacity and filter were not sourced.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: video is 8 minutes and lists sockets, a torque wrench and a trim tool; S1: jack/stands or ramps.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the old filter, or a drain bolt over- or under-tightened",
+      "how_bad": "An oil leak or a stripped pan",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "8 mm hex socket and 8 mm socket",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions, torque wrench, trim tool set",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, funnel, drain pan",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "t": "Jack and stands or ramps",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil and filter",
+       "spec": "Grade, capacity and filter number not confirmed; check your owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "Mazda 3 2.0L oil filter",
+     "skip_if": "If you have no safe way to lift the car, a quick-lube shop is fine for this one.",
+     "note": "Oil spec, capacity, drain-bolt torque and filter numbers left out: blog-only (2012-2014). Use your manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "2014-2018 Mazda3 owner's manual pages (capacities, plug, battery, bulbs, wipers)",
+     "why": "mazdausa.com manual URLs for the Mazda3 returned 404 under every folder pattern tried; the Mazda6 pattern did not carry over"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "2.5 L oil capacity and filter",
+     "why": "no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.5 L plug part and gap, and any 2015-2018 gap",
+     "why": "no written source found; the guide covers 2012-2014 2.0 L only"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver/passenger wiper lengths",
+     "why": "no written source found; Paul's guide covers 2010-2013 only"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and bracket bolt torque",
+     "why": "only in the TRQ app/video; no written source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Filter part number",
+     "why": "no written source found"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size for 2016-2018",
+     "why": "Interstate page lists 2014 and 2015; only a video description names 26R/35"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Fitment of CA11259 by engine",
+     "why": "video description only"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Filter number CA11259",
+     "why": "video description only, no parts-maker confirmation"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 26R / 35 claim",
+     "why": "video description only; only Group 35 for 2014-2015 kept from Interstate"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque 12-14 lb-ft (15-20 N-m)",
+     "why": "blog-quoted (Paul's guide, 2012-2014); no OEM or manual source confirmed"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "H11 low beam / 9005 high beam",
+     "why": "video description only, no parts-maker source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain bolt torque 23-30 lb-ft",
+     "why": "blog-quoted (2012-2014 guide); no OEM source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil 0W-20, 4.4 qt capacity",
+     "why": "blog only, 2012-2014 2.0 L"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Filter numbers LF05-14-302B / PH6607 / 51348",
+     "why": "blog list, no parts-maker confirmation"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 9,
+    "fixed": 6
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 Mazda3 owner manual: Specifications, Capacities (engine oil with/without filter, 2.0 / 2.5 / 2.5T)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/10020104.html",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2021 Mazda3 owner manual: Specifications, spark plugs and battery (PE5R/PE5S for 2.0 and 2.5, PY8V for 2.5T)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/10020102.html",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2021 Mazda3 owner manual: Owner Maintenance, Engine Oil (0W-20 for 2.0/2.5, 5W-30 for 2.5T in U.S.)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/07030402.html",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2021 Mazda3 owner manual: Light Bulbs (headlights are integrated LED units; only the parking/side-marker bulb is owner-replaceable)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/07031501.html",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2021 Mazda3 owner manual: Replacing Windshield Wiper Blades (service-position steps, Mazda genuine blades)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/07031101.html",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2021 Mazda3 owner manual: Battery Maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/07031201.html",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2021 Mazda3 owner manual: Specifications, Lubricant Quality (brake fluid DOT-3, coolant FL-22)",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/10020103.html",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "Video: DIY 2019-2026 Mazda 3 Air Filter Replacement (How It's Fixed)",
+     "url": "https://www.youtube.com/watch?v=Xqmu7dARWao",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Video: DIY 2019-2026 Mazda 3 Cabin Air Filter Replacement (How It's Fixed)",
+     "url": "https://www.youtube.com/watch?v=I7ZXs93u9qQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Video: How to change the wiper blades for your 2019 and 2020 Mazda 3 (TeamAgincourtMazda)",
+     "url": "https://www.youtube.com/watch?v=arsrhS7Hv9M",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Video: How to Replace Front Brakes 2019-2026 Mazda 3 (TRQ; description lists tools)",
+     "url": "https://www.youtube.com/watch?v=NNkiBPK6PGg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Video: How To Install Spark Plugs Yourself! 4th Gen Mazda 3 Turbo (Unsheltered Raptor)",
+     "url": "https://www.youtube.com/watch?v=l5wCfhiBvj8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Video: 4th Gen Mazda 3 (2019-2025): How To Change Your Engine Oil (Cash Fixes Cars)",
+     "url": "https://www.youtube.com/watch?v=O3tvagw3KPo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Xqmu7dARWao",
+      "title": "DIY 2019-2026 Mazda 3 Air Filter Replacement | How To Replace Mazda 3 Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 11767,
+      "duration_s": 188,
+      "upload": "20260113",
+      "match": "Title and description say 2019-2026 Mazda 3"
+     },
+     "video_note": "Video does not say which engine; the airbox and clips are shown on a 4th-gen car. Part number not sourced in writing.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: about 3 minutes on video, two clips and no tools",
+     "risk": {
+      "level": "low",
+      "what": "Cover tabs not fully clipped back down, leaving an air leak",
+      "how_bad": "Unfiltered air can reach the engine; re-seat the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools: two spring clips on the airbox cover",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Fits 2019-2025 Mazda3; check the part number for your engine (2.0 L, 2.5 L, 2.5 L turbo) before buying",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 engine air filter",
+     "skip_if": "Rarely; if the box is oily or cracked, have a shop look.",
+     "note": "Video says the filter fits either way up as long as the curved side is on top."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "I7ZXs93u9qQ",
+      "title": "DIY 2019-2026 Mazda 3 Cabin Air Filter Replacement | How To Replace Mazda 3 Cabin Air Filter",
+      "channel": "How It's Fixed",
+      "views": 25379,
+      "duration_s": 141,
+      "upload": "20260114",
+      "match": "Title and description say 2019-2026 Mazda 3"
+     },
+     "video_note": "Filter is behind the glovebox; the arrow must point down.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      15
+     ],
+     "basis": "V2: about 2.5 minutes on video, glovebox tabs and two filter tabs, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a glovebox or cover tab while pressing them out",
+      "how_bad": "A cheap plastic clip; no effect on driving",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools: glovebox tabs and two cover tabs by hand",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Fits 2019-2025 Mazda3; install with the airflow arrow pointing down",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 cabin air filter",
+     "skip_if": "Rarely; this is the easiest job on the list.",
+     "note": "Part number not sourced in writing."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "arsrhS7Hv9M",
+      "title": "How to change the wiper blades for your 2019 and 2020 Mazda 3",
+      "channel": "TeamAgincourtMazda",
+      "views": 71850,
+      "duration_s": 60,
+      "upload": "20200310",
+      "match": "Title says 2019 and 2020 Mazda 3"
+     },
+     "video_note": "Shows the service position; the manual (S5) gives the same steps.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S5/V3: service position, then blades come off by hand; the video is 1 minute",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass, or wipers not in service position",
+      "how_bad": "A cracked windshield is possible; lower the arm slowly",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S5",
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Mazda says use Mazda genuine blades; driver and passenger lengths not sourced in writing, so check your car",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 wiper blades",
+     "skip_if": "If the wiper arm itself is bent or loose, the manual says only a dealer should replace the arm.",
+     "note": "Service position: ignition on then off, then within 30 seconds press the wiper switch up to MIST twice (S5)."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No video found that clearly covers a 4th-gen (2019-2025) Mazda3 battery swap; the 2014-2018 and key-fob videos are other jobs or generations.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "Our rating: basic hand tools and a heavy part; the manual (S6) gives no steps or time",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and trip settings may reset; a wrench across the terminals can spark (our rating)",
+      "how_bad": "A reset car or sparks; the manual (S6) gives no disconnect steps, so follow a service source",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12 V battery",
+       "spec": "Manual lists 12V 60Ah or 65Ah (20-hour rate) for all engines; group size not sourced in writing",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 battery",
+     "skip_if": "If your Mazda3 has stop-start, ask a shop; stop-start battery type and reset steps are not sourced here.",
+     "note": "S2 (not S6) says use a battery of equal or higher performance."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NNkiBPK6PGg",
+      "title": "How to Replace Front Brakes 2019-2026 Mazda 3",
+      "channel": "TRQ",
+      "views": 6114,
+      "duration_s": 567,
+      "upload": "20260820",
+      "match": "Title says 2019-2026 Mazda 3; shot on a 2022 Mazda 3 Premium 2.5L"
+     },
+     "video_note": "Covers front pads and rotors, not rear.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V4: 9.5-minute video, jack, stands, two socket sizes and a torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Calipers or bolts put back wrong or loose; wheel not torqued",
+      "how_bad": "Brake failure or a loose wheel; this job is safety-critical",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm and 17 mm sockets, flat screwdriver",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Torque wrench, anti-seize, brake cleaner, gloves, safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Pad part number not sourced in writing; match your trim",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 front brake pads",
+     "skip_if": "If you have never done brakes, or the rotors or calipers are damaged, use a shop.",
+     "note": "Brake fluid is DOT-3 (S7). Caliper and wheel torque values are not given here; use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "l5wCfhiBvj8",
+      "title": "How To Install Spark Plugs Yourself! 4th Gen Mazda 3 Turbo (2.5 T)",
+      "channel": "Unsheltered Raptor",
+      "views": 30338,
+      "duration_s": 610,
+      "upload": "20230927",
+      "match": "Title says 4th Gen Mazda 3 Turbo (2.5 T)"
+     },
+     "video_note": "This is the 2.5 L TURBO (2021+). The non-turbo 2.5 L uses different plugs per the manual (S2); a 2020 2.5 L plug video exists (q9ICZRUSUjs) but has only 264 views.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 10-minute video, coil packs and a turbo heat shield plate come off; basic tools plus a plug socket",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug, or dirt falling into an open cylinder",
+      "how_bad": "A damaged cylinder head thread; the video swaps plugs one at a time to keep debris out",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket with extension (video says 9/16 in)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "10 mm socket for the battery terminal and heat shield bolt, 5/16 in socket for the coil and plate bolts",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.0 L and 2.5 L (non-turbo)",
+       "spec": "Mazda PE5R-18-110 or PE5S-18-110",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5 L turbo (2.5T)",
+       "spec": "Mazda PY8V-18-110",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Mazda 3 2.5 spark plugs",
+     "skip_if": "If the turbo heat shield plate or a plug fights you, or you do not own a torque wrench, use a shop.",
+     "note": "Manual: do not wire-brush iridium plugs (S2). Plug gap and torque not given in a written source."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "Not applicable: the headlights are integrated LED units with no bulb to buy (S4).",
+     "difficulty": 5,
+     "minutes": null,
+     "basis": "S4: the whole LED unit is replaced and Mazda recommends a dealer",
+     "risk": {
+      "level": "high",
+      "what": "Trying to open an integrated LED unit",
+      "how_bad": "The manual says the LED cannot be replaced alone; a dealer is recommended",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Parking light / front side-marker bulb (type B)",
+       "spec": "Only this exterior bulb is owner-replaceable; bulb type number not sourced",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2025 Mazda 3 side marker bulb",
+     "skip_if": "Any LED light failure: the dealer replaces the whole unit.",
+     "note": "Headlights, DRLs, turn signals, tail and brake lights are LED. Only the type B side-marker bulb is replaceable (S4)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "O3tvagw3KPo",
+      "title": "4th Gen Mazda 3 (2019-2025): How To Change Your Engine Oil | Service Light Reset",
+      "channel": "Cash Fixes Cars",
+      "views": 112130,
+      "duration_s": 575,
+      "upload": "20240703",
+      "match": "Title says 2019-2025 4th gen Mazda 3"
+     },
+     "video_note": "Video does the 2.5 L non-turbo. Turbo capacity and oil grade differ (S1, S3).",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 9.5-minute video with a jack and stands or ramps, basic hand tools and an oil filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Overfilling or underfilling oil, or a loose drain plug or filter",
+      "how_bad": "Engine damage or an oil leak; check the dipstick after filling",
+      "src": [
+       "S1",
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench or socket for the drain plug",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Phillips screwdriver, oil filter wrench, funnel, drain pan",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Jack and jack stands, or ramps",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.0 L and 2.5 L (non-turbo)",
+       "spec": "0W-20, ILSAC GF-V or higher; 4.4 qt (2.0 L) / 4.8 qt (2.5 L) with filter",
+       "src": [
+        "S1",
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.5 L turbo",
+       "spec": "5W-30, API certified; 5.1 qt with filter",
+       "src": [
+        "S1",
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Part number not sourced in writing",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "Mazda 3 oil filter",
+     "skip_if": "If you cannot get the car up safely, or the drain plug will not budge, use a shop.",
+     "note": "Without a filter change: 4.2 qt (2.0 L), 4.5 qt (2.5 L), 4.9 qt (2.5T). Manual capacities are approximate."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "NGK 90288 as the turbo plug, 12-14 lbf-ft torque, plug gap",
+     "why": "only in video description/narration or other generation; no written source for this generation"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and wheel nut torque",
+     "why": "no written source; video-only specs dropped"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque, OEM filter part number",
+     "why": "video-only; no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver and passenger blade lengths",
+     "why": "no 2019+ source loaded (Carwitter 404; Paul's Travel Pictures covers only 2010-2013)"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size, CCA, stop-start (i-stop) details, swap video",
+     "why": "manual lists only Ah rating; Interstate page gave no 2019 Mazda3 data; no clear 4th-gen swap video"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Air filter and cabin filter part numbers",
+     "why": "parts pages returned 404; none found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Rear pad job and electronic parking brake service mode",
+     "why": "only seen in a video title; not covered"
+    },
+    {
+     "job": "all",
+     "fact": "Maintenance schedule pages of the owner manual",
+     "why": "the schedule URLs tried returned 404; WebSearch budget used up"
+    },
+    {
+     "job": "battery",
+     "fact": "Disconnect-negative-first order, radio reset claim as sourced to S6",
+     "why": "S6 does not say it; kept only as our unsourced-risk rating, no steps given"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 3
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

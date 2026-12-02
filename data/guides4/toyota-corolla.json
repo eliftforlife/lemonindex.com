@@ -1,0 +1,5780 @@
+{
+ "model": "toyota-corolla",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g12",
+   "label": "12th generation",
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Corolla sedan: All-New Dynamic Design (Toyota press kit)",
+     "url": "https://pressroom.toyota.com/all-new-2020-toyota-corolla-ready-to-rock-the-sedan-world/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2020 Corolla sedan: driving and design (Toyota press kit)",
+     "url": "https://pressroom.toyota.com/driving-and-design-highlight-the-all-new-2020-toyota-corolla/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2020 Toyota Corolla and Corolla Hybrid (Toyota press page)",
+     "url": "https://pressroom.toyota.com/vehicle/2020-toyota-corolla/",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2020 Corolla Hatchback press release (Toyota, Sept 1 2019)",
+     "url": "https://pressroom.toyota.com/?p=56963",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2023 Corolla sedan: more power, safety, tech and value (Toyota)",
+     "url": "https://pressroom.toyota.com/?p=79685",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2023 Corolla: four new hybrid models, AWD, TSS 3.0 (Toyota)",
+     "url": "https://pressroom.toyota.com/?p=75327",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2025 Toyota Corolla grades, TSS 3.0, 10.5-inch screen (Toyota pressroom, seen in search result text)",
+     "url": "https://pressroom.toyota.com/vehicle/2025-toyota-corolla",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "Toyota 2020 Warranty and Maintenance Guide (2ZR-FAE and M20A-FKS Corolla engines)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Corolla/pdf/T-MMS-20Corolla.pdf",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "IIHS 2020 Toyota Corolla 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/Toyota/corolla-4-door-sedan/2020",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "2020 Corolla Sedan shines in crash tests but not headlight ratings (Cars.com)",
+     "url": "https://www.cars.com/articles/corolla-404560",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "2020 Corolla recalls list (CarComplaints, from NHTSA data)",
+     "url": "https://www.carcomplaints.com/Toyota/Corolla/2020/recalls/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "NHTSA 20V-682 fuel pump recall (CarComplaints summary)",
+     "url": "https://www.carcomplaints.com/Toyota/Corolla/2020/recalls/fuel-pump-may-fail-20v682000.shtml",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "NHTSA 23V-865 occupant classification sensor recall (Justia)",
+     "url": "http://auto-recalls.justia.com/toyota/corolla/2020/23v865000/",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "NHTSA 24V-878 steering intermediate shaft recall (Justia)",
+     "url": "http://auto-recalls.justia.com/toyota/corolla/2023/24v878000/",
+     "kind": "reference"
+    },
+    "S15": {
+     "title": "NHTSA 23V-480 spiral cable / driver airbag recall (Justia)",
+     "url": "http://auto-recalls.justia.com/toyota/corolla/2023/23v480000/",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "2020 Toyota Corolla L specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-corolla-2020/specs/404622",
+     "kind": "review"
+    },
+    "S17": {
+     "title": "2022 Toyota Corolla sedan specs (CarBuzz)",
+     "url": "https://carbuzz.com/cars/toyota/corolla/2022/specs-and-trims",
+     "kind": "review"
+    },
+    "S18": {
+     "title": "2020 Corolla Hatchback SE manual specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-corolla_hatchback-2020/specs",
+     "kind": "review"
+    },
+    "S19": {
+     "title": "2020 Toyota Corolla safety ratings, NHTSA data (CarCheckerVIN)",
+     "url": "https://www.carcheckervin.com/safety-ratings/2020-toyota-corolla",
+     "kind": "reference"
+    },
+    "S20": {
+     "title": "2020 Corolla and Corolla Hybrid named Green Car of the Year (Toyota, title seen in search)",
+     "url": "https://pressroom.toyota.com/co-rolling-in-the-green/",
+     "kind": "manufacturer"
+    },
+    "S21": {
+     "title": "2023 Toyota Corolla overview (TrueCar, LE best-buy line seen in search)",
+     "url": "https://www.truecar.com/overview/toyota/corolla/2023/",
+     "kind": "review"
+    },
+    "S22": {
+     "title": "2022 Corolla Apex and Nightshade Editions (Toyota, title seen in search)",
+     "url": "https://pressroom.toyota.com/corolla-keeps-the-fun-rolling-with-2022-apex-nightshade-editions/",
+     "kind": "manufacturer"
+    },
+    "S23": {
+     "title": "2023 Corolla Hybrid brake actuator recall 24V-708 (Justia, title seen in search)",
+     "url": "https://auto-recalls.justia.com/toyota/corolla-hybrid/2023/24v708000",
+     "kind": "reference"
+    },
+    "S24": {
+     "title": "2023 Toyota Corolla choosing the right trim (Autotrader, line seen in search)",
+     "url": "https://www.autotrader.com/comparisons/2023-toyota-corolla-choosing-the-right-trim",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "L",
+     "years": [
+      2020,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 139 hp"
+     ],
+     "adds": [
+      "7-inch touchscreen",
+      "Toyota Safety Sense 2.0",
+      "8 airbags",
+      "Backup camera"
+     ],
+     "src": [
+      "S1",
+      "S16",
+      "S5"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 139 hp (2020-22)",
+      "2.0 L 4-cyl, 169 hp (2023-25)"
+     ],
+     "adds": [
+      "8-inch touchscreen",
+      "16-inch steel wheels with covers",
+      "2023: wireless CarPlay/Android Auto, Safety Sense 3.0, 4 USB-C ports",
+      "Base trim from 2023 when the L ended"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 169 hp"
+     ],
+     "adds": [
+      "18-inch alloys",
+      "Sportier front end",
+      "6-speed manual offered (sedan 2022, hatchback 2020)",
+      "2023: Smart Key, LED headlights"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S5",
+      "S17"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2020,
+      2022
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 139 hp"
+     ],
+     "adds": [
+      "16-inch alloys",
+      "Audio Plus standard",
+      "Gas XLE ends after 2022; XLE is hybrid-only from 2023"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "XSE",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 169 hp"
+     ],
+     "adds": [
+      "18-inch alloys",
+      "Audio Plus standard",
+      "Hatchback 2020: leather, heated seats, 8-way power seat, blind spot monitor",
+      "2023: 7-inch digital gauges, paddle shifters"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Apex / Nightshade / FX editions",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl, 169 hp"
+     ],
+     "adds": [
+      "Nightshade (2020 hatchback SE CVT): blacked-out trim, 18-inch wheels",
+      "Apex (2022): built on SE and XSE",
+      "2025 FX special edition: 10.5-inch screen standard"
+     ],
+     "src": [
+      "S4",
+      "S22",
+      "S7"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L hybrid, 121 hp system (2020)"
+     ],
+     "adds": [
+      "2020-22: LE only, 52 mpg combined",
+      "2023+: LE, LE AWD, SE, SE AWD, XLE",
+      "AWD hybrid uses a rear electric motor"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "TrueCar's best-buy pick for 2023: most of what economy-car buyers want at the lowest price",
+     "src": [
+      "S21"
+     ]
+    },
+    {
+     "pick": "SE",
+     "line": "Autotrader's pick for more features for the money; the SE also has the 169 hp 2.0 L in 2020-22",
+     "src": [
+      "S24",
+      "S1"
+     ]
+    },
+    {
+     "pick": "XLE or XSE with Advanced Lighting (2020)",
+     "line": "Only trims with headlights IIHS rated Acceptable; every other trim was Marginal",
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 13.1,
+     "hatchback": 18
+    },
+    "rear_legroom_in": {
+     "sedan": 34.8,
+     "hatchback": 30
+    },
+    "length_in": {
+     "sedan": 182.3,
+     "hatchback": 172
+    },
+    "tow_lbs": null,
+    "tow_note": "No US tow rating found in Toyota sources; Cars.com lists none",
+    "awd": false,
+    "awd_note": "Gas Corolla is front-wheel drive only; hybrid LE and SE offer AWD from 2023",
+    "latch": "IIHS LATCH ease of use: Good+ (2020 sedan)",
+    "src": {
+     "seats": [
+      "S16"
+     ],
+     "cargo_cuft": [
+      "S17",
+      "S18"
+     ],
+     "rear_legroom_in": [
+      "S17",
+      "S18"
+     ],
+     "length_in": [
+      "S17",
+      "S18"
+     ],
+     "tow_lbs": [
+      "S16",
+      "S18"
+     ],
+     "awd": [
+      "S6"
+     ],
+     "latch": [
+      "S9"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota uses a fixed schedule (2020 guide): visit every 5,000 mi or 6 mo, oil change every 10,000 mi or 12 mo on the right oil.",
+    "minder_src": [
+     "S8"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl (2ZR-FAE)",
+      "type": null,
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toyota's schedule lists no timing belt or chain service; type not stated in sources",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "engine": "2.0 L 4-cyl (M20A-FKS)",
+      "type": null,
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toyota's schedule lists no timing belt or chain service; type not stated in sources",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "On 0W-20 (1.8 L) or 0W-16 (2.0 L). Every 5,000 mi / 6 mo for towing, dust, short cold trips or taxi use",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": null,
+      "note": "Listed at every 5,000-mile visit",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "First change at 100,000 mi / 120 mo (Toyota Super Long-Life Coolant). Guide ends at 120,000 mi; later interval not stated",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Brake pads and discs",
+      "every_mi": 5000,
+      "every_yr": null,
+      "note": "Visual check at every 5,000-mile visit; brake fluid level/condition is inspected, no change interval given",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Brake booster vacuum pump (1.8 L only)",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Coolant first change",
+      "at_mi": 100000,
+      "engines": [
+       "1.8 L 4-cyl",
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Spark plugs + brake vacuum pump (1.8 L)",
+      "at_mi": 120000,
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "job": "Spark plugs (2.0 L)",
+      "at_mi": 120000,
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Fuel pump can fail and stall the engine (recall 20V-682)",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Engine can stall while driving (1,525,742 cars). Check the VIN for an open recall",
+      "src": [
+       "S12",
+       "S11"
+      ]
+     },
+     {
+      "what": "Passenger airbag sensor can short and stop the bag firing (recall 23V-865)",
+      "years": [
+       2020,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Short circuit in the occupant sensor can stop the passenger airbag firing. Fix is phased through 2026; check the VIN",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "what": "Rear seat belts may not lock in multi-impact crashes (recall 19V-877, 9,468 cars)",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Small, early build batch. Check the VIN",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Driver airbag spiral cable weld may separate (recall 23V-480)",
+      "years": [
+       2023,
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Driver airbag may not deploy. Check the VIN for an open recall",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Steering intermediate shaft cracks may fracture (recall 24V-878, about 8,057 cars)",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Loss of steering is the stated risk. Check the VIN",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "what": "Hybrid brake actuator software error can cut power brake assist in a turn (recall 24V-708)",
+      "years": [
+       2023,
+       2025
+      ],
+      "engines": [
+       "1.8 L hybrid"
+      ],
+      "watch_for": "Longer stopping distance is the stated risk (145,383 hybrids). Check the VIN",
+      "src": [
+       "S23"
+      ]
+     },
+     {
+      "what": "Standard headlights rated Marginal by IIHS",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Only XLE and XSE with Advanced Lighting scored Acceptable",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Updated IIHS side test: Acceptable, not Good",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "The original side test was Good; the tougher test came later",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "1.8 L 4-cyl (2ZR-FAE)"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Engine oil",
+      "spec": "0W-16",
+      "engines": [
+       "2.0 L 4-cyl (M20A-FKS)"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or a non-silicate, non-amine, non-borate equivalent",
+      "engines": [],
+      "src": [
+       "S8"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2020 (with the XLE/XSE Advanced Lighting headlights)",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S9",
+      "S10"
+     ]
+    },
+    {
+     "line": "IIHS Superior for front crash prevention; Safety Sense 2.0 standard on every trim",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "NHTSA overall 5 stars for the 2020 sedan (rollover 4 stars)",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S19"
+     ]
+    },
+    {
+     "line": "Green Car of the Year 2020 for the Corolla and Corolla Hybrid (Green Car Journal)",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S20"
+     ]
+    },
+    {
+     "line": "2023 gas models get the 169 hp 2.0 L, 35 mpg combined in the LE, up from 33",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Hybrid battery covered 10 years / 150,000 miles (2023 press release)",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain or belt type and interval for 2ZR-FAE and M20A-FKS",
+     "why": "Toyota sources opened do not state it; aftermarket sites only"
+    },
+    {
+     "fact": "Brake fluid change interval",
+     "why": "Toyota guide only says inspect level and condition"
+    },
+    {
+     "fact": "CVT fluid type and change interval",
+     "why": "Toyota 2020 guide lists a CVT fluid change only for taxi/idling use (and towing fluid change) at 60,000 and 120,000 mi"
+    },
+    {
+     "fact": "US tow rating",
+     "why": "No Toyota figure found; Cars.com shows none"
+    },
+    {
+     "fact": "Horsepower of the 2.0 L",
+     "why": "Sedan release says 169, hatchback release says 168; kept 169"
+    },
+    {
+     "fact": "Rear legroom and trunk size from Toyota itself",
+     "why": "Toyota pages gave no numbers; used CarBuzz and Cars.com (rounded)"
+    },
+    {
+     "fact": "Price (MSRP) and trim price gaps",
+     "why": "No sourced figures; none invented"
+    },
+    {
+     "fact": "Consumer Reports reliability and owner complaints (door water leaks, infotainment)",
+     "why": "Paywalled; dropped"
+    },
+    {
+     "fact": "Edmunds, toyota.com spec pages, Autotrader trim guide",
+     "why": "403 or unavailable; dropped, not retried"
+    },
+    {
+     "fact": "2024 model-year changes",
+     "why": "No source opened"
+    },
+    {
+     "fact": "Oil spec for 2023-25 LE 2.0 L",
+     "why": "Toyota 2023 guide not opened; 2020 guide applies to 2020-22 engines"
+    },
+    {
+     "fact": "Maintenance guide covers 2020 only",
+     "why": "Later years' schedules not opened; intervals may differ"
+    },
+    {
+     "fact": "NHTSA 5-star rating from nhtsa.gov",
+     "why": "Seen only on a third-party site"
+    },
+    {
+     "fact": "Hatchback cargo with seats folded",
+     "why": "Cars.com shows N/A"
+    },
+    {
+     "fact": "Coolant interval after the first change (50,000 mi / 60 mo)",
+     "why": "Toyota 2020 guide stops at 120,000 mi and does not state it; removed by reviewer"
+    },
+    {
+     "fact": "Spiral cable recall build dates (Feb 21 to May 22 2023) and follow-up 25V-040",
+     "why": "Not on the Justia page opened; removed by reviewer"
+    },
+    {
+     "fact": "Which engines the 20V-682 fuel pump recall covers",
+     "why": "Source does not say; removed by reviewer"
+    },
+    {
+     "fact": "IIHS ratings for 2021-2022 and 2023-25",
+     "why": "Only the 2020 IIHS page was opened; ratings limited to 2020"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 4,
+    "fixed": 12
+   }
+  },
+  {
+   "gen": "g11",
+   "label": "11th generation",
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2014 Corolla press release: efficiency and driving dynamics",
+     "url": "https://pressroom.toyota.com/toyota-2014-corolla-efficiency-driving-dynamics/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota 2014 Corolla pricing announced (trims and packages)",
+     "url": "https://pressroom.toyota.com/2014-toyota-corolla-pricing/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "Toyota 2017 Corolla press release (trims, Toyota Safety Sense-P, 140 hp LE Eco)",
+     "url": "https://pressroom.toyota.com/2017-toyota-corolla-50-n-fabulous/",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Toyota 2019 Corolla Warranty and Maintenance Guide (scheduled maintenance log)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19Corolla/pdf/T-MMS-19Corolla.pdf",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "KBB 2017 Toyota Corolla specs (length, wheelbase, cargo)",
+     "url": "https://www.kbb.com/toyota/corolla/2017/specs/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "IIHS 2019 Toyota Corolla ratings (2017-19 small overlap, headlights, crash prevention)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla/2019",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS 2014 Toyota Corolla ratings (2014-16 small overlap Marginal)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla/2014",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Toyota dealer letter, safety recall 20TA03 / NHTSA 20V-024 (airbag ECU)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V024-2777.pdf",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "CarComplaints: 2014 Corolla recalls (13V-505 wiper switch, 20V-024)",
+     "url": "https://www.carcomplaints.com/Toyota/Corolla/2014/recalls",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Cars.com: recalls for the Toyota Corolla (17V-295 spare tire, 18V-901)",
+     "url": "https://www.cars.com/research/toyota-corolla/recalls/?page=3",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "CarComplaints: 2014 Corolla TSBs (CVT, engine, noise)",
+     "url": "https://www.carcomplaints.com/Toyota/Corolla/2014/tsbs/index.shtml",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "Samarins: Toyota Corolla sedan 2014-2019 pros, cons, problems",
+     "url": "https://www.samarins.com/reviews/corolla.html",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "Cars.com: 2014 Corolla joins NHTSA five-star club",
+     "url": "https://www.cars.com/articles/2014-toyota-corolla-joins-nhtsa-five-star-safety-club-1420663038137/",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "Cars.com: 2014 Toyota Corolla car seat check",
+     "url": "https://www.cars.com/articles/2013/10/2014-toyota-corolla-car-seat-check",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "Cars.com: 2017 Toyota Corolla car seat check",
+     "url": "https://www.cars.com/articles/2017-toyota-corolla-car-seat-check-1420693207645",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "L",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 132 hp"
+     ],
+     "adds": [
+      "Base grade; 6-speed manual or 4-speed automatic offered in 2014-16",
+      "2017+: Toyota Safety Sense-P, backup camera, 6.1-inch touchscreen"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 132 hp"
+     ],
+     "adds": [
+      "2017+: upgraded fabric interior, automatic climate control, heated power mirrors, 16-inch wheels"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "LE Eco",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L Valvematic 4-cyl, 140 hp"
+     ],
+     "adds": [
+      "140 hp engine",
+      "Underbody covers, color-keyed rear spoiler, Eco mode",
+      "EPA 30/40/34 mpg (2017)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "S (2014-16) / SE and XSE (2017-19)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 132 hp"
+     ],
+     "adds": [
+      "17-inch alloys",
+      "2014-16 S: steering-wheel paddle shifters with the CVT, 6-speed manual offered, underbody covers; a solid rear disc is available on the S grade",
+      "2017+: SE/XSE add Complex-LED headlamps"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2017,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, 132 hp"
+     ],
+     "adds": [
+      "Complex-LED headlamps",
+      "16-inch wheels"
+     ],
+     "src": [
+      "S3",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2017-19 any trim",
+     "line": "Toyota Safety Sense-P (auto braking, lane alert, radar cruise) is standard on every 2017 Corolla",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "LE Eco",
+     "line": "The only trim with the 140 hp engine; rated 30/40/34 mpg in 2017 versus 28/36/32 for the other trims",
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "pick": "2017+ over 2014-16",
+     "line": "IIHS small overlap crash test is Good for 2017-19 but Marginal for 2014-16",
+     "src": [
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 13.0
+    },
+    "rear_legroom_in": {
+     "sedan": 41.4
+    },
+    "length_in": {
+     "sedan": 182.6
+    },
+    "tow_lbs": null,
+    "tow_note": "No sourced tow rating found for the US Corolla",
+    "awd": false,
+    "latch": "Two lower-anchor sets in the outboard rear seats, sitting about 2 inches into the cushions; three top tethers on the rear shelf",
+    "src": {
+     "seats": [],
+     "cargo_cuft": [
+      "S5"
+     ],
+     "rear_legroom_in": [
+      "S3"
+     ],
+     "length_in": [
+      "S5"
+     ],
+     "tow_lbs": [],
+     "awd": [],
+     "latch": [
+      "S14",
+      "S15"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota publishes a fixed schedule: service every 5,000 miles or 6 months (tire rotation, inspections); oil change and filter at 10,000 miles or 12 months, with a MAINT REQD light.",
+    "minder_src": [
+     "S4"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl (2ZR-FE, 2ZR-FAE)",
+      "type": "chain",
+      "note": "Toyota's guide lists no timing chain service; Samarins says both engines have a chain, replaced only if stretched or worn",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "On 0W-20 oil. If 0W-20 wasn't used at the last change, replace oil at the next service; also replace at 5,000 mi under dirt/dust, towing, short cold trips or taxi-type use",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "Inspect at 15,000 miles",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "Toyota Super Long-Life Coolant; first replacement at 100,000 mi / 120 months, then every 50,000 mi / 60 months",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "CVT fluid",
+      "every_mi": null,
+      "note": "No normal-use replacement interval; replace at 60,000 mi / 72 months only for taxi, police or delivery-type use",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "note": "Toyota's schedule inspects level and condition; no replacement interval listed",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Brake booster vacuum pump (Valvematic LE Eco only)",
+      "at_mi": 120000,
+      "engines": [
+       "1.8 L Valvematic (2ZR-FAE)"
+      ],
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Airbag control unit can fail to deploy airbags and belt pretensioners in some crashes (recall 20V-024)",
+      "years": [
+       2014,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for an open recall; the fix is a free noise filter",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "CVT bulletins and software campaigns (2015-18): whine, shift solenoid codes, abnormal wear from programming",
+      "years": [
+       2014,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open campaigns; CVT bulletins cover shift solenoid codes and a whine",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Windshield wiper switch short circuit (recall 13V-505)",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 13V-505",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Spare tire under-inflated at the factory (recall 17V-295)",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 17V-295",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Oil or fluid leak between engine and transaxle (bulletins T-SB-0280-17, T-TT-0500-18)",
+      "years": [
+       2014,
+       2018
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Dark or reddish fluid or oil drips where engine meets transmission",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Water pump leak or noise on the 1.8 L",
+      "years": [
+       2014,
+       2019
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Coolant smell, drips or whine; a review puts the repair at about $290-$480",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Infotainment screen freezes or reboots; front door speaker connectors can corrode",
+      "years": [
+       2014,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Test every screen function and the front speakers",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Possible oil use at higher mileage",
+      "years": [
+       2014,
+       2019
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Check the oil level between changes",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or equivalent non-silicate, non-amine, non-borate",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall: 5 stars frontal and side, 4 rollover (2014 test)",
+     "years": [
+      2014,
+      2019
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap, side and roof strength for 2014-19",
+     "years": [
+      2014,
+      2019
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "IIHS small overlap Good and front crash prevention Superior for 2017-19",
+     "years": [
+      2017,
+      2019
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Review verdict: one of the most reliable compacts with low maintenance costs",
+     "years": [
+      2014,
+      2019
+     ],
+     "src": [
+      "S12"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "AWD / drive layout statement",
+     "why": "no source opened stating FWD only; Corolla US sedan is front-wheel drive in NCAP listings but not cited"
+    },
+    {
+     "fact": "Toyota-published timing chain statement",
+     "why": "only a review says chain; Toyota's schedule lists no service"
+    },
+    {
+     "fact": "Brake fluid and CVT fluid normal-use replacement intervals",
+     "why": "Toyota's guide gives inspection only"
+    },
+    {
+     "fact": "Cargo and length from Toyota",
+     "why": "Toyota pages gave none; KBB (2017) used, 2014 figures may differ slightly"
+    },
+    {
+     "fact": "Rear legroom for 2014-16",
+     "why": "41.4 in is from the 2017 press release only"
+    },
+    {
+     "fact": "Reliability scores (Consumer Reports, J.D. Power)",
+     "why": "Consumer Reports pages are paywalled; dropped"
+    },
+    {
+     "fact": "2019-specific trim changes",
+     "why": "not researched beyond IIHS trim groups"
+    },
+    {
+     "fact": "2014-16 maintenance guide",
+     "why": "used the 2019 guide; 2014-16 intervals not checked separately"
+    },
+    {
+     "fact": "Oil consumption rate",
+     "why": "sources disagree; only noted as a possibility"
+    },
+    {
+     "fact": "CVT reliability verdict",
+     "why": "owner-report sites call it a problem, Samarins calls it reliable; kept to bulletins"
+    },
+    {
+     "fact": "2014 L trim Bluetooth and 8 airbags; 2014 LE backup monitor, climate control, cruise, keyless entry",
+     "why": "reviewer: not found in the cited Toyota pages"
+    },
+    {
+     "fact": "5W-20 oil allowed",
+     "why": "reviewer: Toyota's guide only says replace oil if 0W-20 wasn't used"
+    },
+    {
+     "fact": "LE is CVT-only; sport seats and gauges on S; low-rolling-resistance tires on LE Eco; S Plus rear discs",
+     "why": "reviewer: not in the cited pages"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 6,
+    "fixed": 9
+   }
+  },
+  {
+   "gen": "g10",
+   "label": "10th generation (E140/E150)",
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota Corolla press release (grades, engine, 12.3 cu ft trunk)",
+     "url": "https://pressroom.toyota.com/?p=47537",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2010 Toyota Corolla press release (Base, LE, S, XLE, XRS)",
+     "url": "https://pressroom.toyota.com/?p=47982",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2010 Corolla specifications (Toyota Canada PDF: length, legroom, cargo, drivetrain)",
+     "url": "https://media.toyota.ca/en/specifications/2009/2010-corolla-specifications.html",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2011 Corolla Warranty and Maintenance Guide, Schedule B (2ZR-FE engines)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Corolla/pdf/T-MMS-11Corolla.pdf",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "Toyota 2013 prices: Corolla L, LE, S, new grille, Display Audio",
+     "url": "https://pressroom.toyota.com/toyota-2013-prices-corolla-matrix-sienna-tacoma-xd-iq/",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "Toyota 2013 Corolla LE and S Special Edition models",
+     "url": "https://pressroom.toyota.com/toyota-2013-corolla-le-s-special-edition-models/",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "Cars.com: 2011 Toyota Corolla what's new (XLE and XRS dropped)",
+     "url": "https://www.cars.com/articles/2011-toyota-corolla-whats-new-1420685669273",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "IIHS 2012 Corolla ratings (apply to 2009-13 models)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla/2012",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "IIHS 2013 Top Safety Picks: Toyota",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2013/all/toyota",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recall 10V-017 acknowledgment (sticking accelerator pedal)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2010/RCAK-10V017-1465.pdf",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA recall 09V-338 owner letter, Toyota SSC 90H (brake vacuum port)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2009/RCONL-09V338-0123.pdf",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Toyota recall notice 20TA05 / NHTSA 20V-024 (2011-2012 Corolla airbag ECU)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V024-3130.pdf",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "NHTSA TSB 10111584 / Toyota warranty program ZE7 oil consumption (2009 Corolla listing, via CarComplaints)",
+     "url": "https://m.carcomplaints.com/Toyota/Corolla/2009/tsbs/tsb-ze7-warranty-pol.shtml",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Cars.com: 2013 Toyota Corolla car seat check",
+     "url": "https://www.cars.com/articles/2013/05/2013-toyota-corolla-car-seat-check",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "fueleconomy.gov: 2012 Toyota Corolla",
+     "url": "https://fueleconomy.gov/feg/noframes/32181.shtml",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "2010 Toyota Corolla Top Safety Pick (Toyota press release)",
+     "url": "https://pressroom.toyota.com/?p=47808",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base (2009-2011) / L (2012-2013)",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (132 hp)"
+     ],
+     "adds": [
+      "15-inch wheels with covers",
+      "Air conditioning",
+      "4-speaker CD stereo",
+      "5-speed manual or 4-speed automatic",
+      "Stability control standard from 2010"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (132 hp)"
+     ],
+     "adds": [
+      "Power windows and locks",
+      "Cruise control (2011)",
+      "6-speaker stereo",
+      "4-speed automatic standard (2011)",
+      "2013: chrome beltline, 6.1-inch Display Audio"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "name": "S",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (132 hp)"
+     ],
+     "adds": [
+      "16-inch alloys (2011)",
+      "Fog lamps",
+      "Front sport seats",
+      "Body kit with spoilers",
+      "Leather-wrapped sport wheel",
+      "2013: 6.1-inch Display Audio standard"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S5"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2009,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (132 hp)"
+     ],
+     "adds": [
+      "Built on the LE",
+      "Keyless entry",
+      "Wood-grain trim",
+      "Center console with sliding armrest",
+      "Multi-information display"
+     ],
+     "src": [
+      "S2",
+      "S7"
+     ]
+    },
+    {
+     "name": "XRS",
+     "years": [
+      2009,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl (158 hp)"
+     ],
+     "adds": [
+      "17-inch alloys",
+      "Rear spoiler",
+      "Strut tower brace",
+      "Cruise control",
+      "5-speed manual or 5-speed automatic"
+     ],
+     "src": [
+      "S2",
+      "S7"
+     ]
+    },
+    {
+     "name": "LE / S Special Edition",
+     "years": [
+      2013,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (132 hp)"
+     ],
+     "adds": [
+      "Navigation with Entune",
+      "LE: heated beige leather, 16-inch alloys",
+      "S: 17-inch alloys, sport fabric seats",
+      "7,500 built (2,250 LE, 5,250 S)"
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE (2011-2013)",
+     "line": "Adds power windows and locks, cruise control and a 6-speaker stereo over the base car",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "2013 LE or S",
+     "line": "Only the 2013 LE and S have the 6.1-inch Display Audio with Bluetooth streaming and USB as standard",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "XRS (2009-2010)",
+     "line": "The only trim with the 2.4 L engine (158 hp vs 132 hp), 17-inch alloys, rear disc brakes and a tower brace",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.3
+    },
+    "rear_legroom_in": {
+     "sedan": 36.3
+    },
+    "length_in": {
+     "sedan": 178.7
+    },
+    "tow_lbs": null,
+    "tow_note": "No US tow rating found; Toyota Canada lists 1,500 lb for the Canadian car, which is not a US figure",
+    "awd": false,
+    "latch": "Three top tether anchors on the rear shelf; two child seats fit (the infant seat was tight)",
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S3"
+     ],
+     "length_in": [
+      "S3"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S3"
+     ],
+     "latch": [
+      "S14"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in the Warranty and Maintenance Guide (no Maintenance Minder). With 0W-20 synthetic: oil every 10,000 mi or 12 months; 5,000 mi or 6 months if 0W-20 is not used or on severe use. The oil reminder light is reset at each service.",
+    "minder_src": [
+     "S4"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl (2ZR-FE)",
+      "type": "unknown",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toyota's schedule lists no timing replacement; chain vs belt not sourced",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "engine": "2.4 L 4-cyl (2AZ-FE, XRS)",
+      "type": "unknown",
+      "interval_mi": null,
+      "interval_yr": null,
+      "note": "Toyota's schedule lists no timing replacement; chain vs belt not sourced",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter (0W-20)",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "Every 5,000 mi or 6 months if 0W-20 is not used, or for towing, dirt roads, short trips in cold, taxi use",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "note": "Listed at every 5,000 mi step in the schedule",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "Inspect more often on dusty roads",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "Same type as original; 2ZR-FE",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine coolant (Toyota Super Long-Life)",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "First replacement at 100,000 mi / 10 years, then every 50,000 mi / 5 years; inspect at 15,000 mi steps",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Transmission fluid",
+      "every_mi": null,
+      "note": "Inspect every 30,000 mi; replace at 60,000 mi only for towing or heavy loading",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Front differential oil (transaxle)",
+      "every_mi": null,
+      "note": "Inspect every 30,000 mi; replace only for towing or heavy loading",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Sticking accelerator pedal recall (pedal friction lever)",
+      "years": [
+       2009,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 10V-017; fix is a reinforcement bar in the pedal",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Brake vacuum port can freeze in extreme cold, losing brake assist",
+      "years": [
+       2009,
+       2010
+      ],
+      "engines": [
+       "1.8 L 4-cyl (2ZR-FE)"
+      ],
+      "watch_for": "Check the VIN for open recall 09V-338 (new intake air connector); matters in cold states",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Airbag ECU may not deploy airbags and pretensioners in some crashes",
+      "years": [
+       2011,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 20V-024; only cars built July-Dec 2011, about 112,000",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Excessive oil consumption: Toyota warranty program ZE7 lists the 2009 Corolla",
+      "years": [
+       2009,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Ask for oil top-up history; the listing does not give engine codes, so check the VIN with a dealer. Program status unverified",
+      "src": [
+       "S13"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 synthetic (Schedule B); use the 5,000 mi interval if 0W-20 was not used",
+      "engines": [
+       "1.8 L 4-cyl (2ZR-FE)"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or equal non-silicate, non-amine, non-borate hybrid organic acid ethylene glycol",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Good in moderate overlap front, side and roof strength (applies to 2009-13)",
+     "years": [
+      2009,
+      2013
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2010",
+     "years": [
+      2010
+     ],
+     "src": [
+      "S16"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2013",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "EPA 26 city / 34 highway mpg with the 4-speed automatic (2012)",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S15"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Trunk size conflict",
+     "why": "Toyota's 2010 US release says 16.6 cu ft; the 2011 US release and Toyota Canada say 12.3. Kept 12.3"
+    },
+    {
+     "fact": "US-spec rear legroom and length",
+     "why": "Taken from the Toyota Canada 2010 sheet (same body); no US sheet opened"
+    },
+    {
+     "fact": "Official US tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS small overlap rating",
+     "why": "the 2012 IIHS page shows none; not tested for this generation"
+    },
+    {
+     "fact": "Floor mat pedal entrapment recall (09V-388 and 10V-023 expansion) details",
+     "why": "seen only in search summaries, no NHTSA text opened"
+    },
+    {
+     "fact": "2009-2010 steering complaints (NHTSA investigation PE10-008)",
+     "why": "file not opened; no recall number found"
+    },
+    {
+     "fact": "Timing chain vs belt and interval for the 2.4 L and 1.8 L",
+     "why": "Toyota documents don't state it; only a parts retailer says chain for the 1.8 L"
+    },
+    {
+     "fact": "Brake fluid interval, transmission fluid type, oil capacity",
+     "why": "not in the schedule text read; no Toyota source found"
+    },
+    {
+     "fact": "2009-2010, 2012 and 2013 Toyota maintenance guides",
+     "why": "403 on assets.sia.toyota.com; used the 2011 guide, schedule may differ by model year"
+    },
+    {
+     "fact": "Edmunds trim and spec pages, Consumer Reports reliability",
+     "why": "403 or paywalled, dropped"
+    },
+    {
+     "fact": "Exact ZE7 oil program scope and whether still open",
+     "why": "only a CarComplaints reference page seen; engine list conflicted in search results"
+    },
+    {
+     "fact": "Oil spec for 2.4 L XRS",
+     "why": "not read from schedule A"
+    },
+    {
+     "fact": "Edmunds 2013: comfortable, quiet, simple controls; 0-60 mph 10.1 s",
+     "why": "Edmunds returned 403 on review; removed"
+    },
+    {
+     "fact": "Lower LATCH anchors in the two outboard rear seats",
+     "why": "ManualOwl returned 403; only the Cars.com tether and two-seat facts kept"
+    },
+    {
+     "fact": "1.8 L timing chain",
+     "why": "only source was a parts retailer (Autodoc, 403 on review); Toyota lists no replacement but doesn't name chain or belt"
+    },
+    {
+     "fact": "LE keyless entry (US)",
+     "why": "not in the US press releases read; only Toyota Canada spec sheet shows it"
+    },
+    {
+     "fact": "5W-20 mineral oil allowed",
+     "why": "not in the maintenance guide, which defers viscosity to the owner's manual"
+    },
+    {
+     "fact": "IIHS head restraints rating by year",
+     "why": "IIHS page gives no model-year range for it"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 8,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g9",
+   "label": "9th generation (E120/E130)",
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2005 scheduled maintenance guide (all models; Corolla lines)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0001/pdf/51r1smt.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Cars.com: 2003 Toyota Corolla what's new",
+     "url": "https://www.cars.com/articles/2003-toyota-corolla-whats-new-1420687133322",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com: 2006 Toyota Corolla what's new",
+     "url": "https://www.cars.com/articles/2006-toyota-corolla-whats-new-1420687155546",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Cars.com: 2005 Corolla trims (engine, hp, transmission)",
+     "url": "https://www.cars.com/research/toyota-corolla-2005/trims",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Cars.com: 2005 Corolla LE specs (trunk, legroom, length, towing)",
+     "url": "https://www.cars.com/research/toyota-corolla-2005/specs/266082",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "Cars.com: 2005 Corolla XRS specs",
+     "url": "https://www.cars.com/research/toyota-corolla-2005/specs/266084/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "IIHS 2005 Corolla 4-door ratings (applies 2003-08)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla-4-door-sedan/2005",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS 2003 Corolla 4-door ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla-4-door-sedan/2003",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Toyota/NHTSA recall 19V-627 dealer letter (2003-2008 Corolla passenger airbag)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V627-5724.pdf",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Cars.com: 2003-2008 Corolla/Matrix recall alert (Aug 2019)",
+     "url": "https://www.cars.com/articles/2003-2008-toyota-corolla-matrix-recall-alert-408561",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "Toyota/NHTSA Takata airbag recall 15V-285 dealer letter (adds 2008 Corolla in 2016)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2015/RCMN-15V285-7913.pdf",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Toyota/NHTSA recall 10V-384 ECM dealer ordering letter (2005-2008 Corolla 1ZZ-FE)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2010/RCMN-10V384-0099.pdf",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "Automotive Fleet: Toyota to recall 1.13M Corolla, Matrix vehicles (10V-384)",
+     "url": "https://www.automotive-fleet.com/news/toyota-to-recall-113m-corolla-matrix-vehicles",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "EPA fueleconomy.gov: 2005 Toyota Corolla",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2005_Toyota_Corolla.shtml",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "Autopadre: timing belt or chain, Toyota Corolla",
+     "url": "https://autopadre.com/belt-or-chain/toyota-corolla",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "Cars.com: 2007-2013 Toyota oil issue (TSB covers 2009-11 Corolla, not 2003-08)",
+     "url": "https://www.cars.com/articles/2007-2013-toyota-oil-issue-1420690185925",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "CE",
+     "years": [
+      2003,
+      2008
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (1ZZ-FE)"
+     ],
+     "adds": [
+      "Air conditioning",
+      "Power mirrors",
+      "Tilt steering",
+      "CD stereo",
+      "5-speed manual or 4-speed automatic"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2003,
+      2008
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (1ZZ-FE)"
+     ],
+     "adds": [
+      "Power windows and locks",
+      "Remote keyless entry",
+      "Driver seat height adjustment"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "S",
+     "years": [
+      2003,
+      2008
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (1ZZ-FE)"
+     ],
+     "adds": [
+      "Sport cloth interior",
+      "Leather-wrapped steering wheel",
+      "Sport suspension tuning",
+      "Fog lights and body spoilers"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "XRS",
+     "years": [
+      2005,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (2ZZ-GE), 6-speed manual only"
+     ],
+     "adds": [
+      "164-170 hp (rated 170 in 2005, 164 from 2006)",
+      "16-inch alloys",
+      "Sport-tuned lower suspension",
+      "ABS standard",
+      "Bolstered front seats"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "Adds power windows, locks and keyless entry over the CE with the same 1.8 L engine",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "Side airbags",
+     "line": "Seat side and curtain airbags and ABS were optional on CE, S and LE, so look for a car that has them",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "XRS",
+     "line": "The only trim with the bigger 1.8 L (164-170 hp), a 6-speed manual and standard ABS",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14
+    },
+    "rear_legroom_in": {
+     "sedan": 35
+    },
+    "length_in": {
+     "sedan": 178.3
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Cars.com lists 1,500 lb max trailer with a dead-weight hitch, 150 lb tongue weight (2005 LE); Toyota's own figure not found",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S5",
+      "S6"
+     ],
+     "rear_legroom_in": [
+      "S5",
+      "S6"
+     ],
+     "length_in": [
+      "S5"
+     ],
+     "tow_lbs": [
+      "S5"
+     ],
+     "awd": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: Toyota says service every 5,000 miles or 6 months, whichever comes first. Some cars have a MAINT REQD oil light to reset.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl (1ZZ-FE and 2ZZ-GE)",
+      "type": "chain",
+      "note": "Toyota's schedule lists timing belt jobs only for Camry V6 and Sienna, none for Corolla",
+      "src": [
+       "S1",
+       "S15"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "note": "every 5,000 miles or 6 months",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Brake pads, linings and discs inspection",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "note": "visual check at every service",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tighten drive shaft bolt (Corolla)",
+      "every_mi": 15000,
+      "every_yr": 1.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter (if equipped)",
+      "every_mi": 20000,
+      "every_yr": 2,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant (Toyota Super Long-Life)",
+      "every_mi": 50000,
+      "every_yr": 5,
+      "note": "first change at 100,000 miles or 10 years, then every 50,000 miles or 5 years",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "First coolant drain and refill",
+      "at_mi": 100000,
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Takata front passenger airbag inflator recall",
+      "years": [
+       2003,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at nhtsa.gov/recalls; the free repair replaces the inflator",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Second passenger airbag recall (19V-627), even on cars already repaired",
+      "years": [
+       2003,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Passenger airbag could be damaged on deployment; free replacement, check VIN",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Engine computer (ECM) cracked solder, recall 10V-384",
+      "years": [
+       2005,
+       2008
+      ],
+      "engines": [
+       "1.8 L 4-cyl (1ZZ-FE), 2WD"
+      ],
+      "watch_for": "Check engine light, harsh shifting, stalling or no start",
+      "src": [
+       "S12",
+       "S13"
+      ]
+     },
+     {
+      "what": "Weak side crash protection without the optional side airbags",
+      "years": [
+       2003,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "IIHS side test: Poor without side airbags, Acceptable with them (2005-08); front head restraints Poor",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine coolant",
+      "spec": "Toyota Super Long-Life Coolant or similar non-silicate, non-amine, non-borate ethylene glycol",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS moderate overlap front crash test: Good (2003-08 models built after Dec 2002)",
+     "years": [
+      2003,
+      2008
+     ],
+     "src": [
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "line": "EPA 2005: 31 mpg combined with the manual, 29 with the automatic (26 city / 35 highway)",
+     "years": [
+      2005
+     ],
+     "src": [
+      "S14"
+     ]
+    },
+    {
+     "line": "XRS: 1.8 L with 164-170 hp, 6-speed manual and sport suspension",
+     "years": [
+      2005,
+      2006
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade and capacity",
+     "why": "sources conflict (5W-30 vs 0W-20; 3.9 vs 4.4 qt) and none is Toyota's manual for this car"
+    },
+    {
+     "fact": "Spark plug interval for the Corolla",
+     "why": "Toyota 2005 booklet lists plug changes only for Echo and SUVs/trucks; Corolla interval not found"
+    },
+    {
+     "fact": "Automatic transmission and brake fluid intervals and types",
+     "why": "not in the Toyota booklet for Corolla; no Toyota source found"
+    },
+    {
+     "fact": "Oil consumption or timing chain problems on the 1ZZ-FE",
+     "why": "Toyota's oil TSB/warranty program covers 2AZ-FE (2009-11 Corolla), not 2003-08; no NHTSA recall found",
+     "src": [
+      "S16"
+     ]
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Toyota's own tow rating",
+     "why": "only Cars.com's 1,500 lb figure found"
+    },
+    {
+     "fact": "Edmunds trim comparison",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "TrueDelta specs page",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "Horsepower for 2003-05 vs 2006-08 base engine",
+     "why": "Cars.com says 130 hp for 2003-05, 126 hp for 2006; per-year split not verified"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "2005 MSRPs seen on Cars.com but not used; no sourced premium for every year"
+    },
+    {
+     "fact": "ABS and side airbags standard status on 2007-2008",
+     "why": "only 2003 and 2006 articles found; optional status assumed only as stated for those years"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "only seen on an aggregator (carcomplaints), not nhtsa.gov"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g8",
+   "label": "8th generation (E110)",
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 Toyota Corolla specs (KBB)",
+     "url": "https://www.kbb.com/toyota/corolla/2002/specs",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2001 Toyota Corolla what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2001-toyota-corolla-whats-new-1420687117338",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Toyota 2001 Maintenance & Repair Support guide, Cars & Sienna logs (Toyota, via archive.org)",
+     "url": "https://archive.org/download/3FEREPAIRMANUAL/Toyota_2001_Maint_Schedule%20%281%29.pdf",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Toyota Corolla 1998-2008 review: problems, engine (Samarins)",
+     "url": "https://www.samarins.com/reviews/corolla_98.html",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Toyota ZZ series engines FAQ (toyota-club.net)",
+     "url": "https://toyota-club.net/files/faq/04-01-10_rem_1zzfe_eng.htm",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "IIHS 2000 Toyota Corolla moderate overlap front (applies 1998-2002)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/corolla/2000",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "2002 Toyota Corolla research page (Cars.com): NHTSA stars, verdict",
+     "url": "https://www.cars.com/research/toyota-corolla-2002",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Toyota Corolla recalls (Cars.com): 00V252",
+     "url": "https://www.cars.com/recalls/toyota-corolla",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "2002 Corolla recalls list (CarComplaints, NHTSA data)",
+     "url": "https://carcomplaints.com/Toyota/Corolla/2002/recalls",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "2002 Corolla 1.8L automatic EPA figures (California DriveClean mirror of EPA data)",
+     "url": "https://driveclean.ca.gov/node/1189144",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "AMSOIL lookup, 2002 Corolla 1.8L 1ZZ-FE (oil grade) (403 on review, not used)",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2002/toyota/corolla/1-8l-4-cyl-engine-code-r-1zz-fe-3/",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "CE",
+     "years": [
+      2000,
+      2002
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim, 125 hp",
+      "5-speed manual standard, 3-speed automatic optional",
+      "A/C and power windows optional"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "S",
+     "years": [
+      2001,
+      2002
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Sporty trim between CE and LE",
+      "4-speed automatic optional",
+      "Remote trunk release and 60/40 split rear seat",
+      "ABS optional"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2000,
+      2002
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Top trim",
+      "Cassette player standard",
+      "4-speed automatic optional",
+      "ABS optional, A/C and power options still extra"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "S or LE",
+     "line": "Only the S and LE offer ABS, the 60/40 split rear seat and the 4-speed automatic",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "Side airbags",
+     "line": "Side airbags were optional on all three trims, so check the car has them",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": null,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.1
+    },
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 174
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources opened",
+    "awd": false,
+    "latch": "Child seat anchors are listed as standard; the exact seating positions were not sourced",
+    "src": {
+     "cargo_cuft": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed Toyota schedule: use 5,000 mi / 4 months if you mostly drive unpaved or dusty roads, tow or use a car-top carrier, or make repeated trips under 5 mi in freezing weather; otherwise 7,500 mi / 6 months (based on 1,250 mi a month).",
+    "minder_src": [
+     "S3"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl (1ZZ-FE)",
+      "type": "chain",
+      "note": "No timing belt. Toyota's own schedule lists belt replacement only for Avalon, Camry, Solara, Sienna",
+      "src": [
+       "S3",
+       "S4",
+       "S5"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "5,000 mi or 4 months for dusty roads, towing or short cold trips",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "With each oil service",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "note": "Drain, flush and refill with ethylene-glycol type coolant (Toyota log); repeats at each 30,000 mi step",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 8,
+      "note": "Required under the emission warranty terms",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Valve clearance check",
+      "every_mi": 60000,
+      "every_yr": 4,
+      "note": "Inspect at 60,000 and 120,000 mi",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Drive belt inspection",
+      "every_mi": 15000,
+      "note": "First inspection at 60,000 mi, then every 15,000 mi",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": null,
+      "note": "Toyota's log calls for replacing it only under special conditions (towing or car-top carrier), at each 30,000 mi step; inspect at 15,000 mi steps. Samarins (a repair guide, not Toyota) says change when dirty or about every 60K miles",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing chain, tensioner and guides (if it rattles or stretches)",
+      "at_mi": null,
+      "engines": [
+       "1.8 L 4-cyl (1ZZ-FE)"
+      ],
+      "note": "No Toyota interval; Toyota-club says chain stretch is common at 100,000-150,000 km (62,000-93,000 mi), shown as noise and valve timing codes",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Oil consumption at higher mileage (piston rings)",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Low dipstick between changes; check oil every fill-up",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Timing chain stretch and tensioner-area oil leak",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Engine noise and valve timing codes (S5); oil leak at the timing chain tensioner at the back of the timing cover (S4)",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Variable valve timing (VVT-i) actuator rattle",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Rattle at cold start",
+      "src": [
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Valve cover gasket oil leaks",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Oil smell, seepage around the valve cover",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Lean code P0171 (dirty airflow sensor or intake gasket leak)",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Check Engine light",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Starter failure, drive belt tensioner noise, exhaust leaks",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Slow crank, belt squeal, exhaust ticking",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Rust on body panels and brake lines in salt areas",
+      "years": [
+       2000,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Inspect from underneath",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Recall 00V252: speed-control E-clip could break and stick the accelerator (Gulf States region vehicles); Cars.com lists it on its Corolla page but gives no model years",
+      "years": [],
+      "engines": [],
+      "watch_for": "Run the VIN on nhtsa.gov/recalls to see if it applies",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity with filter",
+      "spec": "3.7 L (3.9 qt)",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Spark plugs (from 2000)",
+      "spec": "Denso K16R-U11 or NGK BKR5EYA11",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Cars.com 2001 review: \"one of the best subcompacts on the market\" (image aside)",
+     "years": [
+      2001,
+      2002
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Samarins: smooth, quiet ride and a simple non-turbo engine that is easy to work on (but loud when accelerating)",
+     "years": [
+      2000,
+      2002
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "EPA 25 city / 30 highway / 27 combined for the 2002 1.8 L with the 3-speed automatic",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "IIHS moderate overlap front: Acceptable overall, Acceptable structure (tested 1998 model; rating applies 1998-2002)",
+     "years": [
+      2000,
+      2002
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "NHTSA 4 stars frontal driver and passenger, 3 stars side",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Towing rating",
+     "why": "owner's manual (manualmachine.com) returned 403 and was dropped"
+    },
+    {
+     "fact": "Transaxle fluid type, coolant type and capacities",
+     "why": "no Toyota source reachable; third-party hints not used"
+    },
+    {
+     "fact": "Exact LATCH seating positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Price premium between trims",
+     "why": "no sourced MSRP"
+    },
+    {
+     "fact": "Edmunds and Consumer Reports verdicts",
+     "why": "403 / membership wall"
+    },
+    {
+     "fact": "Trim years for S",
+     "why": "Cars.com calls S new in its 2001 review; whether a 2000 S existed is not sourced"
+    },
+    {
+     "fact": "Corolla-only maintenance schedule",
+     "why": "S3 is the generic Toyota 2001 Cars log; coolant and plug items apply to the model list given there"
+    },
+    {
+     "fact": "Recall 02V074001 (rear axle bolts)",
+     "why": "NHTSA lists it for 2003 model year Corolla, so not included for 2000-2002"
+    },
+    {
+     "fact": "Whether any Takata airbag recall covers these years",
+     "why": "nothing sourced"
+    },
+    {
+     "fact": "Seating capacity 5",
+     "why": "KBB page does not state it; no source opened"
+    },
+    {
+     "fact": "Rear legroom 33.2 in",
+     "why": "Edmunds returned 403 on re-check and was dropped"
+    },
+    {
+     "fact": "Engine oil grade 5W-30",
+     "why": "AMSOIL lookup returned 403 on re-check; Samarins and Toyota log give no grade (owner's manual not opened)"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 5,
+    "fixed": 7
+   }
+  }
+ ],
+ "diy": {
+  "g8": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "Interstate Batteries: MTP-35, group 35, 640 CCA for 2002 Corolla L4/1.8L",
+     "url": "https://www.interstatebatteries.com/products/mtp-35/2002-toyota-corolla-l418l",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2002 Corolla spark plugs 90919-01217 / 90080-91184 (1.8L 1ZZ-FE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-corolla-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2002 Corolla oil filter 90080-91058 (now 90915-YZZN1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-corolla-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2002 Corolla engine air filter 17801-02030 (no cabin filter listed)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-corolla-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Cararac: recommended engine oil, Toyota Corolla (E110 1.8 16V USA: 5W-30, ~3.7 L)",
+     "url": "https://cararac.com/engine_oil/toyota/corolla.html",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2002 Corolla wiper blades (item sizes ~20.3 in both sides)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-corolla-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2002 Corolla headlamp and fog bulbs 90080-81040 / 90080-81041 / 90080-81084",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-corolla-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "RevCircle: Corolla engine air filter 1998-2002 (video + description)",
+     "url": "https://www.youtube.com/watch?v=PTR-E4f5--M",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "EricTheCarGuy: 2000-2006 Corolla cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=q9b7KTHIPlA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Andrew Ball: 1998-2003 Corolla wiper replacement (video + description: 20 in driver, 18 in passenger)",
+     "url": "https://www.youtube.com/watch?v=siQax9c104E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "RevCircle: Corolla battery replacement 1998-2002 (video + description)",
+     "url": "https://www.youtube.com/watch?v=zzHsAsjbzDE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Minute DIY Videos: Corolla front pads and rotors 1998-2002 (video + description tools/parts)",
+     "url": "https://www.youtube.com/watch?v=d3o0TMqQX8Q",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "RevCircle: Corolla spark plugs 1998-2002 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Oe7EDAjsiM0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "SkyShadow Media: Corolla headlight and fog light 1998-2002 (video + description)",
+     "url": "https://www.youtube.com/watch?v=hy1J7o-x-eQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Minute DIY Videos: Corolla oil and filter change 1998-2002 (video + description tools/parts)",
+     "url": "https://www.youtube.com/watch?v=NJORz0fIV0E",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "PTR-E4f5--M",
+      "title": "Toyota Corolla Engine Air Filter Replacement (1998-2002)",
+      "channel": "RevCircle",
+      "views": 6735,
+      "duration_s": 261,
+      "upload": "20250214",
+      "match": "Description: 2002 Corolla LE, applies to 1998-2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video is 4 min, a visual step-by-step with no tools called out.",
+     "risk": {
+      "level": "low",
+      "what": "Box not re-latched fully after the swap",
+      "how_bad": "Unfiltered air gets in; redo the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video; a screwdriver may help with clips",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-02030 (2002 Corolla) or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla engine air filter",
+     "skip_if": "If the filter housing is cracked or the clips are broken, fix those first.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "q9b7KTHIPlA",
+      "title": "2000-2006 Toyota Corolla Cabin Air Filter Replacement -EricTheCarGuy",
+      "channel": "EricTheCarGuy",
+      "views": 115511,
+      "duration_s": 136,
+      "upload": "20151224",
+      "match": "Title/description say 2000-2006 Corolla; 2000-2002 is inside gen 8"
+     },
+     "video_note": "Toyota's parts site lists no cabin filter for the 2002 Corolla; check yours has a filter slot first.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video is 2 min and the description calls it simple, few tools.",
+     "risk": {
+      "level": "low",
+      "what": "Buying a filter for a car with no slot, or breaking a glovebox tab",
+      "how_bad": "A $10-20 part or a small clip",
+      "src": [
+       "V2",
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Few tools (description: does not need a lot of tools)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Fit not confirmed in a written source for 2000-2002; confirm the slot before buying",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla cabin air filter",
+     "skip_if": "If you find no filter slot behind the glovebox, skip it.",
+     "note": "V2 description: replace every 15K miles, as low as 10K in dirty air."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "siQax9c104E",
+      "title": "1998 - 2003 Toyota Corolla wiper replacement",
+      "channel": "Andrew Ball",
+      "views": 2554,
+      "duration_s": 43,
+      "upload": "20241207",
+      "match": "Title says 1998-2003 Corolla"
+     },
+     "video_note": "Short video (43 s), few views; the locking tab is the tricky part. Its 18 in passenger size is not backed in writing.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: the video does the wipers in 43 s; a flathead screwdriver helps with the tab.",
+     "risk": {
+      "level": "low",
+      "what": "Fighting the locking tab or letting the arm snap onto the glass",
+      "how_bad": "A cracked windshield is rare but costly",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Small flathead screwdriver (to release the locking tab)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "About 20 in (Toyota 85222-02030 lists 20.3 in; video says 20 in)",
+       "src": [
+        "S6",
+        "V3"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "Toyota 85212-08010 lists 20.2 in; measure your old blade",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla wiper blades",
+     "skip_if": "Measure your old blades first; a video says the passenger side is shorter.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "zzHsAsjbzDE",
+      "title": "Battery Replacement for a Toyota Corolla (1998-2002)",
+      "channel": "RevCircle",
+      "views": 4016,
+      "duration_s": 487,
+      "upload": "20250204",
+      "match": "Description: 2002 Corolla LE, 1998-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video is 8 min including a slow-charge attempt.",
+     "risk": {
+      "level": "medium",
+      "what": "Loose terminal clamps, reversed cables, or losing radio and clock memory",
+      "how_bad": "A bad start, a spark, or re-entering radio presets",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools for terminals and hold-down (sizes not stated in a written source)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35, 640 CCA (Interstate MTP-35, 2002 Corolla 1.8L); about 9 1/16 x 6 7/8 x 9 7/16 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are corroded solid or the tray is rusted through, a shop is easier.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "d3o0TMqQX8Q",
+      "title": "Toyota Corolla - Front Brake Pads & Rotors Replacement - 1998-2002",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 55962,
+      "duration_s": 271,
+      "upload": "20210407",
+      "match": "Description: 2001 Corolla, same for all 1998-2002"
+     },
+     "video_note": "Video does pads and rotors together; no torque specs shown because none had a written source.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 4.5 min edited video; jack and stands, 14 and 17 mm sockets, caliper lube.",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling wrong, loose caliper bolts, or skipping the lube",
+      "how_bad": "Weak or failed brakes: a safety risk",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket wrench with 17 mm and 14 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Silicone caliper lube, paper towels",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Optional torque wrench (use the manual's specs)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match to your year and trim at the parts counter; no written fitment source found",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla front brake pads",
+     "skip_if": "If you have never done brakes, or a bolt is stuck: let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Oe7EDAjsiM0",
+      "title": "How to change your Toyota Corolla Spark Plugs (1998 - 2002)",
+      "channel": "RevCircle",
+      "views": 10430,
+      "duration_s": 653,
+      "upload": "20250307",
+      "match": "Description: 2002 Corolla LE, applies 1998-2002"
+     },
+     "video_note": "1.8L 4-cyl; plug gap and torque not shown because no written source was found.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: video is 11 min; plastic cover, coil packs, plugs, with a torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening it",
+      "how_bad": "A stripped aluminium head: expensive",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and torque wrench (video uses a small digital torque wrench)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Toyota 90919-01217 / 90080-91184 (1.8L 1ZZ-FE)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla spark plugs",
+     "skip_if": "If the plugs have never been changed (100K+ miles), a seized plug can strip the head.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hy1J7o-x-eQ",
+      "title": "How To Change Headlight & Fog Light | Toyota Corolla (1998-2002)",
+      "channel": "SkyShadow Media",
+      "views": 14924,
+      "duration_s": 259,
+      "upload": "20220204",
+      "match": "Description: 2002 Corolla, body style 1998-2002"
+     },
+     "video_note": "Bulb type is not confirmed in a written source, so it is not stated.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: the video does headlight and fog light in 4 min.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or not seating the connector",
+      "how_bad": "Short bulb life; redo the swap",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video; sizes not stated in a written source)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "Toyota 90080-81040 / 90080-81041, sold in pairs; low or high beam not stated",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Fog lamp bulb",
+       "spec": "Toyota 90080-81084 (if fitted)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "2002 toyota corolla headlight bulb",
+     "skip_if": "If the lens is cloudy or the housing is cracked, a bulb will not fix it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "NJORz0fIV0E",
+      "title": "Toyota Corolla - Oil & Oil Filter Change - 1998-2002",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 35875,
+      "duration_s": 152,
+      "upload": "20210407",
+      "match": "Description: 2001 Corolla sedan, same for all 1998-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 2.5 min edited video; 14 mm socket, filter pliers, 6 qt pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, or a loose or overtightened drain plug",
+      "how_bad": "An oil leak, or engine damage if it runs low",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket and ratchet (13 mm if using a new Dorman drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter pliers",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil pan of 6 qt or more, paper towels",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "5W-30, about 3.7 L (US 1.8L E110)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90080-91058 (superseded by 90915-YZZN1)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "5W-30 oil and filter 2002 toyota corolla",
+     "skip_if": "If the drain plug is stripped or the filter will not budge, a shop is faster.",
+     "note": "Check the oil grade in your owner's manual before filling."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and bolt torque specs",
+     "why": "Only a video could give them; no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap, torque and socket size",
+     "why": "No written source found (NGK finder errored)"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type names and low/high beam mapping",
+     "why": "Toyota page gave part numbers only"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque",
+     "why": "No written source found"
+    },
+    {
+     "job": "battery",
+     "fact": "Hold-down and terminal socket sizes",
+     "why": "No written source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Whether 2000-2002 US cars have a cabin filter, and its part number",
+     "why": "Toyota parts page lists none; no written confirmation"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Passenger blade 18 in; exact driver length",
+     "why": "Only the video description says 18; Toyota page lists 20.2 in, so they disagree"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Bosch BE741H pad part number",
+     "why": "Video-only; no written fitment source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "NGK IFR5T11 alternate plug",
+     "why": "Video-only; no written fitment source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Fram PH4967 / WIX 51394 filter numbers",
+     "why": "Video-only; Toyota page does not list them"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 4,
+    "fixed": 3
+   }
+  },
+  "g9": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2005 Corolla spark plugs (90919-01237, 90919-01217, 90080-91184, 90919-01240; 1.8L 4-cyl)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2005 Corolla oil filters (90915-10003, 90915-10004 and others)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2005 Corolla engine air filter (17801-22020 / 17801-0D020, 1ZZ-FE and 2ZZ-GE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2005 Corolla cabin air filter (88568-02020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2005 Corolla front brake pads (04465-02070, 04465-02080)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Interstate Batteries: M-35 for 2005 Corolla L4/1.8L (group 35, 450 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-35/2005-toyota-corolla-l418l",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Interstate Batteries: M-35 for 2008 Corolla L4/1.8L (group 35, 450 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-35/2008-toyota-corolla-l418l",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Toyota Corolla 2003-2008 (5W-30, 1.8 L rows)",
+     "url": "https://cararac.com/engine_oil/toyota/corolla.html",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Toyota Parts Deal: 2005 Corolla headlamp bulbs (90981-13047; no bulb code stated)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Toyota Parts Deal: 2005 Corolla wiper blades (page lists conflicting driver lengths)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "Toyota Parts Deal: 2005 Corolla batteries (28800-0C010 = 55D23L, 28800-74181 = 65D23L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-corolla-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Todd's Garage: air filter, 2003-2008 Corolla (2006 shown)",
+     "url": "https://www.youtube.com/watch?v=SK9UEwIr_F8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Todd's Garage: cabin air filter, 2003-2008 Corolla (2006 shown)",
+     "url": "https://www.youtube.com/watch?v=X8WrL5CQH0E",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Practical Mechanic: wiper blades, 2004 Corolla (2003-2008)",
+     "url": "https://www.youtube.com/watch?v=Ce4Yn2q4JTA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery, Corolla 2003-2008; description says group 35 (1.8 L)",
+     "url": "https://www.youtube.com/watch?v=MHCqATmqnIM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: front brakes 2003-2008 Corolla (2008 S 1.8L shown); description lists 14, 17, 21 mm sockets",
+     "url": "https://www.youtube.com/watch?v=pWCKjgjEGLg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Adam Bedz: spark plugs, 2003-2008 Corolla 1.8L CE/LE/S (not XRS)",
+     "url": "https://www.youtube.com/watch?v=1u-gxEtgM88",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Todd's Garage: headlight bulb, 2003-2008 Corolla",
+     "url": "https://www.youtube.com/watch?v=RWiz9fW5ueQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ/1A Auto: oil change 2003-2008 Corolla (2008 S 1.8L shown); description lists 14 mm socket, filter wrench",
+     "url": "https://www.youtube.com/watch?v=kQR_Q66UYaE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SK9UEwIr_F8",
+      "title": "How to change the air filter in a 2003 2004 2005 2006 2007 2008 Toyota Corolla",
+      "channel": "Todd's Garage",
+      "views": 41478,
+      "duration_s": 112,
+      "upload": "20160520",
+      "match": "Title and description: 2003-2008 Corolla (2006 shown)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the whole swap takes under 2 minutes of video",
+     "risk": {
+      "level": "low",
+      "what": "Airbox clips not fully latched, letting dirty air in",
+      "how_bad": "Dirty air past the filter; reseat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools or a basic screwdriver (see the video for the lid clips)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.8L)",
+       "spec": "Toyota 17801-22020 or 17801-0D020 (both listed for 1ZZ-FE and 2ZZ-GE); 17801-YZZ03 replaces both. Match by part number",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-22020 engine air filter",
+     "skip_if": "Almost never. If the airbox is cracked or oily inside, have a shop find out why.",
+     "note": "Video shows a 2006; Toyota's part list covers the same filter for 2005."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "X8WrL5CQH0E",
+      "title": "How to change a cabin air filter in a 2003 2004  2005 2006 2007 2008 Toyota Corolla",
+      "channel": "Todd's Garage",
+      "views": 284673,
+      "duration_s": 356,
+      "upload": "20150714",
+      "match": "Title: 2003-2008 Corolla (2006 shown)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 6 minute video, filter sits behind the glovebox",
+     "risk": {
+      "level": "low",
+      "what": "Snapping glovebox clips or fitting the filter the wrong way round",
+      "how_bad": "A cheap clip or weaker airflow; refit it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools as shown in the video (glovebox removal)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 88568-02020 (listed for the 1.8L Corolla) or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "88568-02020 cabin air filter",
+     "skip_if": "Rarely. A musty smell after a new filter means a shop should check the evaporator drain.",
+     "note": "Toyota parts list covers 2005. Check the arrow direction on the new filter."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Ce4Yn2q4JTA",
+      "title": "How to Change Wiper Blades on a 2004 Toyota Corolla (2003-2008)",
+      "channel": "Practical Mechanic",
+      "views": 105353,
+      "duration_s": 69,
+      "upload": "20171220",
+      "match": "Title says 2004 Corolla (2003-2008)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: 69 second video, press the tab and slide the blade off, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield, so hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, driver and passenger",
+       "spec": "Size not confirmed. Toyota Parts Deal lists conflicting driver lengths (20.0 in and 32.6 in), so hold the old blade against the new one",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2005 Toyota Corolla wiper blades",
+     "skip_if": "If the arm is bent or the blade chatters even when new, a shop should check the arm.",
+     "note": "No written source agrees on lengths, so none are shown. Measure your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "MHCqATmqnIM",
+      "title": "How to [EASILY] Replace the Battery - Toyota Corolla (2003-2008)",
+      "channel": "Virar Automotive",
+      "views": 73863,
+      "duration_s": 250,
+      "upload": "20220816",
+      "match": "Title says Corolla 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 4 minute video with common hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrong terminal first or shorting a wrench; radio and clock settings reset",
+      "how_bad": "A spark, a blown fuse or a lost radio code; disconnect negative first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Common hand tools (see video for the socket sizes shown)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L",
+       "spec": "Group 35 (Interstate M-35, 450 CCA, listed for 2005 and 2008 1.8L Corolla). Toyota's own part list shows the factory size as 55D23L / 65D23L (Japanese size)",
+       "src": [
+        "S6",
+        "S7",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If it dies again within a few months, a shop should test the alternator first.",
+     "note": "Check the hold-down and terminal side on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pWCKjgjEGLg",
+      "title": "How to Replace Front Brakes 2003-2008 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 178120,
+      "duration_s": 519,
+      "upload": "20230403",
+      "match": "Title and description: 2003-2008 Corolla, 2008 S 1.8L shown"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 8.5 minute pro video; needs a jack, stands, impact and torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Missing or loose caliper bolts, or pads installed wrong",
+      "how_bad": "Reduced braking; a safety job, so use torque specs from the Toyota manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm, 17 mm and 21 mm sockets, pry bar, ratchet",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Impact gun, torque wrench, brake grease, anti-seize",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and jack stands (to lift the car)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Toyota 04465-02070 or 04465-02080 (both listed for the 1.8L 2005 Corolla; fit depends on submodel, so use your VIN)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "04465-02070 front brake pads",
+     "skip_if": "If you have never used jack stands, or the pedal feels soft or a caliper is stuck, hire a shop.",
+     "note": "Caliper bolt torque is not given: the only source for it was video, so it was dropped. Use the Toyota service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1u-gxEtgM88",
+      "title": "How to Change Spark Plugs on a Toyota Corolla 2003-2008 1.8L 4 Cylinder engine DIY",
+      "channel": "Adam Bedz",
+      "views": 272837,
+      "duration_s": 267,
+      "upload": "20151108",
+      "match": "Title: 2003-2008 Corolla 1.8L; description says CE, LE and S, not XRS"
+     },
+     "video_note": "Video does not cover the XRS (2ZZ-GE).",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: 4.5 minute video, 4 plugs and coils",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil boot",
+      "how_bad": "Damaged cylinder head threads; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet, extension and spark plug socket (see video for sizes)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench (get the plug torque from the Toyota manual)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.8L 4-cyl (need 4)",
+       "spec": "Toyota 90919-01237, 90919-01217, 90080-91184 or 90919-01240 are all listed for the 1.8L. Check which one your VIN gets. Buy from a parts store, not an unknown eBay seller",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01217 spark plug",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "Plug gap and tightening torque were not found in a written source, so they are left out."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "RWiz9fW5ueQ",
+      "title": "How to change a headlight bulb in a 2003 2004 2005 2006 2007 2008 Toyota Corolla",
+      "channel": "Todd's Garage",
+      "views": 286339,
+      "duration_s": 164,
+      "upload": "20161123",
+      "match": "Title: 2003-2008 Corolla (2006 shown)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: under 3 minute video for one bulb",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers, which shortens bulb life",
+      "how_bad": "A bulb that burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools as shown in the video",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Toyota headlamp bulb",
+       "spec": "90981-13047 (page gives no bulb code); listed for the 2005 Corolla. Check the old bulb for its type",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "90981-13047 headlight bulb",
+     "skip_if": "If a new bulb burns out fast, or the lens is foggy, a shop should check the wiring.",
+     "note": "Bulb type (9005/9006) had no written source, so it is left out. Confirm against your old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kQR_Q66UYaE",
+      "title": "How to Change Oil 2003-2008 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 101855,
+      "duration_s": 463,
+      "upload": "20230425",
+      "match": "Title and description: 2003-2008 Corolla, 2008 S 1.8L shown"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 7.7 minute video with a socket and a filter wrench; the car needs ramps or stands",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket from the old filter, overfilling, or a loose drain plug",
+      "how_bad": "An oil leak or engine damage; check the dipstick after",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket, ratchet and extension",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 or 90915-10004 (page lists 90915-YZZN1 / 90915-YZZF1 as the newer numbers). Match by VIN",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "5W-30 per Cararac. Service fill about 3.7 to 4.4 L depending on the row; fill, then check the dipstick",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10003 oil filter",
+     "skip_if": "If you can't get the car up safely, or the drain plug is stripped, use a shop.",
+     "note": "Drain plug torque was not found in a written source, so it is left out. Cararac lists several capacities, so use the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "no written source loaded; video-only"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and bracket torque",
+     "why": "video-only; safety spec"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter torque",
+     "why": "no written source; video-only"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Written wiper sizes",
+     "why": "Carwitter 404; Toyota Parts Deal lists conflicting driver lengths"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Written bulb type (9005/9006)",
+     "why": "Auxito page 404; type is from video description only"
+    },
+    {
+     "job": "all",
+     "fact": "Owner's manual maintenance times",
+     "why": "web search budget ran out; no manual loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "24 in driver / 18 in passenger",
+     "why": "video description only; S10 written source disagrees (20.0 / 32.6 in)"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "9006 low / 9005 high",
+     "why": "video description only; S9 gives no bulb code"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 2
+   }
+  },
+  "g10": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2010 Corolla spark plugs (90080-91180, 90919-01253; 1.8L and 2.4L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2010 Corolla oil filters (90915-YZZF1 line, 04152-37010 element)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2010 Corolla engine air filter (17801-0T030, 17801-21050)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2010 Corolla cabin air filter (87139-02090, 87139-52020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Interstate Batteries: M-35 (Group 35, 450 CCA) for 2010 Corolla L4/1.8L",
+     "url": "https://www.interstatebatteries.com/products/m-35/2010-toyota-corolla-l418l",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2010 Corolla headlamp bulbs (90981-13046, -13047, -13075)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2010 Corolla wiper blades (two passenger-side sizes, fit by VIN)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-corolla-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Toyota Corolla E140 (0W-20)",
+     "url": "https://cararac.com/engine_oil/toyota/corolla.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Chris Notap: 2008-2013 Corolla engine air filter",
+     "url": "https://www.youtube.com/watch?v=XlIaI342R1s",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Chris Notap: 2008-2013 Corolla cabin air filter",
+     "url": "https://www.youtube.com/watch?v=WuXyx_4XOY4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "How It Is Fixed: 2009-2013 Corolla wiper blades",
+     "url": "https://www.youtube.com/watch?v=FCpwKgaXZcA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Backyard Chevy: 2009-2016 Corolla battery (description lists 10 mm socket)",
+     "url": "https://www.youtube.com/watch?v=K-_kT8LTtDg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Engineered Mojo: 2009-2013 Corolla brake pads (description: 14 mm socket, C-clamp)",
+     "url": "https://www.youtube.com/watch?v=cLRMTaeu820",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "BundysGarage: Corolla 1.8L spark plugs 2009-2015",
+     "url": "https://www.youtube.com/watch?v=fdBiX-cXXeQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: 2009-2013 Corolla headlight bulbs (description: 9006 low, 9005 high)",
+     "url": "https://www.youtube.com/watch?v=C-HMBCGDTRw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Duque Automotive: 2009-2013 Corolla oil change",
+     "url": "https://www.youtube.com/watch?v=yClni00MCo8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XlIaI342R1s",
+      "title": "How to  change your 2008 - 2013 Toyota Corolla Engine Air Filter",
+      "channel": "Chris Notap",
+      "views": 177356,
+      "duration_s": 72,
+      "upload": "20150403",
+      "match": "Title says 2008-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in 72 s; S3 lists the same filter for 1.8L and 2.4L",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped back down tight",
+      "how_bad": "Unfiltered air gets in; reseat the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (clips only, as shown in the video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0T030 (fits 1.8L and 2.4L); 17801-21050 is the older 1.8L LE/STD number",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter Toyota Corolla 2009-2013",
+     "skip_if": "If the housing is cracked or the filter is oily, have a shop find out why.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WuXyx_4XOY4",
+      "title": "How to  change your 2008 - 2013 Toyota Corolla Cabin Air Filter. Dust and Pollen.",
+      "channel": "Chris Notap",
+      "views": 181844,
+      "duration_s": 86,
+      "upload": "20150403",
+      "match": "Title says 2008-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video does it in 86 s with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a glovebox tab when you pop it off",
+      "how_bad": "A small plastic part",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (glovebox only, as shown)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-02090 (1.8L and 2.4L); 87139-52020 is the older 1.8L LE/STD number",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter Toyota Corolla 2009-2013",
+     "skip_if": "If the blower is loud or weak after a new filter, a shop should check the fan.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FCpwKgaXZcA",
+      "title": "DIY 2009-2013 Toyota Corolla Wiper Blades Replacement | How to Replace Toyota Corolla Wiper Blades",
+      "channel": "How It Is Fixed",
+      "views": 43265,
+      "duration_s": 102,
+      "upload": "20250105",
+      "match": "Title and description say 2009-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: the video does it in under 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Toyota lists two passenger-side sizes for 2010, so check your old blade length or VIN",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades Toyota Corolla 2009-2013",
+     "skip_if": "Rarely; if the arm itself is bent or the wipers still streak, have a shop look.",
+     "note": "Exact blade lengths dropped: the parts page shows conflicting sizes by trim."
+    },
+    "battery": {
+     "video": {
+      "id": "K-_kT8LTtDg",
+      "title": "How to Replace a Car Battery (2009-2016 Toyota Corolla & Camry Battery Replacement)",
+      "channel": "Backyard Chevy",
+      "views": 94577,
+      "duration_s": 333,
+      "upload": "20190925",
+      "match": "Title says 2009-2016 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs 5.5 min; its description lists a ratchet and a 10 mm socket",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench between + and the car body; radio and clock settings reset",
+      "how_bad": "A spark and lost presets",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet and 10 mm socket (video description)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35, about 450 CCA (Interstate M-35) for the 1.8L",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded or the cable is damaged, a shop should fix it.",
+     "note": "Interstate lists the 1.8L only; the 2.4L XRS (2009-2010) was not checked."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "cLRMTaeu820",
+      "title": "2009-2013 Toyota Corolla BRAKE PAD Change",
+      "channel": "Engineered Mojo",
+      "views": 142777,
+      "duration_s": 546,
+      "upload": "20171104",
+      "match": "Title says 2009-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V5: the video runs 9 min; description lists jack, stands, 14 mm socket and C-clamp",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling the caliper wrong or skipping a bolt check",
+      "how_bad": "Weak or failed brakes",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Socket wrench and 14 mm socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "4 in C-clamp or brake caliper tool",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Rubber mallet or hammer (maybe)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads Toyota Corolla 2009-2013",
+     "skip_if": "If you have never done brakes, or the rotors are grooved or a caliper is seized, use a shop.",
+     "note": "Torque and pad part numbers not shown: no written source loaded."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "fdBiX-cXXeQ",
+      "title": "Toyota Corolla Spark Plug Replacement | Coil Replacement | 2009 2010 2011 2012 2013 2014 2015",
+      "channel": "BundysGarage",
+      "views": 262655,
+      "duration_s": 535,
+      "upload": "20190519",
+      "match": "Description says 1.8L Corolla, 2009-2015"
+     },
+     "video_note": "Video is the 1.8L; the 2.4L XRS (2009-2010) is not covered.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: the video runs 9 min",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "A damaged head or a misfire",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket and ratchet (see the video; sizes not sourced)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "Toyota 90919-01253 (1.8L and 2.4L; page says replaced by 90919-01275); 90080-91180 also listed",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs Toyota Corolla 1.8L",
+     "skip_if": "If the plugs have never been changed and look stuck, a shop can avoid a stripped head.",
+     "note": "Gap and torque not sourced."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "C-HMBCGDTRw",
+      "title": "How to Replace Headlight Bulbs - Toyota Corolla (2009-2013)",
+      "channel": "Virar Automotive",
+      "views": 89419,
+      "duration_s": 342,
+      "upload": "20240207",
+      "match": "Title and description say 2009-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      15
+     ],
+     "basis": "V7: description says the process takes under 10 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "The bulb burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown in the description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulbs",
+       "spec": "Toyota lists 90981-13046, -13047 and -13075 (low/high beam and trim not stated; check by VIN)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Corolla 2009-2013 headlight bulb",
+     "skip_if": "If the housing is fogged or the wiring is melted, use a shop.",
+     "note": "Bulb types (9006/9005) dropped: only the video description said so, no written source agreed."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yClni00MCo8",
+      "title": "2009-2013 Toyota Corolla How to change the engine oil",
+      "channel": "Duque's Automotive",
+      "views": 154974,
+      "duration_s": 462,
+      "upload": "20200626",
+      "match": "Title says 2009-2013 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video runs 7.7 min and uses basic tools",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter or a loose drain plug",
+      "how_bad": "An oil leak or engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan and filter wrench (basic tools; sizes not sourced)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "0W-20",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZF1 (replaces 90915-TA002 and 90915-10004), or element kit 04152-37010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Corolla oil filter 90915-YZZF1",
+     "skip_if": "If you can't safely lift the car or the drain plug is stripped, use a shop.",
+     "note": "Check the oil capacity in the owner's manual; the source was unclear on filter inclusion."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "torque specs (drain plug, caliper bolts, plugs)",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "parts page shows conflicting sizes"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "brake pad part numbers",
+     "why": "no fitment page loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and socket size",
+     "why": "no source stated them"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "exact oil capacity",
+     "why": "source unclear if filter is included"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "9006 low beam / 9005 high beam bulb types",
+     "why": "video description only; parts page lists no bulb types"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 2
+   }
+  },
+  "g11": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2016 Corolla spark plugs (90919-01275, replaces 90919-01253)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2016 Corolla oil filters (90915-10003 and 04152-37010)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2016 Corolla engine air filter (17801-0T030)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2016 Corolla cabin air filter (87139-07020, 87139-50100)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2016 Corolla wiper blades and refills (1.8L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2016 Corolla brake pad kits (front 04465-02410, rear 04466-02310)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2016 Corolla bulbs (headlamp bulb 90981-13046; no bulb type shown)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-corolla-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Interstate Batteries: MTP-35 for 2016 Corolla L4 1.8L (group 35, 640 CCA)",
+     "url": "https://www.interstatebatteries.com/products/mtp-35/2016-toyota-corolla-l418l",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Toyota 2016 Corolla Warranty and Maintenance Guide (0W-20 note, filters in the schedule)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-16Corolla/pdf/T-MMS-16Corolla.pdf",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "Friendly Mechanic: Corolla engine air filter 2014-2019 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Ue7kW9Q75K8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Clever Fix: Corolla cabin air filter 2014-2019 (video + description)",
+     "url": "https://www.youtube.com/watch?v=07UkxF0bWoo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Clever Fix: wiper blade replacement 2014-2019 Corolla (video + description)",
+     "url": "https://www.youtube.com/watch?v=y3UGEpFxZB0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "repairED: battery in Corolla 2014-2019 (video + description)",
+     "url": "https://www.youtube.com/watch?v=yrLELDBItDg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: front brakes 2014-2019 Corolla (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=7yx6BAOc8xc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ/1A Auto: spark plugs 2014-2019 Corolla 1.8L (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=rgjlw_mhLr8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: Corolla 2014-2016 high beam bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=8Z7x3G0dr-4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ/1A Auto: oil change 2014-2019 Corolla (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=w7kFA8Dj5-8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Ue7kW9Q75K8",
+      "title": "Toyota Corolla Engine Air Filter Replacement 2014 - 2019",
+      "channel": "Friendly Mechanic",
+      "views": 40836,
+      "duration_s": 127,
+      "upload": "20230418",
+      "match": "Title says 2014-2019; description says done on a 2014 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 2 minutes and the description says no tools are needed.",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully closed, letting unfiltered air in",
+      "how_bad": "Dirty air past the filter; redo the clips",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0T030 (replaces 17801-21050); the listing's engine codes cover the 1.8L",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0T030 air filter",
+     "skip_if": "Rarely. Check the part number against your VIN first, since the listing mixes engines.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "07UkxF0bWoo",
+      "title": "Corolla Cabin Air Filter Replacement, 2014, 2015, 2016, 2017, 2018, 2019",
+      "channel": "Clever Fix",
+      "views": 92939,
+      "duration_s": 89,
+      "upload": "20191124",
+      "match": "Title lists 2014-2019; description says done on a 2014 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video does it in under 90 seconds.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or fitting the filter backwards",
+      "how_bad": "A bent stop or weak airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-07020 (also listed: 87139-50100)",
+       "src": [
+        "S4",
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07020 cabin air filter",
+     "skip_if": "Rarely. Two part numbers are listed, so check yours by VIN.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "y3UGEpFxZB0",
+      "title": "Wiper Blade Replacement, 2014-2019 Toyota Corolla, 2015, 2016, 2017, 2018",
+      "channel": "Clever Fix",
+      "views": 210568,
+      "duration_s": 153,
+      "upload": "20191127",
+      "match": "Title says 2014-2019 Corolla"
+     },
+     "video_note": "Shows swapping only the rubber refills, which is what the part numbers below are.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in about 2.5 minutes with no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap back onto the glass",
+      "how_bad": "A cracked windshield is possible; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver refill or full blade",
+       "spec": "Refill 85214-02340, full blade 85222-02280 (1.8L)",
+       "src": [
+        "S5",
+        "V3"
+       ]
+      },
+      {
+       "p": "Passenger refill or full blade",
+       "spec": "Refill 85214-0R040, full blade 85212-0R050 (1.8L)",
+       "src": [
+        "S5",
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "85214-02340 85214-0R040 wiper refill",
+     "skip_if": "Never. Measure the old blades if you buy aftermarket, since no written size was found.",
+     "note": "Blade lengths in inches were not found in a written source, so none are listed."
+    },
+    "battery": {
+     "video": {
+      "id": "yrLELDBItDg",
+      "title": "How to change replace BATTERY in Toyota Corolla 2014-2019",
+      "channel": "repairED",
+      "views": 47224,
+      "duration_s": 265,
+      "upload": "20190331",
+      "match": "Title says 2014-2019 Toyota Corolla"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video takes about 4.5 minutes; a first-timer needs longer with terminals and the hold-down.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrong terminal first or losing radio and clock memory",
+      "how_bad": "A spark or reset settings; remove the negative first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (the video lists none)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L",
+       "spec": "Group size 35, 640 CCA (Interstate MTP-35)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded or the car has a non-standard battery setup (check the PR code).",
+     "note": "Interstate says some cars have more than one battery setup; check the PR code on the tag near the spare tire."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7yx6BAOc8xc",
+      "title": "How to Replace Front Brakes 2014-2019 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 22549,
+      "duration_s": 985,
+      "upload": "20250728",
+      "match": "Title says 2014-2019 Corolla; done on a 2015 Corolla LE 1.8L"
+     },
+     "video_note": "Shows pads and rotors together.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video runs 16 minutes with a jack, sockets and a pry bar.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pads put in wrong",
+      "how_bad": "Reduced braking; use the torque spec from the service manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm and 21 mm sockets, ratchet, extensions",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Pry bar, screwdrivers, brake cleaner, rags",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and stands (needed to lift the car)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-02410 (1.8L, listing covers LE, ECO, S, STD)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit",
+       "spec": "Toyota 04466-02310",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "04465-02410 front brake pads",
+     "skip_if": "If you have never used jack stands or the pedal feels soft. Brakes are not the place to guess.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "rgjlw_mhLr8",
+      "title": "How to Replace Spark Plugs 2014-2019 Toyota Corolla 1.8L",
+      "channel": "TRQ",
+      "views": 23461,
+      "duration_s": 394,
+      "upload": "20250624",
+      "match": "Title says 2014-2019 Corolla 1.8L"
+     },
+     "video_note": "1.8L engine only.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: the video is 6.5 minutes with sockets, extensions and a torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped head can mean a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (coil bolts)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Spark plug socket (the video list says 9/16 inch)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions, torque wrench, dielectric grease",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Toyota 90919-01275 (replaces 90919-01253)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01275 spark plug",
+     "skip_if": "If the plugs have never been out and the car is past 100K miles, a seized plug can strip the head.",
+     "note": "The parts listing also names a 2.4L engine; this card is for the 1.8L."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "8Z7x3G0dr-4",
+      "title": "How to Replace Headlight High Beam Bulbs - Toyota Corolla (2014-2016)",
+      "channel": "Virar Automotive",
+      "views": 59669,
+      "duration_s": 195,
+      "upload": "20240228",
+      "match": "Title says 2014-2016 Corolla; description also lists up to 2018"
+     },
+     "video_note": "High beam only, and 2014-2016 trims; low beam and LED-headlight trims are not covered.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: the description says the whole job takes under 10 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb with bare fingers",
+      "how_bad": "A short bulb life; wipe it with a cloth",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools stated",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb (Toyota part)",
+       "spec": "Toyota 90981-13046; the listing gives no bulb type",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If your trim has LED headlights, the bulb is not a separate part.",
+     "note": "Bulb types (low beam, high beam) were only in video descriptions, so they are left out."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "w7kFA8Dj5-8",
+      "title": "How to Change Oil 2014-2019 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 203739,
+      "duration_s": 330,
+      "upload": "20221024",
+      "match": "Title says 2014-2019; done on a 2015 Corolla LE 1.8L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video runs 5.5 minutes with a wrench, filter wrench and drain pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or leaving the old filter gasket on",
+      "how_bad": "A leak, or a stripped pan that costs money",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm wrench (drain plug), torque wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, funnel",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Jack and stands or ramps",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "0W-20 (Toyota's guide: the car is certified for 0W-20; 10,000 mi or 12 months with it)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 (also listed: element kit 04152-37010); check by VIN",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10003 oil filter",
+     "skip_if": "If you cannot safely get under the car; a quick-lube shop is the better call.",
+     "note": "Oil capacity and drain plug torque were not found in a written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity",
+     "why": "no written source loaded (Toyota's guide defers to the owner's manual)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter torque",
+     "why": "only stated in video; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque and gap, and 14 mm vs 9/16 socket",
+     "why": "video only; torque dropped; socket left as the TRQ list"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and bracket torque",
+     "why": "video only; no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths in inches",
+     "why": "no written source loaded (carwitter and others returned 404)"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Low and high beam bulb types (H11, 9005)",
+     "why": "only in video descriptions; Auxito and Toyota owner pages 404 or 403"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal bolt torque",
+     "why": "no source"
+    },
+    {
+     "job": "battery",
+     "fact": "Start-stop/hybrid battery warning and 'sockets, wrench' tool list",
+     "why": "no source states them; reworded"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 4
+   }
+  },
+  "g12": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2020 Warranty and Maintenance Guide T-MMS-20Corolla (0W-20 for 2ZR-FAE, 0W-16 for M20A-FKS; intervals)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Corolla/pdf/T-MMS-20Corolla.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2021 Corolla spark plugs (90919-01297 replaces A1005; 01289, 01298; 1.8L and 2.0L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2021 Corolla oil filter (90915-10009, 90915-10003; 1.8L and 2.0L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2021 Corolla engine air filter (17801-F0020, 17801-77050, 17801-21060)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2021 Corolla cabin air filter (87139-58010, 87139-0E040, 87139-28020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2021 Corolla wiper blades (85222-12A90 driver, 85212-52220 passenger, 85242-12150 rear on 2.0L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2021 Corolla battery (28800-25010; no group size shown)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2021 Corolla front brake pads (04465-12670, 04465-02460, 04465-47080)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Toyota Parts Deal: 2021 Corolla headlamp assemblies (no bulb or LED wording)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-corolla-headlight.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Toyota press kit: 2020 Corolla sedan (Bi-Beam LED headlamps)",
+     "url": "https://pressroom.toyota.com/all-new-2020-toyota-corolla-ready-to-rock-the-sedan-world/",
+     "kind": "manufacturer"
+    },
+    "V1": {
+     "title": "Friendly Mechanic: Corolla engine air filter 2020-2025 (video + description)",
+     "url": "https://www.youtube.com/watch?v=yOHJzfZAJlc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive: 2019-2021 Corolla cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=ReE_6fTZvT0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FIX STUFF MAKE STUFF: wiper blades Corolla 2020-2024 (12th gen) (video + description)",
+     "url": "https://www.youtube.com/watch?v=ADKMvM0RPmg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "DIYAroundTheHome: Corolla battery 2020-2026 (video + description)",
+     "url": "https://www.youtube.com/watch?v=dTFCU8tyy34",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2020-2027 Corolla (video + description)",
+     "url": "https://www.youtube.com/watch?v=QrorHAubK5g",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Gearmo Auto: Corolla 2.0L spark plugs and coils 2019-2025 (video + description)",
+     "url": "https://www.youtube.com/watch?v=CcO774h9VZA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: headlights 2020-2027 Corolla (whole assembly) (video + description)",
+     "url": "https://www.youtube.com/watch?v=jTkRfr2DtrQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2020-2027 Corolla (video + description)",
+     "url": "https://www.youtube.com/watch?v=zka4LVxY29Q",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "yOHJzfZAJlc",
+      "title": "Toyota Corolla How To Replace The Engine Air Filter 2020 - 2025",
+      "channel": "Friendly Mechanic",
+      "views": 27304,
+      "duration_s": 91,
+      "upload": "20250203",
+      "match": "Title and description say 2020-2025; done on a 2022 Corolla"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: done in 91 s, description says no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully latched, leaving a gap",
+      "how_bad": "Unfiltered air gets in; reseat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (per video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-F0020 (fits 1.8L and 2.0L); 17801-77050 and 17801-21060 also listed",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "17801-F0020 engine air filter",
+     "skip_if": "Nothing to skip; it is a beginner job.",
+     "note": "Toyota's T-MMS-20Corolla lists engine air filter replacement at 30,000-mile steps (S1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ReE_6fTZvT0",
+      "title": "How To Change A 2019 - 2021 Toyota Corolla Cabin Air filter - Remove & Replace Replacement Location",
+      "channel": "PYR Automotive",
+      "views": 80565,
+      "duration_s": 163,
+      "upload": "20211209",
+      "match": "Title says 2019-2021 Corolla (12th gen began 2019); covers 2020-2021 only"
+     },
+     "video_note": "Video covers 2019-2021; the 2022-2025 dash is likely the same but no video says so.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 163 s video behind the glovebox; no tools named in the title or description",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or filter door and breaking a tab",
+      "how_bad": "A cheap trim clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools named; the filter door sits behind the glovebox",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-58010 (AE/AH trim codes) or 87139-0E040 deodorant filter (DE codes); 87139-28020 also listed. Check trim code",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "87139-58010 cabin air filter",
+     "skip_if": "Nothing to skip; it is a beginner job.",
+     "note": "Toyota's guide: replace cabin filter at 30,000-mile steps (S1). Which of the three parts fits depends on trim code."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ADKMvM0RPmg",
+      "title": "How to install windshield wiper blades on a Toyota Corolla 2020 to 2024 12th gen E210",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 18803,
+      "duration_s": 152,
+      "upload": "20250110",
+      "match": "Title says 2020-2024 12th gen E210"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 152 s video, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the windshield",
+      "how_bad": "Can crack the windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (per video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Toyota driver 85222-12A90, passenger 85212-52220; lengths not given in a written source",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear wiper blade (2.0L, four listed hatchback submodel codes only)",
+       "spec": "Toyota 85242-12150",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Corolla wiper blades 2020",
+     "skip_if": "Nothing to skip.",
+     "note": "Blade lengths dropped: Toyota Parts Deal lists item dimensions, not blade lengths; the video gives them only in its description."
+    },
+    "battery": {
+     "video": {
+      "id": "dTFCU8tyy34",
+      "title": "How to Replace 2020-2026 Corolla Battery H4 + Bonus: Adding Distilled Water",
+      "channel": "DIYAroundTheHome",
+      "views": 3337,
+      "duration_s": 372,
+      "upload": "20260709",
+      "match": "Title says 2020-2026 Corolla"
+     },
+     "video_note": "Low view count (3.3K); description mentions hybrid 12V tips but the demo is on a standard Corolla.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 372 s video with 10 and 12 mm sockets and a small wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Touching both terminals with a wrench, or reversing the cables",
+      "how_bad": "Sparks, blown fuses or electronics damage",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 12 mm sockets, small adjustable wrench",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt battery",
+       "spec": "Toyota 28800-25010 listed for 1.8L and 2.0L; group size not given in a written source",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Corolla battery 2020",
+     "skip_if": "Hybrid models: check the manual first; the high-voltage pack needs a shop.",
+     "note": "Group size (video says H4) dropped: video-only. Confirm by VIN or at the parts counter."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "QrorHAubK5g",
+      "title": "How to Replace Front Brakes 2020-2027 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 6673,
+      "duration_s": 645,
+      "upload": "20260729",
+      "match": "Title says 2020-2027 Corolla; done on a 2024 LE 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 645 s video with jack stands, torque wrench, impact gun and 14/17/21 mm sockets",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or wheel nuts, or pads put in wrong",
+      "how_bad": "Brake failure risk; use a shop if unsure",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 21 mm sockets, ratchet, torque wrench, floor jack and stands, pry bar, brake cleaner",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Toyota 04465-12670, 04465-02460 or 04465-47080 (fit depends on trim code)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Toyota Corolla 2020",
+     "skip_if": "No jack stands, no torque wrench, or a spongy pedal: use a shop.",
+     "note": "Toyota's guide has pads inspected, not replaced, on a schedule (S1). Torque specs dropped: video-only."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "CcO774h9VZA",
+      "title": "2019 - 2025 TOYOTA COROLLA 2.0L SPARK PLUG & IGNITION COIL REPLACEMENT TUTORIAL",
+      "channel": "Gearmo Auto",
+      "views": 24692,
+      "duration_s": 371,
+      "upload": "20240415",
+      "match": "Title says 2019-2025 Corolla 2.0L"
+     },
+     "video_note": "2.0L only; no 1.8L (2020-2022) video was matched.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 371 s video; coils come out first, needs a plug socket and torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A damaged head can mean an engine repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm spark plug socket, extension, ratchet, torque wrench (per video description)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Toyota 90919-01297 (replaces 90919-A1005); listed for 1.8L and 2.0L. 90919-01289 and -01298 also listed",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01297 spark plugs",
+     "skip_if": "Toyota's guide lists plugs at 120,000 miles (S1). Skip DIY if unsure of the 2.0L coil/plug job.",
+     "note": "Plug gap and torque dropped: no written source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "jTkRfr2DtrQ",
+      "title": "How to Replace Headlights 2020-2027 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 7404,
+      "duration_s": 612,
+      "upload": "20260810",
+      "match": "Title says 2020-2027 Corolla"
+     },
+     "video_note": "This video replaces the whole headlight unit, not a bulb. It is the only match found.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V7: 612 s video that removes the whole unit with trim tools, 10 mm socket, ramps",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking trim clips or bumper tabs while removing the unit",
+      "how_bad": "Cosmetic damage; a new unit is a real cost",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver, 10 mm socket, trim tools, needle-nose pliers, ramps",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp assembly",
+       "spec": "Toyota listings such as 81150-02S30 (driver) and 81110-02S30 (passenger); no bulb type given",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Corolla headlight assembly 2020",
+     "skip_if": "Toyota's 2020 sedan press kit says LED headlamps, so a dim light likely means a new unit or a shop.",
+     "note": "Toyota's press kit says the 2020 sedan has Bi-Beam LED headlamps (S10) but not which trims. No source gives a bulb type or says a bulb is replaceable, so none is listed."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zka4LVxY29Q",
+      "title": "How to Change Engine Oil 2020-2027 Toyota Corolla",
+      "channel": "TRQ",
+      "views": 8601,
+      "duration_s": 492,
+      "upload": "20260629",
+      "match": "Title says 2020-2027 Corolla; done on a 2022 XSE 2.0L hatchback"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 492 s video with jack and stands, 10/14 mm sockets and a filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil, a double gasket on the filter, or a loose drain plug",
+      "how_bad": "Leak or oil starvation; engine damage if ignored",
+      "src": [
+       "V8",
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 14 mm sockets, oil filter wrench, funnel, floor jack and stands, drain pan",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 1.8L (2ZR-FAE)",
+       "spec": "0W-20",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.0L (M20A-FKS)",
+       "spec": "0W-16",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10009 or 90915-10003 (fit 1.8L and 2.0L)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10009 oil filter",
+     "skip_if": "No jack stands or no way to recycle the old oil: a quick-lube shop is fine.",
+     "note": "Toyota's 2020 guide: oil and filter every 5,000 miles or 6 months; reset the MAINT REQD light (S1). Oil grades come from the 2020 guide; 2021-2025 and hybrids not checked. Both filter numbers show as replaced by 90915-YZZN1 on the parts page (S3)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Front blade lengths (driver/passenger)",
+     "why": "No written source; parts page gives item dimensions only, video gives sizes in its description only"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size (video says H4) and CCA",
+     "why": "Video-only; Interstate lookup is interactive"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and wheel torque specs",
+     "why": "Video-only, no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "No written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity and drain plug torque",
+     "why": "No written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type and which trims are LED",
+     "why": "No source says a bulb is replaceable; press kit gives no trim list"
+    },
+    {
+     "job": "all",
+     "fact": "Hybrid-specific parts and 1.8L vs 2.0L part differences",
+     "why": "Not sourced"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Denso as the maker of FC20HR-Q8 and 'qualified tech should do it' wording",
+     "why": "Parts page does not name Denso; Toyota's guide has no such wording (only that plug service is required under the Emissions Warranty)"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 42,
+    "removed": 2,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

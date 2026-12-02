@@ -1,0 +1,3199 @@
+{
+ "model": "lexus-is",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g3",
+   "label": "3rd generation (XE30)",
+   "years": [
+    2014,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com: 2014 Lexus IS 250 research page",
+     "url": "https://www.cars.com/research/lexus-is_250-2014/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com: 2015 Lexus IS 350 research page",
+     "url": "https://www.cars.com/research/lexus-is_350-2015/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com: 2016 Lexus IS 200t research page",
+     "url": "https://www.cars.com/research/lexus-is_200t-2016/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Cars.com: 2021 Lexus IS 300 research page",
+     "url": "https://www.cars.com/research/lexus-is_300-2021/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Cars.com: 2022 Lexus IS 500 research page",
+     "url": "https://www.cars.com/research/lexus-is_500-2022/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "Cars.com: 2025 Lexus IS 350 research page",
+     "url": "https://www.cars.com/research/lexus-is_350-2025/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "IIHS ratings: 2021 Lexus IS (4-door sedan)",
+     "url": "https://www.iihs.org/ratings/vehicle/lexus/is-4-door-sedan/2021",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS ratings: 2016 Lexus IS (4-door sedan)",
+     "url": "https://www.iihs.org/ratings/vehicle/lexus/is-4-door-sedan/2016",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "fueleconomy.gov: 2014 Lexus IS 250 (RWD)",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=33646",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "fueleconomy.gov: 2014 Lexus IS 250 AWD",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=33647",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA recall 20V-012 (low-pressure fuel pump) via NHTSA recalls API: 2014 IS 350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=LEXUS&model=IS%20350&modelYear=2014",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Wikipedia: Lexus IS (third generation)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_IS",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "Wikipedia: Toyota GR engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_GR_engine",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Wikipedia: Toyota AR engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_AR_engine",
+     "kind": "reference"
+    },
+    "S15": {
+     "title": "Wikipedia: Toyota UR engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_UR_engine",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "NHTSA recall 20V-012 via recalls API: 2018 IS 300",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=LEXUS&model=IS%20300&modelYear=2018",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "NHTSA recall 20V-012 via recalls API: 2015 IS 350",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=LEXUS&model=IS%20350&modelYear=2015",
+     "kind": "government"
+    },
+    "S18": {
+     "title": "NHTSA recalls 20V-012 and 20V-682 via recalls API: 2019 IS 300",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=LEXUS&model=IS%20300&modelYear=2019",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "IS 250",
+     "years": [
+      2014,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L V6 (204 hp), 6-speed auto, RWD or AWD"
+     ],
+     "adds": [
+      "Base model; a review calls it well equipped",
+      "17-inch wheels",
+      "60/40 split rear seat"
+     ],
+     "src": [
+      "S1",
+      "S12"
+     ]
+    },
+    {
+     "name": "IS 350",
+     "years": [
+      2014,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (306 hp in 2014, 311 hp in 2025); 8-speed auto RWD, 6-speed auto AWD"
+     ],
+     "adds": [
+      "Strong V6 acceleration",
+      "Sold RWD or AWD"
+     ],
+     "src": [
+      "S2",
+      "S6",
+      "S12"
+     ]
+    },
+    {
+     "name": "IS 200t",
+     "years": [
+      2016,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl (241 hp), 8-speed auto, RWD"
+     ],
+     "adds": [
+      "Replaced the IS 250 in the US lineup (Wikipedia)",
+      "22 city / 33 hwy mpg"
+     ],
+     "src": [
+      "S3",
+      "S12"
+     ]
+    },
+    {
+     "name": "IS 300 AWD",
+     "years": [
+      2016,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (255 hp in 2016, 260 hp in 2021), 6-speed auto, AWD"
+     ],
+     "adds": [
+      "V6 with all-wheel drive; 6-speed auto"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "IS 300 (RWD)",
+     "years": [
+      2018,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl (241 hp), 8-speed auto, RWD"
+     ],
+     "adds": [
+      "The IS 200t's engine under the IS 300 name from 2018"
+     ],
+     "src": [
+      "S4",
+      "S12"
+     ]
+    },
+    {
+     "name": "F Sport (package, later trim)",
+     "years": [
+      2014,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "Offered on IS 250, IS 350 and IS 200t; the 2025 US lineup is IS 350 F Sport grades"
+     ],
+     "adds": [
+      "Adaptive suspension",
+      "Higher-friction brake pads",
+      "Aluminum pedals",
+      "18-inch wheels",
+      "Supportive sport front seats"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "name": "IS 500 F Sport Performance",
+     "years": [
+      2022,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "5.0 L V8 (472 hp, 395 lb-ft), 8-speed auto, RWD only"
+     ],
+     "adds": [
+      "V8",
+      "Premium and Launch Edition versions in 2022"
+     ],
+     "src": [
+      "S5",
+      "S12"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "IS 350",
+     "line": "A review of the 2014 car calls the IS 350 capable with strong acceleration, and the IS 250 modest",
+     "src": [
+      "S2",
+      "S1"
+     ]
+    },
+    {
+     "pick": "IS 300 / IS 200t",
+     "line": "The 2.0 L turbo gets 22 city / 33 hwy in 2016, but a 2025 review calls its acceleration underwhelming",
+     "src": [
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "pick": "IS 500",
+     "line": "The V8 sound is a highlight, but a reviewer finds it slow to respond and the cabin cramped",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 183.7
+    },
+    "tow_lbs": null,
+    "tow_note": "No US tow rating found; not sourced",
+    "awd": true,
+    "latch": "IIHS child-seat anchor ease of use: Good for 2017-27 IS 300 with leather; Marginal for 2016",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [],
+     "rear_legroom_in": [],
+     "length_in": [
+      "S12"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S10",
+      "S6"
+     ],
+     "latch": [
+      "S7",
+      "S8"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Not sourced: Lexus and Toyota maintenance PDFs returned 403, so no interval schedule is listed.",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.5 L V6 (4GR-FSE) and 3.5 L V6 (2GR-FSE, 2GR-FKS)",
+      "type": "chain",
+      "note": "Wikipedia says the GR family uses a timing chain; it does not confirm each engine",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "engine": "2.0 L turbo 4-cyl (8AR-FTS)",
+      "type": "chain",
+      "note": "Wikipedia says all AR engines use chains (citation needed)",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "engine": "5.0 L V8 (2UR-GSE)",
+      "type": "chain",
+      "note": "Wikipedia says the UR family uses timing chains",
+      "src": [
+       "S15"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "In-tank low-pressure fuel pump can fail and stall the engine",
+      "years": [
+       2014,
+       2015,
+       2018,
+       2019
+      ],
+      "engines": [
+       "IS 350 (2014-15)",
+       "IS 300 (2018-19)"
+      ],
+      "watch_for": "Stalling while driving; dealer replaces the in-tank fuel pump free under NHTSA 20V-012 (listed for 2014/2015 IS 350 and 2018/2019 IS 300); 2019 IS 300 also lists a second fuel-pump recall, 20V-682",
+      "src": [
+       "S11",
+       "S17",
+       "S16",
+       "S18"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Good in moderate overlap front and side tests, applies to 2014-25",
+     "years": [
+      2014,
+      2025
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "IIHS Good in driver-side small overlap, applies to 2017-25 built after June 2017",
+     "years": [
+      2017,
+      2025
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "IIHS front crash prevention Superior for 2021-23; pedestrian Superior for 2021-25",
+     "years": [
+      2021,
+      2025
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall (2014 IS 250 AWD, 2015 IS 350, 2021 IS 300, 2025 IS 350)",
+     "years": [
+      2014,
+      2025
+     ],
+     "src": [
+      "S10",
+      "S2",
+      "S4",
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, oil grade, spark plug, brake fluid, coolant",
+     "why": "assets.sia.toyota.com and lexus.com returned 403 (dropped, not retried); WebSearch budget was used up"
+    },
+    {
+     "fact": "Rear legroom in inches",
+     "why": "only a relative claim (1.6 in more than the prior IS) found"
+    },
+    {
+     "fact": "Cargo volume",
+     "why": "Cars.com IS 250 page says 13.8 cu ft, IS 350 page says 10.8 cu ft, EPA lists 11 cu ft for the IS 250. Kept 10.8; unresolved without a Lexus spec sheet"
+    },
+    {
+     "fact": "Length 183.7 in",
+     "why": "converted from Wikipedia's 4,665 mm (2013-2020); 2020-25 is 4,710 mm (185.4 in); reference only"
+    },
+    {
+     "fact": "US range in 2025",
+     "why": "Cars.com lists IS 350, 300 and 500 for 2025; Wikipedia says the US range was cut to the IS 350 in the Sept 2025 facelift. Kept 2025 as end year"
+    },
+    {
+     "fact": "IS 300h hybrid",
+     "why": "Wikipedia lists it but no source shows a US sale; left out"
+    },
+    {
+     "fact": "IIHS Top Safety Pick award years",
+     "why": "page shows a label but no year or criteria"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Other recalls and TSBs",
+     "why": "NHTSA API returned HTTP 400 for IS 250 2014/2015, IS 200t, IS 300 2021, IS 350 2017/2021/2022 and IS 500; only 20V-012 confirmed (IS 350 2014/2015, IS 300 2018)"
+    },
+    {
+     "fact": "Common owner complaints and reliability scores",
+     "why": "no sourced page opened"
+    },
+    {
+     "fact": "Cargo volume (10.8 cu ft)",
+     "why": "reviewer: Cars.com IS 250 2014 page says 13.8 cu ft, IS 350 2015 page says 10.8 cu ft (both 'down/up from 13'); contradictory, removed from fit"
+    },
+    {
+     "fact": "IS 300 AWD 'below the IS 350 price'",
+     "why": "no price comparison in sources"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation (XE20)",
+   "years": [
+    2006,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "IIHS ratings: Lexus IS sedan (apply to 2006-2013)",
+     "url": "https://www.iihs.org/ratings/vehicle/lexus/is-4-door-sedan/2012",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recall 13V030 (wiper arm nuts, 2006-2012 IS, IS C, IS F)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=13V030000",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recall 13V395 (IS 350 VVT gear bolts)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=13V395000",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recall 18V432 (IS 350 fuel pulsation damper)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V432000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recall 10V309 (2006-2008 IS 350 valve springs)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=10V309000",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recall 14V647 (fuel pressure sensor leak, IS/IS C/IS F)",
+     "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V647000",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls for Lexus IS F 2010 (airbag inflator campaigns)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=IS%20F&modelYear=2010",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls for Lexus IS 250 2008 (airbag inflator campaigns)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=IS%20250&modelYear=2008",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "fueleconomy.gov: Lexus IS 2006-2012 EPA ratings",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2006&year2=2012&make=Lexus&baseModel=IS&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Wikipedia: Lexus IS (XE20)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_IS_(XE20)",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Wikipedia: Lexus IS",
+     "url": "https://en.wikipedia.org/wiki/Lexus_IS",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Wikipedia: Lexus IS F",
+     "url": "https://en.wikipedia.org/wiki/Lexus_IS_F",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "Wikipedia: Toyota GR engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_GR_engine",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Cars.com: 2011 Lexus IS 350 research page (Kelsey Mays review, IIHS, owners)",
+     "url": "https://www.cars.com/research/lexus-is_350-2011/",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "Cars.com: 2010 Lexus IS 250C research page (Tom Strongman review)",
+     "url": "https://www.cars.com/research/lexus-is_250c-2010/",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "Cars.com: 2010 Lexus IS 250 research page (trims, owners)",
+     "url": "https://www.cars.com/research/lexus-is_250-2010/",
+     "kind": "review"
+    },
+    "S17": {
+     "title": "Cars.com: 2010 Lexus IS-F research page",
+     "url": "https://www.cars.com/research/lexus-is_f-2010/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "IS 250",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L V6 (204 hp)"
+     ],
+     "adds": [
+      "6-speed automatic; a 6-speed manual was also sold (2010 listing)",
+      "EPA 24 mpg combined (21/29)"
+     ],
+     "src": [
+      "S9",
+      "S10",
+      "S16"
+     ]
+    },
+    {
+     "name": "IS 250 AWD",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L V6 (204 hp)"
+     ],
+     "adds": [
+      "All-wheel drive (Wikipedia is inconsistent on the start year: 2005 in text, 2006 in table)",
+      "EPA 22 mpg combined (20/26), confirmed for 2011-2012"
+     ],
+     "src": [
+      "S9",
+      "S10"
+     ]
+    },
+    {
+     "name": "IS 350",
+     "years": [
+      2006,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (306 hp)"
+     ],
+     "adds": [
+      "Six-speed automatic",
+      "EPA 22 mpg combined (20/27)",
+      "Factory 0-60 of 5.6 s vs 7.9 s for the IS 250"
+     ],
+     "src": [
+      "S9",
+      "S10",
+      "S12",
+      "S14"
+     ]
+    },
+    {
+     "name": "IS 350 AWD",
+     "years": [
+      2010,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.5 L V6 (306 hp)"
+     ],
+     "adds": [
+      "All-wheel drive for about $2,460 to $3,630 over the RWD car (2011 listing)"
+     ],
+     "src": [
+      "S10",
+      "S14"
+     ]
+    },
+    {
+     "name": "IS 250C / IS 350C",
+     "years": [
+      2010,
+      2012
+     ],
+     "body": [
+      "convertible"
+     ],
+     "engines": [
+      "2.5 L V6 (204 hp)",
+      "3.5 L V6 (306 hp)"
+     ],
+     "adds": [
+      "Retractable hardtop",
+      "Seats four",
+      "Rear-wheel drive only (no AWD)"
+     ],
+     "src": [
+      "S10",
+      "S15",
+      "S2"
+     ]
+    },
+    {
+     "name": "IS F",
+     "years": [
+      2008,
+      2012
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "5.0 L V8 (about 416 hp)"
+     ],
+     "adds": [
+      "8-speed automatic with paddle shifters",
+      "Base price $56,000 new for 2008",
+      "Torsen limited-slip differential added for 2010"
+     ],
+     "src": [
+      "S10",
+      "S12",
+      "S17"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "IS 350",
+     "line": "The 306 hp V6 is the one that won Ward's 10 Best Engines; the IS 250 is slower (7.9 s vs 5.6 s to 60 mph)",
+     "src": [
+      "S12",
+      "S10"
+     ]
+    },
+    {
+     "pick": "IS 250 AWD",
+     "line": "The 2.5 L car had AWD (22 mpg combined); the IS 350 got AWD from 2010; the convertibles never had AWD",
+     "src": [
+      "S9",
+      "S15",
+      "S10"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "convertible"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 180.1
+    },
+    "tow_lbs": null,
+    "tow_note": "No manufacturer tow rating found for this generation",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S16",
+      "S15"
+     ],
+     "length_in": [
+      "S11"
+     ],
+     "awd": [
+      "S9",
+      "S10"
+     ]
+    },
+    "extra": {
+     "wheelbase_in": 107.5,
+     "curb_weight_lbs_range": [
+      3435,
+      3715
+     ],
+     "is_f_curb_weight_lbs": 3825,
+     "convertible_curb_weight_lbs": 3814,
+     "convertible_seats": null,
+     "note": "Length is the low end of 4,575-4,590 mm from Wikipedia (reference only); convertible 3,814 lb is from a Cars.com review of the 2010 IS 250C",
+     "src": [
+      "S10",
+      "S15"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Not sourced: Lexus/Toyota maintenance-schedule PDFs for the IS returned 403, so no interval schedule is given",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.5 L V6 (4GR-FSE)",
+      "type": "chain",
+      "note": "Wikipedia says the GR engine family uses timing chains; not confirmed by Lexus documents",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "engine": "3.5 L V6 (2GR-FSE)",
+      "type": "chain",
+      "note": "Same family note; not confirmed by Lexus documents",
+      "src": [
+       "S13"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "VVT gear bolts can loosen after a cold start; the engine can stop while driving (recall 13V395, about 101,584 Lexus cars)",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Check the recall is done (VVT unit replaced free)",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Valve spring material flaw; a spring can break and stop the engine (recall 10V309)",
+      "years": [
+       2006,
+       2008
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Confirm the recall repair was done",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Fuel pulsation damper diaphragms harden and crack, risking a fuel leak (recall 18V432, begun Aug 2018)",
+      "years": [
+       2006,
+       2013
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Fuel smell; confirm the fuel pipe was replaced",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Fuel pressure sensor mount can leak fuel because of leftover plating (recall 14V647, about 422,509 vehicles)",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell near the engine; dealer cleans and reseals the mount",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Wiper arm nuts under-torqued; wipers can stop under heavy snow (recall 13V030)",
+      "years": [
+       2006,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Loose or dead wipers in snow; new nuts are free",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Passenger airbag inflators can rupture and throw metal fragments (NHTSA campaigns 16V340, 17V006, 18V024, 19V005, 19V741 cover various IS years; some are regional)",
+      "years": [
+       2006,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN at nhtsa.gov/recalls for an open airbag recall",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "IIHS driver-side small overlap front test rated Poor (2012 IS 250 tested; steering column moved and the side curtain airbag did not deploy)",
+      "years": [
+       2006,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Not a fixable defect; weaker than the Good moderate-overlap result",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS: Good in moderate overlap front and in side crash tests",
+     "years": [
+      2006,
+      2012
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "NHTSA (2008 tests): five stars side driver and rollover, four stars frontal",
+     "years": [
+      2008
+     ],
+     "src": [
+      "S10"
+     ]
+    },
+    {
+     "line": "Ward's 10 Best Engines for the IS 350 in 2006 and 2007",
+     "years": [
+      2006,
+      2007
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "Road & Track ranked the IS 350 first in a 2007 Japanese luxury sport-sedan comparison",
+     "years": [
+      2007
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate the IS 350 4.8/5 (19 reviews) with reliability at 4.9; most-cited gripes are the small interior and tight rear seat",
+     "years": [
+      2011
+     ],
+     "src": [
+      "S14"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule: oil, plug, brake fluid, coolant, ATF intervals",
+     "why": "Toyota/Lexus maintenance PDFs (assets.sia.toyota.com T-MMS variants) returned 403; Lexus site 403; no other official source"
+    },
+    {
+     "fact": "Fluid specs (oil grade, ATF)",
+     "why": "no owner's manual reachable"
+    },
+    {
+     "fact": "Trunk cubic feet, rear legroom for sedan and convertible",
+     "why": "not on any page that could be opened; WebSearch budget exhausted"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Timing drive for the 5.0 L V8 (2UR-GSE)",
+     "why": "not stated in the sources opened"
+    },
+    {
+     "fact": "Exact US model years for IS F and AWD start years",
+     "why": "Wikipedia says IS F built through 2014 and IS 350 AWD 2010-2013; NHTSA lists IS F 2008-2011 for wiper recall; kept to 2008-2012 and 2010-2012"
+    },
+    {
+     "fact": "F Sport package start year",
+     "why": "Wikipedia gives conflicting 2010 and 2011; not listed as a trim"
+    },
+    {
+     "fact": "Cars.com 2010 IS 250 page lists a 3.5 L engine",
+     "why": "conflicts with Wikipedia and fueleconomy.gov (2.5 L); 2.5 L kept"
+    },
+    {
+     "fact": "fueleconomy.gov lists the V6 as I6",
+     "why": "page oddity; Wikipedia and NHTSA say V6, so V6 used"
+    },
+    {
+     "fact": "Real-world known problems beyond recalls",
+     "why": "Consumer Reports and Edmunds returned 403, Car and Driver and MotorTrend blocked"
+    },
+    {
+     "fact": "New prices and trim price premiums",
+     "why": "only partial figures; kept IS F $56,000 (2008) and AWD premium only"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation (IS 300 / SportCross)",
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Wikipedia: Lexus IS (first generation, XE10)",
+     "url": "https://en.wikipedia.org/wiki/Lexus_IS",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Cars.com 2001 Lexus IS 300 research page",
+     "url": "https://www.cars.com/research/lexus-is_300-2001/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2002 Lexus IS 300 research page",
+     "url": "https://www.cars.com/research/lexus-is_300-2002/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Cars.com 2003 Lexus IS 300 research page",
+     "url": "https://www.cars.com/research/lexus-is_300-2003/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Cars.com 2005 Lexus IS 300 research page",
+     "url": "https://www.cars.com/research/lexus-is_300-2005/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "fueleconomy.gov 2002 Lexus IS 300 automatic (id 17577)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/17577",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "fueleconomy.gov 2002 Lexus IS 300 manual (id 17576)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/17576",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA safety ratings, 2002 Lexus IS300 4-door (id 4534)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4534",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA safety ratings, 2002 Lexus IS300 Sportcross (id 4624)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4624",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Wikipedia: Toyota JZ engine",
+     "url": "https://en.wikipedia.org/wiki/Toyota_JZ_engine",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "CarComplaints.com: Lexus IS 300",
+     "url": "https://www.carcomplaints.com/Lexus/IS_300/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "IS 300 sedan, automatic",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L inline-6"
+     ],
+     "adds": [
+      "Only gearbox for 2001: 5-speed automatic (the manual arrived for 2002)",
+      "Chronograph-style gauges",
+      "Suede-and-leather seats (owner/reviewer mention)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "IS 300 sedan, 5-speed manual",
+     "years": [
+      2002,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "3.0 L inline-6"
+     ],
+     "adds": [
+      "5-speed manual (arrived for 2002, sedan only)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "IS 300 SportCross wagon",
+     "years": [
+      2002,
+      2005
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "3.0 L inline-6"
+     ],
+     "adds": [
+      "5-door wagon body",
+      "Automatic only, no manual offered",
+      "22 cu ft of cargo space (per Cars.com review)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "2004-2005 facelift cars",
+     "years": [
+      2004,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "wagon"
+     ],
+     "engines": [
+      "3.0 L inline-6"
+     ],
+     "adds": [
+      "New headlights with xenon lamps",
+      "Two-position driver seat memory",
+      "Maintenance indicator lamp",
+      "Automatic drive-away door locking"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2004-2005 sedan",
+     "line": "The facelift (2004 model year) adds xenon headlights and driver seat memory; one 2002 owner wished for seat memory",
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "pick": "5-speed manual sedan",
+     "line": "Gets 19 mpg combined versus 18 for the automatic, and the manual is only offered on the sedan",
+     "src": [
+      "S6",
+      "S7",
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "wagon"
+    ],
+    "cargo_cuft": {
+     "wagon": 22
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "sedan": 173.2,
+     "wagon": 173.8
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any source opened",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S4"
+     ],
+     "cargo_cuft": [
+      "S3"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S4",
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Lexus used fixed mileage services; the 2003 facelift added a maintenance indicator lamp (no interval source found)",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Dashboard deteriorating / melting or sticky",
+      "years": [
+       2003,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Tacky, cracking or shiny dash surface; only 3 complaints per year listed",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Radio tuning knob goes bad",
+      "years": [
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Volume or tuning knob that does nothing or sticks",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Oil leak at the VVT pulley O-ring",
+      "years": [
+       2005
+      ],
+      "engines": [
+       "3.0 L inline-6"
+      ],
+      "watch_for": "Oil seeping near the front of the engine (single owner report)",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Suede interior wears poorly",
+      "years": [
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Worn or stained suede seat inserts (single owner report)",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "NHTSA lists 1 recall for the 2002 IS 300 and 45 complaints",
+      "years": [
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Run the VIN on nhtsa.gov/recalls to see the open campaign",
+      "src": [
+       "S8",
+       "S9"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Fuel",
+      "spec": "Premium gasoline",
+      "engines": [
+       "3.0 L inline-6"
+      ],
+      "src": [
+       "S6"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Kelley Blue Book Best to Hold Value award, 2001",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "J.D. Power 2005 Initial Quality Survey: best entry luxury vehicle (IS 300 sedan and SportCross)",
+     "years": [
+      2005
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "NHTSA 2002 IS 300 sedan: 4 stars frontal (driver and passenger), 5 stars side (driver and passenger)",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "IIHS rated frontal crash Good overall",
+     "years": [],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com: strong, fierce performance and a stylish interior; 0-60 mph in just over 7 seconds",
+     "years": [
+      2001
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing belt vs chain and replacement interval for the 2JZ-GE",
+     "why": "No manual or Lexus schedule opened; Wikipedia JZ page does not say; one owner mentions belt + water pump at ~160,000 km (anecdote, not used)"
+    },
+    {
+     "fact": "Oil, spark plug, coolant, brake, transmission, differential service intervals",
+     "why": "Toyota SIA maintenance PDF returned 403; archive Toyota 2001 schedule has no Lexus content"
+    },
+    {
+     "fact": "Oil, coolant and transmission fluid specs",
+     "why": "No owner's manual reachable"
+    },
+    {
+     "fact": "Specific NHTSA recall campaigns",
+     "why": "NHTSA recalls API returned 400 and nhtsa.gov 403; only the count (1 recall for 2002) from the ratings API"
+    },
+    {
+     "fact": "Sedan trunk cargo volume, rear legroom",
+     "why": "No spec sheet source found"
+    },
+    {
+     "fact": "Length conflict: Wikipedia 173.2 in sedan vs Cars.com 2001 review 176.6 in",
+     "why": "No manufacturer figure; Wikipedia value kept as reference"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "Not found"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "Not found"
+    },
+    {
+     "fact": "US MSRP by year",
+     "why": "No manufacturer source; Cars.com prices are used-car averages, not MSRP"
+    },
+    {
+     "fact": "Edmunds, IIHS vehicle page, Car and Driver, KBB model page, nhtsa.gov, assets.sia.toyota.com",
+     "why": "403/404/blocked, dropped"
+    },
+    {
+     "fact": "IIHS and NHTSA ratings for 2003-2005 and SportCross",
+     "why": "Only 2002 sedan stars retrieved; SportCross shows Not Rated"
+    },
+    {
+     "fact": "Web searches",
+     "why": "WebSearch budget was exhausted, so everything came from direct fetches"
+    },
+    {
+     "fact": "Facelift year: builder said 2003",
+     "why": "Wikipedia: facelift came in 2003 for the 2004 model year; corrected to 2004"
+    },
+    {
+     "fact": "Steering-wheel shift buttons on 'later' automatics",
+     "why": "Cars.com 2002 mentions them only on the SportCross review; no later-year source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 5
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2003 IS300 spark plugs (90919-01219, SK16R-P11, qty 6, 2JZ-GE)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2003 IS300 oil filter (90915-20003, now 90915-YZZD1)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2003 IS300 engine air filter (17801-46080)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2003 IS300 cabin air filter (87139-48020 / 88508-48020)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: IS300 batteries (28800-54232, 80D26R, listed for 2004-2005 only)",
+     "url": "https://www.lexuspartsnow.com/oem-2002-lexus-is300-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2003 IS300 headlight bulbs (90981-20007 HID 85V 35W; 90080-81041 headlamp bulb No.2)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2003 IS300 wiper blades (85222-48040 driver, 85212-53060 passenger)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Lexus Parts Now: 2003 IS300 brake pads (front 04465-22312, rear 04466-30170)",
+     "url": "https://www.lexuspartsnow.com/oem-2003-lexus-is300-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Cararac: recommended engine oil, Lexus IS300 3.0L (5W-30)",
+     "url": "https://cararac.com/engine_oil/lexus/is300.html",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Filterheads: cabin air filter AQ1062 fits Lexus IS300 2001-2005 (video description)",
+     "url": "https://www.youtube.com/watch?v=TFXKo6Xg_7M",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Vinsanity Motors: oil and filter, IS300 2001-2005 (video + description)",
+     "url": "https://www.youtube.com/watch?v=uKnrEmwi6oc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Vinsanity Motors: air filter, 2001-2005 IS300 (video + description)",
+     "url": "https://www.youtube.com/watch?v=NxsP5C9g7os",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Filterheads: cabin air filter, 2004 IS300 (video + description, timestamps)",
+     "url": "https://www.youtube.com/watch?v=TFXKo6Xg_7M",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FatGuyBuilds: front brake replacement, 1999-2005 IS300 (video + description)",
+     "url": "https://www.youtube.com/watch?v=nlOi9_iag8M",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "LifeTac: 2001 IS300 2JZ-GE spark plug replacement (video + description)",
+     "url": "https://www.youtube.com/watch?v=rSRifJF2aOA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Lemon Factor: rear brake pads and rotors, 2001-2005 IS300 (video + description)",
+     "url": "https://www.youtube.com/watch?v=JQeaye6qq8I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NxsP5C9g7os",
+      "title": "How to replace the Air Filter on a 2001-2005 Lexus IS300",
+      "channel": "Vinsanity Motors",
+      "views": 1361,
+      "duration_s": 32,
+      "upload": "20210411",
+      "match": "Title and description say 2001-2005 / 1st-generation IS300"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the whole swap runs 32 seconds on screen; we add time for a first-timer to find the clips",
+     "risk": {
+      "level": "low",
+      "what": "Not fully latching the airbox lid, letting dirty air past the filter",
+      "how_bad": "Dirt in the intake; re-latch it and it is fine",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools named in the short; check the lid fasteners on your car first",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus/Toyota 17801-46080 (3.0L 2JZ-GE)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-46080 air filter",
+     "skip_if": "Rarely; only if the airbox is cracked or you see oil or debris inside it.",
+     "note": "The video also links a Denso aftermarket filter; the fitment above is the OEM listing. Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "TFXKo6Xg_7M",
+      "title": "How to Replace Cabin Air Filter 2004 Lexus IS300 | AQ1062",
+      "channel": "Filterheads",
+      "views": 64145,
+      "duration_s": 109,
+      "upload": "20120419",
+      "match": "Title says 2004 Lexus IS300; description says it fits 2001-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V3: the video shows the swap in under 2 minutes with timestamps for filter location, removal and install",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the cover or filter door and snapping a plastic tab",
+      "how_bad": "A cheap trim clip; the filter still works",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools named in the video",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-48020 (listing says replaced by 87139-48020-83; also listed: 88508-48020 filter sub-assembly)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Aftermarket equivalent",
+       "spec": "Air Qualitee AQ1062, listed as fitting IS300 2001-2005",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1062 cabin air filter",
+     "skip_if": "If the filter slot is packed with leaves or a nest, a shop clean-out is quicker.",
+     "note": "Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No video clearly says first-generation IS300 (2001-2005): hits were an undated 2013 upload and IS250/IS300h videos from other generations.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our rating: arm-clip blades on most cars; no generation-specific source found, so low confidence",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down onto the windshield",
+      "how_bad": "A chipped or cracked windshield",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver-side front blade",
+       "spec": "Lexus 85222-48040",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger-side front blade",
+       "spec": "Lexus 85212-53060 (listed as replaced by 85212-53061)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear blade (listed for one submodel only)",
+       "spec": "Lexus 85242-53010, listed for submodel JCE10L-AWAVFA only; check your car has a rear wiper",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades Lexus IS300 2001-2005",
+     "skip_if": "Never really; this is a 2-minute job. Hold the arm when you pull the old blade off.",
+     "note": "Blade lengths in inches were not found in a written source, so none are given. Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No battery-replacement video for the 2001-2005 IS300 found (hits were battery relocation mods, IS300h and 2013+ videos).",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "Our rating: a basic hand-tool job on most cars; no generation-specific source found, so low confidence",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a wrench between the positive terminal and the car body, or losing radio/clock memory",
+      "how_bad": "Sparks or a blown fuse; the radio may ask for a code",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic wrenches or sockets (sizes not sourced)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Lexus 28800-54232, group 80D26R, listed for 2004-2005 IS300 (2001-2003 not listed by that site)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "80D26R battery",
+     "skip_if": "If the battery is boxed in or you need a core exchange, let a shop do it.",
+     "note": "For 2001-2003, check your own battery label: the group size is only sourced for 2004-2005."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nlOi9_iag8M",
+      "title": "1999-2005 Lexus IS300 Step-by-step Guide Easy Front Brake Replacement",
+      "channel": "FatGuyBuilds",
+      "views": 142946,
+      "duration_s": 923,
+      "upload": "20140425",
+      "match": "Title and tags say 1999-2005 IS300 (covers 2001-2005); front brakes only"
+     },
+     "video_note": "Front pads shown. For the rear, The Lemon Factor video JQeaye6qq8I (2001-2005 rear pads and rotors, 677 s) matches (see V6).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V4: 15-minute video for the fronts; a first-timer needs more time for lifting and wheels (our estimate)",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling wrong: missing shims or clips, or pads not seated, leaving soft or noisy brakes",
+      "how_bad": "Reduced stopping power and a safety risk; re-check before driving",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Not listed in the video description; check the video for what you need (our rating: jack stands are a must)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Lexus 04465-22312",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit",
+       "spec": "Lexus 04466-30170",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS300 front brake pads 2001-2005",
+     "skip_if": "If the pedal feels spongy, a caliper is stuck or rotors are badly warped, have a shop inspect it.",
+     "note": "The Lemon Factor description says a rusted rotor can be stuck on the hub. Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "rSRifJF2aOA",
+      "title": "01 Lexus IS300 2JZ-GE SPARK PLUG REMOVAL/REPLACEMENT",
+      "channel": "LifeTac",
+      "views": 128229,
+      "duration_s": 1031,
+      "upload": "20170602",
+      "match": "Title says 2001 IS300 with the 2JZ-GE inline-6"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 17-minute video; parts come off to reach the plugs, so we add time for a first-timer",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking an old ignition part while removing it",
+      "how_bad": "Damaged cylinder-head threads; a costly repair",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Not sourced; the video description lists none",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed, 3.0L 2JZ-GE inline-6)",
+       "spec": "Lexus 90919-01219, listed with manufacturer note SK16R-P11",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "SK16R-P11 spark plugs",
+     "skip_if": "If the plugs have never been changed on a high-mileage car, a shop is safer.",
+     "note": "Gap and torque were not found in a written source: check the plug box and a service manual. Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No clear first-generation IS300 bulb video: hits were IS300h/3rd gen, a full headlight removal with no year, and an aftermarket headlight install.",
+     "difficulty": 3,
+     "minutes": [
+      20,
+      60
+     ],
+     "basis": "Our rating: the listing shows HID bulbs, which need care; no generation-specific source found, so low confidence",
+     "risk": {
+      "level": "high",
+      "what": "HID bulbs run at high voltage (85V listed); touching the socket with the power on can shock you",
+      "how_bad": "Injury; turn the lights off and let the bulb cool first",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Not sourced",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID (discharge) headlight bulb",
+       "spec": "Lexus 90981-20007, 85V 35W, sold as pairs",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Headlamp bulb No.2",
+       "spec": "Lexus 90080-81041 (replaced by 90981-13046)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS300 headlight bulb 2001-2005",
+     "skip_if": "With HID bulbs, if you are not comfortable around the high-voltage ignitor, use a shop.",
+     "note": "The listing does not say which part is low or high beam, nor the bulb type name (such as D2R), so none is given. Parts listing checked is for 2003; confirm by VIN for other years."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "uKnrEmwi6oc",
+      "title": "How to change your oil & filter (LEXUS IS300 2001-2005)",
+      "channel": "Vinsanity Motors",
+      "views": 20125,
+      "duration_s": 265,
+      "upload": "20180423",
+      "match": "Title says IS300 2001-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V1: 4.5-minute video with ramps and basic sockets; a first-timer needs time to drain and clean up",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the drain plug, or a double gasket if the old filter gasket sticks",
+      "how_bad": "A leak or a stripped drain pan; the engine can be damaged if oil runs low",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Race ramps (or jack stands), 3/8 flex ratchet, 14 mm and 10 mm sockets, oil filter wrench, drain pan, funnel, wheel chocks",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 90915-20003 (superseded by 90915-YZZD1); the video uses a Fram PH3614",
+       "src": [
+        "S2",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "5W-30 for the 3.0L 2JZ-GE; the video uses Mobil 1 full synthetic 5W-30",
+       "src": [
+        "S9",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD1 oil filter",
+     "skip_if": "If the drain plug is stuck or stripped, or you have nowhere to dispose of used oil.",
+     "note": "Oil capacity was not found with a clear unit, so none is given: fill to the dipstick. Parts listing checked is for 2003; confirm by VIN for other years."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs (drain plug, plugs, caliper bolts, lug nuts)",
+     "why": "no written source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver/passenger blade lengths in inches",
+     "why": "no written source loaded; lexuspartsnow gives part numbers only"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Video",
+     "why": "no first-gen specific video"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size for 2001-2003",
+     "why": "parts site lists 80D26R for 2004-2005 only"
+    },
+    {
+     "job": "battery",
+     "fact": "Video, terminal sizes",
+     "why": "no replacement video for this generation"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type name (D2R, etc.) and which part is low or high beam",
+     "why": "listing gives part numbers and voltage only"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Video",
+     "why": "no first-gen specific bulb video"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and socket size",
+     "why": "no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity",
+     "why": "Cararac lists 5.4 with no unit; not guessed"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Socket sizes",
+     "why": "not in a written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Tools list (jack, stands, lug wrench, sockets) attributed to the video",
+     "why": "video description names no tools; captions blocked by YouTube rate limit"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Tools (spark plug socket and ratchet)",
+     "why": "not in the video description or a written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Rear blade is 'SportCross wagon only'",
+     "why": "parts page gives submodel code only, no body name"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 42,
+    "removed": 3,
+    "fixed": 8
+   }
+  },
+  "g2": {
+   "years": [
+    2006,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2008 IS 250 spark plug (90919-01249; 2010 IS 350 page lists same part)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2008/2010 IS 250 oil filter (04152-31080, 04152-38010)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2008 IS 250 engine air filter (17801-31110)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2008 IS 250 cabin air filter (87139-50060, 87139-30040)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: 2008 IS 250 battery (28800-54231, group 80D26R)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2008 IS 250 wiper blades (85222-53071, 85212-53081)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2008 IS 250 front brake pad kits (2.5L vs 3.5L part numbers)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Lexus Parts Now: 2008 IS 250 headlamp bulbs (90981-13046, 90981-13075; HID 90981-20021)",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-is250-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Cararac: recommended engine oil, Lexus IS250 2.5 (5W-30)",
+     "url": "https://cararac.com/engine_oil/lexus/is250.html",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Filterheads cabin filter AQ1102 fitment list (IS250/IS350/IS F 2006-2013), video description",
+     "url": "https://www.youtube.com/watch?v=cWcE0fJjKVM",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "Lexus Parts Now: 2011 IS 250 battery (28800-38100)",
+     "url": "https://www.lexuspartsnow.com/oem-2011-lexus-is250-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Sarai Garage: engine air filter 2006-2013 IS 250/350/F",
+     "url": "https://www.youtube.com/watch?v=QIFnNt4nm7I",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: cabin air filter 2008 IS250",
+     "url": "https://www.youtube.com/watch?v=cWcE0fJjKVM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "A sunny World: wipers 2012 IS250",
+     "url": "https://www.youtube.com/watch?v=CG3H_IhDDf0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "DETAILZ Automotive: 2008 IS250 battery",
+     "url": "https://www.youtube.com/watch?v=R4M88H_e5jg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Mike's Garage: front pads and rotors IS250 2006-2012",
+     "url": "https://www.youtube.com/watch?v=K9W7dA137vc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2006-2015 IS250 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=PVj-5T_PBZo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Sarai Garage: low-beam bulbs 2006-2013 IS250/350",
+     "url": "https://www.youtube.com/watch?v=DTJvWlKfaLI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Team Performance TV: oil change 2006-2013 IS250/IS350",
+     "url": "https://www.youtube.com/watch?v=nPswAEw-PAs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "QIFnNt4nm7I",
+      "title": "HOW TO: Change / Replace Engine Air Filter for 2006 - 2013 Lexus IS 250, IS 350, ISF! *STEP BY STEP*",
+      "channel": "Sarai Garage",
+      "views": 24278,
+      "duration_s": 396,
+      "upload": "20220902",
+      "match": "Title says 2006-2013 IS 250, IS 350, IS F; shown on a 2011 IS250"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the full walkthrough runs 6.6 min. Our rating; no written time source.",
+     "risk": {
+      "level": "low",
+      "what": "Air box lid not clipped down fully",
+      "how_bad": "Unfiltered air or a rattle; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus 17801-31110 (page lists it for 2.5L and 3.5L IS; IS F is a different V8)",
+       "src": [
+        "S3",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-31110 air filter",
+     "skip_if": "Almost never; this is a clip-open, swap-and-close job.",
+     "note": "IS F not covered by a written source."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cWcE0fJjKVM",
+      "title": "How to Replace Cabin Air Filter 2008 Lexus IS250 | AQ1102",
+      "channel": "Filterheads",
+      "views": 12891,
+      "duration_s": 144,
+      "upload": "20180920",
+      "match": "Title says 2008 IS250; description lists IS250/IS350 2006-2013 and IS F"
+     },
+     "video_note": "Audio at 1:25 is wrong per the description: this filter goes in with its arrows pointing up.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video does it in 2.4 min. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the filter in the wrong way round",
+      "how_bad": "Weaker airflow; flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-50060 (now 87139-50100) or 87139-30040; Filterheads AQ1102 fits IS250/IS350 2006-2013",
+       "src": [
+        "S4",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50060 cabin air filter",
+     "skip_if": "Almost never; it is a 10-minute job.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "CG3H_IhDDf0",
+      "title": "How To: Change Windshield Wipers (12 Lexus Is250)",
+      "channel": "A sunny World",
+      "views": 6753,
+      "duration_s": 255,
+      "upload": "20200618",
+      "match": "Title says 2012 Lexus IS250"
+     },
+     "video_note": "Amateur video; hook types vary, so look at your arms first.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 4.3 min on screen. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap back onto the glass",
+      "how_bad": "A cracked windshield is possible; fold a towel under the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "OEM front blades",
+       "spec": "Lexus 85222-53071 (front) and 85212-53081 (listed passenger side); blade lengths not stated by a written source",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades Lexus IS250 IS350",
+     "skip_if": "Almost never.",
+     "note": "Blade length in inches could not be sourced in writing; the page's size figures are shipping dimensions, not blade length."
+    },
+    "battery": {
+     "video": {
+      "id": "R4M88H_e5jg",
+      "title": "2008 lexus is250 battery replacement",
+      "channel": "DETAILZ AUTOMOTIVE",
+      "views": 8644,
+      "duration_s": 208,
+      "upload": "20240504",
+      "match": "Title says 2008 Lexus IS250"
+     },
+     "video_note": "Description has no tools or steps.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "V4: 3.5 min on screen; our rating adds time for clearing the battery area.",
+     "risk": {
+      "level": "medium",
+      "what": "Radio, clock and power settings reset; a loose terminal",
+      "how_bad": "Re-enter radio presets; poor starting if loose",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Lexus 28800-54231 / 28800-54232 (2008 page); group size not confirmed",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (2011 listing)",
+       "spec": "28800-38100, group size not stated",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS250 IS350 battery",
+     "skip_if": "If the battery sits in a hard-to-reach spot on your trim, check first.",
+     "note": "Group size not stated: check the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "K9W7dA137vc",
+      "title": "How to replace front brake pads and rotors on Lexus IS250 2006-2012",
+      "channel": "Mike's Garage",
+      "views": 173442,
+      "duration_s": 450,
+      "upload": "20190330",
+      "match": "Title says IS250 2006-2012"
+     },
+     "video_note": "Covers IS250; the description says the rotor-pop-off bolt is M8 x 1.25.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 7.5 min edited video with pads and rotors; our rating includes jack stands.",
+     "risk": {
+      "level": "high",
+      "what": "Stuck caliper bolts or pads put in wrong",
+      "how_bad": "Brakes are safety critical; a shop should check it if unsure",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "M8 x 1.25 bolts to push the rotor off the hub",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, IS 250 (2.5L)",
+       "spec": "Lexus 04465-53040 or 04465-30340",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front pads, IS 350 (3.5L)",
+       "spec": "Lexus 04465-30410 or 04465-30400 (later numbers 04465-30500 / 30450)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Lexus IS250 IS350",
+     "skip_if": "If you have never used jack stands or a torque wrench, pay a shop; torque specs not sourced here.",
+     "note": "IS 250 and IS 350 take different pad kits per Lexus Parts Now. IS F uses larger brakes and is not covered."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "PVj-5T_PBZo",
+      "title": "How to Replace Spark Plugs 2006-2015 Lexus IS250",
+      "channel": "TRQ",
+      "views": 19563,
+      "duration_s": 924,
+      "upload": "20260130",
+      "match": "Title says 2006-2015 IS250 (done on 2012 IS250 2.5L); IS350 needs its own video"
+     },
+     "video_note": "2.5L V6 only. The IS350 (3.5L) uses the same listed plug but access differs.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V6: TRQ says 2 h 36 min for a pro; 15.4 min video, 6 cylinders with coils and covers to pull.",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "A damaged head or misfire; can cost far more than a shop job",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 12 mm sockets, 5/8 in spark plug socket, ratchet, extensions, needle nose pliers, pocket screwdriver, 5 mm hex socket, torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, one per cylinder (6)",
+       "spec": "Lexus 90919-01249; page lists it for both IS 250 and IS 350",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01249 spark plug",
+     "skip_if": "If the plugs are old (100K+ miles), a stuck plug can strip the head; use a shop.",
+     "note": "Plug gap and torque not sourced in writing."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "DTJvWlKfaLI",
+      "title": "How to change Lexus IS250/ IS350 headlight bulbs! *STEP BY STEP*",
+      "channel": "Sarai Garage",
+      "views": 377545,
+      "duration_s": 1008,
+      "upload": "20180729",
+      "match": "Description says 2006-2013 IS250/IS350 low beams"
+     },
+     "video_note": "Low beam only. HID trims versus halogen trims use different bulbs.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: 16.8 min with every step shown; our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the glass, or handling an HID bulb without power fully off",
+      "how_bad": "HID parts carry high voltage; a burn or a short bulb life",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb No.1",
+       "spec": "Lexus 90981-13046 (position not labeled)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlamp bulb No.2",
+       "spec": "Lexus 90981-13075",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "HID bulb (pair)",
+       "spec": "Lexus 90981-20021 (now 90981-20024)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS250 IS350 headlight bulb",
+     "skip_if": "If you have HID lamps, a shop is the safer call.",
+     "note": "Bulb type (D4S vs H7) is video-description only, so not stated here."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "nPswAEw-PAs",
+      "title": "HOW TO DO AN OIL CHANGE ON A 2006-2013 LEXUS IS250 / IS350",
+      "channel": "Team Performance TV",
+      "views": 16600,
+      "duration_s": 539,
+      "upload": "20230317",
+      "match": "Title says 2006-2013 IS250 / IS350"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 9 min video; our rating includes draining time.",
+     "risk": {
+      "level": "medium",
+      "what": "Old filter gasket stuck so the new one doubles up; drain plug left loose",
+      "how_bad": "An oil leak can ruin the engine",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter wrench (video description links one)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "Grade and capacity: check the owner's manual or oil cap",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "p": "Oil filter element kit",
+       "spec": "Lexus 04152-31080 (now 04152-YZZA3); 04152-38010 (Luxury trim, now 04152-YZZA5)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31080 oil filter",
+     "skip_if": "If you cannot lift the car safely, a shop oil change is cheap.",
+     "note": "Oil grade, capacity and drain-plug torque not sourced from a maker or manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "wiper length driver/passenger in inches",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "D4S/H7 bulb types",
+     "why": "video description only, no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil capacity, drain plug torque",
+     "why": "no clear written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt torque",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no written source"
+    },
+    {
+     "job": "all",
+     "fact": "IS F (V8) parts",
+     "why": "not covered by the pages read"
+    },
+    {
+     "job": "battery",
+     "fact": "group size 80D26R",
+     "why": "one parts-seller page only; no maker/manual corroboration"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "5W-30 grade",
+     "why": "Cararac only; no maker/manual corroboration"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Denso FK20HBR11 cross-reference",
+     "why": "not in the cited page"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Lexus Parts Now: 2015 IS 250 spark plugs (90919-01249 V6, 90919-01276 2.0L)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Lexus Parts Now: 2022 IS 350 spark plugs (01263 3.5L, 01276 2.0L, 01279 V8)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Lexus Parts Now: 2015 IS 250 oil filters (04152-31080/38010 V6, 04152-31090 2.0L)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Lexus Parts Now: 2022 IS 350 oil filters (31090, 38010, 31110, 51010 V8)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Lexus Parts Now: 2015 IS 250 engine air filters (17801-31110, 17801-31170)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Lexus Parts Now: 2022 IS 350 engine air filters (17801-31170, 17801-38021 V8)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Lexus Parts Now: 2015 IS 250 cabin air filters (87139-50100, 87139-30100)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Lexus Parts Now: 2022 IS 350 cabin air filter (87139-30100)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Lexus Parts Now: 2015 IS 250 battery (28800-38100)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Lexus Parts Now: 2015 IS 250 brake pads (front 04465-xxxxx, rear 04466-xxxxx)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "Lexus Parts Now: 2022 IS 350 brake pads (04465-30500, 04465-24050/24060, 04466-30400)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Lexus Parts Now: 2015 IS 250 bulbs (HID 90981-20024, fog, turn signal)",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "Lexus Parts Now: 2022 IS 350 bulbs (turn signal bulbs only listed)",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S14": {
+     "title": "Lexus Parts Now: 2015 IS 250 wiper blades and refills",
+     "url": "https://www.lexuspartsnow.com/oem-2015-lexus-is250-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S15": {
+     "title": "Lexus Parts Now: 2022 IS 350 wiper blades and refills",
+     "url": "https://www.lexuspartsnow.com/oem-2022-lexus-is350-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S16": {
+     "title": "Cararac: recommended engine oil and capacity, Lexus IS XE30 2014-2025 (0W-20; liters by engine)",
+     "url": "https://cararac.com/engine_oil/lexus/is.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: 2014 IS250 V6 engine air filter (video + description, AF4068 fit list)",
+     "url": "https://www.youtube.com/watch?v=XC-yV4YTRpA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset: 2021 IS350 cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=dHbEYDF2IWc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Oil Light Reset: 2015 IS250 cabin air filter (video + description, ECOGARD XC10218C fit list)",
+     "url": "https://www.youtube.com/watch?v=drz3AH0agcs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Mostly Helpful: 3rd gen IS250/IS300h (2014) wiper blades (video + description)",
+     "url": "https://www.youtube.com/watch?v=W-UBc8YbtGw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: wiper blades 2005-2016 IS250 (description: no tools needed)",
+     "url": "https://www.youtube.com/watch?v=F2SzZUYRL9s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Z Murray: IS 250/350 battery replacement 2013-2020 (video)",
+     "url": "https://www.youtube.com/watch?v=clBGsBHToog",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Ankur Patel: 2014 IS350 F-Sport front rotors and pads (video + description)",
+     "url": "https://www.youtube.com/watch?v=HhNfLbMavnU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Cars You Can Fix: 2014-2020 IS300/IS350 rear brake pads (video)",
+     "url": "https://www.youtube.com/watch?v=WrJXKOef-BQ",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "Z Murray: IS350/250 spark plugs 2013-20 (V6, video)",
+     "url": "https://www.youtube.com/watch?v=30ikm-TKmjo",
+     "kind": "video"
+    },
+    "V10": {
+     "title": "MT Paradise: IS200t/IS300 2.0L spark plugs and coils (video + description)",
+     "url": "https://www.youtube.com/watch?v=udWDOxkwyG4",
+     "kind": "video"
+    },
+    "V11": {
+     "title": "Grind Lab Society: 14-16 IS250/IS350 D4S headlight bulb (video, title)",
+     "url": "https://www.youtube.com/watch?v=TH2T5IggVk8",
+     "kind": "video"
+    },
+    "V12": {
+     "title": "Z Murray: IS 250/350 oil change 2013-2020 (V6, video)",
+     "url": "https://www.youtube.com/watch?v=qDco0TWjEnc",
+     "kind": "video"
+    },
+    "V13": {
+     "title": "MT Paradise: oil change 2016-17 IS200t, 2018-20 IS300 2.0L turbo (video + description)",
+     "url": "https://www.youtube.com/watch?v=tA5x6a1CyVY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XC-yV4YTRpA",
+      "title": "How to Replace Engine Air Filter 2014 Lexus IS250 V6 2.5L",
+      "channel": "Filterheads",
+      "views": 7444,
+      "duration_s": 110,
+      "upload": "20190424",
+      "match": "Title says 2014 IS250 V6 2.5L; description's AF4068 fit list names IS 200t, IS 300 and IS 350 too"
+     },
+     "video_note": "Video is the 2.5L V6; the written parts list shows the same 17801-31170 filter on the 2.0L turbo and V6 cars.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does the job in under 2 minutes; our estimate for a first-timer adds finding the clips.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut or sensor plug knocked loose",
+      "how_bad": "Unfiltered air or a check-engine light; reseat and redo",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the video",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2014-15 IS 250 / IS 350 / 200t",
+       "spec": "Lexus 17801-31170 (page lists it for GSE30/31/35/36/37 and ASE30 codes: 2.0L, 2.5L, 3.5L)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2022 IS 350/300/200t",
+       "spec": "Lexus 17801-31170 (2.0L and V6); 17801-38021 for the 5.0L V8 (IS 500)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS engine air filter 17801-31170",
+     "skip_if": "If the box is cracked or the sensor plug will not seat, let a shop look at it.",
+     "note": "Parts pages mix model years; confirm by VIN."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dHbEYDF2IWc",
+      "title": "2021 Lexus is350 How to replace cabin air filter is250",
+      "channel": "Oil Light Reset",
+      "views": 14573,
+      "duration_s": 119,
+      "upload": "20231001",
+      "match": "Title says 2021 IS350 (third generation)"
+     },
+     "video_alt": {
+      "id": "drz3AH0agcs",
+      "title": "2015 Lexus is250 cabin air filter replacement",
+      "channel": "Oil Light Reset",
+      "views": 2341,
+      "duration_s": 118,
+      "upload": "20240320",
+      "match": "Title says 2015 IS250"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2/V3: both videos run about 2 minutes; our estimate for a first-timer.",
+     "risk": {
+      "level": "low",
+      "what": "Cracking a glovebox clip or fitting the filter the wrong way round",
+      "how_bad": "A small plastic part or weak airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the video",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, Lexus OEM",
+       "spec": "87139-30100 (listed for 2015 IS codes GSE30/31/35/36/37 and ASE30, and every 2022 IS 350 code)",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Aftermarket cross-reference",
+       "spec": "ECOGARD XC10218C: seller says IS250 2014-15, IS300 2016-21, IS200t 2016-17, IS350 2014-21",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS cabin air filter 87139-30100",
+     "skip_if": "Rarely; shop prices are high for a job this short.",
+     "note": "Aftermarket fit list comes from a video description, not a parts-maker page."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "W-UBc8YbtGw",
+      "title": "Lexus IS250 & IS300h (2014) - How to Change Your Wiper Blades",
+      "channel": "Mostly Helpful",
+      "views": 2017,
+      "duration_s": 295,
+      "upload": "20260423",
+      "match": "Description says 3rd gen Lexus IS (2014 IS250)"
+     },
+     "video_note": "Blade lengths not found in a written source.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V4 runs about 5 minutes with talking; no written tools list for this generation, so the 3-10 minute range is our estimate.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the glass",
+      "how_bad": "A chipped or cracked windshield; lay a towel under the arm",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the video",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades, IS 2014-2022 (page's LUX codes)",
+       "spec": "Driver 85222-53090, passenger 85212-53100; refills 85214-30380 (driver) and 85214-33180 (passenger)",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS wiper blades",
+     "skip_if": "Never; this is the cheapest DIY on the car.",
+     "note": "Lengths in inches were not confirmed by a written source, so buy by Lexus part number or check your old blades. Parts pages mix model years; confirm by VIN."
+    },
+    "battery": {
+     "video": {
+      "id": "clBGsBHToog",
+      "title": "lexus is 250/350 battery replacement 2013-2020",
+      "channel": "Z Murray",
+      "views": 23315,
+      "duration_s": 226,
+      "upload": "20241126",
+      "match": "Title covers IS 250/350 2013-2020"
+     },
+     "video_note": "Video has almost no description; steps and tools were not checked in writing.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V6: the video runs under 4 minutes; our estimate for a first-timer adds terminals, hold-down and a memory saver.",
+     "risk": {
+      "level": "medium",
+      "what": "Radio, clock and window memory resets; a short from a loose wrench touching metal",
+      "how_bad": "Reset presets and one-touch windows, or a spark; disconnect negative first",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the video",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, Lexus OEM",
+       "spec": "28800-38100 (listed 2015 IS 250 and 2022 IS 350, all engines; group size not on the page)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS battery",
+     "skip_if": "If you cannot find or reach the battery, or it has a vent hose you cannot trace, a shop is safer.",
+     "note": "Group size and CCA were not found in a written source."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HhNfLbMavnU",
+      "title": "2014 Lexus IS350 F-Sport Rotor and Brake Pad Replacement",
+      "channel": "Ankur Patel",
+      "views": 126765,
+      "duration_s": 396,
+      "upload": "20170508",
+      "match": "Title says 2014 IS350 F-Sport; description says it works for any IS from 2006 on"
+     },
+     "video_alt": {
+      "id": "WrJXKOef-BQ",
+      "title": "2014 - 2020 Lexus IS300 / IS350 Rear Brake Pads",
+      "channel": "Cars You Can Fix",
+      "views": 27273,
+      "duration_s": 305,
+      "upload": "20241105",
+      "match": "Title says 2014-2020 IS300/IS350 (rear)"
+     },
+     "video_note": "Alt video is rear pads only. For the 2.0L turbo see Dan the Fix it Man QzTNofnOaPQ (2016 IS200t, 614 s).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V7: the video runs 6.5 minutes and also swaps rotors; our estimate for a first-timer with jack stands.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts left loose or pads fitted wrong",
+      "how_bad": "Brake failure; torque to Lexus spec and test the pedal before driving",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands (video shows pads and rotors swapped)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, 2014-15 (2.0L, 2.5L, 3.5L)",
+       "spec": "Lexus 04465-30510 (2.0L, 2.5L, 3.5L); 04465-30500 (2.0L and 3.5L); 04465-53040 (2.5L)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Rear pads, 2014-15",
+       "spec": "Lexus 04466-30311 (2.0L, 2.5L, 3.5L)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "2022 IS 350 / IS 300 / 200t",
+       "spec": "Front 04465-30500 or 04465-24050; rear 04466-30400. IS 500 (V8): front 04465-24060, rear 04466-F4020",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS front brake pads",
+     "skip_if": "If a bolt is stuck or you have not done brakes before, a shop is the better call.",
+     "note": "Pages do not name F Sport pads; confirm by VIN."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "30ikm-TKmjo",
+      "title": "Lexus IS350/250 spark plug replacement 2013-20",
+      "channel": "Z Murray",
+      "views": 14974,
+      "duration_s": 424,
+      "upload": "20250108",
+      "match": "Title says IS350/250 2013-20 (V6 only)"
+     },
+     "video_alt": {
+      "id": "udWDOxkwyG4",
+      "title": "How To Replace Lexus Spark Plugs & Ignition Coils. Lexus IS, RC, GS, NX 200t & 300",
+      "channel": "MT Paradise",
+      "views": 11023,
+      "duration_s": 515,
+      "upload": "20230317",
+      "match": "Description lists IS200t 2016-17 and IS300 2018-21 (2.0L turbo)"
+     },
+     "video_note": "V6 and 2.0L turbo are different jobs; use the alt video for the 200t/IS 300 2.0L.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V9/V10: videos run 7 to 9 minutes; V6 plugs sit under the intake, so our estimate allows more time.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "Damaged cylinder head thread or misfire; can cost hundreds",
+      "src": [
+       "V10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools and plug socket size not stated in a written source; see the videos",
+       "src": [
+        "V9",
+        "V10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "V6 plugs (2014-15 IS 250/350; 6 needed on V6)",
+       "spec": "Lexus 90919-01249 (2.5L and 3.5L codes)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "V6 plugs, 2021+ 3.5L (2GR-FKS), 6 needed",
+       "spec": "Lexus 90919-01263",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "2.0L turbo plugs (IS 200t / IS 300, 4 needed)",
+       "spec": "Lexus 90919-01276",
+       "src": [
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "p": "5.0L V8 plugs (IS 500)",
+       "spec": "Lexus 90919-01279 (quantity not listed)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS spark plugs 90919-01276",
+     "skip_if": "Plugs untouched 100K+ miles or a coil that fights you; a shop has the right tools.",
+     "note": "Plug gap and torque not found in a written source."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "TH2T5IggVk8",
+      "title": "How to change a Headlight Bulb for 14-16 Lexus is250",
+      "channel": "Grind Lab Society",
+      "views": 6138,
+      "duration_s": 530,
+      "upload": "20241017",
+      "match": "Title and description say 2014-2016 IS 250/IS 350"
+     },
+     "video_note": "Covers 2014-2016 only. Later years: the 2022 parts page lists no headlight bulb (turn signals only); LED lamps are likely but not confirmed.",
+     "difficulty": 3,
+     "minutes": [
+      20,
+      60
+     ],
+     "basis": "V11: the video runs about 9 minutes; our estimate for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the glass, or HID bulb handled with power on",
+      "how_bad": "Shortened bulb life, or a high-voltage shock on HID; power off first",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the video",
+       "src": [
+        "V11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb, sold as a set of 2",
+       "spec": "Lexus 90981-20024 (2015 IS 250 page; bulb type code not stated)",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS headlight bulb",
+     "skip_if": "If your car has sealed LED headlights, or the bulb is HID, a shop is safer.",
+     "note": "The video title says D4S, but no written source confirms the bulb type."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qDco0TWjEnc",
+      "title": "Lexus IS 250/350 oil change 2013-2020",
+      "channel": "Z Murray",
+      "views": 5386,
+      "duration_s": 426,
+      "upload": "20250115",
+      "match": "Title says IS 250/350 2013-2020 (V6)"
+     },
+     "video_alt": {
+      "id": "tA5x6a1CyVY",
+      "title": "How To: Oil Change, 2016-2017 IS 200t, 2018-2020 IS 300. 2.0L Turbo 4 Cyl",
+      "channel": "MT Paradise",
+      "views": 27774,
+      "duration_s": 1112,
+      "upload": "20220822",
+      "match": "Title says 2016-17 IS 200t, 2018-20 IS 300 2.0L turbo"
+     },
+     "video_note": "Use the alt video for the 2.0L turbo; no video was picked for the 2021+ V6 or the IS 500.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      75
+     ],
+     "basis": "V12/V13: videos run 7 and 18 minutes; our estimate for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter, over-tight drain plug, or wrong oil amount",
+      "how_bad": "A leak, stripped pan, or engine damage; check the dipstick after",
+      "src": [
+       "V13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in a written source; see the videos",
+       "src": [
+        "V12",
+        "V13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, V6 (2014-15 IS 250/350)",
+       "spec": "Lexus 04152-31080 or 04152-38010",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.0L turbo (IS 200t / IS 300)",
+       "spec": "Lexus 04152-31090",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.5L 2GR-FKS and V8",
+       "spec": "3.5L: 04152-31110 or 04152-38010; 5.0L V8 (IS 500): 04152-51010",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil grade and fill (US)",
+       "spec": "0W-20 for all engines listed. Service fill: IS 200t/300 RWD 4.6 L; IS 250 2WD 6.2 L; IS 350 2WD 5.7 or 6.2 L; AWD 6.4 L",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "ebay_q": "Lexus IS oil filter 04152-31090",
+     "skip_if": "If you cannot safely get under the car, or the drain plug is stuck.",
+     "note": "IS 500 oil spec not found in a written source."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (plugs, drain plug, caliper, wheel)",
+     "why": "no written source found; videos only"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths (driver/passenger, inches)",
+     "why": "only packaging-style dimensions on the parts page; no written size chart loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size, CCA",
+     "why": "parts page lists no group size; no other source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type (D4S / halogen / LED by trim and year)",
+     "why": "only the video title says D4S; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and socket size",
+     "why": "no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "IS 500 oil grade and capacity",
+     "why": "not on the Cararac page; no other source loaded"
+    },
+    {
+     "job": "all",
+     "fact": "Tools lists",
+     "why": "no written how-to source loaded; WebSearch cap reached"
+    },
+    {
+     "job": "engine-air-filter, cabin-air-filter, wiper-blades, brake-pads",
+     "fact": "Part numbers listed only for trim codes 250C/350C (17801-31110, 87139-50100, 85222-53071, 85212-53081, 04466-30300)",
+     "why": "reviewer: those parts-page codes (GSE20/21/25/26) are the previous-generation IS C convertible, not this generation"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "TRQ video F2SzZUYRL9s as alt and its 'no tools needed' basis",
+     "why": "reviewer: TRQ's own playlist calls it the 2nd generation (2006-2015); wrong generation"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 6,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}
