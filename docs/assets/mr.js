@@ -16,7 +16,7 @@
       var c = e.target.closest('.mr-c');
       if (c) { show(c.dataset.g); var h = box.querySelector('#mr-g-' + c.dataset.g + ' h3'); if (h) h.focus({ preventScroll: true }); track('model_group', { group: c.dataset.g }); return; }
       var b = e.target.closest('.mr-back');
-      if (b) { var k = b.parentNode.dataset.g; show(null); var o = box.querySelector('.mr-c[data-g="' + k + '"]'); if (o) o.focus({ preventScroll: true }); }
+      if (b) { var k = b.closest('.mr-gp').dataset.g; show(null); var o = box.querySelector('.mr-c[data-g="' + k + '"]'); if (o) o.focus({ preventScroll: true }); }
     });
   });
   // every tracked link on the page (tiles, the year to skip, group sub-cards, engines, rivals, the CSV)
