@@ -262,9 +262,8 @@ def rh_perf(path, doc):
     # 2) the known issues, compact
     if issues:
         nil = lambda i: bool(_rhre.match(r'(No|None)\b', i['t']))   # "No engine recall", "No known pattern": a finding, not a problem
-        for i in issues:
-            if nil(i): i['kind'] = ''
-        issues = [i for i in issues if not nil(i)] + [i for i in issues if nil(i)]
+        nils = [i for i in issues if nil(i)]   # 12-02: findings like "No engine recall" leave the list; one small line under it instead
+        issues = [i for i in issues if not nil(i)]
         multi = len({i['eng'] for i in issues if i['eng']}) > 1
         rows = ''
         for i in issues:
@@ -272,7 +271,9 @@ def rh_perf(path, doc):
             rows += (f'<details class="rh-row"><summary><span><b>{_rhe(i["t"])}</b>' + (f'<small>{_rhe(sub)}</small>' if sub else '') + '</span>'
                      + (f'<em>{i["n"]:,}<small>complaints</small></em>' if i['n'] else '') + '</summary>'
                      f'<div class="rh-in">{i["body"]}' + (f'<p class="rh-id">{_rhe(i["nline"])}</p>' if i['nline'] else '') + '</div></details>')
-        out.append(f'<section class="rh-iss"><h2 class="rh-h">Known issues <span class="rh-c">{len(issues)}</span></h2><div class="rh-rows">{rows}</div></section>')
+        foot = ''.join(f'<p class="rh-cap">{_rhe(i["t"])}' + (f' ({_rhe(i["eng"])})' if multi and i['eng'] else '') + '</p>' for i in nils)
+        if issues or foot:
+            out.append(f'<section class="rh-iss"><h2 class="rh-h">Known issues <span class="rh-c">{len(issues)}</span></h2><div class="rh-rows">{rows}</div>{foot}</section>')
     # 3) the rest, folded
     fold = ''
     if parts_h:
