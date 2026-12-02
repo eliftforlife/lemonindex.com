@@ -13,7 +13,7 @@
 import html as _mrh
 import statistics as _mrst
 
-MR_V = 3
+MR_V = 5
 _MR_CSS = f'<link rel="stylesheet" href="/assets/mr.css?v={MR_V}">'
 _MR_JS = f'<script defer src="/assets/mr.js?v={MR_V}"></script>'
 MR_ASSET_CSS = _MR_CSS   # cmp_pages.py (M7) loads the same sheet
@@ -183,8 +183,8 @@ def _mr_who(fid, f, c, doc, short):
                      f'<span class="mr-ct"><b>{_mre(title)}</b><small>{_mre(hint(subs))}</small></span>{img}</button>')
         rows = ''.join(f'<a class="mr-sc" href="{_mre(u)}" data-mr="{key}:{sk}"><span><b>{_mre(t)}</b>{f"<small>{_mre(st)}</small>" if st else ""}</span><i aria-hidden="true">›</i></a>'
                        for sk, t, st, u, _ in subs)
-        panels.append(f'<div class="mr-gp" id="mr-g-{key}" data-g="{key}" hidden><button type="button" class="mr-back">‹ All</button>'
-                      f'<div class="mr-gh">{img}<h3 tabindex="-1">{_mre(title)}</h3></div>{rows}</div>')
+        panels.append(f'<div class="mr-gp" id="mr-g-{key}" data-g="{key}" hidden>'
+                      f'<div class="mr-gh"><button type="button" class="mr-back" aria-label="Back to all">‹</button><h3 tabindex="-1">{_mre(title)}</h3></div>{rows}</div>')
     return (f'<section class="mr-who" aria-labelledby="mr-who-h"><h2 class="mr-who-h" id="mr-who-h">What brings you here?</h2>'
             f'<div class="mr-wg">{"".join(cards)}</div>{"".join(panels)}</section>')
 
