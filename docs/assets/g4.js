@@ -44,7 +44,11 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', hash); else hash();
   window.addEventListener('hashchange', hash);
-  // ?y=2016 on /guides/negotiate/ picks that year
-  var y = (location.search.match(/[?&]y=(\d{4})/) || [])[1], sel = document.querySelector('.g4g [data-g4sel]');
-  if (y && sel && sel.querySelector('option[value="' + y + '"]')) { sel.value = y; sel.dispatchEvent(new Event('change', { bubbles: true })); }
+  // /guides/negotiate/?c=honda-cr-v&y=2016 picks that car and year (?y= alone: the first car)
+  var q = location.search, y = (q.match(/[?&]y=(\d{4})/) || [])[1], c = (q.match(/[?&]c=([a-z0-9-]+)/) || [])[1], sel = document.querySelector('.g4g [data-g4sel]');
+  if (y && sel) {
+    var o = c ? sel.querySelector('option[value="' + c.replace(/-/g, '_') + '_' + y + '"]') : null;
+    if (!o) { var all = sel.querySelectorAll('option'); for (var i = 0; i < all.length; i++) if (!c && all[i].value.slice(-5) === '_' + y) { o = all[i]; break; } }
+    if (o) { sel.value = o.value; sel.dispatchEvent(new Event('change', { bubbles: true })); }
+  }
 })();
