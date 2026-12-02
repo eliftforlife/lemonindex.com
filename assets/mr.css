@@ -272,3 +272,45 @@ a.mr-r:hover { background: #fafafa; }
   .mr-gp > .mr-back { justify-self: start; }
   .mr-gp > a.mr-sc, .mr-gp > details.g4:not([open]) { grid-column: auto; }
 }
+
+/* 12-01 (Elijah): rows in each group in the order people most likely need them (CSS order; anything unlisted goes last) */
+.mr-gp:not([hidden]) { display: flex; flex-direction: column; }
+.mr-gp > .mr-back { align-self: flex-start; }
+.mr-gp > * { order: 50; } .mr-gp > .mr-back, .mr-gp > .mr-gh { order: 0; }
+.mr-gp > [data-mr="buy:years"] { order: 1; }
+.mr-gp > [data-mr="buy:price"] { order: 2; }
+.mr-gp > [data-mr="buy:checklist"] { order: 3; }
+.mr-gp > [data-mr="buy:cost"] { order: 4; }
+.mr-gp > [data-mr="buy:trims"] { order: 5; }
+.mr-gp > [data-mr="buy:negotiate"] { order: 6; }
+.mr-gp > [data-mr="buy:fit"] { order: 7; }
+.mr-gp > [data-mr="buy:afford"] { order: 8; }
+.mr-gp > [data-mr="buy:insurance"] { order: 9; }
+.mr-gp > [data-mr="buy:state"] { order: 10; }
+.mr-gp > [data-mr="buy:loans"] { order: 11; }
+.mr-gp > [data-mr="buy:budget"] { order: 12; }
+.mr-gp > [data-mr="own:problems"] { order: 1; }
+.mr-gp > [data-mr="own:recalls"] { order: 2; }
+.mr-gp > [data-mr="own:diy"] { order: 3; }
+.mr-gp > [data-mr="own:maint"] { order: 4; }
+.mr-gp > [data-mr="own:cel"] { order: 5; }
+.mr-gp > [data-mr="own:running"] { order: 6; }
+.mr-gp > [data-mr="own:keep"] { order: 7; }
+.mr-gp > [data-mr="own:alerts"] { order: 8; }
+.mr-gp > [data-mr="own:engines"] { order: 9; }
+.mr-gp > [data-mr="own:vin"] { order: 10; }
+.mr-gp > [data-mr="own:opinion"] { order: 11; }
+.mr-gp > a.mr-sc[data-mr="sell:value"] { order: 1; }
+.mr-gp > [data-mr="sell:points"] { order: 2; }
+.mr-gp > [data-mr="sell:paperwork"] { order: 3; }
+.mr-gp > [data-mr="sell:recalls"] { order: 4; }
+.mr-gp > [data-mr="sell:prices"] { order: 5; }
+.mr-gp > details[data-mr="sell:value"] { order: 6; }
+.mr-gp > [data-mr="cmp:compare"] { order: 1; }
+.mr-gp > [data-mr="cmp:rivals-value"] { order: 2; }
+.mr-gp > [data-mr="cmp:years"] { order: 3; }
+.mr-gp > [data-mr="cmp:gens"] { order: 4; }
+.mr-gp > [data-mr="cmp:rankings"] { order: 5; }
+.mr-gp > [data-mr="cmp:youtube"] { order: 6; }
+.mr-gp > [data-mr="cmp:vote"] { order: 7; }
+@media (min-width: 760px) { .mr-gp:not([hidden]) { display: grid; } }

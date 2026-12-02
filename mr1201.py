@@ -13,7 +13,7 @@
 import html as _mrh
 import statistics as _mrst
 
-MR_V = 3
+MR_V = 4
 _MR_CSS = f'<link rel="stylesheet" href="/assets/mr.css?v={MR_V}">'
 _MR_JS = f'<script defer src="/assets/mr.js?v={MR_V}"></script>'
 MR_ASSET_CSS = _MR_CSS   # cmp_pages.py (M7) loads the same sheet
