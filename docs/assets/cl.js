@@ -504,6 +504,7 @@
       if (j._s !== 200) return msg('That link has ' + (j.error === 'used' ? 'already been used' : j.error === 'expired' ? 'expired' : 'a problem'), 'Sign-in links work once, for 15 minutes. Ask for a new one.', '<a class="btn" href="' + (j.next ? '/checklist/' + j.next + '/' : '/account/') + '">Get a new link</a>');
       setToken(j.token, j.exp);
       var g = j.claimed || j.next || sessionStorage.getItem('lcw-next');
+      if (!g && store.get('li-return') === '/listing-check/') { store.del('li-return'); return location.replace('/listing-check/'); }   // 12-02 signed up on Listing Check
       location.replace(g && /^[a-z0-9]+(?:-[a-z0-9]+){0,6}-g\d{1,2}$/.test(g) ? '/checklist/' + g + '/' : '/account/');
     });
   }
