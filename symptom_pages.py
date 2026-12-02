@@ -47,6 +47,27 @@ def _sy_safeq(k):
     return 'Is it safe to drive ' + (_SYQ[k] if k in _SYQ else 'if your car ' + h[4:] if h.startswith('Car ') else 'with ' + _sy_low(h)) + '?'
 def _sy_name(k): return SYD.P[k][0]
 SY_CSS = '<style>.crel.sy-ch a{font-family:inherit;font-weight:600}</style>'   # symptom chips in the body font (.crel is the monospace code-chip style)
+# 12-02 (Elijah: "all of them have an image of some sort on the right side"): every symptom row gets its own 3D picture on the right,
+# /assets/icons/sy-<id>.webp (192 px, cut out, same look as the card icons; gpt-image-2 low, prompts kept with the generator). The hub list
+# goes one row per symptom on phones (two columns on wider screens) so the picture never squeezes the name. ?sy=1: see SY_HUB_HEAD.
+_SY_PIC_REUSE = {'check-engine-light-flashing': 'cel'}   # an existing card icon that already fits
+def _sy_pic(k, sz):
+    f = _SY_PIC_REUSE.get(k, 'sy-' + k)
+    if not os.path.exists(f'assets/icons/{f}.webp'): return ''
+    return f'<img class="sy-pic" src="/assets/icons/{f}.webp?sy=1" alt="" width="{sz}" height="{sz}" loading="lazy" decoding="async">'
+SY_PIC_CSS = ('<style>'
+    '.v5 .v5-sy{grid-template-columns:minmax(0,1fr)}@media(min-width:700px){.v5 .v5-sy{grid-template-columns:repeat(2,minmax(0,1fr))}}'
+    '.v5 .v5-sy .cgc.syp{grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;align-content:center;padding:8px 12px 8px 30px;min-height:72px;box-sizing:border-box}'
+    '.v5 .v5-sy .cgc.syp::before{top:calc(50% - 17px)}'
+    '.v5 .v5-sy .cgc.syp b,.v5 .v5-sy .cgc.syp small{grid-column:1}.v5 .v5-sy .cgc.syp b{align-self:end}.v5 .v5-sy .cgc.syp small{align-self:start}'
+    '.cgc.syp .sy-pic,.sy-rel .sy-pic{grid-column:2;grid-row:1/span 2;display:block;width:56px;height:56px;object-fit:contain}'
+    '@media(min-width:700px){.v5 .v5-sy .cgc.syp .sy-pic{width:64px;height:64px}}'
+    '.sy-rel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:8px 0 4px}@media(min-width:700px){.sy-rel{grid-template-columns:repeat(2,minmax(0,1fr))}}'
+    '.sy-rel a{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center;min-height:60px;box-sizing:border-box;padding:6px 10px 6px 14px;border-radius:14px;background:#f5f5f7;color:#1d1d1f;text-decoration:none}'
+    '.sy-rel a:hover{background:#ececf0}.sy-rel b{font-size:15px;line-height:1.25;font-weight:650;overflow-wrap:anywhere}'
+    '.sy-rel .sy-pic{grid-row:1;width:48px;height:48px}'
+    '</style>')
+def _sy_rel_rows(ks): return '<div class="sy-rel">' + ''.join(f'<a href="{_sy_url(j)}"><b>{E(_sy_name(j))}</b>{_sy_pic(j, 48)}</a>' for j in ks) + '</div>'
 # 11-27 (Elijah): the big cards of the year and model pages (hub_cards.py markup, assets/hub.css) + assets/syhub.css (bigger top three,
 # severity dot) + assets/syhub.js (one card or panel open at a time). The ?sy=1 keeps car_pills.CPL_POLISH from swapping these
 # pictures for its flat line icons (it rewrites /assets/icons/<x>.webp and /assets/icons/<x>.webp?v=N).
@@ -179,7 +200,7 @@ def _sy_pages():
             if codes:
                 xb += ('<h3 class="mhb-ph">Engine codes that come up with it</h3><p class="crel">' + ' '.join(f'<a href="/check-engine-light/{c.lower()}/" title="{E(t)}">{c}</a>' for c, x, t in codes) + '</p>'
                        '<p class="note">Trouble codes owners named in these complaints more often than in other symptom complaints. <a href="/check-engine-light/">Look up any code →</a></p>')
-            if rel: xb += '<h3 class="mhb-ph">Related symptoms</h3><p class="crel sy-ch">' + ' '.join(f'<a href="{_sy_url(j)}">{E(_sy_name(j))}</a>' for j in rel) + '</p>'
+            if rel: xb += '<h3 class="mhb-ph">Related symptoms</h3>' + _sy_rel_rows(rel)
             t_ = 'Codes and related symptoms' if codes and rel else 'Engine codes' if codes else 'Related symptoms'
             cards.append(_syc_item('sy-codes', _syc_face(t_, '', _SY_ICON('engine' if codes else 'signpost')), xb))
         pans = [('questions', 'question', 'Questions', qa_fold(''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq))),
@@ -197,7 +218,7 @@ def _sy_pages():
         tt = f'{h1}: Causes, Is It Safe, Cars That Get It | The Lemon Index'
         if len(tt) > 65 + len(' | The Lemon Index'): tt = f'{h1}: Causes and Cars That Get It | The Lemon Index'
         desc = f'{info["what"]} Common causes, how serious it is, and the models and years owners report it on most in {n:,} NHTSA complaints.'
-        page(path, tt, desc, SY_CSS + ''.join(body), ld=ld, vis=hero)
+        page(path, tt, desc, SY_CSS + SY_PIC_CSS + ''.join(body), ld=ld, vis=hero)
         if n >= SYM_MIN: SYM_URLS.append(path)
         else:
             SYM_NOINDEX.append(path); p_ = os.path.join(OUT, path.strip('/'), 'index.html')
@@ -207,7 +228,8 @@ def _sy_pages():
 
 def _sy_card(k):
     v = SYM['symptoms'][k]; s = SYI.I[k]['s']
-    return f'<a class="cgc s{s}" href="{_sy_url(k)}"><b>{E(_sy_name(k))}</b><small>{v["n"]:,} complaints</small></a>'   # 11-19 v5: name + count only, causes on the page'
+    pic = _sy_pic(k, 64)
+    return f'<a class="cgc s{s}{" syp" if pic else ""}" href="{_sy_url(k)}"><b>{E(_sy_name(k))}</b><small>{v["n"]:,} complaints</small>{pic}</a>'   # 11-19 v5: name + count only, causes on the page'
 
 def _sy_live(): return [k for k in SYD.P if _sy_url(k) in SYM_URLS or _sy_url(k) in SYM_NOINDEX]
 
@@ -222,7 +244,7 @@ def _sy_hub():
     faq = [('What is the most common car symptom in complaints?', f'Among the symptoms we track, owners describe {_sy_low(_sy_name(big[0]))} most ({S[big[0]]["n"]:,} complaints), then {_sy_low(_sy_name(big[1]))} and {_sy_low(_sy_name(big[2]))}.'),
            ('Which symptoms mean I should stop driving?', 'Brakes that fail or a pedal that sinks, steering that locks or goes heavy, overheating, smoke, a fuel smell, a flashing check engine light, a car that stalls or speeds up on its own, and exhaust fumes inside the car. Pull over safely and get help.'),
            ('Is a symptom proof that my car is defective?', 'No. These pages count owner complaints to NHTSA. They show which model years owners report a symptom on, not what is wrong with any one car. A shop has to diagnose your car.')]
-    body = (f'<div class="pg v5">' + V5_HERO('Car symptoms', 'What&#39;s your car doing?', 'The usual causes, how serious it is, and the cars owners report it on most.',
+    body = (SY_PIC_CSS + f'<div class="pg v5">' + V5_HERO('Car symptoms', 'What&#39;s your car doing?', 'The usual causes, how serious it is, and the cars owners report it on most.',
                                           line=f'From <b>{SYM["total"]:,}</b> complaints to the U.S. government',
                                           extra='<input class="cf-q v5-q" type="search" placeholder="Search, e.g. brake, smell or noise" aria-label="Filter the symptoms" data-filter="#sygrid">')
             + f'<section class="v5-sec" id="symptoms"><div class="cgrid v5-sy" id="sygrid">{grid}</div><p class="cf-none" hidden>No symptom in this list matches. Try one word, like shake or leak.</p>'
@@ -242,6 +264,6 @@ def sym_cel_html():
     if not SYM or not SYM_URLS: return ''
     ks = [k for k in ('check-engine-light-flashing', 'car-shaking-and-check-engine-light-on', 'engine-misfire', 'car-shakes-at-idle', 'car-loses-power-while-driving',
                       'car-hesitates-when-accelerating', 'car-stalls-while-driving', 'engine-overheating') if _sy_url(k) in SYM_URLS]
-    return (SY_CSS + '<section class="yc" id="symptoms"><h2>No code? Start from the symptom</h2><p class="crel sy-ch">' + ' '.join(f'<a href="{_sy_url(k)}">{E(_sy_name(k))}</a>' for k in ks) +
-            '</p><p class="yc-cap"><a href="/symptoms/">Every car symptom →</a> Shakes, noises, smells and warning lights, with the cars owners report them on most.</p></section>')
+    return (SY_CSS + SY_PIC_CSS + '<section class="yc" id="symptoms"><h2>No code? Start from the symptom</h2>' + _sy_rel_rows(ks) +
+            '<p class="yc-cap"><a href="/symptoms/">Every car symptom →</a> Shakes, noises, smells and warning lights, with the cars owners report them on most.</p></section>')
 _sy_pages()
