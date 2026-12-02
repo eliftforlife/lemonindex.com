@@ -106,6 +106,7 @@ SUB_CAR_PILOT = {'mercedes-benz-c-class', 'hyundai-sonata', 'honda-civic', 'bmw-
                  'audi-a4', 'jeep-patriot', 'toyota-4runner', 'toyota-camry', 'jeep-wrangler', 'toyota-tacoma', 'jeep-grand-cherokee',
                  'dodge-grand-caravan', 'ram-pickup', 'acura-mdx', 'acura-rdx', 'nissan-rogue', 'kia-sedona',
                  'honda-accord', 'toyota-corolla'}   # 11-27: + Accord, Corolla (brought to Civic level)
+SUB_FOLD_KEYS = {'mileage'}   # 12-02: cards that always stay on the year page; their subpage is noindex (see _sub_hook)
 SUB_THIN_KEYS = {'engines-y'}   # subpages too small to stand in search on their own (noindex, out of the sitemap; quality_gate.py)
 
 def _sb_car(path, nm, year):
@@ -345,7 +346,9 @@ def _sub_hook(path, body, cfg):
         sub = (f'{assets}{SB_CSS}<div class="advp tbl pfp sbp"><section class="sb-top"><a class="sb-back" href="{path}">{_SB_BACK}<span>{E(cfg["name"])}</span></a>'
                f'<h1>{E(h1)}</h1>{pic}</section><div class="pf sb-body">{inner}</div></div>')
         u = f'{path}{slug}/'
-        if len(re.sub(r'<[^>]+>', ' ', inner).split()) < SUB_INLINE_WORDS: SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
+        # 12-02 (Elijah approved, page-audit-1202): a year's mileage card always stays on the year page ("When problems show up", rh1202.py
+        # bands); /<year>/mileage/ is still written so old links work, but noindex + out of the sitemap (SUB_FOLD_KEYS, quality_gate.py)
+        if key in SUB_FOLD_KEYS or len(re.sub(r'<[^>]+>', ' ', inner).split()) < SUB_INLINE_WORDS: SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
         if u not in NOFB: globals()['NOFB'] = tuple(NOFB) + (u,)   # no feedback box on these short pages
         page(u, title.replace('&#39;', "'"), desc, sub)
         if u not in SUB_URLS: SUB_URLS.append(u)

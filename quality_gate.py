@@ -79,7 +79,7 @@ else:
 # 11-19 sub_pages.py: a card's own page is thin when its car page is, and SUB_THIN_KEYS pages always (quick builds too)
 for _u in [u for u in urls if u in globals().get('SUB_URLS', ()) or (PD.get(u) or {}).get('sb')]:
     _par = re.sub(r'[^/]+/$', '', _u)
-    if _u in globals().get('SUB_THIN', ()) or _par in THIN or any(_u.endswith(f'/{s}/') and re.search(r'/\d{4}/[^/]+/$', _u) for s in ('engines',)): THIN.add(_u)
+    if _u in globals().get('SUB_THIN', ()) or _par in THIN or any(_u.endswith(f'/{s}/') and re.search(r'/\d{4}/[^/]+/$', _u) for s in ('engines', 'mileage')): THIN.add(_u)   # 12-02: + /<year>/mileage/ (folded into the year page)
 THIN |= set(globals().get('YTQ_THIN', ()))
 THIN |= set(globals().get('INS_THIN', ()))   # 11-25 estimate-only /insurance/<state>/ pages (insurance_pages.py; quick builds too)   # 11-25 YouTube-only request pages with 1 ranked year or under 40 videos (yt_req_pages.py; quick builds too)
 _qg_n = 0

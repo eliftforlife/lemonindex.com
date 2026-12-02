@@ -1986,6 +1986,7 @@ CMP = 'hooks'; exec(open('code_model_pages.py', encoding='utf-8').read())   # 11
 exec(open('vis_fixes.py', encoding='utf-8').read())   # 11-24 visual fixes on car and bike pages: VF_HOOK in page()
 exec(open('rd1201.py', encoding='utf-8').read())   # 12-01 sitewide redesign from the 2001 Civic audit (Elijah approved the 16 mockups): RD_HOOK in page(), last
 exec(open('rd1201b.py', encoding='utf-8').read())   # 12-01 redesign phase 2: recalls by system, repairs search, reader opinions by generation, mileage chart, engines by generation, head to head per year
+exec(open('rh1202.py', encoding='utf-8').read())   # 12-02 page rehaul (page-audit-1202): perf/JDM problems, bike + supercar recalls, bike/supercar/plane repairs, year mileage bands; RH_HOOK at the end of RD_HOOK
 def yearx(fid, y): return extra(fid, y)
 # ---- 12-01 eBay Partner Network phase 1 (ebay_parts.py: EPN_CAMPID lives there): "Parts for your <year> <model>" card on every year page
 import ebay_parts as EBP
