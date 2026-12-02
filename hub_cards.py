@@ -152,7 +152,7 @@ def _hb_model_full(path, doc):
         g, ga, gb = max(gens, key=lambda r: r[2])
         ys = [y for y in range(gb, ga - 1, -1) if YSL.ai_src(fid, y)]
         im = rsmall(YSL.ai_src(fid, ys[0])) if ys else f'/assets/ai-models/{fid}.webp'
-        cards.append(f'<div class="mhb-i mhb-d">{_hb_card("Before-you-buy checklist", "Step by step at the car · free with an account", im, dark=True, href="/checklist/" + fid + "-" + g + "/")}</div>')
+        cards.append(f'<div class="mhb-i mhb-d">{_hb_card("Before-you-buy checklist", "Step by step at the car · free with an account", im, dark=False, href="/checklist/" + fid + "-" + g + "/")}</div>')
     # 2. which years to buy
     best = years.select_one('.bw3c .bw3r.good b') or years.select_one('.bw2 .bwt h2'); worst = [c for c in years.select('.bw3c') if 'Most' in c.get_text(' ', strip=True)[:20]]
     worst = worst[0].select_one('.bw3r b') if worst else None
@@ -364,7 +364,7 @@ def _hy_checklist(fid, y=None):
     ys = ([y] if y is not None else []) + [z for z in range(gb, ga - 1, -1) if z != y]
     src = next((YSL.ai_src(fid, z) for z in ys if YSL.ai_src(fid, z)), None)
     im = rsmall(src) if src else (f'/assets/ai-models/{fid}.webp' if os.path.exists(f'assets/ai-models/{fid}.webp') else _HY_IMG('car'))
-    return f'<div class="mhb-i mhb-d">{_hb_card("Before-you-buy checklist", "Step by step at the car · free with an account", im, dark=True, href="/checklist/" + fid + "-" + g + "/")}</div>'
+    return f'<div class="mhb-i mhb-d">{_hb_card("Before-you-buy checklist", "Step by step at the car · free with an account", im, dark=False, href="/checklist/" + fid + "-" + g + "/")}</div>'
 
 def _hy_engines_year(fid, y):
     """[(engine, fuel word)] EPA lists for this model year (data/engine_fuels.json)"""
