@@ -1,0 +1,302 @@
+{
+ "model": "mazda3",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda3-g1": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2004 Mazda3 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2004/mazda3/2004-mazda3-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2005 Mazda3 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2005/mazda3/2005-mazda3-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2006 Mazda3 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2006/mazda3/2006-mazda3-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2007 Mazda3 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2007/mazda3/2007-mazda3-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S5": {
+     "title": "2008 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2008/mazda3-4door/2008-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S6": {
+     "title": "2009 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2009/mazda3-4door/2009-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 60000,
+     "note": "First at 60,000 mi or 4 years, then every 2 years (time based).",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2006,
+      2009
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi, then every 60,000. Other coolant types are shorter (first 60,000).",
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda3-g2": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2010/mazda3-4door/2010-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2011 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2011/mazda3-4door/2011-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2012 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2012/mazda3-5door/2012-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2013 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2013/mazda3-5door/2013-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi, then every 60,000. Other coolant types are shorter (first 60,000).",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda3-g3": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2014/mazda3-5door/2014-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2015 Mazda3 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2015/mazda3-4door/2015-mazda3-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2017 Mazda3 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2017/mazda3-5door/2017-mazda3-scheduled-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi, then every 60,000. Other coolant types are shorter (first 60,000).",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda3-g4": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Mazda3 Sedan scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2019/m3-sedan/2019-mazda3-sedan-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2020 Mazda3 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2020/mazda3/contents/07020601.html",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2021 Mazda3 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda3/contents/07020601.html",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2023 Mazda3 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2023/mazda3/contents/07020601.html",
+     "kind": "manual"
+    },
+    "S5": {
+     "title": "2024 Mazda3 Hatchback scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2024/m3h/2024-mazda3-hatchback-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S6": {
+     "title": "2025 Mazda3 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2025/mazda3/contents/69031000.html",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0",
+      "2.5"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5t"
+     ],
+     "years": [
+      2021,
+      2025
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": "Turbo engine: every 40,000 mi (normal schedule).",
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

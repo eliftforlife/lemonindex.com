@@ -1,0 +1,523 @@
+{
+ "model": "lexus-es",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "lexus-es-g3": {
+   "years": [
+    1997,
+    2001
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Lexus maintenance guide for these years could be opened, so no intervals are listed."
+  },
+  "lexus-es-g4": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Lexus maintenance guide for these years could be opened, so no intervals are listed."
+  },
+  "lexus-es-g5": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Lexus Warranty and Services Guide (ES, GS, IS, LS, SC; ES 350 entries)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-08ES350/pdf/L-MMS-08ES350.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-es-g6": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2015 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15ES350/pdf/L-MMS-15ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2016 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-16ES350/pdf/L-MMS-16ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2017 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-17ES350/pdf/L-MMS-17ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2018 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18ES350/pdf/L-MMS-18ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2015 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15ES300H/pdf/L-MMS-15ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2016 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-16ES300H/pdf/L-MMS-16ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2017 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-17ES300H/pdf/L-MMS-17ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2018 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18ES300H/pdf/L-MMS-18ES300H.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2015,
+      2018
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-es-g7": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19ES350/pdf/L-MMS-19ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2020 Lexus ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20ES350/pdf/L-MMS-20ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2021 Lexus ES 350 / ES 250 AWD Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21ES350/pdf/L-MMS-21ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2022 Lexus ES 250 AWD / ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22ES350/pdf/L-MMS-22ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2023 Lexus ES 250 AWD / ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23ES350/pdf/L-MMS-23ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2024 Lexus ES 250 AWD / ES 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24ES250ES350/pdf/L-MMS-24ES250ES350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2019 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19ES300H/pdf/L-MMS-19ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2020 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20ES300h/pdf/L-MMS-20ES300h.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S9": {
+     "title": "2021 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21ES300h/pdf/L-MMS-21ES300h.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S10": {
+     "title": "2022 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22ES300H/pdf/L-MMS-22ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S11": {
+     "title": "2023 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23ES300H/pdf/L-MMS-23ES300H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S12": {
+     "title": "2024 Lexus ES 300h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24ES300h/pdf/L-MMS-24ES300h.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2021,
+      2022
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2021,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2021,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "model": "hyundai-sonata",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-sonata-g4": {
+   "years": [
+    1999,
+    2005
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching US Sonata owner's manual for this body style found on Hyundai's site"
+  },
+  "hyundai-sonata-g5": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Hyundai Sonata owner's manual: scheduled maintenance chart",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2006/sonata/2006_Hyundai_Sonata_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Hyundai Sonata owner's manual: scheduled maintenance chart",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2008/sonata/2008_Hyundai_Sonata_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2006,
+      2008
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": "Iridium plugs; listed once at 97,500 miles",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2006,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2006,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Automatic; replaced once at 105,000 miles, inspected at other services",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-sonata-g6": {
+   "years": [
+    2011,
+    2014
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no 2011-2014 Sonata owner's manual found on Hyundai's site"
+  },
+  "hyundai-sonata-g7": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Hyundai Sonata owner's manual: normal maintenance schedule (2.4 GDI, 1.6T and 2.0T)",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2018/sonata/2018_Hyundai_Sonata_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Hyundai Sonata owner's manual: normal maintenance schedule (2.4 GDI, 1.6T and 2.0T)",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2019/Sonata/2019%20Sonata%20LFa%20OM.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2018 Hyundai Sonata Plug-in Hybrid owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2018/sonata-plug-in-hybrid/2018%20SONATA%20PHEV%20OM.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2019 Hyundai Sonata Hybrid owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2019/sonata-hybrid/2019%20Sonata%20HEV%20OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t",
+      "1.6t"
+     ],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": 42000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4",
+      "2.0t",
+      "1.6t"
+     ],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "phev"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "phev"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": "Engine and inverter coolant",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": "Engine and inverter coolant",
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-sonata-g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2022 Hyundai Sonata owner's manual: normal maintenance schedule (1.6T, 2.5, 2.5T)",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2022/sonata/2022-Sonata-OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2023 Hyundai Sonata owner's manual: normal maintenance schedule (1.6T, 2.5, 2.5T)",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/sonata/2023-Sonata-OM.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2024 Hyundai Sonata owner's manual: normal maintenance schedule (DN8)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8/2024/en_US/topic_ybb_1yh_lwb.html",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2025 Hyundai Sonata owner's manual: normal maintenance schedule (DN8)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8/2025/en_US/topic_ybb_1yh_lwb.html",
+     "kind": "manual"
+    },
+    "S5": {
+     "title": "2023 Hyundai Sonata Hybrid owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/sonata-hybrid/2023-Sonata-Hybrid-OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2025
+     ],
+     "every_mi": 96000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5",
+      "2.5t",
+      "1.6t"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5",
+      "2.5t",
+      "1.6t"
+     ],
+     "years": [
+      2023,
+      2025
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5",
+      "2.5t"
+     ],
+     "years": [
+      2022,
+      2025
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Every 48,000 miles or 48 months",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5t"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 96000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5t"
+     ],
+     "years": [
+      2023,
+      2025
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2022,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Every 48,000 miles or 48 months",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": "Engine and inverter coolant",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Every 48,000 miles or 48 months",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

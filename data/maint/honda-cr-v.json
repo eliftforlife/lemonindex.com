@@ -1,0 +1,141 @@
+{
+ "model": "honda-cr-v",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-cr-v-g1": {
+   "years": [
+    1997,
+    2001
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda's 1997-2001 CR-V manuals print the schedule as a chart graphic with no readable mileage text, so no interval could be sourced."
+  },
+  "honda-cr-v-g2": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 CR-V owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ACR0202OM/enu/CR0202OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2003 CR-V owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ACR0303OM/enu/CR0303OM.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2004 CR-V owner's manual (Honda techinfo)",
+     "url": "http://techinfo.honda.com/rjanisis/pubs/om/ah/acr0404om/enu/cr0404om.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2006 CR-V owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a9b0606om/enu/9b0606om.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2003
+     ],
+     "every_mi": 110000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "Automatic. Honda says first at 120,000 mi or 6 years, then every 90,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2002,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 90000,
+     "note": "4WD models. One change listed at 90,000 mi; Honda's table stops at 120,000 mi",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "missing": "Timing is by chain (no belt). 2004-2006 spark plug and rear differential mileage are not in a readable form."
+  },
+  "honda-cr-v-g3": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-cr-v-g4": {
+   "years": [
+    2012,
+    2016
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-cr-v-g5": {
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-cr-v-g6": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  }
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "model": "hyundai-elantra",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-elantra-g3": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Hyundai Elantra owner's manual: scheduled maintenance chart",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2005/elantra/2005_Hyundai_Elantra_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2006 Hyundai Elantra owner's manual: scheduled maintenance chart",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2006/elantra/2006_Hyundai_Elantra_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Platinum-tip plugs; iridium plugs on SULEV cars every 100,000 miles",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Automatic only; replaced once at 105,000 miles, inspected at other services",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-elantra-g4": {
+   "years": [
+    2007,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Hyundai Elantra owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2008/elantra/2008_Hyundai_Elantra_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Platinum-tip plugs; iridium plugs every 100,000 miles",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": 90000,
+     "note": "First at 90,000 miles, again at 150,000 on the chart",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 25000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Automatic only; replaced once at 105,000 miles, inspected at other services",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-elantra-g5": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Hyundai Elantra owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2016/elantra/2016_Hyundai_Elantra_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs; listed once at 105,000 miles",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-elantra-g6": {
+   "years": [
+    2017,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Hyundai Elantra owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2017/elantra/2017_Hyundai_Elantra_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Hyundai Elantra (AD) owner's manual: normal maintenance schedule (2.0 MPI and 1.6 T-GDI)",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2019/Elantra/2019%20AD%20OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs; the 2017 manual lists one schedule, with no separate turbo schedule",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 42000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-elantra-g7": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2024 Hyundai Elantra owner's manual: normal maintenance schedule (CN7)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/CN7/2024/en_US/id65c760da87c.html",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2025 Hyundai Elantra owner's manual: normal maintenance schedule (CN7)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/cn7/2025/en_us/id65c760da87c.html",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2022 Hyundai Elantra N owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2022/elantra-n/2022-Elantra-N-Owners-Manual.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2023 Hyundai Elantra N owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-n/2023-Elantra-N-Owners-Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2024,
+      2025
+     ],
+     "every_mi": 96000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2024,
+      2025
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0",
+      "1.6t"
+     ],
+     "years": [
+      2024,
+      2025
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.0",
+      "1.6t"
+     ],
+     "years": [
+      2024,
+      2025
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Every 48,000 miles or 48 months",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0tn"
+     ],
+     "years": [
+      2022,
+      2023
+     ],
+     "every_mi": 42000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0tn"
+     ],
+     "years": [
+      2022,
+      2023
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.0tn"
+     ],
+     "years": [
+      2022,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Every 48,000 miles or 48 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

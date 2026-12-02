@@ -9,8 +9,9 @@
 #   - /listing-check/: the tool page itself (standalone app page like /checklist/: own strict CSP, no ads or analytics, noindex, not in
 #     the sitemap or nav until Elijah links it). Script assets/lc.js, styles assets/lc.css.
 import json as _lcj, os as _lcos, re as _lcre, html as _lch
+import listing_v2 as _LCV2
 
-LC_V = '1202c'
+LC_V = '1202r4'
 _LC_DIR = f'{OUT}/listing-check'
 _LC_TAG = _lcre.compile(r'<[^>]+>')
 _lc_txt = lambda s: _lcre.sub(r'\s+', ' ', _lch.unescape(_LC_TAG.sub('', s or ''))).strip()
@@ -109,26 +110,36 @@ def LC_WRITE():
         doc = {'id': f['id'], 'name': SNM(f), 'brand': brand, 'model_page': CARU(f) if CARU(f) in live else None,
                'model_lemon_score': round(LS(f['id'])) if 'LS' in globals() and LS(f['id']) is not None else None,
                'years': {str(v['y']): _lc_year(f, v, live) for v in f['years']}}
+        v2 = _LCV2.V2(f['id'])        # 12-02 v2: engines, repair estimates, maintenance intervals, DIY cards (listing_v2.py; used by code, never sent to Claude)
+        if v2: doc['v2'] = v2
         with open(f'{_LC_DIR}/d/{LC_FILE(f["id"])}.json', 'w', encoding='utf-8') as fh: _lcj.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
     with open(f'{_LC_DIR}/d/index.json', 'w', encoding='utf-8') as fh: _lcj.dump({'v': 1, 'models': idx}, fh, ensure_ascii=False, separators=(',', ':'))
     return len(idx)
 
 
-def LC_PAGE():
+def _lc_doc(shared=False):
     store = globals().get('STORE_API', 'https://lemon-store.elift08.workers.dev')
-    csp = (f"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src {store}; "
+    csp = (f"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' {store}; "
            "base-uri 'none'; form-action 'none'; object-src 'none'")
-    cfg = _lcj.dumps({'api': store}, separators=(',', ':'))
-    doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Listing Check: Is This Used Car a Good Deal? | Lemon Index</title><meta name="description" content="Paste a used-car ad. See if the price is fair, what breaks at that mileage, open recalls and what to ask the seller, from our data for that exact year.">
+    cfg = _lcj.dumps({'api': store, **({'mode': 'shared'} if shared else {})}, separators=(',', ':'))
+    title = 'Shared Listing Checker result | Lemon Index' if shared else 'Listing Checker: Is This Used Car a Good Deal? | Lemon Index'
+    sub = 'A result someone shared with you.' if shared else 'Use AI to check a listing for free: the fair price, what to offer and what&#39;s due at that mileage.'
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title}</title><meta name="description" content="Listing Checker: paste a used-car listing or add screenshots. See if the price is fair, what to offer, what maintenance is due at that mileage and what to ask the seller.">
 <meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="no-referrer">
 <link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/assets/lc.css?v={LC_V}">
 </head><body><header class="lc-nav"><a class="lc-lg" href="/"><img src="/assets/icon-64.png" alt="" width="24" height="24">Lemon Index</a><span class="lc-sp"></span><a class="lc-acc" href="/account/" id="lc-acc">Sign in</a></header>
-<main class="lc" id="app"><section class="lc-hero"><h1>Is this car a good deal?</h1><p class="lc-sub">Paste the ad. We check the price, what breaks at that mileage, recalls and what to ask, for that exact year.</p></section>
+<main class="lc" id="app"><section class="lc-hero"><h1>Listing Checker</h1><p class="lc-sub">{sub}</p></section>
 <div id="lc-body"><p class="lc-load">Loading…</p></div></main>
-<noscript><p class="lc">Listing Check needs JavaScript.</p></noscript>
+<noscript><p class="lc">The Listing Checker needs JavaScript.</p></noscript>
 <script type="application/json" id="lc-cfg">{cfg}</script><script src="/assets/lc.js?v={LC_V}" defer></script></body></html>'''
-    with open(f'{_LC_DIR}/index.html', 'w', encoding='utf-8') as fh: fh.write(doc)
+
+
+def LC_PAGE():
+    with open(f'{_LC_DIR}/index.html', 'w', encoding='utf-8') as fh: fh.write(_lc_doc())
+    # round 2: shared results, /listing-check/r/#<id> (the id stays in the fragment: never sent to our site's server or logs)
+    _lcos.makedirs(f"{_LC_DIR}/r", exist_ok=True)
+    with open(f'{_LC_DIR}/r/index.html', 'w', encoding='utf-8') as fh: fh.write(_lc_doc(shared=True))
 
 
 print('listing check: models', LC_WRITE()); LC_PAGE()

@@ -1,0 +1,126 @@
+{
+ "model": "honda-pilot",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-pilot-g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Pilot owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A9V0303OM/enu/PI0303OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2004 Pilot owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A9V0404OM/enu/PI0404OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Honda lists it at 105,000 mi or 7 years; its table stops at 120,000 mi. The water pump is inspected at the same time",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Honda lists it at 120,000 mi; its table stops there",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 30000,
+     "first_mi": 45000,
+     "note": "Honda lists 45,000, 75,000 and 105,000 mi",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": "VTM-4 rear differential; also once at 15,000 mi for break-in",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2004
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "missing": "2004-2008 timing belt, spark plug, transmission and differential mileage are not in a readable form (2006-2008 use the Maintenance Minder)."
+  },
+  "honda-pilot-g2": {
+   "years": [
+    2009,
+    2015
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-pilot-g3": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-pilot-g4": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  }
+ }
+}

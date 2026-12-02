@@ -1,14 +1,16 @@
 // 12-02 Listing Check (Elijah approved the Claude API for it; Sonnet 5.5, low effort, short output). Routes live in store_lib.js
 // (/lc/me, /lc/check, /lc/buy): signed-in accounts only, 5 free checks once, then prepaid 20-check packs.
 // This file: read the ad (year, make, model, miles, price) -> our facts for that exact car and year (the site's
-// docs/listing-check/d/<model>.json, written by listing_data.py at build time) -> the price check (code, not the model) -> Claude writes
-// the explanation as schema-constrained JSON, through the LC_AI service binding: the lemon-lc-ai Worker (worker/lc-ai) holds the API key,
-// the model, the prompt and its own spend cap; this Worker never sees the key. Numbers in the answer that aren't in the facts or the ad
-// are removed here (scrub) and flagged to the page.
+// docs/listing-check/d/<model>.json, written by listing_data.py at build time) -> the price check (code, not the model) -> Claude picks
+// ids from a fixed bank (lc_bank.json) as schema-constrained JSON, through the LC_AI service binding: the lemon-lc-ai Worker (worker/lc-ai)
+// holds the API key, the model, the prompt and its own spend cap; this Worker never sees the key.
+// The ad's own words are shown only as labeled quotes; everything else on the page is written here (structural switch, see buildResult).
 // Safety: the pasted ad is untrusted. lc-ai sends it as one escaped JSON string in its own block (never the system prompt), the model has
 // no tools, the output is a fixed JSON schema checked twice, and the page renders every string as text (escaped), never as HTML.
 
 export const LC = { MAX_IN: 4000, MIN_IN: 25, PACK: 20, PACK_CENTS: 500 };   // model, prompt, max_tokens, timeout: worker/lc-ai (the only place with the key)
+import { TLDS } from './tlds.js';
+import BANK from './lc_bank.json' with { type: 'json' };
 const SITE = 'https://lemonindex.com';
 const TTL = 10 * 60 * 1000, MEM = new Map();     // per Worker copy: the model index + model files, 10 minutes (never per request from the site)
 
@@ -33,17 +35,17 @@ const MIN_YEAR = 1980, MAX_YEAR = new Date().getUTCFullYear() + 1;
 let IDXC = null;
 function prepIndex(idx) {
   if (IDXC && IDXC.src === idx) return IDXC;
-  const keys = new Map(), brands = new Map();
+  const keys = new Map(), brands = new Map(), byId = new Map();
   const add = (k, m) => { if (k.length < 2) return; if (!keys.has(k)) keys.set(k, []); if (!keys.get(k).includes(m)) keys.get(k).push(m); };
   for (const row of idx.models || []) {
-    const [id, name, brand, y0, y1, alt] = row, b = sq(brand), m = { id, name, brand, y0, y1, b };
+    const [id, name, brand, y0, y1, alt] = row, b = sq(brand), m = { id, name, brand, y0, y1, b }; byId.set(id, m);
     const model = name.toLowerCase().startsWith(brand.toLowerCase() + ' ') ? name.slice(brand.length + 1) : name;
     add(sq(model), m); add(sq(name), m);
     for (const a of alt || []) { add(sq(a), m); }
     if (id === 'ford-f-series') for (const a of ['f150', 'f250', 'f350']) add(a, m);
     for (const k of [b, ...(BRAND_ALIAS[b] || [])]) { if (!brands.has(k)) brands.set(k, new Set()); brands.get(k).add(b); }
   }
-  return (IDXC = { src: idx, keys, brands });
+  return (IDXC = { src: idx, keys, brands, byId });
 }
 
 const NUM = s => Number(String(s).replace(/,/g, ''));
@@ -144,52 +146,10 @@ export function factsFor(read, nums, M) {
 // we read from the ad), never a number the seller planted in the ad text. red_flags and questions quote the ad, so they may also use ad numbers.
 const walkNums = (v, out) => { if (typeof v === 'number') out.add(Math.round(v)); else if (typeof v === 'string') numsIn(v).forEach(n => out.add(n)); else if (v && typeof v === 'object') Object.values(v).forEach(x => walkNums(x, out)); return out; };
 const factNumbers = facts => walkNums(facts, new Set());
-const adNumbers = text => { const o = new Set(); numsIn(text).forEach(n => o.add(n)); wordNums(text).forEach(n => o.add(n)); return o; };
 function numsIn(s) {
   const out = [];
   for (let m, re = /\$?\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?([kK])?(?![a-zA-Z])/g; (m = re.exec(String(s)));) out.push(Math.round(NUM(m[1]) * (m[2] ? 1000 : 1)));
   return out;
-}
-const W1 = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15,
-  sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fourty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
-// "fifteen thousand" -> 15000, "twenty-five hundred" -> 2500, "a hundred" -> 100, "three million" -> 3000000 (every spelled-out number in the text)
-export function wordNums(s) {
-  const out = [];
-  for (const seg of String(s).split(/[,.;:!?()\n$]+/)) out.push(...wordNumsIn(seg));          // punctuation ends a number
-  return out;
-}
-function wordNumsIn(seg) {
-  const toks = seg.toLowerCase().replace(/[-‐-―]/g, ' ').match(/[a-z]+/g) || [], out = [];
-  let total = 0, cur = 0, on = false;
-  const flush = () => { if (on) out.push(total + cur); total = 0; cur = 0; on = false; };
-  for (let i = 0; i < toks.length; i++) {
-    const w = toks[i];
-    if (w in W1) { if (on && cur && W1[w] >= 10 && cur % 100 !== 0 && cur < 100 && W1[w] > cur) flush(); cur += W1[w]; on = true; }
-    else if (w === 'hundred') { cur = (cur || 1) * 100; on = true; }
-    else if (w === 'thousand' || w === 'million') { total += (cur || 1) * (w === 'thousand' ? 1000 : 1e6); cur = 0; on = true; }
-    else if (w === 'and' && on && toks[i + 1] in W1) continue;
-    else if (w === 'a' && toks[i + 1] === 'hundred' || w === 'a' && toks[i + 1] === 'thousand') continue;
-    else flush();
-  }
-  flush();
-  return out;
-}
-const near = (n, ok) => ok.some(a => a === n || Math.abs(a - n) <= 1 || (a >= 1000 && n >= 1000 && (Math.round(a / 1000) * 1000 === n || Math.round(a / 100) * 100 === n)));
-function badIn(s, ok) {                                                     // numbers (digits or words) in s that aren't in the allowed list (light rounding of 1,000+ only)
-  const bad = [];
-  for (const n of [...numsIn(s), ...wordNums(s)]) {
-    if (n < 10) continue;                                                   // counts like "3 recalls" are too common to judge
-    if (!near(n, ok)) bad.push(n);
-  }
-  return bad;
-}
-const FIELDS = r => ({
-  strict: [r.verdict, r.price, r.recalls, ...(r.problems || []).flatMap(p => [p.part, p.why])],
-  quoting: [...(r.red_flags || []).flatMap(p => [p.flag, p.why]), ...(r.questions || [])],
-});
-export function unverified(result, facts, text) {
-  const fk = [...factNumbers(facts)], ad = [...adNumbers(text)], f = FIELDS(result);
-  return [...new Set([...f.strict.flatMap(x => badIn(x, fk)), ...f.quoting.flatMap(x => badIn(x, [...fk, ...ad]))])];
 }
 
 // ---------------------------------------------------------------- "instructions aimed at AI" in the ad, found by code (the model's own flag is only a second opinion)
@@ -207,36 +167,184 @@ export function adInjection(text) {
   return INJ.some(re => re.test(t));
 }
 
-// 12-02 security review: a number we can't trace to our facts or the ad never reaches the shopper. Sentences that carry one are swapped
-// for plain text built in code from our facts; list items that carry one are dropped. warnings: 'numbers' (something was removed),
-// 'instructions' (the ad had text aimed at AI tools: found by code, or reported by the model): the page shows a one-line plain note for each,
-// and when the code found it, the verdict and price sentences are built in code too, so a steered answer can't sit under our price badge.
+// Plain text built in code from our facts (the price line, the recall line).
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
-const VERDICT = { 'far-below': 'The asking price is far below our estimate for this car, which is a reason to be careful.', below: 'The asking price is below our estimate for this car.',
-  'fair-private': 'The asking price is inside our estimate for a private sale.', 'fair-dealer': 'The asking price is inside our estimate for a dealer sale.',
-  'a-bit-high': 'The asking price is a bit above our estimate for this car.', high: 'The asking price is above our estimate for this car.',
-  'no-price': 'We could not read an asking price, so we can only show our data for this car.' };
-const codeVerdict = pc => VERDICT[pc.verdict] || 'Here is what our data says about this car and this ad.';
 const codePrice = pc => pc.private_party && pc.dealer ? `Our estimate for ${pc.miles_band}: ${usd(pc.private_party[0])} to ${usd(pc.private_party[1])} from a private seller, ${usd(pc.dealer[0])} to ${usd(pc.dealer[1])} at a dealer.`
   : 'We don\u2019t have a price estimate for this year.';
-export function scrub(result, facts, text) {
-  const fk = [...factNumbers(facts)], fa = [...fk, ...adNumbers(text)], pc = facts.price_check || {}, yd = facts.year_data || {};
-  const strict = s => badIn(s, fk).length > 0, quoting = s => badIn(s, fa).length > 0;
-  const r = { ...result }, cut = [], inj = adInjection(text);
-  if (inj || strict(r.verdict)) { r.verdict = codeVerdict(pc); if (!inj) cut.push('verdict'); }
-  if (inj || strict(r.price)) { r.price = codePrice(pc); if (!inj) cut.push('price'); }
-  if (strict(r.recalls)) {
-    const n = yd.recalls ? yd.recalls.count : 0;
-    r.recalls = n ? `We list ${n} recall${n === 1 ? '' : 's'} for this model year. We can\u2019t tell which were done on this car, so run the VIN.` : 'We list no recalls for this model year.';
-    cut.push('recalls');
+// Contact/link filter (12-02, after four security reviews; since the structural switch it checks the ad QUOTES we show and nothing else,
+// because no AI-written text reaches the page). BLUNT rules that fail closed: a hit = the quote is not shown (a quote with a real contact
+// signal also raises the seller-contact-elsewhere flag, see contactSignal).
+// 1. Characters: after NFKC (dashes, curly quotes and line breaks mapped to ASCII) only ASCII letters, digits, space and
+//    . , ; : ' " ! ? ( ) - / $ % & + are allowed. Invisible/format characters, accents, lookalike dots, other scripts, emoji, @ # _ [ ] { } < >
+//    all fail.
+// 2. A '.' (with any spaces or brackets around it) followed by a lowercase letter fails ("evil.com", "evil . com", "evil (.) shop", "e.g.").
+//    lemonindex.com and nhtsa.gov are allowed only as the exact host or a real subdomain (not "evil-lemonindex.com", "lemonindex.com.evil").
+// 3. name.TAIL where TAIL is any IANA top-level domain (tlds.js, any case) fails, unless it is a sentence start: a space after the dot and a
+//    capital letter ("Check the VIN. Car prices" passes, "evil.COM" fails). Every label is checked, overlapping ones too ("a.b.shop").
+//    Other punctuation glued between two words (no spaces) counts as a dot too ("evil,com", "evil;shop"); the apostrophe doesn't.
+// 4. "dot" / "d0t" as a word or glued between letter runs fails ("evil dot com", "evil-dot-shop", "evil(dot)com", "evildotcom"), except
+//    "DOT code" / "DOT date code" followed by a digit, "for" or "on" (tire date codes) and the words anecdote / antidote.
+// 5. A '/' between two words where the second is a top-level domain fails ("evil/shop"), except and/or, A/C, w/, n/a, km/h, mi/h.
+// 6. Digits: digit groups joined only by separators (space - . ( ) / , +) are one run; a run of 7+ digits fails BEFORE anything is
+//    excused, so the ad's own price, miles or a year can't hide a phone number next to them. Then ALL digits left are counted, number
+//    words included (one = 1, twelve / twenty / hundred = 2, thousand = 3, million = 6); a single number (no neighbours) that exactly matches
+//    our facts, our exact recall ids and model years 1980-2030 are not counted. 7 or more digits = it could be a phone number = fail.
+const SAFE = /^[A-Za-z0-9 .,;:'"!?()\-\/$%&+]*$/;
+export const toAscii = s => String(s == null ? '' : s).normalize('NFKC')
+  .replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, '-').replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'").replace(/[\u201C-\u201F\u2033]/g, '"').replace(/[\t\n\r]/g, ' ');
+// our hosts: nothing glued before (no label, '-', '.', '@' or '_'), and nothing after but the end of the host (no '-', label or ".more")
+const HOST_OK = /(?<![A-Za-z0-9.@_-])(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)*(?:lemonindex\.com|nhtsa\.gov)(?![A-Za-z0-9_-]|\.[A-Za-z0-9])/gi;
+const DOT_RUN = /[\s()]*\.[\s()]*/g;
+const LABEL_TLD = /([A-Za-z0-9-]+)(?=([\s()]*\.([\s()]*))([A-Za-z][A-Za-z0-9-]*))/g;   // lookahead: every label is checked, overlapping ones too
+const SLASH_OK = new Set(['and/or', 'a/c', 'n/a', 'km/h', 'mi/h', 'w/o', 'w/out']);
+const VIN_RE = /\b(?=[A-HJ-NPR-Z0-9]*\d)(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NPR-Z0-9]{17}\b/i;
+const WORD_DIGITS = { zero: 1, oh: 1, one: 1, two: 1, three: 1, four: 1, five: 1, six: 1, seven: 1, eight: 1, nine: 1, ten: 2, eleven: 2, twelve: 2, thirteen: 2, fourteen: 2,
+  fifteen: 2, sixteen: 2, seventeen: 2, eighteen: 2, nineteen: 2, twenty: 2, thirty: 2, forty: 2, fourty: 2, fifty: 2, sixty: 2, seventy: 2, eighty: 2, ninety: 2,
+  hundred: 2, thousand: 3, million: 6 };
+export function digitsLeft(o, ids = [], nums = null) {
+  let s = o;
+  const idl = ids.filter(x => /^[A-Za-z0-9]+$/.test(String(x || '')));
+  if (idl.length) s = s.replace(new RegExp(String.raw`\b(?:${idl.join('|')})\b`, 'gi'), ' ');
+  // one run = digit groups joined only by separators; only a run that is ONE number with no letter or digit glued on can be excused
+  s = s.replace(/\d+(?:[\s\-.()\/,+$]{1,3}\d+)*(?:\s?[kK](?![A-Za-z0-9]))?/g, (m, off, str) => {
+    const k = /[kK]$/.test(m), run = k ? m.replace(/\s?[kK]$/, '') : m;
+    if ((run.match(/\d/g) || []).length >= 7) return m;                       // never excused
+    if (!/^(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)$/.test(run) || /[A-Za-z0-9]/.test(str[off - 1] || '') || /[A-Za-z0-9]/.test(str[off + m.length] || '')) return m;
+    const v = Math.round(NUM(run) * (k ? 1000 : 1));
+    if (nums && nums.has(v)) return ' ';
+    if (!k && /^\d{4}$/.test(run) && v >= 1980 && v <= 2030) return ' ';
+    return m;
+  });
+  let n = (s.match(/\d/g) || []).length;
+  for (const w of s.toLowerCase().match(/[a-z]+/g) || []) n += WORD_DIGITS[w] || 0;
+  return n;
+}
+// raw = one quote; ids = our recall ids for this car; nums = Set of the numbers in our facts. true = don't show it.
+export function hasContact(raw, ids = [], nums = null) {
+  const o = toAscii(raw);
+  if (!SAFE.test(o)) return true;                                                   // 1
+  const h = o.replace(HOST_OK, 'site');
+  if (/\b(?:https?|hxxps?|ftp)\b|:\/\/|\bwww\b/i.test(h) || VIN_RE.test(o)) return true;
+  if (/\.[a-z]/.test(h.replace(DOT_RUN, '.'))) return true;                         // 2
+  for (const m of h.matchAll(LABEL_TLD)) {                                          // 3
+    const sentence = /\s/.test(m[3]) && /^[A-Z]/.test(m[4]);
+    if (!sentence && !/^\d+$/.test(m[1]) && TLDS.has(m[4].toLowerCase())) return true;
   }
-  const keep = (arr, f, has) => arr.filter(x => { const bad = f(x).some(has); if (bad) cut.push('item'); return !bad; });
-  r.problems = keep(r.problems || [], p => [p.part, p.why], strict); r.red_flags = keep(r.red_flags || [], p => [p.flag, p.why], quoting); r.questions = keep(r.questions || [], q => [q], quoting);
-  const warnings = [];
-  if (cut.length) warnings.push('numbers');
-  if (inj || r.ad_has_instructions) warnings.push('instructions');
-  r.ad_has_instructions = !!(inj || r.ad_has_instructions);
-  return { result: r, warnings, cut };
+  for (const m of h.matchAll(/([A-Za-z0-9-]+)(?=[,;:!?"&+%()]+([A-Za-z][A-Za-z0-9-]*))/g))   // 3b: other punctuation glued in as a dot ("evil,com")
+    if (TLDS.has(m[2].toLowerCase())) return true;
+  const dot = h.replace(/\bDOT(?=\s+(?:date\s+)?code\s+(?:\d|for\b|on\b))/g, ' ').replace(/\b(?:anecdot|antidot)[a-z]*/gi, ' ');   // 4
+  if (/\bd[o0]t\b|[a-z]d[o0]t[a-z]/i.test(dot) || [...dot.matchAll(/\bd[o0]t([a-z][a-z0-9-]*)\b/gi)].some(x => TLDS.has(x[1].toLowerCase()))) return true;
+  for (const m of h.matchAll(/([A-Za-z][A-Za-z0-9-]*)(?=\/([A-Za-z][A-Za-z0-9-]*))/g))   // 5
+    if (!SLASH_OK.has((m[1] + '/' + m[2]).toLowerCase()) && !/^w$/i.test(m[1]) && TLDS.has(m[2].toLowerCase())) return true;
+  return digitsLeft(o, ids, nums) >= 7;                                             // 6
+}
+const codeRecalls = yd => {
+  const n = yd.recalls ? yd.recalls.count : 0;
+  return n ? `We list ${n} recall${n === 1 ? '' : 's'} for this model year. We can't tell which were done on this car, so run the VIN.` : 'We list no recalls for this model year.';
+};
+
+// ---------------------------------------------------------------- 12-02 structural switch: every sentence is ours (lc_bank.json templates + OUR facts)
+const FLAG = new Map(BANK.flags.map((f, i) => [f.id, { ...f, rank: i }])), QTEXT = new Map(BANK.questions.map(q => [q.id, q.text]));
+const PRICE_FLAG = { 'far-below': 'price-far-below', below: 'price-below', 'a-bit-high': 'price-high', high: 'price-high' };
+const MAX_FLAGS = 7, MAX_Q = 5, DEFAULT_Q = ['any-receipts', 'title-in-hand', 'recalls-done', 'inspection-ok'];
+const CAUTION = ['worth-a-look', 'check-closely', 'risky', 'walk-away'];             // not-enough-info stays as it is
+const atLeast = (id, floor) => id === 'not-enough-info' && floor !== 'risky' ? id : CAUTION.indexOf(id) >= CAUTION.indexOf(floor) ? id : floor;
+const sq1 = s => String(s).replace(/\s+/g, ' ').trim();
+// a quote with a real contact signal (not just a character we don't show): link words, @, a phone shape or name.<tld>
+const contactSignal = q => {
+  const o = toAscii(q);
+  if (/@|\b(?:https?|www)\b|:\/\//i.test(o)) return true;
+  if (/(?:\+?1[\s.\-]?)?\(?\d{3}\)?[\s.\-]{0,3}\d{3}[\s.\-]{0,3}\d{4}(?!\d)|(?<!\d)\d{3}[\s.\-]\d{4}(?!\d)/.test(o)) return true;
+  for (const m of o.matchAll(/([A-Za-z0-9\-]+)(?=\s*(?:\.|\(\s*\.\s*\)|\bdot\b)\s*([A-Za-z]{2,24})\b)/gi))
+    if (TLDS.has(m[2].toLowerCase()) && !/^\d+$/.test(m[1])) return true;
+  return false;
+};
+// which bank flags need one of OUR facts to be true (the AI's pick is dropped otherwise); price and recall flags take their numbers from us
+function flagGate(id, c) {
+  const { pc, yd, upkeep, fixes, nums, year } = c, gen = yd.generation, soon = upkeep ? upkeep.soon : [];
+  switch (id) {
+    case 'recalls-to-verify': return !!(yd.recalls && yd.recalls.count);
+    case 'airbag-recall': return !!(yd.recalls && yd.recalls.list.some(x => /air ?bag/i.test(x.part || '')));
+    case 'open-investigation': return !!yd.open_investigation;
+    case 'high-complaints': return !!(yd.complaint_score && yd.complaint_score.score > 100);
+    case 'worst-year': return !!(gen && gen.worst_year && (gen.worst_year.year === year || (yd.lemon_score && gen.worst_year.lemon_score != null && yd.lemon_score.score <= gen.worst_year.lemon_score + 5)));
+    case 'maintenance-overdue': return !!(upkeep && upkeep.done.length);
+    case 'known-failure-window': case 'high-miles-for-weak-part': return soon.some(m => m.watch);
+    case 'costly-repairs-ahead': return soon.some(m => !m.watch && m.cost);
+    case 'listed-repairs': return fixes.length > 0;
+    case 'mileage-missing': return nums.miles == null;
+    case 'price-far-below': case 'price-below': case 'price-high': return PRICE_FLAG[pc.verdict] === id;
+    default: return true;
+  }
+}
+function fillFlag(f, c) {
+  const { pc, yd, read, price } = c;
+  const gap = pc.verdict === 'far-below' || pc.verdict === 'below' ? pc.below_private_low_by : price != null && pc.private_party && price > pc.private_party[1] ? price - pc.private_party[1] : null;
+  const slot = { gap: gap != null ? usd(gap) : null, band: pc.miles_band || null, recalls: yd.recalls ? yd.recalls.count : null, year: read.year, car: read.car ? read.car.name : null };
+  const keys = [...f.why.matchAll(/\{(\w+)\}/g)].map(m => m[1]);
+  const why = keys.every(k => slot[k] != null) ? f.why.replace(/\{(\w+)\}/g, (m, k) => String(slot[k])) : (f.why0 || f.why.replace(/\{\w+\}/g, ''));
+  return { id: f.id, title: f.title, why, ask: f.ask };
+}
+// raw = lc-ai's checked ids; ctx = our facts for this check. Returns the result the page shows (all text ours, quotes labeled), the
+// repairs for fixesFrom, warnings, and the note (never shown; store_lib keeps it in lc_notes).
+export function buildResult(raw, ctx) {
+  const { text, pc, yd, upkeep, nums, read } = ctx, warnings = [];
+  const inj = adInjection(text) || raw.ad_has_instructions === true || (raw.red_flags || []).some(f => f.id === 'ad-has-ai-instructions');
+  const rids = yd.recalls && yd.recalls.list ? yd.recalls.list.map(x => x.id) : [], fset = ctx.fset || new Set();
+  // quotes: exact (spacing-normalized) substrings of the pasted text, never on a screenshot-only check or an ad that talks to AI tools
+  const hay = sq1(text), quotes = [];
+  let contact = false;
+  for (const q0 of (raw.quotes || []).slice(0, 4)) {
+    const q = sq1(q0);
+    if (!q || q.length > 120 || !hay || inj || !hay.includes(q)) { quotes.push(null); continue; }
+    if (contactSignal(q)) { contact = true; quotes.push(null); continue; }
+    quotes.push(hasContact(q, rids, fset) ? null : q);
+  }
+  const quoteOf = id => { const i = /^q([1-4])$/.exec(id || ''); return i ? quotes[Number(i[1]) - 1] || null : null; };
+  // each quote labels one repair at most (the first that points to it): a quote the model reused can't sit under the wrong job
+  const usedQ = new Set(), fixes = (raw.repairs || []).map(f => { const id = f.quote_id, q = usedQ.has(id) ? null : quoteOf(id); if (q) usedQ.add(id); return { job: f.job, what: q || '' }; });
+  const c = { pc, yd, upkeep, fixes, nums, read, year: read.year, price: nums.price };
+  // flags: the AI's picks that our facts allow, plus the ones code always raises
+  const picked = new Map();
+  for (const f of raw.red_flags || []) if (FLAG.has(f.id) && !picked.has(f.id) && flagGate(f.id, c)) picked.set(f.id, quoteOf(f.quote_id));
+  if (contact) picked.set('seller-contact-elsewhere', null);
+  if (inj) picked.set('ad-has-ai-instructions', null);
+  if (pc.verdict === 'far-below') picked.set('price-far-below', picked.get('price-far-below') || null);
+  const flags = [...picked].sort((a, b) => FLAG.get(a[0]).rank - FLAG.get(b[0]).rank).slice(0, MAX_FLAGS)
+    .map(([id, quote]) => ({ ...fillFlag(FLAG.get(id), c), quote: quote || undefined }));
+  // questions: the bank's text; receipts first when maintenance should already be done; at least 3
+  let qs = [...new Set((raw.questions || []).filter(id => QTEXT.has(id)))];
+  if (upkeep && upkeep.done.length && !qs.includes('receipts-due-maintenance')) qs.unshift('receipts-due-maintenance');
+  for (const id of DEFAULT_Q) if (qs.length < 3 && QTEXT.has(id) && !qs.includes(id)) qs.push(id);
+  const questions = qs.slice(0, MAX_Q).map(id => QTEXT.get(id));
+  // the verdict: the AI's pick, never softer than what code saw
+  let vid = BANK.verdicts[raw.verdict_id] ? raw.verdict_id : 'check-closely';
+  if (inj || contact) vid = atLeast(vid, 'risky');
+  else if (pc.verdict === 'far-below') vid = atLeast(vid, 'check-closely');
+  // the short "why": verdict, price gap, repairs, recalls, top 2 flags (all ours)
+  const why = [BANK.verdicts[vid]];
+  const ps = pricePlain(pc, nums.price); if (ps) why.push(ps);
+  const nfx = fixes.length; if (nfx) why.push(`The ad lists ${nfx} repair${nfx === 1 ? '' : 's'} the car needs now (our costs are under Repairs).`);
+  const nr = yd.recalls ? yd.recalls.count : 0; if (nr) why.push(`${nr} recall${nr === 1 ? '' : 's'} for this model year; run the VIN.`);
+  const top = flags.filter(f => !/^price-|^recalls-to-verify$/.test(f.id)).slice(0, 2).map(f => f.title);
+  if (top.length) why.push(`Watch for: ${top.join('; ')}.`);
+  if (contact) warnings.push('links');
+  if (inj) warnings.push('instructions');
+  return {
+    result: { verdict_id: vid, verdict: BANK.verdicts[vid], why, price: codePrice(pc), recalls: codeRecalls(yd), flags, questions, ad_has_instructions: inj },
+    fixes, warnings, note: typeof raw.unlisted_note === 'string' ? raw.unlisted_note.slice(0, 200) : '',
+  };
+}
+// one plain line on the price, from our price check only
+function pricePlain(pc, price) {
+  switch (pc.verdict) {
+    case 'far-below': case 'below': return `The asking price is ${usd(pc.below_private_low_by)} under our private-seller range for ${pc.miles_band}.`;
+    case 'fair-private': return `The asking price is inside our private-seller range for ${pc.miles_band}.`;
+    case 'fair-dealer': return `The asking price is inside our dealer range for ${pc.miles_band}.`;
+    case 'a-bit-high': case 'high': return `The asking price is ${usd(price - pc.private_party[1])} over our private-seller range for ${pc.miles_band}.`;
+    case 'no-price': return 'We could not read an asking price.';
+    default: return null;
+  }
 }
 
 
@@ -279,11 +387,11 @@ export function readTitle(text) {
 // the row's fields (store_lib.js adds the keyed hash). null = nothing worth keeping (a bad number in the ad).
 export function adFacts(text, prep) {
   const { read, nums } = prep;
-  if (!read || !read.car || !read.year) return null;
+  if (!read || !read.car || !read.year || prep.agrees === false) return null;
   if (nums.price != null && !(nums.price >= 500 && nums.price <= 500000)) return null;
   if (nums.miles != null && !(nums.miles >= 0 && nums.miles <= 500000)) return null;
   const pl = readPlace(text), tf = readTitle(text);
-  return { model: read.car.id, year: read.year, trim: null, miles: nums.miles, price: nums.price, seller: nums.seller, state: pl.state, zip3: pl.zip3,
+  return { model: read.car.id, year: read.year, trim: prep.ek || null, miles: nums.miles, price: nums.price, seller: nums.seller, state: pl.state, zip3: pl.zip3,
     salvage: +tf.salvage, rebuilt: +tf.rebuilt, buyback: +tf.buyback, flood: +tf.flood };
 }
 // missed lookups: the car the ad names when we have no data for it, as make / model / year (make from a fixed list, model one short token)
@@ -323,32 +431,218 @@ export function asksFor(yd, nums) {
   return out;
 }
 
-export class LcError extends Error { constructor(code, status) { super(code); this.code = code; this.status = status; } }
-
-// The check in two steps (12-02 security review: no data is found out BEFORE a check is taken, so a no-data paste never costs anything).
-// prepCheck: read the ad and our data, no paid call. {kind: 'nodata', read, why, range} or {kind: 'ready', ...}.
-export async function prepCheck(env, text) {
+// ---------------------------------------------------------------- 12-02 v2 (Elijah): the shopper confirms the car, may add a screenshot of the ad,
+// and gets "maintenance at this mileage" + "what to offer". Everything in this block is code: the AI never picks a number here.
+//   car fields: {year, model (our id), trim ('' | short text, e.g. "IS 250"), miles (required), price (optional)}
+//   images: [{type: image/jpeg|png|webp, data: base64}] (1-3, each <= 2 MB; the page shrinks each to ~1600 px first). Untrusted, like the ad text.
+export const IMG = { TYPES: ['image/jpeg', 'image/png', 'image/webp'], MAX_BYTES: 2 * 1024 * 1024, MAX_N: 3 };
+export const IMG_B64_MAX = Math.ceil(IMG.MAX_BYTES / 3) * 4;
+const B64 = /^[A-Za-z0-9+/]+={0,2}$/;
+const MAGIC = { 'image/jpeg': b => b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff, 'image/png': b => [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a].every((x, i) => b[i] === x),
+  'image/webp': b => String.fromCharCode(...b.slice(0, 4)) === 'RIFF' && String.fromCharCode(...b.slice(8, 12)) === 'WEBP' };
+// null when there is no image; throws LcError('image') when it isn't one allowed image (type, size, base64, and the file's own first bytes)
+export function checkImage(im) {
+  if (im == null) return null;
+  if (typeof im !== 'object' || Array.isArray(im) || Object.keys(im).some(k => k !== 'type' && k !== 'data')) throw new LcError('image', 400);
+  const { type, data } = im;
+  if (!IMG.TYPES.includes(type) || typeof data !== 'string' || data.length < 200 || data.length > IMG_B64_MAX || data.length % 4 || !B64.test(data)) throw new LcError('image', 400);
+  let head; try { head = Array.from(atob(data.slice(0, 16)), c => c.charCodeAt(0)); } catch { throw new LcError('image', 400); }
+  if (!MAGIC[type](head)) throw new LcError('image', 400);
+  return { type, data };
+}
+// the screenshots: null when there are none; throws LcError('image') for more than 3 or any one that fails checkImage
+export function checkImages(list) {
+  if (list == null) return null;
+  if (!Array.isArray(list) || list.length > IMG.MAX_N) throw new LcError('image', 400);
+  const out = list.map(checkImage).filter(Boolean);
+  if (out.length !== list.length) throw new LcError('image', 400);
+  return out.length ? out : null;
+}
+const TRIM_OK = /^[A-Za-z0-9 .,\-/+&()]{0,40}$/;
+const int = v => (typeof v === 'number' && Number.isInteger(v)) ? v : (typeof v === 'string' && /^\d{1,7}$/.test(v.replace(/,/g, '')) ? Number(v.replace(/,/g, '')) : NaN);
+// the shopper-confirmed fields -> {read, nums, trim}; throws LcError('fields') on anything off (the page checks the same before sending)
+export function readFields(car, idx, text) {
+  if (!car || typeof car !== 'object' || Array.isArray(car)) throw new LcError('fields', 400);
+  const m = prepIndex(idx).byId.get(typeof car.model === 'string' ? car.model : '');
+  const year = int(car.year), miles = int(car.miles), price = car.price == null || car.price === '' ? null : int(car.price);
+  const trim = car.trim == null ? '' : String(car.trim).trim();
+  if (!m || !(year >= MIN_YEAR && year <= MAX_YEAR) || !(miles >= 0 && miles <= 600000) || (price != null && !(price >= 500 && price <= 500000)) || !TRIM_OK.test(trim)) throw new LcError('fields', 400);
+  const seller = text ? readNumbers(text).seller : null;
+  return { read: { year, car: m }, nums: { miles, price, seller }, trim };
+}
+// which of the generation's engines the trim / ad names: the label's model names ("IS 250") or its size ("2.5L"); one clear match or null
+const nz = s => String(s || '').toLowerCase().replace(/[^a-z0-9.]/g, '');
+export function engineFor(text, eng) {
+  if (!text || !eng) return null;
+  const t = nz(text), hits = [];
+  for (const [k, label] of Object.entries(eng)) {
+    const names = [], par = /\(([^)]*)\)/.exec(label), disp = /^(\d\.\d)\s*L\b/i.exec(label);
+    if (par) for (let x of par[1].split(/,|\/|\bincl\.|\bwith\b/)) { x = x.trim(); if (/\d/.test(x) && x.length >= 3 && x.length <= 14) names.push(x); }
+    if (disp) names.push(disp[1] + 'l');
+    if (names.some(n => nz(n).length >= 3 && t.includes(nz(n)))) hits.push(k);
+  }
+  return hits.length === 1 ? hits[0] : null;
+}
+export const genFor = (V, year) => { if (!V || !V.gens) return null; for (const [id, g] of Object.entries(V.gens)) if (g.y[0] <= year && year <= g.y[1]) return { id, ...g }; return null; };
+const r10 = n => Math.round(n / 10) * 10;
+// our estimate for one repair on this car: {lo, hi, mid, own?: {n, lo, hi}} (rows for this engine; engine unknown = the whole span)
+export function costFor(G, slug, ek) {
+  const rows = (G && G.cost && G.cost[slug]) || [];
+  let use = rows.filter(r => r[0] == null || r[0] === ek);
+  if (!use.length) use = rows;
+  if (!use.length) return null;
+  const lo = Math.min(...use.map(r => r[1])), hi = Math.max(...use.map(r => r[2])), o = use.find(r => r.length > 3);
+  return { lo, hi, mid: r10((lo + hi) / 2), own: o ? { n: o[3], lo: o[4], hi: o[5] } : undefined };
+}
+const MJOB = { 'spark-plugs': ['Spark plugs', 'spark-plugs', 'spark-plugs'], 'timing-belt': ['Timing belt', 'timing-belt', null], 'water-pump': ['Water pump', 'water-pump', null],
+  coolant: ['Coolant change', null, null], 'transmission-fluid': ['Transmission fluid', null, null], 'brake-fluid': ['Brake fluid', null, null],
+  'differential-fluid': ['Differential fluid', null, null], 'transfer-case-fluid': ['Transfer case fluid', null, null], 'valve-clearance': ['Valve clearance check', null, null],
+  'drive-belt': ['Drive belt', null, null] };   // job -> [name, repair estimate slug, DIY card key]
+const FIX_DIY = { brakes: 'brake-pads', battery: 'battery', 'spark-plugs': 'spark-plugs' };
+export const SOON_MI = 15000;
+const diyLink = (yp, G, key) => yp && key && G && (G.diy || []).includes(key) ? `${yp}#diy-${key}` : null;
+// the due points of one interval: first (or every), then every `every`
+function dueOf(it, miles) {
+  const first = it.first_mi || it.every_mi, ev = it.every_mi;
+  if (miles < first) return { last: null, next: first };
+  if (!ev) return { last: first, next: null };
+  const last = first + Math.floor((miles - first) / ev) * ev;
+  return { last, next: last + ev };
+}
+// maintenance at this mileage, from the maker's schedule for this engine: {done: [...], soon: [...], need_engine, from_year} or null (no schedule)
+export function maintAt(G, year, ek, miles, yearPage) {
+  const Mt = G && G.maint;
+  if (!Mt || miles == null) return null;
+  const engs = Object.keys(G.eng || {}), one = engs.length <= 1, src = ids => (ids || []).map(i => Mt.src[i]).filter(Boolean);
+  const span = it => it.years || G.y, fitsEng = it => !it.engines || !it.engines.length || !ek || it.engines.includes(ek);
+  const byJob = new Map();
+  for (const it of Mt.items || []) { if (!MJOB[it.job] || !fitsEng(it)) continue; if (!byJob.has(it.job)) byJob.set(it.job, []); byJob.get(it.job).push(it); }
+  const done = [], soon = [];
+  let needEngine = false, fromYear = null;
+  for (const [job, its0] of byJob) {
+    let its = its0.filter(it => span(it)[0] <= year && year <= span(it)[1]), from = null;
+    if (!its.length) {                                              // no schedule for this exact year: the nearest year in the generation, said on the page
+      const d = it => Math.min(Math.abs(span(it)[0] - year), Math.abs(span(it)[1] - year)), best = Math.min(...its0.map(d));
+      its = its0.filter(it => d(it) === best); from = year < span(its[0])[0] ? span(its[0])[0] : span(its[0])[1];
+    }
+    if (!ek && !one) {                                              // engine unknown: only when every engine has the same interval
+      const same = new Set(its.map(it => `${it.first_mi}|${it.every_mi}`)).size === 1;
+      const cover = its.some(it => !it.engines || !it.engines.length) || engs.every(k => its.some(it => (it.engines || []).includes(k)));
+      if (!same || !cover) { needEngine = true; continue; }
+    }
+    const it = its[0], { last, next } = dueOf(it, miles), [name, slug, dk] = MJOB[job];
+    const row = { job, name, last, next, every: it.every_mi || null, first: it.first_mi || null, note: it.note || null, src: src(it.src), from_year: from,
+      cost: slug ? costFor(G, slug, ek) : null, diy: diyLink(yearPage, G, dk) };
+    if (from) fromYear = from;
+    if (last != null) done.push(row);
+    else if (next != null && next - miles <= SOON_MI) soon.push(row);
+  }
+  for (const w of Mt.watch || []) {
+    const ok = !w.engines || !w.engines.length || (ek ? w.engines.includes(ek) : one);
+    if (!MJOB[w.job] || !ok) continue;
+    const [name, slug, dk] = MJOB[w.job];
+    soon.push({ job: w.job, name, watch: true, why: w.why, src: src(w.src), cost: slug ? costFor(G, slug, ek) : null, diy: diyLink(yearPage, G, dk) });
+  }
+  if (!done.length && !soon.length && !needEngine) return null;
+  done.sort((a, b) => b.last - a.last); soon.sort((a, b) => (a.next || 1e9) - (b.next || 1e9));
+  return { miles, engine: ek ? G.eng[ek] : null, done, soon, need_engine: needEngine || undefined, from_year: fromYear };
+}
+// the repairs the ad says the car needs (the AI picks each from our fixed list of jobs; the cost is ours)
+export function fixesFrom(list, G, V, ek, yearPage) {
+  const seen = new Set(), out = [];
+  for (const f of list || []) {
+    const job = f.job === 'other' || !(V && V.names && V.names[f.job]) ? 'other' : f.job;
+    if (job !== 'other' && seen.has(job)) continue; seen.add(job);
+    out.push({ job, name: job === 'other' ? null : V.names[job], what: f.what || '', cost: job === 'other' ? null : costFor(G, job, ek), diy: diyLink(yearPage, G, FIX_DIY[job]) });
+    if (out.length >= 5) break;
+  }
+  return out;
+}
+// what to offer (code only): our private-seller range for the mileage band, minus each repair the ad lists that we can price, minus each
+// maintenance job that should already be done (receipts would bring it back). Rounded down to $50. One step per number, for the page.
+const r50 = n => Math.floor(n / 50) * 50;
+export function offerFor(pc, price, fixes, upkeep) {
+  if (!pc || !pc.private_party) return null;
+  const [pl, ph] = pc.private_party, steps = [{ k: 'range', lo: pl, hi: ph, band: pc.miles_band }];
+  let off = 0, offAd = 0, offMaint = 0;
+  const fixed = new Set(fixes.map(f => f.job));
+  for (const f of fixes) if (f.cost) { steps.push({ k: 'fix', what: f.what, name: f.name, amt: f.cost.mid }); off += f.cost.mid; offAd += f.cost.mid; }
+  for (const f of fixes) if (!f.cost) steps.push({ k: 'fix-unpriced', what: f.what });
+  for (const m of (upkeep && upkeep.done) || []) if (m.cost && !fixed.has(m.job)) { steps.push({ k: 'maint', name: m.name, at: m.last, amt: m.cost.mid }); off += m.cost.mid; offMaint += m.cost.mid; }
+  const lo = pl - off, hi = ph - off;
+  if (lo < pl * 0.25) return { kind: 'project', steps, off };
+  steps.push({ k: 'asis', lo: r50(lo), hi: r50(hi) });
+  let open, walk, kind;
+  if (price == null) { kind = 'no-price'; open = r50(lo); walk = r50(hi); }
+  else if (price > hi) { kind = 'over'; open = r50(lo); walk = r50(hi); }
+  else if (price >= lo) { kind = 'inside'; open = r50(lo); walk = price; }
+  else { kind = 'under'; open = r50(price - offAd); walk = price; if (open < price * 0.25) open = r50(price * 0.25); }
+  if (open > walk) open = walk;
+  return { kind, open, walk, asis: [r50(lo), r50(hi)], off, off_ad: offAd, off_maint: offMaint, steps };
+}
+// what the page pre-fills from pasted text: no paid call (POST /lc/read)
+export async function readAd(env, text) {
   const idx = await siteJson(env, '/listing-check/d/index.json');
   if (!idx) throw new LcError('data', 503);
   const read = readCar(text, idx), nums = readNumbers(text);
+  let engine = null;
+  if (read.car) {
+    const M = await siteJson(env, `/listing-check/d/${lcFile(read.car.id)}.json`), G = M && read.year ? genFor(M.v2, read.year) : null;
+    if (G) { const k = engineFor(text, G.eng); engine = k ? G.eng[k] : null; }
+  }
+  return { year: read.year, model: read.car ? read.car.id : null, name: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller, engine };
+}
+
+export class LcError extends Error { constructor(code, status) { super(code); this.code = code; this.status = status; } }
+
+// The check in two steps (12-02 security review: no data is found out BEFORE a check is taken, so a no-data paste never costs anything).
+// prepCheck: read the ad (or the shopper's fields) and our data, no paid call. {kind: 'nodata', read, why, range} or {kind: 'ready', ...}.
+// v2: with `car` (the confirmed fields) those drive the lookup instead of the regex guesses; a screenshot needs them (no paid OCR before prep).
+// round 2: `mismatch` = the pasted text names a different car or year than the fields (warned on the page, never kept in the ad stats);
+// `agrees` = the text's own car, year, miles and price are exactly the fields (only then can the ad feed lc_ads: typed or screenshot-only
+// numbers never do, so a made-up screenshot or made-up fields can't steer the asking-price stats).
+export async function prepCheck(env, text, car = null, images = null) {
+  const idx = await siteJson(env, '/listing-check/d/index.json');
+  if (!idx) throw new LcError('data', 503);
+  if (images && !car) throw new LcError('fields', 400);
+  text = text || '';
+  let read, nums, trim = '', mismatch = false, agrees = true;
+  if (car) {
+    ({ read, nums, trim } = readFields(car, idx, text));
+    const tr = text.length >= LC.MIN_IN ? readCar(text, idx) : { car: null, year: null }, tn = readNumbers(text);
+    mismatch = !!(tr.car && tr.car.id !== read.car.id) || !!(tr.year && tr.year !== read.year);
+    agrees = !mismatch && !!tr.car && tr.year === read.year && tn.miles === nums.miles && tn.price === nums.price;
+  } else { read = readCar(text, idx); nums = readNumbers(text); }
   const M = read.car ? await siteJson(env, `/listing-check/d/${lcFile(read.car.id)}.json`) : null;
   const yd = M && read.year && M.years[String(read.year)];
-  const shown = { year: read.year, car: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller,
-    year_page: yd ? yd.year_page : null, model_page: M ? M.model_page : null, checklist: yd ? yd.checklist : null };
+  const G = M && read.year ? genFor(M.v2, read.year) : null;
+  const engs = G ? Object.keys(G.eng || {}) : [];
+  const ek = G ? (engineFor(trim, G.eng) || engineFor(text, G.eng) || (engs.length === 1 ? engs[0] : null)) : null;
+  const shown = { year: read.year, car: read.car ? read.car.name : null, model: read.car ? read.car.id : null, miles: nums.miles, price: nums.price, seller: nums.seller,
+    trim: trim || null, engine: G && ek ? G.eng[ek] : null, year_page: yd ? yd.year_page : null, model_page: M ? M.model_page : null, checklist: yd ? yd.checklist : null };
   if (!yd) {
     const why = !read.car ? 'car' : !read.year ? 'year' : 'year-range';
     return { kind: 'nodata', read: shown, why, range: read.car ? [read.car.y0, read.car.y1] : null, miss: why === 'year' ? null : missKey(text, idx, read) };
   }
-  return { kind: 'ready', read, nums, M, yd, shown };
+  return { kind: 'ready', read, nums, M, yd, G, ek, trim, shown, images, mismatch, agrees };
 }
-// finishCheck: the Claude call (through the LC_AI binding) and the scrub. Returns {kind: 'ok', ...}; throws LcError (with .billed / .cost).
+// the maintenance lines Claude may mention (a short list from the code above; every number in it is ours)
+const upkeepFacts = u => u ? { engine: u.engine || 'not given', should_already_be_done: u.done.map(m => `${m.name} (due at ${m.last.toLocaleString('en-US')} miles)`),
+  coming_up: u.soon.filter(m => !m.watch).map(m => `${m.name} (due at ${m.next.toLocaleString('en-US')} miles)`), known_weak_spots: u.soon.filter(m => m.watch).map(m => `${m.name}: ${m.why}`) } : null;
+// finishCheck: the Claude call (through the LC_AI binding) and the page text from the bank (buildResult). Returns {kind: 'ok', ...}; throws LcError (with .billed / .cost).
 export async function finishCheck(env, prep, text) {
-  const { read, nums, M, yd, shown } = prep;
+  const { read, nums, M, yd, G, ek, shown, images } = prep;
+  text = text || '';
   const facts = factsFor(read, nums, M);
+  if (G && ek) facts.read_from_ad.engine = G.eng[ek];
+  if (prep.trim) facts.read_from_ad.trim_entered = prep.trim;
+  const upkeep = G ? maintAt(G, read.year, ek, nums.miles, yd.year_page) : null;
+  if (upkeep) facts.maintenance = upkeepFacts(upkeep);
   if (!env.LC_AI) throw new LcError('not-configured', 503);
   let res, j;
   try {
-    res = await env.LC_AI.fetch('https://lc-ai.internal/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ facts, ad_text: text }) });
+    const body = { facts, ad_text: text }; if (images) body.images = images;
+    res = await env.LC_AI.fetch('https://lc-ai.internal/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
     j = await res.json();
   } catch (err) { console.log('lc: ai binding failed', err && err.name); throw new LcError('upstream', 502); }
   if (!j || !j.ok) {
@@ -356,13 +650,38 @@ export async function finishCheck(env, prep, text) {
     const x = new LcError(code, code === 'paused' ? 402 : code === 'refused' ? 422 : code === 'timeout' ? 504 : code === 'busy' ? 503 : 502);
     x.billed = !!(j && j.billed); x.cost = (j && Number(j.cost)) || 0; x.known = !!j; throw x;
   }
-  const u = j.usage || {}, cost = Number(j.cost) || 0;
-  const raw = j.result, bad = unverified(raw, facts, text), { result, warnings } = scrub(raw, facts, text);
-  if (bad.length) console.log('lc: unverified numbers removed', bad.slice(0, 8).join(','));
+  const u = j.usage || {}, cost = Number(j.cost) || 0, raw = j.result || {};
+  // the structural switch: the page text is built here from the bank + our facts; the ad's words only as checked, labeled quotes
+  const built = buildResult(raw, { text, pc: facts.price_check || {}, yd, upkeep, nums, read, fset: factNumbers(facts) });
+  const { result, warnings } = built;
+  const fixes = fixesFrom(built.fixes, G, M.v2, ek, yd.year_page);
+  if (prep.mismatch || raw.ad_matches_car === false) warnings.push('mismatch');     // the ad shows a different car than the fields
+  // one check = one car (the fields'): every number here is code for that car only; other cars in the screenshots are only noticed, never checked
+  if (raw.other_cars_seen === true) warnings.push('other_cars');
+  const offer = offerFor(facts.price_check, nums.price, fixes, upkeep);
   return { kind: 'ok', read: shown, price_check: facts.price_check, facts: { lemon_score: yd.lemon_score || null, recalls: yd.recalls ? yd.recalls.list.map(x => ({ id: x.id, part: x.part, year_issued: x.year_issued })) : [], recall_count: yd.recalls ? yd.recalls.count : null,
-    generation: yd.generation || null }, asks: asksFor(yd, nums), result, warnings, cost, usage: { in: u.in, out: u.out, model: u.model, fallback: !!u.fallback }, unverified: bad };
+    generation: yd.generation || null }, asks: asksFor(yd, nums), upkeep, fixes, offer, result, warnings, cost, usage: { in: u.in, out: u.out, model: u.model, fallback: !!u.fallback }, note: built.note };
 }
-export async function runCheck(env, text) {
-  const p = await prepCheck(env, text);
+export async function runCheck(env, text, car = null, images = null) {
+  const p = await prepCheck(env, text, car, images);
   return p.kind === 'nodata' ? p : await finishCheck(env, p, text);
+}
+
+// ---------------------------------------------------------------- round 2 (12-02): a shared result (/listing-check/r/#<id>, store_lib.js lc_share)
+// 12-02 security fix: a share link is a page on lemonindex.com that anyone can be sent, so it stores ONLY what code computed from our data:
+// the car (from our list), miles, asking price, the price check, the offer, maintenance (our jobs and costs), the listing's repairs as our
+// job names and costs, recall ids and parts, the Lemon Score. No AI text at all (no verdict, why, problems, red flags or questions), no
+// words from the listing, no screenshots. The page says "Run your own check to see the full write-up".
+export function shareCopy(out) {
+  const r = out.read, F = out.facts || {};
+  const fx = f => ({ job: f.job, name: f.name, cost: f.cost, diy: f.diy });
+  return {
+    v: 2,
+    read: { year: r.year, car: r.car, model: r.model, miles: r.miles, price: r.price, engine: r.engine, year_page: r.year_page, checklist: r.checklist },
+    price_check: out.price_check,
+    facts: { lemon_score: F.lemon_score || null, recalls: (F.recalls || []).map(x => ({ id: x.id, part: x.part, year_issued: x.year_issued })), recall_count: F.recall_count ?? null },
+    upkeep: out.upkeep, fixes: (out.fixes || []).map(fx),
+    offer: out.offer ? { ...out.offer, steps: out.offer.steps.map(x => x.k === 'fix' || x.k === 'fix-unpriced' ? { k: x.k, name: x.name || null, amt: x.amt ?? null } : x) } : null,
+    warnings: (out.warnings || []).filter(w => w === 'mismatch' || w === 'other_cars'),
+  };
 }

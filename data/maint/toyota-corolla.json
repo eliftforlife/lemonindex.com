@@ -1,0 +1,372 @@
+{
+ "model": "toyota-corolla",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-corolla-g8": {
+   "years": [
+    1998,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Toyota Scheduled Maintenance Guide (all models)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY01_MS0003/pdf/MSTOY01_MS0003.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "2001 guide: drain and refill every 30,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "valve-clearance",
+     "engines": [],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Check for tappet noise and engine vibration; adjust only if needed.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "Only the 2001 guide was found; other model years are not covered."
+  },
+  "toyota-corolla-g9": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Toyota Corolla and Corolla Matrix Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY03_MS0001/pdf/MSTOY03_MS0001.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2005 Toyota Scheduled Maintenance Guide (cars, SUVs and trucks)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0001/pdf/51r1smt.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2008 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Corolla/pdf/T-MMS-08Corolla.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2008
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "valve-clearance",
+     "engines": [],
+     "years": [
+      2003,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Check for tappet noise and engine vibration; adjust only if needed.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "2003 guide: drain and refill every 30,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Replace at 100,000 mi; the guide ends at 120,000 mi, so no later interval is given.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "Guides for 2004, 2006 and 2007 were not found; items cover only the years listed."
+  },
+  "toyota-corolla-g10": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Corolla/pdf/T-MMS-11Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2012 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-12Corolla/pdf/2012_Toyota_Corolla_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2013 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Corolla/pdf/2013_Toyota_Corolla_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "Guides for 2009 and 2010 were not found; items cover 2011-2013."
+  },
+  "toyota-corolla-g11": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-14Corolla/pdf/2014_Toyota_Corolla_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2016 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-16Corolla/pdf/T-MMS-16Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2017 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17Corolla/pdf/T-MMS-17Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2019 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19Corolla/pdf/T-MMS-19Corolla.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "toyota-corolla-g12": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Corolla/pdf/T-MMS-20Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2022 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22Corolla/pdf/T-MMS-22Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2024 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24Corolla/pdf/T-MMS-24Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2025 Toyota Corolla Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-25Corolla/pdf/T-MMS-25Corolla.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2020 Toyota Corolla Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20CorollaHV/pdf/T-MMS-20CorollaHV.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2022 Toyota Corolla Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22CorollaHV/pdf/T-MMS-22CorollaHV.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2024 Toyota Corolla Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24CorollaHV/pdf/T-MMS-24CorollaHV.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2025 Toyota Corolla Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-25CorollaHV/pdf/T-MMS-25CorollaHV.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

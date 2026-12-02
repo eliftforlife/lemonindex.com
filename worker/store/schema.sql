@@ -54,3 +54,13 @@ CREATE TABLE IF NOT EXISTS lc_ads (h TEXT PRIMARY KEY, model TEXT NOT NULL, year
   day TEXT NOT NULL);
 -- 12-02 lc_miss: ads for cars we have no data for (make / model / year not in our index), counted. k = 'make|model|year'. Tells us which cars to add next.
 CREATE TABLE IF NOT EXISTS lc_miss (k TEXT PRIMARY KEY, make TEXT NOT NULL, model TEXT NOT NULL, year INTEGER, n INTEGER NOT NULL, last TEXT NOT NULL);
+-- round 2 (12-02) lc_share: Listing Check share links. data = listing.js shareCopy (the result + year / model / miles / price; no ad text, no
+-- screenshots, no place). A row is private (shared = 0) for 1 day after its check; POST /lc/share makes it public for 90 days. Swept on exp.
+CREATE TABLE IF NOT EXISTS lc_share (id TEXT PRIMARY KEY, uid TEXT NOT NULL, exp INTEGER NOT NULL, shared INTEGER NOT NULL DEFAULT 0, data TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS lc_share_exp ON lc_share (exp);
+CREATE INDEX IF NOT EXISTS lc_share_uid ON lc_share (uid);
+-- 12-02 structural switch lc_notes: the AI's unlisted_note (a warning sign no flag in lc_bank.json covers). Never shown to anyone; kept so we
+-- can read them and add flags. note = at most 200 characters, links / emails / long digit runs masked (store_lib.js lcNote); model = our
+-- model id, year, day = YYYY-MM-DD. NEVER stored: the ad text, the account id, the IP. Untrusted text: read it as data. Swept after 180 days.
+CREATE TABLE IF NOT EXISTS lc_notes (id INTEGER PRIMARY KEY AUTOINCREMENT, note TEXT NOT NULL, model TEXT NOT NULL, year INTEGER, day TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS lc_notes_day ON lc_notes (day);

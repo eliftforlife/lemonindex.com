@@ -1,0 +1,665 @@
+{
+ "model": "lexus-rx",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "lexus-rx-g1": {
+   "years": [
+    1999,
+    2003
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Lexus maintenance guide for these years could be opened, so no intervals are listed."
+  },
+  "lexus-rx-g2": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Lexus RX 400h Owner's Manual Supplement (warranty and maintenance)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-06RX400h/pdf/L-MMS-06RX400h.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Lexus Warranty and Services Guide (GX, LX, RX)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-08RX350/pdf/L-MMS-08RX350.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": null,
+     "first_mi": 90000,
+     "note": "Listed once, at 90,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Engine and inverter coolant, listed once at 150,000 miles; the guide gives no later interval.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-rx-g3": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Lexus RX 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-11RX350/pdf/L-MMS-11RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2011 Lexus RX 450h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-11RX450H/pdf/L-MMS-11RX450H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2015 Lexus RX 450h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15RX450H/pdf/L-MMS-15RX450H.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2011,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2011,
+      2015
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2011,
+      2015
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-rx-g4": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Lexus RX 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-16RX350/pdf/L-MMS-16RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2017 Lexus RX 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-17RX350/pdf/L-MMS-17RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2018 Lexus RX 350 / RX 350L Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18RX350/pdf/L-MMS-18RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2019 Lexus RX 350 / RX 350L Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19RX350/pdf/L-MMS-19RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2021 Lexus RX 350 / RX 350L Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21RX350/pdf/L-MMS-21RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2022 Lexus RX 350 / RX 350L Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22RX350/pdf/L-MMS-22RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2016 Lexus RX 450h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-16RX450H/pdf/L-MMS-16RX450H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2017 Lexus RX 450h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-17RX450H/pdf/L-MMS-17RX450H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S9": {
+     "title": "2019 Lexus RX 450h / RX 450hL Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19RX450hRX450hL/pdf/L-MMS-19RX450hRX450hL.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S10": {
+     "title": "2020 Lexus RX 450h / RX 450hL Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20RX450h/pdf/L-MMS-20RX450h.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S11": {
+     "title": "2021 Lexus RX 450h / RX 450hL Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21RX450H/pdf/L-MMS-21RX450H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S12": {
+     "title": "2022 Lexus RX 450h / RX 450hL Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22RX450h/pdf/L-MMS-22RX450h.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2016,
+      2022
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-rx-g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2023 Lexus RX 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23RX350/pdf/L-MMS-23RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2024 Lexus RX 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24RX350/pdf/L-MMS-24RX350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2023 Lexus RX 500h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23RX500H/pdf/L-MMS-23RX500H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2024 Lexus RX 500h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24RX500H/pdf/L-MMS-24RX500H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2023 Lexus RX 350h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23RX350H/pdf/L-MMS-23RX350H.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2024 Lexus RX 350h Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24RX350H/pdf/L-MMS-24RX350H.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4t"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.4t"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4t"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The intercooler coolant is replaced at the same points.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4th"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.4th"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4th"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

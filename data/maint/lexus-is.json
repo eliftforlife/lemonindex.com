@@ -1,0 +1,463 @@
+{
+ "model": "lexus-is",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "lexus-is-g1": {
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Lexus maintenance document for the 2001-2005 IS 300 could be opened (only forum copies exist), so no intervals are listed."
+  },
+  "lexus-is-g2": {
+   "years": [
+    2006,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Lexus Warranty and Services Guide (ES, GS, IS, LS, SC; covers IS 250 and IS 350)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-08IS250/pdf/L-MMS-08IS250.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2008 Lexus IS F Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-08ISF/pdf/L-MMS-08ISF.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5",
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5",
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5",
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "lexus-is-g3": {
+   "years": [
+    2014,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Lexus IS 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-14IS350/pdf/L-MMS-14IS350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2015 Lexus IS 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15IS350/pdf/L-MMS-15IS350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2015 Lexus IS 250 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15IS250/pdf/L-MMS-15IS250.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2018 Lexus IS 300 AWD / IS 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18IS300350/pdf/L-MMS-18IS300AWDIS350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2019 Lexus IS 300 AWD / IS 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19IS300IS350/pdf/L-MMS-19IS300IS350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2020 Lexus IS 300 AWD / IS 350 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20IS300IS350/pdf/L-MMS-20IS300IS350.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2016 Lexus IS 200t Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-16IS200T/pdf/L-MMS-16IS200T.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2018 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18IS300/pdf/L-MMS-18IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S9": {
+     "title": "2019 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-19IS300/pdf/L-MMS-19IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S10": {
+     "title": "2020 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-20IS300/pdf/L-MMS-20IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S11": {
+     "title": "2021 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21IS300/pdf/L-MMS-21IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S12": {
+     "title": "2022 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22IS300/pdf/L-MMS-22IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S13": {
+     "title": "2023 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23IS300/pdf/L-MMS-23IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S14": {
+     "title": "2024 Lexus IS 300 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24IS300/pdf/L-MMS-24IS300.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S15": {
+     "title": "2022 Lexus IS 500 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-22IS500/pdf/L-MMS-22IS500.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S16": {
+     "title": "2023 Lexus IS 500 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-23IS500/pdf/L-MMS-23IS500.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S17": {
+     "title": "2024 Lexus IS 500 Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-24IS500/pdf/L-MMS-24IS500.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2014,
+      2020
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2014,
+      2020
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2014,
+      2020
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2016,
+      2024
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2016,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2016,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The turbo engine's separate intercooler coolant is replaced at the same points.",
+     "src": [
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2022,
+      2024
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S15",
+      "S16",
+      "S17"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2022,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S15",
+      "S16",
+      "S17"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "5.0"
+     ],
+     "years": [
+      2022,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S15",
+      "S16",
+      "S17"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

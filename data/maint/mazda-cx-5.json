@@ -1,0 +1,164 @@
+{
+ "model": "mazda-cx-5",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-cx-5-g1": {
+   "years": [
+    2013,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 CX-5 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/manuals-and-guides/2014/2014-cx-5-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2015 CX-5 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2015/cx5/2015-cx-5-maintenance-schedule.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2016 CX-5 maintenance schedule",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2016/cx5/2016-cx-5-maintenance-schedule.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi, then every 60,000. Other coolant types are shorter (first 60,000).",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda-cx-5-g2": {
+   "years": [
+    2017,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 CX-5 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2017/cx5/2017-cx-5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2018 CX-5 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2018/cx5/2018-cx-5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2019 CX-5 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2019/cx-5/2019-cx-5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2020 CX-5 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2020/cx-5/2020-cx-5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S5": {
+     "title": "2023 CX-5 scheduled maintenance",
+     "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2023/cx-5/2023-cx-5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S6": {
+     "title": "2024 CX-5 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2024/cx-5/contents/07020201.html",
+     "kind": "manual"
+    },
+    "S7": {
+     "title": "2025 CX-5 owner manual: scheduled maintenance",
+     "url": "https://www.mazdausa.com/static/manuals/2025/cx-5/contents/07020201.html",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5t"
+     ],
+     "years": null,
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": "Turbo engine: every 40,000 mi (normal schedule).",
+     "src": [
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

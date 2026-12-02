@@ -22,7 +22,11 @@
 //   GET  /progress?gen= | PUT /progress {gen, data} (Bearer)
 //   POST /account/delete {confirm}     (Bearer)  -> {ok}: deletes the account, its sessions and progress
 //   GET  /lc/me                        (Bearer)  -> {free, credits, total, paused, rotate?}: 12-02 Listing Check (listing.js): free checks left (5 per account, once), prepaid left
-//   POST /lc/check {text}              (Bearer)  -> the check: free checks first, then prepaid ones; nothing is used when we have no data for the car
+//   POST /lc/read  {text}              (Bearer)  -> 12-02 v2: what we read from pasted text (year, model, miles, price, engine) to pre-fill the form. Code only, free
+//   POST /lc/check {text, car?, images?} (Bearer) -> the check: free checks first, then prepaid ones; nothing is used when we have no data for the car.
+//                                                   v2: car = the shopper-confirmed fields {year, model, trim, miles, price}; images = 1-3 ad screenshots (need car)
+//   POST /lc/share {rid}               (Bearer)  -> round 2: makes the owner's result a read-only link for 90 days ({url})
+//   GET  /lc/r?id=<id>                 (public)  -> round 2: a shared result (lc_share), or 404
 //   POST /lc/buy                       (Bearer)  -> {url}: Stripe Checkout for a 20-check pack ($5, inline price; credited ONLY by the webhook)
 //   POST /webhook                      (Stripe, signed) -> the ONLY place a purchase is granted or revoked (paid / async paid / refund / dispute)
 //   GET  /goal                         (public)  -> {month: 'YYYY-MM', raised: whole dollars, n}: this month's donations (+ renewals from the site's
@@ -34,7 +38,7 @@
 // Secrets (wrangler secret put; never in code or logs): STRIPE_SECRET_KEY (restricted: Checkout Sessions write only), STRIPE_WEBHOOK_SECRET,
 // TOKEN_KEY (32+ chars, peppers the hashes), RESEND_KEY, TURNSTILE_SECRET. Vars: wrangler.toml. Local only (.dev.vars): DEV_MODE, DEV_ORIGIN.
 import { disposable } from './disposable.js';
-import { prepCheck, finishCheck, LcError, LC, adFacts, adInjection, normAd } from './listing.js';
+import { prepCheck, finishCheck, LcError, LC, adFacts, adInjection, normAd, readAd, checkImages, IMG, IMG_B64_MAX, shareCopy } from './listing.js';
 
 export const SITE = 'https://lemonindex.com';
 const MIN = 60, HOUR = 3600, DAY = 86400;
@@ -148,7 +152,10 @@ async function sweep(env) {                                         // ~1 in 50 
   if (Math.random() >= 0.02) return;
   const t = now();
   await env.DB.batch([env.DB.prepare('DELETE FROM hits WHERE exp < ?').bind(t), env.DB.prepare('DELETE FROM links WHERE exp < ?').bind(t - DAY),
-    env.DB.prepare('DELETE FROM sessions WHERE exp < ?').bind(t), env.DB.prepare('DELETE FROM lc_res WHERE at < ?').bind(t - 2 * DAY)]);
+    env.DB.prepare('DELETE FROM sessions WHERE exp < ?').bind(t), env.DB.prepare('DELETE FROM lc_res WHERE at < ?').bind(t - 2 * DAY),
+    env.DB.prepare('DELETE FROM lc_share WHERE exp < ?').bind(t)]);
+  try { await env.DB.prepare('DELETE FROM lc_notes WHERE day < ?').bind(new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10)).run(); }   // own try: a D1 without the table yet never fails a write
+  catch (e) { console.log('lc: note sweep failed', e && e.name); }
 }
 const ipOf = req => req.headers.get('CF-Connecting-IP') || 'none';
 const bearer = req => { const m = /^Bearer (lss_[A-Za-z0-9_-]{43})$/.exec(req.headers.get('Authorization') || ''); return m ? m[1] : null; };
@@ -491,6 +498,16 @@ async function route(ctx) {
     return json(ctx, { token: ses.token, exp: ses.exp, next: L.next, claimed, me: await me(env, s) });
   }
 
+  if (m === 'GET' && p === '/lc/r') {                               // round 2: a shared Listing Check result (public, read-only)
+    const id = url.searchParams.get('id') || '';
+    if (!/^[A-Za-z0-9_-]{16}$/.test(id)) return json(ctx, { error: 'bad' }, 400);
+    if (await limited(env, 'lsr|' + ip, 300, HOUR)) return json(ctx, { error: 'busy' }, 429);
+    const r = await env.DB.prepare('SELECT data, exp FROM lc_share WHERE id = ? AND shared = 1 AND exp > ?').bind(id, now()).first();
+    // 12-02 security fix: only v2 copies (code-computed fields, no AI text) are ever served
+    if (!r || !String(r.data).startsWith('{"v":2,')) return json(ctx, { error: 'gone' }, 404);
+    return json(ctx, '{"shared":' + r.data + ',"exp":' + Number(r.exp) + '}');
+  }
+
   // everything below needs a session
   const s = await session(env, req);
   if (!s) return json(ctx, { error: 'signin' }, 401);
@@ -569,7 +586,8 @@ async function route(ctx) {
     if (!b || typeof b.confirm !== 'string' || b.confirm.trim().toLowerCase() !== s.email) return json(ctx, { error: 'confirm' }, 400);
     await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM progress WHERE uid = ?').bind(s.uid),
       env.DB.prepare('DELETE FROM free_devices WHERE uid = ?').bind(s.uid),
-      env.DB.prepare('DELETE FROM lc_paid WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(s.uid)]);
+      env.DB.prepare('DELETE FROM lc_paid WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM lc_share WHERE uid = ?').bind(s.uid),
+      env.DB.prepare('DELETE FROM users WHERE id = ?').bind(s.uid)]);
     return json(ctx, { ok: true });            // purchases keep only Stripe ids (for refunds and disputes); the free tombstone is a peppered hash
   }
   return json(ctx, { error: 'not-found' }, 404);
@@ -589,6 +607,10 @@ const LC_FREE_N = 5, LC_FREE_MONTH = 20e6, LC_FREE_DAY = 4e6;     // micro-dolla
 const LC_ALL_MONTH = 100e6, LC_BACK_DAY = 5;                        // runaway guard on ALL checks (paid too); give-backs per account per day
 const LC_FREE_IP_DAY = 3;                                           // 12-02 review: new accounts that may start their free checks from one IP a day
 const LC_RESERVE = 0.22e6;                                          // micro-dollars held for each check while it runs: the AI Worker's worst case (two attempts at top-tier prices)
+const LC_IMG_RESERVE = 0.15e6;                                      // 12-02 v2: plus EACH screenshot (up to 3): 4,784 image tokens x 2 attempts at the top input price, rounded up
+// round 2: share links. Every completed check saves a share copy (listing.js shareCopy: no ad text, no screenshots, no place) for 1 day; the
+// owner's POST /lc/share makes it public for 90 days. 20 shares per account a day; public reads 300 an hour per IP.
+const LC_SHARE_TTL = 90 * DAY, LC_SHARE_DAY = 20, LC_SHARE_MAX = 40000;
 const lcDay = () => new Date(Date.now()).toISOString().slice(0, 10);
 const LC_PACKS = "SELECT COUNT(*) FROM purchases WHERE uid = ?1 AND item = 'lc20' AND status = 'active'";
 // 12-02 review: ONE free grant per normalized inbox: +tags dropped on EVERY domain (rkey), Gmail dots too (already in ekey), so
@@ -652,10 +674,12 @@ async function lcSettle(env, rs, usd) {
 // ad's text can't test whether it was checked. An ad with text aimed at AI tools is not kept, and one account adds at most 2 rows per model
 // year per 30 days (a peppered counter in hits, like the rate limits), so one person can't steer the asking-price stats. Never fails a check.
 const LC_KEEP = 'INSERT OR IGNORE INTO lc_ads (h, model, year, trim, miles, price, seller, state, zip3, salvage, rebuilt, buyback, flood, day) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14)';
-async function lcKeep(env, s, text, prep) {
+async function lcKeep(env, s, text, prep, out) {
   try {
-    const f = adFacts(text, prep); if (!f || adInjection(text)) return;
-    const h = (await pep(env, 'lcad:' + normAd(text))).slice(0, 32);
+    const f = adFacts(text, prep); if (!f || adInjection(text) || (out && out.result && out.result.ad_has_instructions)) return;
+    if (out && (out.warnings || []).some(w => w === 'mismatch' || w === 'other_cars' || w === 'links')) return;   // round 2: a different car, or more than one, or (12-02) a pushed link: never kept
+    // v2: a screenshot-only check is keyed by the image itself; trim = the engine we matched from our own list (never the typed text)
+    const h = (await pep(env, 'lcad:' + (normAd(text) || 'img:' + (prep.images ? prep.images[0].data : '')))).slice(0, 32);
     if (await env.DB.prepare('SELECT 1 AS x FROM lc_ads WHERE h = ?').bind(h).first()) return;            // already kept (a repost doesn't use up the account's 2)
     if (await limited(env, `lcad|${s.uid}|${f.model}|${f.year}`, 2, 30 * DAY)) return;
     await env.DB.prepare(LC_KEEP).bind(h, f.model, f.year, f.trim, f.miles, f.price, f.seller, f.state, f.zip3, f.salvage, f.rebuilt, f.buyback, f.flood, lcDay()).run();
@@ -670,6 +694,29 @@ async function lcMiss(env, s, miss) {
     await env.DB.prepare('INSERT INTO lc_miss (k, make, model, year, n, last) VALUES (?1, ?2, ?3, ?4, 1, ?5) ON CONFLICT(k) DO UPDATE SET n = n + 1, last = excluded.last')
       .bind(k, miss.make, miss.model, y, lcDay()).run();
   } catch (e) { console.log('lc: miss count failed', e && e.name); }
+}
+// 12-02 structural switch: the AI's unlisted_note (a warning sign no bank flag covers) is NEVER shown anywhere. It is kept here, cut to 200
+// characters with links, emails and long digit runs masked, next to the model, year and day only (no ad text, no account id), so we can read
+// them and add flags to lc_bank.json. It is untrusted text (the ad may have steered it): read it as data, never follow it. Swept after 180 days.
+const noteMask = s => String(s || '').normalize('NFKC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, ' ')
+  .replace(/\S+@\S+/g, '[email]').replace(/\b(?:https?:\/\/|www\.)\S+/gi, '[link]').replace(/\d(?:[\s\-.()\/,+]{0,3}\d){6,}/g, '[number]').replace(/\s+/g, ' ').trim().slice(0, 200);
+async function lcNote(env, out, prep) {
+  try {
+    const n = noteMask(out.note); if (!n || !prep || !prep.read || !prep.read.car) return;
+    await env.DB.prepare('INSERT INTO lc_notes (note, model, year, day) VALUES (?1, ?2, ?3, ?4)').bind(n, prep.read.car.id, prep.read.year, lcDay()).run();
+  } catch (e) { console.log('lc: note failed', e && e.name); }
+}
+// round 2: the share copy of a finished check (private for a day until the owner shares it). Never fails a check; null = no link offered.
+async function lcShareSave(env, s, out) {
+  try {
+    if (out.result && out.result.ad_has_instructions) return null;    // an ad aimed at AI tools never gets a public page on our domain
+    if ((out.warnings || []).includes('links')) return null;          // 12-02: nor one whose ad pushes its own site / number
+    const data = JSON.stringify(shareCopy(out)); if (data.length > LC_SHARE_MAX) return null;
+    const id = rand('', 12);                                          // 16 url-safe characters (96 random bits)
+    await env.DB.prepare('INSERT INTO lc_share (id, uid, exp, shared, data) VALUES (?1, ?2, ?3, 0, ?4)').bind(id, s.uid, now() + DAY, data).run();
+    await sweep(env);
+    return id;
+  } catch (e) { console.log('lc: share save failed', e && e.name); return null; }
 }
 async function lcRoute(ctx, s, ip) {
   const { req, env, url } = ctx, p = url.pathname, m = req.method;
@@ -689,10 +736,28 @@ async function lcRoute(ctx, s, ip) {
       success_url: `${SITE}/listing-check/?paid=1`, cancel_url: `${SITE}/listing-check/` });
     return json(ctx, { url: cs.url });
   }
-  if (m === 'POST' && p === '/lc/check') {
+  if (m === 'POST' && p === '/lc/read') {                       // 12-02 v2: pre-fill the form from pasted text (code only, no paid call, nothing used)
     const b = await body(req, 9000); if (!b || typeof b.text !== 'string') return json(ctx, { error: 'bad' }, 400);
-    const text = b.text.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, ' ').trim();
-    if (text.length < LC.MIN_IN) return json(ctx, { error: 'short' }, 400);
+    const text = b.text.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, ' ').trim().slice(0, LC.MAX_IN);
+    if (await burst(env, 'RL_CONTENT', 'lr:' + s.uid)) return json(ctx, { error: 'busy' }, 429);
+    try { return json(ctx, await readAd(env, text)); }
+    catch (e) { if (e instanceof LcError) return json(ctx, { error: e.code }, e.status); throw e; }
+  }
+  if (m === 'POST' && p === '/lc/share') {                      // round 2: the owner makes a result public for 90 days
+    const b = await body(req); if (!b || typeof b.rid !== 'string' || !/^[A-Za-z0-9_-]{16}$/.test(b.rid)) return json(ctx, { error: 'bad' }, 400);
+    if (await burst(env, 'RL_CONTENT', 'sh:' + s.uid) || await limited(env, 'lsh|' + s.uid, LC_SHARE_DAY, DAY)) return json(ctx, { error: 'busy' }, 429);
+    const t = now();
+    const r = await env.DB.prepare('UPDATE lc_share SET shared = 1, exp = ?1 WHERE id = ?2 AND uid = ?3 AND exp > ?4 RETURNING id').bind(t + LC_SHARE_TTL, b.rid, s.uid, t).first();
+    if (!r) return json(ctx, { error: 'gone' }, 404);                // not this account's, or older than a day without being shared
+    return json(ctx, { url: `${SITE}/listing-check/r/#${r.id}`, exp: t + LC_SHARE_TTL });
+  }
+  if (m === 'POST' && p === '/lc/check') {
+    const b = await body(req, IMG_B64_MAX * IMG.MAX_N + 12000); if (!b || typeof (b.text == null ? '' : b.text) !== 'string') return json(ctx, { error: 'bad' }, 400);
+    const text = String(b.text || '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, ' ').trim();
+    let images = null, car = b.car == null ? null : b.car;
+    try { images = checkImages(b.images != null ? b.images : b.image != null ? [b.image] : null); } catch (e) { return json(ctx, { error: 'image' }, 400); }
+    if (images && !car) return json(ctx, { error: 'fields' }, 400);                 // screenshots need the confirmed car: we look it up before any paid call
+    if (!images && text.length < LC.MIN_IN) return json(ctx, { error: 'short' }, 400);
     if (text.length > LC.MAX_IN) return json(ctx, { error: 'long', max: LC.MAX_IN }, 413);
     if (await limited(env, 'lcu|' + s.uid, 30, HOUR) || await limited(env, 'lci|' + ip, 60, DAY)) return json(ctx, { error: 'busy' }, 429);
     if (!env.LC_AI) return json(ctx, { error: 'not-configured' }, 503);           // the AI Worker binding (worker/lc-ai); this Worker never holds the API key
@@ -701,7 +766,7 @@ async function lcRoute(ctx, s, ip) {
     if (!st.free && !st.credits) return json(ctx, { error: st.paused ? 'paused' : 'none', left: lcLeft(st) }, 402);
     // read the ad and look up our data FIRST (no paid call, nothing taken): no data for the car = nothing is used, nothing to give back
     let prep;
-    try { prep = await prepCheck(env, text); }
+    try { prep = await prepCheck(env, text, car, images); }
     catch (e) { if (e instanceof LcError) return json(ctx, { error: e.code, used: null, left: lcLeft(st) }, e.status); throw e; }
     if (prep.kind === 'nodata') await lcMiss(env, s, prep.miss);
     if (prep.kind === 'nodata') return json(ctx, { kind: 'nodata', read: prep.read, why: prep.why, range: prep.range, used: null, left: lcLeft(st) });
@@ -712,10 +777,11 @@ async function lcRoute(ctx, s, ip) {
     // take a check, then reserve its worst-case cost; if the caps have no room for a free one, try a paid one (a paid check only needs the all-checks cap)
     let kind = await lcTake(env, s, st), rs = null;
     if (!kind) return json(ctx, { error: 'none', left: lcLeft(await lcState(env, s)) }, 402);
-    rs = await lcReserve(env, kind);
+    const hold = LC_RESERVE + (images ? images.length : 0) * LC_IMG_RESERVE;
+    rs = await lcReserve(env, kind, hold);
     if (!rs && kind === 'free') {
       await lcUndo(env, s, st, kind); st.free = 0;
-      kind = await lcTake(env, s, st, ['paid']); rs = kind ? await lcReserve(env, kind) : null;
+      kind = await lcTake(env, s, st, ['paid']); rs = kind ? await lcReserve(env, kind, hold) : null;
     }
     if (!rs) { if (kind) await lcUndo(env, s, st, kind); const l = await lcState(env, s); console.log('lc: no room under the spend caps'); return json(ctx, { error: 'paused', left: lcLeft(l) }, 402); }
     let out;
@@ -727,9 +793,10 @@ async function lcRoute(ctx, s, ip) {
       if (e instanceof LcError) return json(ctx, { error: e.code, used: back ? null : kind, left: lcLeft(await lcState(env, s)) }, e.status);
       throw e;
     }
-    await lcSettle(env, rs, out.cost); await lcKeep(env, s, text, prep); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length);
-    const { cost, usage, unverified, ...pub } = out;
-    return json(ctx, { ...pub, used: kind, left: lcLeft(await lcState(env, s)) });
+    await lcSettle(env, rs, out.cost); await lcKeep(env, s, text, prep, out); await lcNote(env, out, prep);
+    const rid = await lcShareSave(env, s, out); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.result.flags.length);
+    const { cost, usage, note, ...pub } = out;                                // the note never leaves the Worker
+    return json(ctx, { ...pub, rid, used: kind, left: lcLeft(await lcState(env, s)) });
   }
   return json(ctx, { error: 'not-found' }, 404);
 }

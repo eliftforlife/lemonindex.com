@@ -1,0 +1,12 @@
+/* 12-02 Listing Checker card on year pages (lck_card.py LCK_YEAR_HTML): the same gray picture card as the page's other cards (hub.css .mhc) */
+.lcy-w{min-width:0;margin:0;padding:0}
+.lcy-w:not(.mhb-i){margin:14px 0}
+.lcy{display:flex;align-items:center;gap:10px;box-sizing:border-box;width:100%;min-height:112px;padding:0 0 0 20px;border-radius:22px;background:#f5f5f7;color:#1d1d1f;text-decoration:none;overflow:hidden}
+.lcy:hover{background:#ececf0;color:#1d1d1f;text-decoration:none}
+.lcy:focus-visible{outline:3px solid var(--lemon,#ffd400);outline-offset:2px}
+.lcy-t{flex:1;min-width:0;display:grid;gap:4px;padding:14px 0}
+.lcy-t b{margin:0;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:inherit}
+.lcy-t small{font-size:13.5px;line-height:1.35;color:#6e6e73}
+.lcy-p{flex:none;display:flex;align-items:center;justify-content:center;width:38%;max-width:170px;align-self:stretch}
+.lcy-p img{display:block;width:76px;height:76px;object-fit:contain;margin:0}
+@media (max-width:380px){.lcy-t b{font-size:19px}.lcy{padding-left:16px}}

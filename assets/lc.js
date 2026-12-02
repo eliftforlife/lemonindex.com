@@ -1,16 +1,23 @@
-// 12-02 Listing Check page (/listing-check/, built by listing_data.py). Talks to the lemon-store Worker (/lc/me, /lc/check, /lc/buy,
-// /auth/start) with the same sign-in token the checklist pages keep in localStorage (li-store-token). Every string from the server or the
-// ad is escaped (esc) before it touches the page: the AI's text is plain text, never HTML.
+// 12-02 Listing Checker page (/listing-check/, built by listing_data.py). Talks to the lemon-store Worker (/lc/me, /lc/read, /lc/check, /lc/buy,
+// /lc/share, /lc/r, /auth/start) with the same sign-in token the checklist pages keep in localStorage (li-store-token). Every string from the
+// server, the ad or a shared result is escaped (esc) before it touches the page: the AI's text is plain text, never HTML.
+// v2 (12-02): paste the listing and/or add up to 3 screenshots of the same car; the car's year, model, engine, miles and price are fields the
+// shopper confirms (pre-filled from pasted text by /lc/read: code only, free). Result: answer first (verdict, price, what to offer), details
+// on tap. Round 2: share links (/listing-check/r/#<id>, read-only, built by the same code with cfg.mode = 'shared').
 (function () {
   'use strict';
   var CFG = JSON.parse(document.getElementById('lc-cfg').textContent), API = CFG.api;
   var body = document.getElementById('lc-body'), acc = document.getElementById('lc-acc');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]; }); };
-  var $ = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
-  var mi = function (n) { return Math.round(n).toLocaleString('en-US') + ' mi'; };
+  var num = function (n) { return typeof n === 'number' && isFinite(n) ? n : 0; };
+  var $ = function (n) { return '$' + Math.round(num(n)).toLocaleString('en-US'); };
+  var mi = function (n) { return Math.round(num(n)).toLocaleString('en-US') + ' mi'; };
+  var K = function (n) { n = num(n); return n >= 1000 ? Math.round(n / 1000) + 'K' : String(n); };
+  var rng = function (a, b) { return a === b ? $(a) : $(a) + '–' + $(b); };
+  var cap1 = function (s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
   var ls = {get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
     del: function (k) { try { localStorage.removeItem(k); } catch (e) {} }};
-  var TK = 'li-store-token', DRAFT = 'li-lc-draft', MAX = 4000;
+  var TK = 'li-store-token', DRAFT = 'li-lc-draft', LEFT = 'li-lc-left', MAX = 4000, IMG_MAX = 2 * 1024 * 1024, IMG_SIDE = 1600, IMG_N = 3;
   function token() { try { var t = JSON.parse(ls.get(TK) || 'null'); return t && t.t && t.exp * 1000 > Date.now() ? t.t : null; } catch (e) { return null; } }
   function api(method, path, data) {
     var h = {}, t = token(); if (t) h.Authorization = 'Bearer ' + t; if (data !== undefined) h['Content-Type'] = 'application/json';
@@ -18,22 +25,36 @@
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (r.status === 401 && t) ls.del(TK); j._s = r.status; return j; }); })
       .catch(function () { return {_s: 0, error: 'offline'}; });
   }
-  var ME = null;
-  function leftLine(L) {
-    if (!L) return '';
-    var t = (L.free || 0) + (L.credits || 0);
-    return '<span class="left">' + t + ' check' + (t === 1 ? '' : 's') + ' left</span>' + (L.free && L.credits ? ' <span>(' + L.free + ' free)</span>' : '');
+  var site = {};
+  function siteJson(path) {             // our public data files (same origin): the model list and a model's engines
+    if (!site[path]) site[path] = fetch(path, {credentials: 'omit'}).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return site[path];
   }
-  function setAcc() { acc.textContent = ME ? ((ME.free || 0) + (ME.credits || 0)) + ' checks left' : 'Sign in'; }
+  var ME = null;
+  function total(L) { return L ? (L.free || 0) + (L.credits || 0) : 0; }
+  function leftLine(L) { if (!L) return ''; var t = total(L); return '<span class="left">' + t + ' check' + (t === 1 ? '' : 's') + ' left</span>'; }
+  function setAcc() {
+    acc.textContent = ME ? total(ME) + ' checks left' : 'Sign in';
+    if (ME) ls.set(LEFT, String(total(ME)));               // the Listing Checker cards on other pages show this (no extra request there)
+  }
+  // (i) tips: one tap opens a short plain line under the row
+  function tip(t) { return '<button type="button" class="i" aria-label="What this means" data-tip="' + esc(t) + '">i</button>'; }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('button.i'); if (!b) return;
+    var box = b.closest('.tipbox') || b.parentNode, n = box.querySelector('.tipx');
+    if (n && n.getAttribute('data-for') === b.getAttribute('data-tip')) { n.remove(); return; }
+    if (n) n.remove();
+    var s = document.createElement('p'); s.className = 'tipx'; s.setAttribute('data-for', b.getAttribute('data-tip')); s.textContent = b.getAttribute('data-tip');
+    var at = box.querySelector('.two'); if (at) at.insertAdjacentElement('afterend', s); else box.appendChild(s);
+  });
 
-  // ---------------------------------------------------------------- screens
-  var WHAT = [['Is the price fair?', 'Compared with our price ranges for that year and mileage.'], ['What breaks at this mileage', 'The parts owners report failing, and what the fix costs.'],
-    ['Recalls', 'Every recall for that model year.'], ['What to ask the seller', 'Questions about that car’s known problems, plus red flags in the ad.']];
+  // ---------------------------------------------------------------- signed out
+  var WHAT = [['Is the price fair?', 'Our price range for that year and mileage.'], ['What to offer', 'An opening offer and a walk-away number.'],
+    ['What’s due at that mileage', 'And what it costs if it wasn’t done.'], ['What to ask the seller', 'Questions about that car’s known problems.']];
   function whatList() { return '<ul class="what">' + WHAT.map(function (w, i) { return '<li><span class="n">' + (i + 1) + '</span><div><b>' + w[0] + '</b><span>' + w[1] + '</span></div></li>'; }).join('') + '</ul>'; }
-
   function signedOut(msg) {
-    body.innerHTML = '<div class="cd">' + whatList() + '</div><div class="cd"><form id="sf" autocomplete="on"><b style="display:block;font-size:19px;margin-bottom:4px">Sign up free to run 5 checks</b>' +
-      '<p class="note" style="margin:0 0 12px">We email you a sign-in link. No password, no spam.</p><input class="lc-in" name="email" type="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" aria-label="Email">' +
+    body.innerHTML = '<div class="cd">' + whatList() + '</div><div class="cd"><form id="sf" autocomplete="on"><b style="display:block;font-size:19px;margin-bottom:4px">Get 5 free listing checks</b>' +
+      '<p class="note" style="margin:0 0 12px">Sign up with your email. No password, no spam.</p><input class="lc-in" name="email" type="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" aria-label="Email">' +
       '<button class="btn" type="submit">Email me a sign-in link</button><p class="note">By creating an account you agree to the <a href="/terms/">Terms</a>.</p>' + (msg ? '<p class="err">' + esc(msg) + '</p>' : '') + '</form></div>';
     document.getElementById('sf').onsubmit = function (e) {
       e.preventDefault(); var em = this.email.value.trim(), b = this.querySelector('button'); b.disabled = true;
@@ -45,23 +66,133 @@
     };
   }
 
+  // ---------------------------------------------------------------- the form: the listing (text and/or up to 3 screenshots) + the car's fields
+  var S;
+  function fresh() { return {imgs: [], text: '', f: {year: '', model: '', trim: '', miles: '', price: ''}, dirty: {}, filled: false}; }
+  S = fresh();
+  try { var d0 = JSON.parse(ls.get(DRAFT) || 'null'); if (d0 && typeof d0 === 'object') { S.text = String(d0.text || '').slice(0, MAX); if (d0.f) for (var k0 in S.f) if (d0.f[k0] != null) S.f[k0] = String(d0.f[k0]).slice(0, 40); } } catch (e) {}
+  function saveDraft() { ls.set(DRAFT, JSON.stringify({text: S.text, f: S.f})); }
+  var digits = function (v) { return String(v || '').replace(/[^0-9]/g, '').slice(0, 7); };
+  var commas = function (v) { var d = digits(v); return d ? Number(d).toLocaleString('en-US') : ''; };
+  // a pasted link: we never open links (Facebook needs a login; Craigslist, Autotrader and Cars.com don't allow automated fetching)
+  var LINK = /\b(?:https?:\/\/|www\.)\S+|\b(?:facebook|fb|craigslist|autotrader|cars|cargurus|offerup|carvana|carmax)\.com\b/i;
+  // our engine labels are long ("2.5L V6 4GR-FSE (IS 250, direct injection)"); the box gets the short name the Worker matches: "IS 250" or "2.5L V6 4GR-FSE"
+  function shortEng(l) { var m = /\(([^,)]+)/.exec(l); return (m && /\d/.test(m[1]) && m[1].trim().length <= 14 ? m[1].trim() : String(l).split('(')[0].trim()).slice(0, 40); }
   function form(note, err) {
-    var L = ME, none = !(L.free || L.credits) || L.paused === 'all';
-    var draft = ls.get(DRAFT) || '';
-    body.innerHTML = (note || '') + '<div class="cd"><label for="ad" style="display:block;font-weight:700;margin-bottom:8px">Paste the whole ad</label>' +
-      '<textarea id="ad" class="lc-ta" maxlength="' + MAX + '" placeholder="2016 Honda Accord EX, 98,000 miles, $13,500. One owner, runs great…">' + esc(draft) + '</textarea>' +
-      '<p class="note keep">We keep the year, miles and price (never names, phone numbers or VINs) to improve price estimates. <a href="/privacy/#listing-checks">Privacy</a></p>' +
-      '<div class="lc-row"><span>' + leftLine(L) + '</span><span id="cnt" class="num"></span></div>' +
-      (none ? buyBox(L) : '<button class="btn" id="go" type="button">Check this ad</button>') + (err ? '<p class="err">' + esc(err) + '</p>' : '') + '</div>' +
-      (none ? '' : '<p class="note">Include the year, make, model, miles and price. A check is only used when we have data for the car.</p>');
-    var ta = document.getElementById('ad'), cnt = document.getElementById('cnt');
-    var upd = function () { cnt.textContent = ta.value.length > MAX - 500 ? ta.value.length + ' / ' + MAX : ''; ls.set(DRAFT, ta.value); };
-    ta.oninput = upd; upd();
-    var go = document.getElementById('go'); if (go) go.onclick = function () { run(ta.value); };
-    wireBuy();
+    var L = ME, none = !(L.free || L.credits) || L.paused === 'all', yNow = new Date().getFullYear() + 1, yo = '<option value="">Year</option>';
+    for (var y = yNow; y >= 1990; y--) yo += '<option' + (String(y) === S.f.year ? ' selected' : '') + '>' + y + '</option>';
+    body.innerHTML = (note || '') + '<div class="cd">' +
+      '<label for="ad" class="lab">Paste the listing</label>' +
+      '<textarea id="ad" class="lc-ta" maxlength="' + MAX + '" placeholder="2016 Honda Accord EX, 98,000 miles, $13,500. One owner, runs great…">' + esc(S.text) + '</textarea>' +
+      '<p class="note hint" id="urlhint" hidden>We can’t open links. Paste the text or add screenshots.</p>' +
+      '<div class="shots" id="shots"></div>' +
+      '<label class="btn ghost addimg"><input type="file" id="img" accept="image/jpeg,image/png,image/webp" multiple hidden><span id="addimg">+ Add screenshots</span></label>' +
+      '<p class="note keep">Up to 3 screenshots of the same car.</p></div>' +
+      '<div class="cd"><p class="lab" style="margin:0 0 2px">The car</p><p class="note" style="margin:0 0 12px" id="filled">' + (S.filled ? 'Filled in from the listing. Check it’s right.' : 'Fill in what the listing says.') + '</p>' +
+      '<div class="fg">' +
+      '<label class="fl wide"><span>Make and model</span><select id="f-model" class="lc-in"><option value="">Loading…</option></select></label>' +
+      '<label class="fl"><span>Year</span><select id="f-year" class="lc-in">' + yo + '</select></label>' +
+      '<label class="fl"><span>Trim or engine <em>optional</em></span><input id="f-trim" class="lc-in" maxlength="40" list="engs" placeholder="e.g. IS 250, 2.4L" value="' + esc(S.f.trim) + '" autocomplete="off"><datalist id="engs"></datalist></label>' +
+      '<label class="fl"><span>Miles</span><input id="f-miles" class="lc-in num" inputmode="numeric" maxlength="9" placeholder="186,000" value="' + esc(commas(S.f.miles)) + '" required></label>' +
+      '<label class="fl"><span>Asking price</span><span class="pre"><i>$</i><input id="f-price" class="lc-in num" inputmode="numeric" maxlength="9" placeholder="3,500" value="' + esc(commas(S.f.price)) + '"></span></label>' +
+      '</div>' +
+      (none ? buyBox(L) : '<button class="btn" id="go" type="button">Check this listing</button><p class="note" id="need"></p>') + (err ? '<p class="err">' + esc(err) + '</p>' : '') +
+      '<div class="lc-row"><span>' + leftLine(L) + '</span><span>Only used when we have data for the car</span></div></div>';
+    var ta = document.getElementById('ad'), go = document.getElementById('go'), need = document.getElementById('need'), hint = document.getElementById('urlhint');
+    var F = {year: document.getElementById('f-year'), model: document.getElementById('f-model'), trim: document.getElementById('f-trim'), miles: document.getElementById('f-miles'), price: document.getElementById('f-price')};
+    var ready = function () {
+      var miss = [];
+      if (!S.f.model) miss.push('make and model'); if (!S.f.year) miss.push('year'); if (!digits(S.f.miles)) miss.push('miles');
+      if (ta.value.trim().length < 25 && !S.imgs.length) miss.push('the listing text or a screenshot');
+      if (go) { go.disabled = !!miss.length; need.textContent = miss.length ? 'Add ' + miss.join(', ') + '.' : ''; }
+      return !miss.length;
+    };
+    var timer = null, lastRead = '';
+    var readIt = function () {
+      var t = ta.value.trim(); if (t.length < 25 || t === lastRead) return; lastRead = t;
+      api('POST', '/lc/read', {text: t}).then(function (j) {
+        if (j._s !== 200) return;
+        var put = function (k, v) { if (v == null || v === '' || S.dirty[k]) return; S.f[k] = String(v); };
+        put('year', j.year); put('model', j.model); put('miles', j.miles); put('price', j.price);
+        if (j.engine && !S.dirty.trim) put('trim', shortEng(j.engine));
+        S.filled = true; saveDraft();
+        F.year.value = S.f.year; F.miles.value = commas(S.f.miles); F.price.value = commas(S.f.price); F.trim.value = S.f.trim;
+        if (F.model.options.length > 1) F.model.value = S.f.model;
+        document.getElementById('filled').textContent = 'Filled in from the listing. Check it’s right.';
+        engines(); ready();
+      });
+    };
+    ta.oninput = function () { S.text = ta.value; hint.hidden = !LINK.test(ta.value); saveDraft(); clearTimeout(timer); timer = setTimeout(readIt, 600); ready(); };
+    hint.hidden = !LINK.test(ta.value);
+    Object.keys(F).forEach(function (k) {
+      F[k].addEventListener(k === 'year' || k === 'model' ? 'change' : 'input', function () {
+        S.dirty[k] = true; S.f[k] = k === 'miles' || k === 'price' ? digits(F[k].value) : F[k].value;
+        if (k === 'miles' || k === 'price') F[k].value = commas(F[k].value);
+        if (k === 'year' || k === 'model') engines();
+        saveDraft(); ready();
+      });
+    });
+    // the model list (our index rows: [id, name, brand, first year, last year, ...]) grouped by brand
+    siteJson('/listing-check/d/index.json').then(function (idx) {
+      if (!idx) { F.model.innerHTML = '<option value="">Couldn’t load the list</option>'; return; }
+      var by = {}; idx.models.forEach(function (r) { (by[r[2]] = by[r[2]] || []).push(r); });
+      var h = '<option value="">Choose…</option>';
+      Object.keys(by).sort().forEach(function (b) {
+        h += '<optgroup label="' + esc(b) + '">' + by[b].sort(function (a, c) { return a[1] < c[1] ? -1 : 1; }).map(function (r) { return '<option value="' + esc(r[0]) + '">' + esc(r[1]) + '</option>'; }).join('') + '</optgroup>';
+      });
+      F.model.innerHTML = h; F.model.value = S.f.model; engines(); ready();
+    });
+    function engines() {                  // the trim box suggests this generation's engines (our list)
+      var dl = document.getElementById('engs'); if (!dl) return; dl.innerHTML = '';
+      if (!S.f.model || !S.f.year) return;
+      siteJson('/listing-check/d/' + S.f.model.replace(/[^A-Za-z0-9-]/g, '_') + '.json').then(function (M) {
+        var y = +S.f.year, gs = (M && M.v2 && M.v2.gens) || {};
+        Object.keys(gs).forEach(function (g) { if (gs[g].y[0] <= y && y <= gs[g].y[1]) dl.innerHTML = Object.keys(gs[g].eng).map(function (k) { return '<option value="' + esc(shortEng(gs[g].eng[k])) + '">' + esc(gs[g].eng[k]) + '</option>'; }).join(''); });
+      });
+    }
+    // up to 3 screenshots, each shrunk to ~1600 px on the long side as a JPEG before it leaves the phone (smaller upload, fewer image tokens)
+    var shots = document.getElementById('shots'), pick = document.getElementById('img');
+    var showShots = function (msg) {
+      shots.innerHTML = S.imgs.map(function (im, i) { return '<span class="sh"><img src="' + esc(im.url) + '" alt="Screenshot ' + (i + 1) + '"><button type="button" class="x" data-rm="' + i + '" aria-label="Remove screenshot ' + (i + 1) + '">×</button></span>'; }).join('') + (msg || '');
+      document.getElementById('addimg').textContent = S.imgs.length >= IMG_N ? '3 of 3 screenshots' : S.imgs.length ? '+ Add another (' + S.imgs.length + ' of 3)' : '+ Add screenshots';
+      pick.disabled = S.imgs.length >= IMG_N; pick.parentNode.classList.toggle('off', S.imgs.length >= IMG_N);
+      Array.prototype.forEach.call(shots.querySelectorAll('[data-rm]'), function (b) { b.onclick = function () { S.imgs.splice(+b.getAttribute('data-rm'), 1); showShots(); ready(); }; });
+    };
+    showShots();
+    pick.onchange = function () {
+      var files = Array.prototype.slice.call(this.files || [], 0, IMG_N - S.imgs.length); this.value = '';
+      if (!files.length) return;
+      if (files.some(function (f) { return !/^image\/(jpeg|png|webp)$/.test(f.type); })) return showShots('<p class="err">Use JPG, PNG or WebP screenshots.</p>');
+      showShots('<p class="note"><span class="ld"></span>Getting the screenshots ready…</p>');
+      Promise.all(files.map(shrink)).then(function (ims) {
+        ims.forEach(function (im) { if (S.imgs.length < IMG_N) S.imgs.push({type: im.type, data: im.data, url: 'data:' + im.type + ';base64,' + im.data}); });
+        showShots(); ready();
+      }).catch(function () { showShots('<p class="err">One screenshot didn’t load. Try another.</p>'); ready(); });
+    };
+    if (go) go.onclick = function () { if (ready()) run(); };
+    wireBuy(); ready();
+    if (S.text && !S.filled) readIt();
+  }
+  function shrink(file) {
+    return new Promise(function (ok, no) {
+      var url = URL.createObjectURL(file), im = new Image();
+      im.onload = function () {
+        URL.revokeObjectURL(url);
+        var s = Math.min(1, IMG_SIDE / Math.max(im.naturalWidth, im.naturalHeight)), w = Math.max(1, Math.round(im.naturalWidth * s)), h = Math.max(1, Math.round(im.naturalHeight * s));
+        var c = document.createElement('canvas'); c.width = w; c.height = h;
+        var x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.drawImage(im, 0, 0, w, h);
+        for (var q = 0.85; q >= 0.45; q -= 0.1) {
+          var data = c.toDataURL('image/jpeg', q).split(',')[1];
+          if (data && data.length * 3 / 4 <= IMG_MAX) return ok({type: 'image/jpeg', data: data});
+        }
+        no(new Error('big'));
+      };
+      im.onerror = function () { URL.revokeObjectURL(url); no(new Error('load')); };
+      im.src = url;
+    });
   }
   function buyBox(L) {
-    var why = L.paused === 'all' ? 'Listing Check is paused for the rest of the month. Your checks are saved.' : L.paused === 'month' ? 'Free checks are paused until next month.' : L.paused === 'day' ? 'Free checks are back tomorrow.' : 'You’ve used your free checks.';
+    var why = L.paused === 'all' ? 'The Listing Checker is paused for the rest of the month. Your checks are saved.' : L.paused === 'month' ? 'Free checks are paused until next month.' : L.paused === 'day' ? 'Free checks are back tomorrow.' : 'You’ve used your free checks.';
     if (L.paused === 'all') return '<p class="note" style="color:var(--ink);font-weight:600">' + why + '</p>';
     return '<p class="note" style="color:var(--ink);font-weight:600">' + why + '</p><button class="btn y" id="buy" type="button">Get 20 checks for $5</button><p class="note">One-time payment. Checks never expire.</p>';
   }
@@ -76,90 +207,195 @@
     };
   }
 
-  var ERR = {short: 'Paste more of the ad: the year, make, model, miles and price.', long: 'That’s too long. Paste just the ad (up to 4,000 characters).',
+  var ERR = {short: 'Paste more of the listing, or add a screenshot.', long: 'That’s too long. Paste just the listing (up to 4,000 characters).',
+    fields: 'Check the year, model and miles.', image: 'A screenshot didn’t work. Use up to 3 JPG or PNG screenshots under 2 MB each.',
     busy: 'Too many checks at once. Wait a few minutes.', 'free-limit': 'Free checks are limited for now. Try again tomorrow, or get a pack of 20 for $5.', timeout: 'That took too long. Try again in a minute.', upstream: 'Something went wrong on our side. Try again in a minute.',
-    format: 'Something went wrong on our side.', cut: 'Something went wrong on our side.', refused: 'We couldn’t check this ad.',
-    offline: 'You seem to be offline.', 'not-configured': 'Listing Check is being set up. Try again later.', data: 'Our data didn’t load. Try again in a minute.'};
-  function run(text) {
-    text = String(text || '').trim();
-    body.innerHTML = '<div class="cd"><span class="ld"></span>Checking the ad against our data… about 15 seconds.</div>';
+    format: 'Something went wrong on our side.', cut: 'Something went wrong on our side.', refused: 'We couldn’t check this listing.',
+    offline: 'You seem to be offline.', 'not-configured': 'The Listing Checker is being set up. Try again later.', data: 'Our data didn’t load. Try again in a minute.'};
+  function run() {
+    var text = String(S.text || '').trim(), car = {year: +S.f.year, model: S.f.model, trim: S.f.trim.trim(), miles: +digits(S.f.miles), price: digits(S.f.price) ? +digits(S.f.price) : null};
+    body.innerHTML = '<div class="cd"><span class="ld"></span>Checking the listing against our data… about 15 seconds.</div>';
     window.scrollTo(0, 0);
-    api('POST', '/lc/check', {text: text}).then(function (j) {
+    var req = {text: text, car: car}; if (S.imgs.length) req.images = S.imgs.map(function (im) { return {type: im.type, data: im.data}; });
+    api('POST', '/lc/check', req).then(function (j) {
       if (j.left) { ME.free = j.left.free; ME.credits = j.left.credits; ME.paused = j.left.paused; setAcc(); }
       if (j._s === 401) { ME = null; setAcc(); return signedOut('Your sign-in expired. Sign in again.'); }
-      if (j._s === 402) return form('', j.used ? 'Listing Check is paused right now. A check was used for this try: email us if that’s not fair.' : '');
+      if (j._s === 402) return form('', j.used ? 'The Listing Checker is paused right now. A check was used for this try: email us if that’s not fair.' : '');
       if (j._s !== 200) return form('', (ERR[j.error] || ERR.upstream) + (j.used ? ' This used a check: email us if that’s not fair.' : j.error && j.error !== 'busy' && j.error !== 'short' && j.error !== 'long' ? ' Your check wasn’t used.' : ''));
       if (j.kind === 'nodata') return noData(j);
-      ls.del(DRAFT); result(j);
+      S = fresh(); ls.del(DRAFT); result(j, false);
     });
   }
-
-  function readLine(r) {
-    var bits = [r.car ? '<b>' + esc((r.year || '') + ' ' + r.car) + '</b>' : '<b>No car found</b>'];
-    if (r.miles != null) bits.push(mi(r.miles)); if (r.price != null) bits.push($(r.price)); if (r.seller) bits.push(r.seller === 'dealer' ? 'dealer' : 'private seller');
-    return '<p class="read">We read: ' + bits.join(' · ') + '</p>';
-  }
   function noData(j) {
-    var r = j.read, why = j.why === 'car' ? 'We couldn’t match this ad to a car we cover. Make sure it has the year, make and model.'
-      : j.why === 'year' ? 'We found the ' + esc(r.car) + ' but no model year. Add the year to the ad.'
-      : 'We don’t have data for the ' + esc((r.year || '') + ' ' + r.car) + (j.range ? ' (we cover ' + j.range[0] + '–' + j.range[1] + ')' : '') + '.';
-    body.innerHTML = readLine(r) + '<div class="cd"><b style="font-size:19px">We don’t have data for this car yet</b><p class="note" style="color:var(--ink2)">' + why + ' No check was used.</p>' +
-      '<button class="btn ghost" id="again" type="button">Edit the ad</button></div>';
+    var r = j.read, why = j.why === 'car' ? 'Pick the make and model from the list.'
+      : j.why === 'year' ? 'Add the year.'
+      : 'We cover the ' + esc(r.car) + (j.range ? ' from ' + j.range[0] + ' to ' + j.range[1] : '') + '.';
+    body.innerHTML = '<div class="cd"><b style="font-size:19px">No data for ' + esc(r.car ? (r.year || '') + ' ' + r.car : 'this car') + ' yet</b><p class="note" style="color:var(--ink2)">' + why + ' No check was used.</p>' +
+      '<button class="btn ghost" id="again" type="button">Edit the listing</button></div>';
     document.getElementById('again').onclick = function () { form(); };
   }
 
-  var VERD = {'far-below': ['bad', 'Far below our price range'], below: ['mid', 'Below our price range'], 'fair-private': ['good', 'Fair price'], 'fair-dealer': ['good', 'Fair dealer price'],
-    'a-bit-high': ['mid', 'A bit high'], high: ['bad', 'Priced high'], 'no-price': ['mid', 'No price in the ad'], 'no-data': ['mid', 'No price data for this year']};
-  // 12-02: asking prices in other ads people checked for this car and mileage band (the Worker sends them only at 10+ ads). Asking, not sold.
-  function asksLine(a, r) {
-    if (!a || !(a.n >= 10)) return '';
-    var h = '<div class="asks"><p class="num">Asking prices in ' + esc(a.n) + ' ads people checked (' + esc(a.band) + '): ' + $(a.q1) + '–' + $(a.q3) + ' for the middle half, ' + $(a.median) + ' typical. Asking prices, not what the cars sold for.</p>';
-    if (a.pct != null && r.price != null) {
-      var p = Math.round(a.pct);
-      h += '<p class="cmp">' + (Math.abs(p) < 2 ? 'This ask is about the same as other ads we’ve seen for this car and mileage.' : 'This ask is ' + Math.abs(p) + '% ' + (p > 0 ? 'above' : 'below') + ' other ads we’ve seen for this car and mileage.') + '</p>';
-    }
-    return h + '</div>';
+  // ---------------------------------------------------------------- the result: one answer at the top, everything else one tap away
+  function verdictOf(pc, r) {             // the chip: from our price check (code), never the AI
+    var v = pc.verdict;
+    if (v === 'far-below' || v === 'below') return ['good', 'Good deal if it checks out'];
+    if (v === 'fair-private') return ['good', 'Fair price'];
+    if (v === 'fair-dealer') return r.seller === 'dealer' ? ['good', 'Fair dealer price'] : ['mid', 'Priced like a dealer'];
+    if (v === 'a-bit-high') return ['mid', 'A bit high'];
+    if (v === 'high') return ['bad', 'Overpriced'];
+    if (v === 'no-price') return ['mid', 'No price in the listing'];
+    return ['mid', 'No price data for this year'];
   }
-  function moneyBlock(r, pc, a) {
-    var v = pc.verdict === 'fair-dealer' && r.seller !== 'dealer' ? ['mid', 'Priced like a dealer'] : VERD[pc.verdict] || VERD['no-data'];   // a private seller asking dealer money
-    var head = '<p class="vw ' + v[0] + '">' + v[1] + '</p>' + (r.price != null ? '<p class="ask num">' + $(r.price) + '<small>asking</small></p>' : '');
-    if (!pc.private_party) return '<div class="cd money">' + head + asksLine(a, r) + '</div>';
-    var pl = pc.private_party[0], ph = pc.private_party[1], dl = pc.dealer[0], dh = pc.dealer[1], p = r.price;
+  function priceLine(pc, p) {             // one short line from our numbers
+    if (!pc.private_party || p == null) return '';
+    var pl = pc.private_party[0], ph = pc.private_party[1], dh = pc.dealer[1];
+    if (p < pl) return $(pl - p) + ' under our lowest private-seller price';
+    if (p <= ph) return 'Inside our private-seller range';
+    if (p <= dh) return 'In our dealer range, above private-seller prices';
+    return $(p - dh) + ' over our highest dealer price';
+  }
+  function moneyBlock(r, pc) {
+    var v = verdictOf(pc, r), p = r.price;
+    var h = '<span class="chip big ' + v[0] + '">' + v[1] + '</span>' + (p != null ? '<p class="ask num">' + $(p) + '<small>asking</small></p>' : '');
+    if (!pc.private_party) return '<div class="cd money">' + h + '</div>';
+    var pl = pc.private_party[0], ph = pc.private_party[1], dl = pc.dealer[0], dh = pc.dealer[1];
     var lo = Math.min(pl, p != null ? p : pl) * 0.9, hi = Math.max(dh, p != null ? p : dh) * 1.08, X = function (n) { return ((n - lo) / (hi - lo) * 100).toFixed(1) + '%'; };
-    var bar = '<div class="bar" aria-hidden="true"><div class="tr"></div><div class="pv" style="left:' + X(pl) + ';width:calc(' + X(ph) + ' - ' + X(pl) + ')"></div>' +
+    h += '<div class="bar" aria-hidden="true"><div class="tr"></div><div class="pv" style="left:' + X(pl) + ';width:calc(' + X(ph) + ' - ' + X(pl) + ')"></div>' +
       '<div class="dl" style="left:' + X(dl) + ';width:calc(' + X(dh) + ' - ' + X(dl) + ')"></div>' + (p != null ? '<div class="mk" style="left:' + X(p) + '"></div>' : '') + '</div>';
-    var leg = '<div class="leg num"><span><i style="background:#9fd7b0"></i>Private seller ' + $(pl) + '–' + $(ph) + '<em class="est">EST</em></span><span><i style="background:#b9c7da"></i>Dealer ' + $(dl) + '–' + $(dh) + '<em class="est">EST</em></span></div>';
-    var info = '<details class="info"><summary>Where these prices come from</summary><p>Lemon Index estimates for a ' + esc(r.year + ' ' + r.car) + ' with ' + esc(pc.miles_band) +
-      (pc.miles_known ? '' : ' (the ad had no miles, so this uses the typical miles for that year)') + (pc.rare_band ? ' (that mileage is rare for this year, so this is the closest band we have)' : '') +
-      '. AI estimates for average condition, clean title, automatic: not listings or an appraisal. Check local listings and get an inspection.</p></details>';
-    return '<div class="cd money">' + head + bar + leg + asksLine(a, r) + info + '</div>';
+    h += '<div class="leg num"><span><i style="background:#9fd7b0"></i>Private ' + rng(pl, ph) + '</span><span><i style="background:#b9c7da"></i>Dealer ' + rng(dl, dh) + '</span><em class="est">EST</em></div>';
+    var pline = priceLine(pc, p);
+    if (pline) h += '<p class="one">' + esc(pline) + '</p>';
+    h += '<details class="info"><summary>Where these prices come from</summary><p>Our estimates for a ' + esc(r.year + ' ' + r.car) + ' with ' + esc(pc.miles_band) +
+      (pc.miles_known ? '' : ' (no miles given, so this uses the typical miles for that year)') + (pc.rare_band ? ' (rare mileage for this year, so the closest band we have)' : '') +
+      '. AI estimates for average condition, clean title, automatic. Not listings or an appraisal.</p></details>';
+    return '<div class="cd money">' + h + '</div>';
+  }
+  var OFFER_SAY = {over: 'Priced above what it’s worth with these costs.', inside: 'Start at what it’s worth as-is.', under: 'Start with the listing’s repairs taken off.', 'no-price': 'Our numbers for this car as-is.'};
+  function offerBlock(o) {
+    if (!o) return '';
+    var steps = (o.steps || []).map(function (s) {
+      if (s.k === 'range') return '<li><span>Our private-seller price at ' + esc(s.band) + '</span><b class="num">' + rng(s.lo, s.hi) + '</b></li>';
+      if (s.k === 'fix') return '<li><span>' + esc(s.name || 'Listed repair') + ' <small>(listed)</small></span><b class="num neg">−' + $(s.amt) + '</b></li>';
+      if (s.k === 'fix-unpriced') return '<li class="dim"><span>' + esc(s.name || 'Other repair') + ' <small>(no estimate)</small></span><b class="num">–</b></li>';
+      if (s.k === 'maint') return '<li><span>' + esc(s.name) + ' <small>(due at ' + K(s.at) + ')</small></span><b class="num neg">−' + $(s.amt) + '</b></li>';
+      if (s.k === 'asis') return '<li class="tot"><span>Worth as-is</span><b class="num">' + rng(s.lo, s.hi) + '</b></li>';
+      return '';
+    }).join('');
+    var under = o.kind === 'under' && o.off_ad ? '<li class="tot"><span>Asking minus the listed repairs</span><b class="num">' + $(o.open) + '</b></li>' : '';
+    var how = '<details class="info"><summary>How we got these numbers</summary><ul class="math">' + steps + under + '</ul><p>Repair costs: the middle of our estimate (AI estimate, not a quote). Got receipts for the maintenance? Add it back.</p></details>';
+    if (o.kind === 'project') return '<div class="cd offer"><p class="lab">What to offer</p><p class="one">The repairs cost about what the car is worth. Only as a project.</p>' + how + '</div>';
+    return '<div class="cd offer tipbox"><p class="lab">What to offer</p><div class="two"><div><span>Open at ' + tip('Your first offer. Start here and let the seller come up.') + '</span><b class="num">' + $(o.open) + '</b></div>' +
+      '<div><span>Walk away above ' + tip('The most to pay. Above this, the repairs and overdue maintenance cost more than the price saves.') + '</span><b class="num">' + $(o.walk) + '</b></div></div>' +
+      '<p class="one">' + esc(o.kind === 'under' && !o.off_ad ? 'Already under what it’s worth as-is.' : OFFER_SAY[o.kind] || '') + '</p>' + how + '</div>';
+  }
+  // compact rows: name + small tag on the left, cost on the right; the detail line is muted
+  function row(name, sub, tag, c, diy) {
+    return '<li><div><b>' + esc(name) + '</b>' + (tag ? '<em class="doc">' + tag + '</em>' : '') + (sub ? '<small>' + sub + '</small>' : '') + '</div>' +
+      '<span class="rc">' + (c ? '<b class="num">' + rng(c.lo, c.hi) + '</b>' : '<small>No estimate</small>') + (diy ? '<a href="' + esc(diy) + '">DIY</a>' : '') + '</span></li>';
+  }
+  function totalRow(label, list) {
+    var lo = 0, hi = 0, n = 0, none = 0;
+    list.forEach(function (x) { if (x.cost) { lo += num(x.cost.lo); hi += num(x.cost.hi); n++; } else none++; });
+    if (!n) return '';
+    return '<li class="tot"><div><b>' + label + '</b>' + (none ? '<small>+ ' + none + ' with no estimate</small>' : '') + '</div><span class="rc"><b class="num">' + rng(lo, hi) + '</b></span></li>';
+  }
+  function upkeepBlock(u, miles) {
+    if (!u || !((u.done || []).length || (u.soon || []).length)) return '';
+    var done = u.done || [], soon = u.soon || [], h = '';
+    if (done.length) h += '<ul class="items mt">' + done.map(function (m) { return row(m.name, 'Due at ' + K(m.last), 'Need receipt', m.cost, m.diy); }).join('') + totalRow('If none of this was done', done) + '</ul>';
+    if (soon.length) h += '<p class="grp">Coming up</p><ul class="items mt">' + soon.map(function (m) { return row(m.name, m.watch ? esc(m.why) : 'Due at ' + K(m.next), '', m.cost, m.diy); }).join('') + '</ul>';
+    if (u.need_engine) h += '<p class="note">Add the trim or engine to see the engine’s jobs.</p>';
+    var srcs = [], seen = {};
+    done.concat(soon).forEach(function (m) { (m.src || []).forEach(function (s) { if (s && !seen[s.url]) { seen[s.url] = 1; srcs.push(s); } }); });
+    var iv = done.concat(soon).filter(function (m) { return m.every; }).map(function (m) { return esc(m.name) + ' every ' + K(m.every); });
+    h += '<details class="info"><summary>Intervals and sources</summary><p>' + (iv.length ? iv.join(', ') + '. ' : '') + 'From the maker’s schedule' + (u.engine ? ' for the ' + esc(u.engine) : '') +
+      (u.from_year ? ' (the ' + esc(u.from_year) + ' schedule, same generation)' : '') + ': ' +
+      srcs.map(function (s) { return /^https:\/\//.test(s.url) ? '<a href="' + esc(s.url) + '" rel="nofollow noopener" target="_blank">' + esc(s.title) + '</a>' : esc(s.title); }).join(', ') +
+      '. Costs: AI estimate, not a quote (labor hours × $140/h + parts).</p></details>';
+    return sec('Due at ' + K(miles) + ' miles', done.length || null, h, true);
+  }
+  function fixesBlock(fx) {
+    var list = (fx || []).filter(function (f) { return f.what || f.name || f.job; });
+    if (!list.length) return '';
+    // the job name is ours; the ad's own words (an exact quote the server checked) only as a labeled line
+    return sec('Repairs the listing mentions', list.length, '<ul class="items mt">' + list.map(function (f) {
+      return row(f.name || 'Other repair', f.what ? 'The listing says: “' + esc(f.what) + '”' : '', '', f.cost, f.diy);
+    }).join('') + totalRow('To fix all of it', list) + '</ul>', true);
   }
   function sec(title, count, inner, open) {
-    return '<details class="sec"' + (open ? ' open' : '') + '><summary>' + esc(title) + (count != null ? '<span class="c">' + esc(count) + '</span>' : '') + '</summary><div class="in">' + inner + '</div></details>';
+    return '<details class="sec"' + (open ? ' open' : '') + '><summary>' + esc(title) + '<span class="c">' + (count != null ? esc(count) : '') + '</span>' + '</summary><div class="in">' + inner + '</div></details>';
   }
-  function result(j) {
-    var r = j.read, R = j.result, F = j.facts || {}, pc = j.price_check || {};
-    var lsB = F.lemon_score ? '<div class="ls"><span>Lemon Score</span><b class="num">' + esc(F.lemon_score.score) + '</b><span class="chip ' + (F.lemon_score.score >= 56 ? 'good' : F.lemon_score.score >= 45 ? 'mid' : 'bad') + '">' + esc(F.lemon_score.band) + '</span></div>' : '';
-    var W = {instructions: 'This ad has text aimed at AI tools. We ignored it. Treat the ad with care.', numbers: 'We left out a few numbers we couldn’t check against our data.'};
-    var warn = (j.warnings || []).filter(function (w) { return W[w]; }).map(function (w) { return '<p class="note warn">' + W[w] + '</p>'; }).join('');
-    var h = readLine(r) + warn + moneyBlock(r, pc, j.asks) + '<div class="cd">' + lsB + '<p class="say" style="margin-top:0;font-weight:600">' + esc(R.verdict) + '</p>' + (R.price ? '<p class="say" style="color:var(--ink2);font-size:16px">' + esc(R.price) + '</p>' : '') + '</div>';
-    if (R.problems && R.problems.length) h += sec('What breaks around this mileage', null, '<ul class="items">' + R.problems.map(function (p) { return '<li><b>' + esc(p.part) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>', true);
-    if (R.red_flags && R.red_flags.length) h += sec('Red flags in the ad', R.red_flags.length, '<ul class="items flag">' + R.red_flags.map(function (p) { return '<li><b>' + esc(p.flag) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>', true);
-    if (R.questions && R.questions.length) h += sec('Ask the seller', R.questions.length, '<ol class="qs">' + R.questions.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>');
-    var rl = (F.recalls || []).map(function (x) { return '<li><b>' + esc(x.part.charAt(0).toUpperCase() + x.part.slice(1)) + '</b><span>Issued ' + esc(x.year_issued) + ' · NHTSA ' + esc(x.id) + '</span></li>'; }).join('');
-    h += sec('Recalls', F.recall_count != null ? F.recall_count : null, '<p style="margin:0 0 8px">' + esc(R.recalls) + '</p>' + (rl ? '<ul class="items">' + rl + '</ul>' : '') + '<p class="note">Recall repairs are free at any dealer. Check this car’s VIN at <a href="/vin/">our VIN check</a>.</p>');
+  function recallLead(F) {
+    var by = {}, n = num(F.recall_count);
+    (F.recalls || []).forEach(function (x) { var k = String(x.part || '').split(/[,&]/)[0].trim().replace(/bags$/, 'bag'); by[k] = (by[k] || 0) + 1; });
+    var top = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; })[0];
+    if (!n) return 'No recalls for this model year';
+    return top && by[top] > 1 ? by[top] + ' ' + top + ' recalls: check the VIN' : n + ' recall' + (n === 1 ? '' : 's') + ': check the VIN';
+  }
+  function result(j, shared) {
+    // 12-02 security fix: a shared page shows only code-computed fields, never AI text (the server doesn't store it either)
+    var r = j.read || {}, R = shared ? {} : (j.result || {}), F = j.facts || {}, pc = j.price_check || {}, W = j.warnings || [];
+    var h = '<p class="read"><b>' + esc((r.year || '') + ' ' + (r.car || '')) + '</b>' + (r.engine ? ' · ' + esc(shortEng(r.engine)) : '') + (r.miles != null ? ' · ' + mi(r.miles) : '') + '</p>';
+    var line = function (t, more) { return '<p class="wl"><span class="bang">!</span><span>' + t + '</span></p>' + (more || ''); };
+    if (W.indexOf('other_cars') >= 0) h += line('Your screenshots show more than one car. We checked the ' + esc((r.year || '') + ' ' + (r.car || '')) + ' only. Each car is its own check.',
+      shared ? '' : '<button class="btn ghost sm" id="other" type="button">Check the other car</button>');
+    if (W.indexOf('mismatch') >= 0) h += line('The listing looks like a different car than the one picked. Check the year and model.');
+    if (W.indexOf('instructions') >= 0) h += line('This listing has text aimed at AI tools. We ignored it.');
+    if (W.indexOf('links') >= 0) h += line('This listing points buyers to its own website or contact details. Don’t use them.');
+    h += moneyBlock(r, pc) + offerBlock(j.offer);
+    h += upkeepBlock(j.upkeep, r.miles) + fixesBlock(j.fixes);
+    var why = (F.lemon_score ? '<div class="ls"><span>Lemon Score</span><b class="num">' + esc(F.lemon_score.score) + '</b><span class="chip ' + (F.lemon_score.score >= 56 ? 'good' : F.lemon_score.score >= 45 ? 'mid' : 'bad') + '">' + esc(F.lemon_score.band) + '</span></div>' : '') +
+      // 12-02 structural switch: every line here is written by our code from the flag bank and our facts (the AI only picks ids)
+      ((R.why || []).length ? '<p class="say">' + esc(R.why[0]) + '</p>' + (R.why.length > 1 ? '<ul class="whyl">' + R.why.slice(1).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') : '');
+    if (shared) h += why;                                   // the Lemon Score only
+    else h += sec('Why', null, why, false);
+    // the ad's own words appear only inside a labeled quote box, as escaped text
+    var quote = function (q) { return q ? '<div class="lq"><small>The listing says</small><p>“' + esc(q) + '”</p></div>' : ''; };
+    if ((R.flags || []).length) h += sec('Red flags', R.flags.length, '<ul class="items flag">' + R.flags.map(function (p) {
+      return '<li><b>' + esc(p.title) + '</b><span>' + esc(p.why) + '</span>' + (p.ask ? '<span class="ask">' + esc(p.ask) + '</span>' : '') + quote(p.quote) + '</li>'; }).join('') + '</ul>', false);
+    if ((R.questions || []).length) h += sec('Ask the seller', R.questions.length, '<ol class="qs">' + R.questions.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>', false);
+    var rl = (F.recalls || []).map(function (x) { return '<li><b>' + esc(cap1(x.part)) + '</b><span>' + esc(x.year_issued) + ' · NHTSA ' + esc(x.id) + '</span></li>'; }).join('');
+    h += '<details class="sec"><summary><span class="rl">' + esc(recallLead(F)) + '</span><span class="c">' + esc(num(F.recall_count)) + '</span></summary><div class="in">' + (R.recalls ? '<p class="say sm" style="margin-top:0">' + esc(R.recalls) + '</p>' : '') +
+      (rl ? '<ul class="items">' + rl + '</ul>' : '') + '<p class="note">Recall repairs are free at any dealer. <a href="/vin/">Check the VIN</a></p></div></details>';
+    if (shared) h += '<p class="say sm">Run your own check to see the full write-up: why, red flags and what to ask the seller.</p><div class="row2"><a class="btn" href="/listing-check/">Listing Checker</a></div>';
+    else h += '<div class="row2">' + (j.rid ? '<button class="btn ghost" id="share" type="button">Share</button>' : '') + '<button class="btn" id="again" type="button">Check another listing</button></div><p class="note" id="shmsg"></p>';
     var go = [];
-    if (r.year_page) go.push('<a class="btn ghost" href="' + esc(r.year_page) + '">' + esc(r.year + ' ' + r.car) + ' page</a>');
-    if (r.checklist) go.push('<a class="btn ghost" href="' + esc(r.checklist) + '">Before-you-buy checklist</a>');
-    if (go.length) h += '<div class="go">' + go.join('') + '</div>';
-    h += '<p class="note">Written by AI from our data for this model year, not an inspection of this car. Have it inspected before you buy.</p>';
-    h += '<div class="lc-row" style="margin-top:18px"><span>' + leftLine(ME) + '</span></div><button class="btn" id="again" type="button">Check another ad</button>';
+    if (r.year_page) go.push('<a class="btn ghost" href="' + esc(r.year_page) + '">' + esc(r.year + ' ' + r.car) + '</a>');
+    if (r.checklist) go.push('<a class="btn ghost" href="' + esc(r.checklist) + '">Inspection checklist</a>');
+    if (go.length) h += '<div class="row2">' + go.join('') + '</div>';
+    h += '<p class="note">' + (shared ? 'Worked out by code from our data for this model year, not an inspection of this car. A shared link holds no listing text, screenshots or AI write-up.'
+      : 'AI read the listing and picked which of our warning signs and questions fit. Every sentence is ours, from our data for this model year; quotes from the listing are marked. Not an inspection of this car.') + '</p>';
+    if (!shared) h += '<p class="note">' + leftLine(ME) + '</p>';
     body.innerHTML = h;
-    document.getElementById('again').onclick = function () { form(); window.scrollTo(0, 0); };
+    if (shared) return;
+    var again = function () { S = fresh(); ls.del(DRAFT); form(); window.scrollTo(0, 0); };
+    document.getElementById('again').onclick = again;
+    var oc = document.getElementById('other'); if (oc) oc.onclick = again;
+    var sb = document.getElementById('share');
+    if (sb) sb.onclick = function () {
+      sb.disabled = true;
+      api('POST', '/lc/share', {rid: j.rid}).then(function (k) {
+        var msg = document.getElementById('shmsg');
+        if (k._s !== 200 || typeof k.url !== 'string' || !/^https?:\/\/[A-Za-z0-9.:-]+\/listing-check\/r\/#[A-Za-z0-9_-]{16}$/.test(k.url)) { sb.disabled = false; msg.textContent = 'Couldn’t make a link. Try again in a minute.'; return; }
+        var done = function () { msg.textContent = 'Link copied. It works for 90 days and has no listing text or screenshots.'; sb.disabled = false; };
+        if (navigator.share) navigator.share({title: 'Listing Checker: ' + (r.year || '') + ' ' + (r.car || ''), url: k.url}).then(done, done);
+        else if (navigator.clipboard) navigator.clipboard.writeText(k.url).then(done, function () { msg.textContent = k.url; sb.disabled = false; });
+        else { msg.textContent = k.url; sb.disabled = false; }
+      });
+    };
   }
 
   // ---------------------------------------------------------------- start
+  function sharedPage() {
+    var id = (location.hash || '').slice(1), gone = function (t) { body.innerHTML = '<div class="cd"><b style="font-size:19px">' + t + '</b><p class="note">Shared results last 90 days.</p><a class="btn" href="/listing-check/">Check a listing</a></div>'; };
+    if (!/^[A-Za-z0-9_-]{16}$/.test(id)) return gone('This link doesn’t work.');
+    api('GET', '/lc/r?id=' + encodeURIComponent(id)).then(function (j) {
+      if (j._s !== 200 || !j.shared || typeof j.shared !== 'object') return gone('This shared result has expired.');
+      result(j.shared, true);
+    });
+  }
   function start() {
+    if (CFG.mode === 'shared') return sharedPage();
     if (!token()) { ME = null; setAcc(); return signedOut(); }
     api('GET', '/lc/me').then(function (j) {
       if (j._s !== 200) { ME = null; setAcc(); return j._s === 401 ? signedOut() : (body.innerHTML = '<div class="cd"><p class="err">' + esc(ERR[j.error] || 'Couldn’t load. Try again in a minute.') + '</p></div>'); }

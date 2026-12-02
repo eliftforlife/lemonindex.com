@@ -1,0 +1,236 @@
+{
+ "model": "subaru-crosstrek",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "subaru-crosstrek-g1": {
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru 2014 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2014_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "Subaru 2015 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2015_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "Subaru 2016 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2016_war_and_maint_101915.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "First change at 11 years or 137,500 miles, then every 6 years or 75,000 miles",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Every 30 months or 30,000 miles, whichever first",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-crosstrek-g2": {
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru 2018 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://contactus.subaru.com/_entity/annotation/fb2d4058-ed51-ec11-8c62-0022482a2d61",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "Subaru 2019 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2019_war_and_maint_032019_S209_wHybridSup-2.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "Subaru 2020 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2020_war_and_maint__020720.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "Subaru 2022 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2022_war_and_maint_120721.PDF",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "Subaru 2023 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2023_war_and_maint_060822.PDF",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "First change at 11 years or 137,500 miles, then every 6 years or 75,000 miles",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Every 30 months or 30,000 miles, whichever first",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "phev"
+     ],
+     "years": [
+      2020,
+      2022
+     ],
+     "every_mi": 60000,
+     "first_mi": 66000,
+     "note": "Hybrid transmission fluid (ATF) only; CVT and differential fluids are inspect-only",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-crosstrek-g3": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru 2024 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2024_war_and_maint_041723.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "Subaru 2025 Warranty & Maintenance Booklet: Schedule of Inspection and Maintenance Services",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2025_war-_and_maint_112823b.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "First change at 11 years or 137,500 miles, then every 6 years or 75,000 miles",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Every 30 months or 30,000 miles, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

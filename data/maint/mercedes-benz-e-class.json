@@ -1,0 +1,367 @@
+{
+ "model": "mercedes-benz-e-class",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mercedes-benz-e-class-g2": {
+   "years": [
+    1996,
+    2002
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "no maker booklet for these model years was found on the maker's site"
+  },
+  "mercedes-benz-e-class-g3": {
+   "years": [
+    2003,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Service Booklet, E-Class (211)",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/2003_e_class.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2007 Maintenance Booklet, E-Class (except AMG)",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/2007_e_class.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2007 Maintenance Booklet, E-Class AMG and diesel",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/2007_e_amg_diesel.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.2",
+      "5.0"
+     ],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Approximately, or 5 years (2003 booklet).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Approximately, or 15 years (2003 booklet).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5",
+      "5.5"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": 91000,
+     "first_mi": null,
+     "note": "Or 5 years (2007 booklet).",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5",
+      "5.5"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": 143000,
+     "first_mi": null,
+     "note": "Or 15 years (2007 booklet).",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.0d"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or 15 years (2007 diesel booklet).",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.5",
+      "5.5"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 39000,
+     "note": "Oil and filter change, listed once at 39,000 (2007 booklet).",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.0d"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 40000,
+     "note": "Oil and filter change, listed once at 40,000 (2007 diesel booklet).",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [
+      "3.5",
+      "5.5"
+     ],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 39000,
+     "note": "4MATIC only. Oil change listed once at 39,000 (2007 booklet).",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "missing": "only the 2003 and 2007 model years were read; other years not sourced"
+  },
+  "mercedes-benz-e-class-g4": {
+   "years": [
+    2010,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "MY10 Maintenance Booklet",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/MY10-Maintenance-Booklet.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2011 Maintenance Manual",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/2011_Maintenance_Manual.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "MY12 Maintenance Booklet",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/MY12-Maintenance-Booklet.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "MY13 Maintenance Booklet",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/MY13_Maintenance_Booklet.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "MY14 Maintenance Booklet",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/MY14_Maintenance_Booklet.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2015 Maintenance Manual (C-Class and E-Class)",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/2015_C_Class_maintence_manual.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5",
+      "5.5",
+      "4.7t",
+      "3.0t"
+     ],
+     "years": [
+      2010,
+      2014
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Or 6 years (gasoline engines).",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5",
+      "4.7t",
+      "3.0t"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 46500,
+     "first_mi": null,
+     "note": "Or 4 years (2015 booklet).",
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2010,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 15 years. Listed once, at 150,000.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 155000,
+     "note": "Or 15 years. Listed once.",
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.5",
+      "4.7t",
+      "3.0t",
+      "2.1d"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 77500,
+     "first_mi": null,
+     "note": "Oil and filter change, NAG2-FE+/NAG3 automatics only (2015 booklet).",
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "missing": "only model years 2010-2015 were read; 2016 not sourced"
+  },
+  "mercedes-benz-e-class-g5": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "MY17 Maintenance Booklet (C-Class, E-Class and others)",
+     "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/maintenancebooklets/MY17_C-Class_Maintenance_Booklet.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Or 5 years (2017 booklet, gasoline engines).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 15 years. Listed once.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.0t",
+      "3.0v6"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Oil and oil filter change (2017 booklet).",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "missing": "only the 2017 model year was read; 2018-2023 not sourced"
+  }
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "model": "toyota-4runner",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-4runner-g3": {
+   "years": [
+    1996,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Toyota Scheduled Maintenance Guide (all models)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY01_MS0003/pdf/MSTOY01_MS0003.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.4"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Listed every 30,000 mi (non-platinum plugs).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.4"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replace every 90,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "valve-clearance",
+     "engines": [
+      "3.4"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Check for tappet noise and engine vibration; adjust only if needed.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.4"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "2001 guide: drain and refill every 30,000 mi.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "Only the 2001 guide was found (V6 only); nothing sourced for 1996-2000, 2002 or the 2.7L."
+  },
+  "toyota-4runner-g4": {
+   "years": [
+    2003,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2004 Toyota Scheduled Maintenance Guide (cars, SUVs and trucks)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-044Runner/pdf/04u2smt.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2005 Toyota Scheduled Maintenance Guide (cars, SUVs and trucks)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0001/pdf/51r1smt.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.0"
+     ],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "4.0L V6 plugs are listed every 30,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.7"
+     ],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "2004 guide lists plugs at 60,000 and 120,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.7"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "4.7"
+     ],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replace every 90,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "valve-clearance",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Check for tappet noise and engine vibration; adjust only if needed.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Replace at 100,000 mi; the guide ends at 120,000 mi, so no later interval is given.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "Only 2004 and 2005 guides found; items cover those years."
+  },
+  "toyota-4runner-g5": {
+   "years": [
+    2010,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-114Runner/pdf/T-MMS-114Runner.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2013 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-134Runner/pdf/2013_Toyota_4Runner_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2014 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-144Runner/pdf/2014_Toyota_4Runner_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2015 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-154Runner/pdf/2015_Toyota_4Runner_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2017 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-174Runner/pdf/T-MMS-174Runner.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2019 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-194Runner/pdf/T-MMS-194Runner.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S7": {
+     "title": "2021 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-214Runner/pdf/T-MMS-214Runner.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S8": {
+     "title": "2024 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-244Runner/pdf/T-MMS-244Runner.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2011,
+      2024
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed at 120,000 miles, where the guide ends.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    }
+   ],
+   "watch": [],
+   "missing": "No 2010, 2012 or 2016 guide found; items cover 2011-2024 only."
+  },
+  "toyota-4runner-g6": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2025 Toyota 4Runner Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-254Runner/pdf/T-MMS-254Runner.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2025 Toyota 4Runner Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-254RunnerHV/pdf/T-MMS-254RunnerHV.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": "Listed at 40,000, 80,000 and 120,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Toyota Super Long-Life Coolant; first at 100,000 mi, then every 50,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

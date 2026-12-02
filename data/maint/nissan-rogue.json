@@ -1,0 +1,362 @@
+{
+ "model": "nissan-rogue",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-rogue-g1": {
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2008 Rogue maintenance schedule: Spark plugs (Nissan USA; page reads the same 2008-2013)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2008/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2008 Rogue maintenance schedule: Engine coolant (Nissan USA; page reads the same 2008-2009)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2008/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2010 Rogue maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2010/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2011 Rogue maintenance schedule: Engine coolant (Nissan USA; page reads the same 2011-2013)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Rogue maintenance schedule: Brake fluid (Nissan USA; page reads the same 2011-2013)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Every 30,000 miles or 24 months (normal driving)",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "nissan-rogue-g2": {
+   "years": [
+    2014,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2014 Rogue maintenance schedule: Spark plugs (Nissan USA; page reads the same 2014-2016)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2017 Rogue maintenance schedule: Spark plugs (Nissan USA; page reads the same 2017-2020)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2014 Rogue maintenance schedule: Engine coolant (Nissan USA; page reads the same 2014-2016)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2017 Rogue maintenance schedule: Engine coolant (Nissan USA; page reads the same 2017-2020)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2014 Rogue maintenance schedule: Brake fluid (Nissan USA; page reads the same 2014-2016)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2017 Rogue maintenance schedule: Brake fluid (Nissan USA; page reads the same 2017-2019)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2020 Rogue maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2017 Rogue maintenance schedule: CVT transmission fluid (Nissan USA; page reads the same 2017-2019)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/rogue/components/cvt-transmission-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5",
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 126 months (2014-2016), whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5",
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5",
+      "hyb"
+     ],
+     "years": [
+      2014,
+      2019
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Every 20,000 miles or 24 months (normal driving)",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5",
+      "hyb"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Every 30,000 miles or 24 months (normal driving)",
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Hybrid CVT fluid; gas models are inspect-only under normal driving",
+     "src": [
+      "S8"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "nissan-rogue-g3": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2021 Rogue maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2021/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2022 Rogue maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2023 Rogue maintenance schedule: Spark plugs (Nissan USA; page reads the same 2023-2025)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2023/rogue/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2021 Rogue maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2021/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2022 Rogue maintenance schedule: Engine coolant (Nissan USA; page reads the same 2022-2025)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/rogue/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2021 Rogue maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2021/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2022 Rogue maintenance schedule: Brake fluid (Nissan USA; page reads the same 2022-2025)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/rogue/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2021,
+      2022
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2023,
+      2025
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Or 96 months, whichever first",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Every 20,000 miles or 24 months (normal driving)",
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "1.5t"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 15000,
+     "first_mi": null,
+     "note": "Every 15,000 miles or 24 months (normal driving)",
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2022,
+      2025
+     ],
+     "every_mi": 15000,
+     "first_mi": null,
+     "note": "Every 15,000 miles or 24 months (normal driving)",
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

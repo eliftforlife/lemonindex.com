@@ -1,0 +1,126 @@
+{
+ "model": "honda-accord",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-accord-g10": {
+   "years": [
+    2018,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-accord-g11": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-accord-g6": {
+   "years": [
+    1998,
+    2002
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda's 1998-2002 Accord manuals print the schedule as a chart graphic with no readable mileage text, so no interval could be sourced."
+  },
+  "honda-accord-g7": {
+   "years": [
+    2003,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Accord Sedan owner's manual: Maintenance Schedule (Honda)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/om/ac0303/AC0303O00248B.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2005 Accord Sedan owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AAC0505OM/enu/AC0505OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2003,
+      2005
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Honda says every 105,000 mi or 7 years, whichever comes first; the water pump is inspected at the same time",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4",
+      "3.0"
+     ],
+     "years": [
+      2003,
+      2005
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.4",
+      "3.0"
+     ],
+     "years": [
+      2003,
+      2005
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "Automatic. Honda says first at 120,000 mi or 6 years, then every 90,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "missing": "2006-2007 and the hybrid are not covered: the schedule is not in a readable form."
+  },
+  "honda-accord-g8": {
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-accord-g9": {
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  }
+ }
+}

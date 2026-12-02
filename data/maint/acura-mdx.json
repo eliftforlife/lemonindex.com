@@ -1,0 +1,100 @@
+{
+ "model": "acura-mdx",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "acura-mdx-g1": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2004 MDX owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/B3V0404OM/enu/MD0404OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2005 MDX owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/B3V0505OM/enu/MD0505OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 30000,
+     "first_mi": 45000,
+     "note": "Honda says first at 45,000 mi or 3 years, then every 30,000 mi or 2 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 30000,
+     "first_mi": 45000,
+     "note": "Honda says first at 45,000 mi or 3 years, then every 30,000 mi or 2 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2004,
+      2005
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "missing": "Timing belt (Honda lists 7 years), spark plug and rear differential mileage are only in a chart graphic with no readable text; 2001-2003 and 2006 are not covered."
+  },
+  "acura-mdx-g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "acura-mdx-g3": {
+   "years": [
+    2014,
+    2020
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "acura-mdx-g4": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  }
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "model": "toyota-prius",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-prius-g1": {
+   "years": [
+    2001,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Prius Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY03_MS0002/pdf/priussch.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Replaced at 60,000 and 120,000 mi (required under the emission warranty).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Engine coolant and inverter coolant are both replaced every 30,000 mi.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "toyota-prius-g2": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Prius Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Prius/pdf/T-MMS-08Prius.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi; 150,000 mi for PZEV cars (CA, ME, MA, NY, VT).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "toyota-prius-g3": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Prius/pdf/2013_Toyota_Prius_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2011 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Prius/pdf/T-MMS-11Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2015 Prius c Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-15PriusC/pdf/2015_Toyota_Prius%20c_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi. Also an emission-warranty item; the guide gives 150,000 mi for PZEV cars.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "c"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi (emission warranty item).",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "c"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "toyota-prius-g4": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17Prius/pdf/T-MMS-17Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2018 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Prius/pdf/T-MMS-18Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2022 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22Prius/pdf/T-MMS-22Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2017 Prius Prime Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17PriusPrime/pdf/T-MMS-17PriusPrime.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2019 Prius Prime Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19PriusPrime/pdf/T-MMS-19PriusPrime.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2017 Prius c Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17Priusc/pdf/T-MMS-17Priusc.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8h"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi. Also an emission-warranty item; the guide gives 150,000 mi for PZEV cars.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.8h"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8p"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi. Also an emission-warranty item; the guide gives 150,000 mi for PZEV cars.",
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.8p"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5h"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi (emission warranty item).",
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5h"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "toyota-prius-g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2023 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-23Prius/pdf/T-MMS-23Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2024 Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24Prius/pdf/T-MMS-24Prius.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2023 Prius Prime Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-23PriusPrime/pdf/T-MMS-23PriusPrime.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2024 Prius Prime Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24PriusPrime/pdf/T-MMS-24PriusPrime.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "phev"
+     ],
+     "years": null,
+     "every_mi": 120000,
+     "first_mi": null,
+     "note": "Listed once, at 120,000 mi.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "phev"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Engine and inverter coolant: first at 100,000 mi, then every 50,000. Inverter coolant first at 150,000 per the guide.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

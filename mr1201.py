@@ -136,6 +136,7 @@ def _mr_who(fid, f, c, doc, short):
     if m: b.append(('checklist', 'Before-you-buy checklist', 'Step by step at the car', m.group(1), 'Checklist'))
     if has_id('mhb-years'): b.append(('years', 'Which years to buy', sub_of('mhb-years'), '#mhb-years', 'best years'))
     if has_id('mhb-afford'): b.append(('afford', 'Can you afford it?', sub_of('mhb-afford').replace('Used: ', 'Used '), '#mhb-afford', 'prices'))
+    b.append(('lc', 'Listing Checker', 'Use AI to check a listing for free', '/listing-check/', 'listing check'))   # 12-02 round 2 (lck_card.py)
     b.append(('insurance', 'Insurance per month', 'Compare insurers in your state', '/insurance/', 'insurance'))
     b.append(('loans', 'Car loan rates', 'What a loan costs this month', '/car-loan-rates/', 'loans'))
     b.append(('budget', 'Find a car for your budget', 'The most reliable cars at each price', '/budget/', 'budget'))

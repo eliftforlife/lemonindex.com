@@ -1,0 +1,152 @@
+{
+ "model": "honda-civic",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-civic-g10": {
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-civic-g11": {
+   "years": [
+    2022,
+    2026
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-civic-g6": {
+   "years": [
+    1996,
+    2000
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda's 1996-2000 Civic manuals print the schedule as a chart graphic with no readable mileage text, so no interval could be sourced."
+  },
+  "honda-civic-g7": {
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Civic Sedan owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ACV0101OM/enu/CV0101OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2002 Civic Maintenance Schedule (Honda techinfo CV0202)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/om/CV0202/CV0202O00198A.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2004 Civic Sedan owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ACV0404OM/enu/CV0404OM.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2005 Civic Sedan owner's manual (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ACV0505OM/enu/CV0505OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "1.7"
+     ],
+     "years": [
+      2001,
+      2002
+     ],
+     "every_mi": 110000,
+     "first_mi": null,
+     "note": "Honda says every 110,000 mi or 7 years; the water pump is inspected at the same time",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.7"
+     ],
+     "years": [
+      2001,
+      2002
+     ],
+     "every_mi": 110000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.7",
+      "2.0"
+     ],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "1.7"
+     ],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "Automatic. Honda says first at 120,000 mi or 6 years, then every 90,000 mi or 5 years",
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "missing": "2003-2005 timing belt and spark plug mileage, and the hybrid, are not in a readable form."
+  },
+  "honda-civic-g8": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  },
+  "honda-civic-g9": {
+   "years": [
+    2012,
+    2015
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Honda uses the Maintenance Minder: the car decides when each service is due, so the owner's manual gives no fixed mileage. Its only mileage figure is a 60,000 mi timing-belt interval for hot, cold or towing use, which is not the normal schedule."
+  }
+ }
+}

@@ -361,3 +361,10 @@ body.desk .acw{width:560px;padding:16px 0 0}body.desk .acw .acc{padding:8px 28px
 @keyframes bootin{to{opacity:1}}
 .ld{display:inline-block;width:30px;height:30px}.ld i{display:block;width:100%;height:100%;border-radius:50%;border:3px solid #e8e8ed;border-top-color:var(--ink);animation:ldspin .8s linear infinite}
 @keyframes ldspin{to{transform:rotate(360deg)}}
+/* 12-02 Listing Checker entry card (lck_card.py, assets/lck.js): one row on desktop, a small card on phone */
+.lck{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e5e5ea;border-radius:16px;padding:12px 14px;margin:14px 0;font-family:inherit}
+.lck-t{flex:1;min-width:0}.lck-t b{display:block;font-size:16px;font-weight:700;color:#1d1d1f;line-height:1.25}.lck-t span{display:block;font-size:14px;color:#6e6e73;line-height:1.35}
+.lck-a{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px}
+.lck-b{display:inline-block;background:#1d1d1f;color:#fff;border-radius:999px;padding:10px 16px;font-size:15px;font-weight:650;white-space:nowrap;text-decoration:none}
+.lck-b:hover{background:#000;color:#fff;text-decoration:none}.lck-n{font-size:12px;color:#6e6e73}
+@media (max-width:560px){.lck{flex-direction:column;align-items:stretch;gap:10px}.lck-a{align-items:stretch}.lck-b{text-align:center}.lck-n{text-align:center}}
