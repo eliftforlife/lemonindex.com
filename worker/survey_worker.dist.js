@@ -26,8 +26,14 @@
 //      car year?, car make+model?, car type?} in table ins, status 'new'. No name, email, phone or ZIP. Same guards as /price: Turnstile, honeypot,
 //      no VPN/data-center networks, the edge rate limit, max 5 per visitor per day, one per state per visitor per 30 days, 500 a day site-wide.
 //      Indexes on every WHERE column (ins_ih_day, ins_ch, ins_day). The pages never read it: GET /ins_all (build key) is for review only.
+// POST /diy (12-02): "Done this on your <car>? Share a tip" inside the DIY job cards on lemonindex.com year pages. Stores {fid, gen, job,
+//      page year, how hard 1-5, how long (u30 | 30-60 | 1-2 | 2+), would do it again yes/no, optional tip text (max 280)} in table diy_tips.
+//      Same guards as /op (honeypot, no VPN/data-center networks, the edge rate limit, Turnstile when TURNSTILE_SECRET is set, 10 a day per
+//      visitor, one per job per visitor per 30 days, 300 a day site-wide) plus the DIY rules in diy_lib.js (no torque numbers or safety specs).
+//      GET /diy_all (build key): approved tips folded into counts per model + generation + job, for data/diy_owner.json (diy_tips.py).
 // Deploy: py make_worker.py, then `npx.cmd --yes wrangler deploy` from this folder (wrangler.toml).
 // Q is generated from data/survey.json + data/votes.json by worker/make_worker.py -> survey_worker.dist.js (the uploaded file).
+import { DIY_TABLE, DIY_IDX, DIY_MINS, DIY_MAX, diyReview, diyAgg } from './diy_lib.js';
 const Q = {"own":{"a":["Own one now","Used to","Shopping for one","No"],"car":true},"miles":{"a":["Under 50K","50–100K","100–150K","150–200K","200K+"],"car":true},"paid":{"a":["Under $5K","$5–10K","$10–15K","$15–20K","$20–30K","$30K+"],"car":true},"where":{"a":["Dealer","Private party","CarMax / Carvana","Auction","Family / friend"],"car":true},"problem":{"a":["None","Transmission","Engine","Electrical","Brakes","Suspension","AC / heat","Other"],"car":true},"bigrepair":{"a":["No","Once","2+ times"],"car":true},"again":{"a":["Yes","Maybe","No"],"car":true},"buyfrom":{"a":["Dealer","Private party","CarMax / Carvana","Auction","Family / friend"]},"ppmarket":{"a":["Facebook Marketplace","Craigslist","OfferUp","Autotrader","Cars.com","CarGurus","Word of mouth"]},"dealersite":{"a":["CarGurus","Cars.com","Autotrader","CarMax","Carvana","Dealer websites"]},"budget":{"a":["Under $5K","$5–10K","$10–15K","$15–20K","$20–30K","$30K+"]},"toomany":{"a":["75K","100K","150K","200K","Doesn't matter if maintained"]},"ppi":{"a":["Yes, paid","Yes, free","No","Didn't know you could"]},"history":{"a":["Always","Sometimes","Never"]},"matters":{"a":["Reliability","Price","Gas mileage","Safety","Looks","Resale value"]},"keep":{"a":["Under 2 years","2–4 years","5–7 years","8+ years"]},"negotiate":{"a":["Got 10%+ off","A little off","Paid asking","Paid over asking"]},"fear":{"a":["Hidden problems","Overpaying","Scams","Financing","Paperwork"]},"lemon":{"a":["No","Yes, cost me under $1K","Yes, $1–5K","Yes, $5K+"]},"pay":{"a":["Cash","Financed","Leased"]},"salvage":{"a":["Yes","If cheap enough","Never"]},"nexttype":{"a":["Sedan","SUV","Truck","Minivan","Hybrid","Electric"]},"usedev":{"a":["Yes","Maybe","No"]},"recallfree":{"a":["Yes","No"]},"advice":{"a":["YouTube","TikTok","Reddit","A mechanic","Friends / family","Consumer Reports"]},"found":{"a":["TikTok","Instagram","YouTube","Google","Reddit","A friend"]},"credit":{"a":["781+","661–780","601–660","501–600","Under 500","Not sure"]},"aprgot":{"a":["Under 5%","5–8%","8–12%","12–16%","16–20%","20%+","Paid cash"]},"down":{"a":["$0","Under $2K","$2–5K","$5–10K","$10K+","Paid cash"]},"loanfrom":{"a":["The dealer","My bank","A credit union","An online lender","Paid cash"]},"vl_chevyford":{"a":["Chevy","Ford"],"v":"lemon"},"vl_reliable":{"a":["Toyota","Honda","Lexus","Mazda","Subaru","Hyundai","Kia","Ford","Chevrolet","Nissan","Jeep","BMW","Tesla"],"v":"lemon"},"vl_never":{"a":["Nissan","Jeep","Chrysler / Dodge","Ford","Chevrolet","Volkswagen","BMW","Land Rover","Tesla","Kia / Hyundai"],"v":"lemon"},"vl_overrated":{"a":["Tesla","BMW","Mercedes-Benz","Jeep","Land Rover","Audi","Toyota","Ford"],"v":"lemon"},"vl_truckbrand":{"a":["Ford","Chevrolet","Ram","Toyota","GMC","Nissan"],"v":"lemon"},"vl_luxury":{"a":["Lexus","Acura","Genesis","BMW","Mercedes-Benz","Audi","Infiniti","Cadillac"],"v":"lemon"},"vl_suv15":{"a":["Toyota RAV4","Honda CR-V","Mazda CX-5","Subaru Forester","Hyundai Tucson","Nissan Rogue","Ford Escape","Chevy Equinox"],"v":"lemon"},"vl_sedan10":{"a":["Toyota Corolla","Honda Civic","Toyota Camry","Honda Accord","Mazda3","Hyundai Elantra","Lexus ES"],"v":"lemon"},"vl_pickup":{"a":["Ford F-150","Chevy Silverado","Ram 1500","Toyota Tacoma","Toyota Tundra","GMC Sierra","Nissan Frontier"],"v":"lemon"},"vl_minivan":{"a":["Honda Odyssey","Toyota Sienna","Chrysler Pacifica","Kia Carnival"],"v":"lemon"},"vl_ev":{"a":["Tesla Model 3","Tesla Model Y","Hyundai Ioniq 5","Kia EV6","Ford Mustang Mach-E","Chevy Bolt","Rivian R1S"],"v":"lemon"},"vl_last":{"a":["Toyota Camry","Toyota Corolla","Honda Accord","Honda Civic","Toyota 4Runner","Toyota Tacoma","Lexus ES","Ford F-150"],"v":"lemon"},"vl_civic":{"a":["2001–2005","2006–2011","2012–2015","2016–2021","2022 and newer"],"v":"lemon"},"vl_camry":{"a":["2002–2006","2007–2011","2012–2017","2018–2024","2025 and newer"],"v":"lemon"},"vl_f150":{"a":["2004–2008","2009–2014","2015–2020","2021 and newer"],"v":"lemon"},"vl_era":{"a":["1990s","2000s","2010s","2020s"],"v":"lemon"},"vl_insbest":{"a":["State Farm","GEICO","Progressive","Allstate","USAA","Liberty Mutual","Farmers","Nationwide"],"v":"lemon"},"vl_insworst":{"a":["State Farm","GEICO","Progressive","Allstate","USAA","Liberty Mutual","Farmers","Nationwide"],"v":"lemon"},"vl_inspay":{"a":["Under $100","$100–150","$150–200","$200–300","$300+"],"v":"lemon"},"vl_buyat":{"a":["CarMax","Carvana","A local dealer","Private seller","Facebook Marketplace","Auction"],"v":"lemon"},"vl_report":{"a":["Carfax","AutoCheck","A mechanic’s inspection","None of them"],"v":"lemon"},"vl_nextpower":{"a":["Gas","Hybrid","Plug-in hybrid","Electric","Diesel"],"v":"lemon"},"vl_tires":{"a":["Michelin","Goodyear","Bridgestone","Continental","Pirelli","Firestone","Cooper","General"],"v":"lemon"},"vl_oil":{"a":["The dealer","A local mechanic","Jiffy Lube","Valvoline","Take 5","Walmart / Costco","I do it myself"],"v":"lemon"},"vl_gas":{"a":["Costco","Buc-ee’s","Wawa","Sheetz","QuikTrip","Shell","Chevron","Exxon / Mobil","Speedway"],"v":"lemon"},"vb_hustle":{"a":["DoorDash / Uber Eats","Uber / Lyft","Reselling (eBay, Mercari)","Freelancing (Upwork, Fiverr)","Tutoring","Pet sitting / dog walking","YouTube / TikTok","Lawn care"],"v":"bs"},"vb_1k":{"a":["Pressure washing","Cleaning","Lawn care","Car detailing","Reselling","Vending machines","Content creation","Dropshipping"],"v":"bs"},"vb_lifeset":{"a":["$1 million today","$5,000 a month for life"],"v":"bs"},"vb_invest":{"a":["Fidelity","Vanguard","Charles Schwab","Robinhood","Webull","Cash App","I don’t invest yet"],"v":"bs"},"vb_card":{"a":["Chase Sapphire","Amex Gold","Capital One Venture","Citi Double Cash","Discover it","Apple Card","No credit card"],"v":"bs"},"vb_remote":{"a":["Fully remote","Hybrid","In the office","My own business"],"v":"bs"},"vb_4day":{"a":["Yes","No","Depends on the job"],"v":"bs"},"vb_employer":{"a":["Costco","Trader Joe’s","Chick-fil-A","Google","Apple","Amazon","Target","Starbucks"],"v":"bs"},"vb_degree":{"a":["Yes","Only for some majors","Trade school is better","No"],"v":"bs"},"vb_fastfood":{"a":["Chick-fil-A","McDonald’s","In-N-Out","Wendy’s","Taco Bell","Chipotle","Popeyes","Raising Cane’s"],"v":"bs"},"vb_franchise":{"a":["McDonald’s","Chick-fil-A","Subway","Taco Bell","Dunkin’","Crumbl","Planet Fitness","Jersey Mike’s"],"v":"bs"},"vb_grocery":{"a":["Costco","Aldi","Trader Joe’s","Walmart","H-E-B","Publix","Kroger","Whole Foods"],"v":"bs"},"vb_carrier":{"a":["Verizon","AT&T","T-Mobile","Visible","Mint Mobile","Cricket"],"v":"bs"},"vb_overpriced":{"a":["Apple","Starbucks","Stanley","Nike","Disney","Tesla","Chipotle","Supreme"],"v":"bs"},"vb_platform":{"a":["Amazon","Shopify","Etsy","TikTok Shop","eBay","Facebook Marketplace","My own website"],"v":"bs"},"vb_social":{"a":["TikTok","Instagram","YouTube","Facebook","LinkedIn","X"],"v":"bs"},"vb_bank":{"a":["Chase","Bank of America","Wells Fargo","Capital One","Mercury","Novo","A credit union"],"v":"bs"},"vb_ceo":{"a":["Jensen Huang","Tim Cook","Elon Musk","Warren Buffett","Jeff Bezos","Mark Zuckerberg","Satya Nadella"],"v":"bs"},"vb_hard":{"a":["Getting customers","Money / cash flow","Hiring","Taxes and legal","Staying consistent","Pricing"],"v":"bs"}};
 const ORIGINS = ['https://lemonindex.com', 'https://www.lemonindex.com', 'https://thebusinessstudy.com', 'https://www.thebusinessstudy.com', 'https://elijahwestbrook.com', 'https://www.elijahwestbrook.com', 'https://mealmonster.app', 'https://www.mealmonster.app'];
 const FB_SITE = o => ({ 'lemonindex.com': 'lemon', 'mealmonster.app': 'mm', 'thebusinessstudy.com': 'bs', 'elijahwestbrook.com': 'ew' })[o.replace(/^https:\/\/(www\.)?/, '')];
@@ -99,6 +105,8 @@ const INS_IDX = ['CREATE INDEX IF NOT EXISTS ins_ih_day ON ins (ih, day)', 'CREA
 const INS_ST = new Set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '));
 let insReady = false;   // table + indexes made once per Worker copy (schema statements, no row reads)
 async function insSetup(env) { if (insReady) return; await env.DB.batch([env.DB.prepare(INS_TABLE), ...INS_IDX.map(q => env.DB.prepare(q))]); insReady = true; }
+let diyReady = false;   // 12-02: table + indexes made once per Worker copy
+async function diySetup(env) { if (diyReady) return; await env.DB.batch([env.DB.prepare(DIY_TABLE), ...DIY_IDX.map(q => env.DB.prepare(q))]); diyReady = true; }
 const opPublic = r => ({ id: r.id, ts: r.ts, year: r.year || null, kind: r.kind, name: r.name || '', text: r.text, buy: r.buy || '' });
 
 export default {
@@ -108,7 +116,7 @@ export default {
     // 11-25: the two bulk feeds are for our own build only (secret BUILD_KEY, sent as X-Build-Key; key file ~/.lemon_build_key). Open, anyone
     // could burn the account's daily D1 read limit with a few hundred calls (5,000 / 20,000 rows each) and see unreviewed prices.
     const buildOk = !!env.BUILD_KEY && req.headers.get('X-Build-Key') === env.BUILD_KEY;
-    if (req.method === 'GET' && (url.pathname === '/ops_all' || url.pathname === '/prices_all' || url.pathname === '/ins_all') && !buildOk) return new Response('not found', { status: 404 });
+    if (req.method === 'GET' && (url.pathname === '/ops_all' || url.pathname === '/prices_all' || url.pathname === '/ins_all' || url.pathname === '/diy_all') && !buildOk) return new Response('not found', { status: 404 });
     if (req.method === 'GET' && url.pathname === '/ops_all') {   // 11-18: approved opinions for the static build (build.py bakes them into the car pages)
       await env.DB.prepare(OP_TABLE).run();
       const { results } = await env.DB.prepare("SELECT * FROM opinions WHERE status = 'approved' ORDER BY ts DESC LIMIT 5000").all();
@@ -125,6 +133,11 @@ export default {
       await insSetup(env);
       const { results } = await env.DB.prepare('SELECT id, day, st, age, rec, company, usd, cyear, car, kind, status FROM ins ORDER BY ts DESC LIMIT 20000').all();
       return new Response(JSON.stringify(results), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+    }
+    if (req.method === 'GET' && url.pathname === '/diy_all') {   // 12-02: approved DIY tips, counted per model + generation + job, for the static build
+      await diySetup(env);
+      const { results } = await env.DB.prepare("SELECT id, ts, fid, gen, job, diff, mins, again, text FROM diy_tips WHERE status = 'approved' ORDER BY ts DESC LIMIT 20000").all();
+      return new Response(JSON.stringify(diyAgg(results)), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
     }
     if (!ORIGINS.includes(o)) return json(o, { error: 'origin' }, 403);
     const fidOk = s => typeof s === 'string' && /^[a-z0-9/-]{2,40}$/.test(s), yOk = y => Number.isInteger(y) && y >= 1990 && y <= 2030;
@@ -272,6 +285,39 @@ export default {
       const id = ins.meta?.last_row_id;
       return json(o, { ok: true, status: v.status, reason: v.reason, op: v.status === 'approved' ? { id, ts: Date.now(), year, kind, name, text, buy } : null });
     }
+    if (req.method === 'POST' && url.pathname === '/diy') {
+      let b; try { b = await req.json(); } catch { return json(o, { error: 'bad' }, 400); }
+      if (b.hp) return json(o, { ok: true, status: 'pending' });                                  // honeypot: only bots fill it in
+      const fid = b.fid, gen = String(b.gen || ''), job = String(b.job || ''), year = b.year == null || b.year === '' ? null : +b.year;
+      const diff = +b.diff, mins = DIY_MINS.includes(b.mins) ? b.mins : '', again = b.again === 'yes' || b.again === 'no' ? b.again : '';
+      const text = typeof b.text === 'string' ? b.text.replace(/\s+/g, ' ').trim() : '';
+      if (!(fidOk(fid) && !fid.includes('/')) || !/^g[0-9a-z-]{1,12}$/.test(gen) || !/^[a-z0-9][a-z0-9-]{1,39}$/.test(job) || (year !== null && !yOk(year))) return json(o, { error: 'bad' }, 400);
+      if (!(Number.isInteger(diff) && diff >= 1 && diff <= 5) || !mins || !again) return json(o, { error: 'taps' }, 400);
+      if (text.length > DIY_MAX || (text && text.length < 10)) return json(o, { error: 'length' }, 400);
+      const raw = req.headers.get('CF-Connecting-IP') || '', org = String(req.cf?.asOrganization || '');
+      if (HOSTING.test(org) || HOSTING_ASN.has(+req.cf?.asn)) return json(o, { error: 'vpn' }, 403);
+      if (env.FEEDBACK_RL && !(await env.FEEDBACK_RL.limit({ key: 'diy:' + raw })).success) return json(o, { error: 'limit' }, 429);
+      if (env.TURNSTILE_SECRET) {
+        const fd = new FormData(); fd.append('secret', env.TURNSTILE_SECRET); fd.append('response', String(b.t || '')); fd.append('remoteip', raw);
+        const ok = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: fd }).then(r => r.json()).then(j => j.success).catch(() => false);
+        if (!ok) return json(o, { error: 'human' }, 403);
+      }
+      const ip = raw.includes(':') ? raw.split(':').slice(0, 4).join(':') + '::/64' : raw, salt = env.SALT || 'lemon-survey-v1', day = new Date().toISOString().slice(0, 10);
+      const hx = async t => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].slice(0, 12).map(x => x.toString(16).padStart(2, '0')).join('');
+      const ih = await hx(`${ip}|${day}|${salt}|diy`), ch = await hx(`${ip}|${fid}|${gen}|${job}|${Math.floor(Date.now() / (30 * 864e5))}|${salt}|diyjob`);
+      await diySetup(env);
+      const [r1, r2, r3] = await env.DB.batch([
+        env.DB.prepare('SELECT COUNT(*) n FROM diy_tips WHERE ih = ? AND day = ?').bind(ih, day),
+        env.DB.prepare("SELECT COUNT(*) n FROM diy_tips WHERE ch = ? AND status != 'rejected'").bind(ch),
+        env.DB.prepare('SELECT COUNT(*) n FROM diy_tips WHERE day = ?').bind(day)]);
+      if (r1.results[0].n >= 10) return json(o, { error: 'day' }, 429);
+      if (r2.results[0].n >= 1) return json(o, { error: 'job' }, 429);
+      if (r3.results[0].n >= 300) return json(o, { error: 'busy' }, 429);
+      const v = await diyReview(env, fid, job, text, OP_BAD, OP_SWEAR), ts = Date.now();
+      const ins = await env.DB.prepare('INSERT INTO diy_tips (ts, day, fid, gen, job, year, diff, mins, again, text, status, reason, ih, ch) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+        .bind(ts, day, fid, gen, job, year, diff, mins, again, text, v.status, v.reason, ih, ch).run();
+      return json(o, { ok: true, status: v.status, reason: v.reason, tip: v.status === 'approved' && text ? { id: ins.meta?.last_row_id, ts, diff, mins, again, text } : null });
+    }
     if (req.method === 'POST' && url.pathname === '/price') {
       let b; try { b = await req.json(); } catch { return json(o, { error: 'bad' }, 400); }
       if (b.hp) return json(o, { ok: true });                                                     // honeypot: only bots fill it in
@@ -381,5 +427,9 @@ export default {
     try { await env.DB.prepare('CREATE INDEX IF NOT EXISTS ops_fid ON opinions (fid, status, ts)').run(); } catch (e) {}   // 11-25: GET /ops index (added by the cron because D1 reads were blocked at deploy time)
     const { results } = await env.DB.prepare("SELECT id, fid, text FROM opinions WHERE status = 'pending' ORDER BY ts LIMIT 20").all();
     for (const r of results) { const v = await opReview(env, r.fid, r.text); if (v.status !== 'pending') await env.DB.prepare('UPDATE opinions SET status = ?, reason = ? WHERE id = ?').bind(v.status, v.reason, r.id).run(); }
+    // 12-02: DIY tips that waited for the AI check
+    await diySetup(env);
+    const { results: dp } = await env.DB.prepare("SELECT id, fid, job, text FROM diy_tips WHERE status = 'pending' ORDER BY ts LIMIT 20").all();
+    for (const r of dp) { const v = await diyReview(env, r.fid, r.job, r.text, OP_BAD, OP_SWEAR); if (v.status !== 'pending') await env.DB.prepare('UPDATE diy_tips SET status = ?, reason = ? WHERE id = ?').bind(v.status, v.reason, r.id).run(); }
   }
 };

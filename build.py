@@ -686,6 +686,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'PARTS_HOOK' in globals(): doc = PARTS_HOOK(path, doc)   # 12-01 EPN phase 1: eBay parts search links on car year pages + the model page's year picker (ebay_parts.py), after the date hash; OFF until EPN_CAMPID is set
     if 'RD_HOOK' in globals(): doc = RD_HOOK(path, doc)   # 12-01 redesign (rd1201.py): number-first year page top, What breaks most, Ask the seller, Quick answers, engine card, one cost / value / fuel number per page, anchors; after the date hash
     if 'G4_HOOK' in globals(): doc = G4_HOOK(path, doc)   # 12-01 Accord pilot (groups4.py): the 4 groups' new sub-sections + year-page DIY job cards; only models with data/guides4/<id>.json
+    if 'DIYT_HOOK' in globals(): doc = DIYT_HOOK(path, doc)   # 12-02 DIY owner tips: "Done this on your <car>? Share a tip" + approved tips inside each DIY job card (diy_tips.py), after G4_HOOK
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -2006,6 +2007,7 @@ LOAN = {'as_of': 'Q2 2026', 'tiers': [
     {'name': 'Subprime', 'range': '501–600', 'new': 13.52, 'used': 19.10, 'pay_new': 805, 'pay_used': 567},
     {'name': 'Deep subprime', 'range': '300–500', 'new': 16.11, 'used': 21.62, 'pay_new': 779, 'pay_used': 570}]}
 exec(open('groups4.py', encoding='utf-8').read())   # 12-01 Accord pilot: G4_HOOK in page() (after RD_HOOK), G4_PAGES() with the seo pages
+exec(open('diy_tips.py', encoding='utf-8').read())   # 12-02 DIY owner tips: DIYT_HOOK in page() (after G4_HOOK); data/diy_owner.json from the Worker's /diy_all
 # ---- 11-12 round 2 (Carlos: "rav4 hybrid" opened a RAV4 page that never said what the hybrid saves): a Gas or hybrid card on the model page
 # of every model sold both ways (data_hybrid_split.py: EPA mpg and yearly fuel cost per version), with a commute line (assets/commute.js)
 HYB = (_load('data/hybrid_split.json') or {}).get('models', {})
