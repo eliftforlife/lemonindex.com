@@ -76,7 +76,7 @@
   }
 
   var ERR = {short: 'Paste more of the ad: the year, make, model, miles and price.', long: 'That’s too long. Paste just the ad (up to 4,000 characters).',
-    busy: 'Too many checks at once. Wait a few minutes.', timeout: 'That took too long. Try again in a minute.', upstream: 'Something went wrong on our side. Try again in a minute.',
+    busy: 'Too many checks at once. Wait a few minutes.', 'free-limit': 'Free checks are limited for now. Try again tomorrow, or get a pack of 20 for $5.', timeout: 'That took too long. Try again in a minute.', upstream: 'Something went wrong on our side. Try again in a minute.',
     format: 'Something went wrong on our side.', cut: 'Something went wrong on our side.', refused: 'We couldn’t check this ad.',
     offline: 'You seem to be offline.', 'not-configured': 'Listing Check is being set up. Try again later.', data: 'Our data didn’t load. Try again in a minute.'};
   function run(text) {
@@ -86,7 +86,7 @@
     api('POST', '/lc/check', {text: text}).then(function (j) {
       if (j.left) { ME.free = j.left.free; ME.credits = j.left.credits; ME.paused = j.left.paused; setAcc(); }
       if (j._s === 401) { ME = null; setAcc(); return signedOut('Your sign-in expired. Sign in again.'); }
-      if (j._s === 402) return form();
+      if (j._s === 402) return form('', j.used ? 'Listing Check is paused right now. A check was used for this try: email us if that’s not fair.' : '');
       if (j._s !== 200) return form('', (ERR[j.error] || ERR.upstream) + (j.used ? ' This used a check: email us if that’s not fair.' : j.error && j.error !== 'busy' && j.error !== 'short' && j.error !== 'long' ? ' Your check wasn’t used.' : ''));
       if (j.kind === 'nodata') return noData(j);
       ls.del(DRAFT); result(j);

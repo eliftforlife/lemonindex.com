@@ -10,7 +10,7 @@
 #     the sitemap or nav until Elijah links it). Script assets/lc.js, styles assets/lc.css.
 import json as _lcj, os as _lcos, re as _lcre, html as _lch
 
-LC_V = '1202a'
+LC_V = '1202b'
 _LC_DIR = f'{OUT}/listing-check'
 _LC_TAG = _lcre.compile(r'<[^>]+>')
 _lc_txt = lambda s: _lcre.sub(r'\s+', ' ', _lch.unescape(_LC_TAG.sub('', s or ''))).strip()

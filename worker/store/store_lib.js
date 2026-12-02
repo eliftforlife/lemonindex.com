@@ -34,7 +34,7 @@
 // Secrets (wrangler secret put; never in code or logs): STRIPE_SECRET_KEY (restricted: Checkout Sessions write only), STRIPE_WEBHOOK_SECRET,
 // TOKEN_KEY (32+ chars, peppers the hashes), RESEND_KEY, TURNSTILE_SECRET. Vars: wrangler.toml. Local only (.dev.vars): DEV_MODE, DEV_ORIGIN.
 import { disposable } from './disposable.js';
-import { runCheck, LcError, LC } from './listing.js';
+import { prepCheck, finishCheck, LcError, LC } from './listing.js';
 
 export const SITE = 'https://lemonindex.com';
 const MIN = 60, HOUR = 3600, DAY = 86400;
@@ -148,7 +148,7 @@ async function sweep(env) {                                         // ~1 in 50 
   if (Math.random() >= 0.02) return;
   const t = now();
   await env.DB.batch([env.DB.prepare('DELETE FROM hits WHERE exp < ?').bind(t), env.DB.prepare('DELETE FROM links WHERE exp < ?').bind(t - DAY),
-    env.DB.prepare('DELETE FROM sessions WHERE exp < ?').bind(t)]);
+    env.DB.prepare('DELETE FROM sessions WHERE exp < ?').bind(t), env.DB.prepare('DELETE FROM lc_res WHERE at < ?').bind(t - 2 * DAY)]);
 }
 const ipOf = req => req.headers.get('CF-Connecting-IP') || 'none';
 const bearer = req => { const m = /^Bearer (lss_[A-Za-z0-9_-]{43})$/.exec(req.headers.get('Authorization') || ''); return m ? m[1] : null; };
@@ -587,9 +587,13 @@ async function route(ctx) {
 // prepaid checks always run. D1 reads per check: a handful of primary-key / indexed lookups (memory d1-read-limit), no scans.
 const LC_FREE_N = 5, LC_FREE_MONTH = 20e6, LC_FREE_DAY = 4e6;     // micro-dollars
 const LC_ALL_MONTH = 100e6, LC_BACK_DAY = 5;                        // runaway guard on ALL checks (paid too); give-backs per account per day
+const LC_FREE_IP_DAY = 3;                                           // 12-02 review: new accounts that may start their free checks from one IP a day
+const LC_RESERVE = 0.22e6;                                          // micro-dollars held for each check while it runs: the AI Worker's worst case (two attempts at top-tier prices)
 const lcDay = () => new Date(Date.now()).toISOString().slice(0, 10);
 const LC_PACKS = "SELECT COUNT(*) FROM purchases WHERE uid = ?1 AND item = 'lc20' AND status = 'active'";
-const lcKey = (env, s) => pep(env, 'lcfree:' + freeKey(s.email));
+// 12-02 review: ONE free grant per normalized inbox: +tags dropped on EVERY domain (rkey), Gmail dots too (already in ekey), so
+// alice+1@mydomain.com and alice+2@mydomain.com share one grant. (The checklist's free_used keeps its own, looser key.)
+const lcKey = (env, s) => { const n = normEmail(s.email); return pep(env, 'lcfree:' + (n ? n.rkey : String(s.email || '').toLowerCase())); };
 async function lcState(env, s) {
   const d = lcDay(), m = d.slice(0, 7), k = await lcKey(env, s);
   const [pk, used, fr, sm, sd, sp] = await Promise.all([env.DB.prepare(`SELECT (${LC_PACKS}) AS k`).bind(s.uid).first(), env.DB.prepare('SELECT used FROM lc_paid WHERE uid = ?').bind(s.uid).first(),
@@ -599,30 +603,49 @@ async function lcState(env, s) {
   const fm = (sm && sm.micro) || 0, all = fm + ((sp && sp.micro) || 0);
   const capM = fm >= LC_FREE_MONTH, capD = ((sd && sd.micro) || 0) >= LC_FREE_DAY, capAll = all >= LC_ALL_MONTH;
   const freeLeft = Math.max(0, LC_FREE_N - ((fr && fr.used) || 0)), credits = Math.max(0, ((pk && pk.k) || 0) * LC.PACK - ((used && used.used) || 0));
-  return { k, free: capM || capD || capAll ? 0 : freeLeft, freeLeft, credits, capAll,
+  return { k, free: capM || capD || capAll ? 0 : freeLeft, freeLeft, fresh: !fr, credits, capAll,
     paused: capAll ? 'all' : freeLeft && (capM || capD) ? (capM ? 'month' : 'day') : null };
 }
 const lcLeft = st => ({ free: st.free, credits: st.credits, total: st.free + st.credits, paused: st.paused });
-async function lcTake(env, s, st) {                   // 'free' | 'paid' | null, atomic in D1 (two tabs can't both spend the last check)
-  if (st.free > 0) {
+async function lcTake(env, s, st, kinds = ['free', 'paid']) {   // 'free' | 'paid' | null, atomic in D1 (two tabs can't both spend the last check)
+  if (st.free > 0 && kinds.includes('free')) {
     const r = await env.DB.prepare(`INSERT INTO lc_free (k, used, at) VALUES (?1, 1, ?2) ON CONFLICT(k) DO UPDATE SET used = used + 1, at = excluded.at
         WHERE lc_free.used < ${LC_FREE_N} RETURNING used`).bind(st.k, now()).first();
     if (r) return 'free';
   }
+  if (!kinds.includes('paid')) return null;
   const r = await env.DB.prepare(`INSERT INTO lc_paid (uid, used) SELECT ?1, 1 WHERE (${LC_PACKS}) > 0
       ON CONFLICT(uid) DO UPDATE SET used = used + 1 WHERE lc_paid.used < ${LC.PACK} * (${LC_PACKS}) RETURNING used`).bind(s.uid).first();
   return r ? 'paid' : null;
 }
-async function lcGiveBack(env, s, st, kind) {
-  if (await limited(env, 'lcb|' + s.uid, LC_BACK_DAY, DAY)) return false;   // past today's give-backs: the check stays used
+async function lcUndo(env, s, st, kind) {            // takes the check straight back (our own refusal to run it: no give-back limit)
   if (kind === 'free') await env.DB.prepare('UPDATE lc_free SET used = used - 1 WHERE k = ? AND used > 0').bind(st.k).run();
   else if (kind === 'paid') await env.DB.prepare('UPDATE lc_paid SET used = used - 1 WHERE uid = ? AND used > 0').bind(s.uid).run();
+}
+async function lcGiveBack(env, s, st, kind) {
+  if (await limited(env, 'lcb|' + s.uid, LC_BACK_DAY, DAY)) return false;   // past today's give-backs: the check stays used (the answer says so)
+  await lcUndo(env, s, st, kind);
   return true;
 }
-async function lcSpend(env, kind, usd) {
-  const micro = Math.max(1, Math.round(usd * 1e6)), d = lcDay();
-  const q = 'INSERT INTO lc_spend (p, micro, n) VALUES (?, ?, 1) ON CONFLICT(p) DO UPDATE SET micro = micro + excluded.micro, n = n + 1';
-  await env.DB.batch([env.DB.prepare(q).bind(`m:${d.slice(0, 7)}:${kind}`, micro), env.DB.prepare(q).bind(`d:${d}:${kind}`, micro)]);
+// 12-02 review: the check's worst-case cost is RESERVED in the spend counters before the Claude call, in ONE D1 batch (a transaction): the first
+// statement only inserts a marker row when every cap still has room for it, the next two add the amount to the month and day rows only when that
+// marker exists. So parallel checks can't all squeeze under a cap, and a client that disconnects mid-check leaves the reservation booked.
+// lcSettle then corrects it to the actual cost (negative when it came out cheaper).
+async function lcReserve(env, kind, r = LC_RESERVE) {
+  const d = lcDay(), m = d.slice(0, 7), id = rand('r_', 12), at = now();
+  const sp = p => `COALESCE((SELECT micro FROM lc_spend WHERE p = '${p}'), 0)`;
+  const all = `(${sp(`m:${m}:free`)} + ${sp(`m:${m}:paid`)} + ?2 <= ${LC_ALL_MONTH})`;
+  const cond = kind === 'free' ? `${all} AND ${sp(`m:${m}:free`)} + ?2 <= ${LC_FREE_MONTH} AND ${sp(`d:${d}:free`)} + ?2 <= ${LC_FREE_DAY}` : all;
+  const add = 'INSERT INTO lc_spend (p, micro, n) SELECT ?1, ?2, 1 WHERE EXISTS (SELECT 1 FROM lc_res WHERE id = ?3) ON CONFLICT(p) DO UPDATE SET micro = micro + excluded.micro, n = n + 1';
+  const res = await env.DB.batch([
+    env.DB.prepare(`INSERT INTO lc_res (id, at) SELECT ?1, ?3 WHERE ${cond}`).bind(id, r, at),
+    env.DB.prepare(add).bind(`m:${m}:${kind}`, r, id), env.DB.prepare(add).bind(`d:${d}:${kind}`, r, id)]);
+  return res[0] && res[0].meta && res[0].meta.changes === 1 ? { kind, m, d, r } : null;
+}
+async function lcSettle(env, rs, usd) {
+  const delta = Math.max(0, Math.round(usd * 1e6)) - rs.r; if (!delta) return;
+  const q = 'UPDATE lc_spend SET micro = MAX(0, micro + ?1) WHERE p = ?2';
+  await env.DB.batch([env.DB.prepare(q).bind(delta, `m:${rs.m}:${rs.kind}`), env.DB.prepare(q).bind(delta, `d:${rs.d}:${rs.kind}`)]);
 }
 async function lcRoute(ctx, s, ip) {
   const { req, env, url } = ctx, p = url.pathname, m = req.method;
@@ -634,6 +657,7 @@ async function lcRoute(ctx, s, ip) {
   if (m === 'POST' && p === '/lc/buy') {
     if (await limited(env, 'co|' + ip, 10, HOUR) || await limited(env, 'cou|' + s.uid, 10, HOUR)) return json(ctx, { error: 'busy' }, 429);
     if (!env.STRIPE_SECRET_KEY) return json(ctx, { error: 'not-configured' }, 503);
+    if ((await lcState(env, s)).capAll) return json(ctx, { error: 'paused' }, 409);     // 12-02 review: no new packs while every check is paused for the month
     const meta = { site: 'lemon-store', item: 'lc20', gen: '', uid: s.uid };
     const cs = await stripe(env, 'POST', 'checkout/sessions', { mode: 'payment', customer_email: s.email, client_reference_id: s.uid, metadata: meta,
       line_items: [{ quantity: 1, price_data: { currency: 'usd', unit_amount: LC.PACK_CENTS, product_data: { name: 'Lemon Index Listing Checks, 20 pack', description: '20 listing checks on lemonindex.com. Unused checks never expire.' } } }],
@@ -651,20 +675,36 @@ async function lcRoute(ctx, s, ip) {
     const st = await lcState(env, s);
     if (st.capAll) { console.log('lc: ALL-checks monthly cap reached'); return json(ctx, { error: 'paused', left: lcLeft(st) }, 402); }
     if (!st.free && !st.credits) return json(ctx, { error: st.paused ? 'paused' : 'none', left: lcLeft(st) }, 402);
-    const kind = await lcTake(env, s, st);
+    // read the ad and look up our data FIRST (no paid call, nothing taken): no data for the car = nothing is used, nothing to give back
+    let prep;
+    try { prep = await prepCheck(env, text); }
+    catch (e) { if (e instanceof LcError) return json(ctx, { error: e.code, used: null, left: lcLeft(st) }, e.status); throw e; }
+    if (prep.kind === 'nodata') return json(ctx, { kind: 'nodata', read: prep.read, why: prep.why, range: prep.range, used: null, left: lcLeft(st) });
+    // free-check farming: at most LC_FREE_IP_DAY accounts per IP a day may start their free checks
+    let ipCapped = false;
+    if (st.fresh && st.free > 0 && await limited(env, 'lcfg|' + ip, LC_FREE_IP_DAY, DAY)) { st.free = 0; ipCapped = true; }
+    if (!st.free && !st.credits) return json(ctx, { error: 'free-limit', left: lcLeft(st) }, 429);
+    // take a check, then reserve its worst-case cost; if the caps have no room for a free one, try a paid one (a paid check only needs the all-checks cap)
+    let kind = await lcTake(env, s, st), rs = null;
     if (!kind) return json(ctx, { error: 'none', left: lcLeft(await lcState(env, s)) }, 402);
+    rs = await lcReserve(env, kind);
+    if (!rs && kind === 'free') {
+      await lcUndo(env, s, st, kind); st.free = 0;
+      kind = await lcTake(env, s, st, ['paid']); rs = kind ? await lcReserve(env, kind) : null;
+    }
+    if (!rs) { if (kind) await lcUndo(env, s, st, kind); const l = await lcState(env, s); console.log('lc: no room under the spend caps'); return json(ctx, { error: 'paused', left: lcLeft(l) }, 402); }
     let out;
-    try { out = await runCheck(env, text); }
+    try { out = await finishCheck(env, prep, text); }
     catch (e) {
+      // the AI Worker's own answer says what it cost (billed or not); with no answer at all we can't know, so the reservation stays booked
+      if (e && e.known) await lcSettle(env, rs, e.cost || 0);
       const back = e && e.billed ? false : await lcGiveBack(env, s, st, kind);   // billed (refusal, cut, format, timeout): the check is used
-      if (e && e.cost) await lcSpend(env, kind, e.cost);
       if (e instanceof LcError) return json(ctx, { error: e.code, used: back ? null : kind, left: lcLeft(await lcState(env, s)) }, e.status);
       throw e;
     }
-    if (out.kind === 'nodata') await lcGiveBack(env, s, st, kind);
-    else { await lcSpend(env, kind, out.cost); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length); }
+    await lcSettle(env, rs, out.cost); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length);
     const { cost, usage, unverified, ...pub } = out;
-    return json(ctx, { ...pub, used: out.kind === 'ok' ? kind : null, left: lcLeft(await lcState(env, s)) });
+    return json(ctx, { ...pub, used: kind, left: lcLeft(await lcState(env, s)) });
   }
   return json(ctx, { error: 'not-found' }, 404);
 }
@@ -693,6 +733,13 @@ function stateStmts(env, pi, status, at, onlyFrom) {
     env.DB.prepare(`UPDATE purchases SET status = ?1, updated = ?2, ev_at = ?3 WHERE payment_intent = ?4 AND (ev_at IS NULL OR ev_at <= ?3)${w}`).bind(status, t, at, pi),
   ];
 }
+// 12-02 review: after a listing-check pack is refunded, the checks used from it must not eat the NEXT pack: lc_paid.used is cut back to what the
+// packs still active can hold (20 each). Runs in the same batch as the status change, so it sees the refunded status.
+function lcClampStmts(env, pi) {
+  if (!pi) return [];
+  return [env.DB.prepare(`UPDATE lc_paid SET used = MIN(used, ${LC.PACK} * (SELECT COUNT(*) FROM purchases WHERE uid = lc_paid.uid AND item = 'lc20' AND status = 'active'))
+    WHERE uid IN (SELECT uid FROM purchases WHERE payment_intent = ?1 AND item = 'lc20')`).bind(pi)];
+}
 async function webhook(req, env) {
   const raw = await req.text();
   if (raw.length > 512 * 1024 || !(await verifyStripe(raw, req.headers.get('Stripe-Signature'), env.STRIPE_WEBHOOK_SECRET))) return new Response('bad signature', { status: 400 });
@@ -704,14 +751,14 @@ async function webhook(req, env) {
   let st = [];
   if (ev.type === 'checkout.session.completed' || ev.type === 'checkout.session.async_payment_succeeded') st = grantStmts(env, o, at);
   else if (ev.type === 'charge.refunded') {
-    if (o.refunded === true) st = stateStmts(env, idOf(o.payment_intent), 'refunded', at);   // full refunds
+    if (o.refunded === true) st = [...stateStmts(env, idOf(o.payment_intent), 'refunded', at), ...lcClampStmts(env, idOf(o.payment_intent))];   // full refunds
     else if (o.amount_refunded > 0 && idOf(o.payment_intent))   // 12-02: a partial refund of a listing-check pack ("refund my unused checks") takes that pack's checks away
-      st = [env.DB.prepare("UPDATE purchases SET status = 'refunded', updated = ?1, ev_at = ?2 WHERE payment_intent = ?3 AND item = 'lc20'").bind(now(), at, idOf(o.payment_intent))];
+      st = [env.DB.prepare("UPDATE purchases SET status = 'refunded', updated = ?1, ev_at = ?2 WHERE payment_intent = ?3 AND item = 'lc20' AND (ev_at IS NULL OR ev_at <= ?2)").bind(now(), at, idOf(o.payment_intent)), ...lcClampStmts(env, idOf(o.payment_intent))];
   }
   else if (ev.type === 'charge.dispute.created') st = stateStmts(env, idOf(o.payment_intent), 'disputed', at);
   else if (ev.type === 'charge.dispute.closed') {
     if (o.status === 'won' || o.status === 'warning_closed') st = stateStmts(env, idOf(o.payment_intent), 'active', at, 'disputed');   // back on only if the dispute took it
-    else st = stateStmts(env, idOf(o.payment_intent), 'disputed', at);                                                                  // lost: stays off
+    else st = [...stateStmts(env, idOf(o.payment_intent), 'disputed', at), ...lcClampStmts(env, idOf(o.payment_intent))];                // lost: stays off
   }
   st.push(env.DB.prepare('INSERT INTO events (id, type, at) VALUES (?, ?, ?)').bind(ev.id, String(ev.type || '').slice(0, 80), now()));
   try { await env.DB.batch(st); }

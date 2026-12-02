@@ -41,3 +41,6 @@ CREATE INDEX IF NOT EXISTS hits_exp ON hits (exp);
 CREATE TABLE IF NOT EXISTS lc_free (k TEXT PRIMARY KEY, used INTEGER NOT NULL, at INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS lc_paid (uid TEXT PRIMARY KEY, used INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS lc_spend (p TEXT PRIMARY KEY, micro INTEGER NOT NULL, n INTEGER NOT NULL);
+-- 12-02 security review: lc_res = markers for the spend reservations (a check's worst-case cost is booked in lc_spend BEFORE the Claude call; the
+-- marker row lets the 3 statements of one reservation run as a single conditional batch). Old rows are swept; the booked amount stays in lc_spend.
+CREATE TABLE IF NOT EXISTS lc_res (id TEXT PRIMARY KEY, at INTEGER NOT NULL);
