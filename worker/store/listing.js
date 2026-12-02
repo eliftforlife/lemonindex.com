@@ -129,7 +129,7 @@ export function priceCheck(price, miles, P) {
 
 
 export function factsFor(read, nums, M) {
-  const yd = M && read.year && M.years[String(read.year)];
+  const yd0 = M && read.year && M.years[String(read.year)], yd = yd0 ? (({ asks, ...rest }) => rest)(yd0) : yd0;   // 12-02: asks = our own ad stats, shown by code, never sent to Claude
   const pc = yd ? priceCheck(nums.price, nums.miles, yd.price) : { verdict: 'no-data' };
   return {
     read_from_ad: { year: read.year, car: read.car ? read.car.name : null, miles: nums.miles, asking_price: nums.price, seller_type_guess: nums.seller },
@@ -241,6 +241,88 @@ export function scrub(result, facts, text) {
 
 
 
+// ---------------------------------------------------------------- 12-02 anonymous ad facts (Elijah: "can we improve our data from listings that are sent to us?")
+// After a completed check the store keeps ONE row of plain facts in D1 lc_ads (store_lib.js lcKeep): model id, year, miles, asking price,
+// dealer / private, state or the ZIP's first 3 digits when the ad says, title flags, the day, and a keyed hash of the normalized ad (dedupe).
+// Never the ad text, VIN, phone, email, names, street address, full ZIP, user id or IP. Everything here is code (no Claude call, no tokens).
+export const ASK_MIN_N = 10;                                          // ad stats are shown only for a model-year-mileage band with 10+ ads
+export const ADS_LO = [0, 50000, 100000, 150000];                     // the price box's mileage bands (price_box.py LO)
+export const normAd = text => String(text || '').toLowerCase().replace(/[^a-z0-9]+/g, '');   // spacing, case and punctuation don't make a new ad
+const ST = 'AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ');
+const ST_NAME = { alabama: 'AL', alaska: 'AK', arizona: 'AZ', arkansas: 'AR', california: 'CA', colorado: 'CO', connecticut: 'CT', delaware: 'DE', florida: 'FL', georgia: 'GA',
+  hawaii: 'HI', idaho: 'ID', illinois: 'IL', indiana: 'IN', iowa: 'IA', kansas: 'KS', kentucky: 'KY', louisiana: 'LA', maine: 'ME', maryland: 'MD', massachusetts: 'MA',
+  michigan: 'MI', minnesota: 'MN', mississippi: 'MS', missouri: 'MO', montana: 'MT', nebraska: 'NE', nevada: 'NV', 'new hampshire': 'NH', 'new jersey': 'NJ', 'new mexico': 'NM',
+  'new york': 'NY', 'north carolina': 'NC', 'north dakota': 'ND', ohio: 'OH', oklahoma: 'OK', oregon: 'OR', pennsylvania: 'PA', 'rhode island': 'RI', 'south carolina': 'SC',
+  'south dakota': 'SD', tennessee: 'TN', texas: 'TX', utah: 'UT', vermont: 'VT', virginia: 'VA', washington: 'WA', 'west virginia': 'WV', wisconsin: 'WI', wyoming: 'WY' };
+const ST_RE = new RegExp(`(?:,\\s*|\\blocated in\\s+|\\blocation\\s*[:\\-]\\s*(?:[A-Za-z .']{2,30},\\s*)?)(${Object.keys(ST_NAME).sort((a, b) => b.length - a.length).join('|')})\\b`, 'i');
+// where the ad says it is: "Austin, TX 78701" -> TX + 787; "zip 30301" -> 303; ", Ohio" / "located in Texas" -> the state. Only the ZIP's first 3 digits are kept.
+export function readPlace(text) {
+  const t = String(text || ''); let state = null, zip3 = null, m;
+  if ((m = /,\s*([A-Z]{2})\.?\s+(\d{5})(?:-\d{4})?\b/.exec(t)) && ST.includes(m[1])) { state = m[1]; zip3 = m[2].slice(0, 3); }
+  if (!zip3 && (m = /\bzip(?:\s*code)?\s*[:#-]?\s*(\d{5})(?:-\d{4})?\b/i.exec(t))) zip3 = m[1].slice(0, 3);
+  if (!state && (m = /,\s*([A-Z]{2})\b(?![a-z])/.exec(t)) && ST.includes(m[1])) state = m[1];
+  if (!state && (m = ST_RE.exec(t))) state = ST_NAME[m[1].toLowerCase()];
+  return { state, zip3 };
+}
+// title flags, from code: "clean title, not salvage, never flooded" is a no, and a rebuilt ENGINE is not a rebuilt title
+const NEG = /\b(no|not|never|non|without|zero|clean)\b[^.\n,;]{0,14}$/i;
+const hit = (t, re) => { for (let m, r = new RegExp(re.source, 'gi'); (m = r.exec(t));) if (!NEG.test(t.slice(Math.max(0, m.index - 22), m.index))) return true; return false; };
+export function readTitle(text) {
+  const t = String(text || '');
+  return {
+    salvage: hit(t, /\bsalvaged?\b(?!\s*(yard|parts?)\b)/),
+    rebuilt: hit(t, /\b(rebuilt|reconstructed|rebuildable)\s+(title|status)\b|\btitle\s*(status)?\s*[:-]?\s*(is\s+)?(rebuilt|reconstructed)\b|\b(rebuilt|r)\s*-\s*title\b/),
+    buyback: hit(t, /\blemon\s*(law)?\s*(buy\s*-?\s*back|title)\b|\b(manufacturer|factory)\s+buy\s*-?\s*back\b|\bbuyback\s+title\b/),
+    flood: hit(t, /\bflood(ed)?\s*(title|damaged?|car|vehicle|truck)\b|\btitle\s*[:-]?\s*flood\b|\bwater\s+damaged?\b|\bwas\s+flooded\b/),
+  };
+}
+// the row's fields (store_lib.js adds the keyed hash). null = nothing worth keeping (a bad number in the ad).
+export function adFacts(text, prep) {
+  const { read, nums } = prep;
+  if (!read || !read.car || !read.year) return null;
+  if (nums.price != null && !(nums.price >= 500 && nums.price <= 500000)) return null;
+  if (nums.miles != null && !(nums.miles >= 0 && nums.miles <= 500000)) return null;
+  const pl = readPlace(text), tf = readTitle(text);
+  return { model: read.car.id, year: read.year, trim: null, miles: nums.miles, price: nums.price, seller: nums.seller, state: pl.state, zip3: pl.zip3,
+    salvage: +tf.salvage, rebuilt: +tf.rebuilt, buyback: +tf.buyback, flood: +tf.flood };
+}
+// missed lookups: the car the ad names when we have no data for it, as make / model / year (make from a fixed list, model one short token)
+const MAKES = ['acura', 'alfa', 'astonmartin', 'audi', 'bentley', 'bmw', 'buick', 'cadillac', 'chevrolet', 'chevy', 'chrysler', 'daewoo', 'datsun', 'dodge', 'eagle', 'ferrari', 'fiat',
+  'fisker', 'ford', 'genesis', 'geo', 'gmc', 'honda', 'hummer', 'hyundai', 'infiniti', 'isuzu', 'jaguar', 'jeep', 'kia', 'lamborghini', 'landrover', 'lexus', 'lincoln', 'lotus',
+  'lucid', 'maserati', 'mazda', 'mclaren', 'mercedes', 'mercury', 'mini', 'mitsubishi', 'nissan', 'oldsmobile', 'plymouth', 'polestar', 'pontiac', 'porsche', 'ram', 'rivian',
+  'rollsroyce', 'saab', 'saturn', 'scion', 'smart', 'subaru', 'suzuki', 'tesla', 'toyota', 'volkswagen', 'vw', 'volvo'];
+const MAKE_NAME = { chevy: 'chevrolet', vw: 'volkswagen', alfa: 'alfaromeo', mercedes: 'mercedesbenz' };
+const NOT_MODEL = /^(for|sale|with|and|the|in|is|a|an|my|car|truck|suv|van|runs|used|only|great|clean|title|miles?|mi|obo|asking|price|new|good|nice|very)$/;
+export function missKey(text, idx, read) {
+  const year = read && read.year ? read.year : null;
+  if (read && read.car) {
+    const c = read.car, n = c.name.toLowerCase().startsWith(c.brand.toLowerCase() + ' ') ? c.name.slice(c.brand.length + 1) : c.name;
+    return { make: sq(c.brand), model: sq(n).slice(0, 20), year };
+  }
+  const I = prepIndex(idx), known = new Set([...MAKES, ...I.brands.keys()]);
+  const toks = String(text || '').toLowerCase().match(/[a-z0-9]+(?:-[a-z0-9]+)*/g) || [];
+  for (let i = 0; i < toks.length; i++) {
+    let mk = null, k = 1;
+    if (known.has(sq(toks[i]))) mk = sq(toks[i]);
+    else if (i + 1 < toks.length && known.has(sq(toks[i] + toks[i + 1]))) { mk = sq(toks[i] + toks[i + 1]); k = 2; }
+    if (!mk) continue;
+    const md = toks[i + k];
+    if (!md || md.length > 12 || /^\d{4,}$/.test(md) || NOT_MODEL.test(md)) continue;
+    const make = MAKE_NAME[mk] || (I.brands.get(mk) && [...I.brands.get(mk)][0]) || mk;
+    return { make, model: sq(md).slice(0, 12), year };
+  }
+  return null;
+}
+// our ad stats for this car's mileage band (data_lc_ads.py -> listing_data.py -> yd.asks = {band: [n, q1, median, q3]}), only at 10+ ads
+export function asksFor(yd, nums) {
+  if (!yd || !yd.asks || nums.miles == null) return null;
+  const b = ADS_LO.reduce((k, lo, i) => (nums.miles >= lo ? i : k), 0), a = yd.asks[String(b)];
+  if (!Array.isArray(a) || !(a[0] >= ASK_MIN_N)) return null;
+  const [n, q1, med, q3] = a, out = { n, band: BR_LABEL[b] + ' miles', q1, median: med, q3 };
+  if (nums.price != null && med > 0) out.pct = Math.round((nums.price - med) / med * 100);
+  return out;
+}
+
 export class LcError extends Error { constructor(code, status) { super(code); this.code = code; this.status = status; } }
 
 // The check in two steps (12-02 security review: no data is found out BEFORE a check is taken, so a no-data paste never costs anything).
@@ -253,7 +335,10 @@ export async function prepCheck(env, text) {
   const yd = M && read.year && M.years[String(read.year)];
   const shown = { year: read.year, car: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller,
     year_page: yd ? yd.year_page : null, model_page: M ? M.model_page : null, checklist: yd ? yd.checklist : null };
-  if (!yd) return { kind: 'nodata', read: shown, why: !read.car ? 'car' : !read.year ? 'year' : 'year-range', range: read.car ? [read.car.y0, read.car.y1] : null };
+  if (!yd) {
+    const why = !read.car ? 'car' : !read.year ? 'year' : 'year-range';
+    return { kind: 'nodata', read: shown, why, range: read.car ? [read.car.y0, read.car.y1] : null, miss: why === 'year' ? null : missKey(text, idx, read) };
+  }
   return { kind: 'ready', read, nums, M, yd, shown };
 }
 // finishCheck: the Claude call (through the LC_AI binding) and the scrub. Returns {kind: 'ok', ...}; throws LcError (with .billed / .cost).
@@ -275,7 +360,7 @@ export async function finishCheck(env, prep, text) {
   const raw = j.result, bad = unverified(raw, facts, text), { result, warnings } = scrub(raw, facts, text);
   if (bad.length) console.log('lc: unverified numbers removed', bad.slice(0, 8).join(','));
   return { kind: 'ok', read: shown, price_check: facts.price_check, facts: { lemon_score: yd.lemon_score || null, recalls: yd.recalls ? yd.recalls.list.map(x => ({ id: x.id, part: x.part, year_issued: x.year_issued })) : [], recall_count: yd.recalls ? yd.recalls.count : null,
-    generation: yd.generation || null }, result, warnings, cost, usage: { in: u.in, out: u.out, model: u.model, fallback: !!u.fallback }, unverified: bad };
+    generation: yd.generation || null }, asks: asksFor(yd, nums), result, warnings, cost, usage: { in: u.in, out: u.out, model: u.model, fallback: !!u.fallback }, unverified: bad };
 }
 export async function runCheck(env, text) {
   const p = await prepCheck(env, text);

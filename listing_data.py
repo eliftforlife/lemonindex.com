@@ -10,7 +10,7 @@
 #     the sitemap or nav until Elijah links it). Script assets/lc.js, styles assets/lc.css.
 import json as _lcj, os as _lcos, re as _lcre, html as _lch
 
-LC_V = '1202b'
+LC_V = '1202c'
 _LC_DIR = f'{OUT}/listing-check'
 _LC_TAG = _lcre.compile(r'<[^>]+>')
 _lc_txt = lambda s: _lcre.sub(r'\s+', ' ', _lch.unescape(_LC_TAG.sub('', s or ''))).strip()
@@ -77,6 +77,8 @@ def _lc_year(f, v, live):
     if inv: d['open_investigation'] = _lc_txt((inv[0].get('subject') or inv[0].get('part') or '').rstrip('.'))
     p = _lc_price(fid, y)
     if p: d['price'] = p
+    a = PRICEBOX.asks(fid, y)      # 12-02 asking prices in ads people checked (10+ per band only); the Worker shows them, never sends them to Claude
+    if a: d['asks'] = a
     g = gen_of(f, y)
     if g:
         gys = [w for w in scored(f) if gen_of(f, w['y']) == g]

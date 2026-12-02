@@ -26,6 +26,26 @@ NOTE = ('Lemon Index estimates (AI, {d}), not listings, sales records or an appr
         'each range at the middle of its mileage band (150K+ at about 175K). Dealer = what a lot typically asks; a private sale is usually lower. '
         'Check local listings and get an inspection before you buy.')
 
+# 12-02 asking prices in ads people pasted into Listing Check (data_lc_ads.py -> data/lc_ads_agg.json): {band: [n, q1, median, q3]} for this
+# model year, only bands with ASK_MIN_N+ ads (fewer = nothing new on the page). ASKING prices, not what the cars sold for: the label says so.
+ASK_MIN_N = 10
+_ASKS = None
+def asks(fid, y):
+    global _ASKS
+    if _ASKS is None:
+        p = os.path.join(HERE, 'data', 'lc_ads_agg.json')
+        _ASKS = (json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}).get('m', {})
+    return {b: v for b, v in ((_ASKS.get(fid) or {}).get(str(y)) or {}).items() if isinstance(v, list) and len(v) == 4 and v[0] >= ASK_MIN_N}
+def _asks_html(fid, y):
+    a = asks(fid, y)
+    if not a: return ''
+    li = ''.join(f'<li>{LABELS[int(b)]} mi: {_m(v[2])} typical, {_rng(v[1], v[3])} for the middle half ({v[0]:,} ads)</li>' for b, v in sorted(a.items(), key=lambda x: int(x[0])))
+    n = sum(v[0] for v in a.values())
+    return (f'<div class="pg-asks"><p class="yf-s" style="margin:16px 0 4px"><b>Asking prices in {n:,} ads people checked</b></p>'
+            f'<ul class="yf-s" style="margin:0 0 6px;padding-left:20px">{li}</ul>'
+            '<p class="yc-cap" style="margin-top:0">From used-car ads people pasted into our Listing Check in the last 12 months, branded titles left out. '
+            'These are asking prices, not what the cars sold for.</p></div>')
+
 def year_block(fid, y, car):
     D = _data(); M = D['m'].get(fid); r = M and M['y'].get(str(y))
     if not r: return ''
@@ -41,7 +61,7 @@ def year_block(fid, y, car):
     return (f'<section class="yc ypg" id="price-guide">{CSS}<h2>What a {y} {E(car)} is worth</h2>'
             f'<p class="yf-s">Fair price by mileage, in U.S. dollars. Most {y}s have about {_mi(mi)} miles.{mk}</p>'
             f'<div class="tw"><table class="price pgt pgy"><thead><tr><th>Miles</th><th>Private seller</th><th>Dealer</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p class="yc-cap">{NOTE.format(d=E(D.get("date", "")))}</p></section>')
+            f'<p class="yc-cap">{NOTE.format(d=E(D.get("date", "")))}</p>{_asks_html(fid, y)}</section>')
 
 SNOTE = ('Lemon Index estimates (AI, {d}), not listings, auction results or an appraisal. Average condition, clean title, the version named above, '
          'at the mileage band that holds the typical miles for each year. Dealer = what a lot typically asks. Rare specs, special editions and very low miles sell higher; '

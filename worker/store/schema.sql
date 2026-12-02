@@ -44,3 +44,13 @@ CREATE TABLE IF NOT EXISTS lc_spend (p TEXT PRIMARY KEY, micro INTEGER NOT NULL,
 -- 12-02 security review: lc_res = markers for the spend reservations (a check's worst-case cost is booked in lc_spend BEFORE the Claude call; the
 -- marker row lets the 3 statements of one reservation run as a single conditional batch). Old rows are swept; the booked amount stays in lc_spend.
 CREATE TABLE IF NOT EXISTS lc_res (id TEXT PRIMARY KEY, at INTEGER NOT NULL);
+-- 12-02 lc_ads: anonymous facts from each completed listing check (listing.js adFacts, store_lib.js lcKeep), to improve price estimates.
+-- One row per distinct ad: h = keyed hash (HMAC with TOKEN_KEY) of the normalized ad text, for dedupe only. model = our model id, trim null
+-- until the check reads trims, seller = dealer | private | null, state = 2-letter code, zip3 = the ZIP's first 3 digits (only when the ad
+-- says), title flags 0/1, day = YYYY-MM-DD. NEVER stored: the ad text, VIN, phone numbers, emails, names, street addresses, the full ZIP,
+-- the user id or the IP. Rows with a price outside $500-$500,000 or miles outside 0-500,000 are dropped before they get here.
+CREATE TABLE IF NOT EXISTS lc_ads (h TEXT PRIMARY KEY, model TEXT NOT NULL, year INTEGER NOT NULL, trim TEXT, miles INTEGER, price INTEGER, seller TEXT,
+  state TEXT, zip3 TEXT, salvage INTEGER NOT NULL DEFAULT 0, rebuilt INTEGER NOT NULL DEFAULT 0, buyback INTEGER NOT NULL DEFAULT 0, flood INTEGER NOT NULL DEFAULT 0,
+  day TEXT NOT NULL);
+-- 12-02 lc_miss: ads for cars we have no data for (make / model / year not in our index), counted. k = 'make|model|year'. Tells us which cars to add next.
+CREATE TABLE IF NOT EXISTS lc_miss (k TEXT PRIMARY KEY, make TEXT NOT NULL, model TEXT NOT NULL, year INTEGER, n INTEGER NOT NULL, last TEXT NOT NULL);

@@ -65,3 +65,6 @@ details.sec .in{padding:0 18px 16px}
 .ld{display:inline-block;width:18px;height:18px;border:2px solid #d2d2d7;border-top-color:var(--ink);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-3px;margin-right:8px}
 @keyframes sp{to{transform:rotate(360deg)}}
 @media (max-width:420px){.go{flex-direction:column}}
+/* 12-02 asking prices in other ads people checked (only at 10+ ads in the band): plain lines under the legend */
+.asks{margin:12px 0 0;padding-top:10px;border-top:1px solid #f0f0f2;font-size:14px;color:var(--ink2)}.asks p{margin:0}.asks .cmp{margin-top:6px;font-size:15px;font-weight:650;color:var(--ink)}
+.note.keep{margin:8px 0 0;font-size:13px}

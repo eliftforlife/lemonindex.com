@@ -50,6 +50,7 @@
     var draft = ls.get(DRAFT) || '';
     body.innerHTML = (note || '') + '<div class="cd"><label for="ad" style="display:block;font-weight:700;margin-bottom:8px">Paste the whole ad</label>' +
       '<textarea id="ad" class="lc-ta" maxlength="' + MAX + '" placeholder="2016 Honda Accord EX, 98,000 miles, $13,500. One owner, runs great…">' + esc(draft) + '</textarea>' +
+      '<p class="note keep">We keep the year, miles and price (never names, phone numbers or VINs) to improve price estimates. <a href="/privacy/#listing-checks">Privacy</a></p>' +
       '<div class="lc-row"><span>' + leftLine(L) + '</span><span id="cnt" class="num"></span></div>' +
       (none ? buyBox(L) : '<button class="btn" id="go" type="button">Check this ad</button>') + (err ? '<p class="err">' + esc(err) + '</p>' : '') + '</div>' +
       (none ? '' : '<p class="note">Include the year, make, model, miles and price. A check is only used when we have data for the car.</p>');
@@ -109,10 +110,20 @@
 
   var VERD = {'far-below': ['bad', 'Far below our price range'], below: ['mid', 'Below our price range'], 'fair-private': ['good', 'Fair price'], 'fair-dealer': ['good', 'Fair dealer price'],
     'a-bit-high': ['mid', 'A bit high'], high: ['bad', 'Priced high'], 'no-price': ['mid', 'No price in the ad'], 'no-data': ['mid', 'No price data for this year']};
-  function moneyBlock(r, pc) {
+  // 12-02: asking prices in other ads people checked for this car and mileage band (the Worker sends them only at 10+ ads). Asking, not sold.
+  function asksLine(a, r) {
+    if (!a || !(a.n >= 10)) return '';
+    var h = '<div class="asks"><p class="num">Asking prices in ' + esc(a.n) + ' ads people checked (' + esc(a.band) + '): ' + $(a.q1) + '–' + $(a.q3) + ' for the middle half, ' + $(a.median) + ' typical. Asking prices, not what the cars sold for.</p>';
+    if (a.pct != null && r.price != null) {
+      var p = Math.round(a.pct);
+      h += '<p class="cmp">' + (Math.abs(p) < 2 ? 'This ask is about the same as other ads we’ve seen for this car and mileage.' : 'This ask is ' + Math.abs(p) + '% ' + (p > 0 ? 'above' : 'below') + ' other ads we’ve seen for this car and mileage.') + '</p>';
+    }
+    return h + '</div>';
+  }
+  function moneyBlock(r, pc, a) {
     var v = pc.verdict === 'fair-dealer' && r.seller !== 'dealer' ? ['mid', 'Priced like a dealer'] : VERD[pc.verdict] || VERD['no-data'];   // a private seller asking dealer money
     var head = '<p class="vw ' + v[0] + '">' + v[1] + '</p>' + (r.price != null ? '<p class="ask num">' + $(r.price) + '<small>asking</small></p>' : '');
-    if (!pc.private_party) return '<div class="cd money">' + head + '</div>';
+    if (!pc.private_party) return '<div class="cd money">' + head + asksLine(a, r) + '</div>';
     var pl = pc.private_party[0], ph = pc.private_party[1], dl = pc.dealer[0], dh = pc.dealer[1], p = r.price;
     var lo = Math.min(pl, p != null ? p : pl) * 0.9, hi = Math.max(dh, p != null ? p : dh) * 1.08, X = function (n) { return ((n - lo) / (hi - lo) * 100).toFixed(1) + '%'; };
     var bar = '<div class="bar" aria-hidden="true"><div class="tr"></div><div class="pv" style="left:' + X(pl) + ';width:calc(' + X(ph) + ' - ' + X(pl) + ')"></div>' +
@@ -121,7 +132,7 @@
     var info = '<details class="info"><summary>Where these prices come from</summary><p>Lemon Index estimates for a ' + esc(r.year + ' ' + r.car) + ' with ' + esc(pc.miles_band) +
       (pc.miles_known ? '' : ' (the ad had no miles, so this uses the typical miles for that year)') + (pc.rare_band ? ' (that mileage is rare for this year, so this is the closest band we have)' : '') +
       '. AI estimates for average condition, clean title, automatic: not listings or an appraisal. Check local listings and get an inspection.</p></details>';
-    return '<div class="cd money">' + head + bar + leg + info + '</div>';
+    return '<div class="cd money">' + head + bar + leg + asksLine(a, r) + info + '</div>';
   }
   function sec(title, count, inner, open) {
     return '<details class="sec"' + (open ? ' open' : '') + '><summary>' + esc(title) + (count != null ? '<span class="c">' + esc(count) + '</span>' : '') + '</summary><div class="in">' + inner + '</div></details>';
@@ -131,7 +142,7 @@
     var lsB = F.lemon_score ? '<div class="ls"><span>Lemon Score</span><b class="num">' + esc(F.lemon_score.score) + '</b><span class="chip ' + (F.lemon_score.score >= 56 ? 'good' : F.lemon_score.score >= 45 ? 'mid' : 'bad') + '">' + esc(F.lemon_score.band) + '</span></div>' : '';
     var W = {instructions: 'This ad has text aimed at AI tools. We ignored it. Treat the ad with care.', numbers: 'We left out a few numbers we couldn’t check against our data.'};
     var warn = (j.warnings || []).filter(function (w) { return W[w]; }).map(function (w) { return '<p class="note warn">' + W[w] + '</p>'; }).join('');
-    var h = readLine(r) + warn + moneyBlock(r, pc) + '<div class="cd">' + lsB + '<p class="say" style="margin-top:0;font-weight:600">' + esc(R.verdict) + '</p>' + (R.price ? '<p class="say" style="color:var(--ink2);font-size:16px">' + esc(R.price) + '</p>' : '') + '</div>';
+    var h = readLine(r) + warn + moneyBlock(r, pc, j.asks) + '<div class="cd">' + lsB + '<p class="say" style="margin-top:0;font-weight:600">' + esc(R.verdict) + '</p>' + (R.price ? '<p class="say" style="color:var(--ink2);font-size:16px">' + esc(R.price) + '</p>' : '') + '</div>';
     if (R.problems && R.problems.length) h += sec('What breaks around this mileage', null, '<ul class="items">' + R.problems.map(function (p) { return '<li><b>' + esc(p.part) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>', true);
     if (R.red_flags && R.red_flags.length) h += sec('Red flags in the ad', R.red_flags.length, '<ul class="items flag">' + R.red_flags.map(function (p) { return '<li><b>' + esc(p.flag) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>', true);
     if (R.questions && R.questions.length) h += sec('Ask the seller', R.questions.length, '<ol class="qs">' + R.questions.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>');

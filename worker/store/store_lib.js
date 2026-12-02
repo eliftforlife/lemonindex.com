@@ -34,7 +34,7 @@
 // Secrets (wrangler secret put; never in code or logs): STRIPE_SECRET_KEY (restricted: Checkout Sessions write only), STRIPE_WEBHOOK_SECRET,
 // TOKEN_KEY (32+ chars, peppers the hashes), RESEND_KEY, TURNSTILE_SECRET. Vars: wrangler.toml. Local only (.dev.vars): DEV_MODE, DEV_ORIGIN.
 import { disposable } from './disposable.js';
-import { prepCheck, finishCheck, LcError, LC } from './listing.js';
+import { prepCheck, finishCheck, LcError, LC, adFacts, adInjection, normAd } from './listing.js';
 
 export const SITE = 'https://lemonindex.com';
 const MIN = 60, HOUR = 3600, DAY = 86400;
@@ -647,6 +647,30 @@ async function lcSettle(env, rs, usd) {
   const q = 'UPDATE lc_spend SET micro = MAX(0, micro + ?1) WHERE p = ?2';
   await env.DB.batch([env.DB.prepare(q).bind(delta, `m:${rs.m}:${rs.kind}`), env.DB.prepare(q).bind(delta, `d:${rs.d}:${rs.kind}`)]);
 }
+// 12-02 anonymous ad facts (listing.js adFacts): one lc_ads row per distinct ad, after a completed check. No ad text, uid, IP, VIN, phone,
+// email, name, address or full ZIP. h = keyed hash (HMAC with TOKEN_KEY) of the normalized ad: it dedupes reposts, and someone holding an
+// ad's text can't test whether it was checked. An ad with text aimed at AI tools is not kept, and one account adds at most 2 rows per model
+// year per 30 days (a peppered counter in hits, like the rate limits), so one person can't steer the asking-price stats. Never fails a check.
+const LC_KEEP = 'INSERT OR IGNORE INTO lc_ads (h, model, year, trim, miles, price, seller, state, zip3, salvage, rebuilt, buyback, flood, day) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14)';
+async function lcKeep(env, s, text, prep) {
+  try {
+    const f = adFacts(text, prep); if (!f || adInjection(text)) return;
+    const h = (await pep(env, 'lcad:' + normAd(text))).slice(0, 32);
+    if (await env.DB.prepare('SELECT 1 AS x FROM lc_ads WHERE h = ?').bind(h).first()) return;            // already kept (a repost doesn't use up the account's 2)
+    if (await limited(env, `lcad|${s.uid}|${f.model}|${f.year}`, 2, 30 * DAY)) return;
+    await env.DB.prepare(LC_KEEP).bind(h, f.model, f.year, f.trim, f.miles, f.price, f.seller, f.state, f.zip3, f.salvage, f.rebuilt, f.buyback, f.flood, lcDay()).run();
+  } catch (e) { console.log('lc: keep failed', e && e.name); }
+}
+// missed lookups: ads for cars we have no data for, counted per make / model / year (each account counts a car once a day). Tells us what to add next.
+async function lcMiss(env, s, miss) {
+  try {
+    if (!miss || !/^[a-z0-9]{1,20}$/.test(miss.make || '') || !/^[a-z0-9]{1,20}$/.test(miss.model || '')) return;
+    const y = Number.isInteger(miss.year) ? miss.year : null, k = `${miss.make}|${miss.model}|${y || ''}`;
+    if (await limited(env, `lcm|${s.uid}|${k}`, 1, DAY)) return;
+    await env.DB.prepare('INSERT INTO lc_miss (k, make, model, year, n, last) VALUES (?1, ?2, ?3, ?4, 1, ?5) ON CONFLICT(k) DO UPDATE SET n = n + 1, last = excluded.last')
+      .bind(k, miss.make, miss.model, y, lcDay()).run();
+  } catch (e) { console.log('lc: miss count failed', e && e.name); }
+}
 async function lcRoute(ctx, s, ip) {
   const { req, env, url } = ctx, p = url.pathname, m = req.method;
   if (m === 'GET' && p === '/lc/me') {
@@ -679,6 +703,7 @@ async function lcRoute(ctx, s, ip) {
     let prep;
     try { prep = await prepCheck(env, text); }
     catch (e) { if (e instanceof LcError) return json(ctx, { error: e.code, used: null, left: lcLeft(st) }, e.status); throw e; }
+    if (prep.kind === 'nodata') await lcMiss(env, s, prep.miss);
     if (prep.kind === 'nodata') return json(ctx, { kind: 'nodata', read: prep.read, why: prep.why, range: prep.range, used: null, left: lcLeft(st) });
     // free-check farming: at most LC_FREE_IP_DAY accounts per IP a day may start their free checks
     let ipCapped = false;
@@ -702,7 +727,7 @@ async function lcRoute(ctx, s, ip) {
       if (e instanceof LcError) return json(ctx, { error: e.code, used: back ? null : kind, left: lcLeft(await lcState(env, s)) }, e.status);
       throw e;
     }
-    await lcSettle(env, rs, out.cost); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length);
+    await lcSettle(env, rs, out.cost); await lcKeep(env, s, text, prep); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length);
     const { cost, usage, unverified, ...pub } = out;
     return json(ctx, { ...pub, used: kind, left: lcLeft(await lcState(env, s)) });
   }
