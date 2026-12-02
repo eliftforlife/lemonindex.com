@@ -1,0 +1,7341 @@
+{
+ "model": "honda-civic",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g11",
+   "label": "11th generation",
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2022 Honda Civic Sedan launch release: trims, engines, EPA",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/all-new-2022-civic-sedan-arrives-at-honda-dealerships-today-raising-compact-sedan-game",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Honda Info Center: 2022 Civic Sedan specifications",
+     "url": "https://www.hondainfocenter.com/2022/Civic-Sedan/Feature-Guide/Civic-Sedan-Specifications/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "Honda Info Center: 2022 Civic Sedan features by trim",
+     "url": "https://www.hondainfocenter.com/2022/Civic-Sedan/Feature-Guide/Features-by-Trim/",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Honda Info Center: 2022 Civic Hatchback specifications",
+     "url": "https://www.hondainfocenter.com/2022/Civic-Hatchback/Feature-Guide/Civic-Hatchback-Specifications/",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2025 Honda Civic Sedan Specifications and Features",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-c28e8d1efb94e520fef21ff3f800cb30-2025-honda-civic-sedan-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "New 2025 Honda Civic gains hybrid trims, sportier styling",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-70527d767f112a34ec2e42bfb5036d06-new-2025-honda-civic-gains-powerful-hybrid-trims-sportier-styling-and-improved-tech",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2025 Honda Civic Si Specifications and Features",
+     "url": "https://hondanews.com/en-US/releases/release-410d07897fdd63d8043cb7275002c6b3-2025-honda-civic-si-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "2023 Honda Civic Type R Specifications and Features",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-1503019bd8a757ea08267d79440f3aae-2023-honda-civic-type-r-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "2022 Civic Hatchback owner's manual: Maintenance Minder (Honda PDF)",
+     "url": "https://owners.honda.com/utility/download?path=%2Fstatic%2Fpdfs%2F2022%2FCivic+Hatchback%2F2022_Civic_5D_Maintenance_Minder.pdf",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "2022 Honda Civic Sedan press kit (cam drive, trunk)",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12aa1f6-2022-honda-civic-sedan-press-kit",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "IIHS 2022 Honda Civic 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2022",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "NHTSA safety ratings, 2022 Civic 4-door (vehicle 16478)",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/16478",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "NHTSA recalls, 2022 Honda Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2022",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "NHTSA recalls, 2023 Honda Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2023",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "NHTSA recalls, 2024 Honda Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2024",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "NHTSA recalls, 2025 Honda Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2025",
+     "kind": "government"
+    },
+    "S18": {
+     "title": "2022 Honda Civic Sedan pricing and EPA ratings",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-f8bfb43dd94cc82c09a8314c0b022438-2022-honda-civic-sedan-pricing-and-epa-ratings",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2022,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Honda Sensing",
+      "7-inch touchscreen",
+      "LED headlights",
+      "Push-button start"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2022,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "18-inch wheels",
+      "8-speaker audio",
+      "Paddle shifters",
+      "Remote start"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "EX (hatchback: EX-L)",
+     "years": [
+      2022,
+      2024
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "180 hp turbo",
+      "Moonroof",
+      "Heated seats",
+      "Dual-zone climate",
+      "Blind spot warning"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Touring (hatchback: Sport Touring)",
+     "years": [
+      2022,
+      2024
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "9-inch screen",
+      "Bose audio",
+      "Navigation",
+      "Parking sensors"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Sport Hybrid / Sport Touring Hybrid",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L hybrid, 200 hp"
+     ],
+     "adds": [
+      "49 mpg combined",
+      "Moonroof",
+      "Heated seats",
+      "Touring: Bose, Google built-in"
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2022,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L turbo 4-cyl"
+     ],
+     "adds": [
+      "200 hp",
+      "6-speed manual only",
+      "Limited-slip differential",
+      "Bose audio"
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "name": "Type R",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl"
+     ],
+     "adds": [
+      "315 hp",
+      "6-speed manual"
+     ],
+     "src": [
+      "S8"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX (2022-24)",
+     "line": "The 180 hp turbo, moonroof, heated seats and blind spot warning start here; the LX and Sport use the 158 hp 2.0 L",
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "pick": "Sport Hybrid (2025)",
+     "line": "The hybrids are rated 49 mpg combined and come with a moonroof, heated seats and dual-zone climate",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "pick": "LX (2022-25)",
+     "line": "Gets Honda Sensing, LED headlights and push-button start; 35 mpg combined in 2022",
+     "src": [
+      "S1",
+      "S3",
+      "S18"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.8,
+     "hatchback": 24.5
+    },
+    "rear_legroom_in": {
+     "sedan": 37.4,
+     "hatchback": 37.4
+    },
+    "length_in": {
+     "sedan": 183.3,
+     "hatchback": 179.0
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec sheets list no tow rating for the Civic",
+    "awd": false,
+    "latch": "LATCH lower anchors at the outboard rear seats and top tethers at all rear seats; IIHS rates LATCH ease Good+",
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S2",
+      "S4"
+     ],
+     "length_in": [
+      "S2",
+      "S4"
+     ],
+     "tow_lbs": [
+      "S2",
+      "S4",
+      "S5"
+     ],
+     "awd": [
+      "S5"
+     ],
+     "latch": [
+      "S3",
+      "S12"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Maintenance Minder: oil life shows on the driver display; A = oil, B = oil and filter; sub codes 1 tire rotation, 2 air and cabin filters, 3 CVT fluid, 4 spark plugs and valve clearance, 5 coolant, 7 brake fluid, 9 brake service and inspections (2022 manual; the 2025 hybrid's service list may differ, so follow its own Minder)",
+    "minder_src": [
+     "S9"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.0 L and 1.5 L turbo",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Honda calls the cam drive maintenance free for the life of the engine; no belt to replace",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil",
+      "every_mi": null,
+      "every_yr": 1,
+      "note": "when the Maintenance Minder says; at least once a year if no message appears",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Oil filter (code B) and brake service/inspections (code 9)",
+      "every_mi": null,
+      "note": "B = oil and filter, as the Minder shows; code 9 covers front and rear brake service plus inspections",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Tire rotation (code 1)",
+      "every_mi": null,
+      "note": "when the Minder shows code 1",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Engine air filter and cabin filter (code 2)",
+      "every_mi": null,
+      "note": "when code 2 shows; every 15,000 mi if you drive in dust or sooty city air",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "CVT fluid (code 3)",
+      "every_mi": null,
+      "note": "when code 3 shows; every 25,000 mi if you often drive slowly in mountains",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Spark plugs and valve clearance check (code 4)",
+      "every_mi": null,
+      "note": "Honda lists no scheduled tune-up until about 100,000 mi",
+      "src": [
+       "S5",
+       "S9"
+      ]
+     },
+     {
+      "job": "Engine coolant (code 5)",
+      "every_mi": null,
+      "note": "when code 5 shows",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Brake fluid (code 7)",
+      "every_mi": null,
+      "every_yr": 3,
+      "note": "when code 7 shows; every 3 years if no message appears",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs (tune-up)",
+      "at_mi": 100000,
+      "engines": [
+       "2.0 L",
+       "1.5 L turbo"
+      ],
+      "src": [
+       "S5",
+       "S9"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Steering gearbox built with too much friction",
+      "years": [
+       2022,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Steering that feels heavy or hard to turn; the fix is free at a dealer (recall 24V744)",
+      "src": [
+       "S14",
+       "S15",
+       "S16",
+       "S17"
+      ]
+     },
+     {
+      "what": "Replacement steering rack assembled wrong",
+      "years": [
+       2022,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "A tire that rubs the suspension after a rack replacement (recall 23V704)",
+      "src": [
+       "S14",
+       "S15",
+       "S16"
+      ]
+     },
+     {
+      "what": "Driver's seat cushion frame not tightened",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "A seat that is loose or rocks; check the VIN for recall 24V859",
+      "src": [
+       "S15",
+       "S16"
+      ]
+     },
+     {
+      "what": "High-pressure fuel pump can crack and leak",
+      "years": [
+       2025,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell or a leak; check the VIN for recall 24V763",
+      "src": [
+       "S17"
+      ]
+     },
+     {
+      "what": "VSA brake modulator valve can leak fluid",
+      "years": [
+       2023,
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Extra brake pedal travel or a soft pedal; check the VIN for recall 23V430",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Front passenger weight sensor can crack",
+      "years": [
+       2022,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "An airbag that may not switch off correctly; recall 24V064, expanded by 26V332",
+      "src": [
+       "S14"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2022, with Good headlights on every trim",
+     "years": [
+      2022
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "NHTSA 5 stars overall for the 2022 sedan",
+     "years": [
+      2022
+     ],
+     "src": [
+      "S13"
+     ]
+    },
+    {
+     "line": "2025 hybrid trims rated 49 mpg combined by Honda",
+     "years": [
+      2025
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Honda lists no scheduled tune-up until about 100,000 miles",
+     "years": [
+      2025
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Oil, coolant and CVT fluid capacities",
+     "why": "manual page failed certificate checks; search snippets conflict by engine"
+    },
+    {
+     "fact": "Timing chain wording in a Honda source",
+     "why": "Honda says only maintenance free for life of the engine; chain is inferred"
+    },
+    {
+     "fact": "Hatchback rear-seat-down cargo",
+     "why": "Honda page shows TBD"
+    },
+    {
+     "fact": "Car and Driver / Motor Trend awards for the Civic",
+     "why": "only dealer pages confirm them; not used"
+    },
+    {
+     "fact": "MSRP by 2023-2025 trim",
+     "why": "launch MSRPs conflict between Honda releases (LX $21,700 vs $21,900); left out"
+    },
+    {
+     "fact": "Sedan overall length",
+     "why": "Honda 2022 sheet says 183.3 in; the 2025 sheet says 184.8 in (refresh); 183.3 used"
+    },
+    {
+     "fact": "2022 Si trim details",
+     "why": "only the 2025 Si sheet was read (cargo 14.1 cu ft, length 184.0 in)"
+    },
+    {
+     "fact": "Fluid specs (0W-20 oil, HCF-2 CVT, Type 2 coolant)",
+     "why": "only source (Honda online owner's manual) failed certificate verification; dropped"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 34,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g10",
+   "label": "10th generation",
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Honda Civic Sedan Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/2016-honda-civic-sedan-press-kit-overview",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Honda Civic Sedan Press Kit - Powertrain",
+     "url": "https://hondanews.com/releases/2016-honda-civic-sedan-press-kit-powertrain",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "IIHS 2016 Honda Civic 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2016",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "2017 Honda Civic Hatchback Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/2017-honda-civic-hatchback-press-kit-overview",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2016 Honda Civic Coupe Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/2016-honda-civic-coupe-press-kit-overview",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2017 Honda Civic Si Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-d98b90f025ba4b5cbc2f6399d9fe1b0f-honda-civic-si-overview",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "2017 Honda Civic Type R Press Kit - Overview",
+     "url": "https://hondanews.com/en-US/releases/release-acfe25287f7d481b93a0c0c020854e5e-honda-civic-type-r-overview",
+     "kind": "manufacturer"
+    },
+    "S8": {
+     "title": "2016 Civic wins North American Car of the Year (Honda)",
+     "url": "https://global.honda/newsroom/worldnews/2016/4160111Civic-Wins-Second.html",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "What is the 2016-21 Honda Civic's maintenance schedule? (Cars.com)",
+     "url": "https://cars.com/articles/what-is-the-2016-21-honda-civics-maintenance-schedule-525413/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Honda extends warranty on CR-V, Civic for 1.5-liter turbo oil issue (Cars.com)",
+     "url": "https://cars.com/articles/honda-extends-warranty-on-cr-v-civic-for-1-5-liter-turbo-oil-issue-402938",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "Honda Civic, CR-V oil dilution warranties extended (CarComplaints)",
+     "url": "https://carcomplaints.com/news/2019/honda-civic-cr-v-oil-dilution-warranties-extended.shtml",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "Cars.com Honda Civic recalls (23V-858, 24V-064, 26V-332)",
+     "url": "https://www.cars.com/research/honda-civic/recalls",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "Honda bulletin 19-091: 2018 Civic A/C condenser warranty (CarComplaints)",
+     "url": "https://www.carcomplaints.com/Honda/Civic/2018/tsbs/tsb-a19-091.shtml",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "2019 Civic Sedan and Coupe launch release (PR Newswire)",
+     "url": "https://prnewswire.com/news-releases/with-refreshed-styling-new-sport-trim-and-standard-honda-sensing-honda-keeps-its-foot-to-the-floor-by-introducing-the-2019-civic-sedan-and-coupe-300695867.html",
+     "kind": "manufacturer"
+    },
+    "S15": {
+     "title": "NHTSA recall 20V-314 (fuel pump, 2018-19 Civic hatchback and Type R)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCRIT-20V314-4530.pdf",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2016,
+      2021
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (hatchback: 1.5 L turbo)"
+     ],
+     "adds": [
+      "6-speed manual or CVT",
+      "Automatic climate control",
+      "Halogen projector headlights",
+      "Honda Sensing standard (2019+)"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S14"
+     ]
+    },
+    {
+     "name": "LX-P (coupe 2016)",
+     "years": [
+      2016,
+      2016
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Push-button start",
+      "Power moonroof",
+      "Remote start"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2017,
+      2021
+     ],
+     "body": [
+      "hatchback",
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.5 L turbo (hatchback, 180 hp)",
+      "2.0 L 4-cyl (sedan, coupe 2019+)"
+     ],
+     "adds": [
+      "Hatchback: 180 hp, manual available",
+      "2019+ sedan/coupe: 18-inch wheels",
+      "Rear spoiler (sedan)",
+      "CarPlay and Android Auto"
+     ],
+     "src": [
+      "S4",
+      "S14"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2016,
+      2021
+     ],
+     "body": [
+      "sedan",
+      "hatchback",
+      "coupe"
+     ],
+     "engines": [
+      "2.0 L 4-cyl (sedan)",
+      "1.5 L turbo (hatchback)"
+     ],
+     "adds": [
+      "Push-button start",
+      "CarPlay and Android Auto",
+      "Power moonroof",
+      "Heated mirrors"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S14"
+     ]
+    },
+    {
+     "name": "EX-T (2016-18)",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.5 L turbo"
+     ],
+     "adds": [
+      "174 hp turbo",
+      "Dual-zone climate control",
+      "Heated front seats",
+      "Fog lights"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "EX-L / EX-L Navi",
+     "years": [
+      2016,
+      2021
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L turbo"
+     ],
+     "adds": [
+      "Leather interior",
+      "8-way power driver seat (sedan)",
+      "Navigation (hatchback EX-L Navi)"
+     ],
+     "src": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Touring / Sport Touring",
+     "years": [
+      2016,
+      2021
+     ],
+     "body": [
+      "sedan",
+      "coupe",
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L turbo"
+     ],
+     "adds": [
+      "LED headlights",
+      "Rain-sensing wipers",
+      "Heated rear seats (sedan)",
+      "Honda Sensing standard from 2016"
+     ],
+     "src": [
+      "S1",
+      "S5",
+      "S4"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2017,
+      2021
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.5 L turbo, 205 hp"
+     ],
+     "adds": [
+      "6-speed manual only",
+      "Limited-slip differential",
+      "Adaptive dampers",
+      "18-inch wheels",
+      "Heated seats"
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "name": "Type R",
+     "years": [
+      2017,
+      2021
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L turbo, 306 hp"
+     ],
+     "adds": [
+      "6-speed manual only",
+      "Limited-slip differential",
+      "Launch control",
+      "Navigation standard"
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Adds push-button start, CarPlay and Android Auto, and a moonroof over the LX",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "EX-T / EX-L",
+     "line": "The 1.5 L turbo gives 174 hp versus 158 hp, and EX-T adds heated seats and dual-zone climate",
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "pick": "2019 or newer",
+     "line": "Honda Sensing is standard on every 2019 Civic trim except Si; in 2016-18 it was an option below Touring",
+     "src": [
+      "S14",
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 15.1,
+     "coupe": 12.1,
+     "hatchback": 25.7
+    },
+    "rear_legroom_in": {
+     "sedan": 37.4,
+     "coupe": 35.9,
+     "hatchback": 36.0
+    },
+    "length_in": {
+     "sedan": 182.3,
+     "coupe": 176.9,
+     "hatchback": 177.9
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's press kits give no tow rating for the Civic",
+    "awd": false,
+    "latch": "Full LATCH in two rear seating positions; the middle has a tether anchor only",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S5",
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S5",
+      "S4"
+     ],
+     "length_in": [
+      "S1",
+      "S5",
+      "S4"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S7"
+     ],
+     "latch": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Honda uses the Maintenance Minder: the dash shows a wrench and a code when service is due, not a fixed mileage table.",
+    "minder_src": [
+     "S9",
+     "S2"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.0 L and 1.5 L turbo 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Honda says the silent chain cam drive is maintenance free for the life of the engine",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "Minder shows a wrench when 15% oil life remains; follow the Minder codes A/B",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Spark plugs and valve clearance",
+      "every_mi": null,
+      "note": "Replace plugs when Minder code 4 shows; valve clearance is inspected only if the valves are noisy",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "CVT fluid",
+      "every_mi": null,
+      "note": "Replace on Minder code 3; check the level monthly; 25,000 miles only for very slow mountain driving",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Coolant",
+      "every_mi": null,
+      "note": "Replace on Minder code 5",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "note": "Replace on Minder code 7",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "job": "Engine air filter and cabin filter",
+      "every_mi": null,
+      "note": "Minder code 2; every 25,000 miles in dusty or polluted areas",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Honda says the powerplant needs no scheduled maintenance for about 100,000 miles beyond inspections and normal fluid and filter changes",
+      "at_mi": 100000,
+      "engines": [
+       "2.0 L 4-cyl",
+       "1.5 L turbo"
+      ],
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "1.5 L turbo oil dilution: fuel gets into the oil",
+      "years": [
+       2016,
+       2018
+      ],
+      "engines": [
+       "1.5 L turbo"
+      ],
+      "watch_for": "Oil level above full, fuel smell, misfire or stalling; Honda extended the powertrain warranty on camshafts, rocker arms and spark plugs from 5 yr/60,000 mi to 6 years, unlimited miles",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Fuel pump in the tank may fail and stall the engine",
+      "years": [
+       2016,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recalls 20V-314 and 23V-858; stalling or no start",
+      "src": [
+       "S12",
+       "S15"
+      ]
+     },
+     {
+      "what": "Front passenger seat weight sensor can crack and short",
+      "years": [
+       2016,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recalls 24V-064 and 26V-332 (26V-332 expands to 2016-2022 Civics); airbag may not suppress correctly",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "A/C condenser can leak refrigerant",
+      "years": [
+       2018,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "A/C stops cooling; Honda bulletin 19-091 (filed under 2018) extends the factory-defect condenser warranty to 10 years, unlimited miles; excluded: foreign-object damage, salvage or branded titles",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "what": "Headlights rated Poor by IIHS",
+      "years": [
+       2016,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Halogen and Touring LED low beams both rated Poor on the 2016 sedan",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20",
+      "engines": [
+       "2.0 L 4-cyl",
+       "1.5 L turbo"
+      ],
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Fuel",
+      "spec": "Regular 87 octane (2.0 L and 1.5 L turbo); premium recommended on Si and Type R",
+      "engines": [],
+      "src": [
+       "S2",
+       "S6",
+       "S7"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "2016 North American Car of the Year",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "2016 sedan: IIHS Top Safety Pick+ with the optional front crash prevention (Superior; rating applies 2016-18)",
+     "years": [
+      2016,
+      2016
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "IIHS rated Good in every crash test on the 2016 sedan",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Civic Si: 205 hp turbo with a limited-slip differential, manual only",
+     "years": [
+      2017,
+      2021
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Type R makes 306 hp and 295 lb-ft with a 6-speed manual",
+     "years": [
+      2017,
+      2021
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "NHTSA overall star rating",
+     "why": "not opened; Honda's press kit only says the car targets 5 stars"
+    },
+    {
+     "fact": "Maintenance Minder code table from Honda's owner's manual",
+     "why": "techinfo.honda.com gave a certificate error; codes taken from Cars.com"
+    },
+    {
+     "fact": "CVT fluid type for this generation",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no Honda source found"
+    },
+    {
+     "fact": "Si and Type R end years in the US",
+     "why": "not sourced; years set to the generation range"
+    },
+    {
+     "fact": "2019-2021 EX-L sedan trim names",
+     "why": "2019 release lists only LX, Sport, EX, Touring for sedan and coupe"
+    },
+    {
+     "fact": "Oil dilution warranty mileage",
+     "why": "Cars.com says 5 yr/50k, CarComplaints says 5 yr/60k; both agree on 6 years unlimited"
+    },
+    {
+     "fact": "Consumer Reports reliability verdict for 2016",
+     "why": "search snippet only, not opened"
+    },
+    {
+     "fact": "Hatchback Sport premium fuel requirement",
+     "why": "summary unclear, not confirmed"
+    },
+    {
+     "fact": "A/C condenser coverage for 2019-2021",
+     "why": "only the 2018 bulletin page opened; later expansion seen in search results only"
+    },
+    {
+     "fact": "Mpg figures",
+     "why": "press kit values are preliminary EPA estimates; fueleconomy.gov not opened"
+    },
+    {
+     "fact": "Oil change 'up to 10,000 miles' and 'at least once a year'",
+     "why": "not in Cars.com S9 or the powertrain kit; removed"
+    },
+    {
+     "fact": "A/C condenser years 2016-2017",
+     "why": "bulletin page lists only 2018 Civic"
+    },
+    {
+     "fact": "Coupe/hatchback/Si/Type R trim contents, cargo, legroom",
+     "why": "reviewer did not open S4-S7; only sedan overview S1 re-checked"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g9",
+   "label": "9th generation",
+   "years": [
+    2012,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Honda Civic Sedan specifications (LX, HF, EX, EX-L)",
+     "url": "https://hondanews.com/en-US/releases/release-152f07edcfbf4ebeadde2b4f7ab8c01e-2013-honda-civic-sedan-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2013 Honda Civic Si specifications",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-c93c7e8146714964a03663394bcf5e40-2013-honda-civic-si-specifications",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2012 Honda Civic Si specifications and features",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-ae0181ece9064907b67ccdd9baebbca2-2012-honda-civic-si-specifications-and-features",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2015 Honda Civic Si specifications and features",
+     "url": "https://hondanews.com:443/en-US/honda-automobiles/releases/release-f1bee6892c014e2582c6dfaf6461f989-2015-civic-si-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2014 Honda Civic Hybrid specifications and features",
+     "url": "https://hondanews.com/en-US/releases/release-3173a3f5305b410a80be8d22ee4c0c5e-2014-civic-hybrid-specifications-features",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "2013 Honda Civic Coupe press kit (Honda Canada, trim ladder only)",
+     "url": "https://hondanews.ca/en-CA/hci-automobiles/releases/release-8fc82b627f7df171158b476616006e7c-2013-civic-coupe-press-kit",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "IIHS 2013 Civic 4-door (small overlap applies 2013-15)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2013",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "IIHS 2012 Civic 4-door (roof strength applies 2012-15)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2012",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Cars.com 2012 Civic recalls (NHTSA data)",
+     "url": "https://www.cars.com/research/honda-civic-2012/recalls",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Cars.com 2014 Civic recalls (NHTSA data)",
+     "url": "https://www.cars.com/research/honda-civic-2014/recalls",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "Cars.com 2015 Civic recalls (NHTSA data)",
+     "url": "https://www.cars.com/research/honda-civic-2015/recalls",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "Samarins: Honda Civic 2012-2015 review",
+     "url": "https://www.samarins.com/reviews/civic-2015.html",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "2013 Honda Civic Hybrid owner's manual, maintenance items (manualsdir copy of Honda manual)",
+     "url": "https://www.manualsdir.com/manuals/240893/honda-2013-civic-hybrid.html?page=258",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "Honda Canada: Maintenance Minder Schedule A/B covers 2006-2015 Civic",
+     "url": "https://www.honda.ca/en/service-parts/maintenance-schedules",
+     "kind": "manufacturer"
+    },
+    "S15": {
+     "title": "Cars.com: 2014 Civic Hybrid mpg boost",
+     "url": "https://www.cars.com/articles/honda-boosts-civic-hybrid-mpg-for-2014-1420663031229",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "Cars.com: 2013 Civic sedan up close",
+     "url": "https://www.cars.com/articles/2012/11/2013-honda-civic-sedan-up-close",
+     "kind": "review"
+    },
+    "S17": {
+     "title": "Yahoo Autos: Honda introduces an improved Civic following harsh reviews",
+     "url": "https://autos.yahoo.com/news/honda-introduces-improved-civic-following-harsh-reviews-180500357.html",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "5-speed manual or 5-speed auto (2013)",
+      "Bluetooth",
+      "Backup camera standard (2013)"
+     ],
+     "src": [
+      "S1",
+      "S6",
+      "S12",
+      "S16"
+     ]
+    },
+    {
+     "name": "HF",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Fuel-economy trim, 41 mpg highway (2013)",
+      "Lightweight 15-inch alloys",
+      "Rear spoiler",
+      "Auto only"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Power moonroof",
+      "16-inch alloys",
+      "Automatic climate control",
+      "60/40 split rear seat"
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats",
+      "Fog lights",
+      "Navigation available"
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "201 hp (205 hp from 2014)",
+      "6-speed manual only",
+      "Limited-slip diff (2013)",
+      "Premium fuel",
+      "17-inch alloys"
+     ],
+     "src": [
+      "S2",
+      "S3",
+      "S4",
+      "S6"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L 4-cyl + electric motor"
+     ],
+     "adds": [
+      "110 hp combined",
+      "CVT",
+      "45 mpg combined (2014)",
+      "Smaller 10.7 cu ft trunk (2014)"
+     ],
+     "src": [
+      "S5",
+      "S15"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Adds the moonroof, alloys and automatic climate control over the LX, with the same 140 hp engine",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "2013 or newer",
+     "line": "Honda rushed a refresh for 2013 after the 2012 got poor reviews: better interior and quieter",
+     "src": [
+      "S16",
+      "S17"
+     ]
+    },
+    {
+     "pick": "Si",
+     "line": "Only trim with the 2.4 L and a 6-speed manual; 205 hp from 2014",
+     "src": [
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.5,
+     "coupe": 11.7
+    },
+    "rear_legroom_in": {
+     "sedan": 36.2,
+     "coupe": 30.8
+    },
+    "length_in": {
+     "sedan": 179.4
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec sheets list no tow rating",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S3"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [],
+     "awd": [],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Honda Maintenance Minder (Schedule A/B): the dash shows codes when service is due; replace oil yearly if no message.",
+    "minder_src": [
+     "S14",
+     "S13"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl",
+      "type": "chain",
+      "note": "A review says no regular replacement; only if stretched",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "engine": "2.4 L 4-cyl (Si)",
+      "type": "chain",
+      "note": "A review says no regular replacement; only if stretched",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil",
+      "every_mi": null,
+      "every_yr": 1,
+      "note": "Per Maintenance Minder; at least once a year (Honda manual)",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "every_yr": 3,
+      "note": "Every 3 years regardless of the Minder (Hybrid manual)",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "job": "Spark plugs and valve clearance",
+      "every_mi": null,
+      "note": "Minder sub-item 4; no mileage given in the manual",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "job": "Transmission fluid",
+      "every_mi": null,
+      "note": "Minder sub-item 3; no mileage given in the manual",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": null,
+      "note": "Minder sub-item 5; no mileage given in the manual",
+      "src": [
+       "S13"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Driver-side driveshaft may not be fully seated (recall 12V256)",
+      "years": [
+       2012,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open recall 12V256; loss of drive, car can roll in Park",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Fuel feed line O-ring misaligned (recall 11V288)",
+      "years": [
+       2012,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Early 2012 builds, April 21 to May 2, 2011; fuel leak risk. Check VIN",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "CVT software can damage the drive pulley shaft (recall 15V574)",
+      "years": [
+       2014,
+       2015
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Built Jan 16 to Nov 6, 2014; confirm the free software update was done",
+      "src": [
+       "S10",
+       "S11"
+      ]
+     },
+     {
+      "what": "Bad tire bead on some 2014 LX (recall 14V109)",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Built Nov 26, 2013 to Jan 21, 2014; check the VIN",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Small battery can fail early",
+      "years": [
+       2012,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Test or replace if over 5 years old",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Cracked intake boot, thermostat code, A/C leaks",
+      "years": [
+       2012,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Hesitation with lean code P0171; check code P0128; A/C not cold",
+      "src": [
+       "S12"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (a review's recommendation, 3.9 qt 1.8 L, 4.4 qt 2.4 L with filter)",
+      "engines": [
+       "1.8 L 4-cyl",
+       "2.4 L 4-cyl (Si)"
+      ],
+      "src": [
+       "S12"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS small overlap: Good (rating applies 2013-2015)",
+     "years": [
+      2013,
+      2015
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "IIHS roof strength: Good (applies 2012-2015); side and head restraints Good (2013 test)",
+     "years": [
+      2012,
+      2015
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "2013 refresh fixed the 2012's interior and noise complaints",
+     "years": [
+      2013,
+      2015
+     ],
+     "src": [
+      "S16",
+      "S17"
+     ]
+    },
+    {
+     "line": "Review rates it a safe bet; Consumer Reports above average for reliability (per Samarins)",
+     "years": [
+      2012,
+      2015
+     ],
+     "src": [
+      "S12"
+     ]
+    },
+    {
+     "line": "Hybrid rated 44/47/45 mpg for 2014",
+     "years": [
+      2014,
+      2014
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "DX trim and Natural Gas trim details",
+     "why": "no US Honda page opened; only a Canadian press kit and a search snippet"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "Honda spec sheets list none"
+    },
+    {
+     "fact": "Coupe length (non-Si)",
+     "why": "only Canadian metric figure; Si coupe length differs by year (175.5, 176.1, 178.8 in)"
+    },
+    {
+     "fact": "Sedan trunk size",
+     "why": "Honda lists 12.5 cu ft for LX/HF/EX/EX-L but 12.1 for 2013 Si sedan; kept 12.5"
+    },
+    {
+     "fact": "Maintenance Minder mileage intervals for plugs, coolant, CVT fluid",
+     "why": "manual page gives no numbers; Honda Schedule A/B PDF not opened"
+    },
+    {
+     "fact": "Oil spec in Honda owner's manual",
+     "why": "manual page not loaded; 0W-20 comes from a review"
+    },
+    {
+     "fact": "Official Honda statement on timing chain",
+     "why": "manual not loaded; chain claim from a review"
+    },
+    {
+     "fact": "Consumer Reports 2012 not recommended",
+     "why": "Autoblog source returned 403; dropped"
+    },
+    {
+     "fact": "Takata airbag recall coverage",
+     "why": "search found no NHTSA recall for 2012-15 Civic; Honda collection bulletins only, not formal recalls"
+    },
+    {
+     "fact": "NHTSA 5-star ratings, EPA mpg for Si",
+     "why": "not opened; Si mpg only via review"
+    },
+    {
+     "fact": "LX gets CVT from 2014",
+     "why": "Honda 2013 sheet shows 5-speed auto; Samarins says CVT from 2014 but not by trim; unverified for LX"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g8",
+   "label": "8th generation",
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Honda Civic press information",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-dde951d62e72b9fafaf5be004c34c1ac-2006-honda-civic-press-information",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2006 Honda Civic Sedan and Civic Hybrid specifications",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-591334b5ff2cd7fdfabb17004c34c1b5-2006-honda-civic-sedan-and-civic-hybrid-specifications",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2006 Honda Civic Coupe and Civic Si specifications",
+     "url": "https://hondanews.com/en-US/releases/release-e9dd7ff209cc71cc83947a004c34c1b2-2006-honda-civic-coupe-and-civic-si-specifications",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2006 Honda Civic powertrains",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-56b0418fdb34027710fdde004c34c1ad-2006-honda-civic-powertrains",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "IIHS ratings, Civic 4-door 2008 (applies 2006-11)",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2008",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "2008 Honda Civic overview, ratings and owner notes (Cars.com)",
+     "url": "https://www.cars.com/research/honda-civic-2008/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2011 Honda Civic overview, trims and verdict (Cars.com)",
+     "url": "https://www.cars.com/research/honda-civic-2011/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "2009 Honda Civic overview and verdict (Cars.com)",
+     "url": "https://www.cars.com/research/honda-civic-2009/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2006 Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2006",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2008 Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2008",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA recalls, 2010 Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2010",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "NHTSA recalls, 2011 Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2011",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "Honda Service Bulletin 10-048: Warranty Extension, Engine Block (July 2017)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10115157-9999.pdf",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "2008 Civic Coupe owner's manual, Maintenance Minder page (manualsdir copy)",
+     "url": "https://www.manualsdir.com/manuals/240851/honda-2008-civic-coupe.html?page=234",
+     "kind": "reference"
+    },
+    "S15": {
+     "title": "CarComplaints: 2007 Honda Civic problems",
+     "url": "https://www.carcomplaints.com/Honda/Civic/2007/",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "EPA engine/transmission options, 2008 Civic (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2008&make=Honda&model=Civic",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "Honda Canada: Maintenance Minder schedules (lists Civic 2006-2015)",
+     "url": "https://www.honda.ca/en/service-parts/maintenance-schedules",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "DX",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "Power windows",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S1",
+      "S7"
+     ]
+    },
+    {
+     "name": "LX",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Power locks and keyless entry",
+      "Cruise control",
+      "Body-color moldings"
+     ],
+     "src": [
+      "S1",
+      "S7"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Moonroof",
+      "Alloy wheels"
+     ],
+     "src": [
+      "S1",
+      "S7"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Stability control"
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "197 hp",
+      "6-speed manual only",
+      "Limited-slip differential",
+      "17-inch wheels"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "name": "GX (natural gas)",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl, compressed natural gas"
+     ],
+     "adds": [
+      "Runs on natural gas only",
+      "Small 6 cu ft cargo area (2006)",
+      "Sold only in a few states"
+     ],
+     "src": [
+      "S2",
+      "S6",
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2006,
+      2011
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.3 L 4-cyl + electric motor"
+     ],
+     "adds": [
+      "Hybrid (separate model sheet)",
+      "49/51 mpg on the 2006 rating"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX-L",
+     "line": "The stability system came with the EX-L; stability trims earned the IIHS Top Safety Pick",
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "pick": "Si",
+     "line": "Pick the Si for the 197 hp 2.0 L with a 6-speed manual and limited-slip diff",
+     "src": [
+      "S1",
+      "S3",
+      "S6"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.0,
+     "coupe": 11.5
+    },
+    "rear_legroom_in": {
+     "sedan": 34.6,
+     "coupe": 30.3
+    },
+    "length_in": {
+     "sedan": 176.7,
+     "coupe": 174.8
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec sheets list no tow rating for this Civic",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S2",
+      "S3"
+     ],
+     "length_in": [
+      "S2",
+      "S3"
+     ],
+     "awd": [
+      "S16"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Maintenance Minder: the dash shows codes A or B (oil, oil + filter) plus sub items 1-5 when service is due.",
+    "minder_src": [
+     "S14",
+     "S17"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Honda calls it a long-life timing chain; no scheduled replacement",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "engine": "2.0 L 4-cyl (Si)",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Honda describes a silent-chain camshaft drive",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": null,
+      "every_yr": 1,
+      "note": "when the Maintenance Minder says; at least once a year if it never does",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "every_yr": 3,
+      "note": "every 3 years regardless of the indicator",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "job": "Spark plugs (iridium on the 1.8 L)",
+      "every_mi": null,
+      "note": "Honda says the 1.8 L tune-up is typically needed after more than 100,000 miles; the Maintenance Minder flags it",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Valve clearance",
+      "every_mi": null,
+      "note": "inspect at the sub-item service; adjust only if the valves are noisy",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "job": "Air cleaner element",
+      "every_mi": 15000,
+      "note": "dusty conditions; otherwise when the Minder shows the sub item",
+      "src": [
+       "S14"
+      ]
+     },
+     {
+      "job": "Dust and pollen (cabin) filter",
+      "every_mi": 15000,
+      "note": "high-soot city driving; otherwise per the Minder",
+      "src": [
+       "S14"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Cracked engine block leaks coolant",
+      "years": [
+       2006,
+       2009
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Coolant loss or overheating (CarComplaints: about $2,600 at 83,000 miles on a 2007); Honda extended the block warranty to 10 years from purchase, no mileage limit, for 2006-08 and early 2009 cars, so it has expired on most; check the VIN with a dealer",
+      "src": [
+       "S13",
+       "S15"
+      ]
+     },
+     {
+      "what": "Takata passenger airbag inflator recalls",
+      "years": [
+       2006,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Run the VIN on nhtsa.gov; the inflator can rupture and throw metal pieces",
+      "src": [
+       "S9",
+       "S10",
+       "S11",
+       "S12"
+      ]
+     },
+     {
+      "what": "Wheel bearing O-ring let water in (2006 recall 07V399)",
+      "years": [
+       2006,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Bearing can loosen and fail, worst where road salt is used; check the recall was done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Brake light switch can fail from silicone grease (2006 recall 07V402)",
+      "years": [
+       2006,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Brake lights not working, and possibly unable to shift out of Park; check the recall was done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Peeling and cracking paint",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Clear coat flaking on roof and trunk; owners report about $1,000 to repaint",
+      "src": [
+       "S15",
+       "S6"
+      ]
+     },
+     {
+      "what": "Uneven tire wear",
+      "years": [
+       2007,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Owners report about 49,000 miles and $500 for new tires; check wear across the tread",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Fuel pump module weld defect (2011 recall 11V176)",
+      "years": [
+       2011,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Rollover valve can fail and leak fuel; check the recall was done",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Rear glass or quarter glass poorly bonded (2-door recall 06V326)",
+      "years": [
+       2006,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Rattling or lifting glass on coupes; check the recall was done",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "5W-20",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Engine oil capacity (sedan)",
+      "spec": "4.7 qt crankcase",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS rated front, side, roof strength and head restraints Good (2006-11 sedan)",
+     "years": [
+      2006,
+      2011
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2009 and for 2011 stability-control trims",
+     "years": [
+      2009,
+      2011
+     ],
+     "src": [
+      "S7",
+      "S8"
+     ]
+    },
+    {
+     "line": "NHTSA: 5 stars frontal for driver and passenger, 5 rear side",
+     "years": [
+      2008,
+      2009
+     ],
+     "src": [
+      "S6",
+      "S8"
+     ]
+    },
+    {
+     "line": "Honda rated the 2006 automatic at 30 city, 40 highway",
+     "years": [
+      2006,
+      2006
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Owners rate reliability 4.6 of 5 on Cars.com",
+     "years": [
+      2008,
+      2008
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance Minder code-to-job table, transmission fluid and coolant intervals",
+     "why": "Honda techinfo owner's manual failed with a certificate error; the Honda Canada schedule is a PDF link not reachable"
+    },
+    {
+     "fact": "Spark plug interval for the Si",
+     "why": "Honda press says platinum plugs but gives no interval"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no loadable Honda source"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not on Honda's spec sheets; no other source opened"
+    },
+    {
+     "fact": "Sedan length",
+     "why": "Honda spec sheet says 176.7 in, the Honda release text says 176.8 in; kept the spec sheet"
+    },
+    {
+     "fact": "Which trims got stability control in 2009-11",
+     "why": "Cars.com says EX-L (2010-11) but only 'available on more models' for 2009; GX has it per Cars.com"
+    },
+    {
+     "fact": "Price premium of EX or EX-L",
+     "why": "only used-listing averages found, which vary too much"
+    },
+    {
+     "fact": "Engine-block warranty covers 2006-09 cars only for 10 years from purchase",
+     "why": "kept as written; by now it has expired for most cars, so check with a dealer using the VIN"
+    },
+    {
+     "fact": "Hybrid battery, IMA and CVT problems",
+     "why": "Hybrid left to its own research; only listed as a trim"
+    },
+    {
+     "fact": "Transmission, A/C and motor mount complaints",
+     "why": "only owner anecdotes on Cars.com or counts on CarComplaints, no cost and mileage figures"
+    },
+    {
+     "fact": "Edmunds, Consumer Reports, Car and Driver verdicts",
+     "why": "not opened; no search budget left for them"
+    },
+    {
+     "fact": "Wheel audio controls and iPod/USB input on EX; heated seats on EX-L",
+     "why": "not confirmed by any opened source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g7",
+   "label": "7th generation",
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Honda Civic Sedan specifications (Honda)",
+     "url": "https://hondanews.com/en-US/releases/release-fd8fff3c07e1427d338ec8004c34c6c3-2003-honda-civic-sedan-specifications",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2003 Honda Civic Hybrid specifications (Honda)",
+     "url": "https://hondanews.com/en-US/releases/2003-honda-civic-hybrid-specifications",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2002 Honda Civic Si fast facts (Honda)",
+     "url": "https://hondanews.com/en-US/releases/release-7c7696c846381148af171b004c34c7f7-2002-honda-civic-si-fast-facts",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Honda Civic coupe and sedan enhancements for 2004 (Honda)",
+     "url": "https://hondanews.com:443/en-US/honda-automobiles/releases/release-6fea7dbedba72a712ed188004c34c49f-honda-civic-coupe-and-sedan-receive-significant-exterior-and-interior-enhancements-for-2004",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2002 Honda Civic: what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2002-honda-civic-whats-new-1420687122266",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2001-2005 Honda Civic: problems, timing belt, fuel economy (Samarins)",
+     "url": "https://www.samarins.com/reviews/civic.html",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "Honda Civic 2001-2011 routine maintenance FAQ (Haynes)",
+     "url": "https://us.haynes.com/blogs/tips-tutorials/2001-2011-honda-civic-routine-maintenance-faq",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "2005 Honda Civic recalls (Cars.com, lists NHTSA numbers)",
+     "url": "https://www.cars.com/research/honda-civic-2005/recalls/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "NHTSA recall 19V-499 (driver airbag inflator, includes 2001 Civic NGV)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V499-3177.PDF",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recall 19V-501 (passenger airbag inflator, includes 2001 Civic NGV)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V501-9728.PDF",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "IIHS 2001-05 Honda Civic 4-door ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2005",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "DX",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.7 L 4-cyl, 115 hp"
+     ],
+     "adds": [
+      "Base trim",
+      "14-inch wheel covers",
+      "2004-05 Value Package: A/C, CD, console"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "LX",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.7 L 4-cyl, 115 hp"
+     ],
+     "adds": [
+      "Same 115 hp engine as DX",
+      "2004: 15-inch wheels",
+      "2004: keyless entry, floormats"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "sedan",
+      "coupe"
+     ],
+     "engines": [
+      "1.7 L VTEC 4-cyl, 127 hp"
+     ],
+     "adds": [
+      "127 hp VTEC engine",
+      "Antilock brakes standard",
+      "15-inch wheels"
+     ],
+     "src": [
+      "S1",
+      "S5",
+      "S4"
+     ]
+    },
+    {
+     "name": "HX",
+     "years": [
+      2002,
+      2005
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "1.7 L lean-burn 4-cyl, 117 hp"
+     ],
+     "adds": [
+      "Fuel economy trim",
+      "Optional CVT automatic"
+     ],
+     "src": [
+      "S5",
+      "S4"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2002,
+      2005
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L i-VTEC 4-cyl, 160 hp"
+     ],
+     "adds": [
+      "5-speed manual only",
+      "Sport seats, firmer suspension",
+      "Rear disc brakes, ABS",
+      "Built in England"
+     ],
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2003,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.3 L 4-cyl + electric motor, 93 hp"
+     ],
+     "adds": [
+      "5-speed manual or CVT",
+      "144 V NiMH battery",
+      "AT-PZEV emissions"
+     ],
+     "src": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "GX (natural gas)",
+     "years": [
+      2001,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.7 L CNG 4-cyl, 100 hp"
+     ],
+     "adds": [
+      "Runs on natural gas",
+      "CVT automatic",
+      "7.0 cu ft trunk"
+     ],
+     "src": [
+      "S1",
+      "S5",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Only 1.7 L trim with 127 hp (VTEC) and standard antilock brakes; DX and LX make 115 hp",
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "pick": "Side airbags",
+     "line": "Front side airbags were optional on every Civic of this generation, so check the car has them",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "pick": "Si",
+     "line": "The only 2.0 L, 160 hp Civic of this generation; manual only, with rear discs",
+     "src": [
+      "S3",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.9
+    },
+    "rear_legroom_in": {
+     "sedan": 36.0
+    },
+    "length_in": {
+     "sedan": 174.6
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's spec sheets list no tow rating",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "No Maintenance Minder on this generation; follow Honda's fixed schedule (Haynes summary of Honda intervals).",
+    "minder_src": [
+     "S7"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.7 L 4-cyl",
+      "type": "belt",
+      "interval_mi": 110000,
+      "interval_yr": 3,
+      "note": "Interference engine. Hot or very cold climates: every 60,000 mi. Do the water pump and tensioner with it. 110,000 mi/3 yr is Haynes' summary and Samarins agrees on mileage; confirm against Honda's owner's manual or the belt's age",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 3000,
+      "every_yr": null,
+      "note": "Or every 3 months (Haynes). Oil grade not sourced",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 110000,
+      "every_yr": 3,
+      "note": "Check every 30,000 mi",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Valve clearance",
+      "every_mi": 110000,
+      "every_yr": 3,
+      "note": "Check and adjust",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Coolant",
+      "every_mi": 60000,
+      "every_yr": 3,
+      "note": "Drain, flush, refill",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": 30000,
+      "every_yr": 2,
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": 120000,
+      "every_yr": 6,
+      "note": "Every 30,000 mi in heavy use; use genuine Honda fluid",
+      "src": [
+       "S7",
+       "S6"
+      ]
+     },
+     {
+      "job": "Manual transmission fluid",
+      "every_mi": 120000,
+      "every_yr": 6,
+      "note": "Every 60,000 mi in heavy use",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt + water pump + tensioner",
+      "at_mi": 110000,
+      "engines": [
+       "1.7 L 4-cyl"
+      ],
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Takata airbag inflators can rupture (many recalls)",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open airbag recalls. Cars.com lists 15V-320, 15V-370, 19V-182, 19V-499 and 19V-501 for the 2005 Civic; NHTSA 19V-499/501 name the 2001 Civic NGV",
+      "src": [
+       "S8",
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Automatic transmission problems reported by many owners",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Test drive for rough shifts; avoid if fluid is dirty or smells burnt",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Head gasket and oil leaks",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [
+       "1.7 L 4-cyl"
+      ],
+      "watch_for": "Oil at the valve cover, cam plug or cam and crank seals; overheating",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Front-end noise from worn suspension parts",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Sway bar links, lower control arm bushings, wheel bearings",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Overheating from thermostat, radiator or cap",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Temperature gauge climbing; stuck thermostat or clogged radiator",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Poor head restraint rating from IIHS",
+      "years": [
+       2001,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Whiplash protection rated Poor; frontal crash rated Good",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity with filter",
+      "spec": "3.2 qt (DX, LX), 3.5 qt (EX, GX)",
+      "engines": [
+       "1.7 L 4-cyl"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS frontal crash test: Good (2001-05)",
+     "years": [
+      2001,
+      2005
+     ],
+     "src": [
+      "S11"
+     ]
+    },
+    {
+     "line": "2004 coupe: 5 stars for all passengers in NHTSA frontal and side tests",
+     "years": [
+      2004
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Hybrid was the first to meet California's AT-PZEV standard",
+     "years": [
+      2004
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Sedan EPA: 32 city / 38 highway mpg with the manual (DX, LX)",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade (viscosity)",
+     "why": "Honda owner's manual PDF failed a certificate check; no other source stated it"
+    },
+    {
+     "fact": "Honda's own maintenance schedule and timing belt interval",
+     "why": "Owner's manual unavailable; used Haynes and Samarins; Haynes says 110,000 mi / 36 months"
+    },
+    {
+     "fact": "Coupe and Si cargo volume, rear legroom, length",
+     "why": "Edmunds returned 403 and Honda Si page lists none; dropped"
+    },
+    {
+     "fact": "Hybrid rear legroom",
+     "why": "Honda spec row labeled front legroom only; trunk 10.1 cu ft and length 174.8 in not used in fit"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "No source found"
+    },
+    {
+     "fact": "NHTSA 5-star ratings for sedan",
+     "why": "nhtsa.gov vehicle page returned 403"
+    },
+    {
+     "fact": "Engine mount wear",
+     "why": "Only seen in search summaries of owner reports; not opened"
+    },
+    {
+     "fact": "Trim-by-trim standard features and side airbag availability",
+     "why": "Honda 2003 sheet unclear; Cars.com says side airbags optional on all"
+    },
+    {
+     "fact": "Si engine code and torque (132 lb-ft)",
+     "why": "Torque only in a search snippet of Honda release; not opened"
+    },
+    {
+     "fact": "Hybrid EPA mpg",
+     "why": "Honda lists in-house 47/51; official EPA not sourced"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "No sourced MSRP list"
+    },
+    {
+     "fact": "2005 EX Special Edition package",
+     "why": "Honda 2004 release covers only 2004; no source for 2005"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation",
+   "years": [
+    2000,
+    2000
+   ],
+   "sources": {
+    "S1": {
+     "title": "2000 Honda Civic overview, trims and NHTSA ratings (Cars.com)",
+     "url": "https://www.cars.com/research/honda-civic-2000/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2000 Honda Civic EX specs (Cars.com)",
+     "url": "https://www.cars.com/research/honda-civic-2000/specs/11382",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2000 Honda Civic reviews, trims and owner problems (CarGurus)",
+     "url": "https://www.cargurus.com/Cars/2000-Honda-Civic-Reviews-c2119",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recalls for 2000 Honda Civic",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=civic&modelYear=2000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA safety ratings, 2000 Civic 4-door",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4040",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA safety ratings, 2000 Civic 2-door",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/4039",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS moderate overlap front rating, Civic 4-door 1996-2000",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/civic-4-door-sedan/2000",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "EPA engine/transmission options, 2000 Civic (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2000&make=Honda&model=Civic",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "CarComplaints: 2000 Honda Civic problems",
+     "url": "https://www.carcomplaints.com/Honda/Civic/2000/",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "CX",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "Base 3-door hatchback",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "DX",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "hatchback",
+      "coupe",
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "Step up from CX",
+      "Three body styles",
+      "106 hp"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "LX",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "Sedan only",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "coupe",
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "127 hp engine",
+      "ABS",
+      "Front side airbags"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "HX",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "CVT automatic rated 34/38 mpg",
+      "Manual rated 35/43 mpg"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Si",
+     "years": [
+      2000,
+      2000
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "1.6 L 4-cyl"
+     ],
+     "adds": [
+      "Sport coupe",
+      "Manual only"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "The trim Cars.com lists with ABS, front side airbags and the 127 hp engine.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "pick": "HX",
+     "line": "Pick the HX coupe if mileage matters most: 35 city, 43 highway with the manual, 34/38 with the CVT.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "coupe",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 12
+    },
+    "rear_legroom_in": {
+     "sedan": 34
+    },
+    "length_in": null,
+    "tow_lbs": null,
+    "tow_note": "Edmunds' review says it is not a good choice for towing trailers; no manufacturer rating found",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "awd": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule (no Maintenance Minder in 2000): follow the owner's manual maintenance schedule.",
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Ignition switch contacts wear, engine can stall",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Engine cuts out while driving or when starting; ask if the recall was done",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Takata driver airbag inflator recall",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Recalls 20V-026 and 20V-027 cover 2000 Civic sedan and coupe; check the VIN and get it done free",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Rear seat belt buckle hard to release",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Buckles marked 00185, 00186 or 00187 in sedans and coupes; free replacement",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Cracked exhaust manifold",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [
+       "1.6 L 4-cyl"
+      ],
+      "watch_for": "Check engine light or ticking; owners report about 114,000 miles and $700 to fix",
+      "src": [
+       "S9",
+       "S3"
+      ]
+     },
+     {
+      "what": "Peeling paint",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Clear coat peeling; owners report about $1,200 to repaint at about 116,000 miles",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "A/C stops working",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Weak or warm air; owners report about 143,000 miles and $1,300",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Ignition module failure",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "One owner report only: no-start or stalling; not a confirmed pattern",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Owners rate the car 4.3 of 5 overall on CarGurus (35 reviews)",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Cars.com editors gave the 2000 Civic 4 of 5 stars",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "IIHS rated the 1996-2000 Civic sedan Acceptable in the moderate overlap front test",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S7"
+     ]
+    },
+    {
+     "line": "NHTSA front crash: 4 stars for driver and passenger",
+     "years": [
+      2000
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade, coolant, transmission and brake fluid specs",
+     "why": "Honda owner's manual PDF failed with a certificate error; Honda-Tech and Manualowl returned 403"
+    },
+    {
+     "fact": "Service items and intervals including the timing belt (105,000 mi / 7 yr)",
+     "why": "Honda manual PDF failed with a certificate error; the belt interval was only in search snippets and secondary sites, so removed"
+    },
+    {
+     "fact": "Si and HX horsepower",
+     "why": "no sourced figure; CarGurus lists 106 hp (CX/DX/LX) and 127 hp (EX) only; Cars.com review text shows conflicting 115 hp for DX/LX"
+    },
+    {
+     "fact": "Length (all bodies) and coupe/hatchback cargo and rear legroom",
+     "why": "Cars.com shows 164.2 in and 175 in for the same sedan; TrueDelta 403"
+    },
+    {
+     "fact": "Tow rating and LATCH layout",
+     "why": "no manufacturer figure found"
+    },
+    {
+     "fact": "NHTSA side rating conflict",
+     "why": "NHTSA API: driver side 3 (4-door) or 2 (2-door), passenger 3; kept NHTSA over Cars.com"
+    },
+    {
+     "fact": "Ignition switch recall exact model/years covered",
+     "why": "NHTSA summary lists model year 2000 Civic but recall PDF not found"
+    },
+    {
+     "fact": "Edmunds and Consumer Reports verdicts",
+     "why": "Edmunds returned 403, Consumer Reports paywalled"
+    },
+    {
+     "fact": "Transmission trouble note",
+     "why": "CarComplaints says the 2001 model, not 2000, was overrun with transmission problems; not used"
+    },
+    {
+     "fact": "EX power windows/locks and cruise control",
+     "why": "not shown on any fetched source"
+    },
+    {
+     "fact": "Peeling paint on roof and hood",
+     "why": "CarComplaints gives cost and mileage only, not location"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 8,
+    "fixed": 7
+   }
+  }
+ ],
+ "diy": {
+  "g6": {
+   "years": [
+    2000,
+    2000
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2000 Civic spark plugs (NGK ZFR5F-11 etc., by trim)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2000 Civic oil filter (15400-PLM-A02 supersession)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2000 Civic engine air filter (17220-P2F-A01 / P2N-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2000 Civic battery (31500-SR1-100M, 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2000 Civic front brake pad sets (45022-S01-A03, 45022-SR8-405)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2000 Civic wiper blades (driver 76620-SH2-A02, passenger 76630-SH3-G11)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2000 Civic headlight bulb (HB2, 33111-SR3-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-civic-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Haynes: changing the engine air filter, Honda Civic 1996-2000 (5-45 min, clips)",
+     "url": "https://us.haynes.com/blogs/step-by-step-guides/changing-the-engine-air-filter-honda-civic-1996-2000",
+     "kind": "how_to"
+    },
+    "S9": {
+     "title": "Cararac: recommended engine oil, Honda Civic EJ/EK/EM 1995-2001 (5W-30 listed)",
+     "url": "https://cararac.com/engine_oil/honda/civic.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: engine air filter 98-00 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=lHCJcpwZHMI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Mobile Car Mechanic: cabin air filter 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=wGSPw4AM7G8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Solo Garage: wipers 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=Icv1yM6opVw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes: battery 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=CqcKj-lebrg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: front brakes 90-00 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=XHRvFUyn-DE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "NutzAboutBolts: spark plugs 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=JjJF8W04T_c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "CarsForNoobs: headlight bulb 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=PkIjbm2f87M",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Haynes: oil and filter 1996-2000 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=jZMglCDDLQQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "lHCJcpwZHMI",
+      "title": "How To Replace Engine Air Filter 98-00 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 23958,
+      "duration_s": 71,
+      "upload": "20131216",
+      "match": "Description says 98, 99 and 00 Civic"
+     },
+     "video_note": "Done on a 1998 Civic; the air box is the same idea on a 2000.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 71 s video, no tools. S8: Haynes says 5-45 min, clips or screws.",
+     "risk": {
+      "level": "low",
+      "what": "Dirt falling into the open air box, or a cover clip left loose",
+      "how_bad": "Dirty air to the engine; reseat the cover",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed (video description)",
+       "src": [
+        "V1"
+       ]
+      },
+      {
+       "t": "Clean rag to wipe the air box (Haynes)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, DX/LX/CX",
+       "spec": "Honda 17220-P2F-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, EX/HX/Si/GX",
+       "spec": "Honda 17220-P2N-A01",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2000 honda civic engine air filter",
+     "skip_if": "Never; if the box is cracked or the cover will not clip shut, get it looked at.",
+     "note": "Honda lists different filters by trim; some 4-door EX also list 17220-P2P-505. Check yours."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wGSPw4AM7G8",
+      "title": "DIY 1996 1997 1998 1999 2000 Honda Civic Installing and Replacing Cabin Air Filter",
+      "channel": "Mobile Car Mechanic",
+      "views": 113514,
+      "duration_s": 1053,
+      "upload": "20230204",
+      "match": "Title names 1996-2000 Civic"
+     },
+     "video_note": "Video says it covers retrofitting a filter if the car has none. Honda Parts Now has no 2000 cabin filter page.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      45
+     ],
+     "basis": "V2: 17.5 min video using a screwdriver and 8 mm socket, with a retrofit frame.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking glovebox or duct trim clips while reaching the slot",
+      "how_bad": "A few dollars of trim clips",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Screwdriver",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "t": "8 mm socket and ratchet",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (aftermarket)",
+       "spec": "TYC 800045P",
+       "src": [
+        "V2"
+       ]
+      },
+      {
+       "p": "Filter frame for the retrofit",
+       "spec": "Honda 80292-ST3-E01",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "1996-2000 honda civic cabin air filter",
+     "skip_if": "If the car has no filter slot, the retrofit is optional. Skip it unless the vents smell.",
+     "note": "The video implies some of these Civics have no cabin filter. Check yours first."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Icv1yM6opVw",
+      "title": "How To Change Windshield Wipers on a 1996-2000 Honda Civic",
+      "channel": "Solo Garage",
+      "views": 2581,
+      "duration_s": 495,
+      "upload": "20210420",
+      "match": "Title names 1996-2000 Civic"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 8 min video; no tools are listed in the description.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video shows a hand swap)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Honda 76620-SH2-A02 (item about 21 in)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Honda 76630-SH3-G11 (item about 19 in)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2000 honda civic wiper blades",
+     "skip_if": "Never. Fold a towel under the arm so it cannot hit the glass.",
+     "note": "Sizes are OEM item dimensions, not a size chart. Match to your old blade."
+    },
+    "battery": {
+     "video": {
+      "id": "CqcKj-lebrg",
+      "title": "How to replace the battery on a Honda Civic (96-00), CR-V (97-01), Acura Integra (94-00)",
+      "channel": "Haynes Manuals",
+      "views": 11439,
+      "duration_s": 175,
+      "upload": "20190724",
+      "match": "Title names Civic 96-00"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V4: 3 min video; battery swaps are basic hand tools.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the positive terminal to metal, or losing radio and clock memory",
+      "how_bad": "A spark or a radio code; take the negative terminal off first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic wrench or socket set (sizes not stated in a written source)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size 51R",
+       "spec": "Honda 31500-SR1-100M, 500 amp",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are corroded or the hold-down bolt is rusted, a shop saves a snapped bolt.",
+     "note": "Have the radio code if the car has an anti-theft radio."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "XHRvFUyn-DE",
+      "title": "How to Replace Front Brakes 90-00 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 164952,
+      "duration_s": 354,
+      "upload": "20131230",
+      "match": "Description says 96-00 Civic; done on a 1998"
+     },
+     "video_note": "Video also swaps rotors.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 6 min edit with jack, stands and caliper work; first-timers need much longer.",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling the caliper wrong or loose lug nuts",
+      "how_bad": "Poor braking; a safety job, so double check it",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, lug wrench, caliper bolt sockets (sizes not sourced in writing)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, EX/Si",
+       "spec": "Honda 45022-S01-A03",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pads, DX/HX/CX/GX/LX",
+       "spec": "Honda 45022-SR8-405",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "2000 honda civic front brake pads",
+     "skip_if": "First time on brakes, or the pedal feels soft? Let a shop do it.",
+     "note": "Honda's page does not state the position of 45022-SR8-405; confirm it is the front pad for your trim."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JjJF8W04T_c",
+      "title": "1996-2000 Honda Civic spark plugs replacement",
+      "channel": "NutzAboutBolts",
+      "views": 155959,
+      "duration_s": 522,
+      "upload": "20150519",
+      "match": "Title names 1996-2000 Civic; done on a 1997 1.6L"
+     },
+     "video_note": "Video is on a 1997 1.6L.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V6: 8.7 min video with ratchet, 10 mm socket, extension and plug socket.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the well",
+      "how_bad": "A damaged head, which is costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 ratchet, 10 mm socket, extension, 5/8 plug socket (description)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, DX/EX/CX/GX/LX (4 needed)",
+       "spec": "NGK ZFR5F-11 (Honda 98079-5514G)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, HX",
+       "spec": "NGK ZFR4F-11 (Honda 98079-5414G)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, Si (DOHC, different from the video's engine)",
+       "spec": "Denso PK20PR-L13 (Honda 98079-56A5H)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK ZFR5F-11 spark plugs",
+     "skip_if": "Plugs 100K+ miles old can seize and strip the head. Pay a shop.",
+     "note": "Plug gap not sourced; set it to the gap on the box. The video is on a 1.6L SOHC, not the Si."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PkIjbm2f87M",
+      "title": "Replacing drivers side headlight bulb on 1996-2000 Honda Civic the easiest way",
+      "channel": "CarsForNoobs",
+      "views": 43607,
+      "duration_s": 388,
+      "upload": "20140420",
+      "match": "Description says 1996-2000 6th gen Civic"
+     },
+     "video_note": "Video says it is tight and does not need the bumper off.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      40
+     ],
+     "basis": "V7: 6.5 min video; says there is little room.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb with bare fingers",
+      "how_bad": "Bulb burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools named; hand work (video description)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, HB2 (H4), sold as 2",
+       "spec": "Honda 33111-SR3-A01",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 H4 headlight bulb",
+     "skip_if": "If the plug is melted or brown, replace the connector. Shop job.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "jZMglCDDLQQ",
+      "title": "Honda Civic (1996 - 2000) - How to change the oil filter - Haynes Manuals",
+      "channel": "Haynes Manuals",
+      "views": 70556,
+      "duration_s": 327,
+      "upload": "20190725",
+      "match": "Title names Civic 1996-2000"
+     },
+     "video_note": "Covers the oil and filter change.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 5.5 min video; needs a drain pan and ramps or stands.",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter or a loose drain plug",
+      "how_bad": "An oil leak or engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan, wrench or socket, filter wrench (sizes not sourced in writing)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (replaces 15400-P0H-305)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "honda 15400-PLM-A02 oil filter",
+     "skip_if": "If you cannot get under the car safely, a quick-lube is cheap.",
+     "note": "Oil grade and capacity not sourced here. Check the owner's manual or oil cap; use the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "oil capacity",
+     "why": "only a loose kiosk range; no manual"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap (.044 vs .052 conflict)",
+     "why": "sources disagree"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug torque",
+     "why": "only said in video"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "only said in video"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper and lug torque",
+     "why": "only said in video"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "exact size in inches",
+     "why": "only item dimensions found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "5W-30 oil grade",
+     "why": "only a non-US kiosk-style reference list (cararac), not Honda or a US manual"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g7": {
+   "years": [
+    2001,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2003 Civic spark plugs (fitment by trim)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2003 Civic engine air filter (17220-PLC-000)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2003 Civic cabin air filter (80292-S5D-406 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2003 Civic oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2003 Civic batteries (51 and 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2003 Civic headlight bulb (HB2 33111-SR3-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-civic-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "1A Auto parts page: 2003 Civic wiper blades (24/16 in and 21/19 in sets listed)",
+     "url": "https://content.1aauto.com/2003-honda-civic-windshield-wiper-blades/y-mo-c/2003-375-536",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "WiperBladesUSA 2003 Civic: 21/19 in coupe and sedan, 24/16 in hatchback (read from search excerpt; page blocked) [removed as a source in review: page blocked, search excerpt only]",
+     "url": "https://www.wiperbladesusa.com/wiper-size/honda/civic/2003",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "1A Auto page: spark plugs 01-05 Civic 1.7L (gap 1-1.1 mm, tools, cautions)",
+     "url": "https://www.1aauto.com/how-to-replace-spark-plugs-01-05-honda-civic-1.7l/video/9108",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "1A Auto page: oil change 01-05 Civic (3.7 qt, 5W-20, 16 mm socket)",
+     "url": "https://www.1aauto.com/how-to-change-oil-01-05-honda-civic/video/9603",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "CarCareKiosk: wiper blade change, 2003 Civic (replace both blades, at least yearly)",
+     "url": "https://www.carcarekiosk.com/video/2003_Honda_Civic_EX_1.7L_4_Cyl._Sedan_(4_Door)/windshield_wiper_blade_front/replace_wiper_blades",
+     "kind": "how_to"
+    },
+    "S12": {
+     "title": "Haynes: 2001-2011 Civic maintenance intervals (plugs, wipers, battery, brakes)",
+     "url": "https://us.haynes.com/blogs/tips-tutorials/2001-2011-honda-civic-routine-maintenance-faq",
+     "kind": "how_to"
+    },
+    "S13": {
+     "title": "CarCareKiosk: oil and filter change, 2003 Civic DX (strap or wrench, jack stands, eye protection)",
+     "url": "https://www.carcarekiosk.com/video/2003_Honda_Civic_DX_1.7L_4_Cyl._Coupe_(2_Door)/oil/change_oil_and_oil_filter",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "PYR Automotive: 2001 - 2005 Honda Civic Engine Air Filter Replacement - How To Change Remove Replace 1.7L Filter (video title + description)",
+     "url": "https://www.youtube.com/watch?v=9l0PNastgPw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 01-05 Honda Civic (video title + description)",
+     "url": "https://www.youtube.com/watch?v=GALciAQac8M",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "easy DIY repair: How to change Wiper Blades 2001 2002 2003 2004 2005 Honda Civic (video title + description)",
+     "url": "https://www.youtube.com/watch?v=oXL48WY7bh0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 01-05 Honda Civic (video title + description)",
+     "url": "https://www.youtube.com/watch?v=97uXJSqqqMc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brake Pads and Rotors 01-05 Honda Civic (video title + description)",
+     "url": "https://www.youtube.com/watch?v=84HIJj5GhXI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Spark Plugs 01-05 Honda Civic 1.7L (video title + description)",
+     "url": "https://www.youtube.com/watch?v=u6a5nzuSWC4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Chris Grant: How to Replace a Headlight Bulb in a 2001-2005 Honda Civic (Driver Side) (video title + description)",
+     "url": "https://www.youtube.com/watch?v=5bUREUCvYtE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil 01-05 Honda Civic (video title + description)",
+     "url": "https://www.youtube.com/watch?v=XKm7f3-kA9g",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9l0PNastgPw",
+      "title": "2001 - 2005 Honda Civic Engine Air Filter Replacement - How To Change Remove Replace 1.7L Filter",
+      "channel": "PYR Automotive",
+      "views": 31190,
+      "duration_s": 100,
+      "upload": "20211115",
+      "match": "Title and description: 2001-2005 Civic, 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Video description: change every 10,000-15,000 miles or once a year (V1). The video covers the 1.7L only.",
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in 100 s. Its description lists 7 cover screws and 6 steps.",
+     "risk": {
+      "level": "low",
+      "what": "Cover screws not all back in, or dirt left in the box",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tool for the 7 cover screws (the video description does not name it)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine air filter, DX/EX/HX/LX/GX (2- and 4-door)",
+       "spec": "Honda 17220-PLC-000",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine air filter, Civic Si (3-door)",
+       "spec": "Honda 17220-PNB-505",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine air filter, Hybrid",
+       "spec": "Honda 17220-PZA-000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17220-PLC-000 engine air filter",
+     "skip_if": "If the housing cracks or the cover will not seal, have a shop look at it."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GALciAQac8M",
+      "title": "How to Replace Cabin Air Filter 01-05 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 76161,
+      "duration_s": 194,
+      "upload": "20160603",
+      "match": "Title: 01-05 Civic; done on a 2003 Civic EX 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Both listed part numbers fit the same trims on the 2003 Civic list (S3); use your VIN to confirm.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video takes 194 s and its tool list says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the cover or tabs",
+      "how_bad": "A cheap broken clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-S5D-406 (also 80292-S5D-A01)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "80292-S5D-406 cabin air filter",
+     "skip_if": "If the glovebox will not release, stop and check the video before forcing it."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oXL48WY7bh0",
+      "title": "How to change Wiper Blades 2001 2002 2003 2004 2005 Honda Civic",
+      "channel": "easy DIY repair",
+      "views": 89541,
+      "duration_s": 111,
+      "upload": "20171111",
+      "match": "Title lists 2001-2005 Civic"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Sources do not say which size fits which body style, so measure your old blades before ordering. Replace both blades (S11).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video takes 111 s and states no tools and 5 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap onto the glass",
+      "how_bad": "A chipped or cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Wiper blade set, 21 in and 19 in (listed for the 2003 Civic)",
+       "spec": "21 in / 19 in set",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade set, 24 in and 16 in (1A page title names the 2003 Civic Si)",
+       "spec": "24 in / 16 in set",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Civic wiper blades 21 inch 19 inch",
+     "skip_if": "Rarely needed; if a blade will not come off, do not force the arm."
+    },
+    "battery": {
+     "video": {
+      "id": "97uXJSqqqMc",
+      "title": "How to Replace Battery 01-05 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 101293,
+      "duration_s": 202,
+      "upload": "20160404",
+      "match": "Title: 01-05 Civic; done on a 2003 Civic EX 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Fitment is by trim, so match the group size to your car. Haynes lists a battery check every 7,500 miles (S12).",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video takes 202 s and uses a 10 mm wrench and socket. Add time for a first-timer.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench from the positive post to metal, or resetting the radio and clock",
+      "how_bad": "A spark or a locked radio",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Ratchet",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Battery, DX/EX/HX/LX/GX (group size 51)",
+       "spec": "Honda 31500-SB2-100M (listed as 51/500Amp85)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, Si and Hybrid (group size 51R)",
+       "spec": "Honda 31500-SR1-100M (listed as 51R/500Amp85)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51 battery Honda Civic",
+     "skip_if": "If the terminals are fused on with heavy corrosion, a shop will clean them safely."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "84HIJj5GhXI",
+      "title": "How to Replace Front Brake Pads and Rotors 01-05 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 221743,
+      "duration_s": 518,
+      "upload": "20160415",
+      "match": "Title: 01-05 Civic; done on a 2003 Civic EX 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Haynes lists a brake and pad check every 7,500 miles (S12). Torque values are not shown here; use the Honda manual.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: the video takes 518 s for pads and rotors and lists a jack, stands, 12/17/19 mm sockets and a torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Bolts left loose or brake parts put back wrong",
+      "how_bad": "Brakes that fail; a shop must check",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "12 mm, 17 mm and 19 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "No. 3 Phillips screwdriver",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Pry bar, wire brush, anti-seize grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Match to your trim; no sourced OEM part number found",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Honda Civic",
+     "skip_if": "If the car pulls, pedal goes soft or a bolt is seized, get a shop. Brakes are not a first-timer guess."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "u6a5nzuSWC4",
+      "title": "How To Replace Spark Plugs 01-05 Honda Civic 1.7L",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 209811,
+      "duration_s": 381,
+      "upload": "20160324",
+      "match": "Title: 01-05 Civic 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "The video is for the 1.7L. Si, GX and Hybrid use different plugs (S1). Haynes lists plug change every 110,000 miles (S12).",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: the video takes 381 s with extensions, a 5/8 in plug socket and 10 mm coil bolts. S9 lists the same tools.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening the coil nuts",
+      "how_bad": "Damaged cylinder head thread; costly",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, ratchet, extension",
+       "src": [
+        "S9",
+        "V6"
+       ]
+      },
+      {
+       "t": "10 mm socket or wrench for coil nuts",
+       "src": [
+        "S9",
+        "V6"
+       ]
+      },
+      {
+       "t": "Gap tool and torque wrench",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.7L DX/EX/LX, 4 needed",
+       "spec": "Denso PKJ20CR-M11 (Honda 12290-PGE-A01)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Alternate plug for DX/LX 1.7L",
+       "spec": "NGK ZFR6J-11 or NGK PZFR6F-11 (Honda 98079-5614N / 5614P)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Plug gap",
+       "spec": "1.0 to 1.1 mm",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "Denso PKJ20CR-M11 spark plugs",
+     "skip_if": "If the plugs have not been changed in 100K+ miles, a stuck plug can strip the head; use a shop."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5bUREUCvYtE",
+      "title": "How to Replace a Headlight Bulb in a 2001-2005 Honda Civic (Driver Side)",
+      "channel": "Chris Grant",
+      "views": 421341,
+      "duration_s": 162,
+      "upload": "20150115",
+      "match": "Title: 2001-2005 Civic, driver side"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Honda also lists an H11 bulb (33165-SAA-003, also called a fog lamp bulb) for 2-door trims (S6); check your car first.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V7: the video takes 162 s for the driver side with no tools listed.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers",
+      "how_bad": "Bulb burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Headlight bulb (HB2)",
+       "spec": "Honda 33111-SR3-A01 (type HB2; Honda page lists quantity 2)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 headlight bulb",
+     "skip_if": "If the plug or socket is melted, have a shop fix the wiring."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XKm7f3-kA9g",
+      "title": "How to Change Oil 01-05 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 121189,
+      "duration_s": 377,
+      "upload": "20160601",
+      "match": "Title: 01-05 Civic; done on a 2003 Civic EX 1.7L"
+     },
+     "video_note": null,
+     "torque": [],
+     "note": "Torque value left out (no written source). Capacity is from the 1A page; confirm in your owner's manual.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video takes 377 s and uses a 16 mm socket, filter wrench and jack stands. S10 lists the same.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening the drain plug in the aluminum pan, or a double gasket on the filter",
+      "how_bad": "A stripped pan or an oil leak",
+      "src": [
+       "S10",
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "16 mm socket and ratchet",
+       "src": [
+        "S10",
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench or strap wrench",
+       "src": [
+        "S10",
+        "S13"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel, rags",
+       "src": [
+        "S10",
+        "V8"
+       ]
+      },
+      {
+       "t": "Jack stands",
+       "src": [
+        "S10",
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S10",
+        "V8"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "5W-20, 3.7 qt (S10); confirm on your dipstick",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or the car is too low to jack safely, use a shop."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque (29 lbf-ft)",
+     "why": "Stated in the 1A video page; Haynes value seen only in a search excerpt. No clean written source."
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket bolt and lug nut torque",
+     "why": "Only in videos; no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque (13 lbf-ft)",
+     "why": "Only on a video-linked retailer page; no manual source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "OEM pad part number",
+     "why": "Not checked on a parts page"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Rear wiper size (hatchback/Si)",
+     "why": "No confirmed source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Honda manual oil capacity",
+     "why": "Manual pages blocked (403 or certificate error)"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Coupe/sedan = 21/19 and hatchback = 24/16 body-style split; driver/passenger order",
+     "why": "S7 lists the sets but no body styles or sides; S8 was blocked (search excerpt only)"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 48,
+    "removed": 4,
+    "fixed": 8
+   }
+  },
+  "g8": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2009 Civic spark plugs (NGK IZFR6K-11S 4-cyl, Si, Hybrid, GX)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2009 Civic oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2009 Civic engine air filter (17220-RNA-A00 / RRA / RMX)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2009 Civic cabin air filter (80292-SDA-407)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2009 Civic batteries (51R; Hybrid 44B19L-S)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2009 Civic wiper blades (4-door 650/575 mm, 2-door 700/625 mm)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2009 Civic headlight bulbs (HB3, HB4, H11)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Honda Parts Now: 2009 Civic front brake pad sets (by trim)",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-civic-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Cararac: engine oil and capacity, Honda Civic 2006-2011 (1.8L 3.7 L, Si 4.4 L)",
+     "url": "https://cararac.com/engine_oil/honda/civic.html",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "iFixit: Honda Civic 2006-2011 1.8L oil change (29 ft-lbs drain plug, 5W-20, 30-45 min)",
+     "url": "https://www.ifixit.com/pdf/ifixit/guide_6446_en.pdf",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "Lightning Lab: 2009 Honda Civic headlight bulb size (high beam 9005)",
+     "url": "https://lightninglab.net/honda/civic/2009",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Haynes: 2001-2011 Civic routine maintenance FAQ (plugs 110K mi, wipers 7,500 mi)",
+     "url": "https://us.haynes.com/blogs/tips-tutorials/2001-2011-honda-civic-routine-maintenance-faq",
+     "kind": "how_to"
+    },
+    "S13": {
+     "title": "Video: FixItPhil: How to Replace Honda Civic Engine Air Filter (8th Gen 2006-2011)",
+     "url": "https://www.youtube.com/watch?v=sDXPmtjSCHk",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "Video: 1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 2006-2011 Honda Civic",
+     "url": "https://www.youtube.com/watch?v=Df5PCEOEOqA",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "Video: 1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Wiper Blades 2006-2011 Honda Civic",
+     "url": "https://www.youtube.com/watch?v=lLiGYo7dfEw",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "Video: 2CarPros: Battery Replacement Honda Civic 2006-2011",
+     "url": "https://www.youtube.com/watch?v=gtWBoenKUHY",
+     "kind": "video"
+    },
+    "S17": {
+     "title": "Video: 1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 2006-2011 Honda Civic",
+     "url": "https://www.youtube.com/watch?v=YjfmhBr0rbk",
+     "kind": "video"
+    },
+    "S18": {
+     "title": "Video: How to Automotive: How to Replace Spark Plugs on a 2006-2011 Honda Civic with a 1.8 L Engine",
+     "url": "https://www.youtube.com/watch?v=JwyGx82LGko",
+     "kind": "video"
+    },
+    "S19": {
+     "title": "Video: 1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 2006-2011 Honda Civic",
+     "url": "https://www.youtube.com/watch?v=uQZ9qo_jLWc",
+     "kind": "video"
+    },
+    "S20": {
+     "title": "Video: TRQ: How to Change Oil 2006-2011 Honda Civic",
+     "url": "https://www.youtube.com/watch?v=du_Qqjfe0g0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sDXPmtjSCHk",
+      "title": "How to Replace Honda Civic Engine Air Filter (8th Gen 2006-2011)",
+      "channel": "FixItPhil",
+      "views": 7584,
+      "duration_s": 113,
+      "upload": "20181018",
+      "match": "Title says 8th Gen 2006-2011 Civic; done on a 2010"
+     },
+     "video_note": "Video is a 2010 Civic with the standard box; Si and Hybrid use different filters (see parts).",
+     "difficulty": 1,
+     "minutes": [
+      2,
+      10
+     ],
+     "basis": "S13: the video does it in about 2 minutes with no tools: unclip the four snap latches, swap, reseat the hose",
+     "risk": {
+      "level": "low",
+      "what": "Cover not fully seated on the rubber intake tube or latches left open",
+      "how_bad": "Unfiltered air or a rattle; reclose and done",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (four snap latches)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, standard trims (DX, LX, EX, EX-L, GX, LX-S)",
+       "spec": "Honda 17220-RNA-A00",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, Si",
+       "spec": "Honda 17220-RRA-A00",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, Hybrid",
+       "spec": "Honda 17220-RMX-000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Civic 2006-2011 engine air filter",
+     "skip_if": "Almost never: the only shop-worthy part is a damaged air box.",
+     "note": "Video's service life for its Fram filter: about 12,000 miles."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Df5PCEOEOqA",
+      "title": "How to Replace Cabin Air Filter 2006-2011 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 39729,
+      "duration_s": 122,
+      "upload": "20250122",
+      "match": "Title says 2006-2011 Civic; done on 2009 LX 1.8L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S14: 'No tools needed', about 2 minutes in the video",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the filter in the wrong way round or snapping a glovebox clip",
+      "how_bad": "Weak airflow or a cheap plastic clip",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter element",
+       "spec": "Honda 80292-SDA-407 (fits all 2009 trims)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Civic 2006-2011 cabin air filter",
+     "skip_if": "Rarely: if the filter slot is jammed or mouse-chewed, ask a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "lLiGYo7dfEw",
+      "title": "How to Replace Wiper Blades 2006-2011 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 65200,
+      "duration_s": 109,
+      "upload": "20250122",
+      "match": "Title says 2006-2011 Civic; done on 2009 LX 1.8L sedan"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "S15: 'No tools needed', about 2 minutes in the video",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield; fold a towel under the arm",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, 4-door (sedan)",
+       "spec": "Driver 650 mm (about 26 in), passenger 575 mm (about 23 in)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blades, 2-door (coupe)",
+       "spec": "Driver 700 mm (about 28 in), passenger 625 mm (about 25 in)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Civic wiper blades 26 inch 23 inch",
+     "skip_if": "If the arm is bent or the blades still streak, the arm may be the problem.",
+     "note": "Sizes are Honda's OEM blades; aftermarket listings gave different numbers, so check your old blades. Haynes says check every 7,500 miles."
+    },
+    "battery": {
+     "video": {
+      "id": "gtWBoenKUHY",
+      "title": "Battery Replacement Honda Civic 2006-2011",
+      "channel": "2CarPros",
+      "views": 67912,
+      "duration_s": 204,
+      "upload": "20160128",
+      "match": "Title says Civic 2006-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S16: 3.5 minute video with one socket; negative cable off first, then positive, then bracket",
+     "risk": {
+      "level": "medium",
+      "what": "Touching metal across both terminals, or reversing the cables",
+      "how_bad": "Sparks, blown fuses or a damaged computer",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket set (video does not state sizes)",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L and Si",
+       "spec": "Group 51R (Honda 31500-SR1-100M, listed as 51R/500Amp85)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, Hybrid",
+       "spec": "44B19L-S (Honda 31500-SNC-00100M)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "Hybrid: the 12 V battery is fine, but leave the hybrid pack and orange cables to a shop.",
+     "note": "Video touches the new cable to the terminal first to check for sparks."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YjfmhBr0rbk",
+      "title": "How to Replace Front Brakes 2006-2011 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 32283,
+      "duration_s": 727,
+      "upload": "20250127",
+      "match": "Title says 2006-2011 Civic; done on 2009 LX 1.8L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S17: 12 minute video, jack and stands, three socket sizes; the description quotes a pro at 1 hour 42 minutes for pads and rotors",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bracket bolts, missing grease or a pad put in wrong",
+      "how_bad": "Brake noise or brake failure: a safety job",
+      "src": [
+       "S17"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 19 mm sockets",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "Floor jack, jack stands, wheel chocks",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "Pry bar, hammer, wire brush",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "Brake grease, anti-seize, brake cleaner",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads, DX/EX/EX-L/LX/LX-S (5-speed auto/manual)",
+       "spec": "Honda 45022-SNE-A51",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Front pads, Si",
+       "spec": "Honda 45022-SVB-A03 (16 in wheels; 45022-SVB-A02 also listed)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Front pads, GX",
+       "spec": "Honda 45022-SNB-010",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Front pads, Hybrid",
+       "spec": "Honda 45022-S5B-J01 or J00 (as listed)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Civic front brake pads 2006-2011",
+     "skip_if": "If you are unsure about torque or a stuck caliper bolt, have a shop do it. Brakes are safety-critical.",
+     "note": "No torque numbers shown: no written source was found, so use the shop manual values."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JwyGx82LGko",
+      "title": "How to Replace Spark Plugs on a 2006-2011 Honda Civic with a 1.8 L Engine",
+      "channel": "How to Automotive",
+      "views": 104354,
+      "duration_s": 176,
+      "upload": "20160924",
+      "match": "Title says 2006-2011 Civic 1.8 L; done on a 2007"
+     },
+     "video_note": "Video is the 1.8L only. No Si 2.0L video was picked.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S18: 3 minute video, four coils, plugs removed by hand; S12: Haynes lists replace at 110,000 miles",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or pulling threads with a power tool",
+      "how_bad": "Damaged aluminum head threads; costly repair",
+      "src": [
+       "S18"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm nuts on the coils",
+       "src": [
+        "S18"
+       ]
+      },
+      {
+       "t": "Spark plug socket with 12 in extension (size not clearly stated)",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 1.8L (need 4)",
+       "spec": "NGK IZFR6K-11S, Honda 9807B-561BW (or Denso SKJ20DR-M11S, 9807B-561CW)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, GX (need 4)",
+       "spec": "NGK IFR7F-8DS, Honda 98079-578BU",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, Si 2.0L (need 4)",
+       "spec": "Denso SK22PR-M11S, Honda 98079-571CV",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, Hybrid (need 8)",
+       "spec": "NGK ILFR6J-11K (12290-RMX-013) or Denso SK20HPR-L11 (12290-RMX-014)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "IZFR6K-11S spark plug",
+     "skip_if": "If the plugs have never been changed on a high-mileage car, a stuck plug can strip the head.",
+     "note": "Video says its plugs come pre-gapped; check your box. Video says no power tools (can pull aluminum threads)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "uQZ9qo_jLWc",
+      "title": "How to Replace Headlight Bulbs 2006-2011 Honda Civic",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 172062,
+      "duration_s": 278,
+      "upload": "20250128",
+      "match": "Title says 2006-2011 Civic; done on 2009 LX 1.8L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S19: 4.6 minute video, only a trim tool set and gloves listed",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers or bending a connector",
+      "how_bad": "A short-lived bulb or a broken clip",
+      "src": [
+       "S19"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Trim tool set, gloves, safety glasses",
+       "src": [
+        "S19"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "HB4 (9006) 12V 51W; Honda lists HB4 as the 2-door low beam, 33116-TA0-A01 on 4-door",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "HB3 (9005) 12V 60W",
+       "src": [
+        "S7",
+        "S11"
+       ]
+      },
+      {
+       "p": "Fog lamp (if equipped)",
+       "spec": "H11 12V 55W, Honda 33165-SAA-003",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the housing is cloudy, cracked or has water inside, a bulb will not fix it.",
+     "note": "Honda's page does not label the 4-door HB3/HB4 as low or high; the 9006 low / 9005 high split follows the 2-door listing."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "du_Qqjfe0g0",
+      "title": "How to Change Oil 2006-2011 Honda Civic",
+      "channel": "TRQ",
+      "views": 154939,
+      "duration_s": 263,
+      "upload": "20230901",
+      "match": "Title says 2006-2011 Civic; done on 2009 LX 1.8L manual"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S10: iFixit rates it Moderate, 30-45 minutes; S20: 4.4 minute video, 17 mm wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or leaving the old filter gasket stuck on",
+      "how_bad": "A stripped oil pan or a leak that can wreck the engine",
+      "src": [
+       "S10",
+       "S20"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench for the drain plug",
+       "src": [
+        "S10",
+        "S20"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, funnel",
+       "src": [
+        "S10",
+        "S20"
+       ]
+      },
+      {
+       "t": "Jack and stands",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S20"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Drain plug (1.8L)",
+       "lbf_ft": 29,
+       "n_m": 39,
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine oil, 1.8L",
+       "spec": "SAE 5W-20; service fill 3.7 L (about 3.9 US qt)",
+       "src": [
+        "S9",
+        "S10"
+       ]
+      },
+      {
+       "p": "Engine oil, Si 2.0L",
+       "spec": "SAE 5W-30; service fill 4.4 L",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (all models)",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Drain plug gasket",
+       "spec": "1/2 in crush washer",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you cannot get under the car safely or have no way to recycle the old oil.",
+     "note": "Cararac lists 0W-20 (3.2 L service fill) for the Hybrid and 5W-30 (4.4 L) for the Si; it is one reference site, so confirm grade on the oil cap or owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket bolt and lug nut torque",
+     "why": "no written Civic source found; searches gave other cars"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque",
+     "why": "no written source for the 1.8L R18"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Numeric plug gap",
+     "why": "only the video says pre-gapped; gap pages blocked (429)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Hybrid oil grade, filter wrench size",
+     "why": "sources conflict or silent"
+    },
+    {
+     "job": "battery",
+     "fact": "Socket sizes",
+     "why": "video does not state them"
+    },
+    {
+     "job": "all",
+     "fact": "Honda techinfo owner's manual PDF, Amsoil, O'Reilly",
+     "why": "certificate error / 403"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Video's 'hand-tighten until the washer crushes' tightening advice",
+     "why": "video-only tightening spec, no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "5/8 in plug socket size",
+     "why": "auto-captions garbled the size; no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Hybrid pad 45022-S5B-J02",
+     "why": "Honda Parts Now page lists only J00 and J01"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 58,
+    "removed": 3,
+    "fixed": 8
+   }
+  },
+  "g9": {
+   "years": [
+    2012,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2013 Civic spark plugs (12290-R41-L01 NGK; Si 12290-R40-A02 Denso)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2013 Civic oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2013 Civic engine air filter (17220-R1A-A01; Si 17220-RX0-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2013 Civic cabin air filter (80292-SDA-407)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-civic-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2013 Civic batteries (51R; Hybrid 44B19L)",
+     "url": "https://www.hondapartsnow.com/oem-2013-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Interstate Batteries: M-51R for 2013 Civic L4/1.8L (425 CCA)",
+     "url": "https://www.interstatebatteries.com/products/m-51r/2013-honda-civic-l418l",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Garagedex: 2012 Civic wiper size (26 in driver, 22 in passenger; 8th/9th gen sedan)",
+     "url": "https://garagedex.pages.dev/wipers/honda/civic/2012/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "YouCanIC: Civic 2012-2015 specs (0W-20, 3.9 qt, drain plug 29 ft-lbs, plug gap 0.044, H11/9005 bulbs)",
+     "url": "https://www.youcanic.com/vehicles/honda/civic/2011-2014-3/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "iFixit: 2012-2015 Civic spark plug replacement (40 min, moderate, 5/8 in socket, 10 mm)",
+     "url": "https://ifixit.com/Guide/2012+2013+2014+2015+Honda+Civic+Spark+Plugs+Replacement/167791",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "Haynes: oil change Civic 2012-2015 (15-35 min; do not over tighten drain plug)",
+     "url": "https://us.haynes.com/blogs/step-by-step-guides/oil-change-honda-civic-2012-2015",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "Lightning Lab: 2013 Civic bulbs (halogen high beam 9005; fog H11)",
+     "url": "https://lightninglab.net/honda/civic/2013",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "How It's Fixed: 2012-2015 Civic engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=14KjpnpnMfY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2012-2015 Civic (video + description)",
+     "url": "https://www.youtube.com/watch?v=_MQ5qzBk9W8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Minute DIY: wiper blades Civic 2012-2015 (video + description: no tools, 22 in and 26 in)",
+     "url": "https://www.youtube.com/watch?v=Li-cOP8J-g8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Yo! DIY Videos: 2015 Civic battery replacement (video)",
+     "url": "https://www.youtube.com/watch?v=8I4XVPJbeMo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2012-2015 Civic (video + description: 12/17/19 mm sockets, pro time 1 h 12 min)",
+     "url": "https://www.youtube.com/watch?v=oKMBgX6bu6I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Save Money TV: spark plugs Civic 1.8L 2012-2015 (video + chapters)",
+     "url": "https://www.youtube.com/watch?v=e9GcRK9QS54",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "MrRangerZr1: 2012-2015 Civic headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=yzwLQh-AGd0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Minute DIY: Civic sedan oil and filter change 2012-2016 (video + description: 17 mm, PH7317)",
+     "url": "https://www.youtube.com/watch?v=hQ0AeLTrF8Q",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "14KjpnpnMfY",
+      "title": "DIY 2012 2015 Honda Civic Engine Air Filter Replacement | How To Replace Civic Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 13783,
+      "duration_s": 136,
+      "upload": "20251004",
+      "match": "Title and description say 2012-2015 Honda Civic"
+     },
+     "video_note": "Video does not say which engine; the Si (2.4L) uses a different filter.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in about 2 min 16 s; it is a panel-and-clips job",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut or filter seated crooked",
+      "how_bad": "Unfiltered air gets in; reopen and reseat",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in sources; the video shows a quick open-and-swap",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, Civic non-Si",
+       "spec": "Honda 17220-R1A-A01, or an equivalent",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, Civic Si",
+       "spec": "Honda 17220-RX0-A00",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-R1A-A01 engine air filter",
+     "skip_if": "If the airbox won't open easily or clips look cracked, let a shop do it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_MQ5qzBk9W8",
+      "title": "How to Replace Cabin Air Filter 2012-2015 Honda Civic",
+      "channel": "TRQ",
+      "views": 13242,
+      "duration_s": 145,
+      "upload": "20250506",
+      "match": "Title and description say 2012-2015 Honda Civic (done on a 2013 EX 1.8L)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 2 min 25 s video; description lists only gloves and a 12 min pro time",
+     "risk": {
+      "level": "low",
+      "what": "Installing the filter facing the wrong way",
+      "how_bad": "Weaker airflow; flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves only",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Honda 80292-SDA-407, or an equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the glovebox won't release without force, stop and check the video first.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Li-cOP8J-g8",
+      "title": "Honda Civic Wiper Blade Replacement 2012-2015 - 1 1/2 Minute DIY Video",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 255036,
+      "duration_s": 89,
+      "upload": "20170508",
+      "match": "Title says Civic 2012-2015 (done on a 2014 Civic sedan)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: 89 s video, description lists tools: none",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "Cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver side (sedan)",
+       "spec": "26 inch",
+       "src": [
+        "S7",
+        "V3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger side (sedan)",
+       "spec": "22 inch",
+       "src": [
+        "S7",
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Sizes are sourced for the sedan only; check the coupe's sizes before buying.",
+     "note": "Sizes are for the sedan; S7 is labeled 8th/9th gen sedan and V3 shows a 2014 sedan."
+    },
+    "battery": {
+     "video": {
+      "id": "8I4XVPJbeMo",
+      "title": "2015 Honda Civic Battery Replacement (Fast & Easy DIY Tutorial)",
+      "channel": "Yo! DIY Videos",
+      "views": 8512,
+      "duration_s": 94,
+      "upload": "20250922",
+      "match": "Title says 2015 Honda Civic (generation 9)"
+     },
+     "video_note": "Video is short with no description; tool sizes are not stated in sources.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V4: 94 s video; a battery swap with basic hand tools",
+     "risk": {
+      "level": "low",
+      "what": "Radio and clock settings resetting, or touching the wrong terminal first",
+      "how_bad": "Re-enter the radio code and clock; a spark if shorted",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set (sizes not stated in sources)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L and 2.4L Civic",
+       "spec": "Group 51R (Interstate M-51R, 425 CCA)",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery, Civic Hybrid",
+       "spec": "Group 44B19L",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are badly corroded or the clamps seized, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oKMBgX6bu6I",
+      "title": "How to Replace Front Brakes 2012-2015 Honda Civic",
+      "channel": "TRQ",
+      "views": 54463,
+      "duration_s": 1152,
+      "upload": "20250509",
+      "match": "Title and description say 2012-2015 Honda Civic (done on a 2013 EX 1.8L)"
+     },
+     "video_note": "Video also replaces rotors; skip those steps if you only do pads.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 19 min video; sockets, pry bar, torque wrench; pro time 1 h 12 min",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or lug nuts left loose, or a pinched brake line",
+      "how_bad": "Brake failure is a safety risk; re-torque to the manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "12, 17 and 19 mm sockets, ratchet, pry bar, torque wrench, screwdrivers, brake cleaner, jack and stands",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, 2012-2015 Civic",
+       "spec": "Fit by trim; check the VIN or old pad",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2012-2015 honda civic front brake pads",
+     "skip_if": "First brake job, or the caliper bolts are stuck: let a shop do it.",
+     "note": "No written source found for brake torque; follow the factory service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "e9GcRK9QS54",
+      "title": "How To:  Replace Spark Plugs - Honda Civic 1.8L - 2012, 2013, 2014, 2015",
+      "channel": "Save Money TV",
+      "views": 95522,
+      "duration_s": 504,
+      "upload": "20230701",
+      "match": "Title says Civic 1.8L 2012-2015 (Gen 9)"
+     },
+     "video_note": "1.8L only; the Si (2.4L) differs.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S9: iFixit 40 min, moderate. V6: 8 min video with coil, gap and install steps",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening or cross-threading a plug",
+      "how_bad": "A stripped head can cost hundreds",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in plug socket with rubber grommet, 10 mm socket, gap gauge, small flathead screwdriver",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs x4, 1.8L EX/LX/HF (non-Si)",
+       "spec": "Honda 12290-R41-L01 (NGK); gap 0.044 in",
+       "src": [
+        "S1",
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plugs x4, 1.8L GX sedan",
+       "spec": "Honda 12290-R1Z-A01 (NGK); gap 0.044 in (gap from S8, all Civic)",
+       "src": [
+        "S1",
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plugs x4, Si 2.4L",
+       "spec": "Honda 12290-R40-A02 (Denso); gap 0.044 in",
+       "src": [
+        "S1",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R41-L01 spark plugs",
+     "skip_if": "If the plugs have never been changed past 100K miles, a seized plug can strip the head.",
+     "note": "iFixit: tighten about 45 degrees after seating; keep anti-seize off the tip. Hybrid (MX) uses 8 plugs, 12290-RW0-003 (S1)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "yzwLQh-AGd0",
+      "title": "2012-2015 Honda Civic Headlight Bulb Replacement DIY",
+      "channel": "MrRangerZr1",
+      "views": 1099876,
+      "duration_s": 219,
+      "upload": "20160226",
+      "match": "Title says 2012-2015 Honda Civic; low beam bulbs"
+     },
+     "video_note": "Low beam only; high beam is a separate video by this channel.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: 3 min 39 s video, quick and simple per description",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers, or a loose connector",
+      "how_bad": "Bulb burns out early; wipe and redo",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not stated in sources",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "H11 (S8). S11 lists '9006 / H11' for 2014-2015, so check the old bulb",
+       "src": [
+        "S8",
+        "S11"
+       ]
+      },
+      {
+       "p": "High beam bulb (halogen)",
+       "spec": "9005",
+       "src": [
+        "S8",
+        "S11"
+       ]
+      },
+      {
+       "p": "Fog light bulb",
+       "spec": "H11 per S8, but S11 lists no halogen fog bulb for 2013 (H11 LED / H16 LED); check yours",
+       "src": [
+        "S8",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "honda civic headlight bulb",
+     "skip_if": "If your car has LED or HID headlights, skip DIY.",
+     "note": "Low-beam bulb type has only one clear source and a conflicting one for 2014-15; confirm on the old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "hQ0AeLTrF8Q",
+      "title": "Honda Civic Sedan Oil & Oil Filter Change 2012-2016 - 3 Minute DIY Video",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 164129,
+      "duration_s": 181,
+      "upload": "20170130",
+      "match": "Title says Civic Sedan 2012-2016 (done on a 2014 EX)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S10: Haynes 15-35 min. V8: 3 min video; jack and stands or ramps",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain bolt, or a double gasket on the filter",
+      "how_bad": "Stripped pan or an oil leak",
+      "src": [
+       "S10",
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench, oil filter wrench, drain pan, funnel, Phillips screwdriver, ramps or jack and stands",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Drain bolt, 1.8L",
+       "val": "29 lbf·ft (reference site; confirm in manual)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "what": "Drain bolt, 2.4L",
+       "val": "30 lbf·ft (reference site; confirm in manual)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine oil, 1.8L",
+       "spec": "0W-20, 3.9 quarts with filter",
+       "src": [
+        "S8",
+        "V8"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.4L (Si)",
+       "spec": "0W-20, 4.4 quarts",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 or 15400-PLM-A01",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Drain bolt washer",
+       "spec": "Replace each change (video note)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you can't lift the car safely, a quick-lube shop is cheaper than a mistake.",
+     "note": "Honda Maintenance Minder sets the interval; follow it."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque (25 lbf-ft in video only)",
+     "why": "video-only; no Civic written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Lug nut and brake line bolt torque",
+     "why": "video-only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque",
+     "why": "no written source; iFixit gives 45 degrees"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain bolt size 14 vs 17 mm",
+     "why": "sources conflict; 17 mm kept from video only in tools"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual pages",
+     "why": "techinfo.honda.com certificate error; not retried"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam also serves as daytime running bulb",
+     "why": "not in S8 or S11"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Coupe uses different wiper sizes",
+     "why": "no source for coupe sizes"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 5
+   }
+  },
+  "g10": {
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2018 Civic spark plugs (12290-5A2-A02, -RDF-A01, -59B-003, -5PA-A01) with trim fitment",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2018 Civic oil filter (15400-PLM-A02 / -RTA-003 / -PLM-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2018 Civic engine air filter (17220-5BA-A00, -5AA-A00, -5BF-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2018 Civic cabin air filter (80292-TBA-A11, 80292-TGL-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2018 Civic batteries (51R; Type R different)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2018 Civic front brake pad sets (45022-TBA-A00, -TEA-T00, -TGH-A02, -TX4-305)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-civic-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Wiper size chart: 2018 Honda Civic (26 in driver, 18 in passenger, 14 in rear)",
+     "url": "https://wipersizechart.com/make/honda/civic/2018",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre wiper size guide: Honda Civic 2017-2021 (26 / 18 / rear 14)",
+     "url": "https://www.autopadre.com/wiper-size/honda-civic",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Carfromjapan: Honda Civic bulb size guide (2016-2021 halogen: H11 low, 9005 high)",
+     "url": "https://carfromjapan.com/article/honda-civic-bulb-size-guide/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Motivx Tools: 2016-2018 Civic oil change guide (0W-20, 3.7/4.4 qt, 17 mm drain plug, 30 ft lb)",
+     "url": "https://www.motivxtools.com/pages/2016-2017-2018-honda-civic-oil-change-guide",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "PRL Motorsports: spark plug tech talk for the 2016+ Civic (gap, torque for aluminum heads, NGK numbers)",
+     "url": "https://prlmotorsports.com/blogs/news/tech-talk-spark-plugs-2016-civic",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Jerry: 2018 Honda Civic 1.5 oil capacity (3.7 qt with filter, 0W-20)",
+     "url": "https://getjerry.com/car-repair/2018-honda-civic-1-5-oil-capacity",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Honda Civic Air Filter Change 2016 2017 2018 2019 2020 2021 Made Easy! (Northern Viking Explorer)",
+     "url": "https://www.youtube.com/watch?v=iZgI2nKzlR0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Honda Civic Cabin Air Filter Replacement - 2016 2017 2018 2019 2020 2021 (Northern Viking Everyday)",
+     "url": "https://www.youtube.com/watch?v=qULgJZHHwlo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "How to Replace Wiper Blades/Inserts on a Honda Civic (2016-2021) (Big Dog50001 Automotive)",
+     "url": "https://www.youtube.com/watch?v=LmomLpAFpP8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "How to Change the Battery Honda Civic 2016 2017 2018 2019 2020 (Northern Viking Everyday)",
+     "url": "https://www.youtube.com/watch?v=WU0MwoJDLJs",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2016-2021 Honda Civic - Front Brake Pads and Rotor Replacement (YOUCANIC)",
+     "url": "https://www.youtube.com/watch?v=-6io16d2Jqc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Honda Civic Spark Plug Change (10th Gen) (GarageKing)",
+     "url": "https://www.youtube.com/watch?v=DmJXg4NdE_c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Honda Civic Low Beam Headlight Bulb Replacement How to Replace Light 2016 2017 2018 (DIYHonda)",
+     "url": "https://www.youtube.com/watch?v=o_Yh0DAcaKY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "How To: Change the Oil and Filter on a 2016-2020 Honda Civic (O'Reilly Auto Parts)",
+     "url": "https://www.youtube.com/watch?v=G8sSvZM-pbM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "iZgI2nKzlR0",
+      "title": "Honda Civic Air Filter Change 2016 2017 2018 2019 2020 2021 Made Easy!",
+      "channel": "Northern Viking Explorer",
+      "views": 330381,
+      "duration_s": 156,
+      "upload": "20180517",
+      "match": "Title lists 2016-2021 Civic; filmed on a 2016 EX with the 2.0 L"
+     },
+     "video_note": "Filmed on the 2.0 L. The 1.5 L turbo airbox looks the same; a 1.5T video also exists (O8TMNQwCuac, James Fix It!, 109K views).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: 2.5 min video, two clips on the airbox, no tools shown",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated wrong or airbox clips not latched",
+      "how_bad": "Dirty air gets past the filter; refit and it is fixed",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (two airbox clips)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, LX and some EX sedan/coupe",
+       "spec": "Honda 17220-5BA-A00 or equivalent",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, EX-T, Touring, Si, 5-door EX / EX-L / LX / Sport",
+       "spec": "Honda 17220-5AA-A00 or equivalent",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, Type R",
+       "spec": "Honda 17220-5BF-A00 (different part)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5AA-A00 air filter",
+     "skip_if": "Nothing here needs a shop; if the airbox is cracked, replace it.",
+     "note": "The source lists some EX sedans on both parts; match your old filter. Video filter has an angled edge and a ridge on top."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "qULgJZHHwlo",
+      "title": "Honda Civic Cabin Air Filter Replacement - 2016 2017 2018 2019 2020 2021",
+      "channel": "Northern Viking Everyday",
+      "views": 387352,
+      "duration_s": 196,
+      "upload": "20190525",
+      "match": "Title lists 2016-2021 Civic; filmed on a 2016 EX"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 3 min video, no tools, empty glovebox and release side clips",
+     "risk": {
+      "level": "low",
+      "what": "Pulling the glovebox stops too hard or installing the filter backwards",
+      "how_bad": "A broken plastic stop or weak airflow; refit fixes it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, most Civics",
+       "spec": "Honda 80292-TBA-A11 or equivalent",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Cabin air filter, some 4-door EX / EX-T / Touring",
+       "spec": "Honda 80292-TGL-E01 (Keihin) is listed instead",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80292-TBA-A11 cabin air filter",
+     "skip_if": "Nothing here needs a shop.",
+     "note": "Note the airflow arrow on the cover and filter so it goes back the same way."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "LmomLpAFpP8",
+      "title": "How to Replace Wiper Blades/Inserts on a Honda Civic (2016-2021)",
+      "channel": "Big Dog50001 Automotive",
+      "views": 133471,
+      "duration_s": 373,
+      "upload": "20210123",
+      "match": "Title and description say 10th generation 2016-2021 Civic"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 6 min video, description says no tools required",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap down on the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, front",
+       "spec": "26 in driver, 18 in passenger (two size charts agree); a few sites say 16 in passenger, so measure your old blade",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Rear wiper (hatchback only)",
+       "spec": "14 in per the size charts",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Honda wiper inserts (optional)",
+       "spec": "76622-TDK-J02 (driver) and 76632-T6L-H04 (passenger), from the video's parts list",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Nothing here needs a shop.",
+     "note": "Passenger length is disputed between sources; check before buying."
+    },
+    "battery": {
+     "video": {
+      "id": "WU0MwoJDLJs",
+      "title": "How to Change the Battery Honda Civic 2016 2017 2018 2019 2020",
+      "channel": "Northern Viking Everyday",
+      "views": 408110,
+      "duration_s": 338,
+      "upload": "20191210",
+      "match": "Title lists 2016-2020 Civic; filmed on a 2016 EX 2.0 L"
+     },
+     "video_note": "Filmed on a 2016 EX 2.0 L; same battery size is listed across trims.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 5.5 min video with a 10 mm socket, terminal brush and a bracket nut",
+     "risk": {
+      "level": "medium",
+      "what": "Connecting the terminals backwards or shorting a wrench across them",
+      "how_bad": "Blown fuses or damaged electronics; radio and clock settings may reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and ratchet (open 10 mm wrench also works)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Terminal cleaning brush",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, all trims except Type R",
+       "spec": "Group 51R (Honda 31500-SR1-100M listed as 51R, 500 A)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, Type R",
+       "spec": "Honda 31500-TGG-100M (listed as Ln2, a different size)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If terminals are badly corroded or the car acts up after the swap, a shop can reset and test it.",
+     "note": "Battery sits at the right rear of the engine bay; the video shows a narrower battery still fits the bracket."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-6io16d2Jqc",
+      "title": "2016-2021 Honda Civic - Front Brake Pads and Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 59980,
+      "duration_s": 434,
+      "upload": "20230123",
+      "match": "Title says 2016-2021 Civic; filmed on a 2020 hatch with the 1.5 L turbo"
+     },
+     "video_note": "Filmed on a 2020 hatch (1.5 L turbo); the video says it covers the 2016-2021 Civic.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 7 min video (pads and rotors) needs a jack, stands, sockets and caliper grease",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling the caliper or pads wrong, or hanging the caliper by its hose",
+      "how_bad": "Brake failure or a damaged hose; a shop re-do or worse",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "12 mm and 17 mm sockets (caliper and carrier bolts)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper grease, brake cleaner, screwdriver to push the piston back",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, most sedan/coupe trims",
+       "spec": "Honda 45022-TBA-A00 or equivalent",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pads, 5-door EX / EX-L / LX / Sport",
+       "spec": "Honda 45022-TEA-T00",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pads, Si",
+       "spec": "Honda 45022-TX4-305 (replaced by -315)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pads, Type R",
+       "spec": "Honda 45022-TGH-A02",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "45022-TBA-A00 front brake pads",
+     "skip_if": "Never done brakes before, or no stands: have a shop do it. Wheel and bolt torques must be exact.",
+     "note": "Rotors usually go on with pads. No torque numbers are given here: look them up in Honda service info."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DmJXg4NdE_c",
+      "title": "Honda Civic Spark Plug Change (10th Gen)",
+      "channel": "GarageKing",
+      "views": 56913,
+      "duration_s": 376,
+      "upload": "20240511",
+      "match": "Title says 10th gen; description says 2016-2021, 2.0 L K20C2, 14 mm plug"
+     },
+     "video_note": "2.0 L only. A 1.5 L turbo video: XP19DVe3k2A (Got it done!, 22K views), NGK ILZKAR8H8S.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 6 min video, 4 plugs and coils, 14 mm plug socket; the 2.0 L plugs sit deep",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping it and ruining the gap",
+      "how_bad": "Damaged head threads; a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm spark plug socket (magnetic helps)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet with extension, torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.0 L (LX, EX 4-door; need 4), listed for the same trims",
+       "spec": "NGK DILKAR7H11GS (Honda 12290-RDF-A01) or Honda 12290-5A2-A02 (listed as DXE22H)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, 1.5 L turbo, EX-T, Touring (need 4); also listed for 5-door trims",
+       "spec": "NGK ILZKAR8H8S (95112, Honda 12290-59B-003); gap 0.7-0.8 mm. Type R is listed on this part but check your car",
+       "src": [
+        "S1",
+        "S11"
+       ]
+      },
+      {
+       "p": "Spark plugs, Si",
+       "spec": "NGK ILZKAR8J8SY (Honda 12290-5PA-A01)",
+       "src": [
+        "S1",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "ILZKAR8H8S spark plug",
+     "skip_if": "If the plugs haven't been out in 80-100K miles, or you doubt your torque wrench, use a shop.",
+     "note": "Plugs ship pre-gapped. Torque: no Honda or OEM-sourced figure; use the Honda service info or the plug box."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "o_Yh0DAcaKY",
+      "title": "Honda Civic Low Beam Headlight Bulb Replacement How to Replace Light 2016 2017 2018",
+      "channel": "DIYHonda",
+      "views": 256320,
+      "duration_s": 138,
+      "upload": "20190204",
+      "match": "Title says 2016-2018 Civic; filmed on a 2017"
+     },
+     "video_note": "Shows the low beam on a 2017. High beam is the other (blue-clip) bulb in the same housing.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: 2.3 min video, no tools, twist the bulb out behind the headlight",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or not seating the plug",
+      "how_bad": "A short-lived bulb or a light that flickers; refit it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam, halogen trims",
+       "spec": "H11",
+       "src": [
+        "S9",
+        "V7"
+       ]
+      },
+      {
+       "p": "High beam, halogen trims",
+       "spec": "9005 (HB3)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If your car has factory LED headlights, there is no bulb to swap; take the lamp to a shop.",
+     "note": "Some 2016-2021 trims have LED headlights with no replaceable bulb; check your owner's manual for your trim."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "G8sSvZM-pbM",
+      "title": "How To: Change the Oil and Filter on a 2016-2020 Honda Civic",
+      "channel": "O'Reilly Auto Parts",
+      "views": 316482,
+      "duration_s": 231,
+      "upload": "20200219",
+      "match": "Title says 2016-2020 Civic; chapters: drain, filter, refill, oil life reset"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 4 min video with socket, filter wrench and drain pan; includes oil life reset",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket from a stuck old filter, or a loose or over-tight drain plug",
+      "how_bad": "Oil leak that can empty the engine; a ruined pan if over-tightened",
+      "src": [
+       "V8",
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket or wrench (drain plug)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, funnel",
+       "src": [
+        "V8",
+        "S10"
+       ]
+      },
+      {
+       "t": "Jack and stands or ramps",
+       "src": [
+        "S10",
+        "V8"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Oil drain plug",
+       "lbf_ft": 30,
+       "n_m": 40,
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Engine oil, 0W-20 synthetic",
+       "spec": "1.5 L turbo about 3.7 qt with filter; 2.0 L about 4.4 qt (not Honda numbers, check the dipstick)",
+       "src": [
+        "S10",
+        "S12"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (replaces 15400-RTA-003) or equivalent; 15400-PLM-A01 also listed for LX/EX",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Drain plug washer",
+       "spec": "Honda 94109-12000 or equivalent (replace each time)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "No ramps or stands, or you can't dispose of used oil: a quick-lube shop is fine.",
+     "note": "Reset the oil life after (shown in the video). Drain plug torque is from one parts-maker guide; another guide says 29 lbf-ft."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Wheel lug nut and caliper/bracket bolt torque",
+     "why": "no non-video source found; only a forum post and one doubtful 7 lbf-ft figure"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual specs (techinfo.honda.com)",
+     "why": "certificate error, dropped"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Filter 15410-MFJ-D01 from the Motivx guide",
+     "why": "conflicts with Honda Parts Now fitment list"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.0 L (K20C2) specific torque and gap",
+     "why": "no source tied to this engine; only the general aluminum-head range"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "16 in passenger blade",
+     "why": "only a few sources; two charts say 18 in; flagged in parts"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Subtitles for the 2.0 L plug video",
+     "why": "YouTube rate-limited (429), not retried"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plug torque 10.8-14.5 lbf-ft",
+     "why": "only a parts-vendor article, not tied to the 2.0 L; safety spec needs OEM source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g11": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2022 Civic spark plugs (12290-5A2-A02 / -RDF-A01 for LX, Sport; 12290-6A0-A01 for EX, Si, Touring)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2022 Civic oil filter (15400-PLM-A02; -RTA-003 superseded)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2022 Civic engine air filter (17220-5BA-A00 LX/Sport; 17220-64A-A00 EX/Si/Touring)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2022 Civic cabin air filter (80291-TF3-E01, all trims)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2022 Civic battery (31500-TLA-EFB100M, listed as H5EFB)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2022 Civic front brake pad sets (45022-T20-A00; Si 45022-TVC-A51)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Wiper size chart: 2022 Honda Civic (24 in driver, 19 in passenger)",
+     "url": "https://wipersizechart.com/make/honda/civic/2022",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Optima Batteries: 2022 Honda Civic battery (DH5 YellowTop, both engines)",
+     "url": "https://www.optimabatteries.com/experience/blog/2022-honda-civic-battery",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "AHG Auto Service: Honda Civic oil capacity (2022 2.0 L K20C2, 4.4 qt with filter)",
+     "url": "https://www.ahgautoservice.com/how-much-oil-does-a-honda-civic-take",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Kevin's Autos: how much oil a 2022 Civic 1.5 L takes (3.7 qt)",
+     "url": "https://kevinsautos.com/faq/how-much-oil-does-a-22-civic-15-l-take.html",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Honda Parts Now: Civic headlight bulbs (H11 / HB3 listings end at 2021; none for 2022)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "Auxito: 2022 Civic LED bulbs (says all trims have LED headlights; seen in search result)",
+     "url": "https://auxito.com/products/2022-honda-civic-led-bulbs",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Friendly Mechanic: Honda Civic How To Change Engine Air Filter 2022, 2023 2024+",
+     "url": "https://www.youtube.com/watch?v=3B2nxT39bK8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Friendly Mechanic: Honda Civic How To Replace Cabin Air Filter / AC Filter 2022, 2023 2024+",
+     "url": "https://www.youtube.com/watch?v=d-XmGeLzNN4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Friendly Mechanic: Honda Civic How To Replace Front Wipers 2022, 2023 2024+",
+     "url": "https://www.youtube.com/watch?v=tIC-brvJ6ys",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "How It's Fixed: DIY 2016-2026 Honda Civic Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=gBwv6PkxuZ0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "RAD PERFORMANCE: How to Replace Front Brakes on a 2022 Honda Civic 11th Gen | Pads & Rotors",
+     "url": "https://www.youtube.com/watch?v=MCSarNod6tw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2022-2025 HONDA CIVIC 1.5L TURBO, (L15B7) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=esGYMNYfH_4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Metaloop DIY: 2022-24 Honda Civic Oil Change Guide (FE/FL 2.0L K20 11th Generation)",
+     "url": "https://www.youtube.com/watch?v=wW5m3OKhCDI",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "Honda Parts Now: 2022 Civic wiper blades (76620-T20-A01 600 mm driver; 76630-T20-A01 475 mm passenger; 76730-T43-003 300 mm rear, hatchback)",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-civic-wiper_blade.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3B2nxT39bK8",
+      "title": "Honda Civic How To Change Engine Air Filter 2022, 2023 2024+",
+      "channel": "Friendly Mechanic",
+      "views": 68204,
+      "duration_s": 242,
+      "upload": "20231224",
+      "match": "Title and description: 2022 Civic, 17220-5BA-A00, Phillips screwdriver or 5.5 mm socket"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: a 4 minute video with one screwdriver or a 5.5 mm socket",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips or screws not seated, letting unfiltered air in",
+      "how_bad": "A rough idle or a $20 refit",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver, or 5.5 mm socket with ratchet",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.0 L LX / Sport",
+       "spec": "Honda 17220-5BA-A00 or equivalent",
+       "src": [
+        "S3",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 1.5 L turbo EX / Touring, Si",
+       "spec": "Honda 17220-64A-A00 or equivalent",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5BA-A00 air filter",
+     "skip_if": "Nothing here needs a shop. Check the filter fit and housing clips twice.",
+     "note": "Honda Parts Now lists fitment by trim, not engine. The video is a 2.0 L car; EX/Touring filter differs."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "d-XmGeLzNN4",
+      "title": "Honda Civic How To Replace Cabin Air Filter / AC Filter 2022, 2023 2024+",
+      "channel": "Friendly Mechanic",
+      "views": 69055,
+      "duration_s": 182,
+      "upload": "20231204",
+      "match": "Title says 2022-2024+ Civic; description: no tools required"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 3 minute video, no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backward or snapping a glovebox clip",
+      "how_bad": "A $10 clip, or weaker airflow",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all 2022-2025 trims",
+       "spec": "Honda 80291-TF3-E01 or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "Nothing here needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "tIC-brvJ6ys",
+      "title": "Honda Civic How To Replace Front Wipers 2022, 2023 2024+",
+      "channel": "Friendly Mechanic",
+      "views": 78256,
+      "duration_s": 174,
+      "upload": "20231211",
+      "match": "Title says 2022-2024+ Civic; Honda parts 76620-T20-A01 / 76630-T20-A01; no tools"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 3 minute video, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap onto the glass",
+      "how_bad": "A chipped or cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, front",
+       "spec": "24 in driver (600 mm), 19 in passenger (475 mm)",
+       "src": [
+        "S7",
+        "S14"
+       ]
+      },
+      {
+       "p": "Honda wiper blades (optional)",
+       "spec": "76620-T20-A01 (driver) and 76630-T20-A01 (passenger)",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "p": "Rear wiper, hatchback only",
+       "spec": "Honda 76730-T43-003, 300 mm (about 12 in)",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Nothing here needs a shop. Put a towel on the glass first.",
+     "note": "Sizes confirmed by two sources. Rear wiper is hatchback only."
+    },
+    "battery": {
+     "video": {
+      "id": "gBwv6PkxuZ0",
+      "title": "DIY 2016-2026 Honda Civic Battery Replacement",
+      "channel": "How It's Fixed",
+      "views": 52606,
+      "duration_s": 355,
+      "upload": "20250203",
+      "match": "Description lists 2022-2025 Civic"
+     },
+     "video_note": "Video covers 2016-2026, so it is not 11th gen only.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 6 minute video with basic hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong terminal order, or losing radio and window memory",
+      "how_bad": "A short, warning lights or a reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2022-2025 Civic",
+       "spec": "Honda H5EFB, 31500-TLA-EFB100M; Optima DH5 YellowTop is also listed as fitting",
+       "src": [
+        "S5",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H5 battery",
+     "skip_if": "If the car has stop-start or a sensor on the negative post, check the manual or use a shop.",
+     "note": "EFB vs AGM not confirmed by a source. Match the label on your old battery. One site claimed 51R; discounted."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MCSarNod6tw",
+      "title": "How to Replace Front Brakes on a 2022 Honda Civic 11th Gen | Pads & Rotors",
+      "channel": "RAD PERFORMANCE",
+      "views": 5645,
+      "duration_s": 731,
+      "upload": "20260605",
+      "match": "Title says 2022 Civic 11th gen"
+     },
+     "video_note": "Pads and rotors, 12 minute video.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 12 minute pad and rotor job with jack stands and an impact screwdriver",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper or wheel bolts, or pads installed wrong",
+      "how_bad": "Brake failure and a crash. Brakes are safety-critical",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, socket set, impact screwdriver",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, non-Si trims",
+       "spec": "Honda 45022-T20-A00 or equivalent",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pads, Si (6MT)",
+       "spec": "Honda 45022-TVC-A51",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "45022-T20-A00 front brake pads",
+     "skip_if": "If you can't get the torque specs from the Honda manual, use a shop. Brakes are not a guess.",
+     "note": "Rear pads use an electric parking brake service mode; this card covers the front only."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "esGYMNYfH_4",
+      "title": "2022-2025 HONDA CIVIC 1.5L TURBO, (L15B7) Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 5160,
+      "duration_s": 578,
+      "upload": "20241015",
+      "match": "Title says 2022-2025 Civic 1.5 L turbo; 10 mm and 9/16 in sockets, torque wrench, gap tool"
+     },
+     "video_note": "1.5 L turbo only. No 2.0 L 11th gen plug video was checked.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 10 minute video, coils off, plug socket and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or overtightening it",
+      "how_bad": "Damaged head threads; a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 9/16 in sockets with a 6 in extension",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench and gap tool",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.0 L LX / Sport (need 4)",
+       "spec": "NGK DILKAR7H11GS (Honda 12290-RDF-A01) or Denso DXE22H (12290-5A2-A02)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, 1.5 L turbo EX / Touring, Si (need 4)",
+       "spec": "NGK DILKAR8P8SY (Honda 12290-6A0-A01)",
+       "src": [
+        "S1",
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "DILKAR8P8SY spark plug",
+     "skip_if": "If your torque wrench is not calibrated, or the plugs are 100K+ miles old, use a shop.",
+     "note": "Plug torque and gap not found in a non-video source, so they are left out."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "2022-2025 Civic headlights are sealed LED units; no bulb video matches.",
+     "difficulty": 5,
+     "minutes": null,
+     "basis": "S12, S13: no bulb to swap; the assembly is replaced",
+     "risk": {
+      "level": "medium",
+      "what": "Buying H11 or 9005 bulbs that do not fit",
+      "how_bad": "Wasted money",
+      "src": [
+       "S12",
+       "S13"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam, high beam",
+       "spec": "LED, not a user-replaceable bulb (Auxito says LED on all trims)",
+       "src": [
+        "S13",
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "2022 honda civic headlight assembly",
+     "skip_if": "LED headlight out: see a Honda dealer. Only turn, fog and rear bulbs are replaceable.",
+     "note": "Honda owner's manual LED page not read (site blocked). Auxito is a seller claim; Honda Parts Now has no 2022 bulbs. Verify on your trim."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wW5m3OKhCDI",
+      "title": "2022-24 Honda Civic Oil Change Guide (FE/FL 2.0L K20 11th Generation)",
+      "channel": "Metaloop DIY",
+      "views": 87460,
+      "duration_s": 281,
+      "upload": "20230922",
+      "match": "Title says 2022-24 11th gen 2.0 L; tools 17 mm socket, 64 mm filter wrench, stands or ramps"
+     },
+     "video_note": "2.0 L. Friendly Mechanic's 2022 Civic oil video (flCMVFn0Tjw, 27K views) also fits.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: 5 minute video, 17 mm socket, filter wrench, stands or ramps",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading the drain plug, or a double filter gasket",
+      "how_bad": "A stripped oil pan, or a leak",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket and ratchet",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "64 mm oil filter wrench",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Jack stands or ramps, drain pan",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 0W-20 synthetic",
+       "spec": "2.0 L about 4.4 qt; 1.5 L turbo about 3.7 qt, with filter. Confirm in your owner's manual; check the dipstick",
+       "src": [
+        "S10",
+        "S11"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 or equivalent",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you can't safely get under the car, use a shop.",
+     "note": "Drain plug torque, filter torque and washer part number are video-only, so they are left out. Use a new drain plug washer."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket and wheel lug torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug 30 lbf-ft, filter 10 lbf-ft",
+     "why": "video description only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque and gap",
+     "why": "video only"
+    },
+    {
+     "job": "all",
+     "fact": "Honda owner's manual (techinfo.honda.com)",
+     "why": "certificate error, dropped"
+    },
+    {
+     "job": "all",
+     "fact": "AutoZone-style time ratings",
+     "why": "our estimates from video lengths"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug washer part 94109-14000",
+     "why": "video only; not confirmed on Honda Parts Now"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 47 label and Firestone H5 AGM / 680 CCA",
+     "why": "no fetched source; Honda lists H5EFB only, Firestone was a search snippet"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 4
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

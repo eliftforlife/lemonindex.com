@@ -1,0 +1,4506 @@
+{
+ "model": "toyota-highlander",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Toyota Highlander redesigned from the ground up (Toyota newsroom)",
+     "url": "https://pressroom.toyota.com/toyotas-fourth-generation-2020-highlander-redesigned-from-the-ground-up/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2023 Toyota Highlander revs up driving with new turbocharged engine (Toyota newsroom)",
+     "url": "https://pressroom.toyota.com/2023-toyota-highlander-revs-up-driving-with-new-turbocharged-engine/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2022 Toyota Highlander XLE FWD specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2022/specs/424195/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2022 Highlander fuel economy (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2022&year2=2022&make=Toyota&baseModel=Highlander&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "Toyota 2022 Warranty and Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22Highlander/pdf/T-MMS-22Highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S6": {
+     "title": "Toyota 2024 Warranty and Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24Highlander/pdf/T-MMS-24Highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S7": {
+     "title": "Toyota Highlander recalls (Cars.com)",
+     "url": "https://www.cars.com/recalls/toyota-highlander",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Toyota recalls certain MY2021-2024 Highlander vehicles (seat recliner expansion)",
+     "url": "https://pressroom.toyota.com/toyota-recalls-certain-my2021-2024-toyota-highlander-vehicles/",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "IIHS 2022 Toyota Highlander ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/highlander-4-door-suv/2022",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "2022 Toyota Highlander updates include new Hybrid-only Bronze Edition (Toyota newsroom)",
+     "url": "https://pressroom.toyota.com/vehicle/2022-toyota-highlander/",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "L",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6 (2020-22)",
+      "2.4 L turbo 4-cyl (2023)"
+     ],
+     "adds": [
+      "8 seats, 2nd-row bench",
+      "18-inch alloys",
+      "8-inch touchscreen",
+      "LED headlamps"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6 (2020-22)",
+      "2.4 L turbo 4-cyl (2023)",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Blind Spot Monitor",
+      "Power liftgate",
+      "LED fog lamps"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6 (2020-22)",
+      "2.4 L turbo 4-cyl (2023)",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Moonroof",
+      "Heated front seats",
+      "Power front seats",
+      "Roof rails",
+      "Captain's chairs standard (2020; 8-seat bench optional)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "XSE",
+     "years": [
+      2023,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Sport-tuned suspension",
+      "Black 20-inch wheels",
+      "Optional torque-vectoring AWD"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6 (2020-22)",
+      "2.4 L turbo 4-cyl (2023)",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "20-inch alloys",
+      "Heated and ventilated seats",
+      "JBL audio",
+      "Hands-free liftgate"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.5 L V6 (2020-22)",
+      "2.4 L turbo 4-cyl (2023)",
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Panoramic moonroof",
+      "Head-up display",
+      "Heated 2nd-row seats"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Hybrid Bronze Edition",
+     "years": [
+      2022,
+      2023
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L hybrid"
+     ],
+     "adds": [
+      "Captain's chairs standard (7 seats)"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "XLE",
+     "line": "Adds the moonroof, heated front seats and power driver's seat over the LE; captain's chairs standard in 2020 with an 8-seat bench optional.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "pick": "Hybrid",
+     "line": "Toyota rates the hybrid at up to 36 mpg combined versus up to 24 for the gas models; the hybrid is not offered on the 2020 L.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 8,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "suv": 16.0
+    },
+    "rear_legroom_in": {
+     "suv": 41.0
+    },
+    "length_in": {
+     "suv": 194.9
+    },
+    "tow_lbs": 5000,
+    "tow_note": "5,000 lb on the V6 and 2023 turbo gas models; the hybrid is rated 3,500 lb (2023 release)",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1",
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S3"
+     ],
+     "length_in": [
+      "S3"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S2",
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota's fixed schedule: service every 5,000 miles or 6 months, with oil changes at 10,000 miles or 12 months on 0W-20.",
+    "minder_src": [
+     "S5",
+     "S6"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "10,000 mi or 12 months on 0W-20; 5,000 mi or 6 months if you mostly drive under Toyota's listed special conditions (dirt/dusty roads, towing, heavy loads)",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "replace every 30,000 mi per both guides; inspect sooner on dusty roads",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Spark plugs (2022 guide)",
+      "every_mi": 60000,
+      "note": "2022 guide lists 60,000 and 120,000 mi; the guide is not engine-specific",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "job": "Spark plugs (2024 guide, turbo)",
+      "every_mi": 40000,
+      "note": "2024 guide lists 40,000, 80,000 and 120,000 mi",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "job": "Rear differential and transfer case oil (AWD)",
+      "every_mi": 30000,
+      "note": "both guides list replacing it at every 30,000 mi (60,000, 90,000, 120,000 too) on AWD; also at 15,000 mi under towing or heavy loads",
+      "src": [
+       "S5",
+       "S6"
+      ],
+      "every_yr": 3
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": null,
+      "note": "Toyota only says to inspect level and condition at each visit; no replacement interval listed",
+      "src": [
+       "S5",
+       "S6"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Engine coolant replacement",
+      "at_mi": 100000,
+      "src": [
+       "S5",
+       "S6"
+      ],
+      "note": "first at 100,000 mi or 120 months, then every 50,000 mi or 60 months"
+     },
+     {
+      "job": "Turbo intercooler coolant replacement",
+      "at_mi": 100000,
+      "engines": [
+       "2.4 L turbo 4-cyl"
+      ],
+      "src": [
+       "S6"
+      ],
+      "note": "first at 100,000 mi or 120 months, then every 50,000 mi or 60 months"
+     },
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "src": [
+       "S5",
+       "S6"
+      ],
+      "note": "120,000 mi in both guides (2022 guide: 60,000 and 120,000; 2024 guide: 40,000, 80,000, 120,000)"
+     },
+     {
+      "job": "Automatic transmission fluid (towing, heavy loads, or heavy idling/delivery use only)",
+      "at_mi": 60000,
+      "src": [
+       "S5",
+       "S6"
+      ],
+      "note": "listed at 60,000 mi and every 60,000 after, only for those special conditions"
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Second-row seat recliner may not lock",
+      "years": [
+       2021,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "A second-row seatback that does not lock firmly; Toyota's recall (model years 2021-2025) replaces the recliner springs free.",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Third-row center seat belt anchor angle",
+      "years": [
+       2024,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Recall 25V872: the roof anchor may sit at the wrong angle; the dealer fits a new bolt free.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Steering column spiral cable (earlier repair)",
+      "years": [
+       2023,
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Recall 25V040: vehicles whose spiral cable was repaired under earlier recall 23V-480 may need inspection; the dealer inspects and replaces as needed, free.",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (10,000 mi interval; 5W-20 only as a stopgap)",
+      "engines": [],
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Engine coolant",
+      "spec": "Toyota Super Long-Life Coolant or equal ethylene-glycol hybrid organic acid type",
+      "engines": [],
+      "src": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Toyota calls the 2023 Highlander a repeat IIHS Top Safety Pick+ recipient",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Toyota Safety Sense 2.0 standard on every 2020 trim (2.5+ on the 2023 models)",
+     "years": [
+      2020,
+      2020
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "line": "Hybrid rated up to 36 mpg combined by Toyota; the V6 up to 24",
+     "years": [
+      2020,
+      2023
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS rates LATCH ease of use Good, and headlights Good on Platinum",
+     "years": [
+      2020,
+      2025
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain or belt per engine",
+     "why": "no source states it for the V6, turbo or hybrid; cam_drive left empty"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "only the IIHS ease-of-use rating found, no position count"
+    },
+    {
+     "fact": "NHTSA 5-star ratings and complaint data",
+     "why": "nhtsa.gov returned 403, dropped"
+    },
+    {
+     "fact": "Edmunds specs and reviews",
+     "why": "edmunds.com returned 403, dropped"
+    },
+    {
+     "fact": "Trim lineup and engines for 2024-2025",
+     "why": "no 2024/25 release read; trim years cover the sourced 2020-2023 only"
+    },
+    {
+     "fact": "Hybrid spark plug and fluid intervals",
+     "why": "guides are not engine-specific; plug intervals differ between the 2022 (60k) and 2024 (40k) guides"
+    },
+    {
+     "fact": "IIHS Top Safety Pick award by year",
+     "why": "IIHS page does not state award years; only Toyota's 2023 release claims TSP+"
+    },
+    {
+     "fact": "Per-trim price premiums",
+     "why": "no MSRP table read"
+    },
+    {
+     "fact": "Third-row legroom (28 in)",
+     "why": "only on a Cars.com page for one trim; not put in fit"
+    },
+    {
+     "fact": "Front bumper cover recall (2020-2023)",
+     "why": "campaign number not found"
+    },
+    {
+     "fact": "Reliability verdicts",
+     "why": "Consumer Reports is paywalled"
+    },
+    {
+     "fact": "Instrument panel software recall 25V595 for Highlander",
+     "why": "Cars.com page does not state Highlander model years; removed"
+    },
+    {
+     "fact": "XSE twin exhaust tip; Limited perforated leather; Platinum Bird's Eye camera; Bronze Edition wheels/outlets/12.3-inch screen",
+     "why": "not found on the cited pages"
+    },
+    {
+     "fact": "Toyota Safety Sense 2.0 on every 2020-2023 trim",
+     "why": "2023 release says Toyota Safety Sense 2.5+; praise limited to 2020"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 6,
+    "fixed": 9
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Highlander and Highlander Hybrid press release (Toyota USA Newsroom)",
+     "url": "https://pressroom.toyota.com/2017-toyota-highlander-highlander-hybrid-more/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2016 Highlander Warranty & Maintenance Guide (Toyota)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-16Highlander/pdf/T-MMS-16Highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2014 Toyota Highlander research page (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2014/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2017 Toyota Highlander research page (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2017/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "IIHS Highlander 2014-2019 ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/highlander-4-door-suv/2017",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Toyota recall 20TA02 / NHTSA 20V-012 dealer notice (low-pressure fuel pump)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCMN-20V012-7781.pdf",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "2014-2019 Highlander reliability, recalls and complaints (The Weekly Driver, cites NHTSA)",
+     "url": "https://theweeklydriver.com/reliability/toyota/highlander/2014-2019/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Toyota Highlander timing belt or chain (timingbeltinfo.com)",
+     "url": "https://www.timingbeltinfo.com/toyota-highlander",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "2016 Toyota Highlander specs (CarBuzz)",
+     "url": "https://carbuzz.com/cars/toyota/highlander/2016/specs-and-trims/",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.7 L 4-cyl",
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Backup camera",
+      "Bluetooth",
+      "6.1-in touchscreen"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "LE Plus",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Power liftgate",
+      "8-in screen (2017+)",
+      "3-zone climate"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Leather",
+      "Heated front seats",
+      "Moonroof",
+      "Navigation",
+      "Push-button start"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2017,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "19-in wheels",
+      "Sport-tuned suspension",
+      "Dark trim",
+      "7 seats"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Ventilated front seats",
+      "JBL audio",
+      "Rear parking sonar",
+      "Memory driver seat"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Limited Platinum",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Bird's-eye camera",
+      "Panoramic moonroof",
+      "Heated steering wheel"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Hybrid (LE, XLE, Limited, Limited Platinum)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6 hybrid"
+     ],
+     "adds": [
+      "AWD standard",
+      "3,500 lb tow rating (2014)"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "XLE",
+     "line": "Adds leather, heated front seats, moonroof, navigation and push-button start over the LE Plus",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "2017 or newer",
+     "line": "Toyota Safety Sense P (auto braking) is standard on the 2017 Highlander, and IIHS rates its front crash prevention Superior for 2017-19",
+     "src": [
+      "S1",
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 8,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 13.8
+    },
+    "rear_legroom_in": {
+     "suv": 38.4
+    },
+    "length_in": {
+     "suv": 192.5
+    },
+    "tow_lbs": 5000,
+    "tow_note": "5,000 lb on V6 with the tow package; 2014 V6 LE/LE Plus 2,000 lb, 4-cyl 1,500 lb, hybrid 3,500 lb",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1",
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S9"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S3"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in Toyota's guide: oil and filter every 10,000 mi or 12 months on 0W-20, reset the MAINT REQD light",
+    "minder_src": [
+     "S2"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.7 L 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "no timing service listed; reference sites say chain-driven",
+      "src": [
+       "S2",
+       "S8"
+      ]
+     },
+     {
+      "engine": "3.5 L V6",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "no timing service listed; reference sites say chain-driven",
+      "src": [
+       "S2",
+       "S8"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "on 0W-20; every 5,000 mi or 6 months if towing, dusty or short trips",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "inspect sooner on dirt or dusty roads",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Engine coolant (first replacement)",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "Toyota Super Long-Life coolant; then every 50,000 mi / 5 yr",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Automatic transmission and differential oil",
+      "every_mi": 60000,
+      "note": "replace at 60,000 mi only if towing, car-top carrier or heavy loading; otherwise inspect at the listed visits",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [],
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "at_mi": 100000,
+      "engines": [],
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Low-pressure fuel pump can fail and stall the engine",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Warning lights or messages, a rough-running engine or a stall that may not restart; run the VIN for recall 20V-012 (Toyota says the fix is a free new pump)",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Fuel delivery pipe may leak in the engine bay",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Fuel smell near the engine; check the VIN for recall 14V-576",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Power steering control unit may fail",
+      "years": [
+       2015,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Loss of power assist or steering warning light; check the VIN for recall 15V-144",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Brake booster vacuum pump may lose brake assist",
+      "years": [
+       2018,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Hard brake pedal or brake warning; check the VIN for recall 18V-211",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Third-row middle belt anchor may not be secured",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Check the belt anchor at the floor; run the VIN for recall 14V-051",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Transmission is the top owner complaint",
+      "years": [
+       2014,
+       2019
+      ],
+      "engines": [
+       "3.5 L V6"
+      ],
+      "watch_for": "Rough or late shifts on a test drive; owner complaints, not a confirmed defect",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20; if unavailable 5W-20 mineral oil may be used but change at 5,000 mi or 6 months",
+      "engines": [],
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Engine coolant",
+      "spec": "Toyota Super Long-Life or similar non-silicate, non-amine, non-borate ethylene glycol",
+      "engines": [],
+      "src": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Good in moderate overlap, side and roof tests",
+     "years": [
+      2014,
+      2019
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Good small overlap on the driver side",
+     "years": [
+      2016,
+      2019
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Superior front crash prevention (vehicle to vehicle)",
+     "years": [
+      2017,
+      2019
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Toyota Safety Sense P standard on the 2017 Highlander (Toyota does not break out trims)",
+     "years": [
+      2017,
+      2019
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate the 2014 4.6 of 5 with 92% recommending it",
+     "years": [
+      2014,
+      2014
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "LATCH positions",
+     "why": "no owner's manual text found; IIHS rates LATCH ease Good for 2017-19 only"
+    },
+    {
+     "fact": "Brake fluid interval",
+     "why": "not listed in Toyota's 2016 guide"
+    },
+    {
+     "fact": "Maintenance schedule for 2014-2015 and 2017-2019",
+     "why": "only the 2016 Toyota guide opened; assumed the same, check your year"
+    },
+    {
+     "fact": "Timing chain confirmation from Toyota",
+     "why": "Toyota's schedule lists no timing service; chain claim rests on reference sites"
+    },
+    {
+     "fact": "Recalls 14V-051, 14V-576, 15V-144, 18V-211 from NHTSA itself",
+     "why": "only seen on a reference page; verify by VIN"
+    },
+    {
+     "fact": "Recall 20V-682 scope",
+     "why": "sources disagreed on what it covers"
+    },
+    {
+     "fact": "Rear legroom from Toyota",
+     "why": "only third-party sites list 38.4 in (second row)"
+    },
+    {
+     "fact": "Oil consumption, hybrid battery problems",
+     "why": "no sourced data beyond a few owner complaints"
+    },
+    {
+     "fact": "Price premiums between trims",
+     "why": "no sourced MSRP"
+    },
+    {
+     "fact": "IIHS Top Safety Pick years",
+     "why": "page did not state which years"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota Highlander brochure and specifications (Toyota)",
+     "url": "https://cdn.dealereprocess.org/cdn/brochures/toyota/2011-highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2013 Toyota Highlander brochure and specifications (Toyota)",
+     "url": "https://cdn.dealereprocess.org/cdn/brochures/toyota/2013-highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2008 Toyota Highlander eBrochure (Toyota)",
+     "url": "https://cdn.dealereprocess.org/cdn/brochures/toyota/2008-highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "Toyota 2011 Highlander Warranty and Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Highlander/pdf/T-MMS-11Highlander.pdf",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "IIHS ratings: 2010 Toyota Highlander",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/highlander-4-door-suv/2010",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS ratings: 2012 Toyota Highlander (crash ratings apply 2008-13)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/highlander-4-door-suv/2012",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls: 2010 Toyota Highlander",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2010",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls: 2012 Toyota Highlander",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2012",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls: 2008 Toyota Highlander",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2008",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA 5-Star ratings: 2011 Toyota Highlander FWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/450",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "Cars.com: 2009 Toyota Highlander trims",
+     "url": "https://www.cars.com/research/toyota-highlander-2009/trims/",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "Cars.com: 2010 Toyota Highlander trims",
+     "url": "https://www.cars.com/research/toyota-highlander-2010/trims/",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "Cars.com: 2011 Toyota Highlander trims",
+     "url": "https://www.cars.com/research/toyota-highlander-2011/trims/",
+     "kind": "review"
+    },
+    "S14": {
+     "title": "The Auto Channel: 2011 Toyota Highlander review",
+     "url": "https://www.theautochannel.com/news/2011/05/12/532297-heels-wheels-2011-toyota-highlander-review.html",
+     "kind": "review"
+    },
+    "S15": {
+     "title": "Wikipedia: Toyota GR engine (2GR-FE timing chain)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_GR_engine",
+     "kind": "reference"
+    },
+    "S16": {
+     "title": "Wikipedia: Toyota AR engine (1AR-FE timing chain)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_AR_engine",
+     "kind": "reference"
+    },
+    "S17": {
+     "title": "Cars.com: 2012 Toyota Highlander trims",
+     "url": "https://www.cars.com/research/toyota-highlander-2012/trims/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base (Highlander)",
+     "years": [
+      2008,
+      2013
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6",
+      "2.7 L 4-cyl (2009+)"
+     ],
+     "adds": [
+      "7 seats",
+      "17-in alloys",
+      "Center Stow seat"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S11"
+     ]
+    },
+    {
+     "name": "Plus",
+     "years": [
+      2013,
+      2013
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6",
+      "2.7 L 4-cyl"
+     ],
+     "adds": [
+      "Backup camera",
+      "Driver lumbar support",
+      "Heated mirrors",
+      "Easy-clean fabric"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2008,
+      2010
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "Sport-tuned suspension",
+      "Sport rear spoiler"
+     ],
+     "src": [
+      "S3",
+      "S12"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6",
+      "2.7 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Power liftgate",
+      "Moonroof",
+      "Heated front seats"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S12"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2008,
+      2013
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6"
+     ],
+     "adds": [
+      "19-in alloys",
+      "3-zone climate",
+      "Smart Key, push start",
+      "Power driver thigh support"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Hybrid / Hybrid Limited",
+     "years": [
+      2008,
+      2013
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "3.5 L V6 hybrid (2011-13)"
+     ],
+     "adds": [
+      "280 hp system",
+      "28 mpg city and highway",
+      "Electronic on-demand 4WD",
+      "3,500 lb tow"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "SE",
+     "line": "Adds leather, moonroof, heated front seats and a power liftgate over the base model",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "2.7 L 4-cyl",
+     "line": "Rated 20/25 mpg vs 18/24 for the V6, but tows only 1,500 lb and is front-drive only",
+     "src": [
+      "S1",
+      "S14"
+     ]
+    },
+    {
+     "pick": "Limited",
+     "line": "A 2011 review's test Limited had heated front seats and a power liftgate standard; with navigation, towing package and carpet system it came to $39,600",
+     "src": [
+      "S14"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 7,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 95.4
+    },
+    "rear_legroom_in": {
+     "suv": 38.3
+    },
+    "length_in": {
+     "suv": 188.4
+    },
+    "tow_lbs": 5000,
+    "tow_note": "V6 with the towing prep package is 5,000 lb. The 4-cyl is 1,500 lb, or 3,500 lb with its prep package (2011). Hybrid 3,500 lb.",
+    "awd": true,
+    "latch": "Lower anchors and tethers on the two outboard second-row seats",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed Toyota schedule: service every 5,000 miles or 6 months; the MAINT REQD light resets after each service. V6 on 0W-20 may go 10,000 miles or 12 months.",
+    "minder_src": [
+     "S4"
+    ],
+    "cam_drive": [
+     {
+      "engine": "3.5 L V6",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Toyota's schedule lists no timing item through 120,000 miles",
+      "src": [
+       "S4",
+       "S15"
+      ]
+     },
+     {
+      "engine": "2.7 L 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Toyota's schedule lists no timing item through 120,000 miles",
+      "src": [
+       "S4",
+       "S16"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter, V6 on 0W-20",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "5,000 mi / 6 mo if towing, short trips in the cold or dusty roads",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine oil and filter, 2.7 L 4-cyl",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "note": "Toyota's 4-cyl schedule is the non-synthetic 5,000 mi / 6 mo one",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "3.5 L V6 needs the Denso FK20HR11 plug or equivalent",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Drive belts, inspect",
+      "every_mi": 15000,
+      "note": "first check at 60,000 mi, then every 15,000",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Rear differential and transfer case oil (4WD), replace only if towing",
+      "every_mi": null,
+      "note": "inspected every 15,000 mi; replace at each 15,000 mi service when towing, using a car-top carrier or heavy loading",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Automatic transmission and front differential fluid, replace only if towing",
+      "every_mi": null,
+      "note": "inspected every 30,000 mi; replace at 60,000 and 120,000 mi when towing, using a car-top carrier or heavy loading",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Spark plugs (all engines)",
+      "at_mi": 120000,
+      "engines": [
+       "3.5 L V6",
+       "2.7 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Accelerator pedal can stick on a loose floor mat",
+      "years": [
+       2008,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Pedal feels trapped or returns slowly; check the driver's mat is the right one and hooked in",
+      "src": [
+       "S7",
+       "S9"
+      ]
+     },
+     {
+      "what": "Accelerator pedal can feel stiff or stick",
+      "years": [
+       2010,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Pedal slow to return or stuck partly pressed, worse with condensation",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Driver airbag cable can wear in the steering column",
+      "years": [
+       2008,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Airbag warning light on; recall 14V168 covers it",
+      "src": [
+       "S7",
+       "S9"
+      ]
+     },
+     {
+      "what": "Power window master switch can overheat",
+      "years": [
+       2008,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Window switch gets hot or smells; recalls 12V491 and 15V689",
+      "src": [
+       "S7",
+       "S9"
+      ]
+     },
+     {
+      "what": "Accessory (add-on) seat heater wiring can short",
+      "years": [
+       2008,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Dealer-fitted or aftermarket seat heater fault or burning smell; recalls 14V743 and 16V396",
+      "src": [
+       "S7",
+       "S9"
+      ]
+     },
+     {
+      "what": "Rollover sensors can set off curtain airbags",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Check recall 11V245 was done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Third-row belt may not lock a child seat",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Rear-facing seat loose in the third row; recall 08V181",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Passenger airbag sensor may be off after accessory fitting",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Seat covers, seat heaters or DVD added; recall 13V014 re-checks it",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (V6 10,000 mi interval is based on 0W-20)",
+      "engines": [
+       "3.5 L V6"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life Coolant or equal non-silicate, non-amine, non-borate ethylene glycol",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Good in front, side, roof and head restraint tests",
+     "years": [
+      2008,
+      2013
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "line": "NHTSA 5 stars in the side crash test (2011 FWD)",
+     "years": [
+      2011,
+      2011
+     ],
+     "src": [
+      "S10"
+     ]
+    },
+    {
+     "line": "95.4 cu ft of cargo room with the seats folded",
+     "years": [
+      2008,
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Hybrid rated 28 mpg city and highway",
+     "years": [
+      2011,
+      2013
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain type from a Toyota document",
+     "why": "Toyota's guide shows no timing service but never says chain; chain is from Wikipedia only"
+    },
+    {
+     "fact": "Engine oil grade for the 2.7 L 4-cyl",
+     "why": "guide says see the owner's manual; manual not found"
+    },
+    {
+     "fact": "Coolant and brake fluid replacement intervals",
+     "why": "Toyota's guide only inspects coolant and lists no brake fluid service"
+    },
+    {
+     "fact": "Hybrid maintenance schedule",
+     "why": "Toyota's hybrid guide PDF returned 403, dropped"
+    },
+    {
+     "fact": "2008-2010 Hybrid engine (3.3 L or 3.5 L)",
+     "why": "no Toyota source opened; only the 2011 brochure's 3.5 L V6 hybrid is sourced"
+    },
+    {
+     "fact": "Edmunds and other review verdicts",
+     "why": "Edmunds returned 403; only one review opened"
+    },
+    {
+     "fact": "Known engine leaks (3.5 L timing cover, water pumps)",
+     "why": "only owner-forum and parts-seller sources, not reliable enough"
+    },
+    {
+     "fact": "2012 Base trim and exact start years of Plus and SE",
+     "why": "Cars.com 2012 lists SE and Limited only; 2011 and 2013 brochures show Base"
+    },
+    {
+     "fact": "Exact 2009-2010 trim features",
+     "why": "only the 2008 brochure and Cars.com trim lists opened"
+    },
+    {
+     "fact": "2013 4-cyl 3,500 lb towing package",
+     "why": "2013 brochure shows 1,500 lb only; 3,500 lb is from the 2011 brochure"
+    },
+    {
+     "fact": "IIHS Top Safety Pick, per a 2011 review",
+     "why": "IIHS ratings page for 2008-13 does not confirm the award; only a loosely written review says it"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation",
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Toyota Highlander specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2007/specs/285160",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2007 Toyota Highlander what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2007-toyota-highlander-whats-new-1420687171474",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2001 Toyota Highlander specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2001/specs/6848",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2004 Toyota Highlander review (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-highlander-2004/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "IIHS 2005 Toyota Highlander ratings (apply 2001-07)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/highlander-4-door-suv/2005",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Toyota Highlander 2001-2007 common problems and maintenance (Samarins)",
+     "url": "https://www.samarins.com/reviews/highlander.html",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "Toyota broadens sludge-repair program (Automotive News, 2002, via autosafety.org)",
+     "url": "https://autosafety.org/toyota-broadens-sludge-repair-program",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2002 Highlander (02V208, 04V181)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2002",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2004 Highlander (06V253, 10V499, 11V112, 11V539)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2004",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2007 Highlander (14V743)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=highlander&modelYear=2007",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2001,
+      2007
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.0 L V6 (2001-03)",
+      "3.3 L V6 (2004-07)"
+     ],
+     "adds": [
+      "FWD or AWD",
+      "Third row optional (2004 on)"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S2"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2001,
+      2007
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "V6"
+     ],
+     "adds": [
+      "V6 with third row (2004)",
+      "Standard stability control (2004)"
+     ],
+     "src": [
+      "S4",
+      "S2"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2007,
+      2007
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.3 L V6"
+     ],
+     "adds": [
+      "Listed as its own 2007 trim"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2006,
+      2007
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "3.3 L V6 + electric motor"
+     ],
+     "adds": [
+      "268 hp combined",
+      "CVT",
+      "AWD adds rear electric motor"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Limited",
+     "line": "Stability control was standard on the 2004 Limited; side airbags were extra even there",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "pick": "2007 model",
+     "line": "2007 made side-impact airbags (front) and side curtain airbags (first two rows) standard, plus a mild exterior update",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 39.7
+    },
+    "rear_legroom_in": {
+     "SUV": 36
+    },
+    "length_in": {
+     "SUV": 184.6
+    },
+    "tow_lbs": 3500,
+    "tow_note": "2001 V6 4WD listing: 3,500 lb with a weight-distributing hitch, 2,000 lb with a dead-weight hitch. The 2007 listing shows only 2,000 lb (dead-weight hitch); check the owner's manual for your year and engine. 7 seats with the optional third row from 2004",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1",
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S3"
+     ],
+     "awd": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Toyota's maintenance schedule in the owner's manual (no readable Toyota schedule PDF found for this generation)",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "no scheduled replacement",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "engine": "3.0 L and 3.3 L V6",
+      "type": "belt",
+      "interval_mi": 90000,
+      "interval_yr": 6,
+      "note": "Toyota FAQ as quoted by Samarins: replace every 90,000 miles or 6 years, whichever comes first; Samarins prices the belt with the water pump",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [
+     {
+      "job": "Timing belt + water pump (V6)",
+      "at_mi": 90000,
+      "engines": [
+       "3.0 L V6",
+       "3.3 L V6"
+      ],
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Oil sludge in early 3.0 L V6",
+      "years": [
+       2001,
+       2001
+      ],
+      "engines": [
+       "3.0 L V6"
+      ],
+      "watch_for": "Toyota's 2002 program covered Highlanders built Nov 2000 to Jul 2001 for 8 years from purchase, so it has expired; Samarins says lack of oil changes could sludge 2001-02 V6s. Ask for oil change records",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Fuel tank vent hose clamp recall",
+      "years": [
+       2002,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Recall 02V208: clamp could break the vapor valve in a hard frontal crash; check it was done",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Rear door child lock lever recall",
+      "years": [
+       2002,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Recall 04V181: a hard door slam could unlock the child lock; dealers shorten the lever",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Floor cover can snag the gas pedal",
+      "years": [
+       2004,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Recalls 06V253 and 11V112: carpet or console cover clips can hold the accelerator pedal down",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Brake master cylinder seal leak",
+      "years": [
+       2004,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Recall 10V499: replacement brake fluid lacking polymers can dry the master cylinder rear seal, leaking into the booster and changing pedal feel; check it was done",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Crankshaft pulley can separate",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [
+       "3.3 L V6"
+      ],
+      "watch_for": "Recall 11V539 (builds Jun 2004 to Mar 2005): noise, battery light, loose power steering belt",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Water pump failures reported",
+      "years": [
+       2006,
+       2007
+      ],
+      "engines": [
+       "3.3 L V6"
+      ],
+      "watch_for": "Coolant leak or overheating; Samarins notes several reports on 2006-07 models and prices the pump with the timing belt job",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Front seat heater wiring recall",
+      "years": [
+       2007,
+       2007
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V743: seat cushion compression can damage seat heater wiring, risking a short and burn; check it was done",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil (all engines 2001-06; V6 in 2007)",
+      "spec": "5W-30",
+      "engines": [
+       "2.4 L 4-cyl",
+       "3.0 L V6",
+       "3.3 L V6"
+      ],
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Engine oil (2007 4-cyl only)",
+      "spec": "5W-20 or 0W-20",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S6"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS rated the frontal crash test Good, covering 2001-2007",
+     "years": [
+      2001,
+      2007
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Cars.com owners rated the 2004 4.6 of 5 for reliability and comfort",
+     "years": [
+      2004,
+      2004
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Reviewers praised the smooth ride and easy handling",
+     "years": [
+      2007,
+      2007
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "2007 added standard safety equipment and a mild refresh",
+     "years": [
+      2007,
+      2007
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Toyota maintenance PDF (oil, plugs, fluids intervals)",
+     "why": "assets.sia.toyota.com returned 403; archive.org 2001 schedule was unreadable"
+    },
+    {
+     "fact": "Spark plug, coolant, ATF, brake fluid intervals",
+     "why": "no readable source"
+    },
+    {
+     "fact": "Pressroom spec sheet",
+     "why": "pressroom.toyota.com returned 404"
+    },
+    {
+     "fact": "IIHS side and roof ratings; NHTSA star ratings",
+     "why": "IIHS page lacks them; nhtsa.gov 403"
+    },
+    {
+     "fact": "What the 2007 Sport trim adds",
+     "why": "only listed by name in Cars.com"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS head restraint ratings, 2001-07 front seats",
+     "why": "Marginal or Poor depending on seat; not placed in a section"
+    },
+    {
+     "fact": "Towing for 2007",
+     "why": "2007 Cars.com lists only a 2,000 lb dead-weight hitch; Wikipedia says 3,500 lb AWD, not used"
+    },
+    {
+     "fact": "V6 horsepower: 220 (3.0 L), 230 (2004 3.3 L), 215 (2007 per Cars.com)",
+     "why": "2007 figure conflicts with 2004; left out of trims"
+    },
+    {
+     "fact": "Timing belt interval conflict",
+     "why": "Autodoc lists 70,000 km; kept Toyota FAQ 90,000 mi / 6 yr via Samarins"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 9
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2005 Highlander spark plugs (90919-01210 / 90919-01237, all engines)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2005 Highlander oil filter (90915-20003 / 90915-10004)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2005 Highlander engine air filter (17801-20040, all engines)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2005 Highlander cabin air filter (87139-48020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2005 Highlander battery (28800-64132, size 80D26L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2005 Highlander wiper blades (28.1 in driver, 20.9 in passenger, 15.4 in rear)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Boslla bulb size chart: 2001-2007 Highlander (low 9006, high 9005)",
+     "url": "https://www.boslla.com/?p=106663",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2005 Highlander headlamp bulbs (90981-13046 / 90981-13047)",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-highlander-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "CarCareKiosk: 2005 Highlander 3.3L oil change (owner manual sets the oil grade; belt trick for filter)",
+     "url": "https://www.carcarekiosk.com/video/2005_Toyota_Highlander_3.3L_V6/oil/change_oil_and_oil_filter",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "2CarPros: air filter Highlander V6 2001-2007 (video + description)",
+     "url": "https://www.youtube.com/watch?v=rQHgsbLykio",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: cabin air filter 00-07 Highlander (video + description)",
+     "url": "https://www.youtube.com/watch?v=sRhEaKPY7Ss",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: wiper blades 00-07 Highlander (video + description)",
+     "url": "https://www.youtube.com/watch?v=w3Dc6WXsPP0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "2CarPros: battery Highlander V6 2001-2007 (video + description, 10 mm)",
+     "url": "https://www.youtube.com/watch?v=6ICVHELnTH0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2001-2007 Highlander (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=LBStz93sQ0I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "2CarPros: spark plugs Highlander V6 2000-2007 (video + description)",
+     "url": "https://www.youtube.com/watch?v=tdnB4jaGSig",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "ReichpoloTech: headlight bulbs 1st-gen Highlander 2001-2007 (video + description)",
+     "url": "https://www.youtube.com/watch?v=BwdQ5ayBWeE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: oil and filter Highlander V6 2001-2007 (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=q8OgZXghTYQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rQHgsbLykio",
+      "title": "How to Replace the Air Filter Toyota Highlander V6 2001-2007 - NO TOOLS NEEDED",
+      "channel": "2CarPros",
+      "views": 16556,
+      "duration_s": 162,
+      "upload": "20180623",
+      "match": "Title says Highlander V6 2001-2007"
+     },
+     "video_note": "Video covers the V6 (3.0L/3.3L); the 2.4L 4-cyl in 2001-2003 is not shown.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V1: the video is 162 s and says no tools are needed",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air gets in; reclip it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video title says none needed)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, all engines listed",
+       "spec": "Toyota 17801-20040",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-20040 air filter",
+     "skip_if": "The box is cracked or the filter is oily or wet; have a shop find out why.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "sRhEaKPY7Ss",
+      "title": "How to Replace Cabin Air Filter 00-07 Toyota Highlander",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 58397,
+      "duration_s": 149,
+      "upload": "20180314",
+      "match": "Title says 00-07 Highlander (2001-2007 inside range)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: the video is about 2.5 minutes; we allow more for a first try",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a plastic clip or cover tab on the way in",
+      "how_bad": "A cheap clip; the job still works",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video; sizes not stated in the description)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter element",
+       "spec": "Toyota 87139-48020 (fits 2.4L, 3.0L and 3.3L)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "87139-48020 cabin air filter",
+     "skip_if": "The filter housing is cracked or full of leaves and nests.",
+     "note": "The Toyota page also lists 88508-48020, the whole filter assembly; the element is usually all you need."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "w3Dc6WXsPP0",
+      "title": "How to Replace Wiper Blades 00-07 Toyota Highlander",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 48159,
+      "duration_s": 98,
+      "upload": "20180321",
+      "match": "Title says 00-07 Highlander (2001-2007 inside range)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in 98 s",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "About 28 in (Toyota 85222-48040 is listed at 28.1 in)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "About 21 in (Toyota 85212-48040 is listed at 20.9 in)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "About 15 in (Toyota 85242-48020 is listed at 15.4 in)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 21 inch wiper blades",
+     "skip_if": "Rarely; just hold the arm so it cannot slap the glass.",
+     "note": "Toyota lists sizes without saying which dimension is length; sizes here are rounded."
+    },
+    "battery": {
+     "video": {
+      "id": "6ICVHELnTH0",
+      "title": "Battery Replacement Toyota Highlander V6 2001-2007 - WITH ONE TOOL!",
+      "channel": "2CarPros",
+      "views": 23165,
+      "duration_s": 299,
+      "upload": "20201017",
+      "match": "Title says Highlander V6 2001-2007"
+     },
+     "video_note": "Video covers the V6; the 2.4L battery is likely the same but not shown.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: about 5 minutes with one 10 mm socket or wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the positive terminal to metal, or reversing the cables",
+      "how_bad": "Sparks or blown fuses; radio and clock settings may reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket or wrench",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Toyota 28800-64132, size 80D26L (check the fit on yours)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "80D26L battery",
+     "skip_if": "The battery is swollen or leaking; let a shop handle it.",
+     "note": "Hybrid models use a different battery setup; this card is for gas models. Check fit by VIN."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LBStz93sQ0I",
+      "title": "How to Replace Front Brakes 2001-2007 Toyota Highlander",
+      "channel": "TRQ",
+      "views": 27938,
+      "duration_s": 751,
+      "upload": "20220527",
+      "match": "Title says 2001-2007 Highlander"
+     },
+     "video_note": "Front pads and rotors only; rear brakes are a different video.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 12.5 min on camera with a jack, stands, and lug and caliper sockets; first timers take longer",
+     "risk": {
+      "level": "high",
+      "what": "Pads in wrong, a caliper bolt left loose, or driving before pumping the pedal",
+      "how_bad": "Brake failure or a crash",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, lug wrench, sockets and pliers (video uses 21, 17 and 14 mm)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match by VIN; exact pad number not sourced here",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "This is your first brake job, or the pedal feels soft; use a shop.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "tdnB4jaGSig",
+      "title": "How to Replace Spark Plugs Toyota Highlander V6 2000-2007",
+      "channel": "2CarPros",
+      "views": 278806,
+      "duration_s": 1593,
+      "upload": "20190406",
+      "match": "Title says Highlander V6 2000-2007"
+     },
+     "video_note": "V6 only; no matching video found for the 2.4L 4-cyl.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "V6: 26 min video; the description says it takes a large sum of patience and time",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading or stripping a plug in the aluminum head, or breaking a coil connector",
+      "how_bad": "A cylinder head repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket, ratchet, anti-seize and a gap tool (video description mentions anti-seize and gapping)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, all engines listed",
+       "spec": "Toyota 90919-01210 or 90919-01237 (the page shows quantity 4 for 90919-01237)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs",
+     "skip_if": "Plugs have not been out in 100K+ miles; a seized plug can strip the head.",
+     "note": "The part page lists the same plugs for all three engines and gives no gap or V6 plug count."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "BwdQ5ayBWeE",
+      "title": "How to Replace Toyota Highlander Headlight Bulbs. High Beam and Low Beam Bulbs.",
+      "channel": "ReichpoloTech",
+      "views": 45274,
+      "duration_s": 274,
+      "upload": "20210802",
+      "match": "Description: first-gen Highlander 2001-2007, all trims use the same bulbs"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video covers both bulbs in about 4.5 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "The bulb burns out early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video; none named in the description)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "9006",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9006 9005 headlight bulb",
+     "skip_if": "A new bulb is dim or dies fast; have the socket and wiring checked.",
+     "note": "Toyota lists headlamp bulbs 90981-13046 and 90981-13047 without saying which beam."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "q8OgZXghTYQ",
+      "title": "How to Change Oil and Filter Toyota Highlander V6 2001-2007",
+      "channel": "2CarPros",
+      "views": 58998,
+      "duration_s": 594,
+      "upload": "20180616",
+      "match": "Title says Highlander V6 2001-2007"
+     },
+     "video_note": "Video covers the V6; the 2.4L is similar but not shown.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: about 10 min on camera; you need a way under the car",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightened drain plug, loose filter, or an old gasket stuck on the engine",
+      "how_bad": "A stripped pan or an oil leak",
+      "src": [
+       "V8",
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket set, oil filter wrench, drain pan, jack stands if too low (video uses a 14 mm socket)",
+       "src": [
+        "V8",
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-20003 (all engines) or 90915-10004 (2.4L, 3.0L, 3.3L)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "Grade from the owner manual; fill to the dipstick mark",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20003 oil filter",
+     "skip_if": "You have no safe way under the car, or the drain plug is stuck.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "oil capacity per engine",
+     "why": "web sources disagreed (4.5 to 6.0 qt); no manual loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "lug and caliper bolt torque",
+     "why": "stated only in a video"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "stated only in a video"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "gap, plug torque, 2.4L video",
+     "why": "no source loaded; Toyota PDF and manualowl blocked"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part numbers",
+     "why": "parts page 404"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "6 plugs on V6s",
+     "why": "parts page only states quantity 4; V6 count not sourced"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2010 Highlander spark plugs (90919-01247 / -01233 / -01210; 3.5L V6 and 2.7L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2010 Highlander oil filter (04152-31090 element kit / 90915-20003)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2010 Highlander engine air filter (17801-20040, -0H010, -20050, -0H020, -31140)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2010 Highlander cabin air filter (87139-50060 / 87139-52020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2010 Highlander car batteries (28800-64132 note 80D26L, 28800-20060 note 55B24L(S), 28800-31290)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2010 Highlander brake pad set (front 04465-48150 / 04465-0E010; rear 04466-48120 / 04466-0E020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-highlander-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Toyota Highlander wiper sizes 2008-2013 (26 in driver, 20 in passenger, 12 in rear)",
+     "url": "https://autopadre.com/wiper-size/toyota-highlander",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoFiles: Toyota Highlander bulb size (2008-2010 9003 high/low; 2011-2013 H11 low, 9005 high)",
+     "url": "https://autofiles.com/bulb-size/toyota/highlander/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "YouCanIC: Highlander 2008-2013 specs (0W-20, 4.6 qt 2.7L / 6.4 qt 3.5L, drain plug 30 lbf-ft, plug gap 0.044 in)",
+     "url": "https://www.youcanic.com/vehicles/toyota/highlander/2008-2013-2/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoFiles: Toyota Highlander oil capacity and type 2008-2013 (3.5L 6.4 qt; 2008-09 listed 5W-30, 2010-13 0W-20)",
+     "url": "https://autofiles.com/oil-capacity/toyota/highlander/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Toyota 2008 Highlander owner's manual, specifications: Denso FK20HR11 plug, gap 0.043 in, do not adjust (read from search excerpt; page blocked)",
+     "url": "https://www.manualowl.com/am/Toyota/2008-Highlander/Manual/5638?page=557",
+     "kind": "toyota"
+    },
+    "S12": {
+     "title": "Filterheads: AF9010/TA35432 fits Highlander V6 3.5L 2008-2013 and L4 2.7L 2009-2013 (video description)",
+     "url": "https://www.youtube.com/watch?v=ACPSLO0b51I",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Filterheads: engine air filter 2009 Highlander V6 3.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=ACPSLO0b51I",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: cabin air filter 2010 Highlander (video + description)",
+     "url": "https://www.youtube.com/watch?v=JSA8X0jcq7Y",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Zero Sum Productions: change wiper blades Highlander, 2008 to 2018 (video + description)",
+     "url": "https://www.youtube.com/watch?v=tnOC91C2lzA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Gen Z Garage: Highlander battery change 2008-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=xZymTIhcuUE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "JoeTheAutoGuy: 2008-2013 Highlander front brake pads (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=htgdrUc9KHY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MrFixit: 2010 Highlander spark plug replacement, 3.5L V6 (video + description)",
+     "url": "https://www.youtube.com/watch?v=I1bKRvCuMJg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Do It Yourself Dad: headlight bulb 2008-2013 Highlander (video)",
+     "url": "https://www.youtube.com/watch?v=4A6Rtn5yjAg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Ryan Rutter: oil change Highlander 3.5 V6 2008-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=gKV16eB_WoA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ACPSLO0b51I",
+      "title": "How to Replace Engine Air Filter 2009 Toyota Highlander V6 3.5L | TA35432, AF9010",
+      "channel": "Filterheads",
+      "views": 105023,
+      "duration_s": 200,
+      "upload": "20170512",
+      "match": "Title says 2009 Highlander V6 3.5L; description lists the filter fitting 2008-2013"
+     },
+     "video_note": "Shows the 3.5L V6; the 2.7L uses the same filter per the description.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video runs 3 min 20 s for the whole job.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not latched fully after the swap",
+      "how_bad": "Unfiltered air gets in; just reclose it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (aftermarket AF9010 / TA35432)",
+       "spec": "Fits Highlander V6 3.5L 2008-2013 and L4 2.7L 2009-2013",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Engine air filter (Toyota)",
+       "spec": "17801-20040 or 17801-0H010 for the 2.7L and 3.5L (page does not map each part to one engine)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-20040 engine air filter",
+     "skip_if": "If the airbox is cracked or the lid will not latch, let a shop look at it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "JSA8X0jcq7Y",
+      "title": "How to Replace Cabin Air Filter 2010 Toyota Highlander | AQ1102",
+      "channel": "Filterheads",
+      "views": 14451,
+      "duration_s": 128,
+      "upload": "20160603",
+      "match": "Title says 2010 Highlander"
+     },
+     "video_note": "Install with the arrows pointing up (the description says so).",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video runs about 2 min 10 s.",
+     "risk": {
+      "level": "low",
+      "what": "Installing the filter the wrong way up",
+      "how_bad": "Weaker airflow; flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (Toyota)",
+       "spec": "87139-50060 (13.4 x 11.4 x 2.0 in) or 87139-52020 (10.9 x 9.9 x 1.1 in); check which one yours uses",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Cabin air filter (aftermarket)",
+       "spec": "AQ1102 (the video's filter)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1102 cabin air filter",
+     "skip_if": "If the glovebox or its stops are broken, a shop or a small fix kit is the better call.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "tnOC91C2lzA",
+      "title": "How to Change Wiper Blades Toyota Highlander",
+      "channel": "Zero Sum Productions",
+      "views": 116281,
+      "duration_s": 193,
+      "upload": "20171106",
+      "match": "Description says it works on all Highlanders 2008 to 2018 (covers front and rear)"
+     },
+     "video_note": "Not shot on a 2008-2013 car specifically; the description covers 2008-2018.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: front and rear blades in a 3 min 13 s video.",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping back onto the glass",
+      "how_bad": "Cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "26 in driver, 20 in passenger",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "If an arm is bent or the wipers still chatter with new blades, a shop should check the arms.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "xZymTIhcuUE",
+      "title": "Toyota Highlander Battery Change (2008-2013) | DIY Replacement Guide",
+      "channel": "Gen Z Garage",
+      "views": 4997,
+      "duration_s": 357,
+      "upload": "20260327",
+      "match": "Title says 2008-2013; shows a 2012 Highlander"
+     },
+     "video_note": "Gas models only; the hybrid has a separate high-voltage pack that is not a DIY job.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 6 minute video, basic hand tools per the description.",
+     "risk": {
+      "level": "low",
+      "what": "Touching both terminals with a tool, or loose terminals afterward",
+      "how_bad": "Sparks or no-start; reconnect tight",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (the description says basic tools are enough)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery (Toyota)",
+       "spec": "28800-64132 (note 80D26L), 28800-20060 (note 55B24L(S)), 28800-31290; fit depends on trim",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Highlander 12V car battery",
+     "skip_if": "If the car is a hybrid or you are unsure which battery it takes, have a shop match it.",
+     "note": "Battery group size not found in a source, so none is given. Match the old battery's label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "htgdrUc9KHY",
+      "title": "2008-2013 Toyota Highlander front brake pad replacement",
+      "channel": "JoeTheAutoGuy",
+      "views": 106923,
+      "duration_s": 659,
+      "upload": "20160716",
+      "match": "Title and description say 2008-2013 Highlander"
+     },
+     "video_note": "Front pads only.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 11 min video with jack, 14 and 17 mm sockets, C-clamp, torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pad hardware left out; wheel not torqued",
+      "how_bad": "Brake failure or a wheel coming off",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "14 mm and 17 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "C-clamp, brake grease, torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Toyota 04465-48150 or 04465-0E010",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear brake pads (if needed)",
+       "spec": "Toyota 04466-48120 or 04466-0E020",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "04465-48150 front brake pads",
+     "skip_if": "If you have never used jack stands or a bolt is seized, pay a shop; brakes are safety gear.",
+     "note": "Part numbers are from the 2010 listing; check fitment for other years. Caliper bolt and wheel nut torque: use the manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "I1bKRvCuMJg",
+      "title": "2010 Toyota Highlander sparkplug replacement",
+      "channel": "MrFixit",
+      "views": 123560,
+      "duration_s": 297,
+      "upload": "20170607",
+      "match": "Title says 2010 Highlander; description says the 3.5L V6"
+     },
+     "video_note": "3.5L V6. The description says the intake manifold makes the rear plugs hard to reach.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "V6: description says it is difficult and time consuming and needs patience and a thin arm.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "Damaged head or misfires; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and extensions (basic set)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 3.5L V6 (6 needed)",
+       "spec": "Denso FK20HR11, gap 0.043 in, do not adjust",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Spark plugs (Toyota)",
+       "spec": "90919-01247 or 90919-01233, sold as a set",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "FK20HR11 spark plugs",
+     "skip_if": "If the plugs have never been out, a seized plug can strip the head; let a shop do it.",
+     "note": "Plug torque found only on third-party pages, so left out. Check the manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4A6Rtn5yjAg",
+      "title": "How to change a Headlight Bulb on a 2008-2013 Toyota Highlander",
+      "channel": "Do It Yourself Dad",
+      "views": 68970,
+      "duration_s": 243,
+      "upload": "20210201",
+      "match": "Title says 2008-2013 Highlander"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: 4 minute video.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "Bulb burns out early; use gloves",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulbs, 2008-2010",
+       "spec": "9003 (one listing for high and low)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulbs, 2011-2013",
+       "spec": "H11 low beam, 9005 high beam",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Highlander headlight bulb",
+     "skip_if": "If your car has HID or LED headlights, the lamp may not take a plain bulb; see a shop.",
+     "note": "One source only for bulb types and it warns to confirm; read the old bulb's stamp."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gKV16eB_WoA",
+      "title": "How to Change the Oil in a Toyota Highlander 3.5 V6 (2008-2013)",
+      "channel": "Ryan Rutter (Rutter Realty Gulf Coast)",
+      "views": 118242,
+      "duration_s": 195,
+      "upload": "20210916",
+      "match": "Title says 3.5 V6 2008-2013; description says 2011 Highlander"
+     },
+     "video_note": "3.5L V6.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 3 min 15 s video; basic jack-and-drain job.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightened drain plug or a double gasket on the filter",
+      "how_bad": "Oil leak or engine damage if it runs dry",
+      "src": [
+       "V8",
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan, wrench or socket for the drain plug, filter wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "t": "Oil drain plug",
+       "v": "30 lbf-ft",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil filter (Toyota)",
+       "spec": "04152-31090 element kit or 90915-20003",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil, 3.5L V6",
+       "spec": "0W-20, 6.4 qt (2008-09 listed as 5W-30 on one page; check the cap)",
+       "src": [
+        "S9",
+        "S10"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.7L",
+       "spec": "0W-20, 4.6 qt",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If you cannot safely get under the car or the drain plug is rounded off, use a shop.",
+     "note": "Drain plug torque is from a reference page, not Toyota; confirm in the manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Battery group size (24F etc.)",
+     "why": "no source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque 13 lbf-ft",
+     "why": "only third-party snippet"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and wheel nut torque",
+     "why": "no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad codes PV565H and PA561",
+     "why": "not on the cited page"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota T-MMS 2010 maintenance PDF",
+     "why": "403 blocked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2016 Highlander spark plugs (90919-01263 / -01247 / -A1003; 2.7L and 3.5L)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2016 Highlander oil filter (04152-31090 element kit, replaced by 04152-YZZA1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2016 Highlander engine air filter (17801-0P051 / -0P090 / -31141)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2016 Highlander cabin air filter (87139-50100 / 87139-07020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2016 Highlander batteries (28800-31290, 28800-31550)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Autopadre: Highlander battery size by year (24F for 2015-2018 gas; 34R and 24F in 2019)",
+     "url": "https://autopadre.com/battery-size/toyota-highlander",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Autofiles: Highlander 2014-2019 battery sizes (24F-3 650 CCA, 24F-RP 750 CCA, 35-2 640 CCA)",
+     "url": "https://autofiles.com/battery-size/toyota/highlander/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Autopadre: Highlander wiper sizes 2014-2019 (26 in driver, 20 in passenger, 12 in rear)",
+     "url": "https://autopadre.com/wiper-size/toyota-highlander",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Toyota Parts Deal: 2016 Highlander brake pad sets (front 04465-0E010, rear 04466-0E010)",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-highlander-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "iFixit: 2015-2019 Highlander headlight bulbs replacement (45 min, moderate, washer nozzle moved aside)",
+     "url": "https://www.ifixit.com/Guide/2015+2016+2017+2018+2019+Toyota+Highlander+Headlight+Bulbs+Replacement/150076",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "Aftermarket listing: 2014-2019 Highlander bulbs, 9005/HB3 high beam and H11 low beam",
+     "url": "https://www.walmart.com/ip/842598215",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "CarCareKiosk: 2015 Highlander headlight bulb replacement (do not touch glass, replace in pairs)",
+     "url": "https://www.carcarekiosk.com/video/2015_Toyota_Highlander_LE_2.7L_4_Cyl./lights/headlight",
+     "kind": "how_to"
+    },
+    "S13": {
+     "title": "Metaloop DIY video description: Highlander oil change (0W-20; 5.8 qt 2017-19, 6.4 qt 2014-16, 14 mm drain plug, 64 mm filter wrench)",
+     "url": "https://www.youtube.com/watch?v=UTzHLUJJK_E",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "TRQ video description: 2014-2019 Highlander front brakes tool list (8, 14, 17, 21 mm, jack stands)",
+     "url": "https://www.youtube.com/watch?v=0EYl2yD6MA8",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "TRQ video description: 2014-2019 Highlander front wiper blades (gloves only)",
+     "url": "https://www.youtube.com/watch?v=JQgCRdEi3pU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "EGaJfdaZ6FE",
+      "title": "2014-2019 3.5L Toyota Highlander - Engine Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 37609,
+      "duration_s": 89,
+      "upload": "20220405",
+      "match": "Title says 2014-2019 3.5L Highlander"
+     },
+     "video_note": "Video is the 3.5L V6. The 2.7L 4-cyl has the same part numbers on the parts page.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "The video does it in 90 seconds; allow a few more minutes the first time.",
+     "risk": {
+      "level": "low",
+      "what": "Not seating the airbox lid or filter, letting dirt in",
+      "how_bad": "Dirty air reaches the engine; re-clip and recheck",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tool or none if the lid has clips (see video)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P051 (also 17801-0P090 / 17801-31141); fits 2.7L and 3.5L",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 air filter",
+     "skip_if": "If the box is cracked or the filter is oily, have a shop find out why.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "EQzZwwb8iSs",
+      "title": "Toyota Highlander In Cabin Filter Replacement 2014 - 2019",
+      "channel": "dial2fast",
+      "views": 240536,
+      "duration_s": 114,
+      "upload": "20181122",
+      "match": "Title says 2014-2019 Highlander"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "The video finishes in under 2 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a glovebox stop or tab if you force it",
+      "how_bad": "A cheap plastic clip",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown in the video",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100 or 87139-07020 (2.7L and 3.5L); check by VIN",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50100 cabin air filter",
+     "skip_if": "Only if you cannot get the glovebox open; otherwise skip the shop.",
+     "note": "The video shows a FRAM CF10285 aftermarket filter."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "JQgCRdEi3pU",
+      "title": "How to Replace Front Wiper Blades 2014-2019 Toyota Highlander",
+      "channel": "TRQ",
+      "views": 67342,
+      "duration_s": 67,
+      "upload": "20230807",
+      "match": "Title says 2014-2019 Highlander"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "The video does the front pair in about a minute; only gloves are listed.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves (video description)",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "26 in driver, 20 in passenger; rear is 12 in",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "No reason to skip DIY.",
+     "note": "Sizes come from one reference site; match the old blade before buying."
+    },
+    "battery": {
+     "video": {
+      "id": "sixXz29m6M0",
+      "title": "2014-2019 Toyota Highlander - How to Replace Dead Battery",
+      "channel": "YOUCANIC",
+      "views": 26240,
+      "duration_s": 240,
+      "upload": "20220323",
+      "match": "Title says 2014-2019 Highlander"
+     },
+     "video_note": "Gas models only; no hybrid battery source. Hybrids also have a high-voltage pack: leave it to a shop.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "The video takes 4 minutes; first-timers need time for the hold-down and terminals.",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting a wrench across the terminals, or losing radio and clock memory",
+      "how_bad": "Sparks or a reset; rarely damages electronics",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set; no written source gives sizes",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt battery, group 24F (most 2014-2018 gas models)",
+       "spec": "Autofiles lists 24F-3 (650 CCA) and 24F-RP (750 CCA); some years also 35-2 or 24F-6. Autopadre lists both 24F and 34R across 2001-2019. Check your old battery label",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "Toyota original",
+       "spec": "28800-31290 (broadest fit) or 28800-31550",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "Hybrid, or if you are unsure about the exact battery type for your trim.",
+     "note": "Group size does not tell you AGM from flooded, per Autofiles."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "0EYl2yD6MA8",
+      "title": "How to Replace Front Brakes 2014-2019 Toyota Highlander",
+      "channel": "TRQ",
+      "views": 79359,
+      "duration_s": 878,
+      "upload": "20240816",
+      "match": "Title says 2014-2019; done on a 2016 Limited 3.5L"
+     },
+     "video_note": "Front brakes only. The same channel has a separate rear video.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "The video runs 14.6 minutes for pads and rotors with jack stands, a torque wrench and a caliper tool.",
+     "risk": {
+      "level": "high",
+      "what": "A loose caliper bolt or lug nut, or a stuck piston, leading to poor braking",
+      "how_bad": "Brake failure or a wheel coming off",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, 8, 14, 17 and 21 mm tools, caliper piston tool, torque wrench, brake cleaner",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pads",
+       "spec": "Toyota 04465-0E010 (2.7L and 3.5L)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear pads",
+       "spec": "Toyota 04466-0E010",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "04465-0E010 front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, have a shop do brakes.",
+     "note": "No torque numbers listed: no written source loaded. Use the shop manual for bolt and lug torque."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NsCeFfYQg60",
+      "title": "2014 - 2020 Toyota highlander 3.5L spark plugs replacement. Save money diy",
+      "channel": "AJ Imports",
+      "views": 119133,
+      "duration_s": 628,
+      "upload": "20210812",
+      "match": "Title says 2014-2020 3.5L; shown on a 2014 V6"
+     },
+     "video_note": "3.5L V6 only; no 2.7L video. The 2017-19 2GR-FKS is a different V6 than the 2014-16 2GR-FE.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "The video runs 10.5 minutes to do six plugs and coils; basic tools plus a plug socket.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug, or dropping one and damaging the electrode",
+      "how_bad": "Damaged head threads; costly repair",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket, ratchet and extension, torque wrench (see video; sizes not in a written source)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, V6 (need 6)",
+       "spec": "Toyota 90919-01263 or 90919-01247 (page lists both for the 3.5L); match by VIN",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01247 spark plug",
+     "skip_if": "If the plugs are original and over 100K miles, they may be stuck; let a shop try.",
+     "note": "Plug torque and gap were dropped: the sources found disagreed across models."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "shRR8SQZrXg",
+      "title": "How to Replace Headlight Bulbs - Toyota Highlander (2014-2019)",
+      "channel": "Virar Automotive",
+      "views": 12921,
+      "duration_s": 310,
+      "upload": "20260306",
+      "match": "Title says 2014-2019 Highlander"
+     },
+     "video_note": "Video is for 2014-2019; check that your trim has a replaceable bulb.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "iFixit rates the job moderate at 45 minutes; the video is 5 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass, which shortens bulb life",
+      "how_bad": "A burnt-out bulb and another $15",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves, a towel and zip ties (iFixit)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulbs",
+       "spec": "H11 low beam, 9005 (HB3) high beam per an aftermarket listing only (not Toyota); check your owner manual or old bulb",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "H11 9005 headlight bulb",
+     "skip_if": "Xenon/HID headlights have live parts; leave to a shop.",
+     "note": "Replace in pairs. iFixit's guide fits LED upgrades, so it shows steps, not the factory bulb type. Sources did not say which trims use LED or HID."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "UTzHLUJJK_E",
+      "title": "2014-2019 Toyota Highlander Updated Oil Change Guide For V6 and Hybrid",
+      "channel": "Metaloop DIY - Cars and Tools",
+      "views": 169774,
+      "duration_s": 412,
+      "upload": "20230907",
+      "match": "Title says 2014-2019; shown on a 2017 V6"
+     },
+     "video_note": "V6 gas. The video also covers hybrid.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "The video is 7 minutes; it needs ramps or jack stands, a 14 mm socket and a 64 mm filter wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the drain plug or housing cap, or a double gasket",
+      "how_bad": "An oil leak that can ruin the engine",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm socket, 64 mm oil filter wrench, flathead screwdriver, ramps or jack stands, oil pan",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 synthetic; 3.5L V6 only: about 6.4 qt (2014-16), 5.8 qt (2017-19), per the video description; confirm on the dipstick",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Oil filter element kit",
+       "spec": "Toyota 04152-31090 (now 04152-YZZA1), a cartridge filter",
+       "src": [
+        "S2",
+        "S13"
+       ]
+      },
+      {
+       "p": "Drain plug gasket",
+       "spec": "Replace with a new one (video)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "04152-YZZA1 oil filter",
+     "skip_if": "If you cannot safely get under the car, or the plug is stuck.",
+     "note": "Capacity comes from a video description only; no 2.7L figure. Drain plug and housing torque were dropped: video-only."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs (drain plug, housing, plug, caliper, lug)",
+     "why": "no Highlander written source loaded; video and forum only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and plug brand",
+     "why": "2GR-FE figures found only for other models and conflicted"
+    },
+    {
+     "job": "battery",
+     "fact": "Hybrid battery info",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Which trims use LED or HID",
+     "why": "no source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Official Toyota wiper size",
+     "why": "manual not loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "2.7L oil capacity",
+     "why": "no consistent source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2021 Highlander Warranty & Maintenance Guide (official PDF; 0W-20 oil, scheduled items)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-21Highlander/pdf/T-MMS-21Highlander.pdf",
+     "kind": "maker"
+    },
+    "S2": {
+     "title": "Toyota parts catalog: 2021 Highlander spark plugs (90919-01263 x6 for 3.5L; 90919-01289 x4)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-highlander-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota parts catalog: 2021 Highlander oil filter (04152-31090 / 04152-YZZA1 kit, 90915-10009)",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-highlander-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Autopadre: Highlander wiper size by year (24/18/10 in for 2020-23; 26/18/10 for 2024-25)",
+     "url": "https://autopadre.com/wiper-size/toyota-highlander",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Autoparts.com: 2021 Highlander 3.5L battery group H6 / BCI 48 (page blocked; group size also in AutoZone and Interstate listings seen in search)",
+     "url": "https://autoparts.com/c/battery/v/toyota-highlander-2021/2476_76_1009",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Optima Batteries: Highlander 2020+ (3.5L = DH6 Yellowtop, 2.5L hybrid = DH5 Yellowtop)",
+     "url": "https://optimabatteries.com/experience/blog/toyota-highlander-battery",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Pressroom: 2020 Highlander launch release (engines; L trim LED headlamps)",
+     "url": "https://pressroom.toyota.com/toyotas-fourth-generation-2020-highlander-redesigned-from-the-ground-up/",
+     "kind": "maker"
+    },
+    "S8": {
+     "title": "AMSOIL fitment lookup: 2021 Highlander 3.5L 2GR-FKS, 5.8 qt capacity (read from search excerpt)",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2021/toyota/highlander/3-5l-6-cyl-engine-code-2gr-fks-1/",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "American Toyota dealer page: 2021 Highlander oil change (says ~6.4 qt for 3.5L; disagrees with S8; read from search excerpt)",
+     "url": "https://www.americantoyota.com/2021-toyota-highlander-oil-change.htm",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Logan Birchfield: engine air filter Highlander 2020-2022 (video, captions, description: part 17801-F0050)",
+     "url": "https://www.youtube.com/watch?v=85bH5yRAELw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive: cabin air filter 2020-2022 Highlander (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=bWPlq8bWXUg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "zerowindow: 2021 Highlander windshield wiper replacement (video)",
+     "url": "https://www.youtube.com/watch?v=4lCLkfNeqMg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Let's Do This: swapping the 12V battery, 2020 Highlander (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=XOp7CdsaQ_E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Murray's Mobile Mechanic: front brakes 2021 Highlander 3.5L (video, captions)",
+     "url": "https://www.youtube.com/watch?v=To9aPjbN22M",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Car Care Nut: spark plugs on the 2GR-FKS 3.5L V6 (video + description, lists 2020-2021 Highlander)",
+     "url": "https://www.youtube.com/watch?v=ZfopOBAMk_w",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "How It's Fixed: 2020-2023 Highlander headlight removal, bumper off (video + description)",
+     "url": "https://www.youtube.com/watch?v=q4t7No1nTvU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Metaloop DIY: 2020-2022 Highlander V6 oil change (video, chapters, tool list in description)",
+     "url": "https://www.youtube.com/watch?v=K698BlOqs7E",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "Vietbubbletea: Highlander LED headlights and fogs are fused to the housing (video description; not a written source)",
+     "url": "https://www.youtube.com/watch?v=tUTQOhs0nAk",
+     "kind": "video"
+    },
+    "V10": {
+     "title": "Filterheads: 2022 Highlander cabin air filter AQ1262C (video title)",
+     "url": "https://www.youtube.com/watch?v=RT79yG_U3MI",
+     "kind": "video"
+    },
+    "V11": {
+     "title": "Filterheads: 2022 Highlander 3.5L V6 engine air filter AF31400 / TA31400 (video title)",
+     "url": "https://www.youtube.com/watch?v=nNvL7RKXX7Q",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "85bH5yRAELw",
+      "title": "How to Replace the engine air filter Toyota Highlander 2020-2022",
+      "channel": "Logan Birchfield",
+      "views": 56390,
+      "duration_s": 327,
+      "upload": "20230128",
+      "match": "Title says Highlander 2020-2022; shown on the V6"
+     },
+     "video_note": "Video shows the V6; the hybrid's 2.5L airbox may differ.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: two clamps, lift the box, swap the filter in about 5 minutes with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Clamps or the two rear loop clips not seated, leaving the box loose",
+      "how_bad": "An air leak and a possible check-engine light; a re-seat fixes it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (two clamps unclip by hand)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-F0050 (2020-2022, per video description); V6 aftermarket AF31400 / TA31400",
+       "src": [
+        "V1",
+        "V11"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the airbox is damaged or the filter is oily or wet, have a shop find out why.",
+     "note": "Toyota lists engine air filter replacement as a scheduled item in its maintenance guide (S1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "bWPlq8bWXUg",
+      "title": "2020 - 2022 Toyota Highlander Cabin Air Filter - How To Change Remove Replace A/C AC Filter Location",
+      "channel": "PYR Automotive",
+      "views": 177288,
+      "duration_s": 241,
+      "upload": "20221028",
+      "match": "Title says 2020-2022 Highlander; shown on a 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: filter is behind the glovebox; unclip the stops, drop the box, pinch the cover. No tools.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox stops or putting the filter in backwards",
+      "how_bad": "A cracked clip; a backwards filter just filters worse",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Filterheads AQ1262C (listed for the 2022 Highlander); arrow marked UP goes up in the tray",
+       "src": [
+        "V10",
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If airflow stays weak after a new filter, a shop should check the blower.",
+     "note": "Toyota lists cabin air filter replacement as a scheduled item in its maintenance guide (S1)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "4lCLkfNeqMg",
+      "title": "2021 Toyota Highlander Windshield Wiper Replacement",
+      "channel": "zerowindow",
+      "views": 57319,
+      "duration_s": 43,
+      "upload": "20221230",
+      "match": "Title says 2021 Highlander"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: a 43-second swap, no tools shown",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back on the glass",
+      "how_bad": "A cracked windshield is the worst case, so hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Driver 24 in, passenger 18 in (2020-2023); driver 26 in for 2024-2025",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "10 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "windshield wiper blades",
+     "skip_if": "Never really; if streaks stay after new blades, the arm may be bent.",
+     "note": "Some size sites list 26 in for the driver side on all years, so check the old blade length before buying."
+    },
+    "battery": {
+     "video": {
+      "id": "XOp7CdsaQ_E",
+      "title": "How easy is it? Swapping out 12 volt Toyota Highlander Battery",
+      "channel": "Let's Do This",
+      "views": 41073,
+      "duration_s": 273,
+      "upload": "20240911",
+      "match": "Description says 2020 Toyota Highlander (gas)"
+     },
+     "video_note": "Gas model. The hybrid's 12V battery is in a different place; use its own video.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "V4: two 10 mm terminals, a 12 mm hold-down, done in under 5 minutes of video",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong battery type (the engine auto stop/start needs an AGM or EFB), or radio and clock settings resetting",
+      "how_bad": "A wrong type wears out fast; the radio just needs resetting",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (terminals) and 12 mm socket (hold-down bolt), ratchet and extension",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery, 3.5L V6",
+       "spec": "Group H6 (BCI 48); Optima DH6. Confirm fit: some sites list 24F or 47 as alternates",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      },
+      {
+       "p": "12V battery, 2.5L hybrid",
+       "spec": "Optima DH5 listed for the hybrid",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 H6 AGM battery",
+     "skip_if": "On a hybrid, or if the old one shows swelling or leaks, let a shop do it.",
+     "note": "The Highlander has stop/start. The video owner chose AGM over EFB (V4)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "To9aPjbN22M",
+      "title": "Front Brake Replacement on a 2021 Toyota Highlander",
+      "channel": "Murray's Mobile Mechanic",
+      "views": 13962,
+      "duration_s": 654,
+      "upload": "20250426",
+      "match": "Title says 2021 Highlander; shown on the 3.5L V6 AWD"
+     },
+     "video_note": "Video does pads and rotors together; front job only.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 11-minute pro video for one side; wheel off, caliper bracket, pistons compressed, rusty rotor",
+     "risk": {
+      "level": "high",
+      "what": "Rusted rotor stuck on the hub, caliper bolts left loose, or a stuck caliper",
+      "how_bad": "Brake failure is a safety issue; a stuck rotor costs time, not parts",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "21 mm socket for lug nuts and impact or breaker bar",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack stands, caliper piston compressor, wire brush, anti-seize and brake lube",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Dual-piston front caliper; fit by VIN. Video used pads with hardware",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never torqued a caliper bracket or the brakes feel soft, use a shop.",
+     "note": "Torque specs for the caliper bracket and wheel are not given (no written source found); use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ZfopOBAMk_w",
+      "title": "How to change Spark Plugs on New Toyota V6 Engine 2GR-FKS 3.5L D4S",
+      "channel": "The Car Care Nut",
+      "views": 330794,
+      "duration_s": 1238,
+      "upload": "20210721",
+      "match": "Description lists 2020 and 2021 Highlander; V6 only"
+     },
+     "video_note": "V6 (2GR-FKS) only; the hybrid 4-cylinder plugs are not covered.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: a 20-minute pro video; the intake parts come off to reach the rear bank, and it says gaskets are worth replacing",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking an ignition coil connector",
+      "how_bad": "A stripped head is a $1,000+ repair; a broken coil is $100 or so",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools, spark plug socket, torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 3.5L V6",
+       "spec": "Toyota 90919-01263, 6 needed for the V6 (the catalog lists it for several engines: confirm by VIN)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L hybrid",
+       "spec": "Hybrid 4-cyl plug not confirmed: catalog lists both 90919-01263 and 90919-01289 (4 needed) for 2.5L/3.5L; confirm by VIN",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Throttle body and intake plenum gaskets",
+       "spec": "Recommended with the job",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs 90919-01263",
+     "skip_if": "If the intake has to come off and you are not sure, a shop is cheaper than a stripped head.",
+     "note": "Toyota's guide lists spark plug replacement as a scheduled emissions item (S1)."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No right video: the headlights are sealed LED units; the closest video removes the whole bumper.",
+     "difficulty": 4,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "V7: the whole headlight assembly comes out only after the front bumper is removed (a 7:45 video)",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking bumper clips and panels while removing the front bumper",
+      "how_bad": "Clips and trim are cheap; a new headlight assembly is not",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools and trim tools (bumper off for the assembly)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight assembly (whole unit)",
+       "spec": "Varies by trim: L has LED headlamps; others vary. Fit by VIN",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight assembly",
+     "skip_if": "Do not buy bulbs. A dim or dead LED means replacing the assembly, which is a shop job.",
+     "note": "LED headlights have no replaceable bulb; Toyota's release lists LED on the L trim and does not state the type for the other grades. One owner video says the LEDs and fogs are fused to the housing (V9)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "K698BlOqs7E",
+      "title": "2020-2022 Toyota Highlander Oil Change DIY V6 Gas (Non-hybrid)",
+      "channel": "Metaloop DIY - Cars and Tools",
+      "views": 194749,
+      "duration_s": 446,
+      "upload": "20221020",
+      "match": "Title says 2020-2022 Highlander V6 gas"
+     },
+     "video_note": "V6 gas only; this engine uses a canister filter (cartridge in a housing).",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 7.5-minute video with jack stands or ramps, underpan off, 64 mm filter cap wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Over- or under-tightening the filter housing or drain plug, or a reused drain plug washer",
+      "how_bad": "A leak or a stripped pan; an engine run low on oil is far worse",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 14 mm sockets, 3/8 in ratchet and 6 in extension, flat screwdriver",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "64 mm oil filter cap wrench, jack stands or ramps, drain pan",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench (see service manual for specs)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 synthetic; about 5.8 qt for the V6 (a dealer page says 6.4 qt: fill to the dipstick)",
+       "src": [
+        "S1",
+        "S8",
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter kit",
+       "spec": "Toyota 04152-YZZA1 (supersedes 04152-31090); the catalog also lists 90915-10009; drain plug gasket per V8 video",
+       "src": [
+        "S3",
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "oil change kit 0W-20 04152-YZZA1",
+     "skip_if": "If you cannot lift the car safely or reach the underpan, a quick-lube or shop change is easier.",
+     "note": "Toyota's guide says 0W-20 oil is expected (S1)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "drain plug 30 lb-ft, filter housing 18 lb-ft, housing plug 10 lb-ft",
+     "why": "video description only; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and tightening torque",
+     "why": "no written source found; video-only"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bracket and lug nut torque specs; caliper bolt sizes",
+     "why": "no written source found; video captions garbled"
+    },
+    {
+     "job": "battery",
+     "fact": "hybrid 12V battery group size",
+     "why": "only Optima's DH5 name found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "final front wiper lengths",
+     "why": "sources disagree (24 vs 26 in driver); kept the by-year table"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have LED vs HID headlights",
+     "why": "Toyota's release names only the L; one parts listing says HID, unverified"
+    },
+    {
+     "job": "all",
+     "fact": "service intervals in months or miles",
+     "why": "PDF read, but the exact interval table not confirmed"
+    },
+    {
+     "job": "battery",
+     "fact": "OE rating 605 CCA",
+     "why": "search snippet only; page blocked"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "which plug number belongs to the hybrid 2.5L",
+     "why": "catalog lists both numbers for 2.5L and 3.5L"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 3
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

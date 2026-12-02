@@ -1,0 +1,2171 @@
+{
+ "model": "subaru-crosstrek",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2025 Subaru Crosstrek specs",
+     "url": "https://www.cars.com/research/subaru-crosstrek-2025/specs/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "NHTSA recalls for 2024 Subaru Crosstrek (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=crosstrek&modelYear=2024",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Premium",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [],
+     "adds": [],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [],
+     "adds": [],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [],
+     "adds": [],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Wilderness",
+     "years": [
+      2024,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [],
+     "adds": [],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 20
+    },
+    "rear_legroom_in": {
+     "suv": 37
+    },
+    "length_in": {
+     "suv": 176
+    },
+    "tow_lbs": null,
+    "tow_note": null,
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no Subaru schedule document could be opened.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Instrument panel harness can short circuit",
+      "years": [
+       2024,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Harness rubs the steering beam bracket and can short; recall 23V551.",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Front driveshaft outer race can crack",
+      "years": [
+       2024,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Recall 23V754: the front driveshaft outer race can crack and break.",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [],
+   "dropped": [
+    {
+     "fact": "Trim base price and feature lists, trim sweet spot",
+     "why": "Cars.com gave names and engine only for the 2025 page; no feature list opened"
+    },
+    {
+     "fact": "Wilderness engine and any second engine",
+     "why": "Cars.com lists one 2.0 L 4-cyl only; no other source opened"
+    },
+    {
+     "fact": "Maintenance intervals, fluids, cam drive",
+     "why": "no Subaru schedule opened; search budget used up"
+    },
+    {
+     "fact": "IIHS and NHTSA star ratings, awards",
+     "why": "IIHS pages for 2024 and 2025 returned 404"
+    },
+    {
+     "fact": "2025 recalls",
+     "why": "NHTSA API returned HTTP 400 for 2025"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Engine for Premium, Sport, Limited, Wilderness",
+     "why": "Cars.com page shows engine (2.0 L, 152 hp) only for the base AWD trim; other trims not listed, and Subaru sells a larger engine on upper trims, so the 2.0 L claim was unsupported"
+    },
+    {
+     "fact": "Tow rating 1,500 lbs",
+     "why": "Cars.com states it for the base AWD trim only; other engines/trims may differ, so a single figure could mislead a buyer"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 0
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2019 Subaru Crosstrek research page (2018 review)",
+     "url": "https://www.cars.com/research/subaru-crosstrek-2019/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com 2021 Subaru Crosstrek research page",
+     "url": "https://www.cars.com/research/subaru-crosstrek-2021/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "EPA fueleconomy.gov 2019 Crosstrek variants",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2019&year2=2019&make=Subaru&baseModel=Crosstrek",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "EPA fueleconomy.gov 2021 Crosstrek variants",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2021&year2=2021&make=Subaru&baseModel=Crosstrek",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA 2019 Crosstrek safety ratings",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/13402",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls: 2019 Crosstrek",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=crosstrek&modelYear=2019",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls: 2018 Crosstrek",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=crosstrek&modelYear=2018",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls: 2021 Crosstrek",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=crosstrek&modelYear=2021",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "Subaru Crosstrek (Wikipedia, second generation section)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_Crosstrek",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base (2.0i)",
+     "years": [
+      2018,
+      2021
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L flat-4, 152 hp"
+     ],
+     "adds": [
+      "6-speed manual or CVT",
+      "Standard all-wheel drive"
+     ],
+     "src": [
+      "S1",
+      "S9"
+     ]
+    },
+    {
+     "name": "Premium",
+     "years": [
+      2018,
+      2023
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L flat-4, 152 hp"
+     ],
+     "adds": [
+      "Manual or CVT",
+      "EyeSight standard on CVT cars from 2019 (optional in 2018); stick-shift cars have none"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S9"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2021,
+      2023
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4, 182 hp"
+     ],
+     "adds": [
+      "Larger 2.5 L engine",
+      "CVT only"
+     ],
+     "src": [
+      "S2",
+      "S9"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2018,
+      2023
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L flat-4, 152 hp",
+      "2.5 L flat-4, 182 hp (2021 on)"
+     ],
+     "adds": [
+      "Top trim, CVT only",
+      "2.5 L engine from 2021"
+     ],
+     "src": [
+      "S2",
+      "S9"
+     ]
+    },
+    {
+     "name": "Hybrid (plug-in)",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.0 L plug-in hybrid"
+     ],
+     "adds": [
+      "Subaru claimed 35 mpg combined (Wikipedia)"
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Premium CVT",
+     "line": "CVT cars get EyeSight driver assist as standard; the stick shift cars do not",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "Sport or Limited (2021+)",
+     "line": "The 2021 2.5 L makes 182 hp vs 152 hp, about 20% more power; the 2.5 L still takes 8.7 s to 60 mph in Cars.com testing",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "wagon"
+    ],
+    "cargo_cuft": {
+     "wagon": 20.8
+    },
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources opened",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "awd": [
+      "S1",
+      "S2"
+     ]
+    },
+    "cargo_note": "Cars.com 2018 review lists 20.8 cu ft behind the rear seat; its 2021 test measured 13.0 cu ft, so figures conflict"
+   },
+   "maintenance": {
+    "minder": "Follow Subaru's maintenance schedule in the owner's warranty and maintenance booklet; no Subaru manual opened",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Aluminum PCV valve can break up and enter the engine (recalls 19V744 for 2018, 19V856 for 2019)",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Loss of power while driving, oil use",
+      "src": [
+       "S7",
+       "S6",
+       "S9"
+      ]
+     },
+     {
+      "what": "Ignition coil stays powered after shutoff, can blow a fuse or stall (21V264)",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Blown fuse, stalling",
+      "src": [
+       "S7",
+       "S6"
+      ]
+     },
+     {
+      "what": "Rear stabilizer bracket bolts can loosen (21V263)",
+      "years": [
+       2018,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Clunk from the rear suspension",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Electric power steering connector can short (19V065)",
+      "years": [
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Loss of power steering assist",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Rear door window glass not properly tempered (19V404)",
+      "years": [
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Check the recall status by VIN",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Park/neutral inhibitor switch can fail from water (23V755)",
+      "years": [
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Starting or shifting trouble",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating (2019)",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Cars.com praises steering, interior room, visibility and off-road ability",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com owners rate it 4.7 of 5 (2019 page)",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume conflict",
+     "why": "Cars.com 2018 review says 20.8 cu ft; its 2021 test measured 13.0 cu ft behind the seat; Subaru sheet not found"
+    },
+    {
+     "fact": "Length, rear legroom, tow rating, LATCH",
+     "why": "maker spec sheet 404; no other source opened"
+    },
+    {
+     "fact": "Oil spec, service intervals, belt/chain",
+     "why": "no Subaru manual loaded; searches used up"
+    },
+    {
+     "fact": "IIHS awards and ratings",
+     "why": "IIHS pages 404; only the Wikipedia summary mentions them"
+    },
+    {
+     "fact": "Hybrid MSRP and electric range",
+     "why": "only in Wikipedia"
+    },
+    {
+     "fact": "CVT warranty extension judder/shudder weak point",
+     "why": "extension mainly covers 2013-2018 (mostly 1st gen); symptoms not in a checked source"
+    },
+    {
+     "fact": "Limited trim features (8-inch screen, adaptive LED lights, power seat); Base trim end year 2020; plug-in 'compliance car' and EPA mpg",
+     "why": "not in any opened source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 6,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation (XV Crosstrek)",
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Subaru XV Crosstrek research page (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-xv_crosstrek-2013/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2014 Subaru XV Crosstrek research page (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-xv_crosstrek-2014/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2015 Subaru XV Crosstrek fuel economy (fueleconomy.gov)",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2015_Subaru_XV_Crosstrek.shtml",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recall 19V-149 brake light switch (2013-2017 Crosstrek)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=crosstrek&modelYear=2015",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "Subaru XV (Wikipedia, first generation section)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_XV",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "2015 Subaru XV Crosstrek research page (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-xv_crosstrek-2016/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Premium",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl boxer"
+     ],
+     "adds": [
+      "AWD standard",
+      "5-speed manual or CVT"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2013,
+      2017
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl boxer"
+     ],
+     "adds": [
+      "Vinyl seats with leather-covered side bolsters",
+      "CVT only",
+      "Optional nav and moonroof package (2013 test car)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Hybrid / Hybrid Touring",
+     "years": [
+      2014,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl boxer + electric motor"
+     ],
+     "adds": [
+      "Up to 160 hp total",
+      "CVT only",
+      "Battery under cargo floor"
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Premium CVT",
+     "line": "Same 2.0 L and AWD as the Limited, and the only trim with the 5-speed manual; cheaper used in Cars.com listings",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "Limited",
+     "line": "Worth it only if you want the leather-trimmed seats and the optional nav and moonroof",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "hatchback": 22.3
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "hatchback": 175.2
+    },
+    "tow_lbs": null,
+    "tow_note": "No source found for the first-generation tow rating",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "length_in": [
+      "S5"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Subaru's maintenance schedule in the owner's manual; we could not load it, so no intervals are listed",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Brake light switch can fail",
+      "years": [
+       2013,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Brake lights stay off, or the car won't start or leave Park (recall 19V-149)",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Oil consumption",
+      "years": [
+       2013,
+       2015
+      ],
+      "engines": [
+       "2.0 L 4-cyl boxer"
+      ],
+      "watch_for": "Owners report burning oil. Subaru extended the 2013 engine warranty to 8 years/100,000 miles after a lawsuit; 2014-2015 manual-transmission cars were recalled for it. Ask for service records",
+      "src": [
+       "S1",
+       "S5"
+      ]
+     },
+     {
+      "what": "CVT extended warranty",
+      "years": [
+       2013,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Subaru extended the CVT warranty to 10 years/100,000 miles on 2013-2018 models; check whether the car is still covered",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Power steering rack rust",
+      "years": [
+       2013,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Road salt corrosion on the steering rack; a warranty extension was issued in 2021",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick (2013), Good ratings in several tests",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com: one of the best-driving small crossovers",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "8.7 in ground clearance and standard AWD",
+     "years": [
+      2013,
+      2017
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "line": "Up to 33 mpg highway (CVT, EPA); the 2015 hybrid is also rated 33 highway, 31 combined",
+     "years": [
+      2013,
+      2015
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids, timing chain vs belt, big jobs",
+     "why": "Subaru manual not reachable; WebSearch cap used up"
+    },
+    {
+     "fact": "Rear legroom, LATCH layout, tow rating",
+     "why": "no loadable source"
+    },
+    {
+     "fact": "Cargo for 2016-2017 and hybrid",
+     "why": "only the 2013 review page gave 22.3 cu ft (51.9 folded); the hybrid differs"
+    },
+    {
+     "fact": "IIHS awards for 2014-2017",
+     "why": "IIHS and NHTSA ratings pages 404/403"
+    },
+    {
+     "fact": "Trim price premium",
+     "why": "no consistent MSRP per trim found"
+    },
+    {
+     "fact": "Special editions (2017 Platinum, Sunrise Yellow)",
+     "why": "Wikipedia only"
+    },
+    {
+     "fact": "Cargo 22.3 vs hybrid size, 2013 year engine size conflict",
+     "why": "KBB page loaded was a current-year Crosstrek, ignored"
+    },
+    {
+     "fact": "Heated front seats as Premium standard",
+     "why": "not confirmed by the cited pages"
+    },
+    {
+     "fact": "Hybrid transmission issue weak point",
+     "why": "no source detail; item was empty"
+    },
+    {
+     "fact": "34 mpg highway for the 2015 hybrid",
+     "why": "fueleconomy.gov says 33; Wikipedia says 34"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 3,
+    "fixed": 4
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2013,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "Interstate Batteries: M-35 (group 35, 450 CCA) for 2015 Subaru XV Crosstrek H4/2.0L",
+     "url": "https://www.interstatebatteries.com/products/m-35/2015-subaru-xv-crosstrek-h420l",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "1A Auto: Replace Engine Air Filter 14-17 Subaru Crosstrek (description: gloves only)",
+     "url": "https://www.youtube.com/watch?v=fnTyP50YAoE",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "1A Auto: Replace Cabin Air Filter 14-17 Subaru Crosstrek (description: no tools needed)",
+     "url": "https://www.youtube.com/watch?v=bMPa12q-UbE",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "TRQ: Replace Front Wiper Blades 2013-2015 Subaru XV Crosstrek (description: no tools needed)",
+     "url": "https://www.youtube.com/watch?v=GF4izCn1Y_k",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "1A Auto: Replace Battery 14-17 Subaru Crosstrek (tools: 10 mm socket and wrench, extensions)",
+     "url": "https://www.youtube.com/watch?v=aT0hdZjqQzo",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "1A Auto: Replace Front Brake Pads and Rotors 13-14 Subaru XV Crosstrek (tool list)",
+     "url": "https://www.youtube.com/watch?v=UWAvGU0b7xI",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "TRQ: Replace Spark Plugs 2013-2015 Subaru XV Crosstrek 2.0L H4 (tools; pro time 2 h 6 min)",
+     "url": "https://www.youtube.com/watch?v=7LaZeTs-0LY",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "1A Auto: Replace Headlight Bulbs 14-17 Subaru Crosstrek",
+     "url": "https://www.youtube.com/watch?v=VwwsvUpDrRc",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "1A Auto: Oil Change 14-17 Subaru Crosstrek (tools: 17 mm socket, jack, stands, drain pan)",
+     "url": "https://www.youtube.com/watch?v=_hq7WuzIP9Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "fnTyP50YAoE",
+      "title": "How to Replace Engine Air Filter 14-17 Subaru Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 58584,
+      "duration_s": 114,
+      "upload": "20180130",
+      "match": "Title says 14-17 Crosstrek; done on a 2014 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S2: the video does it in under 2 minutes; only gloves listed",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut again, letting dirty air in",
+      "how_bad": "Dust in the intake until you re-check the clips",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves only, no tools",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "Rarely needed; if the airbox is cracked or oily, have a shop look.",
+     "note": "Filter part number not sourced (maker parts sites blocked)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "bMPa12q-UbE",
+      "title": "How to Replace Cabin Air Filter 14-17 Subaru Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 73155,
+      "duration_s": 115,
+      "upload": "20180130",
+      "match": "Title says 14-17 Crosstrek; done on a 2014 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S3: the video takes under 2 minutes and lists no tools",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox stops or installing the filter backwards",
+      "how_bad": "A cheap broken clip or poor airflow until flipped",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "Never; this is a no-tools job.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GF4izCn1Y_k",
+      "title": "How to Replace Front Wiper Blades 2013-2015 Subaru XV Crosstrek",
+      "channel": "TRQ",
+      "views": 3117,
+      "duration_s": 67,
+      "upload": "20260305",
+      "match": "Title says 2013-2015 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S4: the video does the pair in about a minute; no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield, so lower the arm gently",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never; check the length before you buy.",
+     "note": "Blade lengths not sourced; match them to your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "aT0hdZjqQzo",
+      "title": "How to Replace Battery 14-17 Subaru Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 58529,
+      "duration_s": 558,
+      "upload": "20180130",
+      "match": "Title says 14-17 Crosstrek; done on a 2014 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S5: 9-minute video, 10 mm socket, wrench and extensions; S1 says installs average over 20 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench between the two posts, or reversing the cables",
+      "how_bad": "Sparks, blown fuses or a damaged computer; radio and clock may reset",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket, ratchet, extensions",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "Rust penetrant and paper towels",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Group 35 battery, 450 CCA (Interstate M-35)",
+       "spec": "2015 XV Crosstrek 2.0L; confirm by the tag or your old battery label",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded or seized, a shop is safer.",
+     "note": "Group size is sourced for the 2015 model year only."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "UWAvGU0b7xI",
+      "title": "How to Replace Front Brake Pads Rotors 13-14 Subaru XV Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 95519,
+      "duration_s": 751,
+      "upload": "20180206",
+      "match": "Title says 13-14 XV Crosstrek; 2015-17 not named, same-generation car"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      120,
+      240
+     ],
+     "basis": "S6: 12.5-minute edited video with 14 to 19 mm sockets, floor jack and jack stands",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, pads in wrong, or a car held up only by a jack",
+      "how_bad": "Brake failure or the car falling; a shop redo is the safe fix",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 19 mm sockets and 14, 17 mm wrenches",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions, adjustable wrench",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never used jack stands or a torque wrench, let a shop do the brakes.",
+     "note": "Torque values were stated only in video, so none are listed here. Use the factory manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "7LaZeTs-0LY",
+      "title": "How to Replace Spark Plugs 2013-2015 Subaru XV Crosstrek 2.0L H4",
+      "channel": "TRQ",
+      "views": 9102,
+      "duration_s": 500,
+      "upload": "20260323",
+      "match": "Title says 2013-2015 XV Crosstrek 2.0L H4"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "S7: pro time stated as 2 h 6 min; tools include 14 mm deep socket and a torque wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one into the cylinder head",
+      "how_bad": "A stripped plug hole means a costly head repair",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm deep socket, 14 mm socket",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "t": "10 mm socket and wrench",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions, socket driver",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs have never been changed and the car is high mileage, a shop can save you a stripped head.",
+     "note": "Plug part number, gap and torque not sourced outside video, so left out."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "VwwsvUpDrRc",
+      "title": "How To Replace Headlights Bulbs 14-17 Subaru Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 246312,
+      "duration_s": 836,
+      "upload": "20180206",
+      "match": "Title says 14-17 Crosstrek; done on a 2014 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "S8: 14-minute video; only gloves listed, but some parts come off for access",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb or a bad socket fit",
+      "how_bad": "A burned-out new bulb; about the cost of the bulb",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulbs",
+     "skip_if": "If your trim has HID or LED lights, leave it to a shop.",
+     "note": "Bulb type not sourced outside video; check your owner's manual before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_hq7WuzIP9Y",
+      "title": "How to Perform Oil Change 14-17 Subaru Crosstrek",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 124029,
+      "duration_s": 378,
+      "upload": "20180130",
+      "match": "Title says 14-17 Crosstrek; done on a 2014 XV Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S9: 6-minute video using a floor jack, jack stands and a 17 mm socket",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter or an over- or under-tightened drain plug",
+      "how_bad": "An oil leak that can wreck the engine if you run it low",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket, ratchet, extensions",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "Drain pan, rags, paper towels",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If you cannot safely lift the car or dispose of old oil, pay a shop.",
+     "note": "Oil grade, capacity and drain plug torque not sourced outside video, so left out. Use the owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Maker/parts pages (Subaru parts site 403; Auxito, Carwitter, Haynes, motorcodex, cararac 404; CarCareKiosk 500)",
+     "why": "blocked or not found, dropped and not retried; WebSearch budget was used up"
+    },
+    {
+     "job": "engine-air-filter, cabin-air-filter",
+     "fact": "Filter part numbers",
+     "why": "no non-video source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver, passenger and rear blade lengths",
+     "why": "no source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug model, gap, torque",
+     "why": "no non-video source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb types (low, high)",
+     "why": "no non-video source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade, capacity, drain plug torque, filter part number",
+     "why": "no non-video source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and other torque specs",
+     "why": "safety spec stated only in video"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size for 2013, 2014, 2016, 2017",
+     "why": "only the 2015 listing was loaded"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "V1": {
+     "title": "Fix It With Beer: 2018-2021 Crosstrek engine air filter (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=FgY1xXrxCoE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "RetroCarGuy530: 2020 Crosstrek cabin air filter (video + description, part 72880FL00A for 2018-2023)",
+     "url": "https://www.youtube.com/watch?v=GEACkaTLJIA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cars Simplified: Crosstrek wiper blades 2018+ (video + description, 16 in and 26 in set)",
+     "url": "https://www.youtube.com/watch?v=9lsQ2ZVB6Bc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: battery 2018-2023 Crosstrek (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=_G8av6SWbsU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2018-2023 Crosstrek (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=qDdvS8SPBPs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Valley Mobile Automotive: 2018-2023 Crosstrek spark plugs (video, captions)",
+     "url": "https://www.youtube.com/watch?v=EeULg6wUHQQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Fix Stuff Make Stuff: Impreza/Crosstrek 2017-2020 H11 headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=oeEINYyZGYM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2018-2023 Crosstrek 2.0L (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=2L-dHRmT91Q",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FgY1xXrxCoE",
+      "title": "How to replace 2018-2021 Subaru Crosstrek engine air filter",
+      "channel": "Fix It With Beer",
+      "views": 17145,
+      "duration_s": 241,
+      "upload": "20241208",
+      "match": "Title and description say 2018-2021 Crosstrek"
+     },
+     "video_note": "Covers 2018-2021; 2022-2023 not named in the video.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 4-minute video; the filter slips out without unhooking anything, or with one hose clamp off.",
+     "risk": {
+      "level": "low",
+      "what": "Hose boot or clamp not seated again",
+      "how_bad": "Unfiltered air leak; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flat screwdriver or small socket for the hose clamp (shown in video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the airbox or air sensor plug looks cracked or won't seat, let a shop do it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GEACkaTLJIA",
+      "title": "How To: 2020 Subaru Crosstrek - Replace Cabin Air Filter",
+      "channel": "RetroCarGuy530",
+      "views": 85391,
+      "duration_s": 462,
+      "upload": "20210202",
+      "match": "Title says 2020 Crosstrek; description lists the 2018-2023 part"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 8-minute video with the actual swap at about 5 minutes (chapters).",
+     "risk": {
+      "level": "low",
+      "what": "Filter in upside down; airflow should go top to bottom (UP arrow up)",
+      "how_bad": "Weaker airflow; just flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all 2018-2023",
+       "spec": "Subaru 72880FL00A, or an equivalent",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL00A cabin air filter",
+     "skip_if": "If the glovebox or its clips are broken, a shop can do it with the repair.",
+     "note": "Non-Subaru filters may lack the UP marking; airflow must go down toward the blower (V2)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9lsQ2ZVB6Bc",
+      "title": "Subaru Crosstrek Wiper Blade Change: Finally! Aftermarket Wipers That Fit 2018+ Subaru Crosstreks",
+      "channel": "Cars Simplified",
+      "views": 76333,
+      "duration_s": 200,
+      "upload": "20210501",
+      "match": "Description says 2018-2022, all trims"
+     },
+     "video_note": "Video covers 2018-2022.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 3-minute video; Subaru's own blade design needs blades made to fit it.",
+     "risk": {
+      "level": "low",
+      "what": "Buying blades that don't fit Subaru's unique connector",
+      "how_bad": "Return them; V3 says aftermarket options for 2018+ were poor until Aero",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades (aftermarket)",
+       "spec": "16 in and 26 in set that fits the Subaru design (V3 shows Aero)",
+       "src": [
+        "V3"
+       ]
+      },
+      {
+       "p": "Genuine Subaru wiper set",
+       "spec": "3-blade set, includes the rear blade",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "Subaru Crosstrek 2018 wiper blades 26 inch 16 inch",
+     "skip_if": "Rarely; if the wiper arm is bent or the motor is slow, see a shop.",
+     "note": "Which size is driver vs passenger is not stated in the sources, so it is left out."
+    },
+    "battery": {
+     "video": {
+      "id": "_G8av6SWbsU",
+      "title": "How to Replace Battery 2018-2023 Subaru Crosstrek",
+      "channel": "TRQ",
+      "views": 36635,
+      "duration_s": 222,
+      "upload": "20250228",
+      "match": "Title says 2018-2023 Crosstrek (2.0L shown)"
+     },
+     "video_note": "Shot on a 2.0L; the 2.5L battery spec may differ.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: under 4 minutes on video, basic sockets only.",
+     "risk": {
+      "level": "medium",
+      "what": "Short-circuiting a tool across the terminals (V4 lists gloves and glasses)",
+      "how_bad": "Sparks; wear the gloves and glasses",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and 10 mm deep socket, ratchet, gloves, safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If you can't confirm the right group size and type for your engine, let the parts store fit it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "qDdvS8SPBPs",
+      "title": "How to Replace Front Brakes 2018-2023 Subaru Crosstrek",
+      "channel": "TRQ",
+      "views": 32384,
+      "duration_s": 671,
+      "upload": "20250306",
+      "match": "Title says 2018-2023 Crosstrek (2.0L AWD shown)"
+     },
+     "video_note": "Video replaces pads and rotors together.",
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 11-minute video, needs a jack, stands, caliper compressor and a torque wrench.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or wheel not tightened right, or caliper hanging by the hose",
+      "how_bad": "Brake failure risk; get torque specs from the manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "19 mm wrench, 14 mm and 19 mm sockets, dual-piston caliper compressor, caliper hanger, 1/2 in impact, torque wrench, anti-seize, brake fluid",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never done brakes or have no jack stands, pay a shop; brakes are a safety system.",
+     "note": "Torque values are not shown here: no written source loaded (see dropped)."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "EeULg6wUHQQ",
+      "title": "2018-2023 Subaru Crosstrek Spark Plug Replacement",
+      "channel": "Valley Mobile Automotive",
+      "views": 138568,
+      "duration_s": 1079,
+      "upload": "20240829",
+      "match": "Title says 2018-2023; a 2018 (2.0L) is shown"
+     },
+     "video_note": "Shot on a 2018 (2.0L); the 2.5L (2019+) is not covered.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V6: 18-minute video, coils out, plugs deep in the head, battery moved aside for access.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or leaving a coil unlatched",
+      "how_bad": "Damaged head threads or a misfire; a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (1/4 in, shallow), 9/16 in spark plug socket, 3/8 in ratchet, 3 to 9 in extension",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Anti-seize and dielectric grease (shown in video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Iridium spark plugs",
+       "spec": "Pre-gapped from the factory; video says do not re-gap (video-only, check the plug box)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "iridium spark plugs",
+     "skip_if": "If a plug feels stuck, or the plugs were never changed at high mileage, see a shop.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "oeEINYyZGYM",
+      "title": "How to Install a headlight bulbs on Subaru Impreza / Crosstrek 2019, 2017, 2018 and 2020.",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 37996,
+      "duration_s": 323,
+      "upload": "20221228",
+      "match": "Title names 2018-2020 Crosstrek; description says H11 bulb"
+     },
+     "video_note": "Covers 2018-2020 only; 2021-2023 not named.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V7: 5-minute video; housing is opened and the plug disconnected.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers or leaving a retaining plug loose",
+      "how_bad": "A bulb that burns out early or a loose housing",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plastic retaining plugs on hand (description links them); no named tools",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low-beam headlight bulb",
+       "spec": "H11 (video-only; confirm fit with a parts-store lookup)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If your trim has sealed LED headlights, the whole unit is replaced; ask a dealer.",
+     "note": "Bulb type comes only from the video; no written source loaded. High-beam type left out."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "2L-dHRmT91Q",
+      "title": "How to Change Oil 2018-2023 Subaru Crosstrek 2L H4",
+      "channel": "TRQ",
+      "views": 27226,
+      "duration_s": 308,
+      "upload": "20250603",
+      "match": "Title says 2018-2023 Crosstrek 2.0L"
+     },
+     "video_note": "Covers the 2.0L; the 2.5L may differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 5-minute video; needs a jack, stands and a drain pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Loose drain plug or filter not tightened right (V8 uses a torque wrench)",
+      "how_bad": "Oil leak; check under the car after",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket, oil filter wrench, ratchet, torque wrench, floor jack, jack stands, wheel chocks, drain pan, funnel, rags, brake cleaner",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If you can't get the car safely up on stands, a quick-lube shop is fine.",
+     "note": "Oil grade, capacity and filter number need the owner's manual (see dropped)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade, capacity, filter part number",
+     "why": "no non-video source loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size and CCA",
+     "why": "Interstate page did not list them; no other source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part number, gap, torque",
+     "why": "no non-video source; torque would be video-only"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and wheel torque values",
+     "why": "only in video or no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver vs passenger size split",
+     "why": "no source stated it"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High-beam and fog bulb types, which trims have LED",
+     "why": "no source found"
+    },
+    {
+     "job": "all",
+     "fact": "Subaru manual, NGK, Carwitter, subaruparts.com pages",
+     "why": "404 or 403; web search cap was used up"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "20,000-mile interval recalled by video owner",
+     "why": "hearsay in a video; no written source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g3": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek spark plugs (22401AA95A for 2.5L)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek oil filter 15208AA21A (2.5L; supersedes 15208AA15A)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek engine air filter 16546AA16A (2.0L and 2.5L)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek cabin air filter 72880FN00A (2.0L and 2.5L)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek brake pad kits (front 26296FN001, rear 26696VC030)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Subaru Parts Deal: 2025 Crosstrek wiper blades (650 mm and 400 mm parts listed)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-crosstrek-wiper_blade.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ce6F3w8iMf4",
+      "title": "2024 Subaru Crosstrek Limited, Installing A New Engine Air Filter - 1:1 w/Jeff",
+      "channel": "S47 Industries",
+      "views": 2218,
+      "duration_s": 203,
+      "upload": "20251025",
+      "match": "Title says 2024 Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR rating from the 3 min video; no source states a time",
+     "risk": {
+      "level": "low",
+      "what": "Airbox clips not fully latched",
+      "how_bad": "Dust gets in or a rattle; re-latch",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA16A (2.0L and 2.5L)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A air filter",
+     "skip_if": "Nothing hard here; a shop only adds labor cost.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "0w6gDrIMz5I",
+      "title": "Subaru Crosstrek 2024 Cabin Air Filter Replacement",
+      "channel": "DIY Maniac John P",
+      "views": 41781,
+      "duration_s": 130,
+      "upload": "20250514",
+      "match": "Title says 2024 Crosstrek"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "OUR rating from the 2 min video; no source states a time",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a glovebox clip or tab",
+      "how_bad": "A cheap plastic part",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FN00A (2.0L and 2.5L)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "72880FN00A cabin air filter",
+     "skip_if": "Nothing hard here; a shop only adds labor cost.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No 2024-2025 Crosstrek video found (YouTube search 12-02)",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR rating; no sourced time",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Windshield wiper blades",
+       "spec": "Subaru lists 650 mm and 400 mm wiper parts; position (driver/passenger) not stated",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Nothing hard here.",
+     "note": "Sizes and positions not confirmed by the source; measure your old blades."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No 2024-2025 Crosstrek video found (YouTube search 12-02)",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "OUR rating; no sourced time",
+     "risk": {
+      "level": "medium",
+      "what": "Settings or radio memory reset; wrong group size",
+      "how_bad": "Wrong battery may not fit or clamp",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery",
+     "skip_if": "If the car has stop-start, have a shop register the new battery.",
+     "note": "Group size not sourced; see dropped."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "No 2024-2025 Crosstrek video found (YouTube search 12-02)",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "OUR rating; no sourced time",
+     "risk": {
+      "level": "high",
+      "what": "Pads or caliper bolts not tightened or seated right",
+      "how_bad": "Weak brakes, a safety risk",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Subaru 26296FN001 (2.0L and 2.5L); page says it is replaced by 26296FN060",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear brake pad kit",
+       "spec": "Subaru 26696VC030 (2.0L and 2.5L); 26696FN00A is listed for 2.5L",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26296FN001 brake pads",
+     "skip_if": "Brakes are safety-critical; if unsure, pay a shop.",
+     "note": "Electronic parking brake needs a service mode on the rear; not sourced."
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "No 2024-2025 Crosstrek video found (YouTube search 12-02)",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "OUR rating; no sourced time",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug",
+      "how_bad": "Damaged cylinder head",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Subaru 22401AA95A (listed for 2.5L). 2.0L fitment not confirmed; check by VIN",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA95A spark plug",
+     "skip_if": "Plugs are a long-interval job; a shop uses the right torque.",
+     "note": "Gap and torque not sourced; 2.0L plug not confirmed; see dropped."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No 2024-2025 Crosstrek video found (YouTube search 12-02)",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "OUR rating; no sourced time",
+     "risk": {
+      "level": "low",
+      "what": "Touching a halogen bulb glass",
+      "how_bad": "Shorter bulb life",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "Many trims have LED headlights with no bulb to swap; check yours first.",
+     "note": "Bulb type not sourced for 2024-25; see dropped."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "PRsxUW4risU",
+      "title": "2024 Subaru Crosstrek 2.5L Oil Change",
+      "channel": "DIY Maniac John P",
+      "views": 40007,
+      "duration_s": 506,
+      "upload": "20240727",
+      "match": "Title says 2024 Crosstrek 2.5L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "OUR rating from the 8 min video; no source states a time",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket, loose or over-tight drain plug",
+      "how_bad": "Oil leak or engine damage",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA21A (2.5L; page lists it under 2.5L only). 2.0L: older 15208AA15A, which 21A replaced; confirm by VIN",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If you lack a ramp or stands, a shop oil change is cheap.",
+     "note": "Oil grade, capacity and plug torque not sourced from text; see dropped."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque, oil capacity/grade",
+     "why": "only in video or no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gap and torque",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size",
+     "why": "no 2024-25 fitment page loaded (Interstate page didn't confirm fit)"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb types",
+     "why": "fitment pages 404"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Torque specs and tools",
+     "why": "no written source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

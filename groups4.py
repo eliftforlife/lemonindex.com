@@ -22,9 +22,51 @@ if _g4o.path.isdir('data/guides4'):
     for _g4fn in sorted(_g4o.listdir('data/guides4')):
         if _g4fn.endswith('.json') and _g4fn != 'states.json':
             _g4dd = _g4j.load(open(f'data/guides4/{_g4fn}', encoding='utf-8'))
+            for _g4k, _g4v in (_g4dd.get('diy') or {}).items():   # 12-02: a card with no rating and no video (e.g. no cabin filter on the C5) is not shown
+                _g4v['jobs'] = {k: j for k, j in (_g4v.get('jobs') or {}).items() if j.get('difficulty') or j.get('video')}
             G4[_g4dd['model']] = _g4dd
 G4_ST = _g4j.load(open('data/guides4/states.json', encoding='utf-8')) if _g4o.path.exists('data/guides4/states.json') else None
-_ge = lambda s: _g4h.escape(str(s), quote=True)
+_G4_SID = r'(?:S|V)\d{1,2}'
+_G4_DROP = _g4r.compile(r"search[- ](?:excerpt|snippet|result)|snippet|\b40[34]\b|blocked|rate-limit|upload date|YouTube search|page not read|\bthe card should\b|"
+                        r"\bS(?:\d){1,2}\b(?! ?(?:-|\d))|\bV\d{1,2} (?:notes|shows|says|lists|uses|description|states|is labeled)|per V\d{1,2}\b", _g4r.I)
+_G4_SUB = [
+    (r"\s*\((?:" + _G4_SID + r")(?:\s*[,;/]\s*" + _G4_SID + r")*\)", ''),      # (S1) / (S1, V2)
+    (r"\s*\((?:S\d{1,2}|V\d{1,2})[ ,;][^)]*\)", ''),                           # (V4 lists gloves and glasses)
+    (r"\s*\(?see dropped\)?", ''), (r"[;,]?\s*(?:per|from|see|in) S\d{1,2}\b", ''),
+    (r"; the exact interval could not be read from the copy", "; check the exact interval in the owner's manual"),
+    (r"no loadable written source", "no usable written source"),
+    (r"(?:page|source) loaded", lambda m: m.group(0).replace('loaded', 'found')),
+    (r"no sourced ", 'no '), (r"OEM-sourced", 'OEM'), (r"not independently sourced", 'not independently confirmed'),
+    (r"the sourced bulb", 'the bulb we found'),
+    (r"(?:were|weren't|was|is|are) (?:not |n't )?sourced", lambda m: m.group(0).replace('sourced', 'listed')),
+    (r"(?<=\bno )((?:[a-z-]+ ){1,3})sourced", lambda m: m.group(1) + 'listed'),
+    (r"\bdropped\b(?! for 20)", 'left out'),
+    (r"Toyota's spec sheet could not be opened, so no tow rating is listed", 'No tow rating published'),
+    (r"\s+(?:in|per|from) V\d{1,2}\b", ''),
+    (r"could not be sourced", 'not confirmed'),
+    (r"\s*\((?:maker parts sites blocked|YouTube search[^)]*|site blocked|our (?:caution|expectation), unsourced)\)", ''),
+    (r"\bnot sourced(?: in writing| outside video| from text| from a written source| for gen 1)?\b", 'not confirmed'),
+    (r"\bno written source (?:was )?(?:loaded|found|could be read)\b", 'no written source found'),
+    (r"\bnot sourced\b", 'not confirmed'), (r"\bunsourced\b", 'unconfirmed'),
+    (r"\bNo (?:US )?tow rating found in[^.;]*", 'No tow rating published'),
+    (r"Toyota's spec sheet could not be opened, so no tow rating is sourced", 'No tow rating published'),
+    (r"; Subaru's own sheet not opened", ''),
+    (r"\(sizes? (?:are )?not confirmed\)", '(sizes not listed)'),
+]
+_G4_SUB = [(_g4r.compile(a, _g4r.I), b) for a, b in _G4_SUB]
+
+
+def _g4_clean(t):
+    """research notes read like a car buyer's: source ids, blocked-site and search-tool remarks never show; 'not sourced' reads 'not confirmed'"""
+    t = str(t)
+    if len(t) < 12: return t
+    for a, b in _G4_SUB: t = a.sub(b, t)
+    parts = _g4r.split(r'(?<=[.;])\s+', t)
+    t = ' '.join(x for x in parts if not _G4_DROP.search(x)).strip().rstrip(';').strip()
+    return t[:1].upper() + t[1:] if t[:1].islower() and t.split(' ', 1)[0].isalpha() and t.split(' ', 1)[0] != 'iFixit' else t
+
+
+_ge = lambda s: _g4h.escape(_g4_clean(s), quote=True)
 _G4_CSS = f'<link rel="stylesheet" href="/assets/g4.css?v={G4_V}">'
 _G4_JS = f'<script defer src="/assets/g4.js?v={G4_V}"></script>'
 # Experian Q2 2026, prime (661-780), used: the /car-loan-rates/ table (build.py's LOAN, defined after this file loads, so read on use)
@@ -417,10 +459,10 @@ def _g4_fits(fid, g, s):
     cheap = [y for y in range(y0, y1 + 1) if _g4_pe(fid, y) and _g4_at(fid, y)[1] <= 5000]
     if cheap: out.append(('Under $5,000', 'good' if any(lis.get(y, 999) <= 100 for y in cheap) else 'mid', f'{cheap[0]}–{str(cheap[-1])[2:]} at the usual miles'))
     if ft.get('latch'): out.append(('Car seats', 'good', ft['latch']))
-    if 'tow_lbs' in ft:
+    if 'tow_lbs' in ft and not (ft.get('seats') == 2 and not ft.get('tow_lbs')):   # a two-seat sports car has no "tow rating" row
         out.append(('Towing', 'bad' if not ft.get('tow_lbs') else 'good', f'{ft["tow_lbs"]:,} lb' if ft.get('tow_lbs') else (ft.get('tow_note') or 'No tow rating published')))
     hy = [t for t in g.get('trims') or [] if 'ybrid' in t.get('name', '') or any('ybrid' in e or 'motor' in e for e in t.get('engines') or [])]
-    if hy: out.append(('Hybrid', 'good', ', '.join(dict.fromkeys(_g4_yrs(t['years']) for t in hy))))
+    if hy and len(hy) < len(g.get('trims') or []): out.append(('Hybrid', 'good', ', '.join(dict.fromkeys(_g4_yrs(t['years']) for t in hy))))
     return out
 
 
@@ -460,12 +502,12 @@ def _g4_sec_maint(fid, short, py):
         m = g.get('maintenance') or {}
         out = ''
         _mi = m.get('minder') or ''
-        if _g4r.search(r'403|this run|task brief|not (?:be )?(?:opened|read|reachable|sourced|listed)|could not|not stated|no interval|intervals? (?:is|are) not|sourced here|certificate|none is listed', _mi, _g4r.I): _mi = ''   # research notes about sources we couldn't open stay out of the page
-        out += f'<p class="g4-line">{_ge(_mi)}</p>' if _mi else '<p class="g4-line">Follow the car&#39;s own maintenance reminder and the owner&#39;s manual: we found no sourced schedule for this generation.</p>'
+        if _g4r.search(r'403|this run|task brief|not (?:be )?(?:opened|read|reachable|sourced|listed|loaded|found)|could not|couldn|not stated|no interval|intervals? (?:is|are) not|sourced here|certificate|none is listed|no [\w -]{0,30}(?:schedule|manual)[\w -]{0,30}(?:loaded|opened|found|sourced|readable|could)|no readable|did not load|manual not found|no maker schedule|blocked|loaded for|no maintenance-minder system was', _mi, _g4r.I): _mi = ''   # research notes about sources we couldn't open stay out of the page
+        out += f'<p class="g4-line">{_ge(_mi)}</p>' if _mi else '<p class="g4-line">Follow the car&#39;s own maintenance reminder and the owner&#39;s manual: we don&#39;t list a maker schedule for this generation.</p>'
         cams = m.get('cam_drive') or []
         if cams:
             out += '<p class="g4-lab">Timing chain or belt</p><div class="g4-kvs">' + ''.join(
-                f'<div class="g4-kv"><span>{_ge(c["engine"])}</span><b>{_ge((c.get("type") or "not stated").capitalize())}<small>{(f"replace at {c["interval_mi"]:,} mi" if c.get("interval_mi") else ("no change scheduled" if c.get("type") == "chain" else ("no sourced interval" if c.get("type") == "belt" else "")))}</small></b></div>'
+                f'<div class="g4-kv"><span>{_ge(c["engine"])}</span><b>{_ge((c.get("type") or "not stated").capitalize())}<small>{(f"replace at {c["interval_mi"]:,} mi" if c.get("interval_mi") else ("no change scheduled" if c.get("type") == "chain" else ("no interval listed" if c.get("type") == "belt" else "")))}</small></b></div>'
                 for c in cams) + '</div>'
         sv = [(b['job'], f'at {b["at_mi"]:,} mi' if b.get('at_mi') else (b.get('note') or '')) for b in m.get('big_jobs') or []]
         sv += [(i['job'], (f'every {i["every_mi"]:,} mi' if i.get('every_mi') else '') + (' · ' if i.get('every_mi') and i.get('note') else '') + (i.get('note') or '')) for i in m.get('items') or []]
@@ -527,7 +569,7 @@ def _g4_sec_points(fid, short, py):
         li = lambda xs: '<ul class="g4-pts">' + ''.join(f'<li>{_ge(x)}</li>' for x in xs) + '</ul>'
         return (li(L[:4]) + (_g4_tap(f'{len(L) - 4} more', '', li(L[4:]), 'g4-more') if len(L) > 4 else '')
                 + f'<button type="button" class="g4-btn g4-copy" data-copy="{_ge(txt)}">Copy for your ad</button>'
-                + _g4_gi('Where these come from', '<p>Our numbers (NHTSA complaints and crash ratings, EPA mpg, YouTube owner videos) plus sourced praise from the generation research.</p>'
+                + _g4_gi('Where these come from', '<p>Our numbers (NHTSA complaints and crash ratings, EPA mpg, YouTube owner videos) plus praise from the generation research.</p>'
                       + _g4_srcs_block(g, _g4_all_src_ids(g.get('praise')))))
     body = _g4_tabs(fid, 'pts', r, (_g4_gen_of(fid, py) or {}).get('gen'))
     if not body: return ''

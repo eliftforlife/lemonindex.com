@@ -1,0 +1,4834 @@
+{
+ "model": "toyota-prius",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2024 Toyota Prius: Toyota pressroom model page",
+     "url": "https://pressroom.toyota.com/vehicle/2024-toyota-prius/",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Stunning style and elevated efficiency: the 2024 Toyota Prius (Toyota press release)",
+     "url": "https://pressroom.toyota.com/stunning-style-and-elevated-efficiency-the-2024-toyota-prius/",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "2023 Toyota Prius Warranty and Maintenance Guide (Toyota, 21-TCS-16235)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-23Prius/pdf/T-MMS-23Prius.pdf",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "IIHS 2024 Toyota Prius 4-door hatchback ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/prius-4-door-hatchback/2024",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls for 2023 Toyota Prius",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=prius&modelYear=2023",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "fueleconomy.gov: 2024 Toyota Prius",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2024_Toyota_Prius.shtml",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "2024 Toyota Prius (Cars.com research page)",
+     "url": "https://www.cars.com/research/toyota-prius-2024/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "Toyota Prius wins MotorTrend 2024 Car of the Year (Toyota pressroom)",
+     "url": "https://pressroom.toyota.com/toyota-prius-receives-top-honors-as-the-2024-motortrend-car-of-the-year/",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "Toyota Prius wins 2024 World Car Design of the Year (Toyota pressroom)",
+     "url": "https://pressroom.toyota.com/toyota-prius-wins-2024-world-car-design-of-the-year/",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "Toyota Prius (XW60) overview (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Prius_(XW60)",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "2024 Toyota Prius specs (Kelley Blue Book)",
+     "url": "https://www.kbb.com/toyota/prius/2024/specs/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "LE",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "17-in alloys",
+      "8-in touchscreen",
+      "Blind-spot monitor",
+      "6 USB-C ports"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "19-in alloys",
+      "Heated seats",
+      "Smart key",
+      "Wireless charger",
+      "Parking assist"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "12.3-in JBL screen",
+      "Ventilated seats",
+      "Heated wheel",
+      "Power liftback"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "Best mpg of the three (57 combined front-drive; 54 with AWD) and still has Toyota Safety Sense 3.0 and blind-spot monitor",
+     "src": [
+      "S2",
+      "S6"
+     ]
+    },
+    {
+     "pick": "XLE",
+     "line": "Adds heated seats, smart key and wireless charger over the LE, but mpg drops to 52 (front-drive; 49 with AWD) on 19-in wheels",
+     "src": [
+      "S2",
+      "S6"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "Toyota's spec sheet could not be opened, so no tow rating is sourced",
+    "awd": true,
+    "latch": "2 full LATCH positions plus a tether anchor in the middle (IIHS rates LATCH ease Good)",
+    "src": {
+     "seats": [
+      "S7"
+     ],
+     "awd": [
+      "S2"
+     ],
+     "latch": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: service every 5,000 miles or 6 months; Toyota says oil is due every 10,000 miles or 12 months if 0W-16 is used",
+    "minder_src": [
+     "S3"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "10,000 mi / 12 mo with 0W-16; if 0W-20 is used, change at 5,000 mi / 6 mo and refill with 0W-16 (Toyota note); 5,000 mi under dirt/dusty roads",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "inspected at 15,000 mi",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Hybrid battery cooling intake filter",
+      "every_mi": 20000,
+      "note": "look at it every 5,000 mi and clean if dusty; clean every 20,000 mi",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Engine/inverter coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "first replacement at 100,000 mi / 120 mo, then every 50,000 mi / 60 mo; inspected from 15,000 mi on",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Rear differential oil (AWD)",
+      "every_mi": 60000,
+      "note": "Toyota lists replacement at 60,000 mi only under towing / heavy loading; otherwise inspect for leaks",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid",
+      "every_mi": 60000,
+      "note": "inspected for leaks normally; replaced at 60,000 mi only under towing or heavy loading",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Engine/inverter coolant change",
+      "at_mi": 100000,
+      "engines": [
+       "2.0 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "2.0 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Rear door switch can short out in water",
+      "years": [
+       2023,
+       2026
+      ],
+      "engines": [],
+      "watch_for": "An unlocked rear door could open on its own; recall 24V274 was expanded by 26V049, so check the VIN",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-16 (0W-20 allowed, but then change at 5,000 mi / 6 mo)",
+      "engines": [
+       "2.0 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Engine/inverter coolant",
+      "spec": "Toyota Super Long-Life Coolant or similar non-silicate, non-amine, non-borate ethylene-glycol",
+      "engines": [
+       "2.0 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S3"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2024",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "MotorTrend 2024 Car of the Year",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "2024 World Car Design of the Year",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Up to 57 mpg combined (LE); 52 on XLE and Limited",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall rating",
+     "years": [
+      2024
+     ],
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume (cu ft)",
+     "why": "Toyota spec PDF returned 403; pressroom, Cars.com and Wikipedia give no number"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "same: no source that opened gave a figure"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no opened source states one"
+    },
+    {
+     "fact": "Timing chain vs belt",
+     "why": "no opened source says; not guessed"
+    },
+    {
+     "fact": "Brake fluid interval",
+     "why": "Toyota guide only says inspect level and condition"
+    },
+    {
+     "fact": "Nightshade trim (2025)",
+     "why": "only in Wikipedia; not used for a buyer-facing claim"
+    },
+    {
+     "fact": "Rearview camera software recall 25V744",
+     "why": "NHTSA text names only Panoramic View Monitor models and does not name the Prius"
+    },
+    {
+     "fact": "Curb weight, MSRP by trim",
+     "why": "MSRP table was an image; KBB prices are estimates, not used"
+    },
+    {
+     "fact": "Hybrid battery warranty note",
+     "why": "10 yr / 150,000 mi stated in the 2024 press release (S2); not added as a weak point because it is a plus, not a problem"
+    },
+    {
+     "fact": "Length 181.1 in",
+     "why": "only source was Wikipedia (text read did not confirm it); Cars.com page gives no length; removed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Toyota Prius Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Prius/pdf/T-MMS-18Prius.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota: all-new 2016 Prius (trims, MSRP, EPA estimates)",
+     "url": "https://pressroom.toyota.com/?p=21923",
+     "kind": "manufacturer"
+    },
+    "S3": {
+     "title": "Toyota: 2020 Prius press release (trims, AWD-e, standard equipment)",
+     "url": "https://pressroom.toyota.com/?p=55679",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "IIHS 2016 Toyota Prius ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/prius-4-door-hatchback/2016",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "2016 Toyota Prius Four specs (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-prius-2016/specs/381375",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2020 Toyota Prius: What's Changed (Cars.com)",
+     "url": "https://www.cars.com/articles/2020-toyota-prius-whats-changed-410210",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "Toyota dealer letter, safety recall J0T / NHTSA 18V-579 (engine wire harness)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V579-3581.pdf",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Two",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Base trim",
+      "Nickel-metal hydride battery"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Two Eco",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Best MPG of the line (56 combined)",
+      "Lithium-ion battery"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Three / Three Touring",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "More convenience and tech",
+      "Touring: 17-inch alloys, fog lights"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Four / Four Touring",
+     "years": [
+      2016,
+      2018
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Top non-Touring grade",
+      "Touring: most equipment"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "L Eco",
+     "years": [
+      2019,
+      2022
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Base trim",
+      "58/53/56 mpg",
+      "Safety Sense P standard"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "LE",
+     "years": [
+      2019,
+      2022
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Blind spot monitor with rear cross traffic alert",
+      "AWD-e available"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "XLE",
+     "years": [
+      2019,
+      2022
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Heated front seats",
+      "Wireless charging",
+      "AWD-e available"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2019,
+      2022
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "11.6-inch screen with nav",
+      "JBL audio",
+      "Head-up display"
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "LE",
+     "line": "Adds blind spot monitor with rear cross traffic alert to the base trim (2019+)",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "AWD-e",
+     "line": "LE or XLE with rear electric motor; 50 mpg combined and an older-style Ni-MH battery",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "hatchback": 27
+    },
+    "rear_legroom_in": {
+     "hatchback": 33
+    },
+    "length_in": {
+     "hatchback": 178.7
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists no towing rating; Toyota publishes none we could find",
+    "awd": false,
+    "latch": "IIHS rates LATCH ease of use Good",
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S5"
+     ],
+     "rear_legroom_in": [
+      "S5"
+     ],
+     "length_in": [
+      "S5"
+     ],
+     "tow_lbs": [
+      "S5"
+     ],
+     "awd": [
+      "S3"
+     ],
+     "latch": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: service every 5,000 miles or 6 months; with 0W-16 oil the oil change can stretch to 10,000 miles or 12 months. Reset the MAINT REQD light after each oil change.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl hybrid",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Toyota's schedule has no timing item, only a chain/belt in powertrain warranty text",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "with 0W-16; with 0W-20 change at 5,000 mi or 6 months",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Automatic transmission fluid (towing or heavy-load use only)",
+      "every_mi": null,
+      "every_yr": null,
+      "note": "Toyota lists replacement only under towing/heavy loading severe use; normal schedule only inspects for leaks",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "150,000 mi for PZEV versions",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "first at 100,000 mi/120 months, then every 50,000 mi/60 months; inverter coolant first at 150,000 mi; inspected at 15,000 mi",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Engine coolant replacement",
+      "at_mi": 100000,
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Engine wire harness short at the power control unit",
+      "years": [
+       2016,
+       2018
+      ],
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "watch_for": "Fire risk; Toyota recall 18V-579 (192,300 cars), free fix. Check it is done.",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-16 (0W-20 allowed, shorter interval)",
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Toyota Super Long-Life or similar non-silicate ethylene-glycol",
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ with the optional front crash prevention",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS Good in all five crash tests (2016)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "52 mpg combined, 56 on the Eco, EPA estimates",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Safety Sense P standard on every 2020 Prius",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov returned 403"
+    },
+    {
+     "fact": "Timing chain vs belt from an official Toyota source",
+     "why": "only parts sites said chain; Toyota's guide has no timing item"
+    },
+    {
+     "fact": "Brake fluid and transaxle fluid interval and spec",
+     "why": "not in Toyota's schedule text we could read"
+    },
+    {
+     "fact": "Horsepower for the full hybrid system",
+     "why": "Cars.com shows 121 hp; not confirmed by Toyota"
+    },
+    {
+     "fact": "Hybrid battery 10-year warranty outside CA-type states",
+     "why": "guide shows 96 months/100,000 mi federally"
+    },
+    {
+     "fact": "Prius Prime (separate model) and 2021-22 changes",
+     "why": "not researched"
+    },
+    {
+     "fact": "Cargo with seat folded for 2016-18",
+     "why": "only 2020 figure sourced (65.5 FWD, 62.7 AWD-e)"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "none published in sources"
+    },
+    {
+     "fact": "Price premiums per trim",
+     "why": "2016 MSRPs only; no used-market sourcing"
+    },
+    {
+     "fact": "Smart key/push-button start, parking sonar and 8-way power seat on LE/XLE",
+     "why": "not confirmed in readable part of Toyota's 2020 release"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 3,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2013 Prius Warranty and Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Prius/pdf/2013_Toyota_Prius_WMG.pdf",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "Toyota safety recall J0V remedy notice (2010-2014 Prius, NHTSA copy)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V684-6529.pdf",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "2013-2017 Toyota Prius recalled for hybrid-system defect (Green Car Reports, recall 20TB10)",
+     "url": "https://www.greencarreports.com/news/1128758_2013-2017-toyota-prius-models-recalled-for-potential-hybrid-system-defect",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA 5-star ratings, 2012 Toyota Prius 5 HB FWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/6273",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "IIHS ratings, 2012 Toyota Prius",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/prius-4-door-hatchback/2012",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "EPA fueleconomy.gov, 2012 Toyota Prius",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/31767",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "Toyota Prius (XW30) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Prius_(XW30)",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "2012 Toyota Prius trims and specs (CarGurus)",
+     "url": "https://www.cargurus.com/Cars/2012-Toyota-Prius-Trims-c23167",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "2012 Toyota Prius research page (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-prius-2012/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "Used Toyota Prius 3rd gen buying guide (UseCarScout)",
+     "url": "https://usecarscout.com/blog/used-toyota-prius-3rd-gen-buying-guide",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Two",
+     "years": [
+      2010,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Base trim",
+      "15-inch wheels",
+      "Smart Key and 6.1-inch touchscreen (S8)"
+     ],
+     "src": [
+      "S7",
+      "S10"
+     ]
+    },
+    {
+     "name": "Three",
+     "years": [
+      2010,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Entune navigation",
+      "Rearview camera"
+     ],
+     "src": [
+      "S10",
+      "S8",
+      "S7"
+     ]
+    },
+    {
+     "name": "Four",
+     "years": [
+      2010,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "8-way power driver seat",
+      "Heated front seats",
+      "JBL audio",
+      "SofTex seats"
+     ],
+     "src": [
+      "S7",
+      "S8",
+      "S10"
+     ]
+    },
+    {
+     "name": "Five",
+     "years": [
+      2010,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "LED headlights",
+      "17-inch wheels",
+      "Sunroof"
+     ],
+     "src": [
+      "S10",
+      "S8"
+     ]
+    },
+    {
+     "name": "Plug-in Hybrid",
+     "years": [
+      2012,
+      2015
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl plug-in hybrid"
+     ],
+     "adds": [
+      "Lithium-ion plug-in battery",
+      "Short electric-only range"
+     ],
+     "src": [
+      "S7",
+      "S10"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Four",
+     "line": "Best value: adds the power driver seat, heated front seats and JBL audio over the Three",
+     "src": [
+      "S10",
+      "S8"
+     ]
+    },
+    {
+     "pick": "Three",
+     "line": "Cheapest trim with navigation and a rearview camera, if you can live without the Four's extras",
+     "src": [
+      "S10",
+      "S8"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "hatchback": 21.6
+    },
+    "rear_legroom_in": {
+     "hatchback": 36.0
+    },
+    "length_in": {
+     "hatchback": 176.4
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found; Toyota's guide lists towing only as a special operating condition",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S9"
+     ],
+     "cargo_cuft": [
+      "S8"
+     ],
+     "rear_legroom_in": [
+      "S8"
+     ],
+     "length_in": [
+      "S8",
+      "S7"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S6"
+     ],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Toyota's fixed schedule: service every 5,000 miles or 6 months, with an oil change every 10,000 miles or 12 months on 0W-20.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "1.8 L 4-cyl hybrid",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "The Toyota guide lists no timing belt or accessory belt job; the engine uses an electric water pump",
+      "src": [
+       "S1",
+       "S7"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 10000,
+      "every_yr": 1,
+      "note": "0W-20 only. Use 5,000 miles or 6 months for repeated short cold trips, towing or heavy loads",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 5000,
+      "every_yr": 0.5,
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "Replace; inspect more often on dusty roads",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 30000,
+      "every_yr": 3,
+      "note": "With the solar roof vent: clean at 10,000, replace every 20,000 miles",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 120000,
+      "every_yr": 12,
+      "note": "150,000 miles on PZEV cars",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 100000,
+      "every_yr": 10,
+      "note": "First change at 100,000 miles, then every 50,000 miles or 5 years",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Inverter coolant",
+      "every_mi": 150000,
+      "every_yr": 15,
+      "note": "First change at 150,000 miles, then every 50,000 miles or 5 years",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Engine coolant change",
+      "at_mi": 100000,
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "at_mi": 120000,
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "job": "Inverter coolant change",
+      "at_mi": 150000,
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Hybrid system may not fail safe and can stall: recall J0V",
+      "years": [
+       2010,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for recall 18V-684; the fix is a free software update",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Inverter overheats under hard acceleration: recall 20TB10",
+      "years": [
+       2013,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Power-reduction warning or sudden loss of power; check the VIN for the free fix",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Oil burning from piston rings",
+      "years": [
+       2010,
+       2011
+      ],
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "watch_for": "Low oil between changes; ask Toyota whether this VIN is covered by customer support program ZE7",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "ABS software and brake booster pump problems",
+      "years": [
+       2010,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "2010 ABS recall 10V039 (check the VIN). Brake booster pump problems: ask Toyota whether a customer support program covers the car",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Inverter cooling pump failure",
+      "years": [
+       2010,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Code P261B and an inverter warning light; do not keep driving with it on",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Hybrid battery wear with age",
+      "years": [
+       2010,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Heat and age wear the pack; the hybrid warranty is 8 years or 100,000 miles (10 years or 150,000 in California-emissions states)",
+      "src": [
+       "S10",
+       "S1"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 (Toyota's guide says to replace the oil and filter at the next visit if 0W-20 was not used)",
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Engine and inverter coolant",
+      "spec": "Toyota Super Long-Life Coolant or a similar long-life hybrid organic acid coolant",
+      "engines": [
+       "1.8 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating (2012 model)",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS rates front, side and head restraints Good (roof strength Good on 2011-2015 cars built after Dec 2010)",
+     "years": [
+      2010,
+      2015
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "EPA rates the 2012 Prius 48 mpg combined (49 city, 46 highway)",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Hybrid battery and inverter covered 8 years or 100,000 miles (10 years or 150,000 in California-emissions states)",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com owners score its reliability 4.8 out of 5",
+     "years": [
+      2012
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Toyota maintenance guide PDFs T-MMS-12/13/14Prius",
+     "why": "403 from assets.sia.toyota.com; used the 2013 Warranty and Maintenance Guide found by search instead"
+    },
+    {
+     "fact": "Maintenance intervals for years other than 2013",
+     "why": "only the 2013 guide was read; schedule assumed the same across the generation"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Brake fluid, transaxle and differential fluid replace intervals",
+     "why": "the 2013 guide lists them as inspect-only outside towing"
+    },
+    {
+     "fact": "Wheel size by trim (15 vs 17 inch)",
+     "why": "Wikipedia and CarGurus disagree"
+    },
+    {
+     "fact": "Exact trim feature lists by year",
+     "why": "review sites conflict and the One may be fleet only; kept features two sources agree on"
+    },
+    {
+     "fact": "2012 EPA rating",
+     "why": "Cars.com shows 51/48 (old rating); kept EPA's 49/46/48"
+    },
+    {
+     "fact": "Plug-in electric range and battery size",
+     "why": "Wikipedia only; not used for a number a buyer acts on"
+    },
+    {
+     "fact": "Car and Driver / MotorTrend awards",
+     "why": "no source found"
+    },
+    {
+     "fact": "Blog-only warranty-program terms (ZE7 and ZJB '10 years or 150,000 miles'), P261B 80-150k range, battery 8-12 year life",
+     "why": "UseCarScout only; buyer-actionable, so removed numbers and told buyers to confirm with Toyota"
+    },
+    {
+     "fact": "Trim claims: LED daytime lights on Two, smart key only on Three",
+     "why": "not supported by CarGurus or UseCarScout"
+    },
+    {
+     "fact": "5W-20 allowed with 5,000-mile change",
+     "why": "not in the Toyota guide; guide says see owner's manual for viscosity"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 28,
+    "removed": 6,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Toyota Prius (Cars.com research)",
+     "url": "https://www.cars.com/research/toyota-prius-2007/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2009 Toyota Prius (Cars.com research)",
+     "url": "https://www.cars.com/research/toyota-prius-2009/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2004 Toyota Prius (Cars.com research)",
+     "url": "https://www.cars.com/research/toyota-prius-2004/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "EPA: 2007 Toyota Prius",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2007_Toyota_Prius.shtml",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "IIHS: 2007 Toyota Prius ratings (frontal applies 2004-09, side 2007-09)",
+     "url": "https://www.iihs.org/ratings/vehicle/toyota/prius-4-door-hatchback/2007",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2007 Prius (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=prius&modelYear=2007",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2005 Prius (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=prius&modelYear=2005",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA 5-star ratings, 2007 Prius",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/2176",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2004,
+      2009
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Hybrid system"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2007,
+      2009
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "Firmer sport suspension"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Base",
+     "line": "Every trim gets the same hybrid drivetrain and mpg, so the cheapest clean one is the value pick",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "hatchback": 14.4
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "hatchback": 175.0
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in our sources",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Toyota's maintenance schedule (fixed-interval, no Maintenance Minder)",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Steering extension shaft splines can wear",
+      "years": [
+       2004,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Looseness or play in the steering. Recall 12V537000.",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Electric water pump wire can corrode",
+      "years": [
+       2004,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Hybrid system stalls while driving. Recall 12V536000.",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Steering intermediate shaft can crack",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Loss of steering control. Recall 06V188000.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Side and curtain airbag inflators",
+      "years": [
+       2004,
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Airbag may not fully inflate. Recall 06V096000.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Floor mat can trap the accelerator",
+      "years": [
+       2004,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Pedal stuck open. Recall 09V388000.",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Winter mileage drops noticeably",
+      "years": [
+       2008,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Lower mpg in cold weather",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "EPA rated 48 city, 45 highway, 46 combined (2007)",
+     "years": [
+      2007
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS Good in the frontal crash test, 2004-09",
+     "years": [
+      2004,
+      2009
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Good in the side test with standard side airbags, 2007-09",
+     "years": [
+      2007,
+      2009
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Cars.com: best value among hybrids for performance, efficiency and room (2008)",
+     "years": [
+      2008
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance schedule beyond oil/rotation, plugs, fluids, oil grade",
+     "why": "Toyota's maintenance PDF returned 403; the 2004 log hosting site returned an error"
+    },
+    {
+     "fact": "Timing chain vs belt for the 1.5 L engine",
+     "why": "no source opened"
+    },
+    {
+     "fact": "Hybrid battery warranty and replacement cost",
+     "why": "no source found"
+    },
+    {
+     "fact": "Rear legroom, LATCH layout, tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "2004 EPA 60/51 mpg vs 48/45 for 2007",
+     "why": "EPA changed its test method in 2008; cited 2007 only"
+    },
+    {
+     "fact": "Cargo volume for 2004-06 and 2009",
+     "why": "only the 2007 page lists it"
+    },
+    {
+     "fact": "NHTSA star ratings",
+     "why": "2007 car shows overall Not Rated; frontal 4 stars, side 5 driver, rollover 4"
+    },
+    {
+     "fact": "Smart key and stability control as standard on Base",
+     "why": "Cars.com 2007 page mentions a smart key but not that it is standard, and says nothing on stability control"
+    },
+    {
+     "fact": "Oil/filter/rotation every 5,000 mi or 6 months",
+     "why": "only source was a hosted 2004 log PDF that could not be read (image/compressed)"
+    },
+    {
+     "fact": "Hybrid battery fan cleaning every 25,000 mi",
+     "why": "TSB PDF unreadable; only a search snippet supported it"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 3,
+    "fixed": 1
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation (US)",
+   "years": [
+    2001,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Prius (XW10), US 2001-2003 NHW11 specs",
+     "url": "https://en.wikipedia.org/wiki/Toyota_Prius_(XW10)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "2003 Toyota Prius, EPA fuel economy",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2003_Toyota_Prius.shtml",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "2001-03 Toyota Prius used-car review (Consumer Guide)",
+     "url": "https://consumerguide.com/used/2001-03-toyota-prius/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2003 Prius Scheduled Maintenance Guide (Toyota)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY03_MS0002/pdf/priussch.pdf",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "Toyota Prius recalls by model year (NHTSA data)",
+     "url": "https://recallexplained.com/toyota/prius/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "2003 Toyota Prius research page, NHTSA ratings and owner reviews (Cars.com)",
+     "url": "https://www.cars.com/research/toyota-prius-2003/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Prius (one trim)",
+     "years": [
+      2001,
+      2003
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.5 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "ABS",
+      "Automatic climate control",
+      "Keyless entry",
+      "Alloy wheels",
+      "Options: side airbags, cruise, nav"
+     ],
+     "src": [
+      "S3",
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Only one trim",
+     "line": "Only one trim was sold; look for the optional front side airbags and cruise control",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": null,
+    "rear_legroom_in": null,
+    "length_in": null,
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources used",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S6"
+     ],
+     "cargo_cuft": [],
+     "rear_legroom_in": [],
+     "length_in": [],
+     "tow_lbs": [],
+     "awd": [],
+     "latch": []
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule: oil and filter every 7,500 miles or 6 months (5,000 miles or 4 months in dusty or cold short-trip use)",
+    "minder_src": [
+     "S4"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "5,000 miles or 4 months in dusty roads or short cold trips",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 30000,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 30000,
+      "note": "then every 30,000 miles (60k, 90k, 120k)",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Inverter coolant",
+      "every_mi": 30000,
+      "note": "separate loop from the engine coolant",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Spark plugs",
+      "every_mi": 60000,
+      "note": "listed at 60,000 and 120,000 miles",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Air conditioning filter",
+      "every_mi": 22500,
+      "every_yr": 1.5,
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "job": "Valve clearance and drive belts",
+      "every_mi": 60000,
+      "note": "inspect only; belts inspected every 15,000 miles after 60,000",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Engine and inverter coolant change",
+      "at_mi": 30000,
+      "engines": [
+       "1.5 L 4-cyl hybrid"
+      ],
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Power steering torque sensor fault",
+      "years": [
+       2001,
+       2001
+      ],
+      "engines": [],
+      "watch_for": "Power steering warning light and higher steering effort; recall 00V285 (2001)",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Steering linkage nuts may loosen",
+      "years": [
+       2001,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Less steering assist in left turns; recall 11V304, free fix",
+      "src": [
+       "S5",
+       "S3"
+      ]
+     },
+     {
+      "what": "Crankshaft position sensor oil leak",
+      "years": [
+       2001,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Engine oil can reach the sensor connector; recall 06V266",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Warning lights after cold start",
+      "years": [
+       2001,
+       2002
+      ],
+      "engines": [],
+      "watch_for": "Master, Hybrid and Check Engine lights may come on together after a cold restart below 32 F; Consumer Guide says a revised control computer fixes it",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "No start after sitting or short trips",
+      "years": [
+       2001,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "Weak 12-volt battery; Consumer Guide says upgrade from 272 to 356 CCA",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Inverter failure",
+      "years": [
+       2001,
+       2003
+      ],
+      "engines": [],
+      "watch_for": "After heavy stop-and-go or long hot-weather highway driving: low power or the Ready light does not come on; Consumer Guide says the inverter needs replacing",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "EPA rates it 42 city / 41 highway (current method)",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Consumer Guide: fuel economy and easy maneuvering are the strengths",
+     "years": [
+      2001,
+      2003
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Owners report about 45 mpg in real driving",
+     "years": [
+      2003
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing belt or chain type",
+     "why": "Toyota's guide lists no timing belt service; no source states the type"
+    },
+    {
+     "fact": "Engine oil grade and capacity, brake fluid, transaxle fluid spec",
+     "why": "not in the schedule booklet; owner's manual not found"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Drive type (FWD)",
+     "why": "no source states it directly"
+    },
+    {
+     "fact": "Hybrid battery lifespan and replacement cost",
+     "why": "no sourced figure; owners report costly replacements"
+    },
+    {
+     "fact": "2009 throttle body starting campaign",
+     "why": "only source cites an unrelated page"
+    },
+    {
+     "fact": "Original EPA 52/45 mpg",
+     "why": "Cars.com and Consumer Guide show 52/45, fueleconomy.gov shows 42/41; kept the government figure"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov blocked; Cars.com quotes driver front 3, passenger 4, rollover 4"
+    },
+    {
+     "fact": "Cargo 11.8 cu ft, rear legroom 35.4 in, length 169.6 in",
+     "why": "Edmunds and The Car Connection return 403; Consumer Guide's spec labels are ambiguous; Wikipedia does not state them"
+    },
+    {
+     "fact": "AWD false (FWD)",
+     "why": "no loaded source states drive type"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 5,
+    "fixed": 3
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2002 Prius spark plugs (90919-01217 / -01218, 1NZ-FXE)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2002 Prius oil filter (90915-10003)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2002 Prius engine air filter (17801-21020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2002 Prius cabin air filter (87139-47010)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2002 Prius wiper blades (21.2 in driver, 19.8 in passenger)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2002 Prius headlight bulbs (90981-13055, 12V 60/55W)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2002 Prius 12V battery (28800-21050)",
+     "url": "https://www.toyotapartsdeal.com/oem-2002-toyota-prius-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Auto-data: Toyota Prius I NHW10 1.5 (oil capacity 3.7 L / 3.91 US qt)",
+     "url": "https://www.auto-data.net/en/toyota-prius-i-nhw10-1.5-16v-58hp-3554",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "YouTube: Prius Oil change 2003, Gen1 (Happy Fixing)",
+     "url": "https://www.youtube.com/watch?v=DEdi2qjF4qc",
+     "kind": "video"
+    },
+    "S10": {
+     "title": "YouTube: Prius 2001-2003 cabin air filter (Scotties Hobbies)",
+     "url": "https://www.youtube.com/watch?v=c35lfDqwPK8",
+     "kind": "video"
+    },
+    "S11": {
+     "title": "YouTube: Changing spark plugs in a gen 1 Prius (Ben Jammin)",
+     "url": "https://www.youtube.com/watch?v=R031wOmkmhA",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "YouTube: 2002 Prius (Gen 1) front brake pads and rotors (Roving the Pines)",
+     "url": "https://www.youtube.com/watch?v=8M3BvY5uRno",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "YouTube: Gen 1 Prius headlight bulb 00-03 (thecollegepicker)",
+     "url": "https://www.youtube.com/watch?v=jQj_wQf_8Y8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": "No clear gen 1 (2001-2003) video found",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "Our rating: housing clips on a small 1.5L engine; no video or how-to cited",
+     "risk": {
+      "level": "low",
+      "what": "Housing not re-seated, letting dirty air in",
+      "how_bad": "A wasted filter",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic screwdriver or socket set (size not sourced)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-21020 (1.5L 1NZ-FXE)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the housing is cracked or you are unsure of the clips, have a shop do it",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "c35lfDqwPK8",
+      "title": "Toyota Prius 2001 - 2003 Cabin Air Filter Remove & Replace",
+      "channel": "Scotties Hobbies",
+      "views": 2557,
+      "duration_s": 176,
+      "upload": "20190822",
+      "match": "Title says 2001-2003 Prius; shows a 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S10: creator calls it an easy 5 minute project",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a plastic cover tab",
+      "how_bad": "A small trim part",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-47010 (dust filter)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the cover tabs are brittle and snapping, a shop can fix the cover too",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No clear gen 1 (2001-2003) video found",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our rating: standard arm-clip blades; no video cited",
+     "risk": {
+      "level": "low",
+      "what": "Wrong length or blade type for the arm",
+      "how_bad": "A blade that chatters or does not fit",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "21.2 in (Toyota 85222-50040 listing)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "19.8 in (Toyota 85212-35070 listing)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades 21 inch 20 inch",
+     "skip_if": "If the arm is bent or the spring is weak, replace the arm, not just the blade",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": "The only gen 1 12V battery video found says the battery 'doesn't seem to fit'; not used",
+     "difficulty": 3,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "Our rating: small 12V battery but hybrid-system cautions; no source for the steps",
+     "risk": {
+      "level": "medium",
+      "what": "Working near the hybrid system; wrong battery size",
+      "how_bad": "Dead car or a damaged battery tray",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sizes not sourced)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery",
+       "spec": "Toyota 28800-21050 (maker note S34B20L); group size not stated",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius 12v battery",
+     "skip_if": "Hybrid car: if unsure how to disconnect it safely, use a shop",
+     "note": "Parts page does not state a group size; confirm fit before buying."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "8M3BvY5uRno",
+      "title": "2002 Toyota Prius (Gen 1) Front Brake Pads and Rotors Replacement",
+      "channel": "Roving the Pines",
+      "views": 45,
+      "duration_s": 584,
+      "upload": "20260401",
+      "match": "Title says 2002 Prius (Gen 1)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S12: the video runs about 10 minutes and uses a jack and stands",
+     "risk": {
+      "level": "high",
+      "what": "Brakes put back wrong or caliper bolts loose",
+      "how_bad": "Brake failure, a safety issue",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands and basic sockets (sizes not sourced)",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Part number not sourced for gen 1; match by VIN",
+       "src": []
+      }
+     ],
+     "ebay_q": "toyota prius front brake pads 2001-2003",
+     "skip_if": "Brakes are safety critical: if you have never done a brake job, a shop is the better call",
+     "note": "Video has few views (45). Torque specs dropped for lack of a written source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "R031wOmkmhA",
+      "title": "Changing spark plugs in a 1st generation Prius, gen1, 2000, 2001, 2002, 2003",
+      "channel": "Ben Jammin",
+      "views": 6824,
+      "duration_s": 510,
+      "upload": "20170105",
+      "match": "Title says 1st generation Prius 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "S11: about an 8.5 minute video on a 4-cylinder; plug socket and extension",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug",
+      "how_bad": "A repair bill for the head threads",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and extension (sizes not sourced)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Toyota 90919-01217 or -01218 (1NZ-FXE); gap not sourced",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius spark plugs 90919-01217",
+     "skip_if": "If a plug will not come out easily, stop; forcing it can strip the head",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "jQj_wQf_8Y8",
+      "title": "How to Change Prius Headlight Bulb 00-03 (Gen 1 LED upgrade Driver and Passenger Side)",
+      "channel": "thecollegepicker",
+      "views": 10305,
+      "duration_s": 683,
+      "upload": "20220405",
+      "match": "Title says 00-03 Gen 1 Prius"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S13: about 11 minutes for both sides, including an LED swap",
+     "risk": {
+      "level": "low",
+      "what": "Touching the bulb glass or bad spring seating",
+      "how_bad": "A shorter bulb life",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (not sourced)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90981-13055 (12V 60/55W halogen); 90981-13058 also listed, check which fits",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius headlight bulb",
+     "skip_if": "If the housing is cloudy or the wiring is melted, a shop fix is better",
+     "note": "Parts page does not say low vs high beam. The video's LED bulbs are an aftermarket upgrade, not stock."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DEdi2qjF4qc",
+      "title": "Oil change 2003 Prius. Gen1 Same as Gen2 Prius",
+      "channel": "Happy Fixing",
+      "views": 451,
+      "duration_s": 648,
+      "upload": "20221130",
+      "match": "Title says 2003 Prius Gen1"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S9: about 11 minute video; filter sits behind the front bumper",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket or a loose drain plug",
+      "how_bad": "Oil leak and engine damage",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan, socket and filter wrench (sizes not sourced)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 (1NZ-FXE)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "Capacity about 3.7 L (3.91 US qt); grade not sourced",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius oil filter 90915-10003",
+     "skip_if": "If you cannot reach the filter or lift the car safely, use a shop",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs",
+     "why": "no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade",
+     "why": "owner's manual page blocked (403)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap",
+     "why": "no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part number",
+     "why": "parts page not found"
+    },
+    {
+     "job": "engine-air-filter, wiper-blades, battery",
+     "fact": "Video",
+     "why": "no clear gen 1 match"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "'low beam' label on bulb",
+     "why": "parts page does not state beam position"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Now: 2007 Prius filters (oil filter 90915-YZZN1, engine air filter 17801-21040)",
+     "url": "https://www.toyotapartsnow.com/parts-list/2007-toyota-prius/maintenance-lubrication/filters",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Now: 2007 Prius bulbs (halogen headlamp 90084-98033, HID 90981-20029)",
+     "url": "https://www.toyotapartsnow.com/parts-list/2007-toyota-prius/headlights-lighting/bulbs",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Now: 2007 Prius 12-volt battery (28800-21182 without Smart Key, 28800-21172 with)",
+     "url": "https://www.toyotapartsnow.com/parts-list/2007-toyota-prius/charging-starting/battery",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Now: 2007 Prius front brakes (pad kit 04465-47050)",
+     "url": "https://www.toyotapartsnow.com/parts-list/2007-toyota-prius/brakes/front-brakes",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "The Wrench Monkey: 2007 Prius spark plugs (4 per car, NGK IFR5T11 / BKR5EGP, gap 0.044 in)",
+     "url": "https://www.thewrenchmonkey.ca/auto-parts/toyota/prius/2007/spark-plug",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Jerry: 2007 Toyota Prius oil capacity (3.9 qt / 3.7 L; read from search excerpt, page not opened)",
+     "url": "https://getjerry.com/car-repair/2007-toyota-prius-oil-capacity",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Toyota owner's manual excerpt via ManualsLib: oil grades, 0W-20 factory fill (read from search excerpt)",
+     "url": "https://www.manualslib.com/manual/1287339/Toyota-Prius.html?page=662",
+     "kind": "toyota"
+    },
+    "S8": {
+     "title": "CarCareKiosk: 2007 Prius oil and filter change (tools: filter wrench, drain pan, jack and stands if needed)",
+     "url": "https://www.carcarekiosk.com/video/2007_Toyota_Prius_1.5L_4_Cyl./oil/change_oil_and_oil_filter",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "Edward in TX: 2004-2009 Prius air filter (video + description: check each oil change, change every 20,000 miles)",
+     "url": "https://www.youtube.com/watch?v=a_H7HSZ_hyw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2004-2009 Prius (video + description; done on a 2006 Prius 1.5L)",
+     "url": "https://www.youtube.com/watch?v=p2j-uDQiwhA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: wiper blades Prius 2003-2009 (video + description: 26 in driver, 17 in passenger)",
+     "url": "https://www.youtube.com/watch?v=DnJ0VeGwHYg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "WomInspire Garage: replace 12V battery 2005 Prius (2004-2009, 2nd gen) (video)",
+     "url": "https://www.youtube.com/watch?v=SSfFZRfwjK0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2004-2009 Prius (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=hOMJOtXQN7g",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2004-2009 Prius (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=wOO-g40T6EM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "GarageLifeTV: change Prius headlight 2004-2009 2nd gen (video + description: bulb #9003)",
+     "url": "https://www.youtube.com/watch?v=1neLulIVosQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: engine oil change 2004-2009 Prius (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=SWaJMfzPXIA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "a_H7HSZ_hyw",
+      "title": "2004-2009 Toyota Prius: How to Change Air Filter in Under 2 Minutes",
+      "channel": "Edward in TX",
+      "views": 4274,
+      "duration_s": 76,
+      "upload": "20211106",
+      "match": "Title and description say 2004 to 2009 Prius"
+     },
+     "video_note": "Other bigger videos name 2003-2009; this one is exact and short.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the whole change takes 76 s on video. Our rating; no written time source.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut afterward",
+      "how_bad": "Unfiltered air gets in; reclip it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Tools not listed in the video; check yours",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter element",
+       "spec": "Toyota 17801-21040",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-21040 engine air filter",
+     "skip_if": "If the airbox clips are broken or the lid won't seal, a shop can fix it.",
+     "note": "Check it each oil change and replace about every 20,000 miles (V1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "p2j-uDQiwhA",
+      "title": "How to Replace Cabin Air Filter 2004-2009 Toyota Prius",
+      "channel": "TRQ",
+      "views": 7554,
+      "duration_s": 101,
+      "upload": "20231023",
+      "match": "Title and description list 2004-2009 Prius, done on a 2006 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 101 s video; only gloves listed. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Filter put in backwards or the cover not snapped back",
+      "how_bad": "Weaker airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves only (per the video description)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Match to 2004-2009 Prius; part number not sourced",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "2004-2009 Toyota Prius cabin air filter",
+     "skip_if": "If the housing or clips are cracked, a shop can fix it.",
+     "note": "Check at every oil change or if the air smells off (V2)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "DnJ0VeGwHYg",
+      "title": "How to Replace Windshield Wiper Blades Toyota Prius 2003-2009",
+      "channel": "2CarPros",
+      "views": 93770,
+      "duration_s": 78,
+      "upload": "20170310",
+      "match": "Title says Prius 2003-2009 (covers 2004-2009)"
+     },
+     "video_note": "Sizes come from the video description only (not a safety spec); no written source loaded.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 78 s video. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Passenger blade too long, so it reaches the paint",
+      "how_bad": "Possible paint wear; swap to a shorter blade",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "V3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (the video says an 18 in overreaches onto the paint)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "If the wiper arm is bent or the pivot is loose, a shop should look at the arm.",
+     "note": "The rear wiper is a separate blade; size not sourced."
+    },
+    "battery": {
+     "video": {
+      "id": "SSfFZRfwjK0",
+      "title": "Replace 12V Battery - 2005 Toyota Prius (2004-2009, 2nd Gen)",
+      "channel": "WomInspire Garage",
+      "views": 23058,
+      "duration_s": 441,
+      "upload": "20220808",
+      "match": "Title says 2004-2009, 2nd gen"
+     },
+     "video_note": "This is the small 12V battery, not the big hybrid battery. Video has no description.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V4: 7 min video. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrong battery or leaving the terminals loose",
+      "how_bad": "A no-start or a stuck dashboard warning; recheck connections",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery (Toyota OEM, without Smart Key)",
+       "spec": "Toyota 28800-21182",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "12V battery (Toyota OEM, with Smart Key)",
+       "spec": "Toyota 28800-21172 (S3 says superseded by 28800-37092)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Prius 12V battery 28800-21182",
+     "skip_if": "If you're unsure which battery is which, let a shop swap it; the hybrid pack is not a DIY.",
+     "note": "Group size is not sourced; check the label on yours."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "hOMJOtXQN7g",
+      "title": "How to Replace Front Brakes 2004-2009 Toyota Prius",
+      "channel": "TRQ",
+      "views": 28359,
+      "duration_s": 562,
+      "upload": "20231011",
+      "match": "Title and description list 2004-2009 Prius"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 9 min video; jack, stands and a caliper tool. Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or pad hardware put back wrong",
+      "how_bad": "Weak or noisy braking; this is a safety item",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 21 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake caliper compressor, brake grease, brake cleaner",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-47050",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Anti-squeal shim kit, front",
+       "spec": "Toyota 04945-20210 (production 11/2005-03/2009)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "04465-47050 front brake pads",
+     "skip_if": "If you've never done brakes or a caliper bolt is stuck, pay a shop.",
+     "note": "Torque values are not shown because no written source loaded."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "wOO-g40T6EM",
+      "title": "How to Replace Spark Plugs 2004-2009 Toyota Prius",
+      "channel": "TRQ",
+      "views": 55891,
+      "duration_s": 442,
+      "upload": "20231023",
+      "match": "Title and description list 2004-2009 Prius 1.5L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: 7 min video; 4 plugs and coils. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or cracking a coil boot",
+      "how_bad": "A head repair or a misfire; costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4 needed)",
+       "spec": "NGK IFR5T11 or BKR5EGP, gap 0.044 in (1.1 mm); do not re-gap iridium",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "NGK IFR5T11 spark plug",
+     "skip_if": "If the plugs have never been out, a seized plug can strip the head; use a shop.",
+     "note": "Check your owner's manual for the plug your car came with."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "1neLulIVosQ",
+      "title": "how to change your Prius headlight in 7 minutes! 2004-2009, 2nd generation",
+      "channel": "GarageLifeTV",
+      "views": 132682,
+      "duration_s": 552,
+      "upload": "20180803",
+      "match": "Title says 2004-2009, 2nd generation"
+     },
+     "video_note": "Halogen only; HID cars use a different bulb. The video says bulb #9003; not confirmed in writing, so check your bulb.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V7: 9 min video, flathead and Phillips screwdrivers. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a halogen bulb glass or not seating the bulb",
+      "how_bad": "Early bulb failure; redo it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flathead and Phillips screwdrivers",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Halogen headlamp bulb",
+       "spec": "Toyota 90084-98033 (cars without HID)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "HID headlamp bulb (cars with HID)",
+       "spec": "Toyota 90981-20029",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "90084-98033 headlight bulb",
+     "skip_if": "HID bulbs carry high voltage; leave those to a shop.",
+     "note": "HID cars have auto leveling per S2; check which you have. Bulb size (video says 9003) is not confirmed in writing."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "SWaJMfzPXIA",
+      "title": "How to Change Engine Oil 2004-2009 Toyota Prius",
+      "channel": "TRQ",
+      "views": 20558,
+      "duration_s": 267,
+      "upload": "20231027",
+      "match": "Title and description list 2004-2009 Prius 1.5L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 4 min video; 14 mm wrench, filter wrench, pan. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Drain plug or filter not tight, or a double gasket",
+      "how_bad": "An oil leak that can wreck the engine",
+      "src": [
+       "V8",
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8",
+        "S8"
+       ]
+      },
+      {
+       "t": "Drain pan and funnel",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Jack and stands if you can't reach",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZN1",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "About 3.9 qt (3.7 L); 0W-20 is the factory fill",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZN1 oil filter",
+     "skip_if": "If the plug is stripped or the filter is stuck, a shop is cheaper than a new pan.",
+     "note": "Capacity and grade came from search excerpts; confirm in your owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs",
+     "why": "only shown in videos; no written source loaded"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Cabin filter part number",
+     "why": "no source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Written wiper sizes and rear size",
+     "why": "carwitter 404"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size",
+     "why": "only an OEM code in a parts listing"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Service intervals",
+     "why": "Toyota PDF 403 or unreadable"
+    },
+    {
+     "job": "various",
+     "fact": "amsoil, autobarn, Haynes pages",
+     "why": "403 or not loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "9003 bulb type in spec and eBay search",
+     "why": "video description only; Sylvania finder needs a form, no written source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Parts Deal: 2012 Prius spark plug 90919-01253 (now 90919-01275), 1.8L 2ZR-FXE, qty 4",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2012 Prius oil filter element kit 04152-37010 (now 04152-YZZA6)",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2012 Prius engine air filter 17801-37021",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2012 Prius cabin air filter 87139-50100 / 87139-30040 / 87139-76010",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2012 Prius 12V battery 28800-21171 (designation S46B24R)",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2012 Prius front brake pad kit 04465-47070",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2012 Prius wiper blades (driver 85222-75011, passenger 85212-47040, rear 85242-47030)",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2012 Prius headlight bulbs 90981-13046 / 90981-13075, fog 90981-13081",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-prius-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Cararac: Toyota Prius XW30 oil grade 0W-20",
+     "url": "https://cararac.com/engine_oil/toyota/prius.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "NutzAboutBolts: 2010-2015 Prius engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=vZaS6ImQnyY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NutzAboutBolts: 2010-2015 Prius cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=UY7_PmWY83I",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield wiper replacement Prius 2010-2015 (video + description)",
+     "url": "https://www.youtube.com/watch?v=2rNRQSoxCmA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "NutzAboutBolts: 2010-2015 Prius 12V battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=fpxyXboW4Qo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "NutzAboutBolts: 2010-2015 Prius front brake pads and rotors (video + description)",
+     "url": "https://www.youtube.com/watch?v=HJK25-alw-g",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Cars You Can Fix: 2013 Prius 2ZR-FXE spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=_PiKZzsMxpw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "NutzAboutBolts: 2010-2015 Prius headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=-_Ur4oPhymY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "NutzAboutBolts: 2010-2015 Prius oil change (video + description)",
+     "url": "https://www.youtube.com/watch?v=SmPAMOPgUl8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "vZaS6ImQnyY",
+      "title": "2010-2015 Toyota Prius engine air filter replacement",
+      "channel": "NutzAboutBolts",
+      "views": 207630,
+      "duration_s": 68,
+      "upload": "20140909",
+      "match": "Title says 2010-2015 Prius; description says 2012 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: done in 68 s, tools listed as Hands.",
+     "risk": {
+      "level": "low",
+      "what": "Box lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air or a rattle; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (hands only)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-37021 (replaces 17801-37020)",
+       "src": [
+        "S3",
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-37021 engine air filter",
+     "skip_if": "If the airbox clips are broken or the housing is cracked, a shop or parts store can fix it.",
+     "note": "Video description says change every 30k miles (V1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "UY7_PmWY83I",
+      "title": "2010-2015 Toyota Prius cabin air filter replacement",
+      "channel": "NutzAboutBolts",
+      "views": 183132,
+      "duration_s": 207,
+      "upload": "20140815",
+      "match": "Title says 2010-2015 Prius; description says 2011 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 3.5 min video, tools listed as Hands.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing a glovebox or cover tab and snapping it",
+      "how_bad": "A small plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (hands only)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100 (replaces 87139-50060); 87139-30040 also listed (now 87139-YZZ82); 87139-76010 Clean Air on G/L/S",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Carbon cabin air filter",
+       "spec": "Aftermarket option shown in video description",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50100 cabin air filter",
+     "skip_if": "If the glovebox or panel clips won't release, stop and ask a shop rather than force it.",
+     "note": "The 87139-76010 Clean Air filter is listed for G, L and S trims only (S4)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "2rNRQSoxCmA",
+      "title": "Windshield Wiper Replacement Toyota Prius 2010-2015",
+      "channel": "2CarPros",
+      "views": 147135,
+      "duration_s": 53,
+      "upload": "20141218",
+      "match": "Title says Toyota Prius 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 53 s video.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap back onto the windshield",
+      "how_bad": "A cracked windshield or a bent arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video is short; no tool list given)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "Toyota 85222-75011 (G/L/S trims)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "Toyota 85212-47040",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "Toyota 85242-47030",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius wiper blades 2010-2015",
+     "skip_if": "If an arm is bent or won't hold the blade, replace the arm, not just the blade.",
+     "note": "Blade lengths in inches were not found in a source; match your old blades before ordering."
+    },
+    "battery": {
+     "video": {
+      "id": "fpxyXboW4Qo",
+      "title": "2010-2015 Toyota Prius 12V battery replacement",
+      "channel": "NutzAboutBolts",
+      "views": 780631,
+      "duration_s": 242,
+      "upload": "20170502",
+      "match": "Description says 3rd gen Prius, title 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "V4: 4 min video with ratchet, 10 mm deep socket and wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching tools across the terminals; losing the clock and nav settings",
+      "how_bad": "A spark or blown fuse; resets cost minutes",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 ratchet",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm deep socket",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery",
+       "spec": "Toyota OEM 28800-21171, listing note S46B24R (hybrid pack is a separate part, G9510)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "46B24R battery",
+     "skip_if": "If the car won't go READY after the swap, or you're unsure which battery is the 12V, call a shop.",
+     "note": "Video says set time, date and nav volume after reconnecting (V4). The S46B24R size is only the OEM listing note."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HJK25-alw-g",
+      "title": "2010-2015 Toyota Prius Front brake pads and rotors remove and install",
+      "channel": "NutzAboutBolts",
+      "views": 280364,
+      "duration_s": 552,
+      "upload": "20170502",
+      "match": "Title says 2010-2015 Prius; description says 2012 Prius"
+     },
+     "video_note": "Video shows pads and rotors; the presenter's pads were still fine at 134k miles because of regenerative braking.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 9 min edited video with a breaker bar, 5 sockets and a bike wrench; first-timers need much longer.",
+     "risk": {
+      "level": "high",
+      "what": "Pads not seated or pins not greased; bolts loose or skipped",
+      "how_bad": "Weak or noisy brakes are a safety problem",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 ratchet, 12 mm and 14 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "17 mm bike wrench or thin wrench; 1/2 breaker bar with 17 mm deep socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "M8 x 1.25 bolts to push rotors off",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease and anti-seize (3M)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-47070 (replaces 04465-47060)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "04465-47070 front brake pads",
+     "skip_if": "If you've never done brakes, or the caliper bolts or pins are stuck, let a shop do it.",
+     "note": "Torque numbers are only in the video, so they are not shown; use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_PiKZzsMxpw",
+      "title": "Prius 2010-2015 EASY DIY Spark Plugs Replacement",
+      "channel": "Cars You Can Fix",
+      "views": 140491,
+      "duration_s": 530,
+      "upload": "20231125",
+      "match": "Description: 3rd gen Prius, 1.8L 2ZR-FXE, same for 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 9 min video; description lists a torque wrench and magnetic plug socket.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one into the cylinder",
+      "how_bad": "A stripped head can mean a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket (magnetic)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Pick and hook set, starting tool",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Toyota 90919-01253, now 90919-01275, 1.8L 2ZR-FXE",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01275 spark plugs",
+     "skip_if": "If the plugs have never been changed on a high-mile car, a seized plug can strip the head.",
+     "note": "Video says replace at 120k miles or 12 years, whichever is first (V6). Gap and torque not sourced."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "-_Ur4oPhymY",
+      "title": "2010-2015 Toyota Prius Headlight bulb remove and install",
+      "channel": "NutzAboutBolts",
+      "views": 456807,
+      "duration_s": 135,
+      "upload": "20140815",
+      "match": "Title says 2010-2015 Prius; description says 2011 low beam"
+     },
+     "video_note": "Video shows the low beam only. Some trims may have LED or HID headlights; check yours.",
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: 2 min video, tools listed as Hands.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers or not seating the bulb",
+      "how_bad": "Short bulb life; redo it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (hands only)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11 per video description; Toyota 90981-13046 / 90981-13075 listed as headlamp bulbs",
+       "src": [
+        "V7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Fog bulb",
+       "spec": "Toyota 90981-13081 (fits E, G, L, S 1.8L per listing)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If your car has LED or HID headlights, don't DIY the lamp; see a shop.",
+     "note": "Parts page does not say which Toyota number is low beam; the H11 type comes from the video only."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "SmPAMOPgUl8",
+      "title": "2010-2015 Toyota Prius oil change HD",
+      "channel": "NutzAboutBolts",
+      "views": 794937,
+      "duration_s": 481,
+      "upload": "20140825",
+      "match": "Title says 2010-2015 Prius; description says 2011 Prius"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 8 min video with ratchet, 14 mm socket, filter wrench, drain pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or forgetting the new gasket; spilling oil",
+      "how_bad": "A leak or stripped pan thread; wasted oil",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "3/8 ratchet, 14 mm socket",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, rags, flat screwdriver",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 (fill amount: check your owner's manual or dipstick)",
+       "src": [
+        "S9",
+        "V8"
+       ]
+      },
+      {
+       "p": "Oil filter element kit",
+       "spec": "Toyota 04152-37010 (now 04152-YZZA6); cartridge type",
+       "src": [
+        "S2",
+        "V8"
+       ]
+      },
+      {
+       "p": "Drain plug gasket",
+       "spec": "New one each change, per video",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-37010 oil filter",
+     "skip_if": "If you can't safely get under the car or the drain plug is stuck, use a shop.",
+     "note": "Drain plug torque is only in the video, so it is not shown; check the manual. Oil amount not confirmed from Toyota."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Battery bolt torque (10 lbf-ft in video)",
+     "why": "video-only torque"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size beyond OEM designation S46B24R",
+     "why": "Interstate fitment page did not load"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper pin, bracket and brake line torques",
+     "why": "video-only torque"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque (21 lbf-ft in video)",
+     "why": "video-only torque"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths in inches",
+     "why": "carwitter page 404; parts page dimensions are packaging sizes"
+    },
+    {
+     "job": "all",
+     "fact": "Toyota maintenance PDF intervals",
+     "why": "assets.sia.toyota.com 403; search cap used up"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity 4.2 L",
+     "why": "only a reference site; unit unclear versus Toyota's US-quart spec"
+    },
+    {
+     "job": "battery",
+     "fact": "'12V, small battery' wording",
+     "why": "parts page does not state voltage"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota 2018 Prius Warranty and Maintenance Guide (official PDF): 10,000 mi/12 mo oil+filter, 30,000 mi air filters",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Prius/pdf/T-MMS-18Prius.pdf",
+     "kind": "maker_manual"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2017 Prius spark plug 90919-01281 (replaced by 90919-01298), qty 4, 1.8L 2ZR-FXE",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2017 Prius oil filter 90915-10003 / element kit 04152-37010",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2017 Prius engine air filter 17801-21060",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2017 Prius cabin air filter 87139-58010 / 87139-28020",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2017 Prius wiper blades (front 85222-47130 driver, 85212-47130 passenger; rear 85242-47071)",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2017 Prius front brake pad kit 04465-47080",
+     "url": "https://www.toyotapartsdeal.com/oem-2017-toyota-prius-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Interstate Batteries: MTX-H4 AGM (group H4, 570 CCA) for 2018 Prius 1.8L",
+     "url": "https://www.interstatebatteries.com/products/mtx-h4/2018-toyota-prius-l418l",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Prius battery size by year (H4 for 2016, 2018-2022; 2017 listed as 24, verify)",
+     "url": "https://autopadre.com/battery-size/toyota-prius",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Prius wiper size (2018-2022 standard: 28 in driver, 16 in passenger, 16 in rear)",
+     "url": "https://autopadre.com/wiper-size/toyota-prius",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "American Toyota: 2017 Prius oil change (full synthetic 0W-16 or 0W-20, about 4.4 L / 4.6 qt with filter)",
+     "url": "https://www.americantoyota.com/2017-toyota-prius-oil-change.htm",
+     "kind": "dealer"
+    },
+    "S12": {
+     "title": "Morozov Automotive video description: Prius 2016-2022 engine air filter 17801-21060",
+     "url": "https://www.youtube.com/watch?v=TUBrF1AI6ok",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "PYR Automotive video description: cabin filter behind the glovebox, change every 10-15K mi or yearly",
+     "url": "https://www.youtube.com/watch?v=mIf1BiQo5uc",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "Morozov Automotive video description: Prius 2016-2022 wipers, front 28 in + 16 in, rear 16 in",
+     "url": "https://www.youtube.com/watch?v=GJh43SLENJ8",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "2CarPros video (captions): Prius oil change, three 10 mm panel fasteners, oil filter socket, new crush washer",
+     "url": "https://www.youtube.com/watch?v=bJMn7L79gtc",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "Spearfisher1970 video: Gen 4 Prius (2016-2022) 12 V starting battery replacement",
+     "url": "https://www.youtube.com/watch?v=C4OiOM_QHVU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "TUBrF1AI6ok",
+      "title": "Toyota Prius (2016-2022): Engine Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 25400,
+      "duration_s": 70,
+      "upload": "20220307",
+      "match": "Title and description name 2016-2022 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S12: the video does it in about 1 minute; Toyota swaps it at 30,000 miles (S1)",
+     "risk": {
+      "level": "low",
+      "what": "Forgetting to re-seat the airbox lid or clips",
+      "how_bad": "A loose lid lets dirt past the filter",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools, per the video",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-21060 or equivalent",
+       "src": [
+        "S4",
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius engine air filter 17801-21060",
+     "skip_if": "If the airbox is oily or the engine runs rough after, have it checked.",
+     "note": "Toyota schedule: replace at 30,000 miles (S1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "mIf1BiQo5uc",
+      "title": "2016 - 2022 Toyota Prius Cabin Air Filter - How To Change Remove Replace Hybrid AC A/C Air Filter",
+      "channel": "PYR Automotive",
+      "views": 41994,
+      "duration_s": 121,
+      "upload": "20220216",
+      "match": "Title names 2016-2022 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S13: filter sits behind the glovebox; the video runs 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or access panel and snapping a tab",
+      "how_bad": "A small plastic clip",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools, per the video",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-58010 or 87139-28020, or equivalent",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius cabin air filter",
+     "skip_if": "If airflow stays weak after a new filter, the blower may need a shop.",
+     "note": "Toyota schedule: replace at 30,000 miles (S1); video says every 10-15K miles or yearly (S13)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GJh43SLENJ8",
+      "title": "Toyota Prius (2016-2022): Windshield Wipers Replacement. Front And Rear!",
+      "channel": "Morozov Automotive",
+      "views": 85719,
+      "duration_s": 140,
+      "upload": "20220124",
+      "match": "Title names 2016-2022 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S14: the video does front and rear in 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "Can crack the windshield",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools, per the video",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wipers",
+       "spec": "28 in driver, 16 in passenger",
+       "src": [
+        "S10",
+        "S14"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "16 in",
+       "src": [
+        "S10",
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 16 inch wiper blades toyota prius",
+     "skip_if": "Almost never.",
+     "note": "Sizes are for 2018-2022; for 2016-2017 compare with your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "C4OiOM_QHVU",
+      "title": "Gen4 Toyota Prius 12-Volt battery change for new one - easy, and you can do it!",
+      "channel": "Spearfisher1970",
+      "views": 40586,
+      "duration_s": 613,
+      "upload": "20220515",
+      "match": "Title and description say Generation 4 (2016-2022)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "S16: the video runs about 10 minutes, hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Working near the hybrid system's high-voltage parts",
+      "how_bad": "Toyota warns the hybrid's orange high-voltage parts can seriously injure; do not touch them. The 12 V battery is separate",
+      "src": [
+       "S1",
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools, per the video",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12 V battery",
+       "spec": "Group H4 AGM (Interstate MTX-H4, 570 CCA); one source lists 2017 as group 24",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group H4 AGM battery toyota prius",
+     "skip_if": "If you are unsure which battery is the 12 V one, or the car stays dead after a swap.",
+     "note": "Match the group to your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "PILnj4OoZ5g",
+      "title": "How to replace front brakes on a 2017 Toyota Prius",
+      "channel": "Junkyard Junkie",
+      "views": 19370,
+      "duration_s": 753,
+      "upload": "20201114",
+      "match": "Title says 2017 Prius (4th gen)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "S7 and the video: 12.5 minute job with jack, stands and a brake tool",
+     "risk": {
+      "level": "high",
+      "what": "Wrong re-assembly or leaving out hardware",
+      "how_bad": "Brakes that do not work right",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, stands, socket set and a brake caliper tool, per the video",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Toyota 04465-47080 or equivalent",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius front brake pads",
+     "skip_if": "If you have not done brakes before, or a caliper bolt or rotor is stuck.",
+     "note": "Torque specs not sourced outside video; use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "SAi4QRTmKj0",
+      "title": "Toyota Prius 2016 to 2018 4th Gen Replacing Spark plugs",
+      "channel": "Auto Helping Hands",
+      "views": 9357,
+      "duration_s": 937,
+      "upload": "20240114",
+      "match": "Title says 2016-2018 4th gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Video runs about 15 minutes; 4 plugs on the 1.8L",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the well",
+      "how_bad": "A damaged cylinder head thread",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket and ratchet (sizes not stated by a written source)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (x4)",
+       "spec": "Toyota 90919-01281, replaced by 90919-01298 (1.8L 2ZR-FXE)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius spark plugs 90919-01298",
+     "skip_if": "If the plugs have never been changed and the car is old, a seized plug can strip the head.",
+     "note": "Plug gap, torque and interval not sourced. Toyota's guide says a qualified technician should replace plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No clear 2016-2022 Prius headlight bulb video found; results were 2010-2015 or LED upgrade videos",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "No sourced bulb type or procedure for this generation",
+     "risk": {
+      "level": null,
+      "what": null,
+      "how_bad": null,
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb toyota prius",
+     "skip_if": "Check your owner's manual first: some trims may use sealed units with no bulb to swap.",
+     "note": "Bulb type for 2016-2022 could not be sourced; the card should say check your manual."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bJMn7L79gtc",
+      "title": "How to Change Engine Oil and Filter Toyota Prius 2016-2023 | EASY!",
+      "channel": "2CarPros",
+      "views": 40980,
+      "duration_s": 642,
+      "upload": "20240113",
+      "match": "Title says 2016-2023 Prius; shown on a 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S15: 10.7 minute video, panel with three 10 mm fasteners",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket (old oil filter seal stuck on the engine) or a reused drain washer",
+      "how_bad": "Oil leak",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket, oil filter socket, drain pan, wrench for drain plug",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "Full synthetic 0W-16 or 0W-20, about 4.4 L (4.6 qt) with filter (Toyota's guide: 0W-16 gets the 10,000-mile interval, 0W-20 only 5,000)",
+       "src": [
+        "S11",
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10003 or 04152-37010",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Drain plug washer",
+       "spec": "New crush washer",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "ebay_q": "toyota prius oil filter 90915-10003",
+     "skip_if": "If you cannot reach under the car safely.",
+     "note": "Toyota (S1): 10,000 mi or 12 months only with 0W-16; with 0W-20 change at 5,000 mi or 6 months. Reset reminder after."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type and how-to for 2016-2022",
+     "why": "no maker or parts-maker source loaded; no matching video"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap, torque, change interval",
+     "why": "not on any source that loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bracket and pad torque",
+     "why": "stated only in video"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "stated only in video"
+    },
+    {
+     "job": "battery",
+     "fact": "2017 battery group (one source says 24, another H4)",
+     "why": "conflicting sources"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Toyota Warranty & Maintenance Guide, 2023 Prius (maker PDF): oil/filter every 5,000 mi, air filters at 30,000, plugs at 120,000, 0W-16 note",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-23Prius/pdf/T-MMS-23Prius.pdf",
+     "kind": "maker"
+    },
+    "S2": {
+     "title": "Toyota Parts Deal: 2023 Prius cabin air filter (87139-28020)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Toyota Parts Deal: 2023 Prius engine air filter (17801-24040, now 17801-F2060)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Toyota Parts Deal: 2023 Prius oil filter (90915-10009, now 90915-YZZN1)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Toyota Parts Deal: 2023 Prius battery (28800-21221 / 28800-21222)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Toyota Parts Deal: 2023 Prius wiper blades and refills",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Toyota Parts Deal: 2023 Prius spark plug (90919-01289)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Toyota Parts Deal: 2023 Prius headlamp parts (LED unit 81965-48030, full assemblies)",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-prius-headlight.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TDTVGarage: 2023-2024 Prius air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=w2_Z6aLOydQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset: 2023-2024 Prius cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=FgUKhoiPFi4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Rich Ideates: 2023-2026 Prius wipers (video + description)",
+     "url": "https://www.youtube.com/watch?v=uE2oZKu9hxM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Viktor G Automotive: 2023-2025 Prius 12V battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=u_NpmzIPjs8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Rich Ideates: 2023-2026 Prius headlights (video + description)",
+     "url": "https://www.youtube.com/watch?v=hc2goLQl0fY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Viktor G Automotive: 2023-2025 Prius oil change (video + description)",
+     "url": "https://www.youtube.com/watch?v=QOXk5ztcffg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Viktor G Automotive: 2023-2025 Prius spark plug replacement (video + description)",
+     "url": "https://www.youtube.com/watch?v=N-m94devyPs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Viktor G Automotive: 2023-2025 Prius rear EPB release for brake pad service (video + description)",
+     "url": "https://www.youtube.com/watch?v=vPR3tnL0nhA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "w2_Z6aLOydQ",
+      "title": "2023-2024 Toyota Prius: Air Filter Replacement",
+      "channel": "TDTVGarage",
+      "views": 8802,
+      "duration_s": 100,
+      "upload": "20230423",
+      "match": "Title and description say 2023 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: description says no tools, under five minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut",
+      "how_bad": "Dirty air gets in; reseat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L)",
+       "spec": "Toyota 17801-24040 (now 17801-F2060)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17801-24040 engine air filter",
+     "skip_if": "If the airbox cracks or the lid will not seal, a shop can fix it.",
+     "note": "Toyota says replace at 30,000 miles or 36 months (S1)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "FgUKhoiPFi4",
+      "title": "2023 - 2024 Toyota Prius How to Replace Cabin Air Filter",
+      "channel": "Oil Light Reset",
+      "views": 16683,
+      "duration_s": 125,
+      "upload": "20240207",
+      "match": "Title says 2023 2024 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video does it in about 2 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Cracking a plastic glovebox clip",
+      "how_bad": "A cheap clip or a rattle",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-28020 (87139-76020 is the deodorizing type)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-28020 cabin air filter",
+     "skip_if": "If the glovebox will not release, skip forcing it.",
+     "note": "Toyota says replace at 30,000 miles or 36 months (S1)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "uE2oZKu9hxM",
+      "title": "How To Replace 2023-2026 Toyota Prius Windshield Wipers.",
+      "channel": "Rich Ideates",
+      "views": 3987,
+      "duration_s": 73,
+      "upload": "20240506",
+      "match": "Title says 2023-2026 Prius"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does it in about 1 minute.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass",
+      "how_bad": "A cracked windshield is rare but costly",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades or refills, driver and passenger",
+       "spec": "Toyota blades 85222-12A90 (driver), 85212-33260 (passenger); sizes in inches not sourced",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2023 Toyota Prius wiper blades",
+     "skip_if": "Check your VIN fitment before buying; the parts page lists several blade versions.",
+     "note": "Blade length in inches was not found in a written source, so it is left out."
+    },
+    "battery": {
+     "video": {
+      "id": "u_NpmzIPjs8",
+      "title": "2023-2025 Toyota Prius Hybrid, Prius Prime 12 Volt Auxiliary Battery Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 37606,
+      "duration_s": 441,
+      "upload": "20240507",
+      "match": "Title says 2023-2025 Prius"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V4: 7 min video; its description lists an impact driver kit and a torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong terminal order or a loose terminal",
+      "how_bad": "Warning lights, a no-start, or a short",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "1/4 in impact driver kit with socket adapters",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Torque wrench (tightening spec not sourced in writing)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery",
+       "spec": "Toyota 28800-21221 or 28800-21222 (parts page notes LN1; group size not confirmed)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Toyota Prius 12V AGM battery",
+     "skip_if": "If you are unsure how to disconnect it safely, a shop is the better call.",
+     "note": "This is the small 12V battery, not the hybrid traction pack. Never touch orange high-voltage cables (S1)."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "No 2023-2025 Prius pad job video found (12-02). Related: rear EPB service-mode video vPR3tnL0nhA (Viktor G, 2023-2025); it covers only releasing the rear parking brake.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our estimate: V8 says the rear electric parking brake motors must be backed up first.",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the rear parking-brake service mode",
+      "how_bad": "A brake fault code that needs a scan tool to clear",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "2023 Toyota Prius brake pads",
+     "skip_if": "Brakes are safety-critical and the rear brake may need a scan tool; use a shop unless you have done brakes before.",
+     "note": "Toyota says visually inspect pads and discs every 5,000 miles (S1). No pad part numbers or torque specs were sourced."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "N-m94devyPs",
+      "title": "2023-2025 Toyota Prius Hybrid, Prius Prime Spark Plug Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 3464,
+      "duration_s": 206,
+      "upload": "20240509",
+      "match": "Title says 2023-2025 Prius Hybrid / Prime"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V7: 3.5 min video; description lists a plug socket, torque wrench and impact driver kit. Time is our estimate.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil",
+      "how_bad": "Misfire or a costly head repair",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "9/16 in magnetic spark plug swivel socket",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "3/8 in drive torque wrench (spec not sourced in writing)",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "1/4 in impact driver kit with socket adapters",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L)",
+       "spec": "Toyota 90919-01289 (replaces 90919-A1001)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01289 spark plug",
+     "skip_if": "Plugs are due at 120,000 miles (S1); at that age a shop avoids a stuck plug.",
+     "note": "Gap and torque were not found in written sources and are left out. Do not adjust iridium plug gaps."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hc2goLQl0fY",
+      "title": "How To Remove / Replace 2023-2026 Toyota Prius Headlights.",
+      "channel": "Rich Ideates",
+      "views": 3439,
+      "duration_s": 379,
+      "upload": "20240507",
+      "match": "Title says 2023-2026 Prius"
+     },
+     "video_note": "The video removes the whole headlight, since there is no ordinary bulb.",
+     "difficulty": 4,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 6 min video removing the headlight assembly.",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking bumper clips or a connector",
+      "how_bad": "Loose fit or a $170+ headlamp unit",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Not listed in the video description",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp LED unit / socket",
+       "spec": "Toyota 81965-48030; full assemblies 81130-47A70 / 81170-47A70 (Korea spec)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "2023 Toyota Prius headlight",
+     "skip_if": "The lights are LED units, not plain bulbs; if one fails, have a shop diagnose before you buy.",
+     "note": "Parts page lists no plain halogen bulb for the 2023 Prius."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "QOXk5ztcffg",
+      "title": "2023-2025 Toyota Prius Hybrid, Prius Prime DIY Engine Oil Change And Filter Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 35945,
+      "duration_s": 634,
+      "upload": "20240514",
+      "match": "Title says 2023-2025 Prius"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 10 min video; description lists jack stands, drain pan, filter tool, drain plug gasket.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading the drain plug or reusing the old gasket",
+      "how_bad": "A leak or a stripped oil pan",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack stands, oil drain pan, oil filter removal tool, impact driver kit",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10009 (now 90915-YZZN1)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "0W-16 per Toyota maintenance guide note (capacity not sourced)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Drain plug gasket",
+       "spec": "Genuine Toyota gasket (video description; no part number)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10009 oil filter",
+     "skip_if": "If you cannot get the car up safely on stands or ramps, a shop is the better call.",
+     "note": "Toyota lists oil and filter every 5,000 miles or 6 months and a reminder reset (S1). The video links two filter sizes; match yours by VIN."
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper lengths (inches)",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque (15 lbf-ft appeared only in a 2021 video; the matched 2023-2025 video states no spec in writing)",
+     "why": "video-only safety spec"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity and drain/filter torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers, torque specs, matched video",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal torque",
+     "why": "no written source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 6
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

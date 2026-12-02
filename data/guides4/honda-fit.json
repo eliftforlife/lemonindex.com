@@ -1,0 +1,2580 @@
+{
+ "model": "honda-fit",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "NHTSA recalls: 2015 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2015",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls: 2016 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2016",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls: 2018 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2018",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls: 2019 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2019",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA 5-star ratings: 2018 Honda Fit",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/12412",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "EPA fuel economy: 2018 Honda Fit (CVT)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/38978",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "EPA fuel economy: 2018 Honda Fit (6-speed manual)",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/38980",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "2018 Honda Fit review summary (Cars.com)",
+     "url": "https://www.cars.com/research/honda-fit-2018/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "Honda Fit (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Honda_Fit",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2015,
+      2020
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "Manual or CVT",
+      "Honda Sensing a $1,000 option on CVT (2018)"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2018,
+      2020
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Sporty styling",
+      "16-in black wheels",
+      "7-in touchscreen",
+      "Manual or CVT",
+      "Honda Sensing a $1,000 option on CVT (2018)"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2015,
+      2020
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Manual or CVT",
+      "Honda Sensing standard on the CVT only (2018 listing)"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2015,
+      2020
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "CVT only",
+      "Honda Sensing standard",
+      "Navigation option"
+     ],
+     "src": [
+      "S8",
+      "S9"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "EX",
+     "line": "Reviewers say the EX and EX-L justify their small price step; in the 2018 listing Honda Sensing is standard on the CVT EX and on the EX-L (not available with the manual)",
+     "src": [
+      "S8"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "No US tow rating found in the sources we opened",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S8"
+     ],
+     "awd": [
+      "S5",
+      "S6"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Honda's maintenance schedule / Maintenance Minder in the owner's manual",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Fuel pump can fail and stall the engine",
+      "years": [
+       2018,
+       2020
+      ],
+      "engines": [
+       "1.5 L 4-cyl"
+      ],
+      "watch_for": "Hard starts or stalling while driving; NHTSA lists Fit in recall 23V-858 without model years, so check the VIN",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Rearview camera may not show at key start",
+      "years": [
+       2018,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Blank backup camera screen after starting; recalls 23V-046 and 24V-384",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Passenger seat weight sensor may crack and short",
+      "years": [
+       2018,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Airbag warning light; per recall 26V-332 the airbags could deploy unintentionally in a crash",
+      "src": [
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "CVT software can damage the drive pulley shaft",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Loss of acceleration; recall 15V-574 on 2015 Fit",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Ignition coil wiring can overheat",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Engine stalling or misfires; recall 15V-559",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Rear grab handle brackets can puncture curtain airbags",
+      "years": [
+       2015,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "LX without sunroof built Apr 2014 to Jul 2015; recall 15V-697",
+      "src": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "what": "Wrong A-pillar cover can hurt curtain airbag",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Certain 2015 cars only; recall 14V-563",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "CVT drone and slow acceleration",
+      "years": [
+       2018,
+       2018
+      ],
+      "engines": [
+       "1.5 L 4-cyl"
+      ],
+      "watch_for": "Engine noise at highway speed; test drive on a highway",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating for the 2018 Fit",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Up to 33 city / 40 highway mpg with the CVT (2018)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S6"
+     ]
+    },
+    {
+     "line": "Spacious, flexible interior; rear seat folds to enlarge cargo space",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S8"
+     ]
+    },
+    {
+     "line": "IIHS Good moderate overlap, Acceptable small overlap (2015)",
+     "years": [
+      2015
+     ],
+     "src": [
+      "S9"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume, rear legroom, length",
+     "why": "Honda spec pages 404; Cars.com and Wikipedia gave no US figures"
+    },
+    {
+     "fact": "Timing chain vs belt",
+     "why": "no opened source states it"
+    },
+    {
+     "fact": "Oil spec, service intervals, Maintenance Minder codes",
+     "why": "no owner's manual loaded; search cap reached"
+    },
+    {
+     "fact": "Horsepower",
+     "why": "Cars.com lists 130 hp manual / 128 hp CVT, kept out as a single review source"
+    },
+    {
+     "fact": "LATCH layout and tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS ratings for 2016-2020",
+     "why": "IIHS pages 404; 2015 rating only from Wikipedia (reference)"
+    },
+    {
+     "fact": "NHTSA 2017 and 2020 recalls",
+     "why": "2017 query returned HTTP 400; 2020 not queried (2018 recall text names 2018-2020)"
+    },
+    {
+     "fact": "Honda Sensing years per trim for 2019-2020",
+     "why": "only the 2018 listing was found"
+    },
+    {
+     "fact": "MSRP and price premiums",
+     "why": "not sourced; none given"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2013 Honda Fit research page",
+     "url": "https://www.cars.com/research/honda-fit-2013/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com 2012 Honda Fit research page",
+     "url": "https://www.cars.com/research/honda-fit-2012/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "Cars.com 2009 Honda Fit research page",
+     "url": "https://www.cars.com/research/honda-fit-2009/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "EPA fueleconomy.gov 2013 Honda Fit",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2013_Honda_Fit.shtml",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls for 2013 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2013",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls for 2009 Honda Fit (incl. 11V101)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2009",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA safety ratings, 2013 Honda Fit 5 HB FWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/7257",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Honda Fit (second generation), Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Honda_Fit_(second_generation)",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NHTSA complaints for 2009 Honda Fit",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=honda&model=fit&modelYear=2009",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Fit (base)",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Power windows",
+      "Tilt/telescoping wheel",
+      "Cruise control (2011+)",
+      "USB port (2011+)"
+     ],
+     "src": [
+      "S2",
+      "S8"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "16-inch alloys",
+      "Paddle shifters (auto)",
+      "Fog lights",
+      "Steering-wheel audio controls",
+      "6 speakers"
+     ],
+     "src": [
+      "S2",
+      "S8"
+     ]
+    },
+    {
+     "name": "Sport with Navigation",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Navigation (Sport trim only)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S8"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Sport",
+     "line": "Adds alloy wheels, fog lights and steering-wheel audio controls over the base Fit",
+     "src": [
+      "S2",
+      "S8"
+     ]
+    },
+    {
+     "pick": "2011 or newer",
+     "line": "From 2011 stability control, cruise and USB are standard on all trims",
+     "src": [
+      "S2",
+      "S8"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": null,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "hatchback": 20.6
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "hatchback": 161.6
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in any source we could open",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "cargo_cuft": [
+      "S1"
+     ],
+     "length_in": [
+      "S8"
+     ],
+     "awd": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule / Maintenance Minder in the owner's manual for your year",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "VTEC spring assemblies can fail and stall the engine",
+      "years": [
+       2009
+      ],
+      "engines": [
+       "1.5 L 4-cyl"
+      ],
+      "watch_for": "Engine stalling while driving; Honda recall 11V101 covers VTEC spring assemblies (listed under 2009 Fits); ask a dealer to check the VIN",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Stability control fails the federal test with some tires",
+      "years": [
+       2012,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Recall 13V157 covers 2012-2013 Fits built May 2011 to April 2013 (Sport from 23 May 2011, base from 27 June 2011); ask a dealer to check the VIN",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Passenger-side driveshaft can break (manual, 2013)",
+      "years": [
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V258: 2013 manuals built 24 May to 5 July 2013; shaft may break while driving",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Driveshaft coating can let road salt cause breakage",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Recall 20V770 covers 2009-2013 Fits in certain states; check the VIN with Honda",
+      "src": [
+       "S5",
+       "S6"
+      ]
+     },
+     {
+      "what": "Front air bag inflator recalls (Takata)",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Several recalls cover driver and passenger inflators; confirm every one is done by VIN",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Weak side pole crash score (NHTSA 2 stars)",
+      "years": [
+       2013
+      ],
+      "engines": [],
+      "watch_for": "NHTSA rates the 2013 Fit 4 stars overall but 2 stars in the side pole test",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Owners complain about airbags, powertrain and steering",
+      "years": [
+       2009
+      ],
+      "engines": [],
+      "watch_for": "In the first 113 of 287 complaints read for 2009: airbags 33, powertrain 30, steering 28",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Cars.com owners rate the 2013 Fit 4.6 of 5, and 93 percent recommend it",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com calls it an exceedingly practical choice, with driving fun to boot",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "60/40 folding rear seat; 20.6 cu ft behind it, 57.3 cu ft folded flat",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "EPA up to 28 city, 35 highway with the automatic",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Rear legroom",
+     "why": "no source found"
+    },
+    {
+     "fact": "Seat count",
+     "why": "no opened source states it"
+    },
+    {
+     "fact": "Timing chain vs belt, oil and other service intervals",
+     "why": "no Honda maintenance manual would load; use the owner's manual"
+    },
+    {
+     "fact": "Fluid specs (oil grade, ATF, coolant)",
+     "why": "no Honda manual would load"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS ratings",
+     "why": "IIHS pages for the Fit returned 404"
+    },
+    {
+     "fact": "NHTSA website ratings page",
+     "why": "403, dropped; ratings taken from the NHTSA API instead"
+    },
+    {
+     "fact": "Edmunds review",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "Honda press kit / spec sheets",
+     "why": "hondanews pages for this Fit returned 404"
+    },
+    {
+     "fact": "Web searches",
+     "why": "search budget was used up, so gaps are left open"
+    },
+    {
+     "fact": "2009 NHTSA 5-star overall",
+     "why": "only on Wikipedia; 2013 NHTSA is 4 stars, so no cross-year claim made"
+    },
+    {
+     "fact": "Length 161.6 in",
+     "why": "Wikipedia only (reference), no maker sheet opened"
+    },
+    {
+     "fact": "Cars.com says stability control optional in 2009; Wikipedia says standard from 2011",
+     "why": "conflict kept as '2011+' on the base trim"
+    },
+    {
+     "fact": "'2012 refresh adds sound deadening'",
+     "why": "not in Wikipedia or Cars.com; removed"
+    },
+    {
+     "fact": "Navigation 'automatic only'",
+     "why": "Cars.com lists only a Sport automatic with nav, Wikipedia says Sport only; narrowed to Sport trim"
+    },
+    {
+     "fact": "VTEC recall 11V101 for 2010 model year",
+     "why": "NHTSA record lists 2009 only"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g1",
+   "label": "1st generation",
+   "years": [
+    2007,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Fit (first generation), North American models",
+     "url": "https://en.wikipedia.org/wiki/Honda_Fit_(first_generation)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "NHTSA recalls for 2007 Honda Fit",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=fit&modelYear=2007",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "fueleconomy.gov 2008 Honda Fit",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2008&year2=2008&make=Honda&baseModel=Fit&srchtyp=ymm",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2007,
+      2008
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Side and curtain airbags",
+      "ABS",
+      "5-speed manual"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2007,
+      2008
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.5 L 4-cyl"
+     ],
+     "adds": [
+      "Sportier looks and extra equipment",
+      "Paddle shifters on automatic"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "hatchback"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources we opened",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Honda's maintenance schedule in the owner's manual; we could not open it.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Master power window switch can overheat",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Water reaching the driver's door master window switch can cause overheating, melting, smoke or fire; recalled twice (10V-033, then re-recall 13V-260)",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Low-beam headlights can stop working",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Low beams go out; wiring tension wore the low-beam connector terminal (recall 10V-624)",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Occupant sensor wiring corrodes",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Road salt can corrode the occupant-detection wiring under the driver's floor, so the passenger airbag may not switch off for a small or out-of-position occupant (recall 07V-549, certain 2008 cars in specific states)",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Takata airbag inflator recalls",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open driver and passenger airbag inflator recalls (16V-344, 17V-029, 19V-501, 19V-182) and get them done before relying on the airbags",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Drive shaft coating can fail",
+      "years": [
+       2007,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Improper coating can let the drive shaft break and cause sudden loss of drive power (recall 20V-770); check the VIN",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5 stars frontal (driver and passenger) and driver side, 3 stars rear side, 4 rollover (2007)",
+     "years": [
+      2007
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Side and curtain airbags and ABS standard",
+     "years": [
+      2007,
+      2008
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "EPA 28 city / 34 highway / 31 combined with the 5-speed manual (2008)",
+     "years": [
+      2008
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume and rear legroom",
+     "why": "no spec sheet opened; Wikipedia gave none"
+    },
+    {
+     "fact": "Length 157.5 in (4,000 mm)",
+     "why": "reference page gives 4,000 mm but says North American Fits are longer than that (bigger bumpers); no NA spec sheet opened"
+    },
+    {
+     "fact": "Timing chain vs belt, oil spec, service intervals",
+     "why": "no Honda manual loaded; search budget used up"
+    },
+    {
+     "fact": "IIHS ratings",
+     "why": "IIHS page returned 404"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Trim price difference",
+     "why": "no sourced price"
+    },
+    {
+     "fact": "Sport trim exact extras",
+     "why": "reference page says only cosmetic and equipment differences"
+    },
+    {
+     "fact": "Car and Driver 10Best winner 2007-2008",
+     "why": "reference page says three 10Best listings but gives no years"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2008 Fit spark plugs (NGK 12290-RB1-003, Denso 9807B-56A5W)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2008 Fit battery (44B19L-S, 31500-SNC-00100M)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2008 Fit oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2008 Fit cabin air filter (80291-SAA-J01)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2008 Fit engine air filter (17220-PWA-J10 / PWA-505)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2008 Fit wiper blades (600 / 400 mm front, 350 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2008 Fit headlight bulbs (HB2 60/55W, H11 55W)",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-fit-headlight_bulb.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hq5NZEmirRg",
+      "title": "How To Change The Air Filter On A Honda Fit 07-08",
+      "channel": "Benjamin Sahlstrom",
+      "views": 22255,
+      "duration_s": 152,
+      "upload": "20160504",
+      "match": "Title says Fit 07-08"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Video does it in about 2.5 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Not seating the filter fully in the box",
+      "how_bad": "Dust gets past the filter",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-PWA-J10 (now 17220-PWA-505)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the box has cracks or the filter is oily, have a shop check it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "RfIVvWYO6wY",
+      "title": "How to Replace Cabin Air Filter 2008 Honda Fit | AQ1111",
+      "channel": "Filterheads",
+      "views": 125939,
+      "duration_s": 72,
+      "upload": "20110907",
+      "match": "Title says 2008 Honda Fit"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Video does it in 72 seconds",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or cover",
+      "how_bad": "A cheap broken clip",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-SAA-J01 (now 80291-SAA-316)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "None, this is an easy one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No video clearly for 2007-2008 Fit found (matches were 2009-13 or 2014+)",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR rating: clip-on blades, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Wrong length blade or a snapped arm clip",
+      "how_bad": "A $15-40 blade",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools (our rating, no source)",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver blade",
+       "spec": "600 mm (about 24 in), Honda 76620-SLN-A12",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Passenger blade",
+       "spec": "400 mm (about 16 in), Honda 76630-SLN-A12",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "350 mm (about 14 in), Honda 76730-S2X-003",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "None.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "F_ld7yVny1c",
+      "title": "How to Replace the battery on the Honda Fit 2007 to 2013",
+      "channel": "Haynes Manuals",
+      "views": 31280,
+      "duration_s": 199,
+      "upload": "20220523",
+      "match": "Title covers Fit 2007 to 2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "Video runs about 3 minutes with hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Radio code and clock reset; reversing cables",
+      "how_bad": "Radio may need a code; reversed cables can fry electronics",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Honda OEM 44B19L-S (31500-SNC-00100M)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "Honda Fit 44B19L battery",
+     "skip_if": "If you don't have the radio code, let a shop or dealer do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "qbsnkQZLDdw",
+      "title": "How to Replace Front Calipers, Rotors, Brake Pads: Honda Fit 2007-2008",
+      "channel": "6th Gear Garage",
+      "views": 10945,
+      "duration_s": 772,
+      "upload": "20251104",
+      "match": "Title says Fit 2007-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Video is 13 minutes and includes caliper and rotor work",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or pads put in wrong; stuck bolts",
+      "how_bad": "Brakes that don't stop the car",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Jack, stands and sockets (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Honda Fit 2008 front brake pads",
+     "skip_if": "If you've never done brakes, pay a shop. Torque specs were not found in a written source, so check the manual.",
+     "note": "Pad part number not sourced; fit by year/model"
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bKj1SWm58Pc",
+      "title": "2007-2012 Honda Fit Spark Plug Replacement | How to Change Spark Plugs",
+      "channel": "Valley Mobile Automotive",
+      "views": 42671,
+      "duration_s": 404,
+      "upload": "20211127",
+      "match": "Title covers Fit 2007-2012 (1.5L)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Video is under 7 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug",
+      "how_bad": "A damaged cylinder head",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Plug socket and torque wrench (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "NGK 12290-RB1-003 or Denso 9807B-56A5W",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "honda fit spark plugs",
+     "skip_if": "Plug gap and torque were not found in a written source, so check the manual.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4WXJFK2aw3U",
+      "title": "How to Change the headlight bulbs in a 2007/2008 Honda Fit",
+      "channel": "Mom and Dad meet world- kinda.",
+      "views": 29961,
+      "duration_s": 526,
+      "upload": "20221211",
+      "match": "Title says 2007/2008 Honda Fit"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "Video does it in about 9 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the bulb",
+      "how_bad": "A shorter bulb life",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "HB2 12V 60/55W (Honda 33115-SJC-A01)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 9003 headlight bulb",
+     "skip_if": "If the housing is cracked or wiring is melted, see a shop.",
+     "note": "Parts site lists HB2 60/55W (33115-SJC-A01) and H11 55W (33165-SAA-003, low beam/fog); it doesn't say which socket takes which. Check the manual."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DJ-Cj30B_Ps",
+      "title": "2007 Honda Fit Oil Change",
+      "channel": "Yo! DIY Videos",
+      "views": 10422,
+      "duration_s": 167,
+      "upload": "20180713",
+      "match": "Title says 2007 Honda Fit"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      45
+     ],
+     "basis": "Video runs under 3 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket or over-tightening the plug",
+      "how_bad": "Oil leak or engine damage",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Wrench and filter wrench (as shown in the video)",
+       "src": [
+        "video"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Honda 15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped, let a shop fix it.",
+     "note": "Oil grade, capacity and drain-plug torque not sourced; check the owner's manual"
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad part number and caliper torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil grade, capacity, drain plug torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "no 2007-2008 video found"
+    },
+    {
+     "job": "battery",
+     "fact": "group 51R fits the Fit",
+     "why": "only a video-shown swap, not in any written source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g2": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2010 Fit spark plugs (NGK 12290-RB1-003, Denso 12290-RB1-004)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2010 Fit oil filter (15400-PLM-A02 / A01)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2010 Fit engine air filter (17220-RB0-000)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2010 Fit cabin air filter (80291-TF3-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2010 Fit battery (44B19L-S, 31500-SNC-00100M)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2010 Fit wiper blades (700 mm driver, 350 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2010 Fit headlight bulbs (HB2 headlight, H11 55W)",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-fit-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Honda Fit Guy: 2009-2014 Fit engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=LF0tnE1mg84",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2009-2014 Fit (video + description)",
+     "url": "https://www.youtube.com/watch?v=7Ts8h0JPb3U",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: front wipers 2009-2013 Fit (video + description)",
+     "url": "https://www.youtube.com/watch?v=LKm1jUdkyMs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: replace battery Fit 2007-2013 (video)",
+     "url": "https://www.youtube.com/watch?v=F_ld7yVny1c",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2009-2014 Fit (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=r1kF2tTqZf8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2009-2013 Fit (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=TDuFoUVG65g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Fix Stuff Make Stuff: headlight bulb Fit 2009-2013 (video + description)",
+     "url": "https://www.youtube.com/watch?v=UIxtSj2hUwY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Honda Fit Guy: 2009-2013 Fit oil change, US 1.5L (video + description)",
+     "url": "https://www.youtube.com/watch?v=1vQ_xLioPEo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "LF0tnE1mg84",
+      "title": "2009-2014 Honda Fit Engine Air Filter Replacement Easy DIY",
+      "channel": "Honda Fit Guy",
+      "views": 18231,
+      "duration_s": 116,
+      "upload": "20241016",
+      "match": "Title says 2009-2014 Honda Fit"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video runs under 2 minutes. Our rating; no tool list in the description.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air gets in; reseat it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Check the video; it does not list tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter element, 1.5L",
+       "spec": "Honda 17220-RB0-000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RB0-000 engine air filter",
+     "skip_if": "If the airbox clips are broken or the lid won't seal, a shop should fix it.",
+     "note": "Part numbers come from a 2010 Fit page; confirm for your year by VIN."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "7Ts8h0JPb3U",
+      "title": "How to Replace Cabin Air Filter 2009-2014 Honda Fit",
+      "channel": "TRQ",
+      "views": 54868,
+      "duration_s": 96,
+      "upload": "20220624",
+      "match": "Title and description name 2009-2014 Fit, done on a 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: 96-second video, description says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or fitting the filter the wrong way round",
+      "how_bad": "A snapped clip or weak airflow; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-TF3-E01",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "Rarely needed: only if the glovebox hinge is broken.",
+     "note": "Part numbers come from a 2010 Fit page; confirm for your year by VIN."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "LKm1jUdkyMs",
+      "title": "How to Replace Front Wipers 2009-2013 Honda Fit",
+      "channel": "TRQ",
+      "views": 35827,
+      "duration_s": 96,
+      "upload": "20220628",
+      "match": "Title says 2009-2013 Honda Fit"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 96-second video, description says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper, driver side",
+       "spec": "Honda 76620-TK6-A01 (700 mm)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "Honda 76730-S2X-003 (350 mm)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front wiper, passenger side",
+       "spec": "Honda 76630-TF0-G02 (length not stated; check the old blade)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch driver wiper blade",
+     "skip_if": "No reason to skip DIY.",
+     "note": "700 mm is about 28 inches."
+    },
+    "battery": {
+     "video": {
+      "id": "F_ld7yVny1c",
+      "title": "How to Replace the battery on the Honda Fit 2007 to 2013",
+      "channel": "Haynes Manuals",
+      "views": 31280,
+      "duration_s": 199,
+      "upload": null,
+      "match": "Title says Fit 2007 to 2013, which includes this generation"
+     },
+     "video_note": "Video covers both generations; the upload date was not returned.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs about 3 minutes. Our rating for hand tools plus a stuck terminal.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the two terminals together or reversing the cables",
+      "how_bad": "Sparks, blown fuses or damaged electronics",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools; sizes not stated in a written source",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, Honda part name 44B19L-S",
+       "spec": "Honda 31500-SNC-00100M",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "44B19L battery Honda Fit",
+     "skip_if": "If the terminals are corroded solid or the radio needs a code, let a shop do it.",
+     "note": "Part numbers come from a 2010 Fit page; confirm for your year by VIN."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "r1kF2tTqZf8",
+      "title": "How to Replace Front Brakes 2009-2014 Honda Fit",
+      "channel": "TRQ",
+      "views": 73180,
+      "duration_s": 615,
+      "upload": "20220624",
+      "match": "Title says 2009-2014 Honda Fit, done on a 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video runs 10 minutes and uses a pry bar and a caliper compressor; our estimate for a first timer.",
+     "risk": {
+      "level": "high",
+      "what": "Not refitting the caliper bolts properly or leaving the pads loose",
+      "how_bad": "Brake failure risk; have a shop check it",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "12, 14, 17 and 19 mm sockets, ratchet, pry bar, caliper compressor",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and stands",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match your trim; part number not sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Honda Fit 2009-2013",
+     "skip_if": "If you have never lifted a car on stands or the bolts are seized, use a shop.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "TDuFoUVG65g",
+      "title": "How to Replace Spark Plugs 2009-2013 Honda Fit",
+      "channel": "TRQ",
+      "views": 121006,
+      "duration_s": 378,
+      "upload": "20220701",
+      "match": "Title says 2009-2013 Honda Fit 1.5L, done on a 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: the video runs 6 minutes with a torque wrench and silicone paste.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug",
+      "how_bad": "Damaged cylinder head; costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 14 mm sockets, 5/16 inch plug socket, ratchet",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench and silicone paste",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (sold as 4)",
+       "spec": "NGK IZFR6K13, Honda 12290-RB1-003",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs (sold as 4)",
+       "spec": "Denso SKJ20DR-M13, Honda 12290-RB1-004",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK IZFR6K13 spark plugs",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "Part numbers come from a 2010 Fit page; confirm for your year by VIN. The video was done on the 1.5L Fit."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "UIxtSj2hUwY",
+      "title": "How to Change / Replace the headlight bulb on a Honda fit 2012 - 2009 to 2013",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 42979,
+      "duration_s": 149,
+      "upload": "20231005",
+      "match": "Title says Fit 2009 to 2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video runs about 2.5 minutes. Our rating.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "The bulb burns out sooner; buy another",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Check the video; description lists none",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (HB2 type)",
+       "spec": "Honda 33111-SR3-A01, superseded by 33115-TY0-003",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Second bulb (H11, 55W; page also calls it low-beam/fog bulb)",
+       "spec": "Honda 33165-SAA-003",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 H4 headlight bulb",
+     "skip_if": "If the connector is melted or the bulb keeps blowing, see a shop.",
+     "note": "Honda lists HB2 as the headlight bulb and H11 as a second bulb. Check which your trim uses. Parts page is for a 2010; confirm by VIN."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "1vQ_xLioPEo",
+      "title": "2013 (2009-2013) Honda Fit Quick Oil Change",
+      "channel": "Honda Fit Guy",
+      "views": 44667,
+      "duration_s": 213,
+      "upload": "20220109",
+      "match": "Title says 2009-2013 Fit, US 1.5L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video runs 3.5 minutes. Our rating for a first timer with a jack.",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket from the old filter or a loose drain plug",
+      "how_bad": "An oil leak, and engine damage if it runs dry",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan, wrench and filter wrench; sizes not sourced",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 (A01 also listed)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or you can't safely lift the car, use a shop.",
+     "note": "Oil grade and capacity: use your owner's manual. Part numbers come from a 2010 Fit page; confirm for your year by VIN."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Honda pad part number",
+     "why": "parts page 404"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil grade, capacity, drain plug torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "passenger blade length",
+     "why": "only a 14.3 in item size, no mm"
+    },
+    {
+     "job": "battery",
+     "fact": "group 51R/151R",
+     "why": "only a video says it; no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "terminal socket sizes",
+     "why": "no written source loaded"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2016 Fit spark plugs (NGK DILZKAR7C11S / Denso DXE22HCR11S)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2016 Fit oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2016 Fit engine air filter (17220-5R0-008)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2016 Fit battery (31500-SNC-00100M, 44B19L-S)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2016 Fit wiper blades (700 mm driver, 350 mm passenger, 350 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2016 Fit headlight bulb (33111-SR3-A01 HB2 / 33115-TY0-003)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2016 Fit front brake pad set (45022-T5R-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Honda Fit 1.5L (0W-20, 3.3 L)",
+     "url": "https://cararac.com/engine_oil/honda/fit.html",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Honda Parts Now: Fit cabin air filter page (lists only 2007-2013 filters; none for 2015-2020)",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-fit-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "RDMotoring: Fit engine air filter 2015-2020 (video + description)",
+     "url": "https://www.youtube.com/watch?v=Stxlhje-hc0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Honda Fit Guy: Fit cabin air filter 2015-2020 (video)",
+     "url": "https://www.youtube.com/watch?v=k4D_jD53jMM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Fit 2014-2020 wipers (video + description)",
+     "url": "https://www.youtube.com/watch?v=n6I0dlmdj2c",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: Fit 2015-2020 battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=AZiK1CUMpIg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fast Lane Car Care: 2015-2021 Fit front brake pads (video + description)",
+     "url": "https://www.youtube.com/watch?v=nob9fGei9b4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "JJ Central: 2015-2020 Fit spark plugs (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=Sp4JsYi8sO8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: Fit 2015-2020 headlight bulbs (video + description)",
+     "url": "https://www.youtube.com/watch?v=V8mR6hADKvs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "RDMotoring: Fit oil + filter 2015-2020 (video + description)",
+     "url": "https://www.youtube.com/watch?v=_QQ9kIhpP94",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Stxlhje-hc0",
+      "title": "How to Change Honda Fit Engine Air Filter  (2015 - 2020)",
+      "channel": "RDMotoring",
+      "views": 24191,
+      "duration_s": 121,
+      "upload": "20240115",
+      "match": "Title and description say 2015-2020 Fit (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: the video does it in about 2 minutes and says no tools are needed",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air gets in; reclip it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.5 L)",
+       "spec": "Honda 17220-5R0-008",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5R0-008 engine air filter",
+     "skip_if": "If the airbox clips are cracked or won't close, have a shop look.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "k4D_jD53jMM",
+      "title": "2015-2020 Honda Fit Cabin Air Filter Replacement In 2 Minutes",
+      "channel": "Honda Fit Guy",
+      "views": 38287,
+      "duration_s": 116,
+      "upload": "20230116",
+      "match": "Title says 2015-2020 Fit"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video is 2 minutes long (title says 2 minutes)",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or fitting the filter the wrong way round",
+      "how_bad": "A broken glovebox clip or weak airflow",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown (video is 2 minutes)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda's online catalog lists no 2015-2020 Fit part; match by your VIN or the old filter",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the glovebox won't release, have a shop do it.",
+     "note": "Honda Parts Now lists cabin filters only up to 2013, so no part number given."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "n6I0dlmdj2c",
+      "title": "Honda Fit (2014-2020): Windshield Wipers Replacement (Front And Rear).",
+      "channel": "Morozov Automotive",
+      "views": 106436,
+      "duration_s": 120,
+      "upload": "20210913",
+      "match": "Title says 2014-2020 Fit; car shown is a 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does front and rear in 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper",
+       "spec": "700 mm (about 28 in)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Passenger wiper",
+       "spec": "350 mm (about 14 in)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "350 mm (about 14 in)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 14 inch wiper blades honda fit",
+     "skip_if": "If the arm is bent or the wiper still smears when new, see a shop.",
+     "note": "Video description gives 26-28 in / 13-14 in; Honda's list is 700 / 350 mm."
+    },
+    "battery": {
+     "video": {
+      "id": "AZiK1CUMpIg",
+      "title": "How to [EASILY] Replace the Battery - Honda Fit (2015-2020)",
+      "channel": "Virar Automotive",
+      "views": 13415,
+      "duration_s": 291,
+      "upload": "20260120",
+      "match": "Title says 2015-2020 Fit"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video runs under 5 minutes and uses common hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrong terminal or losing radio and clock settings",
+      "how_bad": "A short, or a radio code prompt",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set (video says common tools)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Honda OEM battery",
+       "spec": "31500-SNC-00100M, group 44B19L-S",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Common aftermarket size",
+       "spec": "Group 151R (per the video; check the label on your old battery)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "151R battery",
+     "skip_if": "If the battery is corroded or the terminals are stuck, let a shop do it.",
+     "note": "Honda's listing and the video differ on group size, so match the old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nob9fGei9b4",
+      "title": "2015-2021 Honda Fit Front Brake Pad Replacement!",
+      "channel": "Fast Lane Car Care, LLC",
+      "views": 36557,
+      "duration_s": 838,
+      "upload": "20220403",
+      "match": "Title says 2015-2021 Fit"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video is 14 minutes and needs a jack, stands and 12 and 19 mm tools",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or wheel nuts, or a pedal that sinks",
+      "how_bad": "Brake failure; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "19 mm socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "12 mm socket or wrench",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-T5R-A01",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "45022-T5R-A01 front brake pads",
+     "skip_if": "If you have never done brakes or can't torque to spec, use a shop.",
+     "note": "Torque specs not shown: no written source found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Sp4JsYi8sO8",
+      "title": "2015 - 2020 Honda Fit Spark Plug Change - DIY fix - OEM NGK iridium",
+      "channel": "JJ Central",
+      "views": 77090,
+      "duration_s": 270,
+      "upload": "20191206",
+      "match": "Title says 2015-2020 Fit; only a 4-cylinder in this gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 4.5-minute video pulls the coils and may need the cowl off",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one into the cylinder",
+      "how_bad": "A stripped head means an expensive repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm spark plug socket with extension",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Basic hand tools for the coil screw",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed), NGK",
+       "spec": "DILZKAR7C11S, Honda 12290-5R0-003",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plug alternative, Denso",
+       "spec": "DXE22HCR11S, Honda 12290-5R0-004",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK DILZKAR7C11S spark plug",
+     "skip_if": "If the plugs have never been changed at 100K+ miles, a seized plug can strip the head.",
+     "note": "Plug torque and gap not shown: no written source found."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "V8mR6hADKvs",
+      "title": "How to Replace Headlight Bulbs - Honda Fit (2015-2020)",
+      "channel": "Virar Automotive",
+      "views": 19910,
+      "duration_s": 159,
+      "upload": "20260312",
+      "match": "Title says 2015-2020 Fit"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: the description says the whole job takes under 10 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "The bulb burns out sooner",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video says common tools)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "HB2 / 9003 (Honda 33111-SR3-A01, 33115-TY0-003)",
+       "src": [
+        "S6",
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If your Fit has LED headlights, there's no bulb to swap; see a shop.",
+     "note": "Check your trim: the sourced bulb is halogen."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_QQ9kIhpP94",
+      "title": "How to Change Honda Fit Oil + Filter  (2015 - 2020)",
+      "channel": "RDMotoring",
+      "views": 133582,
+      "duration_s": 169,
+      "upload": "20200815",
+      "match": "Title says 2015-2020 Fit"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video is under 3 minutes and needs a wrench, a screwdriver and oil",
+     "risk": {
+      "level": "medium",
+      "what": "Stripping the drain plug or leaving the old filter gasket on",
+      "how_bad": "Oil leak or engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Phillips screwdriver",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "0W-20 (full synthetic in the video)",
+       "src": [
+        "S8",
+        "V8"
+       ]
+      },
+      {
+       "p": "Oil amount",
+       "spec": "Fill to the dipstick's full mark; check your owner's manual for capacity",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stuck or rounded, stop and see a shop.",
+     "note": "Drain plug torque and exact capacity not shown: no clear written source found."
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "Honda Parts Now lists none for 2015-2020; no other source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper bolt and wheel nut torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug torque and gap",
+     "why": "no written source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have LED headlights",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "which of 44B19L-S or 151R is stock",
+     "why": "Honda listing and video disagree"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil capacity (3.3 L / 3.8 qt)",
+     "why": "Cararac page doesn't label 3.3 L as total capacity; 3.8 qt is video-only"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 1
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

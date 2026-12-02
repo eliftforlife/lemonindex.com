@@ -1,0 +1,1694 @@
+{
+ "model": "honda-hr-v",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2023 Honda HR-V press kit and specifications (Honda News)",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-hr-v-press-kit",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "IIHS 2023 Honda HR-V ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/hr-v-4-door-suv/2023",
+     "kind": "gov"
+    },
+    "S3": {
+     "title": "2023 Honda HR-V (Cars.com research page)",
+     "url": "https://www.cars.com/research/honda-hr_v-2023/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recalls by vehicle, Honda HR-V 2023, 2024, 2025",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=hr-v&modelYear=2024",
+     "kind": "gov"
+    },
+    "S5": {
+     "title": "NHTSA 5-star ratings, 2023 HR-V FWD",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/17138",
+     "kind": "gov"
+    },
+    "S6": {
+     "title": "fueleconomy.gov 2023 Honda HR-V",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2023&year2=2023&make=Honda&baseModel=HR-V&srchtyp=ymm",
+     "kind": "gov"
+    },
+    "S7": {
+     "title": "2023 Honda HR-V Specifications & Features (Honda News)",
+     "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-hr-v-specifications-features",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "17-inch alloys",
+      "7-inch touchscreen",
+      "Honda Sensing",
+      "Apple CarPlay and Android Auto"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "18-inch wheels",
+      "Blind spot information",
+      "Remote start",
+      "Heated front seats",
+      "6 speakers"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2023,
+      2025
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "9-inch touchscreen, wireless CarPlay and Android Auto",
+      "Power moonroof",
+      "Dual-zone climate",
+      "Wireless charging",
+      "Parking sensors"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Sport",
+     "line": "Adds blind spot info, heated seats, remote start and bigger wheels over the LX",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "EX-L",
+     "line": "Only trim with the 9-inch screen, wireless CarPlay, wireless charging, moonroof and leather",
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 24.4
+    },
+    "cargo_note": "Honda lists 24.4 cu ft behind the rear seat and 55.1 folded; Cars.com lists 15.5 (a different measure), so Honda's is used",
+    "rear_legroom_in": {
+     "SUV": 37.7
+    },
+    "length_in": {
+     "SUV": 179.8
+    },
+    "tow_lbs": null,
+    "tow_note": "Honda's press kit lists no tow rating",
+    "awd": true,
+    "latch": "Full lower anchors and tether in the two outer rear seats; middle seat has a tether only (borrows the outer lower anchors) and its tether is hard to find (IIHS LATCH: Acceptable)",
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S7"
+     ],
+     "rear_legroom_in": [
+      "S3",
+      "S7"
+     ],
+     "length_in": [
+      "S7"
+     ],
+     "tow_lbs": [
+      "S1",
+      "S3"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the Maintenance Minder; no Honda maintenance manual could be opened",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Front seat belt pretensioner missing a rivet (recall 23V-782)",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Free dealer inspection and replacement; check your VIN",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Fuel pump failure that can stall the engine (recall 23V-858)",
+      "years": [
+       2023
+      ],
+      "engines": [],
+      "watch_for": "Stalling; free fuel pump module replacement; check your VIN",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Steering gearbox built wrong, hard steering (recall 24V-744)",
+      "years": [
+       2023,
+       2024,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Heavy steering; free worm gear spring and grease fix",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Driver seat cushion frame not tightened (recalls 24V-859, 26V-054)",
+      "years": [
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Loose driver seat; free frame replacement; check your VIN",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2023 (Good in every crash test, Superior front crash prevention)",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall rating for the 2023 FWD (rollover 4 stars)",
+     "years": [
+      2023
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "158 hp 2.0 L; EPA 28 mpg combined FWD, 27 AWD",
+     "years": [
+      2023,
+      2025
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "line": "Honda Sensing with adaptive cruise is standard on every trim",
+     "years": [
+      2023,
+      2025
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids, oil spec, timing chain",
+     "why": "owners.honda.com redirects to a login-style page; no Honda manual loaded"
+    },
+    {
+     "fact": "2024 and 2025 trim changes",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not in Honda press kit or Cars.com"
+    },
+    {
+     "fact": "Cargo 15.5 cu ft (Cars.com)",
+     "why": "conflicts with Honda's 24.4; Honda kept"
+    },
+    {
+     "fact": "Launch prices",
+     "why": "Honda press kit has none; Cars.com launch prices are old"
+    },
+    {
+     "fact": "EPA combined 30 for FWD footnote",
+     "why": "conflicts with Honda table and fueleconomy.gov (28); 28 kept"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 5
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation (first US HR-V)",
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2019 Honda HR-V research page",
+     "url": "https://www.cars.com/research/honda-hr_v-2019/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Kelley Blue Book 2019 Honda HR-V",
+     "url": "https://www.kbb.com/honda/hr-v/2019/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "IIHS 2019 Honda HR-V ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/honda/hr-v-4-door-suv/2019",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA 2019 HR-V FWD safety ratings",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/13325",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA 2019 HR-V AWD safety ratings",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/13326",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2019 Honda HR-V",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=hr-v&modelYear=2019",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2022 Honda HR-V",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=hr-v&modelYear=2022",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2016 Honda HR-V",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=hr-v&modelYear=2016",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "LX",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "FWD or AWD"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "18-inch wheels",
+      "Paddle shifters",
+      "Black headliner",
+      "Metal pedals"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "EX",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Honda Sensing",
+      "Power moonroof",
+      "Heated front seats"
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "EX-L",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Leather upholstery",
+      "8-way power driver's seat",
+      "Navigation",
+      "LED headlights",
+      "Fog lights",
+      "AWD standard"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Touring",
+     "line": "The only 2019 trim whose headlights earn IIHS's Acceptable rating; the Top Safety Pick award applies only with optional front crash prevention and those headlights (EX has Honda Sensing but halogen headlights rated Marginal)",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 58.8
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "suv": 170.4
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources we could open",
+    "awd": true,
+    "latch": "IIHS rates the child-seat anchors Acceptable for ease of use",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S3"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the Honda Maintenance Minder in the dash; Honda's own schedule page did not load for us",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Fuel pump can fail and stall the engine",
+      "years": [
+       2019,
+       2019
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Stalling while driving; recalls 20V-314, 21V-215 and 23V-858 expanded it",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Rear brake caliper piston coating",
+      "years": [
+       2016,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Gas pockets can reduce braking performance; recall 18V-777",
+      "src": [
+       "S6",
+       "S8"
+      ]
+     },
+     {
+      "what": "Rearview camera may not show on key start",
+      "years": [
+       2019,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Blank camera image after starting; recall 24V-384 is a software update",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Front passenger weight sensor can crack",
+      "years": [
+       2019,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Air bag may not be suppressed as intended, or may deploy unexpectedly; recalls 24V-064 (2022 list) and 26V-332 (2019 list)",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating for the 2019 HR-V",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2019, but only with optional front crash prevention and the specific headlights (Touring)",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "KBB: up to 34 mpg highway, excellent resale and reliability scores",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Cars.com calls it one of the most space-efficient subcompact SUVs",
+     "years": [
+      2019
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Trim list and features for 2016-2018 (LX, EX, EX-L Navi) and 2020-2022",
+     "why": "only the 2019 lineup was sourced; Honda press pages returned 404"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "KBB and Cars.com give no number; Honda spec pages did not load"
+    },
+    {
+     "fact": "Cargo volume behind the rear seat",
+     "why": "only the 58.8 cu ft maximum figure found (KBB)"
+    },
+    {
+     "fact": "Towing rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Timing chain vs belt, oil spec, service intervals, Maintenance Minder codes",
+     "why": "Honda owner's manual/maintenance pages redirected or did not load; WebSearch cap used up"
+    },
+    {
+     "fact": "Honda press-kit specs and 2019 refresh details",
+     "why": "hondanews URLs returned 404"
+    },
+    {
+     "fact": "NHTSA web ratings page, Edmunds, Car and Driver",
+     "why": "403 or blocked; dropped"
+    },
+    {
+     "fact": "Which model years each recall covers beyond the ones queried",
+     "why": "NHTSA lists were pulled for 2016, 2019 and 2022 only; years are as queried"
+    },
+    {
+     "fact": "Fuel pump recall years in the 2016-2018 range",
+     "why": "2016 recall list was not shown to include it"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 5
+   }
+  }
+ ],
+ "diy": {
+  "g2": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2018 HR-V spark plugs (12290-R41-L01 NGK, 12290-R1A-A01 Denso)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2018 HR-V oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2018 HR-V engine air filter (17220-51B-H00)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2018 HR-V cabin air filter (80291-T5R-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2018 HR-V battery (31500-SR1-100M, group 51R)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2018 HR-V wiper blades (650 mm / 450 mm front, 250 mm rear)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2018 HR-V headlight bulb (33115-SJC-A01, HB2 60/55W)",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-hr_v-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended oil, Honda HR-V 1.8L (0W-20, 3.7 L service fill, 0.2 L filter)",
+     "url": "https://cararac.com/engine_oil/honda/hr-v.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Forevr8 Automotive: 2016-2022 HR-V engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=1b90nXcKClo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Flashback502: HRV cabin air filter 2016-2022 (video)",
+     "url": "https://www.youtube.com/watch?v=u8cnRaBDK4s",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Midwest Outlanders: 2016-2022 HRV front/rear wiper blades (video)",
+     "url": "https://www.youtube.com/watch?v=6Kk0WxxLfvw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TommyGymTV: HR-V 2016-2022 battery replacement (video)",
+     "url": "https://www.youtube.com/watch?v=wo8lLK2Kw2k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2016-2022 HR-V (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=-crSNLjxK9s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Forevr8 Automotive: 2016-2022 HR-V spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=2I2mUooq80s",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Flashback502: HR-V headlight change 2016-2022 (video)",
+     "url": "https://www.youtube.com/watch?v=xqyhzUsJNQY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2016-2022 HR-V (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=gs_Bk8lLd9o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "1b90nXcKClo",
+      "title": "[2016 to 2022 Honda HR-V] How to replace HRV engine air filter",
+      "channel": "Forevr8 Automotive",
+      "views": 11415,
+      "duration_s": 192,
+      "upload": "20250701",
+      "match": "Title and description say 2016-2022 HR-V (North America)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: 3 min video; the description says it is easy, the lid is the only tricky part.",
+     "risk": {
+      "level": "low",
+      "what": "Lid not seated or clipped back on fully",
+      "how_bad": "Dust gets in; reopen and reseat",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.8 L)",
+       "spec": "Honda 17220-51B-H00",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "17220-51B-H00 engine air filter",
+     "skip_if": "Rarely needed. If the airbox lid won't close, stop and have a shop look.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "u8cnRaBDK4s",
+      "title": "Honda HRV Cabin Air Filter Change 2016-2022!",
+      "channel": "Flashback502",
+      "views": 10162,
+      "duration_s": 179,
+      "upload": "20230827",
+      "match": "Title says 2016-2022 HRV"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 3 min video with no tools shown.",
+     "risk": {
+      "level": "low",
+      "what": "Installing the filter facing the wrong way",
+      "how_bad": "Weaker airflow; flip it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-T5R-A01 (8.6 x 8.6 x 1.2 in), or an equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80291-T5R-A01 cabin air filter",
+     "skip_if": "Rarely needed. If the glove box stops won't release, don't force them.",
+     "note": "Honda lists this part as superseded by 80291-TF3-E01 (S4)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "6Kk0WxxLfvw",
+      "title": "How To Change 2016-2022 Honda HRV Front/Rear Wiper Blades",
+      "channel": "Midwest Outlanders",
+      "views": 83691,
+      "duration_s": 221,
+      "upload": "20221105",
+      "match": "Title says 2016-2022 HRV, front and rear"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: under 4 min for front and rear, no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping down onto the glass",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front blade, driver",
+       "spec": "650 mm (about 26 in); Honda 76620-T7J-H03",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front blade, passenger",
+       "spec": "450 mm (about 18 in); Honda 76630-T7W-A03",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear blade",
+       "spec": "250 mm (about 10 in); Honda 76730-T7A-003",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Rarely needed. Just support the arm so it can't slam down.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wo8lLK2Kw2k",
+      "title": "Battery Replacement Honda HR-V 2016-2022",
+      "channel": "TommyGymTV",
+      "views": 95750,
+      "duration_s": 392,
+      "upload": "20230207",
+      "match": "Title says 2016-2022 HR-V"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 6.5 min video; basic hand tools.",
+     "risk": {
+      "level": "medium",
+      "what": "Reversing the cables or the radio and clock memory resetting",
+      "how_bad": "Blown fuse or a reset radio; check polarity",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sockets for the terminals and hold-down)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size 51R",
+       "spec": "Honda 31500-SR1-100M, listed as 51R, 500 amp",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 51R battery",
+     "skip_if": "If the terminals are badly corroded or seized, a shop is safer.",
+     "note": "Check the label on your old battery; confirm the group size before you buy (S5)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-crSNLjxK9s",
+      "title": "How to Replace Front Brakes 2016-2022 Honda HR-V",
+      "channel": "TRQ",
+      "views": 10041,
+      "duration_s": 557,
+      "upload": "20260528",
+      "match": "Title and description list 2016-2022 HR-V (done on a 2016 LX 1.8L AWD)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 9 min video; TRQ lists 1 hr 6 min for a pro; needs jack, stands and an impact gun.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper or pad not seated, or a loose wheel nut",
+      "how_bad": "Weak or noisy brakes; a safety risk",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Impact screwdriver, anti-seize and silicone brake lube",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "10 mm wrench, 14, 17 and 19 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench, impact gun, wire brush, brake cleaner and lube",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Match your old pads or VIN; no pad spec sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you've never done brakes, or the pedal feels soft, let a shop do it.",
+     "note": "Rear brakes are a separate job (TRQ has a rear video)."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "2I2mUooq80s",
+      "title": "[How-To] 2016 to 2022 Honda HR-V (Vezel): How to replace Spark Plugs",
+      "channel": "Forevr8 Automotive",
+      "views": 12117,
+      "duration_s": 412,
+      "upload": "20250609",
+      "match": "Title says 2016-2022 HR-V; 1.8 L four-cylinder only"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: under 7 min video; the description calls it relatively easy.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or a seized old plug",
+      "how_bad": "A damaged cylinder head; costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket and ratchet, torque wrench (see the video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4), NGK",
+       "spec": "Honda 12290-R41-L01",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs (4), Denso",
+       "spec": "Honda 12290-R1A-A01",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R41-L01 spark plugs",
+     "skip_if": "If the plugs have never been out and the car has high miles, a seized plug can strip the head.",
+     "note": "The video's author swaps plugs at 80-100K km and warns the threads can seize if left too long (V6)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "xqyhzUsJNQY",
+      "title": "Honda HR V Headlight Change 2016-2022! Same for many Years!",
+      "channel": "Flashback502",
+      "views": 92543,
+      "duration_s": 84,
+      "upload": "20230910",
+      "match": "Title says 2016-2022 HR V"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: 84 s video.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass or an unsealed dust cap",
+      "how_bad": "Short bulb life or moisture; redo it",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "HB2 (H4) 12V 60/55W; Honda 33115-SJC-A01",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 H4 headlight bulb",
+     "skip_if": "If your lights are LED, there is no bulb to swap; see a dealer.",
+     "note": "Some trims may be LED; check yours first. Honda's 2018 list shows one HB2 60/55W headlamp bulb (S7)."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gs_Bk8lLd9o",
+      "title": "How to Change Oil 2016-2022 Honda HR-V",
+      "channel": "TRQ",
+      "views": 100406,
+      "duration_s": 324,
+      "upload": "20230119",
+      "match": "Title and description list 2016-2022 HR-V (done on a 2016 LX 1.8L AWD)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 5.5 min video; needs jack and drain pan.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening the filter or drain plug, or a double filter gasket",
+      "how_bad": "Oil leak or stripped threads",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket and wrench, oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel, floor jack",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "0W-20, 3.7 L service fill (1.8 L)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stuck or stripped, a shop can fix it before it leaks.",
+     "note": "S8 lists 3.7 L service fill and 0.2 L for the filter; confirm in the owner's manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap and torque",
+     "why": "only in video or not sourced in writing"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part numbers and caliper torque specs",
+     "why": "no written source loaded; torque only in video"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "drain plug and filter torque",
+     "why": "only in video"
+    },
+    {
+     "job": "battery",
+     "fact": "maker CCA fitment page",
+     "why": "page did not load"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Honda Parts Now: 2023 HR-V spark plugs (12290-5A2-A02, 12290-RDF-A01)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Honda Parts Now: 2023 HR-V oil filter (15400-PLM-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Honda Parts Now: 2023 HR-V engine air filter (17220-5BA-A00)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Honda Parts Now: 2023 HR-V cabin air filter (80291-TF3-E01)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Honda Parts Now: 2023 HR-V battery (31500-3W0-100M, 55B/24L)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Honda Parts Now: 2023 HR-V wiper blades (650 / 425 / 300 mm)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Honda Parts Now: 2023 HR-V brake pad sets (front 45022-TLA-A10, rear 43022-3W0-A01 EPB)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Honda Parts Now: 2023 HR-V headlamp composite assemblies (33100/33150-3W0-A02)",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-hr_v-headlight.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Key Fob Rob: 2023+ HRV engine air filter, no tools, 2 clips (72 s)",
+     "url": "https://www.youtube.com/watch?v=W6IM2eP7Tck",
+     "kind": "video"
+    },
+    "S10": {
+     "title": "Key Fob Rob: 2023+ HR-V wiper blades, 26 in / 17 in front (description)",
+     "url": "https://www.youtube.com/watch?v=umunePJxkfA",
+     "kind": "video"
+    },
+    "S11": {
+     "title": "Vagabond Builds: Oil change 2023 HR-V 2.0L, chapters: panel, drain bolt, filter",
+     "url": "https://www.youtube.com/watch?v=7V-tXtzg_AM",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "Oil Light Reset: 2023-2024 HRV cabin air filter (43 s)",
+     "url": "https://www.youtube.com/watch?v=Gg88S0PPQt8",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "Honda: Know Your Honda, 2023 HR-V Standard LED Headlamps",
+     "url": "https://www.youtube.com/watch?v=nb-PAJzWgZM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "W6IM2eP7Tck",
+      "title": "2023+ HRV Engine Air Filter Replacement - EASY DIY",
+      "channel": "Key Fob Rob",
+      "views": 14525,
+      "duration_s": 72,
+      "upload": "20250104",
+      "match": "Title says 2023+ HRV; description says same process as a 2.0L Civic"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S9: done in 72 s with no tools; two clips and a firm tug on the housing",
+     "risk": {
+      "level": "low",
+      "what": "Housing top not aligned, so it won't clip shut",
+      "how_bad": "Re-seat it; nothing breaks",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-5BA-A00 or equivalent",
+       "src": [
+        "S3",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5BA-A00 engine air filter",
+     "skip_if": "Rarely; if the housing won't seal after two tries, have a shop check it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Gg88S0PPQt8",
+      "title": "2023 - 2024 Honda HRV cabin air filter How to Replace",
+      "channel": "Oil Light Reset",
+      "views": 65934,
+      "duration_s": 43,
+      "upload": "20230327",
+      "match": "Title says 2023 - 2024 Honda HRV"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S12: whole job shown in 43 s",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or filter door and snapping a clip",
+      "how_bad": "A cheap plastic part",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown in the video",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-TF3-E01 or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "Rarely; this is one of the easiest jobs on the car.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "umunePJxkfA",
+      "title": "2023+ HR-V Windshield Wiper Blade Replacement - HRV - EASY DIY!",
+      "channel": "Key Fob Rob",
+      "views": 30299,
+      "duration_s": 85,
+      "upload": "20250725",
+      "match": "Title and description say 2023, 2024, 2025 HR-V"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S10: front pair done in 85 s; rear is a separate video",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap onto the glass",
+      "how_bad": "A cracked windshield, so hold the arm up",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper",
+       "spec": "650 mm (26 in), Honda 76620-3W0-A01",
+       "src": [
+        "S6",
+        "S10"
+       ]
+      },
+      {
+       "p": "Passenger wiper",
+       "spec": "425 mm (17 in), Honda 76630-3W0-A01",
+       "src": [
+        "S6",
+        "S10"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "300 mm (12 in), Honda 76730-TRN-H01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Rarely; just don't drop an arm onto the glass.",
+     "note": "Rear wiper has its own separate video (linked in the description); check the fit before buying."
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No 2023+ HR-V battery video found; the ones found are 2016-2022 (other generation) or key fob batteries",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "Our rating: a standard 12 V swap with hand tools; no HR-V-specific time source found",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and window settings reset; reversing the terminals",
+      "how_bad": "Re-enter settings; reversed leads can damage electronics",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12 V battery",
+       "spec": "Honda 31500-3W0-100M, listed as 55B / 24L group size",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 55B24L battery",
+     "skip_if": "If you aren't sure about terminal order, let the store that sells it fit it.",
+     "note": "Tool sizes and clamp torque weren't sourced, so they're left out."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": "Only 2016-2022 HR-V brake videos found (other generation); none for 2023+",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our rating: jack, stands and caliper work; no 2023+ source for time",
+     "risk": {
+      "level": "high",
+      "what": "Brakes reassembled wrong or loose caliper bolts",
+      "how_bad": "Reduced stopping power, a safety risk",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad set",
+       "spec": "Honda 45022-TLA-A10",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear pad set",
+       "spec": "Honda 43022-3W0-A01, listed as EPB (electric parking brake)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "45022-TLA-A10 front brake pads",
+     "skip_if": "Rears have an electric parking brake; have a shop do them unless you have the right retract procedure.",
+     "note": "Caliper bolt torque not sourced from a written source, so it is not listed."
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "Only 2016-2022 HR-V spark plug videos found (other generation, other engine); none for 2023+",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our rating: a 4-cylinder plug job; no 2023+ source for time",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped head can cost hundreds of dollars",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (x4)",
+       "spec": "Honda 12290-5A2-A02 (listed as Dxe22H) or 12290-RDF-A01 (NGK-listed)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "12290-5A2-A02 spark plug",
+     "skip_if": "If the plugs have never been out (100K+ miles), a seized plug can strip the head.",
+     "note": "Gap and torque weren't found in a written source, so they are left out."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "Not a bulb job: 2023+ HR-V has LED headlamps; found videos are for 2016-2022 halogen cars",
+     "difficulty": 5,
+     "minutes": [],
+     "basis": "S8: the parts page lists a composite headlamp assembly, no bulb; S13: standard LED headlamps",
+     "risk": {
+      "level": "low",
+      "what": "Buying a bulb that doesn't exist for this car",
+      "how_bad": "Wasted money",
+      "src": [
+       "S8",
+       "S13"
+      ]
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp assembly (L / R)",
+       "spec": "Honda 33150-3W0-A02 (left), 33100-3W0-A02 (right)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "2023 honda hr-v headlight assembly",
+     "skip_if": "Always: the LEDs are part of a sealed assembly, so a shop swaps the whole unit.",
+     "note": "No replaceable bulb is listed, so there is no DIY here."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7V-tXtzg_AM",
+      "title": "Oil Change 2023 Honda HR-V with 2.0L engine",
+      "channel": "Vagabond Builds",
+      "views": 19832,
+      "duration_s": 569,
+      "upload": "20250112",
+      "match": "Title says 2023 Honda HR-V with 2.0L engine"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S11: the video runs about 9.5 min with chapters for the underpanel, drain bolt and filter",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain bolt or a double gasket on the filter",
+      "how_bad": "A leak, or a stripped oil pan thread",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket set and drain pan (the video covers the underpanel, drain bolt and filter)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Oil filter wrench or similar",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02 or equivalent",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If you can't lift the car safely, a shop or quick lube is the better call.",
+     "note": "Oil grade, capacity and drain plug torque weren't found in a written source, so they are left out."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade, capacity, drain plug size and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Tool sizes and caliper bolt torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal clamp size and torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Any DIY bulb spec",
+     "why": "US 2023+ HR-V uses LED headlamps with no listed bulb"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 4
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

@@ -1,0 +1,5082 @@
+{
+ "model": "hyundai-sonata",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g8",
+   "label": "8th generation (DN8)",
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Hyundai Sonata overview and specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2020/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2020 Hyundai Sonata specs (Kelley Blue Book)",
+     "url": "https://www.kbb.com/hyundai/sonata/2020/specs",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2020 Hyundai Sonata review (Cars.com)",
+     "url": "https://www.cars.com/articles/2020-hyundai-sonata-review-not-out-of-the-game-410674",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "IIHS 2020 Hyundai Sonata ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/sonata-4-door-sedan/2020",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "2022 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2022/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2024 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2024/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "NHTSA recall 25V796 (2020-2023 Sonata 1.6T fuel tank)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V796-7313.pdf",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recall 21V524 owner letter (2021-2022 Sonata 2.5T fuel pipe)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21V524-5590.pdf",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "2021 Sonata recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2021/recalls",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "2020 Sonata recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2020/recalls",
+     "kind": "review"
+    },
+    "S11": {
+     "title": "Hyundai owner's manual: Normal maintenance schedule (Sonata DN8, 2024)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8/2024/en_US/topic_ybb_1yh_lwb.html",
+     "kind": "manufacturer"
+    }
+   },
+   "trims": [
+    {
+     "name": "SE",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl, 191 hp"
+     ],
+     "adds": [
+      "16-inch wheels",
+      "No blind-spot monitor",
+      "No shift paddles"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "SEL",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L 4-cyl, 191 hp"
+     ],
+     "adds": [
+      "17-inch wheels",
+      "Blind-spot monitor (S3 says only the SE lacks it)",
+      "Panoramic roof (option)",
+      "12.3-inch gauges (option)"
+     ],
+     "src": [
+      "S3",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "SEL Plus",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L turbo 4-cyl, 180 hp"
+     ],
+     "adds": [
+      "Shift paddles",
+      "12.3-inch gauges (standard)"
+     ],
+     "src": [
+      "S3",
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "N Line",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.5 L turbo 4-cyl, 290 hp"
+     ],
+     "adds": [
+      "290 hp",
+      "8-speed dual-clutch",
+      "Sport look"
+     ],
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2020,
+      2023
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L turbo 4-cyl, 180 hp"
+     ],
+     "adds": [
+      "18-inch wheels",
+      "LED headlights",
+      "Leather",
+      "Head-up display",
+      "360-degree camera",
+      "Panoramic roof"
+     ],
+     "src": [
+      "S3",
+      "S1"
+     ]
+    },
+    {
+     "name": "Hybrid (Blue, SEL, Limited)",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L hybrid"
+     ],
+     "adds": [
+      "Up to 47 mpg combined (2024)",
+      "Hybrid Blue dropped for 2024"
+     ],
+     "src": [
+      "S6",
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Limited",
+     "line": "The one trim whose headlights IIHS rates Good (2020-23; other trims Marginal); also adds the 360 camera and head-up display",
+     "src": [
+      "S4",
+      "S3"
+     ]
+    },
+    {
+     "pick": "SEL",
+     "line": "Gets the blind-spot monitor the SE lacks, with the same 191 hp engine",
+     "src": [
+      "S3",
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16.3
+    },
+    "rear_legroom_in": {
+     "sedan": 34.8
+    },
+    "length_in": {
+     "sedan": 192.9
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources we could open; AWD offered on the 2024 SEL (Cars.com 2024 page)",
+    "awd": true,
+    "latch": "IIHS child-seat anchor rating: Acceptable (2020-27)",
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S3"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "awd": [
+      "S6"
+     ],
+     "latch": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in the owner's manual (2024 manual, 2.5 L and 2.5 L turbo engines only): oil and filter every 8,000 mi or 12 months, tires rotated at the same time. 1.6 L turbo and hybrid are not on that page: follow your own manual.",
+    "minder_src": [
+     "S11"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 8000,
+      "every_yr": 1,
+      "note": "Full synthetic API SN PLUS or better; lower grade oil needs the severe schedule",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Engine air filter",
+      "every_mi": 24000,
+      "every_yr": 3,
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Spark plugs (2.5 L)",
+      "every_mi": 96000,
+      "note": "2.5 L turbo: every 48,000 mi",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Brake fluid",
+      "every_mi": 48000,
+      "every_yr": 4,
+      "note": "check it every 12 months",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Engine coolant",
+      "every_mi": 24000,
+      "every_yr": 2,
+      "note": "first change at 120,000 mi or 120 months",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": 8000,
+      "every_yr": 1,
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "First coolant change",
+      "at_mi": 120000,
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "1.6 L turbo fuel tank pressurizes and can leak (recall 25V796)",
+      "years": [
+       2020,
+       2023
+      ],
+      "engines": [
+       "1.6 L turbo"
+      ],
+      "watch_for": "A pop from the rear, check engine light, fuel smell or no start",
+      "src": [
+       "S7",
+       "S10"
+      ]
+     },
+     {
+      "what": "2.5 L turbo fuel pipe leak, fire risk (recall 21V524)",
+      "years": [
+       2021,
+       2022
+      ],
+      "engines": [
+       "2.5 L turbo"
+      ],
+      "watch_for": "Check engine light, or any fuel leak in the engine bay",
+      "src": [
+       "S8",
+       "S9"
+      ]
+     },
+     {
+      "what": "Transmission oil pump fault can cause loss of drive power (recall 22V746)",
+      "years": [
+       2021,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Loss of power or the car stuck in limp mode",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Trunk latch can trap a person inside (recall 22V196)",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Trunk will not open from inside",
+      "src": [
+       "S10"
+      ]
+     },
+     {
+      "what": "Windshield may not be bonded properly and could detach in a crash (recall 21V00M)",
+      "years": [
+       2021,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Ask a dealer to check the recall by VIN",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "Full synthetic, API SN PLUS or better",
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "src": [
+       "S11"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2020 (Limited headlights only)",
+     "years": [
+      2020
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS Good in small overlap (2020-27) and moderate overlap (2020-25) crash tests",
+     "years": [
+      2020,
+      2025
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Superior front crash prevention, car and pedestrian",
+     "years": [
+      2020,
+      2023
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Comfortable, quiet ride with strong driver aids on every trim",
+     "years": [
+      2020,
+      2025
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain or belt type",
+     "why": "owner's manual page lists no timing belt or chain; no other source found"
+    },
+    {
+     "fact": "Engine oil viscosity grade",
+     "why": "manual page says full synthetic API SN PLUS only, no grade"
+    },
+    {
+     "fact": "Trunk space conflict",
+     "why": "Cars.com says 19.8 cu ft, KBB 16.3; kept KBB, which matches the usual sedan figure"
+    },
+    {
+     "fact": "NHTSA 5-star ratings detail",
+     "why": "nhtsa.gov returned 403, source dropped"
+    },
+    {
+     "fact": "Recall 20V746 (engine damage, stall or fire)",
+     "why": "opened document does not name the Sonata, left out"
+    },
+    {
+     "fact": "Hyundai newsroom spec sheet",
+     "why": "page loaded with no spec content"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Maintenance schedule is from the 2024 manual",
+     "why": "2020 manual not found; assumed same for the generation, check your year"
+    },
+    {
+     "fact": "AWD only 2024-2025 SEL 2.5 L",
+     "why": "Cars.com 2024 page; all earlier years front-wheel drive per S5"
+    },
+    {
+     "fact": "Highway Driving Assist listed as an option on SEL Plus",
+     "why": "S3 says Highway Drive Assist is standard on all trims, S1 table conflicts; claim removed"
+    },
+    {
+     "fact": "AWD on 2025 SEL",
+     "why": "only the 2024 page was checked"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 38,
+    "removed": 2,
+    "fixed": 9
+   }
+  },
+  {
+   "gen": "g7",
+   "label": "7th generation (LF)",
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Hyundai Sonata 2.4L SE specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2016/specs/381255/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "IIHS 2016 Hyundai Sonata 4-door sedan ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/sonata-4-door-sedan/2016",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "EPA fueleconomy.gov 2016 Hyundai Sonata variants",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2016&year2=2016&make=Hyundai&baseModel=Sonata&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "2017 Hyundai Sonata overview and trims (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2017/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2018 Hyundai Sonata refresh (Kelley Blue Book)",
+     "url": "https://www.kbb.com/car-news/2018-hyundai-sonata-refreshed",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2016 Hyundai Sonata maintenance schedule (Kelley Blue Book)",
+     "url": "https://www.kbb.com/hyundai/sonata/2016/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "NHTSA dealer bulletins and investigation EA21-003 (Sonata LF engine, connecting rod bearing, KSDS)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10240082-0001.pdf",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recall 20V-746 (2015-2016 Sonata Hybrid and Plug-in, engine bearings)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2020/RCRN-20V746-7238.pdf",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recall 21V-727 (2017 Sonata Hybrid, Nu 2.0 L engine fire risk)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21V727-8076.pdf",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "2016 Hyundai Sonata specs (Autoblog, Edmunds via search)",
+     "url": "https://www.autoblog.com/buy/2016-Hyundai-Sonata-Sport__4dr_Sedan/specs/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "SE (2.4)",
+     "years": [
+      2015,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl, 185 hp"
+     ],
+     "adds": [
+      "Base-level sedan",
+      "6-speed automatic"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "Eco",
+     "years": [
+      2016,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L turbo 4-cyl, 178 hp"
+     ],
+     "adds": [
+      "Turbo, 7-speed dual-clutch",
+      "Best gas mpg"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "SEL",
+     "years": [
+      2018,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl, 185 hp"
+     ],
+     "adds": [
+      "New value trim over SE"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport (2.4)",
+     "years": [
+      2018,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl, 185 hp"
+     ],
+     "adds": [
+      "Power sunroof",
+      "Leather-bolstered sport seats",
+      "Paddle shifters",
+      "Dual exhaust (per the 2018 refresh)"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport 2.0T",
+     "years": [
+      2015,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl, 245 hp"
+     ],
+     "adds": [
+      "Turbo 245 hp"
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Limited / Limited 2.0T",
+     "years": [
+      2015,
+      2019
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "2.0 L turbo 4-cyl, 245 hp"
+     ],
+     "adds": [
+      "Top trim",
+      "2.0T option"
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Hybrid / Plug-in Hybrid",
+     "years": [
+      2016,
+      2017
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl hybrid"
+     ],
+     "adds": [
+      "About 40 mpg combined"
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "SE or SEL",
+     "line": "The 2.4 L is the common engine; 2018-19 SEL is the new value trim over the SE",
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "pick": "Eco",
+     "line": "The 1.6 L turbo is rated 31 mpg combined, the best of the gas versions",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "pick": "Sport",
+     "line": "Adds power sunroof, leather-bolstered sport seats and paddles (2018-19 Sport 2.4 per the refresh)",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16
+    },
+    "rear_legroom_in": {
+     "sedan": 36
+    },
+    "length_in": {
+     "sedan": 191
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists the towing rating as not available",
+    "awd": false,
+    "latch": "IIHS rates LATCH ease of use Marginal (tested on SE and Limited)",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S3"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no maintenance-minder system was sourced.",
+    "minder_src": [
+     "S6"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter (synthetic)",
+      "every_mi": 7500,
+      "note": "6,000 or 7,500 miles depending on engine",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 7500,
+      "note": "replaced at the regular service, per this schedule",
+      "src": [
+       "S6"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "2.4 L engine bearing wear and Hyundai engine settlement",
+      "years": [
+       2015,
+       2019
+      ],
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "watch_for": "Engine noise or failure; check the VIN for Hyundai's engine settlement and the free KSDS software update (extended-warranty benefits depended on getting KSDS done). Terms and deadlines not verified.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Hybrid engine bearing recall",
+      "years": [
+       2016,
+       2016
+      ],
+      "engines": [
+       "2.0 L hybrid"
+      ],
+      "watch_for": "Worn connecting rod bearings can cause knocking or engine damage; check the VIN for recall 20V-746.",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "2017 Hybrid engine fire-risk recall",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [
+       "2.0 L hybrid"
+      ],
+      "watch_for": "Connecting rod bearings can wear prematurely, causing engine damage and a possible fire from oil leaking onto hot parts; check the VIN for recall 21V-727 (free inspection, engine replaced if damaged, plus KSDS software).",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Poor headlights",
+      "years": [
+       2016,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "IIHS rated all three headlight setups Poor for glare and curve visibility.",
+      "src": [
+       "S2"
+      ]
+     },
+     {
+      "what": "Weaker small-overlap crash result on early builds",
+      "years": [
+       2015,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Built before November 2015, the driver side was only Acceptable with a Marginal lower leg rating.",
+      "src": [
+       "S2"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2016 (optional front crash prevention, built after October 2015)",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "Superior front crash prevention score with optional automatic braking",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "NHTSA 5-star overall rating on the base trim",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Reviewers praise the ride, handling and turbo engines",
+     "years": [
+      2017
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt, spark plug and fluid intervals",
+     "why": "no maker manual loaded; KBB gives no plug interval"
+    },
+    {
+     "fact": "Oil viscosity and fluid specs",
+     "why": "owner's manual for this generation not reachable"
+    },
+    {
+     "fact": "Trim prices and premiums over SE",
+     "why": "launch prices disagreed between sources"
+    },
+    {
+     "fact": "Engine settlement current terms and deadline",
+     "why": "NHTSA PDFs unreadable; hmaenginesettlement.com not opened; check the VIN"
+    },
+    {
+     "fact": "Maker spec sheet (hyundainews) numbers",
+     "why": "press kit not found; cargo, legroom and length come from Cars.com"
+    },
+    {
+     "fact": "Hybrid cargo and rear legroom",
+     "why": "no source found"
+    },
+    {
+     "fact": "Recall 20V-746 and 21V-727 details from PDFs",
+     "why": "PDFs could not be read; scope taken from search summaries"
+    },
+    {
+     "fact": "Owner reports of oil use and engine failure (2017)",
+     "why": "only owner reviews on Cars.com, anecdotal"
+    },
+    {
+     "fact": "2018-19 Sport includes blind-spot warning",
+     "why": "KBB lists it as standard driver-assist without naming trims"
+    },
+    {
+     "fact": "2.0T covered by engine settlement / lifetime coverage",
+     "why": "search of settlement lists did not show 2.0T or lifetime warranty"
+    },
+    {
+     "fact": "Hybrid 2015 and 2018-19 years",
+     "why": "S3 covers only 2016, S9 only 2017; 20V-746 listed as 2016 Hybrid"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 4,
+    "fixed": 7
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation (YF)",
+   "years": [
+    2011,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Hyundai Sonata trims and specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2011/trims",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2011 Hyundai Sonata GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2011/specs/332946",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2011 Hyundai Sonata what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2011-hyundai-sonata-whats-new-1420685620822",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2013 Hyundai Sonata what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2013-hyundai-sonata-whats-new-1420685746942",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2014 Hyundai Sonata what's changed (Cars.com)",
+     "url": "https://www.cars.com/articles/2013/10/2014-hyundai-sonata-whats-changed",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2013 Hyundai Sonata specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2013/specs",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2011 Hyundai Sonata",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=hyundai&model=sonata&modelYear=2011",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2012 Hyundai Sonata",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=hyundai&model=sonata&modelYear=2012",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2013 Hyundai Sonata",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=hyundai&model=sonata&modelYear=2013",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "NHTSA recalls, 2014 Hyundai Sonata",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=hyundai&model=sonata&modelYear=2014",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA recall 15V-568 summary (2011-2012 Sonata engine)",
+     "url": "http://auto-recalls.justia.com/hyundai/sonata/2012/15v568000/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Cars.com recall alert: 2011-2012 Hyundai Sonata",
+     "url": "https://www.cars.com/articles/recall-alert-2011-2012-hyundai-sonata-1420681265072/",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "NHTSA bulletin: connecting rod bearing warranty extension, 2011-2014 Sonata (YF)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211673-0001.pdf",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "NHTSA 5-star ratings, 2013 Sonata 4-door",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/7031",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "IIHS 2012 Hyundai Sonata ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/sonata-4-door-sedan/2012",
+     "kind": "government"
+    },
+    "S16": {
+     "title": "IIHS 2012 Top Safety Picks: Hyundai",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2012/all/hyundai",
+     "kind": "government"
+    },
+    "S17": {
+     "title": "2011 Sonata maintenance schedule summary (KBB)",
+     "url": "https://www.kbb.com/hyundai/sonata/2011/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S18": {
+     "title": "2011 Sonata engine timing chain part listing (Norm Reeves Hyundai parts)",
+     "url": "https://parts.normreeveshyundai.com/p/Hyundai_2011_/Engine-Timing-Chain/48183547/243212G111.html",
+     "kind": "reference",
+     "note": "removed by reviewer (403)"
+    }
+   },
+   "trims": [
+    {
+     "name": "GLS",
+     "years": [
+      2011,
+      2014
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Stability control",
+      "16-inch wheels (steel in 2011)",
+      "6-speed manual (2011-12)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2011,
+      2014
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "2.0 L turbo"
+     ],
+     "adds": [
+      "18-inch alloys",
+      "2014: touchscreen with camera, body-color spoiler, leather wheel"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2011,
+      2014
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "2.0 L turbo"
+     ],
+     "adds": [
+      "17-inch alloys",
+      "Heated front seats (2013)",
+      "Panoramic roof (2.0T Limited)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "2.0T (SE or Limited)",
+     "years": [
+      2011,
+      2014
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L turbo"
+     ],
+     "adds": [
+      "274 hp",
+      "Regular gas is fine",
+      "SE 2.0T: sport exhaust (2014)"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Hybrid",
+     "years": [
+      2011,
+      2014
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl + electric motor"
+     ],
+     "adds": [
+      "36/40 mpg (2013 est.)",
+      "Heated front seats (2013)"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "GLS",
+     "line": "Cheapest way in: 198 hp 2.4 L, 26 mpg combined (2011 GLS auto), stability control standard",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "pick": "Limited 2.0T",
+     "line": "The fast one: 274 hp turbo that runs on regular gas, rated 22/34 mpg",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "pick": "Hybrid",
+     "line": "Best on fuel: rated 36/40 mpg city/highway for 2013",
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16
+    },
+    "rear_legroom_in": {
+     "sedan": 35
+    },
+    "length_in": {
+     "sedan": 189.8
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists no towing capacity for this Sonata",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2",
+      "S6"
+     ],
+     "rear_legroom_in": [
+      "S2",
+      "S6"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S6"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Hyundai's maintenance schedule in the owner's manual; a KBB summary shows 6,000 or 7,500 mile service by engine",
+    "minder_src": [
+     "S17"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Cabin air filter",
+      "every_mi": null,
+      "note": "replaced at scheduled services per KBB summary; check the manual for the interval",
+      "src": [
+       "S17"
+      ]
+     },
+     {
+      "job": "Tire rotation",
+      "every_mi": null,
+      "note": "done at scheduled services per KBB summary",
+      "src": [
+       "S17"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Engine bearing wear and failure (2.4 and 2.0T)",
+      "years": [
+       2011,
+       2014
+      ],
+      "engines": [
+       "2.4 L 4-cyl",
+       "2.0 L turbo"
+      ],
+      "watch_for": "Metallic knocking from the engine. Recalls 15V-568 and 17V-226; bearing wear warranty extended.",
+      "src": [
+       "S8",
+       "S10",
+       "S11",
+       "S12",
+       "S13"
+      ]
+     },
+     {
+      "what": "Power steering circuit board failure",
+      "years": [
+       2011,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Sudden loss of power steering assist. NHTSA recall 16V-190.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Front coil spring fracture from road salt",
+      "years": [
+       2011,
+       2011
+      ],
+      "engines": [],
+      "watch_for": "Rust on the front springs in salt states. NHTSA recall 15V-629.",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Shift cable can come off the shift lever",
+      "years": [
+       2011,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Gear shown does not match the gear selected; car may roll in Park. Recall 14V-434.",
+      "src": [
+       "S7",
+       "S8",
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Brake light switch faults",
+      "years": [
+       2011,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Brake lights stay on, or the car shifts out of Park without the brake. Recalls 13V-113, 15V-759.",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Curtain airbags can inflate on their own",
+      "years": [
+       2012,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Check recall 12V-352 was done. It is listed for 2012 and 2013.",
+      "src": [
+       "S8",
+       "S9"
+      ]
+     },
+     {
+      "what": "Front seat belt linkages and airbag unit recalls",
+      "years": [
+       2011,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Recalls 17V-152 and 17V-617 (belt linkage); 18V-137 (airbag unit short, 2011-13).",
+      "src": [
+       "S7",
+       "S8",
+       "S9",
+       "S10"
+      ]
+     },
+     {
+      "what": "Small overlap crash test rated Marginal",
+      "years": [
+       2011,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "In the IIHS test the head slid off the front airbag and the curtain airbag did not deploy.",
+      "src": [
+       "S15"
+      ]
+     },
+     {
+      "what": "Low-pressure fuel hose can crack from engine heat",
+      "years": [
+       2013,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Fuel leak and fire risk. NHTSA recalls 20V-121 and 22V-312 (new hose); check it was done.",
+      "src": [
+       "S9",
+       "S10"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5-star overall rating on the 2013 Sonata",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S14"
+     ]
+    },
+    {
+     "line": "IIHS Top Safety Pick for 2012",
+     "years": [
+      2012,
+      2013
+     ],
+     "src": [
+      "S16"
+     ]
+    },
+    {
+     "line": "2.0T makes 274 hp and runs on regular gas",
+     "years": [
+      2011,
+      2014
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "line": "Reworked 2013 Hybrid rated 36/40 mpg",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil grade and capacity",
+     "why": "No Hyundai manual page would load (manual mirror returned 403); not guessed"
+    },
+    {
+     "fact": "Oil change, spark plug, brake fluid, coolant and transmission fluid intervals",
+     "why": "Only a KBB summary (6,000 or 7,500 miles by engine) was found; no maker schedule"
+    },
+    {
+     "fact": "Timing chain replacement interval",
+     "why": "Only a parts listing shows a chain; no maker statement"
+    },
+    {
+     "fact": "LATCH positions",
+     "why": "Not listed on any page opened"
+    },
+    {
+     "fact": "Rear legroom, cargo and length by trim or the Hybrid",
+     "why": "Cars.com GLS/Limited figures only; Hybrid trunk is 12.1 cu ft per Cars.com"
+    },
+    {
+     "fact": "Whether the 2.4 SE existed in 2011 or was added in 2013",
+     "why": "Cars.com 2011 lists a 2.4 SE; another summary said new for 2013; kept the 2011 listing"
+    },
+    {
+     "fact": "Exact 2.4 L engine bearing warranty terms (10 yr/120,000 mi vs limited lifetime)",
+     "why": "Bulletin PDF could not be read; recall page states 10 yr/120,000 mi for the 2011-12 recall cars"
+    },
+    {
+     "fact": "Manufacturer (Hyundai newsroom) spec sheet",
+     "why": "Not found in search; Cars.com used instead"
+    },
+    {
+     "fact": "2.4 L timing chain (cam drive)",
+     "why": "Only source was a parts listing that returned 403; dropped by reviewer"
+    },
+    {
+     "fact": "Bluetooth standard on GLS; wood and silver trim on Limited; Hybrid Limited trim added 2013; Hybrid trunk 12.1 cu ft",
+     "why": "Not found in the cited Cars.com pages on review"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 34,
+    "removed": 6,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2006/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2007 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2007/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2008 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2008/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2009 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2009/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2010 Hyundai Sonata overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2010/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2008 Hyundai Sonata I4 GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2008/specs/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2009 Hyundai Sonata I4 GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2009/specs/",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "2009 Hyundai Sonata V6 GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2009/specs/297415/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "IIHS 2009 Hyundai Sonata ratings (apply 2006-10)",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/sonata-4-door-sedan/2009",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "IIHS 2010 Hyundai Sonata ratings (apply 2006-10)",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/sonata-4-door-sedan/2010",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "Hyundai 2008 Sonata owner's manual (ManualsLib copy)",
+     "url": "https://www.manualslib.com/manual/231879/Hyundai-2008-Sonata.html",
+     "kind": "manufacturer"
+    },
+    "S12": {
+     "title": "KBB 2008 Sonata maintenance schedules",
+     "url": "https://www.kbb.com/hyundai/sonata/2008/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S13": {
+     "title": "2008 Sonata 2.4 service information (auto-abc.eu, third-party)",
+     "url": "https://www.auto-abc.eu/Hyundai-Sonata/v4976-2008/service",
+     "kind": "reference"
+    },
+    "S14": {
+     "title": "2008 Sonata 3.3 service information (auto-abc.eu, third-party)",
+     "url": "https://www.auto-abc.eu/Hyundai-Sonata/v16996-2008/service",
+     "kind": "reference"
+    },
+    "S15": {
+     "title": "2006 Sonata NHTSA recalls (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2006/recalls/",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "2008 Sonata NHTSA recalls (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2008/recalls/",
+     "kind": "review"
+    },
+    "S17": {
+     "title": "2010 Sonata NHTSA recalls (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2010/recalls/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "GL (2006 only)",
+     "years": [
+      2006,
+      2006
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim, manual or automatic",
+      "Stability system, six airbags and ABS were standard on the 2006 Sonata"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "GLS (2006) / GLS (2007-2010)",
+     "years": [
+      2006,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.3 L V6 (2006 and 2009 GLS)"
+     ],
+     "adds": [
+      "2007-2010: cloth seats, 2.4 L with manual or automatic",
+      "2009 on: USB and auxiliary inputs standard"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "LX (2006) / SE (2007-2010)",
+     "years": [
+      2006,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.3 L V6"
+     ],
+     "adds": [
+      "2006 LX: V6 automatic",
+      "SE: cloth seats with leather accents",
+      "V6 optional on the SE"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "name": "Limited (2007-2010)",
+     "years": [
+      2007,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl",
+      "3.3 L V6"
+     ],
+     "adds": [
+      "Leather seats",
+      "V6 standard in 2007, 2.4 L or V6 in 2009-10",
+      "Navigation optional (2009-10)"
+     ],
+     "src": [
+      "S2",
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Any trim with the 2.4 L",
+     "line": "Cars.com's verdict: sensible, well-priced family sedan with a roomy cabin and big trunk",
+     "src": [
+      "S5",
+      "S4"
+     ]
+    },
+    {
+     "pick": "V6 (SE or Limited)",
+     "line": "Reviewers single out the strong V6: 235 hp in 2007, 249 hp in 2009-10, at about 19 mpg city",
+     "src": [
+      "S2",
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 16
+    },
+    "rear_legroom_in": {
+     "sedan": 37
+    },
+    "length_in": {
+     "sedan": 188.9
+    },
+    "tow_lbs": 1500,
+    "tow_note": "1,500 lb with the 2.4 L (2008 spec sheet); 2,000 lb with the 3.3 L V6 (2009 spec sheet), dead-weight hitch",
+    "awd": false,
+    "latch": "Hyundai's manual lists child-seat anchors for the outer rear seats only; none at the center rear seat",
+    "src": {
+     "seats": [
+      "S6"
+     ],
+     "cargo_cuft": [
+      "S6",
+      "S7"
+     ],
+     "rear_legroom_in": [
+      "S6",
+      "S7"
+     ],
+     "length_in": [
+      "S6",
+      "S7"
+     ],
+     "tow_lbs": [
+      "S6",
+      "S8"
+     ],
+     "awd": [
+      "S8"
+     ],
+     "latch": [
+      "S11"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in the owner's manual: oil and filter every 7,500 miles or 6 months (3,000 miles or 3 months if severe use)",
+    "minder_src": [
+     "S11"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Third-party service site (auto-abc) lists a chain with no Hyundai replacement interval; not confirmed in the owner's manual, ask a dealer by VIN",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "engine": "3.3 L V6",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Third-party service site (auto-abc) lists a chain with no Hyundai replacement interval; not confirmed in the owner's manual, ask a dealer by VIN",
+      "src": [
+       "S14"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "every_yr": 0.5,
+      "note": "3,000 miles or 3 months under severe use",
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "job": "Spark plugs (iridium)",
+      "every_mi": 105000,
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Front passenger airbag may be switched off for a small adult (occupant sensor recall 08V161)",
+      "years": [
+       2006,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Airbag warning light on, or passenger airbag status light wrong",
+      "src": [
+       "S15",
+       "S16"
+      ]
+     },
+     {
+      "what": "Rear crossmember rusts through from road salt, rear control arm can detach (recall 13V354)",
+      "years": [
+       2006,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Rust on the rear subframe in salt states; built Mar 2005 to Jan 2010",
+      "src": [
+       "S15",
+       "S17"
+      ]
+     },
+     {
+      "what": "Stop lamp switch fault (recall 13V113)",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Brake lights not lighting, cruise not cancelling, shifter leaves Park without brake",
+      "src": [
+       "S16",
+       "S17"
+      ]
+     },
+     {
+      "what": "Water can reach the ABS module and short it (recall 18V026, 2006 only)",
+      "years": [
+       2006,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "ABS or stability lights; ask the dealer to confirm the relay fix was done",
+      "src": [
+       "S15"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "SAE 5W-20, 5W-30 or 10W-30 above 0 F",
+      "engines": [],
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Engine oil capacity",
+      "spec": "4.54 US qt with filter (2.4 L); 5.49 US qt (3.3 L V6)",
+      "engines": [],
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Automatic transmission fluid",
+      "spec": "Hyundai ATF SP III or approved equivalent",
+      "engines": [],
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Manual transmission fluid",
+      "spec": "Hyundai MTF 75W/85 (API GL-4)",
+      "engines": [
+       "2.4 L 4-cyl"
+      ],
+      "src": [
+       "S11"
+      ]
+     },
+     {
+      "what": "Tire pressure",
+      "spec": "30 psi cold, front and rear (P215/60R16 or P215/55R17)",
+      "engines": [],
+      "src": [
+       "S11"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "NHTSA 5 stars frontal and side; 4 stars rollover",
+     "years": [
+      2006,
+      2010
+     ],
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "line": "IIHS Good in the moderate overlap front test and for head restraints; Acceptable side",
+     "years": [
+      2006,
+      2010
+     ],
+     "src": [
+      "S9",
+      "S10"
+     ]
+    },
+    {
+     "line": "Six airbags and stability control standard",
+     "years": [
+      2009,
+      2010
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Owners rate it 4.4 of 5 on Cars.com; praise V6 power, handling and interior quality",
+     "years": [
+      2006,
+      2008
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain replacement interval and manual maintenance table",
+     "why": "owner's manual copy only partly readable; third-party sites only, so no interval shown"
+    },
+    {
+     "fact": "Coolant and brake fluid intervals and spec",
+     "why": "manual pages unreadable; third-party coolant numbers disagree between engines"
+    },
+    {
+     "fact": "Generation numbering",
+     "why": "Cars.com calls the 2006-07 redesign the fourth generation; kept the site's 5th label"
+    },
+    {
+     "fact": "Oil viscosity conflict",
+     "why": "third-party site says 5W-30/5W-40; kept the owner's manual"
+    },
+    {
+     "fact": "Oil change interval conflict",
+     "why": "KBB (S12) says 6,000 or 7,500 miles by engine; kept the owner's manual 7,500"
+    },
+    {
+     "fact": "NHTSA and Edmunds direct pages",
+     "why": "not opened; recalls taken from Cars.com listings of NHTSA data"
+    },
+    {
+     "fact": "Hyundai-published trim feature lists and MSRP",
+     "why": "no maker page found; features from Cars.com only"
+    },
+    {
+     "fact": "2007 recall list",
+     "why": "2007 recalls page not opened; stop lamp switch recall 13V113 listed as 2007-2011 Sonata on Cars.com"
+    },
+    {
+     "fact": "Awards (IIHS Top Safety Pick, 10Best)",
+     "why": "none found on IIHS or Cars.com pages"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai 2003 Sonata Owner's Manual (maintenance schedule, fluids) (ManualsLib FAQ text of the manual; verify against manual pages)",
+     "url": "https://www.manualslib.com/manual/1191866/Hyundai-2003-Sonata.html",
+     "kind": "manufacturer"
+    },
+    "S2": {
+     "title": "2002 Hyundai Sonata (Cars.com research page)",
+     "url": "https://www.cars.com/research/hyundai-sonata-2002/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2002 Hyundai Sonata Review (Edmunds)",
+     "url": "https://www.edmunds.com/hyundai/sonata/2002/review/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recall 09V-124 front sub-frame corrosion (Justia mirror)",
+     "url": "https://auto-recalls.justia.com/hyundai/sonata/2003/09v124000/",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "2002 Hyundai Sonata Program #2127 (MotorWeek)",
+     "url": "https://motorweek.org/road_tests/2002_hyundai_sonata_program_2127/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base (GL)",
+     "years": [
+      2000,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.4 L 4-cyl"
+     ],
+     "adds": [
+      "5-speed manual or 4-speed automatic",
+      "15-inch alloy wheels (2002)"
+     ],
+     "src": [
+      "S2",
+      "S6"
+     ]
+    },
+    {
+     "name": "GLS",
+     "years": [
+      2000,
+      2005
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.7 L V6"
+     ],
+     "adds": [
+      "V6 standard",
+      "Four-wheel disc brakes (2002)"
+     ],
+     "src": [
+      "S6",
+      "S2"
+     ]
+    },
+    {
+     "name": "LX",
+     "years": [
+      2002,
+      2002
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.7 L V6"
+     ],
+     "adds": [
+      "Leather",
+      "Power driver's seat",
+      "Automatic climate control"
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "GLS V6",
+     "line": "The GLS comes with the 181 hp V6 as standard; the base 2.4 L four makes 149 hp",
+     "src": [
+      "S2",
+      "S6"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.1
+    },
+    "rear_legroom_in": null,
+    "length_in": {
+     "sedan": 186.9
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources we could open",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "awd": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in the owner's manual; no service-reminder system is described.",
+    "minder_src": [
+     "S1"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.4 L 4-cyl",
+      "type": "belt",
+      "interval_mi": 60000,
+      "interval_yr": 4,
+      "note": "whichever comes first; inspect related parts",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "engine": "2.7 L V6",
+      "type": "belt",
+      "interval_mi": 60000,
+      "interval_yr": 4,
+      "note": "whichever comes first; inspect related parts",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Spark plugs",
+      "every_mi": 60000,
+      "every_yr": 4,
+      "note": "sooner under severe use",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "big_jobs": [
+     {
+      "job": "Timing belt",
+      "at_mi": 60000,
+      "engines": [
+       "2.4 L 4-cyl",
+       "2.7 L V6"
+      ],
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Front sub-frame rust (road salt)",
+      "years": [
+       2001,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Noises, tire misalignment or steering pull; a detached control arm can cut drive power",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "API SH/SG or SG/CD multi-grade; 10W-30, 10W-40 or 10W-50 for normal climates (above -10F); 5W-30/5W-40 cold; 20W-40/20W-50 hot",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Ethylene-glycol, 50/50 with water",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Automatic transmission fluid",
+      "spec": "Hyundai Genuine ATF, Diamond ATF SP-III or SK ATF SP-III",
+      "engines": [],
+      "src": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "Cars.com: a solid C+ student with a 5-year/60,000-mile warranty",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "14.1 cu ft trunk (2002 listing)",
+     "years": [
+      2002
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "NHTSA and IIHS crash ratings",
+     "why": "nhtsa.gov returned 403, no IIHS page found"
+    },
+    {
+     "fact": "Door handle recall 09V-171 (2002-2003)",
+     "why": "only seen in a search summary; no NHTSA page opened"
+    },
+    {
+     "fact": "Rear legroom",
+     "why": "no number in any opened source"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "EPA fuel economy",
+     "why": "fueleconomy.gov returned an unrelated vehicle"
+    },
+    {
+     "fact": "2000-2001 V6 size and trims, side airbags, ABS standard by trim",
+     "why": "no source found"
+    },
+    {
+     "fact": "Whether the engines are interference type",
+     "why": "only a secondary site said non-interference; not verified"
+    },
+    {
+     "fact": "Edmunds and Hyundai newsroom spec pages",
+     "why": "403 or empty page"
+    },
+    {
+     "fact": "Hyundai newsroom page as source",
+     "why": "page 1197 returned no content; removed S5"
+    },
+    {
+     "fact": "Trim years 2000-2001 and 2003-2005, GLS 16-inch wheels standard, LX automatic standard",
+     "why": "sources only cover the 2002 model year / test car; not confirmed"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 5,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "YouCanic: Hyundai Sonata 1999-2005 generation specs (used only for H7 low beam)",
+     "url": "https://www.youcanic.com/vehicles/hyundai/sonata/1999-2005/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Kelley Blue Book: 2003 Sonata spark plug replacement (follow owner's manual for plug choice)",
+     "url": "https://www.kbb.com/hyundai/sonata/2003/spark-plug-replacement",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "Video for engine-air-filter (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=ctXGALI6RQY",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "Video for cabin-air-filter (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=t22K9kmj9ck",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "Video for battery (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=KjwSvGjox-M",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "Video for brake-pads (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=Mzrn-ecoOOE",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "Video for spark-plugs (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=NXsprO2WzqI",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "Video for headlight-bulbs (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=jAeLNhebgtc",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "Video for oil-filter (title, description, length)",
+     "url": "https://www.youtube.com/watch?v=oYhKlVJO0cM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ctXGALI6RQY",
+      "title": "2002-05 Hyundai Sonata Air Filter Change",
+      "channel": "BryzGarage",
+      "views": 7350,
+      "duration_s": 141,
+      "upload": "20170830",
+      "match": "Description: 2003 Sonata LX 2.7L V6, same for 2002-05"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S3: about 2.5 minutes, 2.7L V6",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not re-latched fully",
+      "how_bad": "Air leak and a noisy intake",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Hand tools only if clips need it",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If the airbox is cracked or clips are broken, a shop is better.",
+     "note": "Video is the 2.7L V6 (2002-05); 2.4L housing and 2000-2001 not checked."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "t22K9kmj9ck",
+      "title": "2003 HYUNDAI SONATA  CABIN FILTER REPLACEMENT,LOCATION",
+      "channel": "A.D PONCEY",
+      "views": 77626,
+      "duration_s": 114,
+      "upload": "20130525",
+      "match": "Title says 2003 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S4: video runs under 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Glovebox stops or plastic tabs snapping",
+      "how_bad": "A cheap clip",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter slot is jammed or broken, let a shop handle it.",
+     "note": "Video is a 2003. Hyundai's access steps may differ on cars built before 3/2003; check your year."
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No clear video for 2000-2005 Sonata found",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Standard arm-clip swap; no Sonata source found",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping back onto the glass",
+      "how_bad": "A cracked windshield is rare but costly",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "If the arm is bent or blades chatter after a swap, a shop can adjust it.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "KjwSvGjox-M",
+      "title": "2001 2004 Hyundai Sonata Battery Replace How to Remove Install",
+      "channel": "Fixbook",
+      "views": 7880,
+      "duration_s": 178,
+      "upload": "20210214",
+      "match": "Description: Sonata 2001 through 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S5: about 3 minutes with basic hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Reversed terminals or shorted wrench; radio and clock reset",
+      "how_bad": "Blown fuse or a radio code request",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "car battery",
+     "skip_if": "If the tray is corroded or terminals are seized, a shop is safer.",
+     "note": "Group size not sourced; match the old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Mzrn-ecoOOE",
+      "title": "2003 Hyundai Sonata front brake pads install",
+      "channel": "Mind Blown Productions",
+      "views": 3709,
+      "duration_s": 1281,
+      "upload": "20151022",
+      "match": "Title says 2003 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S6: 21 minute video with jack, stands and sockets",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or a pad left unseated",
+      "how_bad": "Brake failure risk, so torque correctly",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, socket set, C-clamp",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never done brakes, or the caliper is stuck, use a shop.",
+     "note": "Torque spec not sourced from writing, so left out."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NXsprO2WzqI",
+      "title": "the tools and details you need to change your 2002-2006 Hyundai sonata V6 spark plugs",
+      "channel": "TheOnlyR3X",
+      "views": 100260,
+      "duration_s": 129,
+      "upload": "20161228",
+      "match": "Title says 2002-2006 Sonata V6 (2.7L only)"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S7: uploader says it took about 90 minutes on the V6; our rating",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading a plug or breaking one in the head",
+      "how_bad": "A new cylinder head or thread repair",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet, extensions",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "On the V6 the rear plugs are hard to reach; use a shop if the plugs are 100K+ miles old.",
+     "note": "V6 video only (2.7L); plug type and gap: follow the owner's manual (KBB says use the manual's plug)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "jAeLNhebgtc",
+      "title": "How to Change A Headlight Bulb H7 on a Hyundai Sonata 2002-2005",
+      "channel": "Medical Maura",
+      "views": 16526,
+      "duration_s": 767,
+      "upload": "20180208",
+      "match": "Title says Sonata 2002-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S8: 13 minute video with basic tools",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers shortens bulb life",
+      "how_bad": "A $15 bulb",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H7 55W (YouCanic and the video both say H7; 2002-2005)",
+       "src": [
+        "S1",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the socket is melted or the lens is foggy, a shop is better.",
+     "note": "High beam bulb not confirmed by two sources, so left out. 2000-2001 bulbs not checked."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "oYhKlVJO0cM",
+      "title": "How to Change your Oil in a V6 1998 - 2005 (4th Gen) Hyundai Sonata",
+      "channel": "Quinn's Cars",
+      "views": 8494,
+      "duration_s": 478,
+      "upload": "20181106",
+      "match": "Title says 4th gen V6 1998-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S9: 8 minute video with ramps or jack and wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket or an over-tight drain plug",
+      "how_bad": "Oil leak or a stripped drain pan",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench, oil filter wrench, drain pan, jack or ramps",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug will not budge or is stripped, use a shop.",
+     "note": "Oil grade and capacity vary by source (about 4.2-4.8 qt; 5W-20/5W-30/10W-30): use the owner's manual and check the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths and video",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque 26-32 ft-lbs",
+     "why": "single reference source, safety item"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper torque and pad part",
+     "why": "no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part numbers and torque",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap 0.044 in",
+     "why": "only YouCanic, which mislabels the 2.7L engine; buyer should use manual"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam H1 55W",
+     "why": "single reference source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "10W-30, 4.5 qt",
+     "why": "sources disagree on grade and capacity"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 6
+   }
+  },
+  "g5": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "Oilchangediy: 2008 Hyundai Sonata oil specs (5W-20, 4.5 qt with filter, filter numbers, 17 mm drain plug 26 ft-lb, plug gap 0.044)",
+     "url": "https://www.oilchangediy.com/vehicles/hyundai/sonata/2008",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AMSOIL lookup: 2008 Hyundai Sonata 3.3L V6 motor oil and filters (5.5 qt with filter)",
+     "url": "https://www.amsoil.com/lookup/auto-and-light-truck/2008/hyundai/sonata/3-3l-6-cyl-engine-code-f-h/",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2008 Sonata air filter (28113-3K200, 28113-3K010)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-sonata-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2008 Sonata cabin air filter (97133-2G000, 97133-0A000)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-sonata-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2008 Sonata spark plugs (18845-11160 iridium, 27410-23700 IFR5G-II)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-sonata-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Interstate Batteries: MTP-124R for 2008 Sonata 2.4L (group 124R, 700 CCA)",
+     "url": "https://www.interstatebatteries.com/products/mtp-124r/2008-hyundai-sonata-l424l",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Hyundai Parts Deal: 2008 Sonata battery (37110-0W000)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-sonata-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Bevinsee: Hyundai Sonata bulb size guide (2006-2008 H7 low, 2009-2010 H11B low, H1 high)",
+     "url": "https://www.bevinsee.com/pages/hyundai-sonata-bulb-size-guide",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Autofiles: Hyundai Sonata bulb sizes (H1 high beam 2006-2010, H11B low beam 2009)",
+     "url": "https://autofiles.com/bulb-size/hyundai/sonata/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "TRQ/1A Auto: Replace Front Brakes 2006-2010 Sonata (tools: 12, 14, 17, 21 mm sockets, pry bar)",
+     "url": "https://www.youtube.com/watch?v=2-xTpcnIoEI",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "TRQ/1A Auto: Replace Battery 2006-2010 Sonata (tools: 10 mm wrench, 12 mm socket, terminal brush)",
+     "url": "https://www.youtube.com/watch?v=vpFISzygu1s",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "TRQ/1A Auto: Engine Oil 2006-2010 Sonata 2.4L (17 mm socket, filter wrench, drain pan)",
+     "url": "https://www.youtube.com/watch?v=yAwDqV3lXQQ",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "TRQ/1A Auto: Cabin Air Filter 2006-2010 Sonata (no tools needed)",
+     "url": "https://www.youtube.com/watch?v=irxMpeIeKe8",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "TRQ/1A Auto: Wiper Blades 2006-2010 Sonata (no tools needed)",
+     "url": "https://www.youtube.com/watch?v=tMMHxkhxM9w",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "Filterheads: Engine Air Filter 2007 Sonata 2.4L (2:35 video)",
+     "url": "https://www.youtube.com/watch?v=sXhFaMip2LI",
+     "kind": "video"
+    },
+    "S17": {
+     "title": "ZipZapDIY: 2.4L Hyundai spark plugs tool list (10 mm, 13/16 in plug socket, extension); 2004 car, tools only",
+     "url": "https://www.youtube.com/watch?v=sOx6CUSk4-c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sXhFaMip2LI",
+      "title": "How to Replace Engine Air Filter 2007 Hyundai Sonata L4 2.4L | TA35601, AF4001",
+      "channel": "Filterheads",
+      "views": 27838,
+      "duration_s": 155,
+      "upload": "20170511",
+      "match": "Title says 2007 Sonata 2.4L (5th gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S16: the 2.4L job takes about 2.5 minutes on video with clips only",
+     "risk": {
+      "level": "low",
+      "what": "Clips not fully latched, so dirty air gets past the filter",
+      "how_bad": "Dust in the engine intake; re-latch it",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (clips)",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "OEM 28113-3K010 (High and Middle Grade) or 28113-3K200 (High Grade only)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter",
+     "skip_if": "Nothing to skip; a first try is safe for anyone.",
+     "note": "Hyundai Parts Deal splits by trim, not engine. Match the old filter or use your VIN."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "irxMpeIeKe8",
+      "title": "How to Replace Cabin Air Filter 2006-2010 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 8168,
+      "duration_s": 151,
+      "upload": "20250813",
+      "match": "Title and description: 2006-2010 Sonata, done on a 2009 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S14: the video does it in 2.5 minutes with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards or snapping a glovebox clip",
+      "how_bad": "Weaker airflow, or a cheap clip",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Gloves",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "OEM 97133-2G000 (now 08790-2G000-A) or 97133-0A000",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "cabin air filter",
+     "skip_if": "Nothing to skip; this is one of the easiest jobs.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "tMMHxkhxM9w",
+      "title": "How to Replace Wiper Blades 2006-2010 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 4662,
+      "duration_s": 93,
+      "upload": "20250813",
+      "match": "Title and description: 2006-2010 Sonata, done on a 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      5
+     ],
+     "basis": "S15: the video does both blades in about 1.5 minutes, no tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap down and crack the windshield",
+      "how_bad": "A cracked windshield; hold the arm",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blades",
+       "spec": "Size not confirmed; match your old blades or a fitment lookup",
+       "src": []
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Nothing to skip.",
+     "note": "No wiper size source could be read, so none is shown. Measure your old blades."
+    },
+    "battery": {
+     "video": {
+      "id": "j3rHtvRsIO4",
+      "title": "HYUNDAI SONATA BATTERY REMOVAL & REPLACEMENT | Hyundai Sonata 2006 2007 2008 2009 2010 2011",
+      "channel": "Auto Repair Guys",
+      "views": 92308,
+      "duration_s": 217,
+      "upload": "20160930",
+      "match": "Title and description list 2006-2010 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S12: TRQ lists a 10 mm wrench and 12 mm socket; the picked video runs 3.5 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Touching metal across both terminals, or radio and clock memory resetting",
+      "how_bad": "Sparks, or re-entering radio settings",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "t": "12 mm socket, ratchet, extension",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "t": "Battery terminal brush",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 124R (Interstate MTP-124R, 700 CCA, shown for 2.4L)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "OEM battery",
+       "spec": "Hyundai 37110-0W000",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group 124R battery",
+     "skip_if": "If the terminals are badly corroded or the battery is swollen, use a shop.",
+     "note": "Group size shown for the 2008 2.4L. Confirm on your old battery's label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "2-xTpcnIoEI",
+      "title": "How to Replace Front Brakes 2006-2010 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 10505,
+      "duration_s": 789,
+      "upload": "20250814",
+      "match": "Title: 2006-2010 Sonata, done on a 2009 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S11: video runs 13 minutes for pads and rotors; needs a jack and many sockets",
+     "risk": {
+      "level": "high",
+      "what": "Caliper or bracket bolts put back loose, or pads installed wrong",
+      "how_bad": "Brake failure; torque bolts to spec",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "12, 14, 17 and 21 mm sockets",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Ratchet, extensions, pry bar",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "t": "Brake parts cleaner and silicone brake grease",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Pad set for your trim; match old pads or VIN (no part number sourced)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never done brakes, or bolts are rusted, use a shop.",
+     "note": "No written torque source was found, so none is shown. Use the shop manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DOvZKO0ldcE",
+      "title": "Replacing Spark plugs 2007 HUNDAI Sonata 2.4 GLS",
+      "channel": "YOUR PROFESSIONAL DRIVER",
+      "views": 11892,
+      "duration_s": 138,
+      "upload": "20200705",
+      "match": "Title says 2007 Sonata 2.4 (5th gen)"
+     },
+     "video_note": "2.4L only. The 3.3L V6 plug videos run 15 to 27 minutes and are much harder.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S17: 10 mm, plug socket and extension; the 2.4L video is about 2.5 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug in the aluminum head, or cracking a coil boot",
+      "how_bad": "A damaged head can cost hundreds",
+      "src": [
+       "S17"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (coil bolts)",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "13/16 in spark plug socket",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "Long extension and ratchet",
+       "src": [
+        "S17"
+       ]
+      },
+      {
+       "t": "Feeler gauge",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "OEM iridium 18845-11160; gap listed as 0.044 (units not stated)",
+       "src": [
+        "S5",
+        "S1"
+       ]
+      },
+      {
+       "p": "Alternate plug",
+       "spec": "OEM 27410-23700 (IFR5G-II), listed for Middle/High Grade",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "iridium spark plugs",
+     "skip_if": "On the V6, or if plugs are 100K+ miles old and stuck, use a shop.",
+     "note": "Plug torque sources disagreed (18 to 21 ft-lb) so none is shown. Check your manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "nLWoyPC-w6E",
+      "title": "2008 Hyundai Sonata Headlight Bulb Replacement, Front Turn Signal Replacement",
+      "channel": "Lehew",
+      "views": 107475,
+      "duration_s": 235,
+      "upload": "20200613",
+      "match": "Title says 2008 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S8: the video runs about 4 minutes; no sourced tool list, so basic hand tools are assumed",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers, or a bulb not seated",
+      "how_bad": "Early bulb burnout or a bad beam",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools may be needed; see the video",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam, 2006-2008",
+       "spec": "H7",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Low beam, 2009-2010",
+       "spec": "H11B",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "H1",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the lens is cloudy or cracked, the whole headlight needs replacing.",
+     "note": "Bulb type changes by year; 2009-2010 uses H11B low beam. The video is a 2008 car. Sealed HID units differ."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zqkjVb5sJ7s",
+      "title": "HYUNDAI SONATA OIL CHANGE 2.4 2005 2006 2007 2008 2009 2010",
+      "channel": "Auto Repair Guys",
+      "views": 116013,
+      "duration_s": 492,
+      "upload": "20161112",
+      "match": "Title and description: 2008 Sonata 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S13: TRQ's 2.4L video lists 17 mm socket, filter wrench, pan; the picked video runs 8 minutes",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening the drain plug or a double gasket on the filter",
+      "how_bad": "Stripped pan or an oil leak",
+      "src": [
+       "S13",
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket",
+       "src": [
+        "S13",
+        "S1"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel, ramps or jack stands",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "item": "Drain plug",
+       "spec": "26 lbf-ft (35 N-m), 17 mm, M14x1.5",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil 2.4L",
+       "spec": "5W-20, 4.5 qt with filter",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil 3.3L V6",
+       "spec": "5.5 qt with filter; 5W-20 preferred",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "OEM 26300-35505 or 26320-3C100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "5W-20 oil filter",
+     "skip_if": "If the drain plug is stuck or you can't lift the car safely, use a shop.",
+     "note": "Oil specs shown for 2008. Check your cap or manual."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and bracket bolt torque",
+     "why": "only stated in video, no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers",
+     "why": "no parts page loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque",
+     "why": "sources conflict (18-21 ft-lb)"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "3.3L V6 plug part and procedure",
+     "why": "no 3.3L source read"
+    },
+    {
+     "job": "battery",
+     "fact": "Hold-down bolt torque",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Tool list",
+     "why": "video description empty; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Subtitle check of video for engine/tools",
+     "why": "YouTube rate-limited (429)"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "24 in driver / 20 in passenger",
+     "why": "only chart site returned 403; remaining sizes came from search snippets"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g6": {
+   "years": [
+    2011,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2013 Sonata spark plugs (18847-11160 GDI; 18847-08220/08200 TCI/GDI)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-sonata-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2013 Sonata oil filter 26300-35503 (now 26300-35505)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-sonata-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2013 Sonata engine air filter 28113-2P100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-sonata-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2013 Sonata cabin air filter 97133-3SAA0 (now 3SF79-AQ000)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-sonata-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Autofiles: Hyundai Sonata wiper sizes 2011-2014 (26 in driver, 18 in passenger)",
+     "url": "https://autofiles.com/wipers/hyundai/sonata/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "Lightning Lab: 2013 Hyundai Sonata headlight bulb size (H7 high, H7 low; hybrid differs)",
+     "url": "https://www.lightninglab.net/hyundai/sonata/2013",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "T P Auto Repair: battery for a 2013 Sonata (BCI 124R typical; says check your label)",
+     "url": "https://tpautorepair.net/what-size-battery-is-in-a-2013-hyundai-sonata/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Batteries Plus / Advance Auto / Firestone fitment lists for 2013 Sonata (Group 48/H6, H6R, 124R; read from search excerpts, pages blocked or down)",
+     "url": "https://www.batteriesplus.com/Battery/Car-and-Truck/hyundai/sonata/2013",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "YouCanic: Hyundai/Kia 4-cyl spark plug change (16 mm socket, 10 mm coil bolts, 1-2 hours, aluminum head warning)",
+     "url": "https://www.youcanic.com/change-spark-plugs-hyundai-kia-four-cylinder-engine/",
+     "kind": "how_to"
+    },
+    "S10": {
+     "title": "T P Auto Repair: oil for a 2013 Sonata 2.4 (about 4.9 qt with filter; read from search excerpt)",
+     "url": "https://tpautorepair.net/how-many-quarts-of-oil-does-a-2013-hyundai-sonata-2-4-take/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Hyundai workshop-manual specs page: Sonata 2.4L electrode gap 1.0-1.1 mm (page labeled with an old year; read from search excerpt)",
+     "url": "https://workshop-manuals.com/hyundai/sonata/l4-2.4l/powertrain_management/ignition_system/spark_plug/component_information/specifications/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Auxito: Hyundai Sonata bulb size guide (2011-2013 low and high beam H7; read from search excerpt)",
+     "url": "https://auxito.com/pages/hyundai-sonata-bulb-size-guide",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: Engine air filter, Sonata 2011-2014 (video + description)",
+     "url": "https://www.youtube.com/watch?v=8ih75k21iaQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: Cabin air filter, Sonata 2011-2014 (video + description)",
+     "url": "https://www.youtube.com/watch?v=RpajdEPjCqE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ/1A Auto: Wiper blades, Sonata 2011-2014 (video + description)",
+     "url": "https://www.youtube.com/watch?v=kxi_pzePSL8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: Battery, Sonata 2011-2014 (video + description)",
+     "url": "https://www.youtube.com/watch?v=f0UfYLxSpeY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: Front brakes, Sonata 2011-2014 (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=vyXN3-5jnY0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Lets Repair: Spark plugs, 2013 Sonata GLS 2.4L Theta II (video + description)",
+     "url": "https://www.youtube.com/watch?v=ROjwbdiHtCI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: Headlight bulbs, Sonata 2011-2014 (video + chapters)",
+     "url": "https://www.youtube.com/watch?v=6QObdVv0nhA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ/1A Auto: Oil change, Sonata 2011-2014 (video + tool list)",
+     "url": "https://www.youtube.com/watch?v=A_Q6zaSuZwQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8ih75k21iaQ",
+      "title": "How to Replace Engine Air Filter - Hyundai Sonata (2011-2014)",
+      "channel": "Virar Automotive",
+      "views": 18003,
+      "duration_s": 170,
+      "upload": "20200831",
+      "match": "Title and description name 2011-2014 Sonata"
+     },
+     "video_note": "Video is not specific about 2.4L vs 2.0T; same Hyundai filter number is listed for both.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: description says a 3-4 minute job with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Box lid clips not fully latched",
+      "how_bad": "Dust or whistling until you re-clip it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-2P100 (listed for GDI and TCI/GDI engines)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2P100 engine air filter",
+     "skip_if": "If the airbox is cracked or clips are broken, a shop can replace it.",
+     "note": "Video says CA10881 is the aftermarket part number; confirm fit on your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "RpajdEPjCqE",
+      "title": "How to Replace Cabin Air Filter - Hyundai Sonata (2011-2014)",
+      "channel": "Virar Automotive",
+      "views": 5999,
+      "duration_s": 183,
+      "upload": "20200904",
+      "match": "Title and description name 2011-2014 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: description says it takes less than 5 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a glovebox tab or inserting the filter backwards",
+      "how_bad": "A small plastic part; redo it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (video)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 97133-3SAA0 (now 3SF79-AQ000)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "97133-3SAA0 cabin air filter",
+     "skip_if": "If the glovebox won't release, leave it to a shop rather than forcing it.",
+     "note": "Video lists aftermarket CF11819."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "kxi_pzePSL8",
+      "title": "How to Replace Windshield Wiper Blades 2011-2014 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 29042,
+      "duration_s": 108,
+      "upload": "20240125",
+      "match": "Title and description name 2011-2014 Sonata; done on a 2013 GLS 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V3: 108 s video; tools are gloves and safety glasses only",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves and safety glasses (video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 inch",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 inch",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Rarely needed; any shop does this free with the blades.",
+     "note": "Sizes are for the sedan; the Hybrid may differ."
+    },
+    "battery": {
+     "video": {
+      "id": "f0UfYLxSpeY",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Sonata (2011-2014)",
+      "channel": "Virar Automotive",
+      "views": 104125,
+      "duration_s": 317,
+      "upload": "20200830",
+      "match": "Title and description name 2011-2014 Sonata"
+     },
+     "video_note": "Sources disagree on group size (48/H6, H6R, 124R).",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 5-minute video, common hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Reversed cables or a loose terminal clamp",
+      "how_bad": "Blown fuses or a car that won't start; radio and clock reset",
+      "src": [
+       "V4",
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Common hand tools (video does not list sizes)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) per video; some sources list 124R or H6R. Match your tray and hold-down.",
+       "src": [
+        "V4",
+        "S7",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 H6 battery",
+     "skip_if": "If you don't know how to reset the radio, clock and windows afterward, a shop is easier.",
+     "note": "Battery group size comes from retail fitment lists that disagree; check the old battery's label first."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vyXN3-5jnY0",
+      "title": "How to Replace Front Brakes 2011-2014 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 82036,
+      "duration_s": 814,
+      "upload": "20230420",
+      "match": "Title and description name 2011-2014 Sonata; done on a 2013 SE 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 14-minute video with 14, 17 and 21 mm sockets, torque wrench, brake grease",
+     "risk": {
+      "level": "high",
+      "what": "Skipping a torque spec or greasing parts wrong",
+      "how_bad": "Weak brakes or a loose caliper; a safety problem",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 21 mm sockets, pry bar, hammer, punch (video)",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench, brake grease, brake cleaner, wire brush (video)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (often sold with rotors)",
+       "spec": "Check fit by year and engine; the video was done on a 2.4L",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2014 Hyundai Sonata front brake pads",
+     "skip_if": "If a bolt is seized or you have no torque wrench and jack stands, a shop is the better call.",
+     "note": "Torque values dropped: no written source agreed."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ROjwbdiHtCI",
+      "title": "How to replace the Spark Plugs on a 2013 Hyundai Sonata GLS 2.4L THETA II (DENSO)",
+      "channel": "Lets Repair",
+      "views": 10666,
+      "duration_s": 338,
+      "upload": "20221115",
+      "match": "Title names 2013 Sonata GLS 2.4L"
+     },
+     "video_note": "2.0T plug fit unconfirmed (S1 lists other numbers without engine labels).",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S9 says 1-2 hours; V6 is a 6-minute video",
+     "risk": {
+      "level": "high",
+      "what": "Stripping the aluminum head threads or cross-threading a plug",
+      "how_bad": "A costly head repair",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket (5/8 in per video; 16 mm per S9)",
+       "src": [
+        "V6",
+        "S9"
+       ]
+      },
+      {
+       "t": "10 mm socket for coil bolts, extension, torque wrench",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.4L",
+       "spec": "Hyundai 18847-11160 (listed for GDI); Denso FXU16HR11 per the video",
+       "src": [
+        "S1",
+        "V6"
+       ]
+      },
+      {
+       "p": "Gap, 2.4L",
+       "spec": "About 1.1 mm per the video (Haynes); check the plug box",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "FXU16HR11 spark plugs",
+     "skip_if": "Aluminum threads strip easily; without a torque wrench use a shop. 2.0T owners: check fit first.",
+     "note": "Torque dropped: video and web pages disagreed; follow the factory manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6QObdVv0nhA",
+      "title": "How to Replace Headlight Bulbs - Hyundai Sonata (2011-2014) - DETAILED",
+      "channel": "Virar Automotive",
+      "views": 173951,
+      "duration_s": 762,
+      "upload": "20201215",
+      "match": "Title and description name 2011-2014 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      45
+     ],
+     "basis": "V7: description says under 15 minutes; chapters per bulb",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass or not seating the connector",
+      "how_bad": "Short bulb life or a flickering light",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (video; no sizes stated)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H7 (halogen)",
+       "src": [
+        "S6",
+        "S12",
+        "V7"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "H7 (halogen)",
+       "src": [
+        "S6",
+        "S12",
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If your car has HID lights or you can't reach the housing, use a shop.",
+     "note": "Hybrid and HID cars may differ; check the bulb printed on your housing."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "A_Q6zaSuZwQ",
+      "title": "How to Change Engine Oil 2011-2014 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 57042,
+      "duration_s": 241,
+      "upload": "20240208",
+      "match": "Title and description name 2011-2014 Sonata; done on a 2013 GLS 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 4-minute video; jack, stands, 17 mm wrench, filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket, loose drain plug, or overfilling",
+      "how_bad": "An oil leak or engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench, oil filter wrench, drain pan, funnel (video)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Jack, jack stands, wheel chocks, ratchet strap (video)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.4L",
+       "spec": "Hyundai 26300-35503 (now 26300-35505)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.4L",
+       "spec": "Use the grade and capacity in your owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If you can't safely get under the car, a quick-lube shop is fine.",
+     "note": "Oil grade and capacity dropped: the one web source contradicts itself. Drain plug torque dropped: no sourced value."
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque",
+     "why": "video says 15-22 lbf-ft, other page says 15-21; no manual loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper and lug torque",
+     "why": "written sources conflict"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque; 2.0T oil spec",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.0T plug number and gap",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "OEM pad part number",
+     "why": "not fetched"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "5W-20 and 4.9 qt capacity",
+     "why": "only source gave 4.6, 4.8 and 5.1 qt and 5W-20/5W-30/5W-40; no manual"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Gap 1.0-1.1 mm (S11)",
+     "why": "search excerpt of an old-year page; kept only video's 1.1 mm"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 26,
+    "removed": 2,
+    "fixed": 1
+   }
+  },
+  "g7": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2015 Sonata engine air filter (28113-C1100 GDI, 28113-C1500 turbo)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-sonata-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2015 Sonata cabin air filter (97133-C2000)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-sonata-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2015 Sonata spark plugs (18849-xxxxx list)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-sonata-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2015 Sonata oil filters (26300-35503 / 26300-35504)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-sonata-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2015 Sonata batteries (37110-C2810, 37110-3Q700)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-sonata-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: Sonata battery size by year (H7/94R 2015 and 2017 2.4L; H6/48 2018-19)",
+     "url": "https://www.autopadre.com/battery-size/hyundai-sonata",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: Sonata wiper size (26 in driver, 18 in passenger, 2015-2019)",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-sonata",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Auxito bulb size guide: Hyundai Sonata (9005/HB3 high and low 2015-2019 halogen; 2015 hybrid H7/H11)",
+     "url": "https://auxito.com/pages/hyundai-sonata-bulb-size-guide",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "CarCareKiosk: 2015 Sonata headlight (HID ballast warning, handle glass)",
+     "url": "https://www.carcarekiosk.com/video/2015_Hyundai_Sonata_SE_2.4L_4_Cyl./lights/headlight",
+     "kind": "how_to"
+    },
+    "S11": {
+     "title": "CarCareKiosk: 2015 Sonata add oil (tools: filter wrench, drain pan, gloves; leak points)",
+     "url": "https://www.carcarekiosk.com/video/2015_Hyundai_Sonata_SE_2.4L_4_Cyl./oil/add_oil",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "Fondupot's Garage: engine air filter 2015-2017 Sonata (video + description)",
+     "url": "https://www.youtube.com/watch?v=Bks42y8OX-w",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: cabin air filter 2015-2019 Sonata (video + description)",
+     "url": "https://www.youtube.com/watch?v=FexiJb9DbRA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: wiper blades 2015-2019 Sonata (video + description)",
+     "url": "https://www.youtube.com/watch?v=FnMenCI_Mik",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery 2015-2017 Sonata (video + description)",
+     "url": "https://www.youtube.com/watch?v=t_zzcjOqyno",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2015-2019 Sonata (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=xRcyHJw-cHk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2015-2019 Sonata 2.4L (video + description)",
+     "url": "https://www.youtube.com/watch?v=JorBnXnn9KQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Morozov Automotive: low beam bulbs 2015-2019 Sonata (video + description)",
+     "url": "https://www.youtube.com/watch?v=hI25mnxUON8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2015-2019 Sonata 2.4L (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=AqzRTJNp6Yc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Bks42y8OX-w",
+      "title": "[HOW TO] Replace the Engine Air Filter on a 2015-2017 Hyundai Sonata (EASY - DIY)",
+      "channel": "Fondupot's Garage",
+      "views": 44303,
+      "duration_s": 83,
+      "upload": "20161104",
+      "match": "Title says 2015-2017 Sonata; description shows a 2017"
+     },
+     "video_note": "Shown on a 2017 car; the 2.0T uses a different filter number, so check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: done in 83 s with no tool list in the description.",
+     "risk": {
+      "level": "low",
+      "what": "Box clips not fully closed after the swap",
+      "how_bad": "Unfiltered air or a rattle; reseat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.4L GDI",
+       "spec": "Hyundai 28113-C1100",
+       "src": [
+        "S1",
+        "V1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2.0T",
+       "spec": "Hyundai 28113-C1500",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-C1100 engine air filter",
+     "skip_if": "If the airbox or its clips are cracked, a shop can fix it with the filter.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "FexiJb9DbRA",
+      "title": "How to Replace Cabin Air Filter 2015-2019 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 29044,
+      "duration_s": 233,
+      "upload": "20221202",
+      "match": "Title and description: 2015-2019 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: 4 minute video, description says no tools needed.",
+     "risk": {
+      "level": "low",
+      "what": "Putting the filter in backwards or breaking a glovebox tab",
+      "how_bad": "Weaker airflow, or a cheap tab; flip or reseat",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Hyundai 97133-C2000 or an equivalent",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "97133-C2000 cabin air filter",
+     "skip_if": "If the glovebox won't come loose, don't force it; a shop does it fast.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FnMenCI_Mik",
+      "title": "Hyundai Sonata (2015-2019): Windshield Wipers Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 40863,
+      "duration_s": 70,
+      "upload": "20230503",
+      "match": "Title and description: 2015-2019 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      2,
+      5
+     ],
+     "basis": "V3: 70 s video, description lists no tools.",
+     "risk": {
+      "level": "low",
+      "what": "Wiper arm snapping back onto the glass",
+      "how_bad": "A cracked windshield; lay a towel under the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Driver 26 in, passenger 18 in",
+       "src": [
+        "S7",
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "If the arm is bent or the blade won't release, a shop can sort it quickly.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "t_zzcjOqyno",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Sonata (2015-2017)",
+      "channel": "Virar Automotive",
+      "views": 33799,
+      "duration_s": 291,
+      "upload": "20241108",
+      "match": "Title: 2015-2017 Sonata"
+     },
+     "video_note": "Group size varies by engine and year; check the label on your current battery.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 5 minute video; description says common tools are enough.",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and window settings resetting, or a wrench touching both terminals",
+      "how_bad": "Re-enter presets; a spark or short",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (exact socket size not given by a written source)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2015 and 2017 2.4L",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S6",
+        "V4"
+       ]
+      },
+      {
+       "p": "Battery, 2018-2019 2.4L",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "OEM battery part numbers",
+       "spec": "37110-C2810, 37110-3Q700",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H7 94R battery",
+     "skip_if": "If you can't confirm the group size, let the parts counter match it by VIN.",
+     "note": "Sources disagree on group size by year (H6 vs H7); read the label on the old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xRcyHJw-cHk",
+      "title": "How to Replace Front Brakes 2015-2019 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 126653,
+      "duration_s": 1662,
+      "upload": "20230103",
+      "match": "Title and description: 2015-2019 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 28 minute video with jack, stands, a torque wrench and a caliper compressor.",
+     "risk": {
+      "level": "high",
+      "what": "Wrongly torqued caliper or wheel bolts, or a stuck caliper bolt",
+      "how_bad": "Brake or wheel failure; get torque specs from the manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "10, 14, 17 and 21 mm sockets; 10 and 17 mm wrenches",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper compressor, torque wrench, brake grease, parts cleaner",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads and rotors",
+       "spec": "Video done on a 2.4L SE; exact OEM number not sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Hyundai Sonata 2015-2019",
+     "skip_if": "If a caliper bolt is stuck or you have never used jack stands, pay a shop.",
+     "note": "Torque specs left out: only shown in the video, no written source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JorBnXnn9KQ",
+      "title": "How to Replace Spark Plug 2015-2019 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 118826,
+      "duration_s": 258,
+      "upload": "20221229",
+      "match": "Title and description: 2015-2019 Sonata, done on a 2.4L"
+     },
+     "video_note": "Done on the 2.4L; the 2.0T uses different plugs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V6: 4 minute video; tools are a 5/8 in plug socket, extensions and a torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug in the aluminum head",
+      "how_bad": "A damaged head; a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 inch spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2015 listings",
+       "spec": "Hyundai 18849-11070 (GDI); 18849-08080 / -09085 / -09075 / -08072 (turbo), need 4",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Hyundai Sonata 2.4L spark plugs",
+     "skip_if": "If the plugs have 100K+ miles on them, a stuck plug can strip the thread; go to a shop.",
+     "note": "Torque and gap left out: no written source found."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hI25mnxUON8",
+      "title": "Hyundai Sonata (2015-2019): Low Beam Headlight Bulbs Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 257675,
+      "duration_s": 135,
+      "upload": "20230503",
+      "match": "Title and description: 2015-2019 Sonata"
+     },
+     "video_note": "Covers halogen headlights only. Some Sonatas have HID.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: 135 s video; the description shows a 9005 bulb.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the glass or handling an HID ballast",
+      "how_bad": "Shorter bulb life; shock from HID parts",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the video",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low and high beam bulb, halogen (2016-2019 and most 2015)",
+       "spec": "9005 / HB3",
+       "src": [
+        "S8",
+        "V7"
+       ]
+      },
+      {
+       "p": "2015 Hybrid",
+       "spec": "High H7, low H11",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9005 HB3 headlight bulb",
+     "skip_if": "If your headlights are HID or LED, skip DIY and see a shop.",
+     "note": "HID trims have no ordinary bulb; check the owner's manual for your trim."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AqzRTJNp6Yc",
+      "title": "How to Change Oil 2015-2019 Hyundai Sonata",
+      "channel": "TRQ",
+      "views": 32331,
+      "duration_s": 636,
+      "upload": "20221229",
+      "match": "Title and description: 2015-2019 Sonata, done on a 2.4L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 11 minute video with 10 and 17 mm sockets, a drain pan and funnel.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or a double gasket on the filter",
+      "how_bad": "Stripped pan or an oil leak; costly",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 17 mm sockets, ratchet",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel, gloves, rags",
+       "src": [
+        "V8",
+        "S11"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35503 (superseded by 26300-35505) or 26300-35504",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35503 oil filter",
+     "skip_if": "If you cannot lift the car safely or the drain plug will not turn, use a shop.",
+     "note": "Oil grade and quarts: read the owner's manual or the oil filler cap; not sourced here."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Torque specs and OEM pad part number",
+     "why": "video-only / no written source loaded"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque and gap",
+     "why": "no written source found; video-only torque dropped"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque and exact oil capacity",
+     "why": "no maker source loaded; video-only torque dropped"
+    },
+    {
+     "job": "battery",
+     "fact": "Single group size for all years",
+     "why": "sources disagree H6 vs H7"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade 5W-20 and 4.8-5.1 qt capacity",
+     "why": "only a blog search excerpt; buyer-actionable number needs maker source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 1
+   }
+  },
+  "g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2021 Sonata spark plugs (18875-08085, 18875-09085, 18871-11070)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2021 Sonata oil filter (26300-2M820 / 26310-2S002 and others; confirm by VIN)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2021 Sonata engine air filter 28113-L1000 (GDI and TCI/GDI)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2021 Sonata cabin air filter L1C79-AC000, replaced by KLC79-AC001",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2021 Sonata front brake pad kits (58101-L1A01, 58101-L0A00, 58101-L1A70)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Hyundai Parts Deal: 2021 Sonata battery 37110-3Q700",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-sonata-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autofiles: Hyundai Sonata wiper sizes (2020-2022: 26 in driver, 18 in passenger)",
+     "url": "https://autofiles.com/wipers/hyundai/sonata/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Autopadre: Hyundai Sonata wiper size (2020-2025: 26 in driver, 18 in passenger)",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-sonata",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Garagedex: 2021 Hyundai Sonata battery size (Group 47/H5 for 2.5L and 1.6T, flooded, 600-680 CCA)",
+     "url": "https://garagedex.pages.dev/battery/hyundai/sonata/2021/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Hyundai owner's manual (DN8): recommended lubricants and capacities (2.5 GDI 6.13 US qt, 0W-20; 2.5 T-GDI 0W-30)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8/2027/en_US/ideebd8cfc412.html",
+     "kind": "owners_manual"
+    },
+    "S11": {
+     "title": "YouCanIC: 2020 Sonata generation hub (2.5L plug gap 0.044 in; 9005 headlight bulbs)",
+     "url": "https://www.youcanic.com/vehicles/hyundai/sonata/2020-sonata/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "Autofiles: 2021 Hyundai Sonata bulb size (9005 low and high beam)",
+     "url": "https://autofiles.com/bulb-size/hyundai/sonata/2021/",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "CarCareKiosk: battery replacement, 2021 Sonata (radio presets clear, transmission relearns, ~4 year life)",
+     "url": "https://www.carcarekiosk.com/video/2021_Hyundai_Sonata_N_Line_2.5L_4_Cyl._Turbo/battery/replace_battery",
+     "kind": "how_to"
+    },
+    "S14": {
+     "title": "CarCareKiosk: engine air filter, 2021 Sonata (change yearly or every 20,000 miles)",
+     "url": "https://www.carcarekiosk.com/video/2021_Hyundai_Sonata_N_Line_2.5L_4_Cyl._Turbo/air_filter_engine/replace",
+     "kind": "how_to"
+    },
+    "S15": {
+     "title": "CarCareKiosk: headlight bulb, 2021 Sonata (replace in pairs, do not touch glass)",
+     "url": "https://www.carcarekiosk.com/video/2021_Hyundai_Sonata_N_Line_2.5L_4_Cyl._Turbo/lights/headlight",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "MTTech: 20-25 Sonata cabin air filter (video and description)",
+     "url": "https://www.youtube.com/watch?v=b5d2ToUNy7E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "MTTech: 20-25 Sonata engine air filter (video, 1.6T shown)",
+     "url": "https://www.youtube.com/watch?v=9vMW7QspaO0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "justsoboredagain: 2021 Sonata wiper blade change (video and description)",
+     "url": "https://www.youtube.com/watch?v=SNMK_EeBf8c",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Automotive Dysfunction: 2020+ Sonata battery replacement (video description lists tools)",
+     "url": "https://www.youtube.com/watch?v=xD-b02wtL7E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "ALI FIX: front brake pads, Sonata 2020-2025 8th gen",
+     "url": "https://www.youtube.com/watch?v=24mFQKScfoc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Floridajay: 2020 Sonata 2.5 spark plugs replacement",
+     "url": "https://www.youtube.com/watch?v=1JDNNoXgKbc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Garland's Workshop: 2020 Sonata SEL 2.5L oil and filter change (description lists sizes)",
+     "url": "https://www.youtube.com/watch?v=Iw4KUaKM9p8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9vMW7QspaO0",
+      "title": "20-25 Hyundai Sonata, 21-25 Santa Fe, 22-25 Tucson/Santa Cruz - Engine Air Filter Replacement",
+      "channel": "MTTech",
+      "views": 26421,
+      "duration_s": 156,
+      "upload": "20221223",
+      "match": "Title says 20-25 Sonata; shown on a 2021 Limited 1.6T"
+     },
+     "video_note": "Video shows the 1.6T; it says it applies to 2020 and newer cars with the same engine. The 2.5L housing was not checked.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the whole job is 2.6 minutes in the video, two lock tabs and a pull handle",
+     "risk": {
+      "level": "low",
+      "what": "Lock tabs not fully turned back, so the cover sits loose",
+      "how_bad": "Unfiltered air or a rattle until re-seated; no cost",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed; the video releases two lock tabs and pulls the filter out",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-L1000 (listed for the gas 2.5L and 1.6T Sonata); match by VIN",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28113-L1000 air filter",
+     "skip_if": "If the housing looks cracked or the filter is oily, have a shop check for a leak.",
+     "note": "Replace yearly or every 20,000 miles, sooner in dust (S14)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "b5d2ToUNy7E",
+      "title": "20-25 Hyundai Sonata, 21-25 Santa Fe/Elantra/Tucson, 22-25 Santa Cruz - Cabin Air Filter Replacement",
+      "channel": "MTTech",
+      "views": 65059,
+      "duration_s": 251,
+      "upload": "20221223",
+      "match": "Title says 20-25 Sonata; shown on a 2021 Limited"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 4 minute video, glovebox damper unclipped by hand, filter slides out",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox damper or filter door and snapping a tab",
+      "how_bad": "A small plastic part; the glovebox still works",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed; squeeze two tabs on the glovebox damper by hand",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai KLC79-AC001 (replaces L1C79-AC000); Parts Deal also lists 97133-L0000 as a current fit",
+       "src": [
+        "V1",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "KLC79-AC001 cabin air filter",
+     "skip_if": "Almost never; this is the easiest job on the car.",
+     "note": "Check airflow direction arrows on the new filter before sliding it in."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "SNMK_EeBf8c",
+      "title": "2021 Hyundai Sonata Wiper Blade Change out Process",
+      "channel": "justsoboredagain",
+      "views": 71850,
+      "duration_s": 187,
+      "upload": "20220213",
+      "match": "Title says 2021 Sonata"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: description says anyone can do it in under five minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare metal arm snap back onto the glass",
+      "how_bad": "Cracked windshield; hold the arm or fold a towel under it",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools needed",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "26 in driver, 18 in passenger, hook-type arm (2020-2022 listed; 2024-2025 same)",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Almost never. If the old blades look a different length, measure them first.",
+     "note": "Hyundai Parts Deal lists the driver blade as 39.5 in in item dimensions; this is a box size, not the blade length."
+    },
+    "battery": {
+     "video": {
+      "id": "xD-b02wtL7E",
+      "title": "How To | 2020 + | Hyundai Sonata | Battery Replacement |",
+      "channel": "Automotive Dysfunction",
+      "views": 11261,
+      "duration_s": 183,
+      "upload": "20240211",
+      "match": "Title says 2020+ Sonata"
+     },
+     "video_note": "Video has almost no narration; the written tool list comes from its description.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "V4: 3 minute video with wrench or socket set; S13 says the car may relearn and presets clear",
+     "risk": {
+      "level": "medium",
+      "what": "Radio presets clear and the transmission relearns shifting after the terminals reconnect",
+      "how_bad": "Annoying for a few days; get the radio code first if asked",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket set, terminal cleaner or wire brush, safety glasses and gloves",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.5L gas and 1.6T",
+       "spec": "BCI Group 47 (H5), flooded, about 600-680 CCA",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Battery, 2.0T N Line",
+       "spec": "Group 48 (H6)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Battery, hybrid",
+       "spec": "Different battery (151R listed); not the same job",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Factory battery part number",
+       "spec": "Hyundai 37110-3Q700 (gas 2021 Sonata)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 47 H5 battery",
+     "skip_if": "Hybrid Sonata or a car that needs a battery registration tool: let a shop do it.",
+     "note": "Firestone lists an H6 AGM for the 2.5L, so sources disagree; match the label on your old battery. Replace about every 4 years (S13)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "24mFQKScfoc",
+      "title": "how to replace front brake pads ... hyundai sonata 2020-2025 (torque specs) 8th gen",
+      "channel": "ALI FIX",
+      "views": 12914,
+      "duration_s": 152,
+      "upload": "20250211",
+      "match": "Title says Sonata 2020-2025 8th gen"
+     },
+     "video_note": "Short video; no written tool or torque source loaded, so only its length is used.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 2.5 minute edited video; jack, stands and caliper work. Our rating.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or wheel nuts not tightened to spec, or guide pins left dry",
+      "how_bad": "Brake drag or a loose caliper; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, socket set, C-clamp or piston tool (sizes not confirmed in a written source)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Hyundai 58101-L1A01 (now L1A02), 58101-L0A00, 58101-L1A70 (TCI/GDI only); match by VIN",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "58101-L0A00 front brake pads",
+     "skip_if": "If you have never done brakes or have no torque wrench, a shop is the safer call.",
+     "note": "Electronic parking brake: the rear needs a service mode, but this card covers the front."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1JDNNoXgKbc",
+      "title": "2020 Hyundai Sonata 2.5 Spark Plugs Replacement",
+      "channel": "Floridajay",
+      "views": 1506,
+      "duration_s": 730,
+      "upload": "20250412",
+      "match": "Title says 2020 Sonata 2.5"
+     },
+     "video_note": "Low-view video with little narration. 2.5L only; 1.6T plugs differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 12 minute video, four plugs and coils out. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or putting coils back wrong",
+      "how_bad": "Damaged cylinder head threads; costly",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and ratchet; torque wrench recommended (sizes not sourced)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (need 4)",
+       "spec": "Hyundai 18871-11070 (listed 'DOHC GDI'); 18875-08085 / 18875-09085 are listed 'TCI/GDI' (likely turbo); gap 0.044 in on the 2.5L; match by VIN",
+       "src": [
+        "S1",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "Hyundai Sonata spark plugs 18871-11070",
+     "skip_if": "If plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "Video says put each coil back exactly as it came off. Which plug fits which engine is our reading of the parts listing, not a Hyundai statement."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No clear video for a 2020-2025 Sonata bulb swap; the 2015-2019 ones are another generation.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our estimate; no 2020+ source gives a time. S15 says replace in pairs and don't touch the glass",
+     "risk": {
+      "level": "low",
+      "what": "Touching the new bulb glass with bare fingers",
+      "how_bad": "Shorter bulb life",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed; gloves to avoid touching the glass",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, halogen trims",
+       "spec": "9005 (HB3) listed for low and high beam by two reference sites (not Hyundai); check your old bulb",
+       "src": [
+        "S11",
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If your car has the full LED headlights, the bulb is not replaceable: see a dealer.",
+     "note": "Many Sonata 2020+ trims have LED headlights with no bulb; the 9005 data is third-party and unconfirmed by Hyundai. Check yours."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Iw4KUaKM9p8",
+      "title": "2020 Hyundai Sonata SEL 2.5L | Oil & Filter Change | Maintenance Light Reset",
+      "channel": "Garland's Workshop",
+      "views": 20182,
+      "duration_s": 147,
+      "upload": "20240112",
+      "match": "Title says 2020 Sonata SEL 2.5L"
+     },
+     "video_note": "2.5L only. For the 2.5 turbo see the manual grade.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      75
+     ],
+     "basis": "V7: 2.5 minute video; ramps or stands, drain plug and filter cap. Our rating.",
+     "risk": {
+      "level": "medium",
+      "what": "Overfilling, a double filter gasket, or a loose drain plug",
+      "how_bad": "Oil leak or engine damage",
+      "src": [
+       "V7",
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket (drain plug), 10 mm socket and flat screwdriver (under-engine cover), 27 mm for the filter cap, 5/16 in hex key",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.5L",
+       "spec": "SAE 0W-20 full synthetic, API SN PLUS/SP or ILSAC GF-6; 6.13 US qt (5.8 L) drain and refill",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.5 T-GDI",
+       "spec": "SAE 0W-30, API SN PLUS/SP or ILSAC GF-6 (capacity not listed) (manual page is the 2027 DN8 edition)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai lists several (26300-2M820, 26310-2S002, 26350-2S000 kit); confirm by VIN. Video used WIX WL10514",
+       "src": [
+        "S2",
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "0W-20 full synthetic oil filter 26310-2S002",
+     "skip_if": "If you can't lift the car safely or dispose of the oil, use a shop.",
+     "note": "Video says 5.5 qt; the manual says 6.13 qt. Fill to the dipstick marks."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt and wheel nut torque",
+     "why": "only video title mentions torque; no written source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Tool sizes",
+     "why": "no written source; video not captioned"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque and socket size",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug and filter cap torque",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Which trims have LED vs halogen",
+     "why": "no Hyundai source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "2023 wiper size",
+     "why": "no source lists 2023; not stated"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 4
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

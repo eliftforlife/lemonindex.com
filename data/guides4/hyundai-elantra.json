@@ -1,0 +1,4708 @@
+{
+ "model": "hyundai-elantra",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g7",
+   "label": "7th generation",
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2022 Hyundai Elantra specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2022/specs/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "IIHS ratings: 2022 Hyundai Elantra (crash tests on 2021 model)",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/elantra-4-door-sedan/2022",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "2022 Elantra Hybrid specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra_hev-2022/specs/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "Hyundai Elantra owner's manual: recommended lubricants and capacities (CN7)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/cn7/2025/en_us/ide89740d0fa5.html",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "2022 Elantra maintenance schedule (KBB)",
+     "url": "https://www.kbb.com/hyundai/elantra/2022/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2021 Hyundai Elantra recalls (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2021/recalls",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "NHTSA recall 24V-879 (Elantra rearview camera), via Justia",
+     "url": "http://auto-recalls.justia.com/hyundai/elantra/2022/24v879000/",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "KBB 2022 Elantra common problems",
+     "url": "https://www.kbb.com/hyundai/elantra/2022/common-problems/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "SE",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "IVT automatic"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "SEL",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Step up from the SE"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "N Line",
+     "years": [
+      2022,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [],
+     "adds": [
+      "Manual or DCT",
+      "Sport trim"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "LED headlights (rated Good)"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Hybrid Blue",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L hybrid"
+     ],
+     "adds": [
+      "54 mpg combined",
+      "DCT"
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "name": "Hybrid Limited",
+     "years": [
+      2021,
+      2025
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L hybrid"
+     ],
+     "adds": [
+      "Top hybrid trim"
+     ],
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Limited",
+     "line": "The only gas trim with LED headlights that IIHS rated Good; SE, SEL and N Line rated Poor",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "Hybrid Blue",
+     "line": "Rated 54 mpg combined, 53 city and 56 highway, versus 37 combined for the 2.0 L",
+     "src": [
+      "S3",
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14
+    },
+    "rear_legroom_in": {
+     "sedan": 38
+    },
+    "length_in": {
+     "sedan": 184
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources opened",
+    "awd": false,
+    "latch": "IIHS rates the LATCH child seat anchors Acceptable for ease of use",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S3"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Hyundai's mileage schedule: the 7,500-mile service repeats at 15,000, 22,500, 30,000 and so on",
+    "minder_src": [
+     "S5"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "note": "schedule says 6,000 or 7,500 miles depending on engine; full synthetic 0W-20",
+      "src": [
+       "S5",
+       "S4"
+      ]
+     },
+     {
+      "job": "Cabin air filter",
+      "every_mi": 7500,
+      "note": "replaced at the 7,500-mile service; engine air filter is inspected",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Seat back recliner welds (2021)",
+      "years": [
+       2021,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Driver or passenger seat back could separate in a crash; check the VIN for the recall",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Seat belt pretensioner may burst (recalls)",
+      "years": [
+       2021,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Recalls 21V-796, 22V-218 and 22V-354; check the VIN for open campaigns",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Windshield bonding (recall 21V-00M)",
+      "years": [
+       2021,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Windshield may not be bonded well and could detach in a crash",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Rearview camera circuit board (recall)",
+      "years": [
+       2021,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Camera image may fail to show; dealer replaces the camera free (recall 24V-879)",
+      "src": [
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 full synthetic, API SN PLUS/SP or ILSAC GF-6; 4.54 qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Engine oil",
+      "spec": "0W-20 full synthetic, API SN PLUS/SP or ILSAC GF-6; 5.07 qt",
+      "engines": [
+       "1.6 L turbo"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "IVT fluid",
+      "spec": "Hyundai genuine SP-CVT1; 6.87 qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "DCT fluid",
+      "spec": "SAE 70W, API GL-4; 1.7-1.8 qt",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Brake fluid",
+      "spec": "DOT-4",
+      "engines": [],
+      "src": [
+       "S4"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS: Good in every crash test, small overlap included",
+     "years": [
+      2021,
+      2023
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "IIHS front crash prevention vehicle-to-vehicle: Superior",
+     "years": [
+      2021,
+      2023
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "EPA 37 mpg combined (2.0 L), hybrid 54 mpg combined",
+     "years": [
+      2022,
+      2022
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for the 2.0 L",
+     "why": "no Hyundai or reputable source opened"
+    },
+    {
+     "fact": "Spark plug and transmission fluid intervals",
+     "why": "KBB gives none; owner's manual schedule not loaded"
+    },
+    {
+     "fact": "Towing rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "N Line and Elantra N engine and power",
+     "why": "not in the sources opened; N Line 2021 availability unconfirmed"
+    },
+    {
+     "fact": "Engine failure or reliability pattern",
+     "why": "Consumer Reports paywalled; KBB lists no specific problems"
+    },
+    {
+     "fact": "NHTSA recall PDFs (21V-302, 21V-796)",
+     "why": "PDFs unreadable; recall facts taken from Cars.com listing"
+    },
+    {
+     "fact": "Theft vulnerability of key-start 2021-2022 trims",
+     "why": "only a search snippet, no page opened"
+    },
+    {
+     "fact": "Maker maintenance manual intervals",
+     "why": "no maker maintenance manual loaded; follow the schedule in the owner's manual"
+    },
+    {
+     "fact": "Blind spot, lane keeping and rear auto braking standard",
+     "why": "IIHS page does not state standard driver-assist features; no source opened"
+    },
+    {
+     "fact": "Trim availability years for N Line and hybrids (2021-2025 spans)",
+     "why": "only 2022 spec pages opened; ranges are the generation span, not verified per trim"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 2,
+    "fixed": 1
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation (AD)",
+   "years": [
+    2017,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Hyundai Elantra sedan specs and trims (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2018/specs",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2019 Hyundai Elantra specs and trims (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2019/specs",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2020 Hyundai Elantra specs and trims (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2020/specs",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "IIHS ratings: 2018 Hyundai Elantra 4-door sedan (applies 2017-20 unless noted)",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/elantra-4-door-sedan/2018",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "2018 Hyundai Elantra overview, pros, cons, EPA, NHTSA stars (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2018/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "2017 Hyundai Elantra recalls (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2017/recalls",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "2019 Hyundai Elantra recalls: 21V301 piston rings (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2019/recalls",
+     "kind": "review"
+    },
+    "S8": {
+     "title": "2020 Hyundai Elantra recalls: 19V720, 19V721, 21V301 (Cars.com, NHTSA data)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2020/recalls",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "2017 Hyundai Elantra problems (CarComplaints)",
+     "url": "https://www.carcomplaints.com/Hyundai/Elantra/2017/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "SE",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "6-speed manual to 2019",
+      "Automatic (CVT in 2020)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "SEL",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "About $900 over SE auto (2018)",
+      "Automatic only"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Value Edition",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "About $1,000 over SEL (2018)",
+      "Automatic only"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Top 2.0 L trim",
+      "Headlight package optional"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "ECO",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.4 L turbo 4-cyl"
+     ],
+     "adds": [
+      "7-speed dual-clutch",
+      "32/40 mpg (2018)"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2017,
+      2020
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.6 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Turbo 1.6 L",
+      "Manual to 2019, dual-clutch auto"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "SEL",
+     "line": "SEL is the cheapest step up from the SE and keeps the plain 2.0 L engine with 28/37 mpg",
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "pick": "ECO",
+     "line": "ECO has the best mpg of the line at 32/40, but it is a small turbo with a dual-clutch",
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14
+    },
+    "rear_legroom_in": {
+     "sedan": 36
+    },
+    "length_in": {
+     "sedan": 180
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources used",
+    "awd": false,
+    "latch": "2 full LATCH positions + 1 tether-only position; IIHS rates ease of use Acceptable",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1",
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S1",
+      "S2"
+     ],
+     "length_in": [
+      "S1",
+      "S2"
+     ],
+     "awd": [
+      "S5"
+     ],
+     "latch": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Hyundai's maintenance schedule in the owner's manual; no maker schedule loaded for this research",
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Driver airbag module may not deploy fully",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Recalls 16V232 (built Jan 12-Feb 22, 2016) and 16V956 (built Apr 15-Sep 13, 2016): check by VIN that the driver airbag module was replaced",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Brake booster may lose power assist",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Recall 17V063: stiff pedal and longer stops; confirm the booster was replaced",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Power steering motor connector damage",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Recall 17V213: steering suddenly takes more effort; confirm the EPS motor fix",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Piston rings may damage 2.0 L engine",
+      "years": [
+       2019,
+       2020
+      ],
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "watch_for": "Recall 21V301: engine noise or power loss; dealer inspects, replaces engine if needed",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Under-tightened rear lug nuts",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Recall 19V720: wheel could come off; confirm it was done",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Under-tightened ball joint fasteners",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Recall 19V721: front lower arm could detach; confirm it was done",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Engine failure and peeling paint complaints",
+      "years": [
+       2017,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Owners report engine failure near 84,000 mi and paint peeling near 47,000 mi",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS: 2017-18 Limited with the Ultimate package earned Good headlights and Superior front crash prevention (Top Safety Pick+ needs that package; other 2017-18 headlights rated Poor)",
+     "years": [
+      2017,
+      2018
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS Good in moderate overlap, side, roof and driver small overlap tests",
+     "years": [
+      2017,
+      2020
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Cars.com pros: fuel economy, handling, multimedia system",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "10-year/100,000-mile powertrain warranty from new (Hyundai New Car Program, 2018 listing; check transfer terms for used buyers)",
+     "years": [
+      2018
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids, spark plugs",
+     "why": "Hyundai 2017-20 owner's manual did not load; only generic sources found"
+    },
+    {
+     "fact": "Timing chain vs belt for the 2.0 L, 1.4 T, 1.6 T",
+     "why": "no source found"
+    },
+    {
+     "fact": "Towing rating",
+     "why": "no source found"
+    },
+    {
+     "fact": "Per-trim feature lists",
+     "why": "only price and engine data from sources; no features page loaded"
+    },
+    {
+     "fact": "Hyundai newsroom specs",
+     "why": "page returned no content"
+    },
+    {
+     "fact": "Length: 180 in (2018) vs 182 in (2019-20)",
+     "why": "facelift length differs; 180 shown for the 2017-18 car"
+    },
+    {
+     "fact": "Elantra GT hatchback",
+     "why": "separate model, not covered"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Hyundai Elantra: what's new (Cars.com)",
+     "url": "https://www.cars.com/articles/2013-hyundai-elantra-whats-new-1420685739112",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2013 Hyundai Elantra GLS sedan specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2013/specs",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "IIHS ratings: 2013 Hyundai Elantra (applies 2011-16)",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/elantra-4-door-sedan/2013",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "Elantra 1.8 L engine class action settlement and warranty extension (CarComplaints)",
+     "url": "https://carcomplaints.com/news/2020/hyundai-elantra-lawsuit-settlement-reached-engines.shtml",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "NHTSA recall 15V-871 (2011-2012 Elantra yaw rate sensor)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V871-0380.PDF",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recall 17V-769 (2013-2014 Elantra brake pedal stopper pad)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V769-6096.PDF",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recall 23V-651 (2011-2015 Elantra ABS/ESC control unit)",
+     "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V651-6950.PDF",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "2012 Hyundai Elantra problems (CarComplaints)",
+     "url": "https://www.carcomplaints.com/Hyundai/Elantra/2012/",
+     "kind": "review"
+    },
+    "S9": {
+     "title": "2014 Elantra maintenance schedule (KBB)",
+     "url": "https://www.kbb.com/hyundai/elantra/2014/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S10": {
+     "title": "2014 Elantra GT 2.0 L Nu GDI engine (conceptcarz)",
+     "url": "https://www.conceptcarz.com/z23581/Hyundai-Elantra-GT.aspx",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "GLS",
+     "years": [
+      2013,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Air conditioning",
+      "16-inch wheels",
+      "Cruise control",
+      "Telescoping wheel"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2013,
+      2013
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Power driver seat",
+      "Driver lumbar",
+      "Dual-zone climate (optional)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Coupe",
+     "years": [
+      2013,
+      2013
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "1.8 L 4-cyl"
+     ],
+     "adds": [
+      "Sportier suspension",
+      "Firmer steering",
+      "Bolstered front seats"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "GT",
+     "years": [
+      2013,
+      2014
+     ],
+     "body": [
+      "hatchback"
+     ],
+     "engines": [
+      "1.8 L 4-cyl (2013)",
+      "2.0 L 4-cyl (2014)"
+     ],
+     "adds": [
+      "Hatchback cargo area",
+      "Firmer suspension",
+      "3 steering modes",
+      "17-inch wheels (Style Package)"
+     ],
+     "src": [
+      "S1",
+      "S10"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Limited",
+     "line": "Adds the power driver seat with lumbar support over the GLS, and dual-zone climate is optional",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "GT",
+     "line": "The hatchback holds 51 cu ft with the rear seats folded, the most space of the family",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 15
+    },
+    "rear_legroom_in": {
+     "sedan": 33
+    },
+    "length_in": {
+     "sedan": 178
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists no tow rating for the 2013 sedan",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the Hyundai maintenance schedule in the owner's manual; the 7,500-mile service repeats at 15,000, 22,500, 30,000 and so on",
+    "minder_src": [
+     "S9"
+    ],
+    "cam_drive": [],
+    "items": [
+     {
+      "job": "Oil and filter, cabin air filter",
+      "every_mi": 7500,
+      "note": "per the schedule shown for 2014 (6,000 or 7,500 depending on engine); engine air filter is inspected",
+      "src": [
+       "S9"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Engine knock or ticking, failure (1.8 L)",
+      "years": [
+       2011,
+       2016
+      ],
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "watch_for": "Piston slap ticking from the upper engine, especially cold; Hyundai extended the short block (block, crank, rods, pistons) to 10 yr/120,000 mi, only for damage with piston slap (settlement terms; 8 yr/80,000 mi for some later owners)",
+      "src": [
+       "S4",
+       "S8"
+      ]
+     },
+     {
+      "what": "Yaw rate sensor causes unwanted ESC braking",
+      "years": [
+       2011,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Stability control or brake warning lights, unexpected braking",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Brake pedal stopper pad wears out",
+      "years": [
+       2013,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Brake lights stay on, shifter moves without the brake pressed",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "ABS/ESC control unit recall (fire risk)",
+      "years": [
+       2011,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Hyundai says park outside until the remedy is done",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Gas mileage below the EPA numbers",
+      "years": [
+       2012,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Owner reports of mpg well under the label figure",
+      "src": [
+       "S8"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil",
+      "spec": "Synthetic oil per the schedule; grade not confirmed from the manual",
+      "engines": [
+       "1.8 L 4-cyl"
+      ],
+      "src": [
+       "S9"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS rates moderate overlap, side impact and roof strength Good (2011-16); small overlap is Acceptable",
+     "years": [
+      2011,
+      2016
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "28 city / 38 highway mpg EPA estimate on the 2013 1.8 L (manual coupe reaches 38 highway)",
+     "years": [
+      2013,
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Side and curtain airbags and stability control are listed on the 2013 Elantra",
+     "years": [
+      2013,
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing chain vs belt for the 1.8 L and 2.0 L",
+     "why": "no maker or reputable source loaded"
+    },
+    {
+     "fact": "Oil grade, oil capacity, coolant, spark plug and brake fluid intervals",
+     "why": "owner's manual for this generation did not load; secondary pages gave no usable figures"
+    },
+    {
+     "fact": "Full trim list and years for 2011, 2012 and 2015-2016 (SE, Sport, Eco, Value Edition)",
+     "why": "no source opened covering those years"
+    },
+    {
+     "fact": "Coupe and GT cargo, rear legroom, length",
+     "why": "TrueDelta 403 and search-only snippets; not opened"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "IIHS Top Safety Pick+ badge shown on the 2013 page",
+     "why": "small overlap is Acceptable (structure Marginal), so the badge was not kept"
+    },
+    {
+     "fact": "TrueDelta and Edmunds spec pages",
+     "why": "403, dropped"
+    },
+    {
+     "fact": "Coupe 2014 and its 2.0 L engine",
+     "why": "conceptcarz page confirms the 2.0 L only for the 2014 GT"
+    },
+    {
+     "fact": "IIHS head restraints Good for 2011-16",
+     "why": "IIHS page gives no year range for that test"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation (HD)",
+   "years": [
+    2007,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Hyundai Elantra overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2007/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2008 Hyundai Elantra: What's New (Cars.com)",
+     "url": "https://www.cars.com/articles/2008-hyundai-elantra-whats-new-1420685424978",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2009 Hyundai Elantra overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2009/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2010 Hyundai Elantra overview (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2010/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2008 Hyundai Elantra GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2008/specs/293339/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "IIHS 2008 Hyundai Elantra ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/elantra-4-door-sedan/2008",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "IIHS 2010 Hyundai Elantra ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/hyundai/elantra-4-door-sedan/2010",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "Hyundai 2008 Elantra owner's manual: lubricants and capacities (manualsdir copy)",
+     "url": "https://www.manualsdir.com/manuals/772789/hyundai-2008-elantra.html?page=352",
+     "kind": "manufacturer"
+    },
+    "S9": {
+     "title": "Hyundai 2008 Elantra owner's manual: normal maintenance schedule (manualsdir copy)",
+     "url": "https://www.manualsdir.com/manuals/772789/hyundai-2008-elantra.html?page=284",
+     "kind": "manufacturer"
+    },
+    "S10": {
+     "title": "Hyundai 2008 Elantra owner's manual: maintenance schedule, belts and fluids (manualsdir copy)",
+     "url": "https://www.manualsdir.com/manuals/772789/hyundai-2008-elantra.html?page=285",
+     "kind": "manufacturer"
+    },
+    "S11": {
+     "title": "KBB 2010 Elantra maintenance schedules",
+     "url": "https://www.kbb.com/hyundai/elantra/2010/maintenance-schedules/",
+     "kind": "review"
+    },
+    "S12": {
+     "title": "NHTSA recall 20V-061, ABS module (Justia mirror)",
+     "url": "http://auto-recalls.justia.com/hyundai/elantra/2010/20v061000/",
+     "kind": "government"
+    },
+    "S13": {
+     "title": "NHTSA recall 11V-143, passenger airbag sensor (Justia mirror)",
+     "url": "http://auto-recalls.justia.com/hyundai/elantra/2007/11v143000/",
+     "kind": "government"
+    },
+    "S14": {
+     "title": "NHTSA recall 15V-100, electric power steering (Justia mirror)",
+     "url": "http://auto-recalls.justia.com/hyundai/elantra/2010/15v100000/",
+     "kind": "government"
+    },
+    "S15": {
+     "title": "Cars.com recall alert: 2008-2010 Elantra power steering",
+     "url": "https://www.cars.com/articles/recall-alert-2008-2010-hyundai-elantra-2009-2010-elantra-touring-1420676848250",
+     "kind": "review"
+    },
+    "S16": {
+     "title": "2008 Elantra 2.0 L Beta fuel pump recall 08V-429 (UNT web archive of government notice)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20080916070524/http://www.pueblo.gsa.gov/recalls/recall15342.htm",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "GLS",
+     "years": [
+      2007,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "15-inch steel wheels",
+      "Six airbags"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "SE",
+     "years": [
+      2007,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "16-inch alloys",
+      "Fog lights",
+      "Cruise control",
+      "Leather-wrapped wheel",
+      "Stability control (2008 on)"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2007,
+      2007
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Heated front seats"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Blue",
+     "years": [
+      2010,
+      2010
+     ],
+     "body": [
+      "sedan"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim below the GLS",
+      "Sparse equipment"
+     ],
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "SE",
+     "line": "Adds 16-inch alloys, cruise and stability control (2008 on); Cars.com calls the GLS and Blue sparse",
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "pick": "2010 built after Nov 2009",
+     "line": "IIHS rates side protection Good on these, but Marginal on earlier-built cars",
+     "src": [
+      "S7"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan"
+    ],
+    "cargo_cuft": {
+     "sedan": 14.2
+    },
+    "rear_legroom_in": {
+     "sedan": 35
+    },
+    "length_in": {
+     "sedan": 177.4
+    },
+    "tow_lbs": null,
+    "tow_note": "Cars.com lists 1,500 lb for a 2008 GLS; Hyundai's own rating not confirmed",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S5"
+     ],
+     "cargo_cuft": [
+      "S3",
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S5"
+     ],
+     "length_in": [
+      "S5"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Fixed schedule in the owner's manual: oil and filter every 7,500 miles or 12 months, other items on a 7,500-mile grid to 150,000 miles",
+    "minder_src": [
+     "S9",
+     "S11"
+    ],
+    "cam_drive": [
+     {
+      "engine": "2.0 L 4-cyl",
+      "type": "belt",
+      "interval_mi": null,
+      "note": "The manual's schedule lists a timing belt and tensioner; the exact interval could not be read from the copy",
+      "src": [
+       "S10"
+      ]
+     }
+    ],
+    "items": [
+     {
+      "job": "Engine oil and filter",
+      "every_mi": 7500,
+      "every_yr": 1,
+      "note": "Whichever comes first; use the severe-usage schedule for short trips, dust or hills",
+      "src": [
+       "S9",
+       "S11"
+      ]
+     },
+     {
+      "job": "Tire rotation and cabin air filter",
+      "every_mi": 7500,
+      "note": "KBB schedule; check the manual for the cabin filter interval",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "ABS module can short and cause a fire",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Free recall adds a relay in the fuse box; ask a dealer to check the VIN",
+      "src": [
+       "S12"
+      ]
+     },
+     {
+      "what": "Passenger airbag may deploy wrongly",
+      "years": [
+       2007,
+       2009
+      ],
+      "engines": [],
+      "watch_for": "Seat weight sensor connector can get contaminated; free cover under recall 11V-143 (2007-2009 cars built 7/2006 to 11/2008)",
+      "src": [
+       "S13"
+      ]
+     },
+     {
+      "what": "Power steering assist can switch off",
+      "years": [
+       2008,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "Heavy steering at low speed; cars built 6/2008 to 4/2010, free control unit update",
+      "src": [
+       "S14",
+       "S15"
+      ]
+     },
+     {
+      "what": "Fuel pump failure on 2008 cars",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "watch_for": "Hard starting or hesitation; 2.0 L cars built 11/2007 to 6/2008, free pump replacement",
+      "src": [
+       "S16"
+      ]
+     },
+     {
+      "what": "Weak side-impact protection before Dec 2009",
+      "years": [
+       2007,
+       2010
+      ],
+      "engines": [],
+      "watch_for": "IIHS side rating is Marginal with poor driver torso protection on earlier-built cars",
+      "src": [
+       "S6",
+       "S7"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Engine oil capacity and grade",
+      "spec": "4.23 US qt, API SJ/SL or above, ILSAC GF-3 or above",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Automatic transaxle fluid",
+      "spec": "Hyundai ATF SP-III, 6.97 US qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Manual transaxle fluid",
+      "spec": "API GL-4 SAE 75W-85, fill for life, 2.11 US qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Coolant",
+      "spec": "Ethylene glycol and water mix for aluminum radiators, 6.97 US qt",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Brake fluid",
+      "spec": "DOT 3 or DOT 4",
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S8"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS Good rating in the moderate overlap front test, 2007-2010",
+     "years": [
+      2007,
+      2010
+     ],
+     "src": [
+      "S6",
+      "S7"
+     ]
+    },
+    {
+     "line": "Six airbags standard, stability control on the SE from 2008",
+     "years": [
+      2008,
+      2010
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "NHTSA 5 of 5 stars for frontal crash protection (2007)",
+     "years": [
+      2007,
+      2007
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Cars.com: a lot of car for the money, with a big 14.2 cu ft trunk",
+     "years": [
+      2007,
+      2010
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil viscosity (SAE grade)",
+     "why": "manual page that lists it was not readable"
+    },
+    {
+     "fact": "Timing belt interval and spark plug interval",
+     "why": "manual schedule table is garbled in the only copy; no readable official interval"
+    },
+    {
+     "fact": "NHTSA recall pages and Edmunds specs",
+     "why": "403 blocked, dropped"
+    },
+    {
+     "fact": "LATCH anchor layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Tow rating from Hyundai",
+     "why": "only a Cars.com listing (1,500 lb) found"
+    },
+    {
+     "fact": "AWD availability",
+     "why": "no source opened; not stated"
+    },
+    {
+     "fact": "Horsepower",
+     "why": "Cars.com reviews say 138 hp, its PZEV spec page says 132 hp; not used"
+    },
+    {
+     "fact": "Brake light switch recall years",
+     "why": "only a search snippet, not opened"
+    },
+    {
+     "fact": "GLS power windows, keyless entry and 60/40 rear seat as standard",
+     "why": "cited pages do not confirm them by trim"
+    },
+    {
+     "fact": "Fuel pump stalling symptom",
+     "why": "sources say hard starting and hesitation"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 3,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Hyundai Elantra review (Autoblog, seen in search result)",
+     "url": "https://www.autoblog.com/buy/2005-Hyundai-Elantra/review/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2005 Hyundai Elantra GLS specs (Cars.com)",
+     "url": "https://www.cars.com/research/hyundai-elantra-2005/specs/267677/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "NHTSA recalls, 2005 Hyundai Elantra",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=hyundai&model=elantra&modelYear=2005",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "Hyundai Elantra GLS wagon 2.0L service manual: timing belt replacement interval (2000 model)",
+     "url": "https://workshop-manuals.com/hyundai/elantra_gls_wagon/l4-2.0l/maintenance/timing_belt/component_information/specifications/replacement_interval/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "2005 Hyundai Elantra reviews and specs (CarGurus, seen in search result)",
+     "url": "https://www.cargurus.com/research/2005-Hyundai-Elantra-c2170",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "GLS",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Base trim",
+      "5-speed manual standard, automatic optional"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    },
+    {
+     "name": "GT",
+     "years": [
+      2002,
+      2006
+     ],
+     "body": [
+      "sedan",
+      "hatchback"
+     ],
+     "engines": [
+      "2.0 L 4-cyl"
+     ],
+     "adds": [
+      "Sportier trim with a more premium interior"
+     ],
+     "src": [
+      "S1",
+      "S5"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "sedan",
+     "hatchback"
+    ],
+    "cargo_cuft": {
+     "sedan": 12.9,
+     "hatchback": 26.6
+    },
+    "rear_legroom_in": {
+     "hatchback": 35
+    },
+    "length_in": {
+     "hatchback": 178.1
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in the sources checked",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [],
+     "awd": [
+      "S1"
+     ],
+     "latch": []
+    },
+    "cargo_cuft_note": "Seats-up figures (sedan trunk 12.9, hatchback 26.6); max hatchback 37 with seats folded. Autoblog 403'd; matched by search-result snippets only."
+   },
+   "maintenance": {
+    "minder": "Fixed mileage schedule; follow the maker's maintenance schedule for your year (manual not found online)",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.0 L 4-cyl",
+      "type": "belt",
+      "interval_mi": 60000,
+      "note": "interval is from a 2000 model service manual; confirm for your year",
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [
+     {
+      "job": "Timing belt (2.0 L)",
+      "at_mi": 60000,
+      "engines": [
+       "2.0 L 4-cyl"
+      ],
+      "src": [
+       "S4"
+      ]
+     }
+    ],
+    "weak_points": [
+     {
+      "what": "Steering gearbox inner ball joints can crack, tie rod can separate (recall 05V187)",
+      "years": [
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Clunks or looseness in steering; check the recall is done",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Passenger air bag sensor can mistake a child seat for an adult (recalls 05V395, 05V479)",
+      "years": [
+       2005
+      ],
+      "engines": [],
+      "watch_for": "Check on the recall lookup that it was done",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Faulty stop lamp switch (recall 09V280)",
+      "years": [
+       2005,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Brake lights stuck on or off, car will not leave Park",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [],
+   "dropped": [
+    {
+     "fact": "Maker maintenance schedule, oil spec, fluids",
+     "why": "no Hyundai manual loaded; Edmunds, Autoblog fetch and NHTSA site 403"
+    },
+    {
+     "fact": "Timing belt interval for 2002-2006 exactly",
+     "why": "only a 2000 model manual found; European source says 70,000 km"
+    },
+    {
+     "fact": "MPG, LATCH, sedan length and legroom, trim_picks, wagon",
+     "why": "no source loaded"
+    },
+    {
+     "fact": "Recall years beyond 2005",
+     "why": "only the 2005 model year was queried"
+    },
+    {
+     "fact": "2005 NHTSA front-side crash rating of 5 stars for the driver (per KBB via search; not verified at source)",
+     "why": "crash rating only from a search snippet, not verified at source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 1
+   }
+  }
+ ],
+ "diy": {
+  "g3": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2004 Elantra spark plugs (27410-23700 IFR5G-II, 18817-11051 PFR5N-11, 18826-11101)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2004-hyundai-elantra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2004 Elantra oil filter (26300-35502 / -35500 / -35501)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2004-hyundai-elantra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2004 Elantra wiper blades (driver 98350-28020, passenger 98350-24510)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2004-hyundai-elantra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Autofiles: 2004 Hyundai Elantra specs (battery 124R-2, 5W-30 4.2 qt, wipers 18-20 in, bulbs H1/168/921/DE3175)",
+     "url": "https://autofiles.com/hyundai/elantra/2004/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto video: How To Replace Engine Air Filter Hyundai Elantra 01-06",
+     "url": "https://www.youtube.com/watch?v=U_W1yK-XGmM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto video: How to Replace Cabin Air Filter 01-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=VhEzi2kjxlg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto video: How To Replace Worn Wiper Blades 01-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=TOK4TAZZGdQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto video: How to Install Replace Change Battery 2001-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=wbAUiIYGvBo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto video: How to Replace Front Brakes 98-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=rc4yXzxwlrY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto video: How To Change Install Spark Plugs 01-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=yVV2KcPDFIo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto video: How To Replace Headlights 04-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=ESTFyL3xE3U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto video: How To Change Engine Oil and Filter 01-06 Hyundai Elantra",
+     "url": "https://www.youtube.com/watch?v=SOw-nhMtK1M",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "U_W1yK-XGmM",
+      "title": "How To Replace Engine Air Filter Hyundai Elantra 01-06",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 44805,
+      "duration_s": 145,
+      "upload": "20130509",
+      "match": "Title says 01-06 Elantra (covers 2002-2006)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our rating (video V1) from the video's length (2:25) and basic handling",
+     "risk": {
+      "level": "low",
+      "what": "Clips not re-seated, letting dirty air past",
+      "how_bad": "Dusty engine air; re-latch fixes it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Match by year and engine on the part's fit checker",
+       "src": []
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra engine air filter",
+     "skip_if": "Almost never; this is a first-timer job.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "VhEzi2kjxlg",
+      "title": "How to Replace Cabin Air Filter 01-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 101065,
+      "duration_s": 223,
+      "upload": "20130514",
+      "match": "Title says 01-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our rating (video V2) from the video's length (3:43), no major disassembly",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a plastic tab on the cover",
+      "how_bad": "A cheap clip, easy to live with",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Match by year on the part's fit checker",
+       "src": []
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra cabin air filter",
+     "skip_if": "Almost never.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "TOK4TAZZGdQ",
+      "title": "How To Replace Worn Wiper Blades 01-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 50969,
+      "duration_s": 85,
+      "upload": "20130517",
+      "match": "Title says 01-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our rating (video V3) from the video's length (1:25), no tools",
+     "risk": {
+      "level": "low",
+      "what": "Scratching glass with the bare arm if the blade falls off",
+      "how_bad": "A windshield scratch; keep a towel under the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "OEM driver 98350-28020 and passenger 98350-24510; blade lengths not confirmed, compare your old blades",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Size reference",
+       "spec": "One site lists 18 to 20 in; compare against your old blades",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra wiper blades",
+     "skip_if": "Never.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wbAUiIYGvBo",
+      "title": "How to Install Replace Change Battery 2001-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 101496,
+      "duration_s": 241,
+      "upload": "20130517",
+      "match": "Title says 2001-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our rating (video V4) from the video's length (4:01) and basic hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and clock memory reset; reversing the cables",
+      "how_bad": "Re-enter radio code; reversed cables can fry electronics",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "BCI group 124R-2 per one reference; check the label on your old battery",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 124R battery",
+     "skip_if": "If the terminals are corroded or the battery hold-down is rusted solid.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "rc4yXzxwlrY",
+      "title": "How to Replace Front Brakes 98-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 105666,
+      "duration_s": 453,
+      "upload": "20130517",
+      "match": "Title says 98-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our rating (video V5) from the video's length (7:33): jack, stands, wheel off, caliper off",
+     "risk": {
+      "level": "high",
+      "what": "Skipping jack stands or reassembling the caliper wrong",
+      "how_bad": "Brake failure or a fallen car; a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Front pads, fit by year; replace rotors if grooved",
+       "src": []
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra front brake pads",
+     "skip_if": "If you have never done brakes, a stuck caliper bolt, or the brake pedal feels soft.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yVV2KcPDFIo",
+      "title": "How To Change Install Spark Plugs 01-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 138781,
+      "duration_s": 197,
+      "upload": "20130514",
+      "match": "Title says 01-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our rating (video V6) from the video's length (3:17) and a plug socket",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug in the aluminum head",
+      "how_bad": "A stripped head means a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools and spark plug socket (see video)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs",
+       "spec": "OEM options listed: IFR5G-II (27410-23700), PFR5N-11 (18817-11051), RC10PYP4 / RC10PYPB4 (18826-11101 / 27410-37100); which fits depends on engine",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs 2004 Hyundai Elantra",
+     "skip_if": "If the plugs have never been out, or they feel seized on the way out.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ESTFyL3xE3U",
+      "title": "How To Replace Headlights 04-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 280238,
+      "duration_s": 436,
+      "upload": "20130510",
+      "match": "Title says 04-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our rating (video V7) from the video's length (7:16), 04-06 model; no major disassembly",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the glass with bare fingers; bad seat in the housing",
+      "how_bad": "Bulb burns out early or the beam aims wrong",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "One reference lists H1 (also 168, 921, DE3175) without saying which lamp; check your old bulb",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra headlight bulb",
+     "skip_if": "If the housing is cracked or the connector is melted.",
+     "note": "Low and high beam bulb types not confirmed in a written source; check your old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "SOw-nhMtK1M",
+      "title": "How To Change Engine Oil and Filter 01-06 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 205096,
+      "duration_s": 269,
+      "upload": "20130519",
+      "match": "Title says 01-06 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      45
+     ],
+     "basis": "Our rating (video V8) from the video's length (4:29), ramps or jack and a drain pan",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket from an old filter; drain plug over-tightened",
+      "how_bad": "Engine oil loss or a stripped pan",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack/ramps, drain pan, oil filter wrench (see video)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "OEM 26300-35502 / -35500 / -35501 (varies by engine and body); all superseded to 26300-35505",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil",
+       "spec": "5W-30, 4.2 qt per one reference; confirm with the oil cap or owner's manual",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2004 Hyundai Elantra oil filter",
+     "skip_if": "If the car sits too low for a safe lift or the plug is stripped.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (drain plug, lug nuts, caliper bolts)",
+     "why": "no written source found, video-only dropped"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Low beam bulb type (H7 claimed 2000-2005 elsewhere)",
+     "why": "only one unclear source"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Part number",
+     "why": "no source loaded"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Part number",
+     "why": "no source loaded"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Part number",
+     "why": "no source loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Driver length",
+     "why": "not stated by any loaded source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Passenger blade 21.6 in",
+     "why": "Parts-site dimension unlabeled and conflicts with 18-20 in reference"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "H1 = high beam",
+     "why": "Source lists bulb numbers without positions"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 10
+   }
+  },
+  "g4": {
+   "years": [
+    2007,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2008 Elantra engine air filter (28113-2H000)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-elantra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2008 Elantra cabin air filter (08790-2H000-A, replaces 97133-2H000/2H001)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-elantra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2008 Elantra oil filter (26300-35502, superseded by 26300-35505)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-elantra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2008 Elantra spark plugs (18839-11051 qty 4; 27410-37100)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-elantra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "YouCanic: 2007-2010 Elantra specs (5W-20, 4.2 qt, drain plug 25-33 lb-ft, plug gap 0.044 in, low beam H11B)",
+     "url": "https://www.youcanic.com/vehicles/hyundai/elantra/2007-2010/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "Workshop-manuals.com: Elantra 2.0L spark plug specs (page lists model year 2004: gap 1.0-1.1 mm) (NOT cited: page is for a 2004 model)",
+     "url": "https://workshop-manuals.com/hyundai/elantra/l4-2.0l/powertrain_management/ignition_system/spark_plug/component_information/specifications/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "YouCanic: Hyundai/Kia 4-cylinder spark plug replacement (other Theta II engines: 1-2 h, beginner-friendly, cool engine, torque wrench)",
+     "url": "https://www.youcanic.com/change-spark-plugs-hyundai-kia-four-cylinder-engine/",
+     "kind": "how_to"
+    },
+    "S8": {
+     "title": "Optima Batteries: Hyundai Elantra battery (2007-2010 uses Group 121R; read from search excerpt)",
+     "url": "https://www.optimabatteries.com/experience/blog/hyundai-elantra-battery",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Firestone Complete Auto Care: 2009 Elantra battery 121R-2, 600 CCA, 2.0L (read from search excerpt)",
+     "url": "https://vehicle.firestonecompleteautocare.com/hyundai/elantra/2009/maintenance/batteries",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Retail listings for 2008 Elantra wipers, 24 in + 18 in (Walmart / Bosch eBay; read from search excerpts, pages not opened)",
+     "url": "https://www.walmart.com/ip/1735872967",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "1A Auto: caliper replacement 2007-10 Elantra, tools 12/14/17/21 mm sockets (caliper job, read from search excerpt)",
+     "url": "https://www.1aauto.com/how-to-replace-brake-caliper-2007-10-hyundai-elantra/video/52544",
+     "kind": "how_to"
+    },
+    "S12": {
+     "title": "1A Auto: oil change 2007-10 Elantra, tools 17 mm wrench, oil filter wrench, drain pan, jack and stands (video description)",
+     "url": "https://www.youtube.com/watch?v=q1bPCDZZCh0",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "Insane Oil: engine air filter 2008 Elantra 2.0L (2007-2010)",
+     "url": "https://www.youtube.com/watch?v=2Oslb5sR050",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Insane Oil: cabin air filter 2008 Elantra 2.0L (2007-2010)",
+     "url": "https://www.youtube.com/watch?v=VxK6qm8Azhw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Insane Oil: wiper blades 2008 Elantra 2.0L (2007-2010)",
+     "url": "https://www.youtube.com/watch?v=mV7Qf_6kTSc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Insane Oil: battery 2008 Elantra 2.0L (2007-2010); description names a 121R battery",
+     "url": "https://www.youtube.com/watch?v=R0TFmPkkM-A",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Insane Oil: front brake pads 2008 Elantra 2.0L (2007-2010)",
+     "url": "https://www.youtube.com/watch?v=5xeWZOueZe8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Insane Oil: spark plugs and wires 2008 Elantra 2.0L (captions: two 10 mm cover bolts, 5/8 in plug socket + extension + swivel)",
+     "url": "https://www.youtube.com/watch?v=P76raHTcnVQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Fixbook: headlight bulb 07-10 Elantra (captions: low beam is H11, covers hard to pop off)",
+     "url": "https://www.youtube.com/watch?v=LP6Ndk9ENek",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: oil change 07-10 Elantra",
+     "url": "https://www.youtube.com/watch?v=q1bPCDZZCh0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2Oslb5sR050",
+      "title": "How to Replace Engine Air Filter - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 13633,
+      "duration_s": 133,
+      "upload": "20161014",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: a 2:13 video for this exact generation; filter swap, no tools named in the description",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut after the swap",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Likely none or a basic screwdriver (watch the video; not itemized)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.0L",
+       "spec": "Hyundai 28113-2H000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2H000 engine air filter",
+     "skip_if": "If the airbox lid is cracked or won't close, have a shop check it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "VxK6qm8Azhw",
+      "title": "How to Replace the Cabin Air Filter - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 50097,
+      "duration_s": 169,
+      "upload": "20161014",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video does it in under 3 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Glovebox stops or filter door tabs snapped",
+      "how_bad": "A cheap plastic part",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools named in the video description",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 08790-2H000-A (replaces 97133-2H000 and 97133-2H001)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "08790-2H000-A cabin air filter",
+     "skip_if": "If the filter door is cracked or won't latch, a shop can fix it.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "mV7Qf_6kTSc",
+      "title": "Windshield Wiper Blade Replacement - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 54670,
+      "duration_s": 206,
+      "upload": "20170910",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video is 3.5 minutes long and names no special tools",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools named (a towel under the arm is a common trick)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, front pair",
+       "spec": "24 in driver, 18 in passenger",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never; just don't let the arm snap onto the glass.",
+     "note": "Sizes come from retail listings, not the maker. Measure your old blades first."
+    },
+    "battery": {
+     "video": {
+      "id": "R0TFmPkkM-A",
+      "title": "How to Replace the Battery - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 62333,
+      "duration_s": 297,
+      "upload": "20161210",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: the video takes about 5 minutes; allow longer for a first time",
+     "risk": {
+      "level": "low",
+      "what": "Radio and clock settings reset; cables put back on wrong",
+      "how_bad": "Re-enter radio code; reversed cables can damage electronics",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic wrench or socket set (sizes not stated in our sources)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, Group 121R",
+       "spec": "Group 121R, about 600 CCA (2.0L)",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If a terminal is corroded or seized, or you aren't sure which cable is which, ask a shop.",
+     "note": "Check that the replacement fits the tray; some brands run small."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "5xeWZOueZe8",
+      "title": "Front Brake Pad Replacement - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 27703,
+      "duration_s": 983,
+      "upload": "20170901",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video runs 16 minutes for one axle; S11 lists a jack-and-socket job",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts not tightened right, or brake parts left loose",
+      "how_bad": "Brake failure; this is a safety job",
+      "src": [
+       "V5",
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack, jack stands, lug wrench, socket set, brake cleaner (socket size not confirmed for this generation)",
+       "src": [
+        "V5",
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match to your trim; look up by VIN",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads Hyundai Elantra 2007-2010",
+     "skip_if": "If you haven't done brakes before, or a caliper bolt is stuck, let a shop do it.",
+     "note": "Caliper bolt torque is not given here; look it up in a repair manual before you start."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "P76raHTcnVQ",
+      "title": "Spark Plug And Ignition Coil Wire Replacement - 2008 Hyundai Elantra, 2.0L (2007-2010)",
+      "channel": "Insane Oil",
+      "views": 13026,
+      "duration_s": 509,
+      "upload": "20230430",
+      "match": "Title and description say 2007-2010 Elantra, 2.0L; covers plugs and wires"
+     },
+     "video_note": "The video changes the plug wires too; you can do plugs alone.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 8.5 minute video; S7 says 1-2 hours and beginner-friendly for similar Hyundai 4-cyl engines",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping debris into a cylinder",
+      "how_bad": "A stripped head costs hundreds to fix",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket (two cover bolts)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/8 in (16 mm) spark plug socket, extension and swivel, plus a torque wrench",
+       "src": [
+        "V6",
+        "S7"
+       ]
+      },
+      {
+       "t": "Gap tool",
+       "src": [
+        "V6",
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, qty 4, 2.0L",
+       "spec": "Hyundai 18839-11051 (iridium); gap about 0.044 in (1.1 mm), check the plug box",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "18839-11051 spark plug",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "Gap comes from one reference page; plug torque is not given here, so use the plug box or a repair manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "LP6Ndk9ENek",
+      "title": "Headlight Bulb Remove Replace 07-10 Hyundai Elantra",
+      "channel": "Fixbook",
+      "views": 199057,
+      "duration_s": 173,
+      "upload": "20150410",
+      "match": "Title says 07-10 Elantra; captions say 2007 model"
+     },
+     "video_note": "The video shows the low beam bulb.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video is under 3 minutes; the bulb covers are hard to pop off",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers, or a cover not seated",
+      "how_bad": "Short bulb life or water getting in",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (the covers pop off by hand, per the video)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11B (video says H11)",
+       "src": [
+        "S5",
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "H11B headlight bulb",
+     "skip_if": "If the plug or housing is melted, a shop should check the wiring.",
+     "note": "High beam bulb type is not confirmed here; check your manual."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "q1bPCDZZCh0",
+      "title": "How to Perform Oil Change 07-10 Hyundai Elantra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 58469,
+      "duration_s": 526,
+      "upload": "20190615",
+      "match": "Title and description say 07, 08, 09, 10 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 8.7 minute video; S12 lists wrench, filter wrench, pan, jack and stands",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket on the filter or a loose drain plug",
+      "how_bad": "An oil leak can wreck the engine",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm wrench, oil filter wrench, drain pan, floor jack and jack stands",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [
+      {
+       "what": "Oil drain plug",
+       "spec": "25-33 lb-ft (about 34-45 N·m); a 2010-15 Elantra Hyundai manual gives the same range",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "p": "Oil, 2.0L",
+       "spec": "5W-20, about 4.2 qt",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35502 (superseded by 26300-35505)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35502 oil filter",
+     "skip_if": "If the car is low and you have no stands or ramps, a quick-lube shop is safer.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "Tools and time",
+     "why": "video descriptions list none; captions not read (YouTube rate-limited)"
+    },
+    {
+     "job": "battery",
+     "fact": "Terminal socket size and torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt size and torque",
+     "why": "only other generations or video; not for 2007-2010"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug torque (video says 168 in-lb)",
+     "why": "video-only; no written source for this engine"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam bulb type",
+     "why": "sources conflict (H1/H7 listing, no manual); not stated"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2013 Elantra spark plugs (18846-11060 iridium SILZKR6B11, 18846-11070)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-elantra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2013 Elantra oil filter 26300-35503 (superseded by 26300-35505)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-elantra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2013 Elantra engine air filter 28113-3X000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-elantra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2013 Elantra cabin air filter 97133-2H001 (now 08790-2H000-A)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-elantra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2013 Elantra battery 37110-3X681",
+     "url": "https://www.hyundaipartsdeal.com/oem-2013-hyundai-elantra-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Firestone: 2013 Elantra battery group size (1.8L = 47/H5, 650 CCA; seen only in a search result, page blocked); video description also says H5",
+     "url": "https://www.firestonecompleteautocare.com/maintain/batteries/vehicle/hyundai/elantra/2013",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Autofiles: Elantra wiper sizes 2011-2016 (28 in driver, 13 in passenger)",
+     "url": "https://autofiles.com/wipers/hyundai/elantra/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Modified Life: 2013 Elantra bulb sizes (low beam H11, high beam H1)",
+     "url": "https://www.modifiedlife.com/2013-hyundai-elantra-replacement-bulb-sizes/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Autofiles: Elantra oil 2011-2016 (1.8L 5W-20, 4.2 qt)",
+     "url": "https://autofiles.com/oil-capacity/hyundai/elantra/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "YouCanic: 2011-2016 Elantra 1.8L specs (5W-20, 4.2 qt, plug gap 0.044 in); aggregator, page itself flags a 1.5L/2.0L label typo",
+     "url": "https://www.youcanic.com/vehicles/hyundai/elantra/2011-2015-2/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "CarCareKiosk: replace wiper blades, 2013 Elantra GLS 1.8L (replace both, at least yearly)",
+     "url": "https://www.carcarekiosk.com/video/2013_Hyundai_Elantra_GLS_1.8L_4_Cyl._Sedan_(4_Door)/windshield_wiper_blade_front/replace_wiper_blades",
+     "kind": "how_to"
+    },
+    "S12": {
+     "title": "CarCareKiosk: high beam change, 2013 Elantra (replace both, do not touch glass)",
+     "url": "https://www.carcarekiosk.com/video/2013_Hyundai_Elantra_GLS_1.8L_4_Cyl._Sedan_(4_Door)/lights/highbeam",
+     "kind": "how_to"
+    },
+    "V1": {
+     "title": "TRQ video: air filter 2011-2016 Elantra (description: no tools)",
+     "url": "https://www.youtube.com/watch?v=YbC6F1keUNw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ video: cabin air filter 2011-2016 Elantra (description: pick tool)",
+     "url": "https://www.youtube.com/watch?v=Elbti6mEcjY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Virar video: battery (description: 10 mm wrench, 12 mm socket + extensions)",
+     "url": "https://www.youtube.com/watch?v=uyTMeH-XA-E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ video: front brakes (description tool list)",
+     "url": "https://www.youtube.com/watch?v=kyLv2G8fi1k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Auto Repair Guys video: spark plugs 2013 Elantra GLS",
+     "url": "https://www.youtube.com/watch?v=un9_T-vOZcs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Virar video: headlights (description: H11 low, H1 high, under 10 min)",
+     "url": "https://www.youtube.com/watch?v=5xBtbSde5Ig",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ video: oil change (description tool list)",
+     "url": "https://www.youtube.com/watch?v=CPsJrI_aTF8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Less4Spares video: wiper blades 2011-2012 Elantra (31 s)",
+     "url": "https://www.youtube.com/watch?v=AGgWlbVoSFU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "YbC6F1keUNw",
+      "title": "How to Replace Air Filter 2011-2016 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 19194,
+      "duration_s": 102,
+      "upload": "20221018",
+      "match": "Title and description: 2013 Elantra GLS 1.8L, covers 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: 102 s video, description lists no tools",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully latched, or the filter seated crooked",
+      "how_bad": "Unfiltered air gets in; re-seat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-3X000 (2013 Elantra, sedan and coupe) or equivalent",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2016 Elantra engine air filter",
+     "skip_if": "Almost never; this is one of the easiest jobs on the car.",
+     "note": "Part number checked for 2013; confirm with your VIN for other years."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Elbti6mEcjY",
+      "title": "How to Replace Cabin Air Filter 2011-2016 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 81364,
+      "duration_s": 235,
+      "upload": "20221025",
+      "match": "Title and description: 2013 Elantra GLS 1.8L, covers 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 4 min video, description lists a pick tool",
+     "risk": {
+      "level": "low",
+      "what": "Snapping glovebox tabs or installing the filter backwards",
+      "how_bad": "A cheap clip, or weak airflow until flipped",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Pick or small trim tool",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 97133-2H001, now 08790-2H000-A (2013 Elantra) or equivalent",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2016 Elantra cabin air filter",
+     "skip_if": "Almost never; skip DIY only if the glovebox is already broken.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "AGgWlbVoSFU",
+      "title": "Hyundai Elantra 2011 2012 - how to fit wiper blades",
+      "channel": "Less4Spares",
+      "views": 13575,
+      "duration_s": 31,
+      "upload": "20160729",
+      "match": "Title names 2011 2012 Elantra (5th gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V8: 31 s video; S11 says replace both at least yearly",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap back onto the glass",
+      "how_bad": "A cracked windshield, so hold the arm",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Driver 28 in, passenger 13 in (14 in on some listings); match your old blades",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Hook-type arm attachment",
+       "spec": "Hook (9x3)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 13 inch wiper blades Elantra",
+     "skip_if": "Almost never.",
+     "note": "Sources disagree on the passenger blade (13 vs 14 in). Measure your old one first."
+    },
+    "battery": {
+     "video": {
+      "id": "uyTMeH-XA-E",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Elantra (2011-2016)",
+      "channel": "Virar Automotive",
+      "views": 179254,
+      "duration_s": 206,
+      "upload": "20191022",
+      "match": "Title: 2011-2016 Elantra; description says 1.8L engine"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V3: 3.4 min video, 10 mm wrench and 12 mm socket",
+     "risk": {
+      "level": "medium",
+      "what": "Touching the wrench across both terminals, or losing radio and clock memory",
+      "how_bad": "Sparks or a reset radio; take the negative off first",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "V3"
+       ]
+      },
+      {
+       "t": "12 mm socket, ratchet and a couple of extensions",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L",
+       "spec": "Group 47 (H5), 650 CCA per Firestone; the video also says H5",
+       "src": [
+        "S6",
+        "V3"
+       ]
+      },
+      {
+       "p": "OE battery",
+       "spec": "Hyundai 37110-3X681",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 47 H5 battery",
+     "skip_if": "If the terminals are badly corroded or the car has an AGM battery, a shop is safer.",
+     "note": "Group size comes from a blocked-page search snippet plus the video description. 2.0L (GT, coupe) not confirmed; match the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "kyLv2G8fi1k",
+      "title": "How to Replace Front Brakes 2011-2016 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 112697,
+      "duration_s": 786,
+      "upload": "20221026",
+      "match": "Title and description: 2013 Elantra GLS 1.8L, covers 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V4: 13 min video, jack, caliper tools and a torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, missing brake grease, or a pedal not pumped before driving",
+      "how_bad": "Brake failure risk; do both sides and test slowly",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Sockets 14, 17 and 21 mm, 10 mm wrench, ratchet and extensions",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Floor jack, caliper compressor, pry bar, caliper hanger",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Torque wrench, brake grease, brake cleaner",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match to 1.8L front rotor; the video does pads and rotors",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2016 Elantra front brake pads",
+     "skip_if": "If you have never done brakes, or a bolt or caliper is seized, let a shop do it.",
+     "note": "Torque numbers left out: only the video states them (see dropped). Use the shop manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "un9_T-vOZcs",
+      "title": "HOW TO REPLACE SPARK PLUGS ON HYUNDAI ELANTRA 2011 2012 2013 2014 2015 2016",
+      "channel": "Auto Repair Guys",
+      "views": 483233,
+      "duration_s": 358,
+      "upload": "20180812",
+      "match": "Title lists 2011-2016; done on a 2013 Elantra GLS (1.8L)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V5: 6 min video; plugs sit under ignition coils",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the head",
+      "how_bad": "A damaged head can mean a four-figure repair",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, ratchet and extension",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench (shown in the video's recommended-products list)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (iridium)",
+       "spec": "Hyundai 18846-11060 (SILZKR6B11) or 18846-11070; which one fits the 1.8L vs 2.0L was not stated",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Plug gap, 1.8L",
+       "spec": "0.044 in (aggregator source; confirm on the plug box)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2016 Elantra 1.8L iridium spark plugs",
+     "skip_if": "If the plugs are original at 100K+ miles, a seized plug can strip the head.",
+     "note": "Plug torque left out: no written source found."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5xBtbSde5Ig",
+      "title": "How to Replace Headlight Bulbs - Hyundai Elantra (2011-2016)",
+      "channel": "Virar Automotive",
+      "views": 222221,
+      "duration_s": 502,
+      "upload": "20191101",
+      "match": "Title: 2011-2016 Elantra; halogen, separate low and high bulbs"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V6: 8 min video, description says under 10 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass with bare fingers, or a bulb not locked in",
+      "how_bad": "A bulb that burns out early or a loose light",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Hand reach only; maybe a screwdriver or trim tool for covers",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H11 halogen",
+       "src": [
+        "S8",
+        "V6"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "H1 halogen",
+       "src": [
+        "S8",
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "H11 H1 headlight bulb Elantra",
+     "skip_if": "If your car has factory HID headlights; those need a shop.",
+     "note": "Some higher trims had HID headlights, which are not H11."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "CPsJrI_aTF8",
+      "title": "How to Change Oil 2011-2016 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 111844,
+      "duration_s": 374,
+      "upload": "20221018",
+      "match": "Title and description: 2013 Elantra GLS 1.8L, covers 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: 6 min video, jack, 17 mm socket and filter wrench",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or leaving the old filter gasket stuck on",
+      "how_bad": "A stripped oil pan or a fast oil leak",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket and ratchet",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Oil filter wrench or socket",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Drain pan, floor jack, rags",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 1.8L",
+       "spec": "5W-20, about 4.2 qt",
+       "src": [
+        "S9",
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35503 (now 26300-35505)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2011-2016 Elantra oil filter",
+     "skip_if": "If you cannot get the car up safely, a quick-lube shop is cheap.",
+     "note": "Drain plug torque left out: only secondary spec sites and a forum gave it, and they disagree. Use the owner's manual. 2.0L is 5W-30 per Autofiles; confirm grade in the manual; capacity may not include the filter, so check the dipstick."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bracket/guide bolt and wheel nut torque",
+     "why": "Only in the video; NHTSA TSB scans could not be read"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plug torque",
+     "why": "no written source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "26 in / 16 in size",
+     "why": "belongs to 2017-2020 per fitment sources; not used"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque 25-33 lbf·ft",
+     "why": "Only a spec-aggregator site (YouCanic); forum quote differs; no manual/OEM source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 1,
+    "fixed": 4
+   }
+  },
+  "g6": {
+   "years": [
+    2017,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2018 Elantra spark plugs (MPI 18867-09095 / 18869-09095; TCI/GDI 18849-08080 / 18868-08115)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-elantra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2018 Elantra batteries (37110-F2620, 37110-A5100)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-elantra-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2018 Elantra oil filters (26300-35503 / 26300-35504)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-elantra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "WiperBladesUSA via Walmart: 2018 Elantra beam blades, 26 in driver / 16 in passenger",
+     "url": "https://www.walmart.com/ip/1456728701",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "TP Auto Repair: headlight bulb size for Hyundai Elantra (H7/H11 low, H1/9005 high; HID or LED on higher trims)",
+     "url": "https://tpautorepair.net/what-size-headlight-bulb-for-hyundai-elantra/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "YouCanIC: Elantra 2015-2019 oil specs (2.0L: 5W-20, 4.2 qt)",
+     "url": "https://www.youcanic.com/vehicles/hyundai/elantra/2015-2019-4/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter 2017/2018 Elantra (video + description, CA12057)",
+     "url": "https://www.youtube.com/watch?v=XUt2_yGCrPs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: cabin air filter 2017/2018 Elantra (video + description, CF12058)",
+     "url": "https://www.youtube.com/watch?v=Wd4vCm88ifA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: wiper blades 2017-2020 Elantra (video + description)",
+     "url": "https://www.youtube.com/watch?v=gMCWksA6-kA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery 2017/2018 Elantra (video + description: group H5/H6, 10 mm and 12 mm)",
+     "url": "https://www.youtube.com/watch?v=KFDGb3F1brQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2017-2020 Elantra (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=yxX9AowW7Jk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2017-2020 Elantra 2.0L (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=RzRMRfJzoRE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: headlight bulbs 2017-2018 Elantra (video + description)",
+     "url": "https://www.youtube.com/watch?v=F7qL0kxkdhw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2017-2020 Elantra 2.0L (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=Njf_O2sB-Ac",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XUt2_yGCrPs",
+      "title": "How to Replace Engine Air Filter - Hyundai Elantra (2017/2018)",
+      "channel": "Virar Automotive",
+      "views": 42132,
+      "duration_s": 212,
+      "upload": "20181030",
+      "match": "Title says 2017/2018 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V1: description says a 3-4 minute job with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Housing clips not fully latched, leaving a gap",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Part number CA12057 (the video's pick; check yours)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "2017-2020 Hyundai Elantra engine air filter",
+     "skip_if": "If the airbox clips are broken or the housing won't close, a shop can sort it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Wd4vCm88ifA",
+      "title": "Replace Cabin Air Filter - Hyundai Elantra (2017/2018)",
+      "channel": "Virar Automotive",
+      "views": 31758,
+      "duration_s": 240,
+      "upload": "20181104",
+      "match": "Title says 2017/2018 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: description says under 3.5 minutes, filter sits behind the glovebox",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox stoppers or cover tabs",
+      "how_bad": "A cheap plastic clip",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Part number CF12058 (the video's pick; check yours)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "2017-2020 Hyundai Elantra cabin air filter",
+     "skip_if": "If the glovebox won't drop or the cover tabs snap, let a shop do it.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "gMCWksA6-kA",
+      "title": "How to Replace Wiper Blades 2017-2020 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 45167,
+      "duration_s": 92,
+      "upload": "20240816",
+      "match": "Title says 2017-2020 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 92 s video, description says no tools needed",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap back onto the glass",
+      "how_bad": "Can crack the windshield; rest a towel under the arm",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, sedan",
+       "spec": "26 in driver, 16 in passenger",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Almost never. Elantra GT hatchbacks also have a rear blade, so check which you have.",
+     "note": "Sizes come from a retailer listing for the 2018 sedan; confirm on your car."
+    },
+    "battery": {
+     "video": {
+      "id": "KFDGb3F1brQ",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Elantra (2017 / 2018)",
+      "channel": "Virar Automotive",
+      "views": 108693,
+      "duration_s": 286,
+      "upload": "20190429",
+      "match": "Title says 2017/2018 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 4.8 min video; description lists a 10 mm wrench and a 12 mm socket with extensions",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a wrench between the terminals, or losing radio and clock memory",
+      "how_bad": "Sparks or a blown fuse; radio and clock reset",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "12 mm socket, ratchet, extensions",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 or H5 (video description lists both; check the label on yours)",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "p": "Hyundai battery (2018, DOHC)",
+       "spec": "37110-F2620 or 37110-A5100",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are corroded solid or the car has start-stop, have a shop do it.",
+     "note": "Group size comes only from a video description; no maker page loaded."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "yxX9AowW7Jk",
+      "title": "How to Replace Front Brakes 2017-2020 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 32203,
+      "duration_s": 1154,
+      "upload": "20250912",
+      "match": "Title says 2017-2020 Elantra"
+     },
+     "video_note": "Video is 19 min and also swaps rotors.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 19 min video for pads and rotors; needs a jack, stands and a torque wrench",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts, pistons not retracted, or dirty parts",
+      "how_bad": "Brake failure or grinding; a shop must redo it",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm and 21 mm sockets, ratchet",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner, brake grease, bore brush",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Fit varies by trim; confirm on your car",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2017-2020 Hyundai Elantra front brake pads",
+     "skip_if": "If you have never done brakes, or the caliper bolts are stuck, a shop is the safer call.",
+     "note": "Torque figures left out: no written source. Use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "RzRMRfJzoRE",
+      "title": "How to Replace Spark Plugs 2017-2020 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 35798,
+      "duration_s": 390,
+      "upload": "20250915",
+      "match": "Title says 2017-2020 Elantra; shows the 2.0L"
+     },
+     "video_note": "Video is the 2.0L. The 1.4T and 1.6T turbos differ.",
+     "difficulty": 2,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: 6.5 min video; tools listed are sockets, extensions and a plug socket",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a coil connector",
+      "how_bad": "A stripped head is a costly repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 16 mm sockets, ratchet, extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Spark plug socket",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2018 non-turbo (MPI)",
+       "spec": "Hyundai 18867-09095 or 18869-09095",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2018 turbo (TCI/GDI)",
+       "spec": "Hyundai 18849-08080 or 18868-08115",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "2017-2020 Hyundai Elantra spark plugs",
+     "skip_if": "If the plugs haven't been out in 100K+ miles, a seized plug can strip the head.",
+     "note": "The page labels engines only as MPI and TCI/GDI; match yours by engine. Gap not listed (sources conflict)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "F7qL0kxkdhw",
+      "title": "How to Replace Headlight Bulbs - Hyundai Elantra (2017-2018)",
+      "channel": "Virar Automotive",
+      "views": 391217,
+      "duration_s": 340,
+      "upload": "20190409",
+      "match": "Title says 2017-2018 Elantra"
+     },
+     "video_note": "Halogen trims only.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V7: description says under 10 minutes, with separate low and high beam bulbs",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a halogen bulb",
+      "how_bad": "The bulb fails early",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools listed in the description",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Halogen bulbs",
+       "spec": "Video lists 9005 and H7; another source says H7 or H11 low, H1 or 9005 high. Match your old bulb.",
+       "src": [
+        "V7",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Hyundai Elantra headlight bulb",
+     "skip_if": "If your trim has HID or LED headlights, a shop or dealer should do it.",
+     "note": "Bulb types differ between sources. Some trims have non-serviceable LED or HID units."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Njf_O2sB-Ac",
+      "title": "How to Change Engine Oil 2017-2020 Hyundai Elantra",
+      "channel": "TRQ",
+      "views": 119673,
+      "duration_s": 322,
+      "upload": "20230928",
+      "match": "Title says 2017-2020 Elantra; shows the 2.0L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 5.4 min video; needs a 17 mm socket, jack and jack stands",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter, or an over-tight drain plug",
+      "how_bad": "Oil leak or engine damage; a stripped pan is costly",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket, ratchet",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Jack, jack stands, wheel chocks",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.0L",
+       "spec": "5W-20, about 4.2 qt (one reference; check the manual)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2018)",
+       "spec": "Hyundai 26300-35504 (26300-35503 is listed as replaced by 26300-35505)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "Hyundai Elantra 26300-35504 oil filter",
+     "skip_if": "If you can't get the car safely on stands, use a quick-lube or shop.",
+     "note": "Drain plug torque left out: only an aggregator gave it."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque",
+     "why": "video only, no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Drain plug torque; 1.4T/1.6T oil capacity",
+     "why": "only aggregator or no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap and torque",
+     "why": "sources conflict (0.032 vs 0.039-0.043 in)"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part number",
+     "why": "parts page did not load"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g7": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2021 Elantra spark plugs (18871-11075 MPI; 18868-08095; 18875-08085)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-elantra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2021 Elantra engine air filter (28113-AA100 MPI/TCI; 28113-BY100 GDI)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-elantra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2021 Elantra cabin air filter (97133-L1000; L1C79-AC000 N Line)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-elantra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2021 Elantra oil filters (26350-2J001 MPI)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-elantra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2021 Elantra batteries (37110-F0720, 37110-3Q700 etc.)",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-elantra-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Autofiles: 2021 Elantra 2.0L battery list (H5-AGM 680 CCA, 47H5 650 CCA); retailer reference, one source, page has a model/engine labelling error",
+     "url": "https://autofiles.com/battery-size/hyundai/elantra/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Hyundai CN7 owner manual 2025: capacities (2.0 = 4.54 US qt 0W-20; 1.6T = 5.07 qt 0W-20)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/CN7/2025/en_GN/id8a19b15b80e.html",
+     "kind": "honda"
+    },
+    "S8": {
+     "title": "CARiD: 2021 Elantra wiper set 24 in and 18 in (read from search excerpt)",
+     "url": "https://CARiD.com/2021-hyundai-elantra-wipers-washers/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Autofiles: 2021 Elantra bulb size, high and low beam 9005 (read from search excerpt; retailer reference)",
+     "url": "https://autofiles.com/bulb-size/hyundai/elantra/2021/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Hyundai owner manual: front lamp section (halogen bulbs hold pressurized gas, wear eye protection; manual page not Elantra-specific)",
+     "url": "https://ownersmanual.hyundai.com/full_webhelp/AXEV/2025/en_GN/idc215c53b49d.html",
+     "kind": "honda"
+    },
+    "V1": {
+     "title": "How It's Fixed: 2021-2025 Elantra engine air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=hbVcvibd-C8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive: 2021-2023 Elantra cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=UIe5csPES0Y",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "G Money Saver: 2021 Elantra SEL wiper blades (video + description: 24 in / 18 in)",
+     "url": "https://www.youtube.com/watch?v=hNX1_O3P01w",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Reginald Wagner: 2022 Elantra N Line battery (video)",
+     "url": "https://www.youtube.com/watch?v=BgBMcO3TL28",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Brake X: front brake pads 2021-2025 Elantra (video + description)",
+     "url": "https://www.youtube.com/watch?v=4lxudHV6oek",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2021-2024 Elantra G2.0L spark plugs and coils (video + description)",
+     "url": "https://www.youtube.com/watch?v=kccUGRHzN7c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Anthony Nastasi: 2021 Elantra headlight bulb (video, no description)",
+     "url": "https://www.youtube.com/watch?v=M6MhvaeCmGU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Suburban Redneck Garage: 2022 Elantra 2.0L oil change, cartridge filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=OWXHRntqtnM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hbVcvibd-C8",
+      "title": "DIY 2021-2025 Hyundai Elantra Air Filter Replacement | How To Replace Elantra Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 19528,
+      "duration_s": 167,
+      "upload": "20250902",
+      "match": "Title and description say 2021-2025 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: the video does it in under 3 minutes; no tools stated in the description.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut",
+      "how_bad": "Dirty air gets in; reclip it",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Check the video; no tools listed in its description",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (listings by fuel system, not displacement)",
+       "spec": "Hyundai 28113-AA100 (listed MPI and TCI/GDI); 28113-BY100 (listed GDI); confirm by VIN",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-AA100 engine air filter",
+     "skip_if": "If the airbox clips are broken or the filter is oily, have a shop look.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "UIe5csPES0Y",
+      "title": "2021 - 2023 Hyundai Elantra Cabin Air filter Replacement - How To Replace Change AC Filter Location",
+      "channel": "PYR Automotive",
+      "views": 48878,
+      "duration_s": 133,
+      "upload": "20240206",
+      "match": "Title says 2021-2023 Elantra; filter sits behind the glovebox"
+     },
+     "video_note": "Video covers 2021-2023; the 2024-25 facelift glovebox may differ slightly.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V2: the video takes about 2 minutes; filter is behind the glovebox.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox stops or installing the filter backwards",
+      "how_bad": "A cracked clip; reinstall it",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown (glovebox access)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 97133-L1000 (N Line: L1C79-AC000)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "97133-L1000 cabin air filter",
+     "skip_if": "If the glovebox clips are broken, a shop can fix it fast.",
+     "note": "Video text: change every 10,000-15,000 miles or yearly (V2)."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hNX1_O3P01w",
+      "title": "2021 Hyundai Elantra SEL Wiper Blades Replacement | Tutorial How to Video",
+      "channel": "G Money Saver",
+      "views": 10901,
+      "duration_s": 626,
+      "upload": "20240504",
+      "match": "Title says 2021 Elantra SEL"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video shows a no-tool swap; warns to raise arms the right way.",
+     "risk": {
+      "level": "low",
+      "what": "Bending the arm forward and scratching the hood",
+      "how_bad": "Paint scratches; $100+ to fix",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, driver / passenger",
+       "spec": "24 in / 18 in",
+       "src": [
+        "S8",
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "If the wiper arm is bent or the motor is slow, see a shop.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "BgBMcO3TL28",
+      "title": "How to change the battery in a 2022 Hyundai Elantra N-Line",
+      "channel": "Reginald Wagner",
+      "views": 15059,
+      "duration_s": 202,
+      "upload": "20241230",
+      "match": "Title says 2022 Elantra N-Line (same generation)"
+     },
+     "video_note": "N-Line video; base 2.0 L layout is likely the same but not confirmed.",
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "V4: the video takes about 3 minutes edited; hand tools needed (sizes not sourced).",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and trip settings reset after the swap",
+      "how_bad": "Re-enter presets; a wrong battery shortens life",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic wrenches (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, gas 2.0 L (MPI listing)",
+       "spec": "Group 47 / H5 per one retailer reference; Hyundai 37110-F0720 listed; check old battery label (AGM vs flooded)",
+       "src": [
+        "S6",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 47 H5 battery",
+     "skip_if": "If you are unsure of the battery type or the car has a battery sensor, a shop is safer.",
+     "note": "Group size comes from a single retailer reference; verify against the battery in the car."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "4lxudHV6oek",
+      "title": "How to Replace Front Brake Pads on a 2021-2025 Hyundai Elantra | BRAKE-X Alpha Pads & Aegis Rotors",
+      "channel": "Brake X",
+      "views": 17713,
+      "duration_s": 528,
+      "upload": "20250705",
+      "match": "Title says 2021-2025 Elantra"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: the video is about 9 minutes with caliper off, clips, grease and a piston tool.",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the grease, clips or wheel torque",
+      "how_bad": "Noise or reduced braking; get it rechecked",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Caliper piston tool, grease, jack and stands, torque wrench (shown in video)",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Match by VIN; no part number sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2021 Hyundai Elantra front brake pads",
+     "skip_if": "If a bolt is seized or the pedal feels soft, let a shop do it.",
+     "note": "Torque specs not given: no written source found."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kccUGRHzN7c",
+      "title": "2021-2024 HYUNDAI ELANTRA G2.0L Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 12410,
+      "duration_s": 557,
+      "upload": "20250109",
+      "match": "Title says 2021-2024 Elantra G2.0L"
+     },
+     "video_note": "Video is 2.0 L (shown on a 2024 SE); the 1.6 T uses a different plug.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V6: the video is about 9 minutes with coil removal; dielectric and anti-seize listed.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the head",
+      "how_bad": "Costly head repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket, 5/8 in spark plug socket, ratchet with extension",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease and anti-seize (listed in video supply list)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.0 L (MPI), qty 4",
+       "spec": "Hyundai 18871-11075 iridium, listed MPI",
+       "src": [
+        "S1",
+        "V6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 1.6 T (listing label TCI/GDI)",
+       "spec": "Hyundai 18875-08085 listed TCI/GDI; page names no engine size, confirm by VIN",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "18871-11075 spark plugs",
+     "skip_if": "If plugs have never been out or the engine is a 1.6 T, a shop is safer.",
+     "note": "Torque and gap not sourced; use the repair manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "M6MhvaeCmGU",
+      "title": "2021 Elantra head light bulb replacement",
+      "channel": "Anthony Nastasi",
+      "views": 1639,
+      "duration_s": 430,
+      "upload": "20260214",
+      "match": "Title says 2021 Elantra"
+     },
+     "video_note": "Video has no description; trim not stated.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: the video runs about 7 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass or a loose connector",
+      "how_bad": "Short bulb life; recheck the plug",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves; no tools sourced",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "Bulb type not confirmed (one retailer says 9005); check owner's manual or old bulb",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "2021 Hyundai Elantra headlight bulb",
+     "skip_if": "Many trims have LED headlights with no bulb; if so, see a dealer.",
+     "note": "Some trims use LED units with no bulb; bulb type not confirmed by Hyundai or a parts maker."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OWXHRntqtnM",
+      "title": "How to change oil 2022 Hyundai Elantra 2.0L (With cartridge filter)",
+      "channel": "Suburban Redneck Garage",
+      "views": 86452,
+      "duration_s": 311,
+      "upload": "20221104",
+      "match": "Title says 2022 Elantra 2.0L"
+     },
+     "video_note": "2.0 L only; filter is a pricey cartridge from Hyundai.",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: the video is about 5 minutes with a cartridge filter, in a shop setting.",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening the drain plug or cap",
+      "how_bad": "Stripped pan or leak; $100+",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, drain pan, socket set, filter cap wrench (typical)",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.0 L",
+       "spec": "0W-20 API SN PLUS/SP or ILSAC GF-6, 4.54 US qt (2025 manual)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Engine oil, 1.6 T",
+       "spec": "0W-20, 5.07 US qt (2025 manual)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.0 L",
+       "spec": "Hyundai 26350-2J001",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26350-2J001 oil filter 0W-20",
+     "skip_if": "If you cannot get the car up safely, a quick-lube shop is fine.",
+     "note": "Drain plug torque not sourced."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (drain plug, caliper, plug, wheel)",
+     "why": "no non-video written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Pad part numbers",
+     "why": "no source page loaded"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Hyundai wiper part sizes",
+     "why": "retailer page gave no lengths"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "9005 high/low bulb size",
+     "why": "single retailer page, page quality doubtful; softened to 'confirm'"
+    },
+    {
+     "job": "battery",
+     "fact": "AGM 680 CCA as the standard battery",
+     "why": "single retailer reference; construction not verified"
+    },
+    {
+     "job": "battery",
+     "fact": "Hybrid battery differs; battery sensor",
+     "why": "no source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 8
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

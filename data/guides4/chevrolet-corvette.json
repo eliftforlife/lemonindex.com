@@ -1,0 +1,3207 @@
+{
+ "model": "chevrolet-corvette",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g8",
+   "label": "8th generation (C8)",
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Chevrolet Corvette (C8) overview",
+     "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "2020 Chevrolet Corvette review and trims (Cars.com)",
+     "url": "https://www.cars.com/research/chevrolet-corvette-2020/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2022 Chevrolet Corvette trims and owner ratings (Cars.com)",
+     "url": "https://www.cars.com/research/chevrolet-corvette-2022/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "NHTSA recalls, 2020 Corvette",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2020",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls, 2021 Corvette",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2021",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls, 2022 Corvette",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2022",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2024 Corvette",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2024",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2023 Corvette",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2023",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "EPA fueleconomy.gov 2020 Corvette",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=42459",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "EPA fueleconomy.gov 2025 Corvette",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48477",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "NHTSA safety ratings, 2021 Corvette",
+     "url": "https://api.nhtsa.gov/SafetyRatings/VehicleId/15293",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "1LT",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L V8"
+     ],
+     "adds": [
+      "Base trim",
+      "8-speed dual-clutch",
+      "Z51 optional"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "2LT",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L V8"
+     ],
+     "adds": [
+      "Above 1LT"
+     ],
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "name": "3LT",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L V8"
+     ],
+     "adds": [
+      "Top Stingray trim"
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "name": "Z51 package",
+     "years": [
+      2020,
+      2025
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L V8"
+     ],
+     "adds": [
+      "Summer tires",
+      "Bigger brakes",
+      "Limited-slip diff",
+      "Performance exhaust"
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Z51 package",
+     "line": "Adds summer tires, bigger brakes, a limited-slip differential and performance exhaust for $5,000 new",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "2LT or 3LT",
+     "line": "The 1LT has no blind-spot monitoring or rear cross-traffic alert, and they can't be added",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 2,
+    "bodies": [
+     "coupe",
+     "convertible"
+    ],
+    "cargo_cuft": {
+     "coupe": 13
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "coupe": 182.3
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in our sources for this car",
+    "awd": false,
+    "latch": "Two seats only, no rear seat",
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Chevrolet's maintenance schedule and the car's oil life monitor in the owner's manual; no schedule document could be opened.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Front trunk lid could stay unlatched and open at speed",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Check the recall was done; the fix is a software update that limits speed with the lid unlatched",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Front trunk release could stop working, trapping a person",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Confirm the software update was applied",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Driver seat belt retractor may not lock in a crash",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Ask for proof of the free dealer replacement",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Brake boost module could lose communication",
+      "years": [
+       2020,
+       2020
+      ],
+      "engines": [],
+      "watch_for": "Loss of brake assist; dealer replaces the module free",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Rear half-shafts may be missing ball bearings",
+      "years": [
+       2021,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Loss of drive power; dealer replaces the half-shafts free",
+      "src": [
+       "S5",
+       "S6"
+      ]
+     },
+     {
+      "what": "Air bag warning light could show inconsistently",
+      "years": [
+       2021,
+       2021
+      ],
+      "engines": [],
+      "watch_for": "Free software update, dealer or over the air",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Seat belt retractors may lock in the stowed position",
+      "years": [
+       2024,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Belt cannot be pulled out; check the recall status",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Fuel can spill into the filler pocket near the radiator fan",
+      "years": [
+       2023,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Fire risk when refueling; check the recall (25V536) was done",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "2020 MotorTrend Car of the Year",
+     "years": [
+      2020,
+      2020
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Car and Driver 10Best for 2025",
+     "years": [
+      2025,
+      2025
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Refined ride and a smooth, quick dual-clutch even on the base suspension",
+     "years": [
+      2020,
+      2025
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "EPA 27 mpg highway on the 2020 car",
+     "years": [
+      2020,
+      2020
+     ],
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "line": "Strong value next to European mid-engine rivals",
+     "years": [
+      2020,
+      2025
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, oil spec and capacity, plugs, coolant, DCT fluid",
+     "why": "Chevrolet owner's manual returned 403"
+    },
+    {
+     "fact": "Dual-clutch / cam drive type",
+     "why": "no source opened (Wikipedia says 8-speed Tremec DCT; engine is pushrod, not verified)"
+    },
+    {
+     "fact": "Separate front and rear trunk volume",
+     "why": "only a combined 13 cu ft in a reference source"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "no source"
+    },
+    {
+     "fact": "Official Chevrolet specs and press kit",
+     "why": "chevrolet.com and media.chevrolet.com returned 403"
+    },
+    {
+     "fact": "Car and Driver, MotorTrend, Edmunds reviews",
+     "why": "blocked or 403"
+    },
+    {
+     "fact": "IIHS crash rating",
+     "why": "IIHS page 404, not tested"
+    },
+    {
+     "fact": "Z06 (2023+), E-Ray (2024+), ZR1 (2025) variants",
+     "why": "different engines and mileage; out of scope for the Stingray page"
+    },
+    {
+     "fact": "Dealer MSRP by year",
+     "why": "only Wikipedia base prices; not shown, mid-year changes and destination fee unverified"
+    },
+    {
+     "fact": "Known DCT and software complaints",
+     "why": "Cars.com says owners report them but no sourced details"
+    },
+    {
+     "fact": "EPA mpg for 2021-2024 model years",
+     "why": "only 2020 and 2025 pages checked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g7",
+   "label": "7th generation (C7)",
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Chevrolet Corvette (C7) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "2016 Chevrolet Corvette research page (Cars.com)",
+     "url": "https://www.cars.com/research/chevrolet-corvette-2016/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "NHTSA recalls 2014 Corvette (14V377, 14V342, 14V299, 16V651, 17V437)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2014",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls 2015 Corvette (14V570, 14V568, 15V031)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2015",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls 2017 Corvette (19V086 power steering)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2017",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "NHTSA recalls 2019 Corvette (18V360 air bag module)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2019",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls 2018 Corvette (25V175 power steering)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2018",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Stingray (1LT / 2LT / 3LT)",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L LT1 V8, 455 hp (460 hp with sport exhaust)"
+     ],
+     "adds": [
+      "Base trim",
+      "LT1 V8",
+      "7-speed manual or automatic",
+      "LT numbers = equipment levels"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Stingray Z51",
+     "years": [
+      2014,
+      2019
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L LT1 V8, 455 hp (460 hp with sport exhaust)"
+     ],
+     "adds": [
+      "Performance package",
+      "Handling and track upgrades"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Z06 (1LZ / 2LZ / 3LZ)",
+     "years": [
+      2015,
+      2019
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L supercharged LT4 V8, 650 hp"
+     ],
+     "adds": [
+      "650 hp supercharged V8",
+      "Optional Z07 package"
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "name": "Grand Sport",
+     "years": [
+      2017,
+      2019
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L LT1 V8, 455 hp (460 hp with sport exhaust)"
+     ],
+     "adds": [
+      "Optional Z07 package",
+      "Collector Edition available"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "ZR1",
+     "years": [
+      2019,
+      2019
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L supercharged LT5 V8, 755 hp"
+     ],
+     "adds": [
+      "755 hp",
+      "Optional ZTK package"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Stingray Z51",
+     "line": "Adds the performance package; Cars.com lists Z51 handling as a strength and its ride as a weakness (firmer)",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "pick": "Automatic",
+     "line": "The 8-speed automatic (2015 on) is called refined with quick shifts, making it an easier daily car",
+     "src": [
+      "S2",
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 2,
+    "bodies": [
+     "coupe",
+     "convertible"
+    ],
+    "cargo_cuft": {
+     "coupe": 15,
+     "convertible": 10
+    },
+    "rear_legroom_in": {},
+    "length_in": {
+     "coupe": 176.9
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found; two-seat sports car",
+    "awd": null,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S2"
+     ],
+     "cargo_cuft": [
+      "S2"
+     ],
+     "length_in": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow GM's Oil Life System and the maintenance schedule in the owner's manual (not opened: manual site blocked)",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Front air bags may not deploy (software)",
+      "years": [
+       2014,
+       2017
+      ],
+      "engines": [],
+      "watch_for": "Check recalls 16V651 and 17V437 were both done",
+      "src": [
+       "S3",
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Rear shock absorber welds (2014 build dates)",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Handling changes suddenly; recall 14V377, built Feb 12 to Mar 14, 2014",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Rear toe link ball joint under-tightened",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Loss of stability or steering control; recall 15V031, built Sep 26 to Oct 2, 2014",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Parking brake cable engagement",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Car may roll on a steep slope; recall 14V568, built Aug 20 to Sep 4, 2014",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Driver air bag module can fracture",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V570, built Aug 20 to 27, 2014",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Electric power steering assist may fail",
+      "years": [
+       2016,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Heavy steering at low speed; recalls 19V086 and 25V175 (2016-2018 Corvettes)",
+      "src": [
+       "S5",
+       "S7"
+      ]
+     },
+     {
+      "what": "Air bag control module fault",
+      "years": [
+       2019,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Hard braking or acceleration can fault it; recall 18V360",
+      "src": [
+       "S6"
+      ]
+     },
+     {
+      "what": "Air bag sensing module may short internally",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V299, built Apr 23 to 25, 2014",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Optional sport seats fail child side-air-bag injury spec",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Recall 14V342, built Nov 20, 2013 to Mar 25, 2014; unbelted young child neck-injury risk",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "Automobile Magazine Automobile of the Year 2014",
+     "years": [
+      2014
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Car and Driver 10Best in 2014, 2015, 2017, 2018 and 2019",
+     "years": [
+      2014,
+      2019
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Reviewers praise strong acceleration and a comfortable base suspension",
+     "years": [
+      2016
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Engine oil spec, capacity and service intervals",
+     "why": "Chevrolet media and owner's manual sites returned 403; search budget used up"
+    },
+    {
+     "fact": "Cam drive type (chain/belt)",
+     "why": "no source opened"
+    },
+    {
+     "fact": "Rear legroom, LATCH",
+     "why": "two-seater; no source"
+    },
+    {
+     "fact": "Drive wheels (awd flag)",
+     "why": "not stated in sources opened"
+    },
+    {
+     "fact": "IIHS / NHTSA crash ratings",
+     "why": "Cars.com says not crash-tested; IIHS page 404"
+    },
+    {
+     "fact": "Flywheel issue 2015-2016 mentioned by Cars.com",
+     "why": "only a headline mention; no NHTSA recall found"
+    },
+    {
+     "fact": "Z06 overheating and 8L90 transmission complaints",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  {
+   "gen": "g6",
+   "label": "6th generation (C6)",
+   "years": [
+    2005,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Chevrolet Corvette (C6) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "fueleconomy.gov 2009 Corvette 6.2 L manual",
+     "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=25201",
+     "kind": "gov"
+    },
+    "S3": {
+     "title": "fueleconomy.gov 2009 Corvette list (6.2 L, 7.0 L, supercharged)",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2009&year2=2009&make=Chevrolet&baseModel=Corvette&srchtyp=ymm",
+     "kind": "gov"
+    },
+    "S4": {
+     "title": "NHTSA safety ratings 2008 Corvette",
+     "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2008/make/Chevrolet/model/Corvette",
+     "kind": "gov"
+    },
+    "S5": {
+     "title": "NHTSA complaints 2008 Corvette",
+     "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=chevrolet&model=corvette&modelYear=2008",
+     "kind": "gov"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base coupe / convertible",
+     "years": [
+      2005,
+      2013
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.0 L V8 LS2 (2005-07)",
+      "6.2 L V8 LS3 (2008-13)"
+     ],
+     "adds": [
+      "400 hp LS2",
+      "430 hp LS3 from 2008",
+      "Optional exhaust valve: 436 hp"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Z51 package",
+     "years": [
+      2005,
+      2013
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "Same as base"
+     ],
+     "adds": [
+      "Stiffer suspension",
+      "Larger brakes",
+      "Trans oil cooler"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Grand Sport",
+     "years": [
+      2010,
+      2013
+     ],
+     "body": [
+      "coupe",
+      "convertible"
+     ],
+     "engines": [
+      "6.2 L V8 LS3"
+     ],
+     "adds": [
+      "Z06 brakes",
+      "Wide Z06-style body",
+      "Stiffer springs and bars",
+      "Forged wheels"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Z06",
+     "years": [
+      2006,
+      2013
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "7.0 L V8 LS7"
+     ],
+     "adds": [
+      "505 hp",
+      "Dry sump oiling",
+      "Titanium rods",
+      "Aluminum frame lighter car"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "ZR1",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "6.2 L supercharged V8 LS9"
+     ],
+     "adds": [
+      "638 hp",
+      "Carbon roof and hood",
+      "Carbon-ceramic brakes",
+      "Magnetic ride control"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Grand Sport",
+     "line": "Gets the Z06 brakes and wide body with the cheaper 430 hp LS3",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 2,
+    "bodies": [
+     "coupe",
+     "convertible"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {
+     "coupe": 174.6
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found; a two-seat sports car",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow Chevrolet's maintenance schedule in the owner's manual; the Oil Life Monitor sets oil changes.",
+    "cam_drive": [
+     {
+      "engine": "6.0 L / 6.2 L / 7.0 L V8",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Pushrod V8s with no timing belt",
+      "src": []
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Gasoline smell and fuel leaks at the pump module",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "NHTSA complaints name fuel odor, and leaks from the tank-top pump module or sending unit",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Hard to shift out of Park",
+      "years": [
+       2008,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "NHTSA owner complaints describe the lever not releasing from Park",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "ZR1 did 0-60 mph in 3.3 seconds in a Motor Trend test",
+     "years": [
+      2009,
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "C6.R race car won ALMS GT1 titles and the 2011 Le Mans GTE-Pro class",
+     "years": [
+      2005,
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume and rear legroom",
+     "why": "no source found; two-seat car"
+    },
+    {
+     "fact": "Service intervals and fluid specs",
+     "why": "no owner's manual or schedule loaded"
+    },
+    {
+     "fact": "Oil spec and capacity",
+     "why": "no maker source loaded"
+    },
+    {
+     "fact": "NHTSA recall list by campaign",
+     "why": "recall API returned an error"
+    },
+    {
+     "fact": "Z06 valve guide and LS7 known issues",
+     "why": "no source found; web search was unavailable"
+    },
+    {
+     "fact": "Crash ratings",
+     "why": "NHTSA and fueleconomy.gov show no frontal, side or rollover rating for the C6"
+    },
+    {
+     "fact": "Z06/ZR1 length 175.6 in",
+     "why": "only on Wikipedia; coupe 174.6 in used as the base figure"
+    },
+    {
+     "fact": "Complaint counts beyond the first ~125 of 589 records",
+     "why": "response truncated"
+    },
+    {
+     "fact": "Trim price premiums and Z51 end year",
+     "why": "no pricing source; Z51 end year taken from the Grand Sport replacing it"
+    },
+    {
+     "fact": "Z51 ended 2009 / Grand Sport replaced Z51",
+     "why": "Wikipedia gives no end year and only loosely says Grand Sport replaced it; Z51 left as base-model option for the whole generation, claim removed"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation (C5)",
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "Chevrolet Corvette (C5) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5)",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "NHTSA recalls: 2002 Chevrolet Corvette (campaign 04V060)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2002",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls: 2004 Chevrolet Corvette (04V060, 04V273)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2004",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "NHTSA recalls: 2000 Chevrolet Corvette (00V111, 04V060)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=corvette&modelYear=2000",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "EPA fuel economy: 2002 Corvette",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2002&year2=2002&make=Chevrolet&baseModel=Corvette&srchtyp=ymm",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Coupe",
+     "years": [
+      2000,
+      2004
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "5.7 L V8 (LS1)"
+     ],
+     "adds": [
+      "Fastback body",
+      "345 hp in 2000, 350 hp from 2001"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Convertible",
+     "years": [
+      2000,
+      2004
+     ],
+     "body": [
+      "convertible"
+     ],
+     "engines": [
+      "5.7 L V8 (LS1)"
+     ],
+     "adds": [
+      "Open-top body"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Hardtop",
+     "years": [
+      2000,
+      2004
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "5.7 L V8 (LS1)"
+     ],
+     "adds": [
+      "Fixed roof",
+      "Most rigid C5 body"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Z06",
+     "years": [
+      2001,
+      2004
+     ],
+     "body": [
+      "coupe"
+     ],
+     "engines": [
+      "5.7 L V8 (LS6)"
+     ],
+     "adds": [
+      "385 hp, 405 hp from 2002",
+      "Manual only",
+      "Lighter, stiffer"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Z06",
+     "line": "The fastest C5: 405 hp from 2002, manual only, but watch 2002-2003 valve springs",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": null,
+    "bodies": [
+     "coupe",
+     "convertible"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {
+     "coupe": 179.7
+    },
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in sources we could open",
+    "awd": false,
+    "latch": null,
+    "src": {
+     "length_in": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maintenance schedule in the GM owner's manual (we could not open the manual)",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Steering column lock can lock while driving",
+      "years": [
+       2000,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Column may fail to unlock at start, or lock while driving; ask if recall 04V060 was done (remedy varies by transmission)",
+      "src": [
+       "S2",
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "what": "Lower control arm ball stud nut and washer",
+      "years": [
+       2004,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Wrong-material washers can fracture; dealers inspect and torque-test (recall 04V273)",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Front lap belt webbing can jam",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Belt twists in the retractor; recall 00V111 installs inserts",
+      "src": [
+       "S4"
+      ]
+     },
+     {
+      "what": "Z06 valve spring failures",
+      "years": [
+       2002,
+       2003
+      ],
+      "engines": [
+       "5.7 L V8 (LS6)"
+      ],
+      "watch_for": "Late 2002 to mid-2003 Z06s; ask if the springs were replaced",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Hazard switch and fuel level sensor faults",
+      "years": [
+       2000,
+       2004
+      ],
+      "engines": [],
+      "watch_for": "Hazard switch failing; wrong fuel gauge readings from sensor deposits",
+      "src": [
+       "S1"
+      ]
+     },
+     {
+      "what": "Electronic braking control module (EBCM)",
+      "years": [
+       2000,
+       2000
+      ],
+      "engines": [],
+      "watch_for": "Pre-2001 units are no longer made and must be replaced",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "C5-R won its class at Le Mans in 2001, 2002 and 2004",
+     "years": [
+      2001,
+      2004
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Z06 reached 0-60 mph in about 3.9 seconds in a test",
+     "years": [
+      2002,
+      2004
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Hydroformed frame and rear transaxle give 50-50 weight balance",
+     "years": [
+      2000,
+      2004
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "GM owner's manual maintenance schedule, oil spec, coolant, spark plug interval",
+     "why": "chevrolet.com manual PDF returned 403; search budget used up"
+    },
+    {
+     "fact": "Timing chain vs belt (LS1/LS6)",
+     "why": "no opened source states it"
+    },
+    {
+     "fact": "Seats, cargo volume, rear legroom, LATCH, tow rating",
+     "why": "no spec sheet opened; NHTSA site 403"
+    },
+    {
+     "fact": "NHTSA and IIHS crash ratings",
+     "why": "NHTSA site 403, API vehicle returned no ratings, IIHS 404"
+    },
+    {
+     "fact": "Trim-level price premiums and review verdicts",
+     "why": "no review source opened"
+    },
+    {
+     "fact": "EPA mpg 2002: manual 17/26, automatic 16/23 (fueleconomy.gov)",
+     "why": "no schema field; fetched but not placed"
+    },
+    {
+     "fact": "Wikipedia's 'EBCM pre-2001' and valve spring notes",
+     "why": "reference-only source, no better one found; shown as watch-fors"
+    },
+    {
+     "fact": "Hardtop 'lightest base body' and 'soft top' wording",
+     "why": "Wikipedia gives hardtop as most rigid (1,439 vs 1,472 kg coupe) and does not describe the soft top; reworded"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 3
+   }
+  }
+ ],
+ "diy": {
+  "g5": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S2": {
+     "title": "Endless Money Pits: Air Filter Replacement, C5 Corvette 1997-2004",
+     "url": "https://www.youtube.com/watch?v=st54sc1uMrQ",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "Endless Money Pits: Brake Pads and Rotors, tool sizes, C5 Corvette 1997-2004 (description tool list)",
+     "url": "https://www.youtube.com/watch?v=TH4qfSP0I1A",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "Endless Money Pits: Spark Plug Change and Wires, C5 Corvette 1997-2004 (description tool list)",
+     "url": "https://www.youtube.com/watch?v=y6M8wEBd_bc",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "imjustme2131: C5 Corvette headlight bulb replacement",
+     "url": "https://www.youtube.com/watch?v=EbFtDRf3XQs",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "YellowVette04: C5 Corvette Oil Change (rear raised higher; drain plug at front of pan)",
+     "url": "https://www.youtube.com/watch?v=2gXR-YVX9Oc",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "Toys4Life C5: C5 Corvette Battery Replacement (computer and harness under battery; acid leaks)",
+     "url": "https://www.youtube.com/watch?v=85Xlh1f3Kg0",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "Hussein WN: replace C5 Corvette wipers 1997-2004 (description: part 19120758)",
+     "url": "https://www.youtube.com/watch?v=IjY44UJEfVc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "st54sc1uMrQ",
+      "title": "Air Filter Replacement - C5 Corvette 1997-2004",
+      "channel": "Endless Money Pits",
+      "views": 17446,
+      "duration_s": 173,
+      "upload": "20220202",
+      "match": "Title says C5 Corvette 1997-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S2: the video does it in under 3 minutes with gloves only",
+     "risk": {
+      "level": "low",
+      "what": "Not seating the filter flat or the lid clips",
+      "how_bad": "Dust gets past the filter; re-seat it",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Gloves only; the video shows no tools",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "C5 Corvette (1997-2004) filter; match to your year/engine",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette engine air filter",
+     "skip_if": "If the airbox or sensor is damaged or the car has an aftermarket intake, let a shop check it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": "No video clearly for a C5 (results were C6 or 2006)",
+     "difficulty": null,
+     "minutes": null,
+     "basis": "No source found that this car has a cabin filter, so no rating",
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "corvette cabin air filter",
+     "skip_if": "Not applicable until a source confirms a cabin filter exists on this generation.",
+     "note": "Unsourced: whether the C5 has a cabin air filter."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "IjY44UJEfVc",
+      "title": "How to replace c5 corvette Windshield wipers 1997-2004",
+      "channel": "Hussein. WN",
+      "views": 6506,
+      "duration_s": 475,
+      "upload": "20211109",
+      "match": "Title says C5 Corvette 1997-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S8: an 8 minute video; the C5 wiper cowl can get in the way",
+     "risk": {
+      "level": "low",
+      "what": "Scratching the glass or bending the arm",
+      "how_bad": "A $15 blade or a cowl clip",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (per video; no sizes sourced)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades",
+       "spec": "Part # 19120758 per the video description; lengths not sourced",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette wiper blades",
+     "skip_if": "If the wiper motor or cowl is damaged, a shop is easier.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "85Xlh1f3Kg0",
+      "title": "C5 Corvette Battery Replacement (IMPORTANT TIPS - Watch Before You BUY!)",
+      "channel": "Toys4Life C5",
+      "views": 17540,
+      "duration_s": 548,
+      "upload": "20250803",
+      "match": "Title says C5 Corvette (1997-2004 generation)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      45
+     ],
+     "basis": "S7: a 9 minute video; battery sits above the computer and harness",
+     "risk": {
+      "level": "medium",
+      "what": "A leaking or wrong battery can drip acid onto the computer and wiring harness",
+      "how_bad": "Expensive electrical damage",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools; multimeter or load tester helps (S7 lists them)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, AGM/sealed type",
+       "spec": "Video recommends a battery that will not leak; sizes not sourced, check your car",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette agm battery",
+     "skip_if": "If the old battery has leaked or the cables are corroded, have a shop check the wiring.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "TH4qfSP0I1A",
+      "title": "Brake Pads and Rotors Replacement - Tool Sizes and Torque Specs - C5 Corvette 1997-2004",
+      "channel": "Endless Money Pits",
+      "views": 7760,
+      "duration_s": 547,
+      "upload": "20230403",
+      "match": "Title says C5 Corvette 1997-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S3: a 9 minute video that needs a jack, stands and many tools",
+     "risk": {
+      "level": "high",
+      "what": "Wrong reassembly or not pumping the pedal before driving",
+      "how_bad": "Weak brakes, a safety risk",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack and jack stands, socket set, 21 mm socket, torque wrench, caliper tool",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Brake pads (often sold with rotors)",
+       "spec": "Pads and rotors shown in the video; fitment not sourced",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette brake pads",
+     "skip_if": "If you have never done brakes, let a shop do it.",
+     "note": "Torque values appear only in video, so dropped."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "y6M8wEBd_bc",
+      "title": "Spark Plug Change & Wires - C5 Corvette 1997-2004",
+      "channel": "Endless Money Pits",
+      "views": 27342,
+      "duration_s": 549,
+      "upload": "20220201",
+      "match": "Title says C5 Corvette 1997-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S4: a 9 minute video; wires and tight spots mean more time",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or breaking a boot or wire",
+      "how_bad": "A stripped aluminum head repair",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket, extensions, universal joint, breaker bar, torque wrench, dielectric grease",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs and wires",
+       "spec": "NGK iridium shown (S4); part number and gap not sourced",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette spark plugs ls1",
+     "skip_if": "If the plugs have not been out in many years, a seized plug can strip the head.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "EbFtDRf3XQs",
+      "title": "C5 CORVETTE HEADLIGHT BULB REPLACEMENT (INCLUDES CAMMED Z06 COLD START)",
+      "channel": "imjustme2131",
+      "views": 10073,
+      "duration_s": 218,
+      "upload": "20201121",
+      "match": "Title says C5 Corvette (1997-2004 generation)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S5: a 3.5 minute video; the headlight is a quick swap",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new bulb or a loose connector",
+      "how_bad": "A short-lived bulb",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (per video; no sizes sourced)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Bulb type not sourced from a written source",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette headlight bulb",
+     "skip_if": "If the headlight lifts oddly or the pop-up motor fails, a shop can sort it out.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "2gXR-YVX9Oc",
+      "title": "C5 Corvette Oil Change",
+      "channel": "YellowVette04",
+      "views": 21597,
+      "duration_s": 453,
+      "upload": "20171224",
+      "match": "Title says C5 Corvette (1997-2004 generation)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S6: a 7.5 minute video; rear must be raised higher than the front",
+     "risk": {
+      "level": "medium",
+      "what": "Overfilling or a loose plug, or lifting the car unsafely",
+      "how_bad": "Oil leak or engine damage",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands or ramps, wrench, filter wrench, drain pan",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "Oil grade and capacity not sourced for 2000-2004 (check owner's manual)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Fitment not sourced; check your year",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "c5 corvette oil filter 5w30",
+     "skip_if": "If you can't lift the car safely, a shop oil change is cheap.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "All torque specs",
+     "why": "only stated in video; no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size / CCA",
+     "why": "no written source loaded (Interstate page gave none)"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths",
+     "why": "carwitter 404"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part number and gap",
+     "why": "partsgeek/gmpartsdirect 403; search cap used"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type",
+     "why": "no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity and filter number",
+     "why": "cararac figures unclear"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Whether C5 has a cabin filter",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "5W-30 grade (cararac)",
+     "why": "cararac page does not tie the 5.7 V8 row to 2000-2004; reference site, not the manual"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "21 mm socket size",
+     "why": "kept as video-description tool list only (not a torque or safety spec)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 4
+   }
+  },
+  "g6": {
+   "years": [
+    2005,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cararac: recommended engine oil and capacity, Corvette 2005-2013 (5.7 L wet sump, 9.9 L dry sump, 6.0 V8 5.2 L)",
+     "url": "https://cararac.com/engine_oil/chevrolet/corvette.html",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "YouTube: Corvette C6 Oil Change (Corvette)",
+     "url": "https://www.youtube.com/watch?v=nKnQhLJ4i4A",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "YouTube: Corvette C6 Cabin Air Filter Replacement (Corvette)",
+     "url": "https://www.youtube.com/watch?v=jDVOEPxdnOQ",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "YouTube: Corvette c6 air filter remove replace (Golf N cars)",
+     "url": "https://www.youtube.com/watch?v=x1gqe0PfCe8",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "YouTube: C6 Corvette Wiper Blade replacement (A Skilled Life!)",
+     "url": "https://www.youtube.com/watch?v=CzcaIHLWm5I",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "YouTube: How To Replace A Battery On A C6 Corvette ( 2005 - 2013 ) (klowny1969)",
+     "url": "https://www.youtube.com/watch?v=JngOfmC_xaU",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "YouTube: C6 Corvette Front Rotors & Brake Pad Replacement (A Skilled Life!)",
+     "url": "https://www.youtube.com/watch?v=iRFpJaZMc_o",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "YouTube: 2009 C6 Corvette LS3 Spark Plug Change (DIYGuy)",
+     "url": "https://www.youtube.com/watch?v=1r8nucNdsMI",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "YouTube: C6 Corvette How To Change Headlight Bulbs (89imp03)",
+     "url": "https://www.youtube.com/watch?v=JvCiUnG8bCQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "x1gqe0PfCe8",
+      "title": "Corvette c6 air filter remove replace",
+      "channel": "Golf N cars",
+      "views": 27980,
+      "duration_s": 526,
+      "upload": "20190821",
+      "match": "Title says c6"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S4: video swaps the filter in about 9 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Dirt dropping into the intake when the box is open",
+      "how_bad": "Usually nothing if you wipe the box first",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "corvette c6 engine air filter",
+     "skip_if": "Almost never; this is a fine first DIY",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jDVOEPxdnOQ",
+      "title": "Corvette C6 Cabin Air Filter Replacement",
+      "channel": "Corvette",
+      "views": 68155,
+      "duration_s": 103,
+      "upload": "20160704",
+      "match": "Title says C6"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S3: video is under 2 minutes of work",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a trim clip getting to the filter",
+      "how_bad": "A few dollars for a clip",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "ACDelco CF1131C Professional (named in the video description)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "ACDelco CF1131C cabin air filter",
+     "skip_if": "Almost never",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "CzcaIHLWm5I",
+      "title": "C6 Corvette Wiper Blade replacement",
+      "channel": "A Skilled Life!",
+      "views": 9573,
+      "duration_s": 83,
+      "upload": "20220417",
+      "match": "Title says C6"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S5: video is under 2 minutes",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield if it slams down",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver-side wiper blade",
+       "spec": "GM part 10306888 (named in the video description, driver side only)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Corvette C6 wiper blade",
+     "skip_if": "If the arm or cowl is damaged",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "JngOfmC_xaU",
+      "title": "How To Replace A Battery On A C6 Corvette ( 2005 - 2013 )",
+      "channel": "klowny1969",
+      "views": 124115,
+      "duration_s": 444,
+      "upload": "20140821",
+      "match": "Title says C6, 2005-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "S6: 7-minute video with hand tools",
+     "risk": {
+      "level": "medium",
+      "what": "Radio and window memory resetting, and the car needs window indexing",
+      "how_bad": "Annoying but free to fix",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Corvette C6 battery",
+     "skip_if": "If the battery is hard to reach or the alarm/electronics act up after a swap",
+     "note": "Battery group size not sourced; confirm by VIN or the label on your current battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "iRFpJaZMc_o",
+      "title": "C6 Corvette Front Rotors & Brake Pad Replacement",
+      "channel": "A Skilled Life!",
+      "views": 31872,
+      "duration_s": 894,
+      "upload": "20200419",
+      "match": "Title says C6"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S7: 15-minute video for the fronts, with a jack and stands",
+     "risk": {
+      "level": "high",
+      "what": "Wrong caliper bolt torque or a pad left loose",
+      "how_bad": "Brake failure; a safety-critical job",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "t": "Basic socket set (see video)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Corvette C6 brake pads rotors",
+     "skip_if": "If you have never done brakes, or your car is a Z06/ZR1 with different brakes",
+     "note": "Torque specs not given: no written source found, so none are listed. Use the factory service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1r8nucNdsMI",
+      "title": "2009 C6 Corvette LS3 Spark Plug Change",
+      "channel": "DIYGuy",
+      "views": 26082,
+      "duration_s": 697,
+      "upload": "20170304",
+      "match": "Title says 2009 C6 LS3"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S8: 12-minute video, extensions and a 5/8 inch plug socket",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug in the aluminum head",
+      "how_bad": "A stripped head repair is costly",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Ratchet",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Socket extensions",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "5/8 in spark plug socket",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Dielectric grease",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "t": "Spark plug boot puller (may need)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (LS3)",
+       "spec": "ACDelco 41-110 Professional Iridium (named in the video description)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "ACDelco 41-110 spark plug",
+     "skip_if": "If the plugs are old and stuck, or you have a different engine than the LS3",
+     "note": "LS2 (2005-07) and Z06/ZR1 plugs not sourced; part number comes from the video description only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "JvCiUnG8bCQ",
+      "title": "C6 Corvette How To Change Headlight Bulbs",
+      "channel": "89imp03",
+      "views": 7511,
+      "duration_s": 265,
+      "upload": "20250526",
+      "match": "Description says C6 2005-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S9: 4-minute video, hand tools",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of the new bulb",
+      "how_bad": "The bulb burns out sooner",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Corvette C6 headlight bulb",
+     "skip_if": "If the headlights are HID/xenon, which are high voltage",
+     "note": "Bulb type not sourced in writing; check your owner's manual or the old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "nKnQhLJ4i4A",
+      "title": "Corvette C6 Oil Change",
+      "channel": "Corvette",
+      "views": 95416,
+      "duration_s": 485,
+      "upload": "20160813",
+      "match": "Description: C6 non-dry-sump, 2011 Grand Sport"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      45,
+      75
+     ],
+     "basis": "S2: 8-minute video, jack stands or ramps",
+     "risk": {
+      "level": "medium",
+      "what": "Using the wrong oil capacity for dry-sump cars, or a double gasket",
+      "how_bad": "Low oil or a leak can wreck the engine",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack stands or ramps",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "t": "Drain pan",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "Wet-sump about 5.7 L (6.0 V8 5.2 L); dry-sump 9.9 L. Check the oil grade in your owner's manual",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Corvette C6 oil filter",
+     "skip_if": "If you have a dry-sump Z06 or ZR1; the process and capacity differ",
+     "note": "Oil grade and filter part number not sourced in writing; the video's 5 qt is below the listed 5.7 L, so go by the capacity."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Written sources for torque specs, bulb types, wiper lengths, battery group size, oil filter part number",
+     "why": "search budget exhausted and maker/parts pages 403/404"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Caliper bolt torque",
+     "why": "no non-video source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Video's 'Mobil 1 5W-30, 5 qt' and Grand Sport as dry-sump",
+     "why": "video-only / contradicted by source S1 and the video (2011 Grand Sport is wet sump)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  "g7": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Sundae Drive video description: cabin filter 2014-2019 C7 (ACDelco CF139 OE, CF1131C upgrade; Z51/GS may have parts in the way)",
+     "url": "https://www.youtube.com/watch?v=6h_0idEJKvg",
+     "kind": "video"
+    },
+    "S2": {
+     "title": "CorvetteHop video description: C7 air filter change, shows tools needed",
+     "url": "https://www.youtube.com/watch?v=31yOwsIy4UM",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "Justyn's Garage video description: C7 windshield wiper blade replacement",
+     "url": "https://www.youtube.com/watch?v=BNhVVPSHOb8",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "Automotive Dysfunction video: 2014-2019 C7 battery replacement (description mentions 48 AGM, not used as a spec)",
+     "url": "https://www.youtube.com/watch?v=A_qAFXKNytE",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "Sons of Speed video description: C7 brake pads with iron rotors; tools 13 mm socket, clamps, punches, hammer, painter's tape",
+     "url": "https://www.youtube.com/watch?v=vPruqIzMDdM",
+     "kind": "video"
+    },
+    "S6": {
+     "title": "DailyElectrician: how to change spark plugs on a C7 Corvette (video, 13 min)",
+     "url": "https://www.youtube.com/watch?v=KPW2lja-hFU",
+     "kind": "video"
+    },
+    "S7": {
+     "title": "CorvetteHop video description: C7 headlight bulb, includes removing front fascia and running lights",
+     "url": "https://www.youtube.com/watch?v=DGv8gkpFmxI",
+     "kind": "video"
+    },
+    "S8": {
+     "title": "Sons of Speed video description: C7 dry-sump oil change (GM-approved Mobil1 0W-40 and hand-tight method quoted there are video-only, not used as specs)",
+     "url": "https://www.youtube.com/watch?v=Q6q3kKly6HA",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "Extreme DIY video title: C7 cabin filter, CarQuest 90159C",
+     "url": "https://www.youtube.com/watch?v=Ta3iKjrEDwA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "31yOwsIy4UM",
+      "title": "C7 Corvette Air Filter Change Plus K&N Filter Cleaning and Recharging",
+      "channel": "CorvetteHop",
+      "views": 20597,
+      "duration_s": 616,
+      "upload": "20191207",
+      "match": "Title says C7 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "S2: the video is 10 min and also covers K&N cleaning",
+     "risk": {
+      "level": "low",
+      "what": "Dropping debris into the intake or misseating the filter lid",
+      "how_bad": "Dirt in the intake; re-seat and check",
+      "src": [
+       "S2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (the video shows them)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C7 Corvette engine air filter",
+     "skip_if": "If the lid or clips won't seat, stop and have a shop check it.",
+     "note": "Part number not sourced; match by year and engine (LT1 or LT4)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "6h_0idEJKvg",
+      "title": "How To Change 2014-2019 C7 Corvette Cabin Air Filter - Stingray Grand Sport Z06 ZR1",
+      "channel": "The Sundae Drive",
+      "views": 33786,
+      "duration_s": 220,
+      "upload": "20230927",
+      "match": "Title says 2014-2019 C7"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S1: 3.5 min video, uses a cordless impact; S1 warns Z51/GS may have parts in the way",
+     "risk": {
+      "level": "low",
+      "what": "Cracking plastic trim or clips while reaching the housing",
+      "how_bad": "A few dollars of clips",
+      "src": [
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Cordless impact or ratchet (video shows a Milwaukee impact)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "ACDelco CF139 (OE) or CF1131C (upgrade), per the video description",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Cabin air filter alternate",
+       "spec": "CarQuest 90159C, per the video title (confirm fit)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "CF139 cabin air filter",
+     "skip_if": "If trim panels won't come off without force, a shop is cheaper than broken clips.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "BNhVVPSHOb8",
+      "title": "C7 Corvette - Windshield Wiper Replacement",
+      "channel": "Justyn's Garage",
+      "views": 7986,
+      "duration_s": 42,
+      "upload": "20220307",
+      "match": "Title says C7 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S3: the whole swap runs 42 seconds on video",
+     "risk": {
+      "level": "low",
+      "what": "Letting the arm snap back and chip or crack the glass",
+      "how_bad": "A windshield",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C7 Corvette wiper blades",
+     "skip_if": "Rarely needed; hold the arm when swapping.",
+     "note": "Blade lengths not sourced (no written source loaded); measure the old blades or use the store's fitment lookup."
+    },
+    "battery": {
+     "video": {
+      "id": "A_qAFXKNytE",
+      "title": "How To | 2014-2019 | Corvette | Battery Replacement | C7",
+      "channel": "Automotive Dysfunction",
+      "views": 52546,
+      "duration_s": 377,
+      "upload": "20210909",
+      "match": "Title says 2014-2019 C7"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "S4: 6 min video; our estimate for first-timers",
+     "risk": {
+      "level": "medium",
+      "what": "Shorting a terminal with a wrench, or losing radio and settings",
+      "how_bad": "Sparks, blown fuse or reset settings",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic socket set (sizes not sourced)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size not verified; match your old battery label or a store fitment lookup",
+       "src": []
+      }
+     ],
+     "ebay_q": "C7 Corvette AGM battery",
+     "skip_if": "If the car has battery-registration needs after a swap, a shop can do it.",
+     "note": "The video description mentions a 48 AGM battery, but only in a video, so it is not given as a spec."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vPruqIzMDdM",
+      "title": "How to Change Brake Pads on a C7 Corvette | Sons of Speed",
+      "channel": "Sons of Speed",
+      "views": 12304,
+      "duration_s": 827,
+      "upload": "20200708",
+      "match": "Title says C7 Corvette, iron rotors"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S5: 14 min video with clamps, punches and a 13 mm socket; jack/stands required",
+     "risk": {
+      "level": "high",
+      "what": "Reassembling pads or pins wrong, or skipping the brake pedal pump",
+      "how_bad": "Reduced braking power",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "13 mm socket, 1/2 in ratchet",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "Clamps, 1/8 in pin punch, nail punch, hammer, painter's tape",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "t": "Jack and jack stands (our assumption)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Fit by trim: iron rotors (video); other brake packages differ",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "C7 Corvette brake pads",
+     "skip_if": "If you are not fully confident in brakes, use a shop. Brake work is safety-critical.",
+     "note": "Technique per S5 also applies to most Brembo 4 and 6 piston calipers."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "KPW2lja-hFU",
+      "title": "How To Change Spark Plugs On A C7 Corvette",
+      "channel": "DailyElectrician",
+      "views": 30740,
+      "duration_s": 801,
+      "upload": "20200610",
+      "match": "Title says C7 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S6: 13 min video; V8 with 8 coil packs, our rating",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading or over-tightening a plug in an aluminum head",
+      "how_bad": "Stripped threads, costly head repair",
+      "src": [
+       "S6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Plug socket, extension, ratchet (shown in video; sizes not sourced)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C7 Corvette spark plugs",
+     "skip_if": "Not a beginner job without a torque wrench and spec; a shop is the safer call.",
+     "note": "Plug part number and gap not sourced; torque dropped (no written source)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "DGv8gkpFmxI",
+      "title": "C7 Corvette Headlight Bulb Replacement",
+      "channel": "CorvetteHop",
+      "views": 24642,
+      "duration_s": 616,
+      "upload": "20200329",
+      "match": "Title says C7 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S7: video removes the front fascia and running lights",
+     "risk": {
+      "level": "medium",
+      "what": "Breaking fascia clips or touching a bulb with bare hands",
+      "how_bad": "Broken clips, shortened bulb life",
+      "src": [
+       "S7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Trim tools and basic sockets (see video)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C7 Corvette headlight bulb",
+     "skip_if": "Bulb type depends on year and trim (some have HID or LED units); a shop is better if the fascia has to come off.",
+     "note": "Bulb type not sourced; confirm before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Q6q3kKly6HA",
+      "title": "How to Change the Oil in a C7 Corvette Dry Sump Z51 & Grand Sport",
+      "channel": "Sons of Speed",
+      "views": 203472,
+      "duration_s": 690,
+      "upload": "20161016",
+      "match": "Title says C7 dry sump Z51 and Grand Sport"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "S8: 11.5 min video; dry sump, two jugs of oil; jack stands needed",
+     "risk": {
+      "level": "medium",
+      "what": "Overtightening or double-gasketing the filter, or underfilling the dry sump",
+      "how_bad": "Leak or engine damage",
+      "src": [
+       "S8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Oil filter wrench, drain pan, jack stands (see video)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil",
+       "spec": "Grade and capacity: use your owner's manual (no written source loaded)",
+       "src": []
+      }
+     ],
+     "ebay_q": "C7 Corvette oil filter",
+     "skip_if": "Dry sump systems must be filled correctly; if unsure, use a shop.",
+     "note": "Filter tightening: follow the factory service manual; no written source loaded, so no turn count or torque given."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "22 ft-lb filter torque",
+     "why": "stated only in video description, no non-video source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part number, gap, torque",
+     "why": "no written source loaded; search budget used up"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper lengths",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Filter part number",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "all",
+     "fact": "Oil capacity, drain plug size, socket sizes",
+     "why": "no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Mobil1 0W-40 as the oil spec",
+     "why": "oil grade stated only in a video description; owner's manual not loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Spin on by hand then 1/2 to 1 turn",
+     "why": "tightening spec stated only in a video description, no non-video source"
+    },
+    {
+     "job": "battery",
+     "fact": "Group 48 AGM",
+     "why": "stated only in a video description (and ambiguous: it describes a temporary battery)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 3,
+    "fixed": 4
+   }
+  },
+  "g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "RearWheelDrive: C8 Corvette air filter install (2020 C8, 10 min, aftermarket dry filter)",
+     "url": "https://www.youtube.com/watch?v=Mg5F79GWcM0",
+     "kind": "video"
+    },
+    "S2": {
+     "title": "Nu Horizon Speed: How to change cabin air filter for C8 Corvette (5 min, 'a few minutes')",
+     "url": "https://www.youtube.com/watch?v=Xv7_Y44ChC0",
+     "kind": "video"
+    },
+    "S3": {
+     "title": "Road Odyssey: C8 battery change (description: H6, size 48, 730 CCA; frunk, 3 covers off)",
+     "url": "https://www.youtube.com/watch?v=C4d5Rsg8I6U",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "Summit Racing: How to change brake pads on a C8 Corvette (eBoost brakes, caliper press needed)",
+     "url": "https://www.youtube.com/watch?v=Qdj5pJTevAE",
+     "kind": "video"
+    },
+    "S5": {
+     "title": "RearWheelDrive: C8 Corvette oil change (2021 how-to)",
+     "url": "https://www.youtube.com/watch?v=mWQj5nx16OI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Mg5F79GWcM0",
+      "title": "C8 CORVETTE AIR FILTER INSTALL AND RESULTS (HOW TO)",
+      "channel": "RearWheelDrive",
+      "views": 54112,
+      "duration_s": 618,
+      "upload": "20210214",
+      "match": "Title and description say 2020 C8 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "S1: the video runs 10 min with an aftermarket filter swap",
+     "risk": {
+      "level": "low",
+      "what": "Dropping debris into the intake or a loose airbox cover (our estimate)",
+      "how_bad": "A cheap re-do; debris in the intake is the real risk",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video; tool list not sourced)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Fits 2020-2025 6.2L C8; match by VIN or part lookup",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "C8 Corvette engine air filter",
+     "skip_if": "If the airbox is dirty inside, have a shop clean it so nothing gets sucked into the engine.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Xv7_Y44ChC0",
+      "title": "How To Change Cabin Air Filter for C8 Corvette!",
+      "channel": "Nu Horizon Speed",
+      "views": 14046,
+      "duration_s": 312,
+      "upload": "20231114",
+      "match": "Title says C8 Corvette, 2023 upload"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S2: the video does it in about 5 minutes and calls it quick and easy",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a trim clip while pulling a panel (our estimate)",
+      "how_bad": "A few dollars for a clip",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No or minimal tools (see video)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "C8 specific; match by VIN or part lookup",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "C8 Corvette cabin air filter",
+     "skip_if": "Skip DIY only if a trim panel will not release; do not force it.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": "No video found that is clearly a C8 wiper swap (results were C7, C6 or other cars)",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR estimate: wiper blades are a no-tools job on most cars; no C8 source found",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap onto the glass",
+      "how_bad": "A cracked windshield, hundreds of dollars",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C8 Corvette wiper blades",
+     "skip_if": "Lift the arm carefully and hold it; if it will not stay up, have a shop do it.",
+     "note": "Sizes not sourced; check the owner's manual or a parts-maker fitment lookup"
+    },
+    "battery": {
+     "video": {
+      "id": "C4d5Rsg8I6U",
+      "title": "Deadly IMPORTANT ~ C8 Battery Change & Battery Maintainer",
+      "channel": "Road Odyssey",
+      "views": 35852,
+      "duration_s": 961,
+      "upload": "20220923",
+      "match": "Title says C8, 2022 upload"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S3: video describes the frunk, 3 covers off, then the swap; about 16 min on video",
+     "risk": {
+      "level": "medium",
+      "what": "Dead car: you must get into the frunk and remove 3 covers first; windows need re-indexing after",
+      "how_bad": "Extra time; a dealer or roadside help if the car will not open",
+      "src": [
+       "S3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (see video)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (size 48), 730 CCA, per video description",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "H6 group 48 battery",
+     "skip_if": "If the car is dead and you cannot get into the frunk, roadside help or a shop is easier.",
+     "note": "Battery spec comes only from the video description; confirm with a parts lookup before buying."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Qdj5pJTevAE",
+      "title": "How to Change Brake Pads on a C8 Corvette",
+      "channel": "Summit Racing",
+      "views": 99904,
+      "duration_s": 629,
+      "upload": "20210718",
+      "match": "Title says C8 Corvette, 2020 car"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "S4: eBoost brake-by-wire needs a specific order and a caliper press",
+     "risk": {
+      "level": "high",
+      "what": "Skipping the specific order the video shows for the eBoost brake-by-wire system, or the wrong tools",
+      "how_bad": "Weak or unsafe braking",
+      "src": [
+       "S4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, caliper press (see video)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front and rear brake pads",
+       "spec": "C8 specific; match by VIN or part lookup (spec not sourced)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "C8 Corvette brake pads",
+     "skip_if": "Skip DIY if you have never done brakes; the C8 brake system is not a normal one.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "No clearly matching C8 plug-only video found",
+     "difficulty": 4,
+     "minutes": [
+      120,
+      240
+     ],
+     "basis": "OUR estimate: mid-engine layout makes plug access harder; no written source found",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading a plug or damaging a coil boot",
+      "how_bad": "A damaged cylinder head thread",
+      "src": []
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and torque wrench",
+       "src": []
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C8 Corvette spark plugs",
+     "skip_if": "Plug torque and part numbers are not sourced; a shop is the safer call.",
+     "note": "Plug part number, gap and torque all dropped: no written source"
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "C8 uses sealed LED headlights; no matching bulb-swap video",
+     "difficulty": 5,
+     "minutes": [
+      0,
+      0
+     ],
+     "basis": "S: no replaceable bulb is documented in the sources found",
+     "risk": {
+      "level": "low",
+      "what": "Not applicable",
+      "how_bad": "Not a bulb job; a failed unit means a headlight assembly",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "C8 Corvette headlight",
+     "skip_if": "LED headlight failure is a dealer or body shop job.",
+     "note": "C8 headlights are LED assemblies; not a DIY bulb swap (not independently sourced)"
+    },
+    "oil-filter": {
+     "video": {
+      "id": "mWQj5nx16OI",
+      "title": "C8 CORVETTE OIL CHANGE (How To Video)",
+      "channel": "RearWheelDrive",
+      "views": 135660,
+      "duration_s": 567,
+      "upload": "20210127",
+      "match": "Title says C8 Corvette"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S5: about a 10 minute video, but a first-timer needs jack/stands and cleanup time",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong drain plug or filter seating, or filling to the wrong level",
+      "how_bad": "Engine damage if run low",
+      "src": [
+       "S5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and stands, drain pan, wrench set (see video)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil and filter",
+       "spec": "Capacity and oil spec not sourced; use owner's manual",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "C8 Corvette oil filter",
+     "skip_if": "If you are unsure of the oil type and amount, use a shop; follow the owner's manual fill procedure.",
+     "note": "Oil grade, capacity, filter part number and drain plug torque dropped: no written source"
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "GM Parts Direct, Chevrolet owner's manual PDF, CarCareKiosk",
+     "why": "403 or 404 or 500; dropped"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part, gap, torque",
+     "why": "no written source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "oil spec, capacity, filter number, drain plug torque",
+     "why": "no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source; web search cap hit"
+    },
+    {
+     "job": "engine-air-filter, cabin-air-filter",
+     "fact": "part numbers",
+     "why": "no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "written confirmation of H6 size",
+     "why": "only the video description"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 4,
+    "fixed": 5
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    550
+   ],
+   [
+    100000,
+    850
+   ],
+   [
+    150000,
+    1100
+   ],
+   [
+    200000,
+    1300
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}

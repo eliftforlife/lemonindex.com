@@ -1,0 +1,4457 @@
+{
+ "model": "subaru-forester",
+ "made": "2026-12-01",
+ "pass": 7,
+ "by": "Claude (Sonnet builder + one Sonnet reviewer per file), web sources only, no paid API",
+ "gens": [
+  {
+   "gen": "g6",
+   "label": "6th generation",
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2025 Subaru Forester specs",
+     "url": "https://www.cars.com/research/subaru-forester-2025/specs/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "IIHS 2025 Subaru Forester ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2025",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls for 2025 Subaru Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2025",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD (Cars.com)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Premium",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD (Cars.com)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD (Cars.com)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Wilderness",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Separate IIHS entry; excluded from Top Safety Pick (IIHS)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD (Cars.com)"
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2025,
+      2025
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD (Cars.com)"
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "trim_picks": [],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 74
+    },
+    "rear_legroom_in": {
+     "suv": 39
+    },
+    "length_in": {
+     "suv": 183
+    },
+    "tow_lbs": 1500,
+    "tow_note": "Cars.com lists 1,500 lb max trailering for the lineup; Wilderness rating not verified separately",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S1"
+     ],
+     "rear_legroom_in": [
+      "S1"
+     ],
+     "length_in": [
+      "S1"
+     ],
+     "tow_lbs": [
+      "S1"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no Subaru schedule document could be opened.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "18-inch alloy wheel lug seat recall",
+      "years": [
+       2025,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Wheels may attach improperly; dealer inspects and replaces them free",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Child seat anchor bolts may loosen",
+      "years": [
+       2025,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Dealer inspects and tightens the anchor bolts free",
+      "src": [
+       "S3"
+      ]
+     },
+     {
+      "what": "Wrong axle weight rating on the label",
+      "years": [
+       2025,
+       2025
+      ],
+      "engines": [],
+      "watch_for": "Label recall 26V436; Subaru mails a new label free",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2025 (not the Wilderness)",
+     "years": [
+      2025,
+      2025
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "IIHS Good in small overlap, side and whiplash tests",
+     "years": [
+      2025,
+      2025
+     ],
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "line": "EyeSight collision prevention rated Good for cars and pedestrians",
+     "years": [
+      2025,
+      2025
+     ],
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "What each trim adds over the one below",
+     "why": "Cars.com page lists prices only, no feature lists"
+    },
+    {
+     "fact": "Hybrid trim details",
+     "why": "not listed in the Cars.com specs; a recall names a 2025 Forester Hybrid but no spec source"
+    },
+    {
+     "fact": "Maintenance intervals, fluids, cam drive",
+     "why": "no Subaru schedule opened; search budget used up"
+    },
+    {
+     "fact": "LATCH layout, trim sweet spot, price differences",
+     "why": "no source found"
+    },
+    {
+     "fact": "Per-trim 'adds' descriptions (step up from X, off-road, top trim)",
+     "why": "no source lists features; replaced with sourced facts only"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g5",
+   "label": "5th generation",
+   "years": [
+    2019,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Subaru Forester research page (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-forester-2019/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "2021 Subaru Forester specs (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-forester-2021/specs/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "2023 Subaru Forester press kit (Subaru of America)",
+     "url": "https://media.subaru.com/newsrelease.do?id=1959&mid=315",
+     "kind": "manufacturer"
+    },
+    "S4": {
+     "title": "2024 Subaru Forester press kit (Subaru of America)",
+     "url": "https://media.subaru.com/newsrelease.do?id=2086&mid=315",
+     "kind": "manufacturer"
+    },
+    "S5": {
+     "title": "IIHS 2019 Subaru Forester ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2019",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "IIHS 2023 Subaru Forester ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2023",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2019 Subaru Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2019",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2022 Subaru Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2022",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2024 Subaru Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2024",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "EPA fueleconomy.gov: 2019 Subaru Forester",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2019&year2=2019&make=Subaru&baseModel=Forester&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S11": {
+     "title": "EPA fueleconomy.gov: 2022 Subaru Forester",
+     "url": "https://www.fueleconomy.gov/feg/bymodel/2022_Subaru_Forester.shtml",
+     "kind": "government"
+    },
+    "S12": {
+     "title": "Wikipedia: Subaru Forester (fifth generation)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+     "kind": "reference"
+    }
+   },
+   "trims": [
+    {
+     "name": "Base (2.5i)",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "EyeSight standard",
+      "Plastic wheel covers",
+      "6.5-inch touchscreen with CarPlay (2023-24)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Premium",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Panoramic moonroof",
+      "X-Mode",
+      "LED fog lights (2024)"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "Sport",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Paddle shifters",
+      "Dual-mode X-Mode"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "Wilderness",
+     "years": [
+      2022,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "9.2 in ground clearance",
+      "All-terrain tires",
+      "3,000 lb tow rating",
+      "Roof rails rated 800 lb parked"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S12"
+     ]
+    },
+    {
+     "name": "Limited",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Leather seats",
+      "Power rear gate (2024)"
+     ],
+     "src": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "name": "Touring",
+     "years": [
+      2019,
+      2024
+     ],
+     "body": [
+      "SUV"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Heated rear seats",
+      "DriverFocus driver monitor",
+      "Power rear gate (2024)"
+     ],
+     "src": [
+      "S1",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "Premium",
+     "line": "Adds the panoramic moonroof and X-Mode over the base model, with EyeSight on every trim",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "pick": "Wilderness",
+     "line": "Pick it only for off-road use: more clearance, all-terrain tires and a 3,000 lb tow rating",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "SUV"
+    ],
+    "cargo_cuft": {
+     "SUV": 74.2
+    },
+    "rear_legroom_in": {
+     "SUV": 39
+    },
+    "length_in": {
+     "SUV": 182
+    },
+    "tow_lbs": 1500,
+    "tow_note": "1,500 lb on all trims; the Wilderness is rated 3,000 lb. Max tongue weight 150 lb (2021).",
+    "awd": true,
+    "latch": "IIHS rates LATCH ease of use G+ (Good+) for 2019-24",
+    "cargo_note": "74.2 cu ft is the maximum with seats folded (2024 press kit)",
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "cargo_cuft": [
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S2"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S3",
+      "S4",
+      "S2"
+     ],
+     "awd": [
+      "S3"
+     ],
+     "latch": [
+      "S5"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no Subaru schedule document could be opened.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Loose rear stabilizer bracket bolts",
+      "years": [
+       2019,
+       2019
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Rear suspension noise; recall 21V-263 says the bolts can loosen and fall out",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "PCV valve can break up in the engine",
+      "years": [
+       2019,
+       2019
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Sudden loss of power; recall 19V-856 covers certain 2019 Forester",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Power steering connector can short",
+      "years": [
+       2019,
+       2019
+      ],
+      "engines": [],
+      "watch_for": "Sudden loss of steering assist; recall 19V-065 covers certain 2019 Forester",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Water in the park/neutral inhibitor switch",
+      "years": [
+       2022,
+       2022
+      ],
+      "engines": [],
+      "watch_for": "Insufficient weld lets water in and the switch can fail; recall 23V-755",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Front driveshaft outer race can crack",
+      "years": [
+       2023,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Loss of drive power or rollaway in park; recall 23V-754",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Loose engine water pipe bolts",
+      "years": [
+       2024,
+       2024
+      ],
+      "engines": [
+       "2.5 L 4-cyl"
+      ],
+      "watch_for": "Coolant leak that can reach the hot exhaust; recall 23V-723",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Rear passenger head protection rated Marginal in IIHS side test",
+      "years": [
+       2019,
+       2024
+      ],
+      "engines": [],
+      "watch_for": "Not a defect; the test says head protection is inadequate",
+      "src": [
+       "S5",
+       "S6"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ for 2019 (with the better headlights)",
+     "years": [
+      2019,
+      2019
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "line": "Subaru's 2023 press kit cites an IIHS 2022 Top Safety Pick+ award (IIHS's 2023 ratings page lists no award)",
+     "years": [
+      2022,
+      2023
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Cars.com: practicality is the Forester's defining trait; quieter and roomier than before",
+     "years": [
+      2019,
+      2019
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Standard AWD and 8.7 in ground clearance; EyeSight on every trim",
+     "years": [
+      2019,
+      2024
+     ],
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "line": "EPA 29 mpg combined (26 city, 33 highway) for the standard AWD",
+     "years": [
+      2019,
+      2022
+     ],
+     "src": [
+      "S10",
+      "S11"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing belt vs chain for the 2.5 L FB25",
+     "why": "no source opened that states it"
+    },
+    {
+     "fact": "Service intervals (oil, plugs, CVT fluid, brake fluid, coolant)",
+     "why": "Subaru maintenance schedule URLs returned 404; none found"
+    },
+    {
+     "fact": "Oil type and capacity",
+     "why": "not found on any page opened"
+    },
+    {
+     "fact": "Cargo behind the rear seat",
+     "why": "Cars.com says 31 cu ft; no Subaru spec sheet opened to confirm"
+    },
+    {
+     "fact": "NHTSA star ratings and complaints, 2020 and 2021 recall lists",
+     "why": "nhtsa.gov returned 403; the API returned 400 for 2020 and 2021 pages, not retried"
+    },
+    {
+     "fact": "CVT, battery drain and oil-use problems",
+     "why": "no sourced reports found; web search budget was used up"
+    },
+    {
+     "fact": "Edmunds and Car and Driver verdicts",
+     "why": "403 or blocked, dropped"
+    },
+    {
+     "fact": "Wilderness model-year start",
+     "why": "2022 is from the EPA listing; the Subaru press kits open only covered 2023 and 2024"
+    },
+    {
+     "fact": "Sport orange-accent cloth interior",
+     "why": "not in any opened source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  {
+   "gen": "g4",
+   "label": "4th generation",
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "IIHS 2014 Subaru Forester ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2014",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "IIHS 2017 Subaru Forester ratings",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2017",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "2016 Subaru Forester review and specs (Kelley Blue Book)",
+     "url": "https://www.kbb.com/subaru/forester/2016/",
+     "kind": "review"
+    },
+    "S4": {
+     "title": "2014 Subaru Forester review (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-forester-2014/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "2016 Subaru Forester review (Cars.com)",
+     "url": "https://www.cars.com/research/subaru-forester-2016/",
+     "kind": "review"
+    },
+    "S6": {
+     "title": "EPA fueleconomy.gov 2016 Subaru Forester",
+     "url": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2016&year2=2016&make=Subaru&baseModel=Forester&srchtyp=ymm",
+     "kind": "government"
+    },
+    "S7": {
+     "title": "NHTSA recalls, 2014 Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2014",
+     "kind": "government"
+    },
+    "S8": {
+     "title": "NHTSA recalls, 2016 Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2016",
+     "kind": "government"
+    },
+    "S9": {
+     "title": "NHTSA recalls, 2018 Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2018",
+     "kind": "government"
+    },
+    "S10": {
+     "title": "Subaru Forester (Wikipedia, fourth generation)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "Subaru FB engine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_FB_engine",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "NHTSA recalls, 2017 Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2017",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "2.5i",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Standard AWD",
+      "6-speed manual or CVT",
+      "Base trim"
+     ],
+     "src": [
+      "S3",
+      "S10"
+     ]
+    },
+    {
+     "name": "2.5i Premium",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Panoramic moonroof option",
+      "Manual or CVT",
+      "Cloth seats"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S10"
+     ]
+    },
+    {
+     "name": "2.5i Limited",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "CVT"
+     ],
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "2.5i Touring",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.5 L 4-cyl"
+     ],
+     "adds": [
+      "Top 2.5i trim"
+     ],
+     "src": [
+      "S3",
+      "S10"
+     ]
+    },
+    {
+     "name": "2.0XT Premium",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl"
+     ],
+     "adds": [
+      "250 hp turbo",
+      "Needs 91 octane",
+      "CVT"
+     ],
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "name": "2.0XT Touring",
+     "years": [
+      2014,
+      2018
+     ],
+     "body": [
+      "suv"
+     ],
+     "engines": [
+      "2.0 L turbo 4-cyl"
+     ],
+     "adds": [
+      "Top trim"
+     ],
+     "src": [
+      "S3",
+      "S4",
+      "S10"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2.5i Premium",
+     "line": "Same 170 hp engine and AWD as the dearer trims; most buyers do not need more",
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "pick": "EyeSight",
+     "line": "IIHS Top Safety Pick+ applies only with the optional EyeSight front crash prevention (2017: built after Oct 2016)",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "pick": "2.0XT",
+     "line": "Pick it only if you want the 250 hp turbo and will buy 91-octane fuel",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "suv"
+    ],
+    "cargo_cuft": {
+     "suv": 34.4
+    },
+    "rear_legroom_in": {
+     "suv": 41.7
+    },
+    "length_in": {
+     "suv": 180.9
+    },
+    "tow_lbs": 1500,
+    "tow_note": "1,500 lbs on both engines per Kelley Blue Book",
+    "awd": true,
+    "latch": "IIHS child-seat anchor ease: Marginal on 2.5i Premium built before Feb 2017, Acceptable after Jan 2017",
+    "src": {
+     "seats": [
+      "S3"
+     ],
+     "cargo_cuft": [
+      "S3",
+      "S4"
+     ],
+     "rear_legroom_in": [
+      "S10"
+     ],
+     "length_in": [
+      "S10"
+     ],
+     "tow_lbs": [
+      "S3"
+     ],
+     "awd": [
+      "S3",
+      "S5"
+     ],
+     "latch": [
+      "S2"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the Subaru Warranty and Maintenance Booklet for your model year",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.5 L 4-cyl (FB25)",
+      "type": "chain",
+      "interval_mi": null,
+      "note": "Subaru's FB engine family uses a timing chain, not a belt",
+      "src": [
+       "S11"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Brake light switch can fail",
+      "years": [
+       2014,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Brake lights stay off; on push-button cars it may not start or leave Park",
+      "src": [
+       "S7",
+       "S8"
+      ]
+     },
+     {
+      "what": "Passenger airbag can switch off (heated seats)",
+      "years": [
+       2015,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Airbag light on or passenger airbag off with an adult in the seat",
+      "src": [
+       "S8",
+       "S9"
+      ]
+     },
+     {
+      "what": "Turbo air intake duct can crack (2.0XT)",
+      "years": [
+       2015,
+       2015
+      ],
+      "engines": [
+       "2.0 L turbo 4-cyl"
+      ],
+      "watch_for": "Engine stall; only 2.0XT built April to October 2015",
+      "src": [
+       "S8"
+      ]
+     },
+     {
+      "what": "Fuel pump can fail and stall engine",
+      "years": [
+       2018,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Stalling while driving; recall 21V587",
+      "src": [
+       "S9"
+      ]
+     },
+     {
+      "what": "Floor mat can curl into the pedals",
+      "years": [
+       2014,
+       2014
+      ],
+      "engines": [],
+      "watch_for": "Early 2014 builds (Jan to Mar 2013) only; check the mats",
+      "src": [
+       "S7"
+      ]
+     },
+     {
+      "what": "Passenger-side small overlap crash is Marginal",
+      "years": [
+       2014,
+       2018
+      ],
+      "engines": [],
+      "watch_for": "Driver side rated Good; passenger side Marginal in IIHS test",
+      "src": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "what": "CVT can lurch from a stop",
+      "years": [
+       2016,
+       2016
+      ],
+      "engines": [],
+      "watch_for": "Jerky take-off in a reviewer's test of the 2016",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick+ only with optional EyeSight (2014-2016; 2017 only if built after October 2016 with the right headlights)",
+     "years": [
+      2014,
+      2017
+     ],
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "line": "Standard all-wheel drive and 8.7 in of ground clearance",
+     "years": [
+      2014,
+      2018
+     ],
+     "src": [
+      "S3",
+      "S5"
+     ]
+    },
+    {
+     "line": "74.7 cu ft of cargo room with seats folded, best in class at launch",
+     "years": [
+      2014,
+      2014
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Up to 31 mpg highway (2.5i with CVT, EPA)",
+     "years": [
+      2016,
+      2016
+     ],
+     "src": [
+      "S6"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Maintenance intervals, fluids and spark plug and CVT fluid schedule",
+     "why": "no Subaru maintenance manual loaded; search budget used up"
+    },
+    {
+     "fact": "Oil spec (0W-20) and oil consumption complaints",
+     "why": "only a Wikipedia mention, no maker or government source"
+    },
+    {
+     "fact": "Timing chain on the 2.0XT turbo",
+     "why": "no source found"
+    },
+    {
+     "fact": "NHTSA 5-star scores per year",
+     "why": "nhtsa.gov returned 403; only reviewers quote 5/5"
+    },
+    {
+     "fact": "Rear legroom and length from the maker",
+     "why": "only Wikipedia (reference) gave 41.7 in and 180.9 in"
+    },
+    {
+     "fact": "XT horsepower",
+     "why": "sources disagree: 250 hp (Cars.com, KBB) vs 268 hp from 2014 (Wikipedia); kept 250 hp"
+    },
+    {
+     "fact": "Trim prices and trim feature lists from the maker",
+     "why": "Subaru spec sheet not found; trim adds are thin"
+    },
+    {
+     "fact": "Headlight ratings by trim",
+     "why": "IIHS says Marginal to Acceptable depending on trim; too varied to summarize"
+    },
+    {
+     "fact": "EyeSight option listed per trim; 2018 Top Safety Pick+ claim",
+     "why": "reviewer: Cars.com does not tie EyeSight to a trim; IIHS pages support the award only for 2014-2016 and 2017 built after Oct 2016"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  {
+   "gen": "g3",
+   "label": "3rd generation",
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cars.com 2013 Subaru Forester research page",
+     "url": "https://www.cars.com/research/subaru-forester-2013/",
+     "kind": "review"
+    },
+    "S2": {
+     "title": "Cars.com 2013 Subaru Forester specs (2.5X manual)",
+     "url": "https://www.cars.com/research/subaru-forester-2013/specs/",
+     "kind": "review"
+    },
+    "S3": {
+     "title": "IIHS 2013 Subaru Forester ratings (apply 2009-13)",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2013",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "IIHS 2010 Top Safety Picks: Subaru",
+     "url": "https://www.iihs.org/ratings/top-safety-picks/2010/all/subaru",
+     "kind": "government"
+    },
+    "S5": {
+     "title": "NHTSA recalls for 2011 Subaru Forester (API)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2011",
+     "kind": "government"
+    },
+    "S6": {
+     "title": "Wikipedia: Subaru Forester (third generation)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Cars.com 2011 Subaru Forester specs",
+     "url": "https://www.cars.com/research/subaru-forester-2011/specs/",
+     "kind": "review"
+    }
+   },
+   "trims": [
+    {
+     "name": "2.5X",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Standard all-wheel drive",
+      "5-speed manual or 4-speed automatic"
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "name": "2.5X Premium / Touring",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Step above the base 2.5X (Premium)",
+      "2.5X Touring added for the 2011 model year (HID lights, rearview camera, per Wikipedia)"
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "name": "2.5X Limited",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Top trim of the non-turbo line"
+     ],
+     "src": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "name": "2.5XT Premium / Touring",
+     "years": [
+      2009,
+      2013
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L turbo flat-4"
+     ],
+     "adds": [
+      "224 hp turbo (EJ255, kept through 2013)",
+      "Turbo requires premium fuel",
+      "2.5XT Touring appears on the 2013 Cars.com list"
+     ],
+     "src": [
+      "S1",
+      "S2",
+      "S6"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "2.5X",
+     "line": "The base 2.5X has the same 170 hp engine as the trims above it and the lowest MSRP of the lineup ($21,295 on the 2013 Cars.com list)",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "wagon"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {
+     "wagon": 179.5
+    },
+    "tow_lbs": 2400,
+    "tow_note": "Cars.com lists 2,400 lb max trailer with 200 lb tongue weight (360 lb weight-distributing); Subaru's own sheet not opened",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S1"
+     ],
+     "length_in": [
+      "S2"
+     ],
+     "tow_lbs": [
+      "S2"
+     ],
+     "awd": [
+      "S1"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no Subaru schedule document could be opened.",
+    "minder_src": [],
+    "cam_drive": [],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Passenger airbag inflator may rupture",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Check the VIN for open passenger airbag inflator recalls: 18V-012 (2009-13), 19V-007/008/009 (2010-13 Forester) and the repeat-repair recalls 20V-001/002/003",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Brake line corrosion from road salt",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Brake fluid leaks or a longer stopping distance in salt states; ask for recall 14V-311 and 14V-830 proof",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Replacement ignition switch can shut the engine off",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Recall 19V-297: a broken ball spring in a replacement key ignition switch can let the engine shut off and the airbag may not deploy; ask whether the switch was ever replaced and the recall done",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Turbo secondary air pump relay can overheat",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [
+       "2.5 L turbo flat-4"
+      ],
+      "watch_for": "Burning smell or fire risk on the XT; recall 16V-738 covers turbo models",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Rear center seat belt may not hold a child seat",
+      "years": [
+       2009,
+       2012
+      ],
+      "engines": [],
+      "watch_for": "Child seat in the middle rear seat loosens; recall 12V-099",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Front seat belt force limiter may fail",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Recall 22V-838 (2009-13 Forester): front seat belt force limiter may not work in a crash; ask whether it was done",
+      "src": [
+       "S5"
+      ]
+     },
+     {
+      "what": "Oil consumption and engine failures reported by owners",
+      "years": [
+       2009,
+       2013
+      ],
+      "engines": [],
+      "watch_for": "Owner reviews on Cars.com mention high oil use and engine failures (no rate known); check the oil level and ask for service records",
+      "src": [
+       "S1"
+      ]
+     }
+    ],
+    "fluids": []
+   },
+   "praise": [
+    {
+     "line": "IIHS Top Safety Pick for 2010 and 2011",
+     "years": [
+      2010,
+      2011
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "IIHS rated it Good in front, side, roof strength and head restraints",
+     "years": [
+      2009,
+      2013
+     ],
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "line": "Reviewers like the cargo area, rear visibility and tight turning circle",
+     "years": [
+      2013
+     ],
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Cargo volume",
+     "why": "Cars.com shows 68 and 34 cu ft without saying which is seats up; rear legroom shows 34 in on 2011 and 38 in on 2013, so left out"
+    },
+    {
+     "fact": "Timing belt vs chain per engine",
+     "why": "no Subaru or reputable maintenance source opened; Wikipedia only says the FB25 replaced the EJ253 for 2011"
+    },
+    {
+     "fact": "Service intervals and fluids",
+     "why": "Subaru maintenance PDFs returned 404; WebSearch cap used up"
+    },
+    {
+     "fact": "LATCH layout",
+     "why": "no source found"
+    },
+    {
+     "fact": "Trim feature lists and sweet-spot trim",
+     "why": "no Subaru spec sheet opened; trim lines are thin"
+    },
+    {
+     "fact": "NHTSA 5-star ratings",
+     "why": "nhtsa.gov returned 403"
+    },
+    {
+     "fact": "Head gasket issues",
+     "why": "no source found for this generation"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 6
+   }
+  },
+  {
+   "gen": "g2",
+   "label": "2nd generation",
+   "years": [
+    2005,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "IIHS 2006 Subaru Forester ratings (apply 2003-08)",
+     "url": "https://www.iihs.org/ratings/vehicle/subaru/forester-4-door-suv/2006",
+     "kind": "government"
+    },
+    "S2": {
+     "title": "NHTSA recalls 2008 Forester (11V464)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2008",
+     "kind": "government"
+    },
+    "S3": {
+     "title": "NHTSA recalls 2006 Forester (07V043, 11V464)",
+     "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=subaru&model=forester&modelYear=2006",
+     "kind": "government"
+    },
+    "S4": {
+     "title": "Cars.com 2006 Subaru Forester research page",
+     "url": "https://www.cars.com/research/subaru-forester-2006/",
+     "kind": "review"
+    },
+    "S5": {
+     "title": "Wikipedia: Subaru Forester (second generation)",
+     "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "CarComplaints: 2006 Subaru Forester problems",
+     "url": "https://www.carcomplaints.com/Subaru/Forester/2006/",
+     "kind": "review"
+    },
+    "S7": {
+     "title": "EPA fueleconomy.gov 2006 Forester AWD",
+     "url": "https://www.fueleconomy.gov/ws/rest/vehicle/22584",
+     "kind": "government"
+    }
+   },
+   "trims": [
+    {
+     "name": "X",
+     "years": [
+      2005,
+      2008
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Standard all-wheel drive",
+      "Five seats"
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "XS",
+     "years": [
+      2005,
+      2005
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Sold only in 2005; replaced by Premium package in 2006"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "X Premium package",
+     "years": [
+      2006,
+      2008
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Premium package option on the X"
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "L.L.Bean Edition",
+     "years": [
+      2005,
+      2008
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Automatic only (Cars.com 2006 listing)"
+     ],
+     "src": [
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "name": "Sports",
+     "years": [
+      2007,
+      2008
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L flat-4"
+     ],
+     "adds": [
+      "Bottle holder in the front doors"
+     ],
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "name": "XT Limited",
+     "years": [
+      2005,
+      2008
+     ],
+     "body": [
+      "wagon"
+     ],
+     "engines": [
+      "2.5 L turbo flat-4"
+     ],
+     "adds": [
+      "Turbo engine (230 hp from 2006)",
+      "Manual or automatic"
+     ],
+     "src": [
+      "S4",
+      "S5",
+      "S7"
+     ]
+    }
+   ],
+   "trim_picks": [
+    {
+     "pick": "X with Premium package",
+     "line": "Cars.com lists the X with the Premium package as the main trim",
+     "src": [
+      "S4"
+     ]
+    }
+   ],
+   "fit": {
+    "seats": 5,
+    "bodies": [
+     "wagon"
+    ],
+    "cargo_cuft": {},
+    "rear_legroom_in": {},
+    "length_in": {},
+    "tow_lbs": null,
+    "tow_note": "No tow rating found in a source we could open",
+    "awd": true,
+    "latch": null,
+    "src": {
+     "seats": [
+      "S4"
+     ],
+     "awd": [
+      "S4"
+     ]
+    }
+   },
+   "maintenance": {
+    "minder": "Follow the maker's maintenance schedule in the owner's manual; no maker schedule page could be opened",
+    "minder_src": [],
+    "cam_drive": [
+     {
+      "engine": "2.5 L flat-4 (all)",
+      "type": "belt",
+      "interval_mi": null,
+      "note": "Interference engine with a rubber timing belt (breakage can bend valves); Wikipedia suggests changing the water pump, thermostat, tensioner and idlers at the same time",
+      "src": [
+       "S5"
+      ]
+     }
+    ],
+    "items": [],
+    "big_jobs": [],
+    "weak_points": [
+     {
+      "what": "Head gasket leaks",
+      "years": [
+       2005,
+       2008
+      ],
+      "engines": [
+       "2.5 L flat-4"
+      ],
+      "watch_for": "Coolant loss or oil seepage at the head; CarComplaints lists head gasket failure as the top 2006 problem at an average 77,000 miles (about $1,800 repair)",
+      "src": [
+       "S6",
+       "S4",
+       "S5"
+      ]
+     },
+     {
+      "what": "Front lower control arms rust through",
+      "years": [
+       2005,
+       2008
+      ],
+      "engines": [],
+      "watch_for": "Recall 11V464 in 21 states plus D.C. (salt-belt); a broken arm can cause loss of vehicle control",
+      "src": [
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "what": "Passenger airbag sensor wiring pinched",
+      "years": [
+       2006,
+       2006
+      ],
+      "engines": [],
+      "watch_for": "Recall 07V043: short circuit can disable the passenger airbag or start a fire",
+      "src": [
+       "S3"
+      ]
+     }
+    ],
+    "fluids": [
+     {
+      "what": "Fuel",
+      "spec": "Premium for the XT (EPA lists premium for the 2.5 L AWD automatic it tested)",
+      "engines": [
+       "2.5 L turbo"
+      ],
+      "src": [
+       "S7"
+      ]
+     }
+    ]
+   },
+   "praise": [
+    {
+     "line": "IIHS: Good in moderate-overlap front and side tests (rating applies to 2003-08)",
+     "years": [
+      2005,
+      2008
+     ],
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "line": "Standard all-wheel drive with a large moonroof and many storage nooks",
+     "years": [
+      2006,
+      2006
+     ],
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "line": "Turbo XT engine named International Engine of the Year in 2006",
+     "years": [
+      2006,
+      2006
+     ],
+     "src": [
+      "S5"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "fact": "Timing belt interval 105,000 miles",
+     "why": "only on Wikipedia, not allowed as sole source for intervals"
+    },
+    {
+     "fact": "Oil, spark plug, coolant and other service intervals and fluid specs",
+     "why": "no Subaru manual or schedule could be opened"
+    },
+    {
+     "fact": "Cargo volume, rear legroom, length in inches, LATCH",
+     "why": "no spec sheet opened (Wikipedia gives mm only; Edmunds 403)"
+    },
+    {
+     "fact": "Tow rating",
+     "why": "not found"
+    },
+    {
+     "fact": "NHTSA star ratings and complaint pages",
+     "why": "nhtsa.gov returned 403; recalls came from NHTSA API"
+    },
+    {
+     "fact": "Trim price premiums",
+     "why": "no sourced MSRP"
+    },
+    {
+     "fact": "Sources conflict on 2006 trim names",
+     "why": "Cars.com lists X, L.L.Bean, XT Limited; Wikipedia says XS dropped for Premium"
+    },
+    {
+     "fact": "Rear transmission clutch pack binding (2006)",
+     "why": "single owner report on Cars.com, not a confirmed defect"
+    },
+    {
+     "fact": "2008 L.L.Bean: no rear load-leveling, radio upgrade",
+     "why": "Wikipedia sentence tagged citation needed"
+    },
+    {
+     "fact": "Regular fuel for X models",
+     "why": "S7 does not state it"
+    },
+    {
+     "fact": "IIHS head restraint rating",
+     "why": "page does not state which years it covers"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 4,
+    "fixed": 6
+   }
+  }
+ ],
+ "diy": {
+  "g2": {
+   "years": [
+    2005,
+    2008
+   ],
+   "sources": {
+    "V1": {
+     "title": "Tyler Norman: 2002-2008 Forester air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=2k7vYr-tL8o",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "ThePracticalMechanic: 2006 Forester cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=PwIDs2xybAE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Jimmy's Auto Clinic: 2007 Forester wiper blades, J-hook arm (video + description)",
+     "url": "https://www.youtube.com/watch?v=P74ETrEUAqM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "DIY Car Hunters: 2006 Forester battery (video + description)",
+     "url": "https://www.youtube.com/watch?v=idBEyia9el8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2003-2008 Forester (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=ijyiMw-RrkQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Bootstrappin': 2006 Forester EJ25 SOHC spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=17NEkYAQzwE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "K. Bros Automotive: Forester 2003-2008 headlight bulb (video + description)",
+     "url": "https://www.youtube.com/watch?v=-Jarg_8E26o",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2003-2008 Forester (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=k9WoZcVyMIw",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "TRQ: spark plugs 2003-2008 Forester (description: 5/8 in socket, 1 h 12 min pro time)",
+     "url": "https://www.youtube.com/watch?v=V8PqB0T7PBE",
+     "kind": "video"
+    },
+    "V10": {
+     "title": "TRQ: low beam bulbs 2003-2008 Forester (description: 10 mm socket, 18 min pro time)",
+     "url": "https://www.youtube.com/watch?v=AaM1_toW4EY",
+     "kind": "video"
+    },
+    "V11": {
+     "title": "Filterheads: 2006 Forester cabin filter AQ1128 (fits 2003-2008)",
+     "url": "https://www.youtube.com/watch?v=B8dpgLfe57I",
+     "kind": "video"
+    },
+    "V12": {
+     "title": "Filterheads: 2007 Forester H4 2.5L engine air filter TA24278 / AF293",
+     "url": "https://www.youtube.com/watch?v=zoqng1DP-SU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2k7vYr-tL8o",
+      "title": "2002-2008 Subaru Forester How To Change the Air Filter",
+      "channel": "Tyler Norman",
+      "views": 7935,
+      "duration_s": 113,
+      "upload": "20220604",
+      "match": "Title and description say 2nd-gen Forester 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "V1: 113 s video. Our guess for a first-timer including finding the clips.",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped back down fully",
+      "how_bad": "Unfiltered air can get in; re-seat the lid",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No specific tools listed (video is 113 s)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.5 L (H4)",
+       "spec": "Purolator TA24278 / AF293 (shown for a 2007 2.5 L)",
+       "src": [
+        "V12"
+       ]
+      }
+     ],
+     "ebay_q": "TA24278 engine air filter",
+     "skip_if": "If the airbox is cracked or the filter is oily, let a shop find out why.",
+     "note": "Turbo (XT) fitment not sourced; check the part against your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PwIDs2xybAE",
+      "title": "2006 Subaru Forester Cabin Air Filter Checking and Replacement",
+      "channel": "ThePracticalMechanic",
+      "views": 9488,
+      "duration_s": 223,
+      "upload": "20180813",
+      "match": "Title says 2006 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      10,
+      20
+     ],
+     "basis": "V2: 223 s video; V11 steps: remove screws, drop glovebox, swap filter.",
+     "risk": {
+      "level": "low",
+      "what": "Breaking glovebox clips when lowering it",
+      "how_bad": "A cheap clip or stop",
+      "src": [
+       "V11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Screwdriver for the glovebox screws (V11 shows removing screws)",
+       "src": [
+        "V11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2003-2008 Forester)",
+       "spec": "Air Qualitee AQ1128 (fits Forester 2003-2008)",
+       "src": [
+        "V11"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1128 cabin air filter",
+     "skip_if": "If the glovebox or housing is broken or full of rodent nest, a shop can sort it out.",
+     "note": "V2 notes a rodent had chewed the filter; check for nesting."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "P74ETrEUAqM",
+      "title": "2007 Subaru Forester | Wiper Blade Replacement | A How To Guide",
+      "channel": "Jimmy's Auto Clinic",
+      "views": 1066,
+      "duration_s": 645,
+      "upload": "20250406",
+      "match": "Title says 2007 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: 645 s video on J-hook arms (video is long and chatty). Time is our guess.",
+     "risk": {
+      "level": "low",
+      "what": "Arm snapping down onto the glass (our general caution)",
+      "how_bad": "A cracked windshield; hold the arm up",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tool list in V3; most blades unclip by hand (our expectation, unsourced)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade set",
+       "spec": "Lengths not sourced; measure your old blades",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "If the arm is bent or the wiper won't park right, a shop should check the motor.",
+     "note": "Wiper lengths dropped: no loadable written source."
+    },
+    "battery": {
+     "video": {
+      "id": "idBEyia9el8",
+      "title": "How To Remove Change and Replace a Car Battery - 2006 Subaru Forester",
+      "channel": "DIY Car Hunters",
+      "views": 11871,
+      "duration_s": 309,
+      "upload": "20190719",
+      "match": "Title says 2006 Forester"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 309 s video. Our guess includes cleaning terminals.",
+     "risk": {
+      "level": "medium",
+      "what": "Touching a wrench between positive and metal body (our general caution)",
+      "how_bad": "Sparks or a blown fuse; disconnect negative first",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic wrenches/sockets (video description gives no list)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group size not sourced; match your old one",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "ebay_q": "car battery",
+     "skip_if": "If the battery tray or cables are heavily corroded, a shop is the better call.",
+     "note": "Radio code and clock may need re-entry after the swap (our caution, unsourced)."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ijyiMw-RrkQ",
+      "title": "How to Replace Front Brakes 2003-2008 Subaru Forester",
+      "channel": "TRQ",
+      "views": 20851,
+      "duration_s": 544,
+      "upload": "20240712",
+      "match": "Title and description list 2003-2008 Forester"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V5: 544 s video; TRQ pro time 54 min with jack, stands and caliper compressor.",
+     "risk": {
+      "level": "high",
+      "what": "Brakes put back wrong or caliper bolts loose",
+      "how_bad": "Brake failure; this is a safety job",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flat screwdriver, pry bar, 17 mm wrench, 14/17/19 mm sockets, caliper compressor",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (and rotors if worn)",
+       "spec": "Fitment per engine/trim not sourced",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If you have never done brakes or a bolt is seized, pay a shop.",
+     "note": "Torque specs dropped: only the video lists tools, no written torque source."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "17NEkYAQzwE",
+      "title": "How to Replace Spark Plugs on a 2006 Subaru Forester (SOHC EJ25 P0301, P0302, P0303, P0304)",
+      "channel": "Bootstrappin'",
+      "views": 26447,
+      "duration_s": 200,
+      "upload": "20210203",
+      "match": "Title says 2006 Forester, SOHC EJ25 (non-turbo 2.5 L)"
+     },
+     "video_note": "Non-turbo 2.5 L only; the XT turbo is a different engine.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "V9: TRQ pro time 1 h 12 min, 5/8 in plug socket, extensions, torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the head",
+      "how_bad": "A damaged cylinder head; costly",
+      "src": [
+       "V9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "5/8 in spark plug socket, ratchet, extensions, torque wrench, silicone paste, magnet",
+       "src": [
+        "V9"
+       ]
+      },
+      {
+       "t": "Bosch 9600 plugs shown (4 needed)",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs x4 (2.5 L)",
+       "spec": "Plug model and gap not sourced; Bosch 9600 shown in V6",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "ebay_q": "spark plugs 2.5L Subaru Forester",
+     "skip_if": "If plugs have never been changed or a plug feels stuck, a shop avoids stripped threads.",
+     "note": "Torque and gap dropped: video-only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "-Jarg_8E26o",
+      "title": "How to Replace Headlight Bulb - Subaru Forester (2003-2008)",
+      "channel": "K. Bros Automotive",
+      "views": 36506,
+      "duration_s": 214,
+      "upload": "20230223",
+      "match": "Title says Forester 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "V7: 214 s. V10: TRQ pro time 18 min, 10 mm socket.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the new bulb glass with bare fingers",
+      "how_bad": "Bulb burns out early; wear gloves",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and ratchet, gloves",
+       "src": [
+        "V10"
+       ]
+      },
+      {
+       "t": "Gloves to keep skin off the new bulb glass (V7 description)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam headlight bulb",
+       "spec": "Bulb type not sourced; check your owner's manual or the old bulb",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the housing is foggy, cracked or the connector is melted, a shop.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "k9WoZcVyMIw",
+      "title": "How to Change Oil 2003-2008 Subaru Forester",
+      "channel": "TRQ",
+      "views": 36041,
+      "duration_s": 609,
+      "upload": "20221027",
+      "match": "Title and description list 2003-2008 Forester"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 609 s video; basic hand tools, oil filter wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket, loose drain plug, or wrong oil level",
+      "how_bad": "Oil leak or engine damage",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Phillips screwdriver, 18 mm socket, trim tool set, oil filter wrench, ratchet, rags",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil and filter",
+       "spec": "Grade, capacity and filter number not sourced; use the owner's manual",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or the filter is stuck, a shop.",
+     "note": "Drain plug torque dropped: video-only."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (brake, plug, drain plug)",
+     "why": "only video sources"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Blade lengths",
+     "why": "no loadable written source"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size",
+     "why": "no loadable source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil grade/capacity, filter number",
+     "why": "no loadable source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part and gap",
+     "why": "no loadable source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Bulb type",
+     "why": "no loadable source"
+    },
+    {
+     "job": "all",
+     "fact": "Written parts and how-to pages",
+     "why": "subaruparts 403, CarCareKiosk 500, Interstate no match, WebSearch cap reached"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Pocket screwdriver/gloves tool list attributed to a TRQ wiper video",
+     "why": "that video is not in the sources and was not checked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru Parts Deal: 2011 Forester spark plugs (22401AA780 NGK SILZKAR7B11 for 2.5L; 22401AA670 NGK SILFR6A for XT)",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Subaru Parts Deal: 2011 Forester oil filters (15208AA160, 15208AA100, 15208AA130)",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Subaru Parts Deal: 2011 Forester engine air filter 16546AA120",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Subaru Parts Deal: 2011 Forester cabin air filter 72880FG000",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Subaru Parts Deal: 2011 Forester battery 82110AA010 (55D23L MF)",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Subaru Parts Deal: 2011 Forester front brake pad kit 26296SC010",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Subaru Parts Deal: 2011 Forester wiper blades (600 mm driver, 450 mm passenger, 350 mm rear)",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-forester-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Cararac: recommended engine oil, Subaru Forester 2008-2013 (SH)",
+     "url": "https://cararac.com/engine_oil/subaru/forester.html",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Matthew Warpenberg: Forester oil change + air filter, 2011 2.5L SH (video)",
+     "url": "https://www.youtube.com/watch?v=dKzCgywgXXE",
+     "kind": "video"
+    },
+    "S10": {
+     "title": "DIY Tutorial Guy: 2010 Forester (3rd gen) cabin air filter change (video)",
+     "url": "https://www.youtube.com/watch?v=swgM0TLVizY",
+     "kind": "video"
+    },
+    "S11": {
+     "title": "Filterheads: replace engine air filter 2010 Forester (video, 96 s)",
+     "url": "https://www.youtube.com/watch?v=FiceUhjJPMc",
+     "kind": "video"
+    },
+    "S12": {
+     "title": "Jimmy's Auto Clinic: wiper blades on a 2009 Forester (video)",
+     "url": "https://www.youtube.com/watch?v=VsmNr2uOF50",
+     "kind": "video"
+    },
+    "S13": {
+     "title": "TwoFourSevenDIY: battery replacement 2012 Forester (video)",
+     "url": "https://www.youtube.com/watch?v=xauDs1JmkyU",
+     "kind": "video"
+    },
+    "S14": {
+     "title": "Valley Mobile Automotive: 2009-2013 Forester front brakes, pads and rotors (video)",
+     "url": "https://www.youtube.com/watch?v=AZHAK9aGccw",
+     "kind": "video"
+    },
+    "S15": {
+     "title": "Gridsquare: change the spark plugs on a 2009-2013 Forester (video)",
+     "url": "https://www.youtube.com/watch?v=WptT8PNNLgY",
+     "kind": "video"
+    },
+    "S16": {
+     "title": "DIY Tutorial Guy: 2010 Forester (3rd gen) low beam headlight bulb (video; H11 stated)",
+     "url": "https://www.youtube.com/watch?v=ooJ7KVBoC-M",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FiceUhjJPMc",
+      "title": "How to Replace Engine Air Filter 2010 Subaru Forester | TA35592, AF3984",
+      "channel": "Filterheads",
+      "views": 20863,
+      "duration_s": 96,
+      "upload": "20180629",
+      "match": "Title says 2010 Forester (3rd gen)"
+     },
+     "video_note": "Short parts-seller clip, but it matches the generation.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S11: the video shows open hood, undo fasteners, swap filter in about 90 seconds",
+     "risk": {
+      "level": "low",
+      "what": "Housing not fully clipped shut, leaving the air path unsealed",
+      "how_bad": "Dirty air into the engine until you re-seat the lid",
+      "src": [
+       "S11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (the video releases the housing fasteners by hand)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA120 (replaced by 16546AA12A), 2011 listing; fits 2.5i, X, XT trims",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2010 2011 2012 Subaru Forester engine air filter",
+     "skip_if": "If the housing is cracked or the clips are broken, a shop or dealer part is the safer fix.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "swgM0TLVizY",
+      "title": "2010 Subaru Forester (3rd Gen) - Cabin Air Filter Change",
+      "channel": "DIY Tutorial Guy",
+      "views": 12023,
+      "duration_s": 376,
+      "upload": "20220228",
+      "match": "Title says 2010 Forester (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "S10: the filter is behind the glove box; the video removes the glove box damper and pries two tabs",
+     "risk": {
+      "level": "low",
+      "what": "Snapping a glove box tab or the damper arm when pulling it off",
+      "how_bad": "A cheap clip, glove box still works",
+      "src": [
+       "S10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Flathead screwdriver (to pry the glove box tabs)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FG000 (2.0L, 2.5L and turbo trims)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Subaru Forester cabin air filter 72880FG000",
+     "skip_if": "If the glove box tabs are already broken or brittle, a shop can do it fast for little.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "VsmNr2uOF50",
+      "title": "How To Replace Wiper Blades | On A 2009 Subaru Forester |",
+      "channel": "Jimmy's Auto Clinic",
+      "views": 10822,
+      "duration_s": 424,
+      "upload": "20210627",
+      "match": "Title says 2009 Forester (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "S12: J-hook blade swap shown in about 7 minutes, no tools mentioned",
+     "risk": {
+      "level": "low",
+      "what": "Letting the metal arm snap back onto the windshield",
+      "how_bad": "A cracked windshield is the worst case, so hold the arm",
+      "src": [
+       "S12"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver wiper blade",
+       "spec": "Subaru 86542SC110, 600 mm (about 24 in), driver side",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Passenger wiper blade",
+       "spec": "450 mm (about 18 in), Subaru 86542SC160 likely (listing doesn't label the side)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "350 mm (about 14 in)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades Subaru Forester",
+     "skip_if": "If the arm is bent or the new blade still skips, the arm needs replacing, which a shop can do.",
+     "note": "Lengths from the 2011 Subaru parts listing in mm; inches are our conversion. Confirm passenger size on your car."
+    },
+    "battery": {
+     "video": {
+      "id": "xauDs1JmkyU",
+      "title": "Subaru Battery Replacement - 2012 Forester",
+      "channel": "TwoFourSevenDIY",
+      "views": 16840,
+      "duration_s": 594,
+      "upload": "20211011",
+      "match": "Title says 2012 Forester (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "S13: 10 minute video; 10 mm nuts on terminals and two 10 mm bracket nuts; chapters for cables, tie-down, first start",
+     "risk": {
+      "level": "medium",
+      "what": "Rusty hold-down studs snap, or memory (radio, idle) resets after disconnecting",
+      "how_bad": "A new bracket set; the car idles oddly until it relearns",
+      "src": [
+       "S13"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm wrench or socket",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "t": "Penetrating oil for the rusty hold-down nuts",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Subaru 82110AA010, listed as 55D23L MF (2011 listing, 2.5L incl. turbo)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery Subaru Forester",
+     "skip_if": "If the hold-down studs are badly rusted, or you want memory settings kept, a shop with a memory saver is easier.",
+     "note": "The video shows a battery saver on the OBD2 port to keep settings. 55D23L is a Japanese-style size code, so check the old battery's label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AZHAK9aGccw",
+      "title": "2009-2013 Subaru Forester Front Brakes (How To) Pads and Rotors Replacement",
+      "channel": "Valley Mobile Automotive",
+      "views": 75013,
+      "duration_s": 488,
+      "upload": "20221215",
+      "match": "Title says 2009-2013 Forester; uses a 2011 Forester X"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "S14: 8 minute video with jack stands, 14 mm caliper bolts, 17 mm bracket bolts, cleaning and greasing slide pins; pads and rotors together",
+     "risk": {
+      "level": "high",
+      "what": "Wrong bolt tightness, a pad left unseated, or a caliper left hanging by its hose",
+      "how_bad": "Brakes are safety critical: a mistake can mean brake failure",
+      "src": [
+       "S14"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Jack and jack stands",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "14 mm and 17 mm sockets, long extension",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Flathead screwdriver, wire brush or scraper",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Caliper grease",
+       "src": [
+        "S14"
+       ]
+      },
+      {
+       "t": "Torque wrench (the video lists one)",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Subaru kit 26296SC010 (superseded by 26296SC011), 2.5L incl. turbo",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "2009-2013 Subaru Forester front brake pads",
+     "skip_if": "If you have never done brakes, the pedal feels soft, or a caliper bolt is seized, use a shop.",
+     "note": "Torque values are left out: only the video states them and no written source loaded. Use the service manual."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "WptT8PNNLgY",
+      "title": "How to change the sparkplugs on a 2009-2013 Forester",
+      "channel": "Gridsquare",
+      "views": 164836,
+      "duration_s": 481,
+      "upload": "20200121",
+      "match": "Title says 2009-2013 Forester"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      60,
+      180
+     ],
+     "basis": "S15: the uploader says one to two hours; battery out, air box off for the passenger side, swivel 14 mm plug socket needed",
+     "risk": {
+      "level": "high",
+      "what": "Cross-threading or dropping a plug in the tight engine bay, or wrong tightness",
+      "how_bad": "A stripped head means a very costly repair",
+      "src": [
+       "S15"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm swivel (magnetic) spark plug socket",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "t": "10 mm wrench and 10 mm socket, 3/8 in extension",
+       "src": [
+        "S15"
+       ]
+      },
+      {
+       "t": "5/16 in nut driver (air box hose clamp)",
+       "src": [
+        "S15"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L non-turbo (4)",
+       "spec": "Subaru 22401AA780, NGK SILZKAR7B11 (superseded by 22401AA781)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L turbo XT (4)",
+       "spec": "Subaru 22401AA670, NGK SILFR6A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK SILZKAR7B11 spark plugs",
+     "skip_if": "If the plugs have never been changed and the car is past 100K miles, or you lack a torque wrench, use a shop.",
+     "note": "Plug gap and torque are left out: no written source loaded. The video car's engine is not stated, so check which plug your engine takes."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ooJ7KVBoC-M",
+      "title": "2010 Subaru Forester (3rd Gen) - How to replace the low beam headlight bulb (and a 2020 prediction!)",
+      "channel": "DIY Tutorial Guy",
+      "views": 86363,
+      "duration_s": 465,
+      "upload": "20200114",
+      "match": "Title says 2010 Forester (3rd gen)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "S16: 8 minute video; twist-off cap, push a button on the connector; the passenger side needs a part removed first",
+     "risk": {
+      "level": "low",
+      "what": "Touching the bulb glass, or a loose cap letting water in",
+      "how_bad": "A shorter bulb life; a fogged lamp if the cap is not sealed",
+      "src": [
+       "S16"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools for the driver side (twist cap and connector); gloves advised",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "Check the old bulb or owner's manual (type not confirmed in writing)",
+       "src": [
+        "S16"
+       ]
+      }
+     ],
+     "ebay_q": "Subaru Forester low beam headlight bulb",
+     "skip_if": "If the part you must remove on the passenger side is stuck, or the lamp has water inside, a shop can do it.",
+     "note": "Bulb type is stated only in the video, so it is not shown as a spec. High beam and fog types are not sourced."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "dKzCgywgXXE",
+      "title": "Subaru Forester Oil change + Air filter | 2011 4-Cyl, PZEV, 2.5 Liter | SH - Third Generation |",
+      "channel": "Matthew Warpenberg",
+      "views": 26763,
+      "duration_s": 410,
+      "upload": "20200914",
+      "match": "Title says 2011 Forester SH, third generation"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "S9: first-timer video: drain plug, filter sits on top of the engine, refill and recheck the dipstick",
+     "risk": {
+      "level": "medium",
+      "what": "Drain plug not tightened right, a double gasket on the filter, or overfilling",
+      "how_bad": "A leak, or engine damage if the oil runs low or high",
+      "src": [
+       "S9"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Drain pan and funnel",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "t": "Wrench or socket for the drain plug (size not stated)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.0XT and 2.5i trims (2011 listing)",
+       "spec": "Subaru 15208AA160 (replaced by 15208AA21A)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter, Sports/L.L.Bean/X/XS/XT trims (2011 listing)",
+       "spec": "Subaru 15208AA100; X trims on DOHC 2.5L also 15208AA130",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.5L non-turbo",
+       "spec": "0W-20 (the page also lists 5W-30, mixed by market); follow your manual",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.5L turbo XT",
+       "spec": "5W-30",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "Subaru Forester oil filter 15208AA100",
+     "skip_if": "If you can't lift the car safely or can't dispose of used oil, use a quick lube.",
+     "note": "Part numbers are from the 2011 listing; other years may differ. Capacity and torque left out: sources disagree or video-only."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "Torque specs (drain plug, caliper bolts, spark plugs, battery)",
+     "why": "only in videos; no written source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacity with filter",
+     "why": "Cararac lists conflicting 4.2 L and 5.2 L entries; the video guesses 4.8 to 5.1 qt"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug gap",
+     "why": "no written source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "US BCI group size",
+     "why": "only the Subaru 55D23L code was sourced"
+    },
+    {
+     "job": "all",
+     "fact": "NGK, Interstate, CarCareKiosk, Haynes, Carwitter fitment pages",
+     "why": "returned 404/405/500 or no Subaru data; dropped"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "H11 low beam bulb type",
+     "why": "only stated in the video; no written source"
+    },
+    {
+     "job": "all",
+     "fact": "Part numbers for 2009, 2010, 2012, 2013",
+     "why": "only the 2011 listings were checked; numbers shown are labeled as 2011"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 6
+   }
+  },
+  "g4": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Cararac: recommended engine oil, Subaru Forester SJ (2013-2026): 2.5i 0W-20/5W-30/5W-40, 2.0 XT 5W-30/5W-40",
+     "url": "https://cararac.com/engine_oil/subaru/forester.html",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter 2014-2018 Forester (video + description, part CA9997)",
+     "url": "https://www.youtube.com/watch?v=QuWDmfU7UIU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: cabin air filter 2014-2018 Forester (video + description, part CF10930)",
+     "url": "https://www.youtube.com/watch?v=BSaDrHzx0J8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Christophers How To: wipers 2013-2018 Forester SJ (video + description, Bosch ICON 26A and 17A)",
+     "url": "https://www.youtube.com/watch?v=hHMt1z95Z9U",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "repairED: battery 2013-2018 Forester (video)",
+     "url": "https://www.youtube.com/watch?v=AxSq7gUKhFc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ/1A Auto: front brakes 2014-2018 Forester (video + description tool list: 14, 17, 19 mm)",
+     "url": "https://www.youtube.com/watch?v=AsyZ0h9kAas",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: spark plugs 2014-2018 Forester 2.5L H4 (video + description tool list: 10, 14 mm)",
+     "url": "https://www.youtube.com/watch?v=FCzXTwn2otA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: headlight bulbs 2014-2018 Forester (video + description: H11 low, 9005 high, under 10 min)",
+     "url": "https://www.youtube.com/watch?v=H4BXHwKblMY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: oil change 2014-2018 Forester 2.5L H4 (video + description tool list)",
+     "url": "https://www.youtube.com/watch?v=xPke4UQ33g4",
+     "kind": "video"
+    },
+    "V9": {
+     "title": "1A Auto: oil change 13-18 Forester (description tool list: 14 mm wrench, filter wrench, pan)",
+     "url": "https://www.youtube.com/watch?v=PDBX0gzs2Ik",
+     "kind": "video"
+    },
+    "V10": {
+     "title": "1A Auto: spark plugs 13-18 Forester (description: 5/16 in plug socket, torque wrench, rust penetrant; 31 min)",
+     "url": "https://www.youtube.com/watch?v=vS3JziiVsRI",
+     "kind": "video"
+    },
+    "V11": {
+     "title": "1A Auto: engine air filter 13-18 Forester (description: no tools needed)",
+     "url": "https://www.youtube.com/watch?v=5EM_f77ow0g",
+     "kind": "video"
+    },
+    "V12": {
+     "title": "DIY Car Hunters: battery 2015 Forester (video, 7:52)",
+     "url": "https://www.youtube.com/watch?v=bWNvMqLSc-s",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "QuWDmfU7UIU",
+      "title": "How to Replace Engine Air Filter - Subaru Forester (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 49258,
+      "duration_s": 170,
+      "upload": "20230823",
+      "match": "Title and description list 2014-2018 Forester"
+     },
+     "video_note": "Video says gasoline engine, no engine named; the 2.0 XT turbo airbox may differ.",
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V1: 3-4 minutes, no tools. V11: 1A Auto lists no tools needed (77 s video).",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid clips not fully latched",
+      "how_bad": "Unfiltered air gets in; redo it",
+      "src": [
+       "V11"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1",
+        "V11"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Part number CA9997 from the video description; confirm fitment before buying",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "subaru forester engine air filter",
+     "skip_if": "If the airbox clips are broken or the lid will not seal, let a shop fix it.",
+     "note": "Part number from one video description only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "BSaDrHzx0J8",
+      "title": "How to Replace Cabin Air Filter - Subaru Forester (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 45948,
+      "duration_s": 142,
+      "upload": "20230822",
+      "match": "Title and description list 2014-2018 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: description says under 5 minutes; the video runs 2:22.",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or filter door",
+      "how_bad": "A snapped plastic tab",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Part number CF10930 from the video description; confirm fitment before buying",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "subaru forester cabin air filter",
+     "skip_if": "If the glovebox stops will not release, stop and check a manual before forcing it.",
+     "note": "Part number from one video description only."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hHMt1z95Z9U",
+      "title": "Subaru Forester HOW TO: Replace Windshield Wiper (2013-2018 SJ)",
+      "channel": "Christopher's How To",
+      "views": 242713,
+      "duration_s": 162,
+      "upload": "20190421",
+      "match": "Title says 2013-2018 Forester SJ"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: description calls it a quick 2 minute video.",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back on the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Driver and passenger blades",
+       "spec": "26 in driver, 17 in passenger (Bosch ICON 26A and 17A in the video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needs a shop; just hold the arm so it does not slam down.",
+     "note": "Rear wiper size not sourced."
+    },
+    "battery": {
+     "video": {
+      "id": "AxSq7gUKhFc",
+      "title": "How to replace change battery in Subaru Forester 2013-2018",
+      "channel": "repairED",
+      "views": 53982,
+      "duration_s": 261,
+      "upload": "20190328",
+      "match": "Title says 2013-2018 Forester"
+     },
+     "video_note": "The video's description is generic; the title carries the match.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: 4:21 video. V12: a 2015 Forester battery video runs 7:52 and removes clips and covers.",
+     "risk": {
+      "level": "medium",
+      "what": "Idle and electronics reset after the swap",
+      "how_bad": "Rough idle until the car relearns; a shop can help",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools; sizes not stated in a source",
+       "src": [
+        "V4",
+        "V12"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12V battery",
+       "spec": "Group size not sourced; check your old battery's label",
+       "src": []
+      }
+     ],
+     "ebay_q": "subaru forester battery",
+     "skip_if": "If the terminals are corroded or the car idles badly after, a shop can retrain it.",
+     "note": "Group size not sourced; match the label on your battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AsyZ0h9kAas",
+      "title": "How to Replace Front Brakes 2014-2018 Subaru Forester",
+      "channel": "TRQ",
+      "views": 38318,
+      "duration_s": 1082,
+      "upload": "20241206",
+      "match": "Title says 2014-2018 Forester (done on 2014 2.5i)"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "V5: 18 minute video with jack, 14/17/19 mm sockets, torque wrench and caliper tools.",
+     "risk": {
+      "level": "high",
+      "what": "Caliper bolts or pad hardware put back wrong",
+      "how_bad": "Weak or failed brakes; get the car checked",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14, 17 and 19 mm sockets",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Ratchet and extensions",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper compressor and caliper hanger",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake grease and brake cleaner",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Pry bar and locking pliers",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (rotors often done at the same time)",
+       "spec": "2014-2018 Forester; confirm trim",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "subaru forester front brake pads",
+     "skip_if": "If you have never done brakes or lack stands and a torque wrench, use a shop.",
+     "note": "Torque values dropped: only stated in video."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FCzXTwn2otA",
+      "title": "How to Replace Spark Plugs 2014-2018 Subaru Forester 2.5L H4",
+      "channel": "TRQ",
+      "views": 9573,
+      "duration_s": 209,
+      "upload": "20260810",
+      "match": "Title says 2014-2018 Forester 2.5L H4"
+     },
+     "video_note": "This is the 2.5L only; the 2.0 XT turbo is a different engine.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "V6: 3:29 video, 10 and 14 mm sockets and torque wrench. V10: the longer 1A Auto video runs 31 min.",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping debris in the hole",
+      "how_bad": "Damaged cylinder head; a costly repair",
+      "src": [
+       "V10"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm and 14 mm sockets, extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "5/16 in spark plug socket",
+       "src": [
+        "V10"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V6",
+        "V10"
+       ]
+      },
+      {
+       "t": "Rust penetrant, magnet",
+       "src": [
+        "V10"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Plug model and gap not sourced; use your owner's manual",
+       "src": []
+      }
+     ],
+     "ebay_q": "subaru forester 2.5 spark plugs",
+     "skip_if": "If plugs have never been changed or a plug feels stuck, let a shop do it.",
+     "note": "Plug torque and gap dropped (no written source)."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "H4BXHwKblMY",
+      "title": "How to Replace Headlight Bulbs - Subaru Forester (2014-2018)",
+      "channel": "Virar Automotive",
+      "views": 161836,
+      "duration_s": 307,
+      "upload": "20230906",
+      "match": "Title and description list 2014-2018 Forester"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "V7: description says under 10 minutes.",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass or a broken connector clip",
+      "how_bad": "A burned-out bulb or a $15 connector",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam",
+       "spec": "H11",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "p": "High beam",
+       "spec": "9005",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 9005 headlight bulb",
+     "skip_if": "If yours has HID or LED headlights, bulbs are not a simple swap; see a shop.",
+     "note": "Bulb sizes come from one video description (V7); confirm with your owner's manual or the old bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "xPke4UQ33g4",
+      "title": "How to Change Engine Oil 2014-2018 Subaru Forester 2.5L H4",
+      "channel": "TRQ",
+      "views": 15392,
+      "duration_s": 457,
+      "upload": "20250106",
+      "match": "Title says 2014-2018 Forester 2.5L H4"
+     },
+     "video_note": "2.5L video; the 2.0 XT turbo is different.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V8: 7:37 video with ratchet, drain pan, filter wrench and torque wrench.",
+     "risk": {
+      "level": "medium",
+      "what": "Over-tightening the drain plug or a loose or doubled filter gasket",
+      "how_bad": "A stripped pan or an oil leak",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket and ratchet (drain plug)",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "14 mm wrench (1A Auto lists this instead)",
+       "src": [
+        "V9"
+       ]
+      },
+      {
+       "t": "Oil filter wrench, drain pan, funnel",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine oil, 2.5i",
+       "spec": "0W-20 first listed (5W-30 and 5W-40 also listed); fill amount: see owner's manual",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine oil, 2.0 XT turbo",
+       "spec": "5W-30 or 5W-40; fill amount: see owner's manual",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Part number not sourced",
+       "src": []
+      }
+     ],
+     "ebay_q": "subaru forester oil filter",
+     "skip_if": "If the drain plug will not budge or the filter is stuck, a shop is cheaper than a stripped pan.",
+     "note": "Drain plug torque and oil capacities dropped (video-only or one mixed-year reference)."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "All brake torque specs",
+     "why": "Only in video; no written source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plug part number, gap, torque",
+     "why": "No source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter part number, drain plug torque",
+     "why": "No source loaded"
+    },
+    {
+     "job": "battery",
+     "fact": "Group size, terminal torque",
+     "why": "No source loaded"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil capacities (4.2/4.8/5.1 L)",
+     "why": "Only source is a reference site covering 2013-2026 with conflicting 2.5i rows"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 24,
+    "removed": 3,
+    "fixed": 3
+   }
+  },
+  "g5": {
+   "years": [
+    2019,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Motorcodex: 2019-2024 Subaru Forester oil, filter, plug and battery specs",
+     "url": "https://motorcodex.pages.dev/vehicles/2019-2024-subaru-forester/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: engine air filter, Forester 2019-2024 (video + description)",
+     "url": "https://www.youtube.com/watch?v=qPL3GndGo4g",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset: 2019-2024 Forester cabin air filter (video + description)",
+     "url": "https://www.youtube.com/watch?v=KZiURiWV9jQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Yo! DIY Videos: 2020 Forester wiper replacement (video, captions)",
+     "url": "https://www.youtube.com/watch?v=0YAHuN5ENQg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: battery, Forester 2019-2024 (video + description)",
+     "url": "https://www.youtube.com/watch?v=YLqCJmxBFtc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: front brakes 2019-2024 Forester (video + description, tool list)",
+     "url": "https://www.youtube.com/watch?v=VILp6ueKE-A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Lucrativesoldier: 2019 Forester spark plugs (video + description)",
+     "url": "https://www.youtube.com/watch?v=4dETM1Bmc8E",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mike Biker Canada: oil change Forester 2019-2024 (video, captions, description)",
+     "url": "https://www.youtube.com/watch?v=Qk7kmvDCu2c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "qPL3GndGo4g",
+      "title": "How to Replace Engine Air Filter - Subaru Forester (2019-2024)",
+      "channel": "Virar Automotive",
+      "views": 11709,
+      "duration_s": 152,
+      "upload": "20260501",
+      "match": "Title and description name 2019-2024 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "V1: video is 152 s; description says a 3-4 minute job with no tools",
+     "risk": {
+      "level": "low",
+      "what": "Airbox lid not clipped shut",
+      "how_bad": "Unfiltered air gets in; reseat the clips",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.5 L",
+       "spec": "Fram CA12295 per the video description",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "engine air filter Subaru Forester 2019-2024",
+     "skip_if": "If the airbox clips or lid look cracked or the filter is oily, let a shop check it.",
+     "note": "Video covers the gas 2.5 L engine only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "KZiURiWV9jQ",
+      "title": "2019 - 2024 Subaru Forester Cabin Air Filter Replacement",
+      "channel": "Oil Light Reset",
+      "views": 66127,
+      "duration_s": 55,
+      "upload": "20240311",
+      "match": "Title says 2019-2024 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V2: the video does it in 55 s",
+     "risk": {
+      "level": "low",
+      "what": "Forcing the glovebox or fitting the filter backwards",
+      "how_bad": "A broken glovebox clip; reseat the filter",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools shown",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru-number 72880FL000 (AirTechnik 72880FL000 listed as fitting 2019-2024)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL000 cabin air filter",
+     "skip_if": "If the glovebox stops are broken or the housing is cracked, a shop can fix it.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "0YAHuN5ENQg",
+      "title": "Subaru Forester 2020 Windshield Wiper Replacements",
+      "channel": "Yo! DIY Videos",
+      "views": 75993,
+      "duration_s": 105,
+      "upload": "20220929",
+      "match": "Title says 2020 Forester (inside 2019-2024)"
+     },
+     "video_note": "Video is for a 2020; the sizes are not cross-checked with a second source.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "V3: the video does a pair in 105 s using the release button; a flathead can help",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare arm snap onto the glass",
+      "how_bad": "A cracked windshield",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools (flathead screwdriver optional)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wipers",
+       "spec": "26 in driver, 17 in passenger (2020 Forester, per the video)",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "If the arm is bent or new blades still skip, a shop can check the arm.",
+     "note": "Rear wiper size not sourced."
+    },
+    "battery": {
+     "video": {
+      "id": "YLqCJmxBFtc",
+      "title": "How to [EASILY] Replace the Battery - Subaru Forester (2019-2024)",
+      "channel": "Virar Automotive",
+      "views": 8428,
+      "duration_s": 215,
+      "upload": "20260902",
+      "match": "Title and description name 2019-2024 Forester"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "V4: video is 215 s; description says commonly available tools",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong battery type, or radio and clock memory lost",
+      "how_bad": "A start-stop mismatch can hurt charging; reset the radio",
+      "src": [
+       "V4",
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Basic hand tools (sizes not sourced)",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35 per the video description; Motorcodex lists a Q-85 start-stop rated type, so match what is installed",
+       "src": [
+        "V4",
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If you can't match the start-stop battery type, have a shop fit it.",
+     "note": "Group size comes from one video description; check the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "VILp6ueKE-A",
+      "title": "How to Replace Front Brakes 2019-2024 Subaru Forester",
+      "channel": "TRQ",
+      "views": 49130,
+      "duration_s": 618,
+      "upload": "20250505",
+      "match": "Title says 2019-2024 Forester"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "V5: 618 s video; says a pro takes about 1 h 12 min; needs a jack, stands and an impact gun",
+     "risk": {
+      "level": "high",
+      "what": "Loose caliper bolts or pads fitted wrong",
+      "how_bad": "Brakes can fail; torque must come from a written manual",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "14 mm wrench and socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "19 mm socket",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "1/2 in impact gun, jack and stands",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench, brake cleaner, silicone brake lube, wheel chocks",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Pick the set for your trim; rotors are often done together",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "ebay_q": "2019-2024 Subaru Forester front brake pads",
+     "skip_if": "If you have no stands or torque wrench, or the rotors are worn, a shop is the better call.",
+     "note": "Brake torque specs left out: no written source loaded."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4dETM1Bmc8E",
+      "title": "2019 Subaru forester Spark Plug Change",
+      "channel": "Lucrativesoldier",
+      "views": 85826,
+      "duration_s": 502,
+      "upload": "20210805",
+      "match": "Title says 2019 Forester; description gives the 2019+ plug part"
+     },
+     "video_note": "The rear driver-side plug is hard to reach; the author links a separate video for it.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      120
+     ],
+     "basis": "V6: 502 s video; plug part, 10 mm and 9/16 in sockets listed",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or dropping one in the head",
+      "how_bad": "A damaged head is an expensive repair",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "10 mm socket and wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "9/16 in spark plug socket (14 mm also works)",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Flathead screwdriver",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs x4, 2.5 L",
+       "spec": "NGK DILKAR7Q8, Subaru 22401AA940 (not the 2011-2018 22401AA781)",
+       "src": [
+        "V6",
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "NGK DILKAR7Q8 spark plugs",
+     "skip_if": "If the plugs have never been out or the rear driver plug won't reach, a shop is safer.",
+     "note": "Plug gap and torque not sourced."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No clear 2019-2024 bulb video found: the 2019 result removes the whole headlight, others are other generations.",
+     "difficulty": null,
+     "minutes": null,
+     "basis": null,
+     "risk": null,
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": null,
+     "note": "Bulb type and trim split not sourced. Higher trims may use LED headlights; unverified."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Qk7kmvDCu2c",
+      "title": "DIY OIL CHANGE - SUBARU FORESTER 2019-2024 also watch for Outback 20-25, Crosstrek 18-25 & Ascent",
+      "channel": "Mike Biker Canada",
+      "views": 15822,
+      "duration_s": 541,
+      "upload": "20250910",
+      "match": "Title says 2019-2024 Forester (shown on a 2024 Wilderness)"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "V7: 541 s video, 17 mm drain plug; needs a lift or ramps and a drain pan",
+     "risk": {
+      "level": "medium",
+      "what": "A double gasket on the filter, or a loose or overtight drain plug",
+      "how_bad": "Oil leak or a stripped pan thread",
+      "src": [
+       "V7",
+       "S1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "17 mm socket for the drain plug",
+       "src": [
+        "V7"
+       ]
+      },
+      {
+       "t": "Filter removal tool (or by hand), drain pan, ramps or stands, torque wrench",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil",
+       "spec": "0W-20 full synthetic, about 4.4 qt (4.2 L) with filter",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA170 (source marks it verify)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA170 oil filter",
+     "skip_if": "If you can't get the car up safely or the drain plug is stuck, a shop is the better call.",
+     "note": "Drain plug torque left out: Motorcodex says the manual prints none; the video's figure is not used."
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "every torque spec",
+     "why": "no manual or written source loaded; video-only"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type, video, trim split",
+     "why": "no gen-5 bulb video or written fitment source"
+    },
+    {
+     "job": "battery",
+     "fact": "CCA and a second source for group size",
+     "why": "Interstate page did not list it"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "rear wiper size",
+     "why": "no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug gap",
+     "why": "no source"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "second source for part number",
+     "why": "Subaru parts site refused connection; search budget used up"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 34,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g6": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Subaru Parts Deal: 2025 Forester spark plug 22401AA940 (x4)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Subaru Parts Deal: 2025 Forester oil filters 15208AA15A (2.5L and hybrid)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Subaru Parts Deal: 2025 Forester engine air filter 16546AA16A",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Subaru Parts Deal: 2025 Forester cabin air filter 72880FN00A / 72880FL000",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Subaru Parts Deal: 2025 Forester brake pad kits (front 26296FN001, rear 26696VC030)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Subaru Parts Deal: 2025 Forester wiper blades (650 mm and 425 mm refills, 350 mm rear)",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-forester-wiper_blade.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "q0_-xtTewLc",
+      "title": "2019-2025 Subaru Forester Engine Air Filter Replacement",
+      "channel": "Mechanical Malarkey",
+      "views": 4923,
+      "duration_s": 78,
+      "upload": "20260525",
+      "match": "Title covers 2019-2025 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      3,
+      10
+     ],
+     "basis": "OUR rating from the 78-second video; no source states a time",
+     "risk": {
+      "level": "low",
+      "what": "Clips not fully seated, so the lid leaks dirty air",
+      "how_bad": "Cheap fix: reseat the lid",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA16A (2.5L and 2.5L hybrid)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If the filter housing is cracked or you can't get the lid to seal, a shop can check it.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "A1oqMYDI5f0",
+      "title": "2025-2026 Subaru Forester How to Replace Cabin Air Filter",
+      "channel": "Oil Light Reset",
+      "views": 12550,
+      "duration_s": 161,
+      "upload": "20260115",
+      "match": "Title says 2025-2026 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR rating from the 161-second video",
+     "risk": {
+      "level": "low",
+      "what": "Breaking a glovebox tab when pulling it down",
+      "how_bad": "Small plastic part",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FN00A (2.5L and hybrid); 72880FL000 also listed, fitment not stated",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "72880FN00A cabin air filter",
+     "skip_if": "Confirm the part by VIN first; two part numbers are listed.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FqCqp-EPJYo",
+      "title": "Front and rear windshield wiper replacement Subaru Forester: Change wiper blades Subaru 2018-2025",
+      "channel": "Danny Johnson's Garage",
+      "views": 35172,
+      "duration_s": 156,
+      "upload": "20250407",
+      "match": "Title covers 2018-2025 Forester"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "OUR rating from the 156-second video",
+     "risk": {
+      "level": "low",
+      "what": "Letting the wiper arm snap back onto the glass",
+      "how_bad": "Can chip or crack the windshield",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wipers",
+       "spec": "650 mm and 425 mm blades are listed; confirm which side by VIN",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear wiper",
+       "spec": "350 mm",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "650mm 425mm wiper blades",
+     "skip_if": "Easy no-tools job; confirm blade sizes by VIN.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": "No 2025 video; the only Forester battery videos found are 2019-2024 (different generation)",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      25
+     ],
+     "basis": "OUR rating; no 2025 source loaded",
+     "risk": {
+      "level": "low",
+      "what": "Radio and clock settings resetting",
+      "how_bad": "Annoying, no damage",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Subaru Forester battery",
+     "skip_if": "Hybrid models have a high-voltage system and a 12V battery with different rules; let a shop do it.",
+     "note": "Battery group size not sourced for 2025 (Parts Deal page 404); check the manual or the battery store lookup."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "tBQflpvn2sw",
+      "title": "Subaru Forester 2019-2025 Front Brake Replacement Step-by-Step (Avoid Costly Mistakes)",
+      "channel": "Brake X",
+      "views": 7516,
+      "duration_s": 640,
+      "upload": "20260214",
+      "match": "Title covers 2019-2025 Forester"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "OUR rating from the 640-second video plus jack and stands",
+     "risk": {
+      "level": "high",
+      "what": "Wrong reassembly or a stuck caliper bolt",
+      "how_bad": "Brakes are safety-critical",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad kit",
+       "spec": "Subaru 26296FN001 (listed replaced by 26296FN060); listing says 2.5L and hybrid",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear pad kit",
+       "spec": "Subaru 26696VC030 (listed for 2.5L and hybrid)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26296FN001 front brake pads",
+     "skip_if": "Skip DIY if you have never done brakes; this is a safety-critical job.",
+     "note": "No torque specs: none in a written source."
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": "No 2025-specific video found (YouTube search 12-02)",
+     "difficulty": 3,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "OUR rating; no 2025 source",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading or over-tightening a plug",
+      "how_bad": "Damaged cylinder head",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (4)",
+       "spec": "Subaru 22401AA940 (superseded by 22401AA941)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA940 spark plug",
+     "skip_if": "Plugs are a long-interval job; a shop does it with the right torque.",
+     "note": "Gap and torque not sourced."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": "No 2025-specific video found (YouTube search 12-02)",
+     "difficulty": 3,
+     "minutes": [
+      15,
+      45
+     ],
+     "basis": "OUR rating; no source",
+     "risk": {
+      "level": "medium",
+      "what": "Unknown; bulb type not sourced",
+      "how_bad": "n/a",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "Subaru Forester headlight",
+     "skip_if": "2025 may use sealed LED headlights; check your owner's manual before buying a bulb.",
+     "note": "Bulb type not sourced."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "khfDxEWIffE",
+      "title": "2025+ Subaru Forester Oil Change | 2.5 Boxer Engine",
+      "channel": "Automotive Anonymous",
+      "views": 42370,
+      "duration_s": 785,
+      "upload": "20241007",
+      "match": "Title says 2025+ Forester 2.5L"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "OUR rating from the 13-minute video",
+     "risk": {
+      "level": "medium",
+      "what": "Double gasket or over-tightened drain plug",
+      "how_bad": "Leak or stripped pan",
+      "src": []
+     },
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA15A (2.5L and hybrid); 15208AA160 also listed",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA15A oil filter",
+     "skip_if": "If you can't safely lift the car, use a shop.",
+     "note": "Oil grade, capacity and drain plug torque not sourced in writing; left out."
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "drain plug torque, capacity, grade",
+     "why": "video only / no written source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "caliper torque",
+     "why": "no written source"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "page 404"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "gap, torque",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "rear brakes on hybrids can be electronic",
+     "why": "no source"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 1,
+    "fixed": 3
+   }
+  }
+ },
+ "repair_fund": {
+  "by_miles": [
+   [
+    0,
+    250
+   ],
+   [
+    50000,
+    500
+   ],
+   [
+    100000,
+    800
+   ],
+   [
+    150000,
+    1000
+   ],
+   [
+    200000,
+    1200
+   ]
+  ],
+  "li_clamp": [
+   0.75,
+   1.5
+  ]
+ }
+}
