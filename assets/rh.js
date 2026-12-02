@@ -20,7 +20,7 @@
       document.querySelectorAll('.rst-ri').forEach(function (i) { ['input', 'change'].forEach(function (ev) { i.addEventListener(ev, function () { setTimeout(groups, 0); }); }); });
     }
     document.querySelectorAll('.rh-mg').forEach(function (box) {
-      var inp = box.querySelector('.rd2-mi'), bands = box.querySelectorAll('.rh-band'); if (!inp) return;
+      var inp = box.querySelector('.rd2-mi'), bands = box.querySelectorAll('[data-hi]'); if (!inp) return;
       inp.addEventListener('input', function () {
         var v = parseInt(String(inp.value).replace(/[^\d]/g, ''), 10);
         bands.forEach(function (b) { b.classList.toggle('rh-on', v >= 0 && v >= +b.getAttribute('data-lo') && v < +b.getAttribute('data-hi')); });

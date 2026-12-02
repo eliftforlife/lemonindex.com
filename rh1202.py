@@ -12,7 +12,7 @@
 # <details> (still in the HTML for search). Never touches noindex / sitemap rules.
 import re as _rhre, html as _rhh, json as _rhj, os as _rhos, glob as _rhglob
 
-RH_V = '1'
+RH_V = '2'
 RH_CSS = f'<link rel="stylesheet" href="/assets/rd.css?v=1"><link rel="stylesheet" href="/assets/rh.css?v={RH_V}">'   # rd.css: the (i) lines, buttons and EST tag
 RH_JS = f'<script src="/assets/rh.js?v={RH_V}" defer></script>'
 _rhe = lambda s: _rhh.escape(str(s), quote=True)
@@ -389,7 +389,7 @@ def _rh_nice(n):
         except Exception: pass
     return n[:1].upper() + n[1:]
 
-def rh_mileage(path, doc, fid, y):
+def rh_mileage(path, doc, fid, y, year=False):
     k = doc.find('<div class="cpl-b ymg rd2-mg">')
     if k < 0: return doc
     e = _rh_div_end(doc, k)
@@ -420,6 +420,28 @@ def rh_mileage(path, doc, fid, y):
     chart = (_rhre.search(r'<div class="rd2-mch">.*?<div class="rd2-ax">.*?</div></div>', seg, _rhre.S) or [None])[0] or ''
     box = (_rhre.search(r'<div class="rd2-mc".*?</div>', seg, _rhre.S) or [None])[0] or ''
     rest = ''.join(_rhre.findall(r'<link\b[^>]*>|<script\b[^>]*>.*?</script>', seg, _rhre.S))
+    if year:   # 12-02 (Elijah approved): the year page's own "When problems show up" card: title-only band rows, the problems one tap away
+        rows = ''
+        bands = []   # bands nothing peaks in, side by side, share one row ("50K and up: nothing peaks here")
+        for lo, hi, lab in _RH_BANDS:
+            here = [i for i in items if lo <= i['md'] < hi]
+            if not here and bands and not bands[-1][3]: bands[-1] = (bands[-1][0], hi, (_rh_k(bands[-1][0]) + ' and up') if hi > 10 ** 6 else f'Under {_rh_k(hi)}' if not bands[-1][0] else f'{_rh_k(bands[-1][0])}–{_rh_k(hi)}', [])
+            else: bands.append((lo, hi, lab, here))
+        for lo, hi, lab, here in bands:
+            here = sorted(here, key=lambda i: -i['n'])[:3]
+            peak = mm['p25'] < hi and mm['p75'] >= lo
+            cls = f'rh-row rh-mrow{" rh-pk" if peak else ""}'
+            tag = '<i class="rh-tag">Most reports</i>' if peak else ''
+            if not here:
+                rows += f'<div class="{cls} rh-none" data-lo="{lo}" data-hi="{hi}"><div class="rh-mr0"><span><b>{lab}</b><small>No top problem peaks here</small></span>{tag}</div></div>'
+                continue
+            li = ''.join(f'<li><b>{_rhe(i["nm"])}</b><small>{i["n"]:,} complaint{"s" if i["n"] != 1 else ""} · mostly {_rh_k(i["a"])}–{_rh_k(i["b"])}</small></li>' for i in here)
+            rows += (f'<details class="{cls}" data-lo="{lo}" data-hi="{hi}"><summary><span><b>{lab}</b><small>{_rhe(" · ".join(i["nm"] for i in here[:2]))}</small></span>{tag}</summary>'
+                     f'<div class="rh-in"><ul class="rh-ml">{li}</ul></div></details>')
+        new = (f'<div class="cpl-b ymg rd2-mg rh rh-mg rh-mgy">{RH_CSS}{rest}{head}{box}<p class="rh-ml-h">What peaks at each mileage</p><div class="rh-rows">{rows}</div>'
+               + (f'<details class="rh-row rh-fold"><summary><span><b>Each problem&#39;s range</b></span></summary><div class="rh-in">{chart}</div></details>' if chart else '')
+               + f'{info}{RH_JS}</div>')
+        return doc[:k] + new + doc[e:]
     new = (f'<div class="cpl-b ymg rd2-mg rh rh-mg">{RH_CSS}{rest}{head}{info}{box}<h2 class="rh-h">What to ask about, by miles</h2><div class="rh-bands">{cards}</div>'
            + (f'<details class="rh-row rh-fold"><summary><span><b>Each problem&#39;s range</b></span></summary><div class="rh-in">{chart}</div></details>' if chart else '')
            + f'{RH_JS}</div>')
@@ -428,6 +450,7 @@ def rh_mileage(path, doc, fid, y):
 # ---------------------------------------------------------------- the hook
 _RH_PERF = _rhre.compile(r'/(?:cars|jdm)/([^/]+)/problems/')
 _RH_YEARMI = _rhre.compile(r'/cars/(.+?)/(\d{4})/mileage/')
+_RH_YEAR = _rhre.compile(r'/cars/(.+?)/(\d{4})/')
 def _rh_step(name, fn, doc):
     try: return fn(doc)
     except Exception as ex: _rh_warn(name, ex); return doc
@@ -441,6 +464,8 @@ def RH_HOOK(path, doc):
     if _RH_PERF.fullmatch(path) and 'class="pf-iss"' in doc: return _rh_step('perf', lambda d: rh_perf(path, d), doc)
     m = _RH_YEARMI.fullmatch(path)
     if m: return _rh_step('mileage', lambda d: rh_mileage(path, d, m.group(1), int(m.group(2))), doc)
+    m = _RH_YEAR.fullmatch(path)   # 12-02: the band rows on the year page itself (its /mileage/ page is noindex now: sub_pages.SUB_FOLD_KEYS)
+    if m and 'class="cpl-b ymg rd2-mg"' in doc: return _rh_step('mileage-y', lambda d: rh_mileage(path, d, m.group(1), int(m.group(2)), year=True), doc)
     return doc
 
 # runs after every rd1201 / rd1201b step on the same page
