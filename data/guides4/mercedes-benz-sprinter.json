@@ -1,0 +1,904 @@
+{
+ "model": "mercedes-benz-sprinter",
+ "diy": {
+  "g2": {
+   "years": [
+    2010,
+    2018
+   ],
+   "sources": {
+    "V1": {
+     "title": "FCP Euro: Mercedes Sprinter Van Engine Air Filter Replacement DIY (2006-2018 Mercedes-Benz W906, OM642)",
+     "url": "https://www.youtube.com/watch?v=SBRa_XlP_4s",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Mercedes Sprinter DIY: 2010 to 2018 Sprinter Cabin Air Filter Changed DIY",
+     "url": "https://www.youtube.com/watch?v=VapwaNZfYGM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "RANDOMFIX: 906 Mercedes Sprinter Wiper Change 2012-2018",
+     "url": "https://www.youtube.com/watch?v=6ZZnoiodrC0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Sprinter Experts: 2007-2018 Mercedes Sprinter battery location and removal / replacement",
+     "url": "https://www.youtube.com/watch?v=omWZrFtWWrY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": Sprinter Van Brake Replacement (2010-2018)",
+     "url": "https://www.youtube.com/watch?v=BKHD8NIzDTc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1lukigurl: Changing Headlight Bulbs in a 2015 Mercedes Benz Sprinter Van",
+     "url": "https://www.youtube.com/watch?v=xgyZk41SwcI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Mercedes Sprinter DIY: Oil Change and Resetting Computer on 2007-2019 Mercedes Sprinter 2500-3500 Diesel Engine",
+     "url": "https://www.youtube.com/watch?v=wC9FwBCRtII",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SBRa_XlP_4s",
+      "title": "Mercedes Sprinter Van Engine Air Filter Replacement DIY (2006-2018 Mercedes-Benz W906, OM642)",
+      "channel": "FCP Euro",
+      "views": 12997,
+      "duration_s": 288,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:48 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "VapwaNZfYGM",
+      "title": "2010 to 2018 Sprinter Cabin Air Filter Changed DIY",
+      "channel": "Mercedes Sprinter DIY",
+      "views": 11390,
+      "duration_s": 150,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "6ZZnoiodrC0",
+      "title": "906 Mercedes Sprinter Wiper Change 2012-2018",
+      "channel": "RANDOMFIX",
+      "views": 11036,
+      "duration_s": 197,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:17 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "omWZrFtWWrY",
+      "title": "2007-2018 Mercedes Sprinter battery location and removal / replacement",
+      "channel": "Sprinter Experts",
+      "views": 140337,
+      "duration_s": 178,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:58 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "BKHD8NIzDTc",
+      "title": "Sprinter Van Brake Replacement (2010-2018)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engine only (3.5L V6). The diesel engines use glow plugs, not spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "xgyZk41SwcI",
+      "title": "Changing Headlight Bulbs in a 2015 Mercedes Benz Sprinter Van",
+      "channel": "1lukigurl",
+      "views": 18271,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wC9FwBCRtII",
+      "title": "Oil Change and Resetting Computer on 2007-2019 Mercedes Sprinter 2500-3500 Diesel Engine",
+      "channel": "Mercedes Sprinter DIY",
+      "views": 226757,
+      "duration_s": 438,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": "Shown on a diesel; the 3.5L gas engine differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2019,
+    2024
+   ],
+   "sources": {
+    "V1": {
+     "title": ": Quick Air Filter Swap for 2019+ Mercedes Sprinter 907",
+     "url": "https://www.youtube.com/watch?v=U46Ah40_vIM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Ultimate D I Y: Replace cabin filter on a 2019 sprinter 👍",
+     "url": "https://www.youtube.com/watch?v=-f5MfVUfHIE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Wet Life Sports: Sprinter Correct Wiper blades. 2022 (Exact Fit) 2019-2024  CORRECTION See notes",
+     "url": "https://www.youtube.com/watch?v=6IJDOeTzu60",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Automotive Dysfunction: How To | 2019 + | Mercedes Sprinter | Battery Replacement |",
+     "url": "https://www.youtube.com/watch?v=dIWeUfJvbOU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Only Vans: Mercedes Sprinter Brake Pad Replacement mode 2019-2024",
+     "url": "https://www.youtube.com/watch?v=F7qLiHvJO5Q",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The YouTube Mechanic : Easy how to change spark plugs 2021 Sprinter 2500 1500 2.0 Turbo",
+     "url": "https://www.youtube.com/watch?v=TSnIq_4QCiA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "RANDOMFIX: DIY Mercedes Sprinter Headlight Bulb Swap | Low Beam + High Beam 2019+ 907",
+     "url": "https://www.youtube.com/watch?v=PGrw4K2FP-k",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FatGuyBuilds: 2019-2025 Mercedes Sprinter Van Turbo Diesel Oil Change Step-by-Step",
+     "url": "https://www.youtube.com/watch?v=GltaIeFpMuc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "U46Ah40_vIM",
+      "title": "Quick Air Filter Swap for 2019+ Mercedes Sprinter 907",
+      "channel": "",
+      "views": 0,
+      "duration_s": 296,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": "Engine choice changes the air box; check yours.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-f5MfVUfHIE",
+      "title": "Replace cabin filter on a 2019 sprinter 👍",
+      "channel": "Ultimate D I Y",
+      "views": 59654,
+      "duration_s": 331,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:31 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "6IJDOeTzu60",
+      "title": "Sprinter Correct Wiper blades. 2022 (Exact Fit) 2019-2024  CORRECTION See notes",
+      "channel": "Wet Life Sports",
+      "views": 41569,
+      "duration_s": 110,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:50 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "dIWeUfJvbOU",
+      "title": "How To | 2019 + | Mercedes Sprinter | Battery Replacement |",
+      "channel": "Automotive Dysfunction",
+      "views": 48469,
+      "duration_s": 509,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "F7qLiHvJO5Q",
+      "title": "Mercedes Sprinter Brake Pad Replacement mode 2019-2024",
+      "channel": "Only Vans",
+      "views": 13145,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "TSnIq_4QCiA",
+      "title": "Easy how to change spark plugs 2021 Sprinter 2500 1500 2.0 Turbo",
+      "channel": "The YouTube Mechanic ",
+      "views": 3449,
+      "duration_s": 1330,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas 2.0L only. Diesels use glow plugs and the eSprinter has none."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PGrw4K2FP-k",
+      "title": "DIY Mercedes Sprinter Headlight Bulb Swap | Low Beam + High Beam 2019+ 907",
+      "channel": "RANDOMFIX",
+      "views": 163142,
+      "duration_s": 398,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:38 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "GltaIeFpMuc",
+      "title": "2019-2025 Mercedes Sprinter Van Turbo Diesel Oil Change Step-by-Step",
+      "channel": "FatGuyBuilds",
+      "views": 8065,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": "Shown on a turbo diesel; the 2.0L gas engine differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Not for the eSprinter, which has no engine oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,539 @@
+{
+ "model": "acura-rsx",
+ "diy": {
+  "g1": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX air filter 17220-PNB-505",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX cabin air filter 80292-S5D-406",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX wiper blade 76620-S6M-305",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX car batteries 31500-SR1-100M",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX brake pad set 45022-SVB-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX spark plug 9807B-5615W",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX headlight bulb 34901-SZ3-000",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AcuraPartsWarehouse: 2002 Acura RSX oil filter 15400-PLM-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2002-acura-rsx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Morozov Automotive: Acura RSX (2002-2006): Engine Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=U8kQe2rwiRI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Morozov Automotive: Acura RSX (2002-2006): Cabin Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=jTSNyCRe32c",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Acura RSX (2002-2006): 12V Battery Replacement.",
+     "url": "https://www.youtube.com/watch?v=hsiIQYmwoUo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Morozov Automotive: Acura RSX (2002-2006): Front Brake Pads And Rotors Replacement.",
+     "url": "https://www.youtube.com/watch?v=pKg9gdMrJ-c",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Morozov Automotive: Acura RSX (2002-2006): Spark Plugs Replacement.",
+     "url": "https://www.youtube.com/watch?v=YyUnPFcJRKY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": Acura RSX (2002-2006): How To Replace Low And High Beam Headlight Bulbs?",
+     "url": "https://www.youtube.com/watch?v=zWErzp6j3F4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Morozov Automotive: Acura RSX (2002-2006): Oil Change (Full Tutorial).",
+     "url": "https://www.youtube.com/watch?v=RMf7OuARCaM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "U8kQe2rwiRI",
+      "title": "Acura RSX (2002-2006): Engine Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 39771,
+      "duration_s": 325,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:25 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-PNB-505",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-PNB-505 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jTSNyCRe32c",
+      "title": "Acura RSX (2002-2006): Cabin Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 87179,
+      "duration_s": 295,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:55 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-S5D-406",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-S5D-406 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Honda 76620-S6M-305 (600 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Honda 76630-S6M-305",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Honda 76730-S6M-J01",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "hsiIQYmwoUo",
+      "title": "Acura RSX (2002-2006): 12V Battery Replacement.",
+      "channel": "",
+      "views": 0,
+      "duration_s": 145,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:25 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (Honda 31500-SR1-100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "51R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pKg9gdMrJ-c",
+      "title": "Acura RSX (2002-2006): Front Brake Pads And Rotors Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 91614,
+      "duration_s": 806,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:26 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (other sets exist; check your trim)",
+       "spec": "Honda 45022-SVB-A02",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "YyUnPFcJRKY",
+      "title": "Acura RSX (2002-2006): Spark Plugs Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 60827,
+      "duration_s": 795,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:15 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed; check your trim)",
+       "spec": "Honda 9807B-5615W",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "9807B-5615W spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "zWErzp6j3F4",
+      "title": "Acura RSX (2002-2006): How To Replace Low And High Beam Headlight Bulbs?",
+      "channel": "",
+      "views": 0,
+      "duration_s": 677,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H1 (Honda 34901-SZ3-000)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H1 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "RMf7OuARCaM",
+      "title": "Acura RSX (2002-2006): Oil Change (Full Tutorial).",
+      "channel": "Morozov Automotive",
+      "views": 131708,
+      "duration_s": 459,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:39 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug number by trim (base vs Type-S)",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

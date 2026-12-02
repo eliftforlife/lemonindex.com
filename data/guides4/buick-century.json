@@ -1,0 +1,524 @@
+{
+ "model": "buick-century",
+ "diy": {
+  "g6": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Century air filter 15221217 (now 19542282)",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Century cabin air filter 84557894",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Century wiper blade 19120758, insert 22143943",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Buick Century battery size by year",
+     "url": "https://www.autopadre.com/battery-size/buick-century",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 Century spark plug 19302723 (now 19542410)",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2000 Century headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2000 Century oil filter 12731175",
+     "url": "https://www.gmpartsgiant.com/oem-2000-buick-century-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Air Filter 97-05 Buick Regal Century",
+     "url": "https://www.youtube.com/watch?v=T4GnLW80AkM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "SilentBob342: How to Change the Cabin Air Filter on a 2004 Buick Century",
+     "url": "https://www.youtube.com/watch?v=795hLMbxIUs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "RB The Mechanic: How to replace battery on 2003 Buick Century    NO START ON COLD DAY",
+     "url": "https://www.youtube.com/watch?v=s2kIjAD7gbo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 97-05 Buick Century",
+     "url": "https://www.youtube.com/watch?v=r04mwJgoL84",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Rust Belt Auto: 2000-2002 3.1L Buick Century, Regal, Grand Prix, tune up",
+     "url": "https://www.youtube.com/watch?v=wMNQONe3Mkc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 97-05 Buick Century",
+     "url": "https://www.youtube.com/watch?v=fvcpJjnjWCQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DIY Tinker: Howto DIY 2004 Buick Century Oil Change replace filter - 2003 2002 2001 2000 2005 04 03 02 01 05 00",
+     "url": "https://www.youtube.com/watch?v=BxLLDBntjqQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "T4GnLW80AkM",
+      "title": "How To Replace Air Filter 97-05 Buick Regal Century",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 94345,
+      "duration_s": 237,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.1L)",
+       "spec": "GM 19542282 (replaces 15221217)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "19542282 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "795hLMbxIUs",
+      "title": "How to Change the Cabin Air Filter on a 2004 Buick Century",
+      "channel": "SilentBob342",
+      "views": 58847,
+      "duration_s": 283,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:43 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (3.1L)",
+       "spec": "GM 84557894",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "84557894 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade assembly",
+       "spec": "GM 19120758",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade insert",
+       "spec": "22 in, GM 22143943",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "s2kIjAD7gbo",
+      "title": "How to replace battery on 2003 Buick Century    NO START ON COLD DAY",
+      "channel": "RB The Mechanic",
+      "views": 3102,
+      "duration_s": 662,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:02 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "BCI group 78",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "r04mwJgoL84",
+      "title": "How to Replace Front Brakes 97-05 Buick Century",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 194754,
+      "duration_s": 492,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:12 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "wMNQONe3Mkc",
+      "title": "2000-2002 3.1L Buick Century, Regal, Grand Prix, tune up",
+      "channel": "Rust Belt Auto",
+      "views": 96963,
+      "duration_s": 538,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:58 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.1L), one per cylinder, 6 total",
+       "spec": "GM 19542410 (replaces 19302723)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "19542410 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "fvcpJjnjWCQ",
+      "title": "How to Replace Headlights 97-05 Buick Century",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 120590,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "BxLLDBntjqQ",
+      "title": "Howto DIY 2004 Buick Century Oil Change replace filter - 2003 2002 2001 2000 2005 04 03 02 01 05 00",
+      "channel": "DIY Tinker",
+      "views": 70182,
+      "duration_s": 184,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.1L)",
+       "spec": "GM 12731175",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12731175 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "OEM front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "driver and passenger lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

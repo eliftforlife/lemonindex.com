@@ -1,0 +1,1976 @@
+{
+ "model": "ford-super-duty",
+ "diy": {
+  "g1": {
+   "years": [
+    1999,
+    2007
+   ],
+   "sources": {
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 99-07 Ford F250 Super Duty",
+     "url": "https://www.youtube.com/watch?v=LNShZQ7fHwI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Bradford DIY: How to Replace Wiper Blades on 1999–2007 Ford F-250 & F-350 Super Duty (2000–2005 Excursion)",
+     "url": "https://www.youtube.com/watch?v=s6vSJq5p3co",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 1999-2007 Ford Super Duty F-250",
+     "url": "https://www.youtube.com/watch?v=FARVj7_jgjE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Rookie Repairs: How to Replace Spark Plugs and Coils Ford F-250 F-350 F-450 Excursion V10 Super Duty 1999 - 2004",
+     "url": "https://www.youtube.com/watch?v=do_7zirS4-k",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How To Replace Headlight 1999-2007 Ford F-250",
+     "url": "https://www.youtube.com/watch?v=1J_n4xsxJ-M",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Ford Super Duty 2003-2007",
+     "url": "https://www.youtube.com/watch?v=odpF248U9Kc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "LNShZQ7fHwI",
+      "title": "How To Replace Engine Air Filter 99-07 Ford F250 Super Duty",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 31774,
+      "duration_s": 103,
+      "upload": null,
+      "match": "title says 1999-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "s6vSJq5p3co",
+      "title": "How to Replace Wiper Blades on 1999–2007 Ford F-250 & F-350 Super Duty (2000–2005 Excursion)",
+      "channel": "Bradford DIY",
+      "views": 1955,
+      "duration_s": 213,
+      "upload": null,
+      "match": "title says 1999-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "FARVj7_jgjE",
+      "title": "How to Replace Front Brakes 1999-2007 Ford Super Duty F-250",
+      "channel": "TRQ",
+      "views": 128490,
+      "duration_s": 466,
+      "upload": null,
+      "match": "title says 1999-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "do_7zirS4-k",
+      "title": "How to Replace Spark Plugs and Coils Ford F-250 F-350 F-450 Excursion V10 Super Duty 1999 - 2004",
+      "channel": "Rookie Repairs",
+      "views": 51510,
+      "duration_s": 2063,
+      "upload": null,
+      "match": "title says 1999-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 34:23 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "1J_n4xsxJ-M",
+      "title": "How To Replace Headlight 1999-2007 Ford F-250",
+      "channel": "TRQ",
+      "views": 53258,
+      "duration_s": 479,
+      "upload": null,
+      "match": "title says 1999-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:59 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "odpF248U9Kc",
+      "title": "Oil Change & Filter Replacement Ford Super Duty 2003-2007",
+      "channel": "2CarPros",
+      "views": 84232,
+      "duration_s": 331,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:31 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers and battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 0,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2010
+   ],
+   "sources": {
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement Ford Super Duty 2008-2010 6.4L Diesel",
+     "url": "https://www.youtube.com/watch?v=33SBftA2Nus",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade 2008-2010 Ford F-250",
+     "url": "https://www.youtube.com/watch?v=ewmlJhpKxN8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2008-2010 Ford F-250",
+     "url": "https://www.youtube.com/watch?v=WgiWpTpi76A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Arni Atlason: 2008+ Ford F-250 changing the spark plugs and boots, Coil taken out.",
+     "url": "https://www.youtube.com/watch?v=MpDRlgiK3dc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2008-2010 Ford F-250",
+     "url": "https://www.youtube.com/watch?v=2qww_oIRWk4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Buehler Videos: Oil Change Ford 5.4l 2008-2010 F250-F350",
+     "url": "https://www.youtube.com/watch?v=c5DFL3jzkAw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "33SBftA2Nus",
+      "title": "Air Filter Replacement Ford Super Duty 2008-2010 6.4L Diesel",
+      "channel": "2CarPros",
+      "views": 56507,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2008-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ewmlJhpKxN8",
+      "title": "How to Replace Wiper Blade 2008-2010 Ford F-250",
+      "channel": "TRQ",
+      "views": 6082,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2008-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "WgiWpTpi76A",
+      "title": "How to Replace Front Brakes 2008-2010 Ford F-250",
+      "channel": "TRQ",
+      "views": 48687,
+      "duration_s": 621,
+      "upload": null,
+      "match": "title says 2008-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:21 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "MpDRlgiK3dc",
+      "title": "2008+ Ford F-250 changing the spark plugs and boots, Coil taken out.",
+      "channel": "Arni Atlason",
+      "views": 3431,
+      "duration_s": 1493,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 24:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "2qww_oIRWk4",
+      "title": "How to Replace Headlights 2008-2010 Ford F-250",
+      "channel": "TRQ",
+      "views": 26985,
+      "duration_s": 259,
+      "upload": null,
+      "match": "title says 2008-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:19 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "c5DFL3jzkAw",
+      "title": "Oil Change Ford 5.4l 2008-2010 F250-F350",
+      "channel": "Buehler Videos",
+      "views": 21240,
+      "duration_s": 975,
+      "upload": null,
+      "match": "title says 2008-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:15 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers and battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 0,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "Biener Ford: Ford truck wiper blade size guide 2010-2026",
+     "url": "https://www.bienerford.com/blog-ford-truck-wiper-blade-size-guide-2010-2026/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 11-16 Ford F250",
+     "url": "https://www.youtube.com/watch?v=NA0LThhSGTE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: How to Replace the wiper blades on the Ford F-250 Super Duty 2011 to 2016",
+     "url": "https://www.youtube.com/watch?v=nUdWdAJUFjs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Ford F-250 Super Duty 2011 to 2016",
+     "url": "https://www.youtube.com/watch?v=GBTO6t5jwEM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2011-2016 Ford F350 Super Duty",
+     "url": "https://www.youtube.com/watch?v=HHNv3C_PKAU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2016 Ford F-350 (6.2L V8)",
+     "url": "https://www.youtube.com/watch?v=K5C2yy91At8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 11-16 Ford F250 Diesel",
+     "url": "https://www.youtube.com/watch?v=hOoi0OtOALI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Mile High Campers: F-250 oil change | how to change oil and oil filter 2011-2016 Ford f250 6.2 L V-8 gas engine",
+     "url": "https://www.youtube.com/watch?v=fYRKES68rAE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NA0LThhSGTE",
+      "title": "How to Replace Engine Air Filter 11-16 Ford F250",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 64343,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nUdWdAJUFjs",
+      "title": "How to Replace the wiper blades on the Ford F-250 Super Duty 2011 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 24093,
+      "duration_s": 79,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:19 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GBTO6t5jwEM",
+      "title": "How to Replace the battery on the Ford F-250 Super Duty 2011 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 24578,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HHNv3C_PKAU",
+      "title": "How To Replace Front Brakes 2011-2016 Ford F350 Super Duty",
+      "channel": "TRQ",
+      "views": 140078,
+      "duration_s": 519,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:39 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "K5C2yy91At8",
+      "title": "How to Replace Spark Plugs 2011-2016 Ford F-350 (6.2L V8)",
+      "channel": "TRQ",
+      "views": 13950,
+      "duration_s": 428,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:08 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hOoi0OtOALI",
+      "title": "How to Replace Headlights 11-16 Ford F250 Diesel",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 306376,
+      "duration_s": 521,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "fYRKES68rAE",
+      "title": "F-250 oil change | how to change oil and oil filter 2011-2016 Ford f250 6.2 L V-8 gas engine",
+      "channel": "Mile High Campers",
+      "views": 25453,
+      "duration_s": 397,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:37 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers and battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 2,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "Biener Ford: Ford truck wiper blade size guide 2010-2026",
+     "url": "https://www.bienerford.com/blog-ford-truck-wiper-blade-size-guide-2010-2026/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2017-2022 Ford F-250 Super Duty 6.2L V8",
+     "url": "https://www.youtube.com/watch?v=9qMaZMDwWck",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "StuffYouCanDo2: 2017-2022 Ford Super Duty Cabin Filter Replacement How-To",
+     "url": "https://www.youtube.com/watch?v=nQk8bsE908Q",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2017-2022 Ford F-250 Super Duty",
+     "url": "https://www.youtube.com/watch?v=2jE_0nlTBI0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2017-2022 Ford F-250 Super Duty",
+     "url": "https://www.youtube.com/watch?v=qDm4rpXowdc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2017-2022 Ford F-250 Super Duty",
+     "url": "https://www.youtube.com/watch?v=6b3_sPCQFiM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2017-2022 Ford F-250 Super Duty (6.2L V8)",
+     "url": "https://www.youtube.com/watch?v=wx6hKsbU37I",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Lower Headlight Bulbs 2017-2022 Ford F-250 Super Duty",
+     "url": "https://www.youtube.com/watch?v=GKBxt4AC50g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2017-2022 Ford F-250 Super Duty 6.2L V8",
+     "url": "https://www.youtube.com/watch?v=EZ0D116zjiI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9qMaZMDwWck",
+      "title": "How to Replace Air Filter 2017-2022 Ford F-250 Super Duty 6.2L V8",
+      "channel": "TRQ",
+      "views": 551,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "nQk8bsE908Q",
+      "title": "2017-2022 Ford Super Duty Cabin Filter Replacement How-To",
+      "channel": "StuffYouCanDo2",
+      "views": 92350,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "2jE_0nlTBI0",
+      "title": "How to Replace Front Wiper Blade Set 2017-2022 Ford F-250 Super Duty",
+      "channel": "TRQ",
+      "views": 660,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "qDm4rpXowdc",
+      "title": "How to Replace Battery 2017-2022 Ford F-250 Super Duty",
+      "channel": "TRQ",
+      "views": 1523,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6b3_sPCQFiM",
+      "title": "How to Replace Front Brakes 2017-2022 Ford F-250 Super Duty",
+      "channel": "TRQ",
+      "views": 5693,
+      "duration_s": 552,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:12 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "wx6hKsbU37I",
+      "title": "How to Replace Spark Plugs 2017-2022 Ford F-250 Super Duty (6.2L V8)",
+      "channel": "TRQ",
+      "views": 2209,
+      "duration_s": 496,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:16 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "GKBxt4AC50g",
+      "title": "How to Replace Lower Headlight Bulbs 2017-2022 Ford F-250 Super Duty",
+      "channel": "TRQ",
+      "views": 851,
+      "duration_s": 603,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:03 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "EZ0D116zjiI",
+      "title": "How to Change Oil 2017-2022 Ford F-250 Super Duty 6.2L V8",
+      "channel": "TRQ",
+      "views": 788,
+      "duration_s": 361,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:01 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers and battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 2,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Biener Ford: Ford truck wiper blade size guide 2010-2026",
+     "url": "https://www.bienerford.com/blog-ford-truck-wiper-blade-size-guide-2010-2026/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Naples Lawn Service : How To Change Engine Air Filter F250. 2024 Ford Super Duty 6.7 Diesel Engine. Every 15000 Miles.",
+     "url": "https://www.youtube.com/watch?v=1oSnNf_X0h8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Karrs Kars: 2024 2025 Ford F-250 F-350 F-450 F-550 Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=c-u_lSfYMkQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Random Driveway : 2023 Ford F250 Front Brake Pad Replacement",
+     "url": "https://www.youtube.com/watch?v=zGQHeJr1QvQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Witty's Garage: 2025 FORD F350 7.3 GODZILLA OIL CHANGE | 2023-2026",
+     "url": "https://www.youtube.com/watch?v=IrzJ7qxQsg8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "1oSnNf_X0h8",
+      "title": "How To Change Engine Air Filter F250. 2024 Ford Super Duty 6.7 Diesel Engine. Every 15000 Miles.",
+      "channel": "Naples Lawn Service ",
+      "views": 17138,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "c-u_lSfYMkQ",
+      "title": "2024 2025 Ford F-250 F-350 F-450 F-550 Cabin Air Filter Replacement",
+      "channel": "Karrs Kars",
+      "views": 21706,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zGQHeJr1QvQ",
+      "title": "2023 Ford F250 Front Brake Pad Replacement",
+      "channel": "Random Driveway ",
+      "views": 3584,
+      "duration_s": 608,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:08 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "IrzJ7qxQsg8",
+      "title": "2025 FORD F350 7.3 GODZILLA OIL CHANGE | 2023-2026",
+      "channel": "Witty's Garage",
+      "views": 10283,
+      "duration_s": 414,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers and battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 2,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

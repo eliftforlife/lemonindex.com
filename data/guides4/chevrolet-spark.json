@@ -1,0 +1,1091 @@
+{
+ "model": "chevrolet-spark",
+ "diy": {
+  "g3": {
+   "years": [
+    2013,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2013 Spark air filter 96910360",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2013 Spark cabin air filter 13271190",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2015 Spark cabin air filter 13503677",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-spark-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2013 Spark wiper blade 96688389",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Spark wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-spark",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Chevrolet Spark battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-spark",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2013 Spark spark plug 25190786",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2013 Spark headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2013 Spark oil filter 96985730",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-spark-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "MojoGrip: How To Replace Engine Air Filter For 2014 Chevy Spark",
+     "url": "https://www.youtube.com/watch?v=f3Tvd_15R7w",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2013 Chevrolet Spark | AQ1164",
+     "url": "https://www.youtube.com/watch?v=kvJAmBn4IPw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Hipiam: HOW TO Replace 2013-2015 Chevy Spark Front Wiper Blades-TRICO Diamond-5 Min Job for $30 #howto #diy",
+     "url": "https://www.youtube.com/watch?v=ih2uyTDcf7E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2015 Chevrolet Spark Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=oPU4_gf8b8w",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "DA TRUTH: CHEVY SPARK 2015 FRONT BRAKE PADS REPLACEMENT",
+     "url": "https://www.youtube.com/watch?v=1sNpfskxBDA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Lehew: 2013 Chevy Spark Headlight Bulb Replacement and Fuses",
+     "url": "https://www.youtube.com/watch?v=ITznsJFc8xY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "marbleknight: 2015 Chevrolet Spark Oil Change NO JACK OR RAMPS",
+     "url": "https://www.youtube.com/watch?v=Q0bhVGTLmQI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "f3Tvd_15R7w",
+      "title": "How To Replace Engine Air Filter For 2014 Chevy Spark",
+      "channel": "MojoGrip",
+      "views": 28417,
+      "duration_s": 233,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:53 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.2L)",
+       "spec": "GM 96910360",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "96910360 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Gas engine only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "kvJAmBn4IPw",
+      "title": "How to Replace Cabin Air Filter 2013 Chevrolet Spark | AQ1164",
+      "channel": "Filterheads",
+      "views": 8094,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2013)",
+       "spec": "GM 13271190",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2015)",
+       "spec": "GM 13503677",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13271190 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ih2uyTDcf7E",
+      "title": "HOW TO Replace 2013-2015 Chevy Spark Front Wiper Blades-TRICO Diamond-5 Min Job for $30 #howto #diy",
+      "channel": "Hipiam",
+      "views": 17360,
+      "duration_s": 280,
+      "upload": null,
+      "match": "title says 2013-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:40 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (300 mm), GM 96688389",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "oPU4_gf8b8w",
+      "title": "How to Install a 2015 Chevrolet Spark Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 1813,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H4 (47)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H4 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1sNpfskxBDA",
+      "title": "CHEVY SPARK 2015 FRONT BRAKE PADS REPLACEMENT",
+      "channel": "DA TRUTH",
+      "views": 10551,
+      "duration_s": 76,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.2L)",
+       "spec": "GM 25190786",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "25190786 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engine only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ITznsJFc8xY",
+      "title": "2013 Chevy Spark Headlight Bulb Replacement and Fuses",
+      "channel": "Lehew",
+      "views": 85850,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "GM 13503417",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "GM 13503418",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Q0bhVGTLmQI",
+      "title": "2015 Chevrolet Spark Oil Change NO JACK OR RAMPS",
+      "channel": "marbleknight",
+      "views": 68242,
+      "duration_s": 196,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.2L)",
+       "spec": "GM 96985730",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "96985730 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas engine only."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2016 Spark air filter 95238310",
+     "url": "https://www.gmpartsgiant.com/oem-2016-chevrolet-spark-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2016 Spark cabin air filter 42666227",
+     "url": "https://www.gmpartsgiant.com/oem-2016-chevrolet-spark-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2016 Spark wiper blade 95391371",
+     "url": "https://www.gmpartsgiant.com/oem-2016-chevrolet-spark-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Spark wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-spark",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Chevrolet Spark battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-spark",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2016 Spark spark plug 12637197",
+     "url": "https://www.gmpartsgiant.com/oem-2016-chevrolet-spark-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2021 Spark headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-spark-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2016 Spark oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2016-chevrolet-spark-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "NBHRaven: Engine Air Filter Change | 2019 Chevrolet Spark (2016-2022)",
+     "url": "https://www.youtube.com/watch?v=VV_IcUavttM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NBHRaven: Cabin Air Filter Change | 2019 Chevrolet Spark (2016-2022)",
+     "url": "https://www.youtube.com/watch?v=U3estPXfnQI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "El Chano Jose: Rear wiper blade replacement on 2016-2022 Chevy Spark @elchanojose",
+     "url": "https://www.youtube.com/watch?v=mgTzjPsh-Mo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "NBHRaven: Battery Replacement | 2019 Chevrolet Spark (2016-2022)",
+     "url": "https://www.youtube.com/watch?v=TRDd3d1PJbU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Low Life Antics: 2016 Chevy Spark front brake pad replacement",
+     "url": "https://www.youtube.com/watch?v=NdveUc8gvZE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "NBHRaven: Spark Plug Change | 2019 Chevrolet Spark (2016-2022)",
+     "url": "https://www.youtube.com/watch?v=DCNatVpik7I",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Alla Lighting Automotive LED Bulbs: Remove | Change 2019~2022 Chevrolet Spark Low Beam Headlight, LED Bulb",
+     "url": "https://www.youtube.com/watch?v=kjdijDmAYLU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Joe's Junk Cars: 2016 Chevy Spark Oil Change (1.4 Liter)",
+     "url": "https://www.youtube.com/watch?v=n-imviWvhFI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VV_IcUavttM",
+      "title": "Engine Air Filter Change | 2019 Chevrolet Spark (2016-2022)",
+      "channel": "NBHRaven",
+      "views": 9305,
+      "duration_s": 199,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:19 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.4L)",
+       "spec": "GM 95238310",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "95238310 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Gas engine only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "U3estPXfnQI",
+      "title": "Cabin Air Filter Change | 2019 Chevrolet Spark (2016-2022)",
+      "channel": "NBHRaven",
+      "views": 18907,
+      "duration_s": 232,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 42666227",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "42666227 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "mgTzjPsh-Mo",
+      "title": "Rear wiper blade replacement on 2016-2022 Chevy Spark @elchanojose",
+      "channel": "El Chano Jose",
+      "views": 31223,
+      "duration_s": 356,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": "Shows the rear blade only.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:56 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "GM 95391371",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TRDd3d1PJbU",
+      "title": "Battery Replacement | 2019 Chevrolet Spark (2016-2022)",
+      "channel": "NBHRaven",
+      "views": 539,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H4 (47)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H4 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NdveUc8gvZE",
+      "title": "2016 Chevy Spark front brake pad replacement",
+      "channel": "Low Life Antics",
+      "views": 29474,
+      "duration_s": 698,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:38 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DCNatVpik7I",
+      "title": "Spark Plug Change | 2019 Chevrolet Spark (2016-2022)",
+      "channel": "NBHRaven",
+      "views": 9745,
+      "duration_s": 554,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:14 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.4L)",
+       "spec": "GM 12637197",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12637197 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engine only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "kjdijDmAYLU",
+      "title": "Remove | Change 2019~2022 Chevrolet Spark Low Beam Headlight, LED Bulb",
+      "channel": "Alla Lighting Automotive LED Bulbs",
+      "views": 24365,
+      "duration_s": 163,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": "Shown with an LED bulb.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:43 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "GM 13503417",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "GM 13503418",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "n-imviWvhFI",
+      "title": "2016 Chevy Spark Oil Change (1.4 Liter)",
+      "channel": "Joe's Junk Cars",
+      "views": 41657,
+      "duration_s": 275,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:35 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.4L)",
+       "spec": "GM 25206377",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas engine only."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

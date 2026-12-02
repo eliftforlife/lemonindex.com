@@ -1,0 +1,410 @@
+{
+ "model": "ford-windstar",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2000 Windstar air filter XF2Z-9601-AC",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-windstar-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2000 Windstar cabin filter XF2Z-19N619-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-windstar-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Windstar wiper size",
+     "url": "https://www.autopadre.com/wiper-size/ford-windstar",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2000 Windstar battery BXT-65",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-windstar-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2000 Windstar headlight bulb E7GZ-13466-H",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-windstar-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2000 Windstar oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-windstar-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2000 Ford Windstar V6 3.8L",
+     "url": "https://www.youtube.com/watch?v=K9ddRrboDg0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2000 Ford Windstar | AQ1034",
+     "url": "https://www.youtube.com/watch?v=bxy2UkorqOQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Dacolburn Stallworth: 2003 Ford Windstar van Spark plugs change a the simple way",
+     "url": "https://www.youtube.com/watch?v=zVob1YklEMA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Rhyan Vibez: HOW TO REPLACE HEADLIGHT BULB ON 2003 FORD WINDSTAR SE",
+     "url": "https://www.youtube.com/watch?v=wb9w9jixu7I",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Rhyan Vibez: HOW TO CHANGE OIL ON 2003 FORD WINDSTAR SE",
+     "url": "https://www.youtube.com/watch?v=mgQITerB8iw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "K9ddRrboDg0",
+      "title": "How to Replace Engine Air Filter 2000 Ford Windstar V6 3.8L",
+      "channel": "Filterheads",
+      "views": 5902,
+      "duration_s": 168,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:48 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter element",
+       "spec": "Ford XF2Z-9601-AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "XF2Z-9601-AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "bxy2UkorqOQ",
+      "title": "How to Replace Cabin Air Filter 2000 Ford Windstar | AQ1034",
+      "channel": "Filterheads",
+      "views": 17892,
+      "duration_s": 99,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:39 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford XF2Z-19N619-AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "XF2Z-19N619-AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Ford BXT-65, group 65)",
+       "spec": "Ford BXT-65-750",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "zVob1YklEMA",
+      "title": "2003 Ford Windstar van Spark plugs change a the simple way",
+      "channel": "Dacolburn Stallworth",
+      "views": 21320,
+      "duration_s": 356,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "wb9w9jixu7I",
+      "title": "HOW TO REPLACE HEADLIGHT BULB ON 2003 FORD WINDSTAR SE",
+      "channel": "Rhyan Vibez",
+      "views": 1900,
+      "duration_s": 377,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Ford E7GZ-13466-H (now F67Z-13466-AA)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "mgQITerB8iw",
+      "title": "HOW TO CHANGE OIL ON 2003 FORD WINDSTAR SE",
+      "channel": "Rhyan Vibez",
+      "views": 2059,
+      "duration_s": 218,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:38 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "front-brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

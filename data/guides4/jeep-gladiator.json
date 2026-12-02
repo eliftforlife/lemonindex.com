@@ -1,0 +1,501 @@
+{
+ "model": "jeep-gladiator",
+ "diy": {
+  "g1": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2020 Jeep Gladiator air filter 68257030AA",
+     "url": "https://www.moparpartsgiant.com/oem-2020-jeep-gladiator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2020 Jeep Gladiator cabin air filter 68301863AA",
+     "url": "https://www.moparpartsgiant.com/oem-2020-jeep-gladiator-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2020 Jeep Gladiator wiper blade 68383600AB",
+     "url": "https://www.moparpartsgiant.com/oem-2020-jeep-gladiator-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2020 Jeep Gladiator headlight bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2020-jeep-gladiator-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2020 Jeep Gladiator oil filter 68191349AC",
+     "url": "https://www.moparpartsgiant.com/oem-2020-jeep-gladiator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Joe Oehm: How to Change Jeep Wrangler JL & Gladiator JT Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=qGFw4H1D77c",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How To Change 2020 - 2024 JEEP GLADIATOR Cabin Air Filter - Replace AC Filter Replacement Location",
+     "url": "https://www.youtube.com/watch?v=VTg6Uss83rM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Mopar: Wiper Blade Removal and Installation | How To | 2020 Jeep Gladiator",
+     "url": "https://www.youtube.com/watch?v=jE8d5ARqxB4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Eroad Car Battery Replacement: 2020-2026 Jeep Gladiator Full Battery Replacement Made EASY!",
+     "url": "https://www.youtube.com/watch?v=OkrKTgMdzhw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Quadratec: How to Replace Brake Pads & Rotors for Jeep Wrangler JL & Gladiator JT - Quadratec Academy",
+     "url": "https://www.youtube.com/watch?v=Ov7a9SYIyBI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Up N Over: Changing spark plugs on a 2021 Jeep gladiator 3.6 ",
+     "url": "https://www.youtube.com/watch?v=a68PoFlNCjs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "JL Automotive: JEEP GLADIATOR OIL CHANGE | 3.6L (2020-2024) Everything you need to know!",
+     "url": "https://www.youtube.com/watch?v=9-OqcigTxKA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "qGFw4H1D77c",
+      "title": "How to Change Jeep Wrangler JL & Gladiator JT Engine Air Filter",
+      "channel": "Joe Oehm",
+      "views": 3523,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title names the jt"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L)",
+       "spec": "Mopar 68257030AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68257030AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "VTg6Uss83rM",
+      "title": "How To Change 2020 - 2024 JEEP GLADIATOR Cabin Air Filter - Replace AC Filter Replacement Location",
+      "channel": "",
+      "views": 0,
+      "duration_s": 169,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68535621AA (replaces 68301863AA)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535621AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "jE8d5ARqxB4",
+      "title": "Wiper Blade Removal and Installation | How To | 2020 Jeep Gladiator",
+      "channel": "Mopar",
+      "views": 8851,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade (each)",
+       "spec": "Mopar 68383600AB",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OkrKTgMdzhw",
+      "title": "2020-2026 Jeep Gladiator Full Battery Replacement Made EASY!",
+      "channel": "Eroad Car Battery Replacement",
+      "views": 3123,
+      "duration_s": 513,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Ov7a9SYIyBI",
+      "title": "How to Replace Brake Pads & Rotors for Jeep Wrangler JL & Gladiator JT - Quadratec Academy",
+      "channel": "Quadratec",
+      "views": 159318,
+      "duration_s": 484,
+      "upload": null,
+      "match": "title names the jt"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:04 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "a68PoFlNCjs",
+      "title": "Changing spark plugs on a 2021 Jeep gladiator 3.6 ",
+      "channel": "Up N Over",
+      "views": 12745,
+      "duration_s": 901,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:01 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas 3.6L only. The 3.0L diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "H13 (Mopar 68604855AA)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9-OqcigTxKA",
+      "title": "JEEP GLADIATOR OIL CHANGE | 3.6L (2020-2024) Everything you need to know!",
+      "channel": "JL Automotive",
+      "views": 38342,
+      "duration_s": 770,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:50 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "Mopar 68646398AA (replaces 68191349AC)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "68646398AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "not in catalog"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "3.0L diesel filter",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

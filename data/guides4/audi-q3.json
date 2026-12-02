@@ -1,0 +1,768 @@
+{
+ "model": "audi-q3",
+ "diy": {
+  "g1": {
+   "years": [
+    2017,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi Q3 battery size",
+     "url": "https://www.autopadre.com/battery-size/audi-q3/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Audi Q3 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/audi-q3/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "TECHS FIGURE OUT: How to locate your cabin filter on a 2017 AUDI Q3",
+     "url": "https://www.youtube.com/watch?v=RsVzk2RJSh0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Best Car Fixes: 2017 Audi Q3  head light replacement",
+     "url": "https://www.youtube.com/watch?v=3bgtzvXIhc4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The feeling mechanic: Audi Q3 2017 oil changed, pollen cabin and oil filter.",
+     "url": "https://www.youtube.com/watch?v=_KvXDOW9ZII",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "RsVzk2RJSh0",
+      "title": "How to locate your cabin filter on a 2017 AUDI Q3",
+      "channel": "TECHS FIGURE OUT",
+      "views": 501,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48); some cars H5 (47) or H4, check the tag",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The new battery may need to be registered with a scan tool. The PR code on the tag near the spare tire tells you the group."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "3bgtzvXIhc4",
+      "title": "2017 Audi Q3  head light replacement",
+      "channel": "Best Car Fixes",
+      "views": 5306,
+      "duration_s": 956,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:56 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_KvXDOW9ZII",
+      "title": "Audi Q3 2017 oil changed, pollen cabin and oil filter.",
+      "channel": "The feeling mechanic",
+      "views": 594,
+      "duration_s": 1360,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "filter number",
+     "why": "source blocked"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 3,
+    "removed": 1,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi Q3 battery size",
+     "url": "https://www.autopadre.com/battery-size/audi-q3/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Audi Q3 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/audi-q3/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Mr.Darkcore: 2020 Audi Q3 Air Filter Replacement: A Step-by-Step Guide!",
+     "url": "https://www.youtube.com/watch?v=5soozQ7eTg0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 2021 AUDI Q3 CABIN FILTER / AIR FILTER / SPARK PLUGS / OIL CHANGE",
+     "url": "https://www.youtube.com/watch?v=0qHv2gbdIro",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Kavalinho Baterias: Replacing the battery on a 2021 Audi Q3 (Step-by-Step)",
+     "url": "https://www.youtube.com/watch?v=ia94tELOOv0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "NoneMechanic101: 2022 Audi Q3 Front Brake Pads Replacement",
+     "url": "https://www.youtube.com/watch?v=g-37k6KTC5E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Mike Morash : 2021 AUDI Q3 CABIN FILTER / AIR FILTER / SPARK PLUGS / OIL CHANGE",
+     "url": "https://www.youtube.com/watch?v=0qHv2gbdIro",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TeeJayLC: 2019 - 2025 Audi Q3 Oil Change | How To | Step-By-Step Guide",
+     "url": "https://www.youtube.com/watch?v=qblaf-fvNTs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5soozQ7eTg0",
+      "title": "2020 Audi Q3 Air Filter Replacement: A Step-by-Step Guide!",
+      "channel": "Mr.Darkcore",
+      "views": 25513,
+      "duration_s": 398,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:38 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "0qHv2gbdIro",
+      "title": "2021 AUDI Q3 CABIN FILTER / AIR FILTER / SPARK PLUGS / OIL CHANGE",
+      "channel": "",
+      "views": 0,
+      "duration_s": 1944,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 32:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ia94tELOOv0",
+      "title": "Replacing the battery on a 2021 Audi Q3 (Step-by-Step)",
+      "channel": "Kavalinho Baterias",
+      "views": 1465,
+      "duration_s": 269,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The new battery may need to be registered with a scan tool."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "g-37k6KTC5E",
+      "title": "2022 Audi Q3 Front Brake Pads Replacement",
+      "channel": "NoneMechanic101",
+      "views": 4459,
+      "duration_s": 564,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "0qHv2gbdIro",
+      "title": "2021 AUDI Q3 CABIN FILTER / AIR FILTER / SPARK PLUGS / OIL CHANGE",
+      "channel": "Mike Morash ",
+      "views": 2978,
+      "duration_s": 1944,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 32:24 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qblaf-fvNTs",
+      "title": "2019 - 2025 Audi Q3 Oil Change | How To | Step-By-Step Guide",
+      "channel": "TeeJayLC",
+      "views": 48002,
+      "duration_s": 610,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:10 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

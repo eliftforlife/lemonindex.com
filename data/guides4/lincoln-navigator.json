@@ -1,0 +1,1859 @@
+{
+ "model": "lincoln-navigator",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2000 Navigator air filter F5OZ-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2000-lincoln-navigator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2000 Navigator cabin filter F65Z-19N619-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2000-lincoln-navigator-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2000 Navigator wiper blade GU2Z-17V528-N",
+     "url": "https://www.fordpartsgiant.com/oem-2000-lincoln-navigator-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2000 Navigator battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2000-lincoln-navigator-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2000 Navigator oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2000-lincoln-navigator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": Air filter change 2000 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=b1teBbG2G4g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Windshield Wiper Blade 1998-2002 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=L1fM0imbo6w",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 1998-2002 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=CjfNCQq1LHw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Edel Rodriguez: Spark Plug Replacement on a 2001 Lincoln Navigator 4X4 HD",
+     "url": "https://www.youtube.com/watch?v=5RM64JaeHr0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 1998-2002 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=VFVrp8gSKOY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "b1teBbG2G4g",
+      "title": "Air filter change 2000 Lincoln Navigator",
+      "channel": "",
+      "views": 0,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford F5OZ-9601-BA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford F65Z-19N619-AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "F65Z-19N619-AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "L1fM0imbo6w",
+      "title": "How to Replace Windshield Wiper Blade 1998-2002 Lincoln Navigator",
+      "channel": "TRQ",
+      "views": 5488,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (driver and passenger)",
+       "spec": "Ford GU2Z-17V528-N",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Ford GU2Z-17V528-J",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "CjfNCQq1LHw",
+      "title": "How to Replace Front Brakes 1998-2002 Lincoln Navigator",
+      "channel": "TRQ",
+      "views": 10427,
+      "duration_s": 829,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "5RM64JaeHr0",
+      "title": "Spark Plug Replacement on a 2001 Lincoln Navigator 4X4 HD",
+      "channel": "Edel Rodriguez",
+      "views": 43852,
+      "duration_s": 509,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VFVrp8gSKOY",
+      "title": "How to Change Oil 1998-2002 Lincoln Navigator",
+      "channel": "TRQ",
+      "views": 12900,
+      "duration_s": 427,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.4L V8)",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2003,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2003 Navigator air filter F5OZ-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2006 Navigator air filter 4L3Z-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2006-lincoln-navigator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2003 Navigator wiper blade GU2Z-17V528-N",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2003 Navigator battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2003 Navigator spark plug AGSF-32P-MX",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2006 Navigator spark plug PZK-14F-X",
+     "url": "https://www.fordpartsgiant.com/oem-2006-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2003 Navigator HID bulb 2U5Z-13N021-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2003 Navigator oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2003-lincoln-navigator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "The Philster: 2003 Lincoln Navigator cabin air filter",
+     "url": "https://www.youtube.com/watch?v=rbBo20qS2m8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WrenchTheory501: How replace Expedition/Navigator front brakes 2003-2006",
+     "url": "https://www.youtube.com/watch?v=AajB0eqv_vQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Steven Ford: Ignition Coil & Spark Plug Replacement - 2003 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=rCF3U9pfxIw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Ryan Hardin: 2003-2006 Navigator HID headlight replacement",
+     "url": "https://www.youtube.com/watch?v=NWc5ENLcM2Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Mechanical Mikes Roadside Repair: 2003-2006 Ford/Lincoln Expedition/F150/Navigator 5.4L Triton Oil Change",
+     "url": "https://www.youtube.com/watch?v=yZKY-ZpJfZk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2003-2004 (4V)",
+       "spec": "Ford F5OZ-9601-BA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2005-2006 (3V)",
+       "spec": "Ford 4L3Z-9601-BA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "rbBo20qS2m8",
+      "title": "2003 Lincoln Navigator cabin air filter",
+      "channel": "The Philster",
+      "views": 23736,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (driver and passenger)",
+       "spec": "Ford GU2Z-17V528-N",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AajB0eqv_vQ",
+      "title": "How replace Expedition/Navigator front brakes 2003-2006",
+      "channel": "WrenchTheory501",
+      "views": 35720,
+      "duration_s": 795,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "rCF3U9pfxIw",
+      "title": "Ignition Coil & Spark Plug Replacement - 2003 Lincoln Navigator",
+      "channel": "Steven Ford",
+      "views": 199526,
+      "duration_s": 296,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2003-2004 (4V)",
+       "spec": "Motorcraft AGSF-32P-MX",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2005-2006 (3V)",
+       "spec": "Motorcraft PZK-14F-X",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32P-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plugs can break or seize on the 3-valve 5.4L. Go slowly and use the video for your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "NWc5ENLcM2Y",
+      "title": "2003-2006 Navigator HID headlight replacement",
+      "channel": "Ryan Hardin",
+      "views": 55894,
+      "duration_s": 392,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      45,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb",
+       "spec": "Ford 2U5Z-13N021-BA",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "The headlights are HID. The bulb is a high-voltage part, so have a shop do it unless you know HID safety.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yZKY-ZpJfZk",
+      "title": "2003-2006 Ford/Lincoln Expedition/F150/Navigator 5.4L Triton Oil Change",
+      "channel": "Mechanical Mikes Roadside Repair",
+      "views": 4545,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "rear blade",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2007,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2007 Navigator air filter 7C3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2007 Navigator wiper blade GU2Z-17V528-N",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2007 Navigator battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2007 Navigator spark plug PZK-14F-X",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2017 Navigator spark plug CYFS-12-YT4X",
+     "url": "https://www.fordpartsgiant.com/oem-2017-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2007 Navigator HID bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2007 Navigator oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-navigator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2017 Navigator oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2017-lincoln-navigator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2017 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=vkvxvIGSN4U",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Calgary StarFish : How to change spark plugs on a 2012 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=kd31TY7_ZeM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Easy Steps: How To Change Headlight Bulb on 07-14 Lincoln Navigator | HID Xenon D3S Bulbs",
+     "url": "https://www.youtube.com/watch?v=CO2oG6Vmi90",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Daryl Turcott: 2007 and up expedition navigator oil change",
+     "url": "https://www.youtube.com/watch?v=leZak35z8x8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7C3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (2007 listing; check your year)",
+       "spec": "Ford GU2Z-17V528-N",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vkvxvIGSN4U",
+      "title": "How to Replace Front Brakes 2007-2017 Lincoln Navigator",
+      "channel": "TRQ",
+      "views": 1704,
+      "duration_s": 1145,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kd31TY7_ZeM",
+      "title": "How to change spark plugs on a 2012 Lincoln Navigator",
+      "channel": "Calgary StarFish ",
+      "views": 12006,
+      "duration_s": 430,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": "Shown on a 2012 5.4L. The 3.5L EcoBoost differs.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 5.4L V8 (2007-2014)",
+       "spec": "Motorcraft PZK-14F-X",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L EcoBoost (2015-2017)",
+       "spec": "Motorcraft CYFS-12-YT4X",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "PZK-14F-X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plugs can break or seize on the 5.4L. Go slowly."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "CO2oG6Vmi90",
+      "title": "How To Change Headlight Bulb on 07-14 Lincoln Navigator | HID Xenon D3S Bulbs",
+      "channel": "Easy Steps",
+      "views": 83880,
+      "duration_s": 409,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      45,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:49 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb",
+       "spec": "Ford 7L7Z-13N021-A (D3S type)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "D3S headlight bulb",
+     "skip_if": "The headlights are HID. The bulb is a high-voltage part, so have a shop do it unless you know HID safety.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "leZak35z8x8",
+      "title": "2007 and up expedition navigator oil change",
+      "channel": "Daryl Turcott",
+      "views": 9070,
+      "duration_s": 1012,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "Shown on a 5.4L. The 3.5L EcoBoost differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:52 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 5.4L V8",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.5L EcoBoost",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2018 Navigator air filter 7C3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2018-lincoln-navigator-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2024 Navigator cabin filter KL3Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2024-lincoln-navigator-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2024 Navigator wiper blade JL3Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-lincoln-navigator-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2018 Navigator battery BAGM-49H8",
+     "url": "https://www.fordpartsgiant.com/oem-2018-lincoln-navigator-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2018 Navigator spark plug CYFS-12Y-PCTX",
+     "url": "https://www.fordpartsgiant.com/oem-2018-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2024 Navigator spark plug DYFS-12Y-PT",
+     "url": "https://www.fordpartsgiant.com/oem-2024-lincoln-navigator-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2018 Navigator oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2018-lincoln-navigator-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Homeowner Repair: How To Replace 2018-2024 Lincoln Navigator Air Filter IN UNDER 2 MINUTES!",
+     "url": "https://www.youtube.com/watch?v=6KrJcVhJBQw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Car Fixology: Lincoln Navigator Cabin Air Filter (2018-2024): DIY Replacement Tutorial",
+     "url": "https://www.youtube.com/watch?v=YCq6sj-6ua8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: How to replace windshield wipers on a 2024 Lincoln Navigator ",
+     "url": "https://www.youtube.com/watch?v=9YQH3EoaW3s",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Lincoln Navigator (2018 - 2021) - New Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=RW_J_R_bs0g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Still Plays With Cars: Changing Brake Pads on 2020 Lincoln Navigator",
+     "url": "https://www.youtube.com/watch?v=Gl1sYQb6tzQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "3GuysGarage: 2018-2024 Lincoln Navigator spark plug replace ",
+     "url": "https://www.youtube.com/watch?v=VQCWQ8ZjYy0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Homeowner Repair: How to Change the Oil on a 2018–2024 Lincoln Navigator | DIY SAVE MONEY!",
+     "url": "https://www.youtube.com/watch?v=ZUM-xjljgKM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "6KrJcVhJBQw",
+      "title": "How To Replace 2018-2024 Lincoln Navigator Air Filter IN UNDER 2 MINUTES!",
+      "channel": "Homeowner Repair",
+      "views": 5946,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7C3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "YCq6sj-6ua8",
+      "title": "Lincoln Navigator Cabin Air Filter (2018-2024): DIY Replacement Tutorial",
+      "channel": "Car Fixology",
+      "views": 6220,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford KL3Z-19N619-AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "KL3Z-19N619-AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9YQH3EoaW3s",
+      "title": "How to replace windshield wipers on a 2024 Lincoln Navigator ",
+      "channel": "Acura Atlas",
+      "views": 2924,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (driver and passenger)",
+       "spec": "Ford JL3Z-17528-A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Ford JL1Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "RW_J_R_bs0g",
+      "title": "Lincoln Navigator (2018 - 2021) - New Battery Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 269,
+      "upload": null,
+      "match": "title says 2018-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Motorcraft BAGM-49H8",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Gl1sYQb6tzQ",
+      "title": "Changing Brake Pads on 2020 Lincoln Navigator",
+      "channel": "Still Plays With Cars",
+      "views": 772,
+      "duration_s": 215,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:35 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "VQCWQ8ZjYy0",
+      "title": "2018-2024 Lincoln Navigator spark plug replace ",
+      "channel": "3GuysGarage",
+      "views": 2580,
+      "duration_s": 567,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:27 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2018-2023",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2024",
+       "spec": "Motorcraft DYFS-12Y-PT",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZUM-xjljgKM",
+      "title": "How to Change the Oil on a 2018–2024 Lincoln Navigator | DIY SAVE MONEY!",
+      "channel": "Homeowner Repair",
+      "views": 7316,
+      "duration_s": 528,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:48 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

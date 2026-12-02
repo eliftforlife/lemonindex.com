@@ -1,0 +1,543 @@
+{
+ "model": "lincoln-mks",
+ "diy": {
+  "g1": {
+   "years": [
+    2009,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 air filter 7T4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: Lincoln MKS 2016 cabin air filter AE9Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mks-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 wiper blade 8A5Z-17528-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 spark plug AYFS-22F-MX",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Lincoln MKS 2016 spark plug CYFS-12Y-T6",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mks-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 HID bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: Lincoln MKS 2009 oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2009-lincoln-mks-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2015 Lincoln MKS V6 3.7L",
+     "url": "https://www.youtube.com/watch?v=v8Gboqaqnt0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2015 Lincoln MKS | AQ1153",
+     "url": "https://www.youtube.com/watch?v=IIyklob_gbs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2010 Lincoln MKS Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=bYqhxqbZ-58",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Car Work Garage: 2009–2016 Lincoln MKS How to replace front brake pads and Rotors #automobile #mechanic #diy",
+     "url": "https://www.youtube.com/watch?v=6hIEZAHIuYQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "wayne b: 2009 - 2012 Lincoln MKS EcoBoost spark plugs",
+     "url": "https://www.youtube.com/watch?v=p2ncmmnWDS0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Fixbook: 2009 2016 Lincoln MKS Headlight Bulb Replace How to 2010 2011 2012 2013 2014 2015 Without Bumper",
+     "url": "https://www.youtube.com/watch?v=y6_Q8_j5Xqo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Fix Your Car Cheap: 2009 Lincoln MKS Oil Change Required",
+     "url": "https://www.youtube.com/watch?v=y5yGwY6nEgU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "v8Gboqaqnt0",
+      "title": "How to Replace Engine Air Filter 2015 Lincoln MKS V6 3.7L",
+      "channel": "Filterheads",
+      "views": 4518,
+      "duration_s": 128,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:08 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7T4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "IIyklob_gbs",
+      "title": "How to Replace Cabin Air Filter 2015 Lincoln MKS | AQ1153",
+      "channel": "Filterheads",
+      "views": 28508,
+      "duration_s": 99,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:39 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford AE9Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AE9Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford 8A5Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford 8G1Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "bYqhxqbZ-58",
+      "title": "How to Install a 2010 Lincoln MKS Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 2662,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group 65",
+       "spec": "Motorcraft BXT-65-750",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6hIEZAHIuYQ",
+      "title": "2009–2016 Lincoln MKS How to replace front brake pads and Rotors #automobile #mechanic #diy",
+      "channel": "Car Work Garage",
+      "views": 1014,
+      "duration_s": 657,
+      "upload": null,
+      "match": "title says 2009-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "p2ncmmnWDS0",
+      "title": "2009 - 2012 Lincoln MKS EcoBoost spark plugs",
+      "channel": "wayne b",
+      "views": 1460,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2009-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (current number for the 2009-era plug)",
+       "spec": "Motorcraft AYFS-22F-MX",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug (current number for the 2016-era plug)",
+       "spec": "Motorcraft CYFS-12Y-T6",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-22F-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "y6_Q8_j5Xqo",
+      "title": "2009 2016 Lincoln MKS Headlight Bulb Replace How to 2010 2011 2012 2013 2014 2015 Without Bumper",
+      "channel": "Fixbook",
+      "views": 130733,
+      "duration_s": 673,
+      "upload": null,
+      "match": "title says 2009-2016"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:13 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb",
+       "spec": "Ford 7L7Z-13N021-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "The headlights are HID (xenon). Bulbs are a shop job for most owners because of the high voltage."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "y5yGwY6nEgU",
+      "title": "2009 Lincoln MKS Oil Change Required",
+      "channel": "Fix Your Car Cheap",
+      "views": 17510,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, alternate",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not shown in the pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

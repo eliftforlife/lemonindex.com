@@ -1,0 +1,1289 @@
+{
+ "model": "land-rover-discovery",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autopadre: Land Rover Discovery battery size",
+     "url": "https://www.autopadre.com/battery-size/land-rover-discovery",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to Replace the air filter on the Land Rover Discovery 1998 to 2004",
+     "url": "https://www.youtube.com/watch?v=5yyM41piIuQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Land Rover Discovery 1998 to 2004",
+     "url": "https://www.youtube.com/watch?v=99Imgo3NF9k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: How to Replace the front brake pads on the Land Rover Discovery 1998 to 2004",
+     "url": "https://www.youtube.com/watch?v=1Y2mbPC_rk0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace the headlight bulbs on the Land Rover Discovery 1998 to 2004",
+     "url": "https://www.youtube.com/watch?v=q7IwuwDWdJI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5yyM41piIuQ",
+      "title": "How to Replace the air filter on the Land Rover Discovery 1998 to 2004",
+      "channel": "Haynes Manuals",
+      "views": 754,
+      "duration_s": 150,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:30 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "99Imgo3NF9k",
+      "title": "How to Replace the battery on the Land Rover Discovery 1998 to 2004",
+      "channel": "Haynes Manuals",
+      "views": 9522,
+      "duration_s": 234,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:54 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1Y2mbPC_rk0",
+      "title": "How to Replace the front brake pads on the Land Rover Discovery 1998 to 2004",
+      "channel": "Haynes Manuals",
+      "views": 1270,
+      "duration_s": 406,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "q7IwuwDWdJI",
+      "title": "How to Replace the headlight bulbs on the Land Rover Discovery 1998 to 2004",
+      "channel": "Haynes Manuals",
+      "views": 7250,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2006,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autopadre: Land Rover LR3 battery size",
+     "url": "https://www.autopadre.com/battery-size/land-rover-lr3",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autopadre: Land Rover LR3 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/land-rover-lr3",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: Land Rover Engine Air Filter Replacement DIY (2005-2009 LR3 Land Rover Discovery 4.4L V8)",
+     "url": "https://www.youtube.com/watch?v=d43fyeW0LZA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: Land Rover Wiper Blade Replacement DIY (2005-2009 LR3 Land Rover Discovery 4.4L V8, 4.0 V6)",
+     "url": "https://www.youtube.com/watch?v=EvQhledYieE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Land Rover Discovery 2004 to 2009",
+     "url": "https://www.youtube.com/watch?v=NZxAiQciOMU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: How to Replace the front brake pads on the Land Rover Discovery 2004 to 2009",
+     "url": "https://www.youtube.com/watch?v=HW-wwVXrlrg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace the headlight bulbs on the Land Rover Discovery 2004 to 2009",
+     "url": "https://www.youtube.com/watch?v=gM1FT9BjaFk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: Land Rover LR3 Engine Oil Change DIY (2005-2009 Land Rover Discovery 4.4L V8)",
+     "url": "https://www.youtube.com/watch?v=2KNo0WZfuM4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "d43fyeW0LZA",
+      "title": "Land Rover Engine Air Filter Replacement DIY (2005-2009 LR3 Land Rover Discovery 4.4L V8)",
+      "channel": "FCP Euro",
+      "views": 2483,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "EvQhledYieE",
+      "title": "Land Rover Wiper Blade Replacement DIY (2005-2009 LR3 Land Rover Discovery 4.4L V8, 4.0 V6)",
+      "channel": "FCP Euro",
+      "views": 8583,
+      "duration_s": 234,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2006-2007)",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2008)",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "NZxAiQciOMU",
+      "title": "How to Replace the battery on the Land Rover Discovery 2004 to 2009",
+      "channel": "Haynes Manuals",
+      "views": 27359,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HW-wwVXrlrg",
+      "title": "How to Replace the front brake pads on the Land Rover Discovery 2004 to 2009",
+      "channel": "Haynes Manuals",
+      "views": 6301,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "gM1FT9BjaFk",
+      "title": "How to Replace the headlight bulbs on the Land Rover Discovery 2004 to 2009",
+      "channel": "Haynes Manuals",
+      "views": 7099,
+      "duration_s": 242,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:02 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "2KNo0WZfuM4",
+      "title": "Land Rover LR3 Engine Oil Change DIY (2005-2009 Land Rover Discovery 4.4L V8)",
+      "channel": "FCP Euro",
+      "views": 11197,
+      "duration_s": 606,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:06 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2010,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autopadre: Land Rover Discovery battery size",
+     "url": "https://www.autopadre.com/battery-size/land-rover-discovery",
+     "kind": "reference"
+    },
+    "V6": {
+     "title": "XJ Jesse: How To Replace Spark Plugs On a 2016 Land Rover Discovery",
+     "url": "https://www.youtube.com/watch?v=QDmCVvkqGNM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Kevins Mobile Automotive Repair : 2010–2016 Land Rover Discovery 4 Headlight Bulb Replacement (HID)",
+     "url": "https://www.youtube.com/watch?v=rjJTOif6qhs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "QDmCVvkqGNM",
+      "title": "How To Replace Spark Plugs On a 2016 Land Rover Discovery",
+      "channel": "XJ Jesse",
+      "views": 889,
+      "duration_s": 162,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "rjJTOif6qhs",
+      "title": "2010–2016 Land Rover Discovery 4 Headlight Bulb Replacement (HID)",
+      "channel": "Kevins Mobile Automotive Repair ",
+      "views": 10050,
+      "duration_s": 195,
+      "upload": null,
+      "match": "title says 2010-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found for 2010-2016"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2017,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autopadre: Land Rover Discovery battery size",
+     "url": "https://www.autopadre.com/battery-size/land-rover-discovery",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autopadre: Land Rover Discovery wiper size",
+     "url": "https://www.autopadre.com/wiper-size/land-rover-discovery",
+     "kind": "reference"
+    },
+    "V4": {
+     "title": "The Battery Shop: Land Rover Discovery (2017-2020) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=7_3MXsKK1xk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "XJ Jesse: How To Replace Front Brake Pads and Rotors for 2017 - 2021 Land Rover Discovery",
+     "url": "https://www.youtube.com/watch?v=KOaRNB_uM6g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Green Castle Garage: Land Rover Discovery Headlight Removal | 2017–2023 Step-by-Step DIY Guide",
+     "url": "https://www.youtube.com/watch?v=knaonZNqp-4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (2017-2022)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (2017-2022)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (2017-2022)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "7_3MXsKK1xk",
+      "title": "Land Rover Discovery (2017-2020) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 33217,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2017-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KOaRNB_uM6g",
+      "title": "How To Replace Front Brake Pads and Rotors for 2017 - 2021 Land Rover Discovery",
+      "channel": "XJ Jesse",
+      "views": 25059,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2017-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "knaonZNqp-4",
+      "title": "Land Rover Discovery Headlight Removal | 2017–2023 Step-by-Step DIY Guide",
+      "channel": "Green Castle Garage",
+      "views": 4783,
+      "duration_s": 756,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:36 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

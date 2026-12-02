@@ -1,0 +1,1005 @@
+{
+ "model": "dodge-dakota",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2000 Dodge Dakota air filter 53004383",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-dakota-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2000 Dodge Dakota wiper blade WBF00021AA",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-dakota-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2004 Dodge Dakota wiper blade 55077091AC",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-dakota-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2004 Dodge Dakota battery BAUNV34650",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-dakota-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2000 Dodge Dakota headlight bulb 9007",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-dakota-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2000 Dodge Dakota oil filter 5281090",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-dakota-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2004 Dodge Dakota oil filter 4781452AA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-dakota-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to replace the air filter on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=y1lPX98rnyw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to replace the wiper blades on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=ZCCamIY0LPM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to remove and replace the battery on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=GlmMs77psyI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 1997-2004 Dodge Dakota",
+     "url": "https://www.youtube.com/watch?v=6tNGrbPByyo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the spark plugs",
+     "url": "https://www.youtube.com/watch?v=vqlHlbSGISc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the headlights - Haynes Ma",
+     "url": "https://www.youtube.com/watch?v=mlYMYwKmz3c",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Haynes Manuals: How to change the oil on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=9XyFifW-b0c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "y1lPX98rnyw",
+      "title": "How to replace the air filter on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 31957,
+      "duration_s": 96,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:36 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "Mopar 53004383AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "53004383AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZCCamIY0LPM",
+      "title": "How to replace the wiper blades on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade (2000-2004)",
+       "spec": "Mopar WBF00021AB",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Front wiper blade (2004, 3.7L, 3.9L, 4.7L, 5.9L)",
+       "spec": "Mopar 55077091AD",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GlmMs77psyI",
+      "title": "How to remove and replace the battery on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 22610,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2004 (OEM number)",
+       "spec": "Mopar BAUNV34650",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6tNGrbPByyo",
+      "title": "How To Replace Front Brakes 1997-2004 Dodge Dakota",
+      "channel": "TRQ",
+      "views": 73062,
+      "duration_s": 524,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "vqlHlbSGISc",
+      "title": "Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the spark plugs",
+      "channel": "",
+      "views": 0,
+      "duration_s": 415,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mlYMYwKmz3c",
+      "title": "Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the headlights - Haynes Ma",
+      "channel": "Haynes Manuals",
+      "views": 155852,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2000-2004)",
+       "spec": "9007",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9XyFifW-b0c",
+      "title": "How to change the oil on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 54310,
+      "duration_s": 281,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L, 3.9L, 4.7L, 5.2L, 5.9L)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (3.7L V6)",
+       "spec": "Mopar 4781452AA",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "5281090AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no cabin filter listed in the dealer catalog"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2005,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2005 Dodge Dakota air filter 53004383",
+     "url": "https://www.moparpartsgiant.com/oem-2005-dodge-dakota-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2011 Dodge Dakota wiper blade 55077091AD",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-dakota-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2005 Dodge Dakota battery BB065600AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-dodge-dakota-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2005 Dodge Dakota headlight bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2005-dodge-dakota-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2011 Dodge Dakota oil filter 5184231AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-dakota-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2005 Dodge Dakota oil filter 4781452AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-dodge-dakota-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": 2005-2011 Dodge Dakota Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=nAuYrZLvdAI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2005-2010 Dodge Dakota",
+     "url": "https://www.youtube.com/watch?v=pAd59W3cfoI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2005-2010 Dodge Dakota",
+     "url": "https://www.youtube.com/watch?v=MkY-tLb_1-Y",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Jon Ernstberger: Change 2005 Dodge Dakota Spark Plugs (V-6)",
+     "url": "https://www.youtube.com/watch?v=dNFtXWyJj7M",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulb 2005-2010 Dodge Dakota",
+     "url": "https://www.youtube.com/watch?v=6D3r6iFr5Fc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2005-2010 Dodge Dakota 4.7L V8",
+     "url": "https://www.youtube.com/watch?v=-zsPZzqhYfA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "nAuYrZLvdAI",
+      "title": "2005-2011 Dodge Dakota Engine Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L and 4.7L)",
+       "spec": "Mopar 53004383AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "53004383AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "pAd59W3cfoI",
+      "title": "How to Replace Wiper Blades 2005-2010 Dodge Dakota",
+      "channel": "TRQ",
+      "views": 7948,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade (3.7L and 4.7L)",
+       "spec": "Mopar 55077091AD",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.7L and 4.7L, OEM number)",
+       "spec": "Mopar BB065750AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MkY-tLb_1-Y",
+      "title": "How to Replace Front Brakes 2005-2010 Dodge Dakota",
+      "channel": "TRQ",
+      "views": 36230,
+      "duration_s": 733,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:13 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "dNFtXWyJj7M",
+      "title": "Change 2005 Dodge Dakota Spark Plugs (V-6)",
+      "channel": "Jon Ernstberger",
+      "views": 65415,
+      "duration_s": 318,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": "Shown on the 3.7L V6; the 4.7L V8 differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:18 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6D3r6iFr5Fc",
+      "title": "How to Replace Headlight Bulb 2005-2010 Dodge Dakota",
+      "channel": "TRQ",
+      "views": 43411,
+      "duration_s": 247,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H13",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "-zsPZzqhYfA",
+      "title": "How to Change Oil 2005-2010 Dodge Dakota 4.7L V8",
+      "channel": "TRQ",
+      "views": 19012,
+      "duration_s": 304,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": "Shown on the 4.7L V8; the 3.7L filter differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L V6, 2005)",
+       "spec": "Mopar 4781452AA",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (3.7L V6, 2011)",
+       "spec": "Mopar 5184231AB",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (4.7L V8, 2011)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "4781452AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no cabin filter listed in the dealer catalog"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found; no matching video"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,490 @@
+{
+ "model": "chevrolet-astro",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Chevrolet Astro air filter 19259086",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-astro-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Chevrolet Astro wiper blade 15184702",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-astro-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Chevrolet Astro spark plug 12681665",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-astro-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 Chevrolet Astro headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-astro-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 Chevrolet Astro oil filter 12731175",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-astro-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Rob Here Trev2323: Changing the air filter on a 2002 Chevy Astro",
+     "url": "https://www.youtube.com/watch?v=a20v8D4R9XU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "MINUTE DIY VIDEOS: Astro Van Windshield Wipers Replacement - 1996-2005 - 1 MINUTE DIY VIDEO",
+     "url": "https://www.youtube.com/watch?v=Bm2DKVTeZaI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Rob Here Trev2323: Changing a Battery on a 2002 CHevy Astro van",
+     "url": "https://www.youtube.com/watch?v=eCiYwGHUwyA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "MINUTE DIY VIDEOS: Astro Cargo Van Front Brake Pads Replacement 1999-2001 - 3 Minute DIY Video",
+     "url": "https://www.youtube.com/watch?v=y3rxO2UxF2Y",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Random But Useful: 2000 Chevy Astro Van Spark Plugs Removal & Installation",
+     "url": "https://www.youtube.com/watch?v=TMtg4qKBX4Y",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Rob Here Trev2323: 2002 Chevy Astro headlight replacement",
+     "url": "https://www.youtube.com/watch?v=LLYXcroT3Qw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Rob Here Trev2323: 2002 Chevy Astro van Oil change",
+     "url": "https://www.youtube.com/watch?v=BxdVvNBI7vA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "a20v8D4R9XU",
+      "title": "Changing the air filter on a 2002 Chevy Astro",
+      "channel": "Rob Here Trev2323",
+      "views": 11238,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "GM 19259086",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "19259086 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Bm2DKVTeZaI",
+      "title": "Astro Van Windshield Wipers Replacement - 1996-2005 - 1 MINUTE DIY VIDEO",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 15187,
+      "duration_s": 61,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:01 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade",
+       "spec": "GM 15184702",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Front wiper insert (18 in)",
+       "spec": "GM 22110431",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "GM 15010225",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "eCiYwGHUwyA",
+      "title": "Changing a Battery on a 2002 CHevy Astro van",
+      "channel": "Rob Here Trev2323",
+      "views": 4508,
+      "duration_s": 186,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:06 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "y3rxO2UxF2Y",
+      "title": "Astro Cargo Van Front Brake Pads Replacement 1999-2001 - 3 Minute DIY Video",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 38548,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2000-2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "TMtg4qKBX4Y",
+      "title": "2000 Chevy Astro Van Spark Plugs Removal & Installation",
+      "channel": "Random But Useful",
+      "views": 71363,
+      "duration_s": 1368,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:48 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.3L V6)",
+       "spec": "GM 12681664",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "LLYXcroT3Qw",
+      "title": "2002 Chevy Astro headlight replacement",
+      "channel": "Rob Here Trev2323",
+      "views": 37788,
+      "duration_s": 198,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:18 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "BxdVvNBI7vA",
+      "title": "2002 Chevy Astro van Oil change",
+      "channel": "Rob Here Trev2323",
+      "views": 11481,
+      "duration_s": 321,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:21 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.3L V6)",
+       "spec": "GM 12731175",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "12731175 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

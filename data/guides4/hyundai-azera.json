@@ -1,0 +1,898 @@
+{
+ "model": "hyundai-azera",
+ "diy": {
+  "g1": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera air filter 28113-3K200",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2011 Hyundai Azera air filter 28113-2P100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2011-hyundai-azera-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera cabin air filter 08790-3K000-A",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera battery 37110-2D000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera brake pads 58101-3LA10",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera spark plug 27410-23700",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Azera oil filter 26320-3C100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-azera-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Autopadre: Hyundai Azera wiper size",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-azera/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Autofiles: Hyundai Azera bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/azera/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "HyundaiPartsDeal: 2011 Hyundai Azera battery 37110-2J800",
+     "url": "https://www.hyundaipartsdeal.com/oem-2011-hyundai-azera-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "HyundaiPartsDeal: 2011 Hyundai Azera spark plug 18846-11070",
+     "url": "https://www.hyundaipartsdeal.com/oem-2011-hyundai-azera-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "HyundaiPartsDeal: 2011 Hyundai Azera oil filter 26320-3CAA0",
+     "url": "https://www.hyundaipartsdeal.com/oem-2011-hyundai-azera-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S14": {
+     "title": "HyundaiPartsDeal: 2011 Hyundai Azera cabin air filter 97133-3SAA0",
+     "url": "https://www.hyundaipartsdeal.com/oem-2011-hyundai-azera-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": ": 2006-2010 Hyundai Azera/Sonata, 07-09 Santa Fe - Cabin Air Filter with Filter Tray",
+     "url": "https://www.youtube.com/watch?v=lZfUgVZBwLQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "KG auto repair: 2007 Hyundai Azera 3.3LV6 Spark Plugs & ignition Coil Replacement",
+     "url": "https://www.youtube.com/watch?v=TRXf5x0q_oA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Project [HOONDAI]: Basic oil change on a 2007 Hyundai Azera 3.8L V6",
+     "url": "https://www.youtube.com/watch?v=IGenVFs9Vao",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2006-2010)",
+       "spec": "Hyundai 28113-3K200",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2011)",
+       "spec": "Hyundai 28113-2P100",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-3K200 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "lZfUgVZBwLQ",
+      "title": "2006-2010 Hyundai Azera/Sonata, 07-09 Santa Fe - Cabin Air Filter with Filter Tray",
+      "channel": "",
+      "views": 0,
+      "duration_s": 251,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:11 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2006)",
+       "spec": "Hyundai 08790-3K000-A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2011)",
+       "spec": "Hyundai 3SF79-AQ000 (was 97133-3SAA0)",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "ebay_q": "08790-3K000-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2006)",
+       "spec": "Hyundai 37110-2D000, 80 Ah",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (2011)",
+       "spec": "Hyundai 37110-2J800",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2006)",
+       "spec": "Hyundai 58101-3LA10",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "TRXf5x0q_oA",
+      "title": "2007 Hyundai Azera 3.3LV6 Spark Plugs & ignition Coil Replacement",
+      "channel": "KG auto repair",
+      "views": 6301,
+      "duration_s": 1331,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "Shown on the 3.3L V6; the 3.8L V6 is similar.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2006, V6)",
+       "spec": "Hyundai 27410-23700 (IFR5G-II)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2011, 3.3L GDI V6)",
+       "spec": "Hyundai 18846-11070",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "27410-23700 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2008-2010)",
+       "spec": "H11B",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11B headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "IGenVFs9Vao",
+      "title": "Basic oil change on a 2007 Hyundai Azera 3.8L V6",
+      "channel": "Project [HOONDAI]",
+      "views": 15258,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "Shown on the 3.8L V6.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (2006)",
+       "spec": "Hyundai 26320-3C100",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter kit (2011)",
+       "spec": "Hyundai 26320-3CAA0",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "26320-3C100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam type for 2006-2007 and 2011",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "video",
+     "why": "no matching how-to"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 5
+   }
+  },
+  "g2": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera air filter 28113-2P100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera cabin air filter 97133-3SAA0",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Autopadre: Hyundai Azera wiper size",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-azera/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera battery 37110-2J800",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera brake pads 58101-3VA70",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera spark plug 18846-11070",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autofiles: Hyundai Azera bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/azera/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Azera oil filter 26320-3CAA0",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-azera-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Striker 50: ENGINE AIR Filter- KIA Optima & Hyundai Sonata 2.4L (2011-2015) #Sorrento #SantaFe #Azera",
+     "url": "https://www.youtube.com/watch?v=IdXfzyBW8iE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Autoexotic: Carbon Cabin Air Filter for 11-15 Kia Optima 12-18 Hyundai Azera Sonata",
+     "url": "https://www.youtube.com/watch?v=uRJO0nKMvcg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "THE ORANGE DEN GARAGE: HOW TO REPLACE A 2012 HYUNDAI AZERA BATTERY",
+     "url": "https://www.youtube.com/watch?v=74duzh7Gw5w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Mr. Law Jones: 2014 Hyundai Azera Limited 3.3 GDI V6 Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=-wv6vkGVYrQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "THE ORANGE DEN GARAGE: 2012 HYUNDAI AZERA OIL CHANGE",
+     "url": "https://www.youtube.com/watch?v=qR2ddmM7eFE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "IdXfzyBW8iE",
+      "title": "ENGINE AIR Filter- KIA Optima & Hyundai Sonata 2.4L (2011-2015) #Sorrento #SantaFe #Azera",
+      "channel": "Striker 50",
+      "views": 1362,
+      "duration_s": 169,
+      "upload": null,
+      "match": "title says 2012-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:49 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-2P100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2P100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "uRJO0nKMvcg",
+      "title": "Carbon Cabin Air Filter for 11-15 Kia Optima 12-18 Hyundai Azera Sonata",
+      "channel": "Autoexotic",
+      "views": 730,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 3SF79-AQ000 (was 97133-3SAA0)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "3SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "74duzh7Gw5w",
+      "title": "HOW TO REPLACE A 2012 HYUNDAI AZERA BATTERY",
+      "channel": "THE ORANGE DEN GARAGE",
+      "views": 4730,
+      "duration_s": 842,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:02 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Hyundai 37110-2J800",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-3VA70",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "-wv6vkGVYrQ",
+      "title": "2014 Hyundai Azera Limited 3.3 GDI V6 Spark Plug Replacement",
+      "channel": "Mr. Law Jones",
+      "views": 21022,
+      "duration_s": 479,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.3L GDI V6)",
+       "spec": "Hyundai 18846-11070",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "18846-11070 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 5,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "The low beams are HID (D1S bulbs). Leave this one to a shop.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qR2ddmM7eFE",
+      "title": "2012 HYUNDAI AZERA OIL CHANGE",
+      "channel": "THE ORANGE DEN GARAGE",
+      "views": 20257,
+      "duration_s": 529,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:49 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit",
+       "spec": "Hyundai 26320-3CAA0",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26320-3CAA0 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "video",
+     "why": "no matching how-to"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,495 @@
+{
+ "model": "ford-bronco",
+ "diy": {
+  "g6": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2021 Bronco air filter MB3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2021 Bronco cabin air filter MB3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2021 Bronco wiper blade M2DZ-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Bronco battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-bronco",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2021 Bronco spark plug CYFS-12Y-RT3",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2021 Bronco oil filter KU2Z-6731-A",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2021 Bronco exterior bulb JL3Z-13466-F",
+     "url": "https://www.fordpartsgiant.com/oem-2021-ford-bronco-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Boosted Films: How to change 2022 Ford Bronco Air Filter",
+     "url": "https://www.youtube.com/watch?v=fnvpGzJi0jQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : How To Change A 2021 - 2024 Ford Bronco Cabin Air Filter - Remove Replace AC Filter Location",
+     "url": "https://www.youtube.com/watch?v=y3-EOS6Eby8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Davy Tyler: How to change wiper blades on a 2022 Ford Bronco",
+     "url": "https://www.youtube.com/watch?v=aheGItH3Foo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Budget Bronco: 2021-2025 Ford Bronco How to Replace Brake Pads and Rotors DIY Brake Maintenance Mode",
+     "url": "https://www.youtube.com/watch?v=ldVLYvAmmrQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Panda Motorworks: Maintenance Is KEY | 2021 Ford Bronco Spark Plug Install How-To (2.3L)",
+     "url": "https://www.youtube.com/watch?v=7fIHlArTwaA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Budget Bronco: 2021-2025 Ford Bronco 2.3L EASY No Lift Oil Change - DIY No Mess!",
+     "url": "https://www.youtube.com/watch?v=AfDy9Roic5s",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "fnvpGzJi0jQ",
+      "title": "How to change 2022 Ford Bronco Air Filter",
+      "channel": "Boosted Films",
+      "views": 16281,
+      "duration_s": 376,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:16 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford MB3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "MB3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "y3-EOS6Eby8",
+      "title": "How To Change A 2021 - 2024 Ford Bronco Cabin Air Filter - Remove Replace AC Filter Location",
+      "channel": "PYR Automotive ",
+      "views": 38248,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford MB3Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "MB3Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "aheGItH3Foo",
+      "title": "How to change wiper blades on a 2022 Ford Bronco",
+      "channel": "Davy Tyler",
+      "views": 11407,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver and passenger",
+       "spec": "Ford M2DZ-17528-A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Ford M2DZ-17528-BA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.3L and 2.7L",
+       "spec": "Group H7 (94R); H6 (48) also fits",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ldVLYvAmmrQ",
+      "title": "2021-2025 Ford Bronco How to Replace Brake Pads and Rotors DIY Brake Maintenance Mode",
+      "channel": "Budget Bronco",
+      "views": 72213,
+      "duration_s": 1436,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:56 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "7fIHlArTwaA",
+      "title": "Maintenance Is KEY | 2021 Ford Bronco Spark Plug Install How-To (2.3L)",
+      "channel": "Panda Motorworks",
+      "views": 13375,
+      "duration_s": 621,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:21 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Ford CYFS-12Y-RT3",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-RT3 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "The video shows the 2.3L. The V6 engines are harder to reach."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AfDy9Roic5s",
+      "title": "2021-2025 Ford Bronco 2.3L EASY No Lift Oil Change - DIY No Mess!",
+      "channel": "Budget Bronco",
+      "views": 68737,
+      "duration_s": 863,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": "Shown on the 2.3L. The 2.7L differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (fitment varies by engine, check your VIN)",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter, alternate",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "KU2Z-6731-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "OEM pad number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "pack videos are Bronco Sport or a lithium swap"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb number",
+     "why": "not in catalog for this job"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 8,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

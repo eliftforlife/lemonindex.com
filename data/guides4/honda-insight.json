@@ -1,0 +1,1505 @@
+{
+ "model": "honda-insight",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2000 Insight air filter 17220-PHM-505",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2000 Insight cabin air filter 80291-ST3-515",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2000 Insight wiper blade 76620-S3Y-A02",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2006 Insight car batteries 31500-S3Y-A11",
+     "url": "https://www.hondapartsnow.com/oem-2006-honda-insight-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2000 Insight brake pad set 45022-S3Y-A03",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2000 Insight spark plug 12290-PHM-A01",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2000 Insight headlight bulb 33115-TY0-003",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2000 Insight oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-insight-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2006 Insight brake pad set 45022-S3Y-A11",
+     "url": "https://www.hondapartsnow.com/oem-2006-honda-insight-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Fetch A Wrench: How To Replace a 2000-2006 Honda Insight Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=c-BYBSUSgQ4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Fetch A Wrench: How To Replace a 2000-2006 Honda Insight Cabin Air Filter With A/C",
+     "url": "https://www.youtube.com/watch?v=OwEJdbSMyvI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "JRobling: 2001 Honda Insight wiper fix",
+     "url": "https://www.youtube.com/watch?v=q_6Ty4C5PZw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "JRobling: 2001 Honda Insight front brake job",
+     "url": "https://www.youtube.com/watch?v=YTqKtq-fVVI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "JRobling: 2001 Honda Insight spark plug change",
+     "url": "https://www.youtube.com/watch?v=qJF_Nlrm4c4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dr. Bob's Last Chance Garage: Three-Way Oil Change for Beginners: 2006 Honda Insight",
+     "url": "https://www.youtube.com/watch?v=w1Uxls4STSg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "c-BYBSUSgQ4",
+      "title": "How To Replace a 2000-2006 Honda Insight Engine Air Filter",
+      "channel": "Fetch A Wrench",
+      "views": 340,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-PHM-505",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-PHM-505 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "OwEJdbSMyvI",
+      "title": "How To Replace a 2000-2006 Honda Insight Cabin Air Filter With A/C",
+      "channel": "Fetch A Wrench",
+      "views": 2461,
+      "duration_s": 402,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:42 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-ST3-515",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80291-ST3-515 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "q_6Ty4C5PZw",
+      "title": "2001 Honda Insight wiper fix",
+      "channel": "JRobling",
+      "views": 2247,
+      "duration_s": 513,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "550 mm (Honda 76620-S3Y-A02)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "475 mm (Honda 76630-S5D-A02)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt battery (CVT)",
+       "spec": "Honda 31500-S3Y-A11, size 38B19R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "38B19R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YTqKtq-fVVI",
+      "title": "2001 Honda Insight front brake job",
+      "channel": "JRobling",
+      "views": 1241,
+      "duration_s": 423,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, manual",
+       "spec": "Honda 45022-S3Y-A03",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, CVT",
+       "spec": "Honda 45022-S3Y-A11",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "qJF_Nlrm4c4",
+      "title": "2001 Honda Insight spark plug change",
+      "channel": "JRobling",
+      "views": 5696,
+      "duration_s": 250,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, NGK ILZFR5A-11",
+       "spec": "Honda 12290-PHM-A01, 12291-PHM-A01, 12292-PHM-A01, 12293-PHM-A01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12290-PHM-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "The plugs are stamped A, B, C and D, so buy one of each."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "HB2 (Honda 33115-TY0-003)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "HB2 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "w1Uxls4STSg",
+      "title": "Three-Way Oil Change for Beginners: 2006 Honda Insight",
+      "channel": "Dr. Bob's Last Chance Garage",
+      "views": 801,
+      "duration_s": 1367,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "manual-transmission 12-volt group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2010,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2010 Insight air filter 17220-RBJ-000",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2010 Insight cabin air filter 80291-TF3-E01",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2010 Insight wiper blade 76620-TF0-G01",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2010 Insight car batteries 31500-SNC-00100M",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2010 Insight brake pad set 45022-SNE-A51",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2010 Insight spark plug 12290-RBJ-003",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2014 Insight spark plug 12290-RW0-003",
+     "url": "https://www.hondapartsnow.com/oem-2014-honda-insight-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2010 Insight headlight bulb 33165-SAA-003",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2010 Insight oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-insight-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "NutzAboutBolts: 2010-2014 Honda Insight Engine air filter remove and install",
+     "url": "https://www.youtube.com/watch?v=Akm2LZLzRU0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NutzAboutBolts: 2010-2014 Honda Insight Cabin air filter remove and install",
+     "url": "https://www.youtube.com/watch?v=WhcPFaM9TlM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "RANDOMFIX: 2010-2014 Honda Insight Wiper Change",
+     "url": "https://www.youtube.com/watch?v=nnLbsYf9ScI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "RANDOMFIX: Honda Insight Front Brakes (2010-2014) - Pro Tips for a Perfect Job",
+     "url": "https://www.youtube.com/watch?v=VWSZ0eLH9JM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Devin Young: Honda Insight 2010 EX spark plug change",
+     "url": "https://www.youtube.com/watch?v=k6qkBYDQ6kg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "NutzAboutBolts: 2010-2014 Honda Insight Headlight bulb replacement",
+     "url": "https://www.youtube.com/watch?v=u42foiKNaKs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "NutzAboutBolts: 2010-2014 Honda Insight Oil Change",
+     "url": "https://www.youtube.com/watch?v=12I7HxUJho4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Akm2LZLzRU0",
+      "title": "2010-2014 Honda Insight Engine air filter remove and install",
+      "channel": "NutzAboutBolts",
+      "views": 28184,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-RBJ-000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RBJ-000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WhcPFaM9TlM",
+      "title": "2010-2014 Honda Insight Cabin air filter remove and install",
+      "channel": "NutzAboutBolts",
+      "views": 52141,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-TF3-E01",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nnLbsYf9ScI",
+      "title": "2010-2014 Honda Insight Wiper Change",
+      "channel": "RANDOMFIX",
+      "views": 15126,
+      "duration_s": 129,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:09 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (Honda 76620-TF0-G01)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "450 mm (Honda 76630-TM8-A02)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt battery",
+       "spec": "Honda 31500-SNC-00100M, size 44B19L",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "44B19L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "VWSZ0eLH9JM",
+      "title": "Honda Insight Front Brakes (2010-2014) - Pro Tips for a Perfect Job",
+      "channel": "RANDOMFIX",
+      "views": 17921,
+      "duration_s": 735,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-SNE-A51",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "k6qkBYDQ6kg",
+      "title": "Honda Insight 2010 EX spark plug change",
+      "channel": "Devin Young",
+      "views": 3872,
+      "duration_s": 560,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:20 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2010 to 2013",
+       "spec": "NGK DILFR6F11G (Honda 12290-RBJ-003)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2014",
+       "spec": "NGK DILFR6J11 (Honda 12290-RW0-003)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "DILFR6F11G spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "u42foiKNaKs",
+      "title": "2010-2014 Honda Insight Headlight bulb replacement",
+      "channel": "NutzAboutBolts",
+      "views": 59662,
+      "duration_s": 246,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11 (Honda 33165-SAA-003)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "HB3 (Honda 33115-S7A-003)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "12I7HxUJho4",
+      "title": "2010-2014 Honda Insight Oil Change",
+      "channel": "NutzAboutBolts",
+      "views": 118522,
+      "duration_s": 500,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:20 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 9,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2019,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2019 Insight air filter 17220-6L2-A01",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2019 Insight cabin air filter 80292-TBA-A11",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2019 Insight wiper blade 76620-TBA-A02",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2019 Insight car batteries 31500-TXM-100M",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2019 Insight brake pad set 45022-TXM-A01",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2019 Insight spark plug 12290-5WJ-A01",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2019 Insight oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2019-honda-insight-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Verdier 400: 2019-2021 Honda Insight: Changing your engine's air filter",
+     "url": "https://www.youtube.com/watch?v=5SW5J8yar2Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Verdier 400: 2019-2021 Honda Insight: How to change your cabin air filter",
+     "url": "https://www.youtube.com/watch?v=cfJLLxIU1QE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Mobile Auto Repairs: SOLVED! - 2019 Honda Insight 12v Battery Replacement, Yep...Its Inside the console! 2020 2021 2022",
+     "url": "https://www.youtube.com/watch?v=1_n1k8Ro7CE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Awais ur Rehman: Honda insight 2019 front and rear brake Service",
+     "url": "https://www.youtube.com/watch?v=au9gN4pJvyQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "DJ Kittrell: Spark Plug & Coil replacement on 2022 Honda Insight EX",
+     "url": "https://www.youtube.com/watch?v=fBbSqJI7XnI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The Snyds: 2019-2022 Honda Insight Oil Change (how to)",
+     "url": "https://www.youtube.com/watch?v=TtpkPS2hwxg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5SW5J8yar2Y",
+      "title": "2019-2021 Honda Insight: Changing your engine's air filter",
+      "channel": "Verdier 400",
+      "views": 14141,
+      "duration_s": 844,
+      "upload": null,
+      "match": "title says 2019-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:04 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Honda 17220-6L2-A01",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-6L2-A01 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cfJLLxIU1QE",
+      "title": "2019-2021 Honda Insight: How to change your cabin air filter",
+      "channel": "Verdier 400",
+      "views": 24331,
+      "duration_s": 614,
+      "upload": null,
+      "match": "title says 2019-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:14 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-TBA-A11 (dealer now lists 80291-TF3-E01)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-TBA-A11 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (Honda 76620-TBA-A02)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "450 mm (Honda 76630-TBA-A02)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "1_n1k8Ro7CE",
+      "title": "SOLVED! - 2019 Honda Insight 12v Battery Replacement, Yep...Its Inside the console! 2020 2021 2022",
+      "channel": "Mobile Auto Repairs",
+      "views": 11709,
+      "duration_s": 211,
+      "upload": null,
+      "match": "title says 2019-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      20,
+      40
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:31 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt AGM battery",
+       "spec": "Honda 31500-TXM-100M, size 46B24L",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "46B24L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The 12-volt battery sits inside the center console, not under the hood."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "au9gN4pJvyQ",
+      "title": "Honda insight 2019 front and rear brake Service",
+      "channel": "Awais ur Rehman",
+      "views": 1464,
+      "duration_s": 529,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-TXM-A01",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "fBbSqJI7XnI",
+      "title": "Spark Plug & Coil replacement on 2022 Honda Insight EX",
+      "channel": "DJ Kittrell",
+      "views": 1645,
+      "duration_s": 656,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Honda 12290-5WJ-A01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12290-5WJ-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "TtpkPS2hwxg",
+      "title": "2019-2022 Honda Insight Oil Change (how to)",
+      "channel": "The Snyds",
+      "views": 22712,
+      "duration_s": 736,
+      "upload": null,
+      "match": "title says 2019-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

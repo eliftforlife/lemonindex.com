@@ -1,0 +1,263 @@
+{
+ "model": "kia-k5",
+ "diy": {
+  "g1": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2021 K5 air filter 28113L1000",
+     "url": "https://www.kiapartsnow.com/oem-2021-kia-k5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2021 K5 cabin air filter 97133L1000",
+     "url": "https://www.kiapartsnow.com/oem-2021-kia-k5-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2021 K5 wiper blades 98350C5600 98360C5600",
+     "url": "https://www.kiapartsnow.com/oem-2021-kia-k5-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2025 K5 front brake pads 58101L1A02",
+     "url": "https://www.kiapartsnow.com/oem-2025-kia-k5-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2021 K5 spark plug 1887509085",
+     "url": "https://www.kiapartsnow.com/oem-2021-kia-k5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2021 K5 oil filter 263502S001 263102S002",
+     "url": "https://www.kiapartsnow.com/oem-2021-kia-k5-oil_filter.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 28113L1000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113L1000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 97133L1000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "97133L1000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade assembly, driver",
+       "spec": "Kia 98350C5600",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade assembly, passenger",
+       "spec": "Kia 98360C5600",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit (check your trim)",
+       "spec": "Kia 58101L1A02",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (check your engine)",
+       "spec": "Kia 1887509085 (1887508085 and 1887111070 also listed; check your engine)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "1887509085 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter assembly (check your engine)",
+       "spec": "Kia 263102S002",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter service kit",
+       "spec": "Kia 263502S001",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "263102S002 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

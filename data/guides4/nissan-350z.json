@@ -1,0 +1,475 @@
+{
+ "model": "nissan-350z",
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2003 350Z air filter 16546-V0100",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-350z-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S1b": {
+     "title": "NissanPartsDeal: 2008 350Z air filter 16546-JK20A",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-350z-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "AutoPadre: Nissan 350Z wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-350z",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan 350Z battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-350z",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2003 350Z front brake pads D1060-AM80B",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-350z-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2003 350Z spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-350z-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5b": {
+     "title": "NissanPartsDeal: 2008 350Z spark plug 22401-EW61C",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-350z-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2008 350Z oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-350z-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "megalodon1: 2004 Nissan 350 Z 350Z Air Filter Replacement DIY How To",
+     "url": "https://www.youtube.com/watch?v=8jIY3Dnxl0Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Abu5ed_VQ: Cabin Air Filter Swap 04-08 Maxima/Altima/350z-_-SS2Point0Vlogs",
+     "url": "https://www.youtube.com/watch?v=PfrlngfJKF8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Tim Wong: G35 front brake pad replacement - 2003 2004 2005 2006 - same as 350Z",
+     "url": "https://www.youtube.com/watch?v=7OHytqbaouA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Z34 Erick: 2003 - 2006 350Z Spark Plug Replacement | How To",
+     "url": "https://www.youtube.com/watch?v=-T9KtK3lZqs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Luis The Leader: 2006 Nissan 350z Oil Change (SUPER EASY)",
+     "url": "https://www.youtube.com/watch?v=hmmVexOnaq0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8jIY3Dnxl0Y",
+      "title": "2004 Nissan 350 Z 350Z Air Filter Replacement DIY How To",
+      "channel": "megalodon1",
+      "views": 17370,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2003-2006 VQ35DE)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2007-2008 VQ35HR)",
+       "spec": "Nissan 16546-JK20A",
+       "src": [
+        "S1b"
+       ]
+      }
+     ],
+     "ebay_q": "16546-V0100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PfrlngfJKF8",
+      "title": "Cabin Air Filter Swap 04-08 Maxima/Altima/350z-_-SS2Point0Vlogs",
+      "channel": "Abu5ed_VQ",
+      "views": 2387,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7OHytqbaouA",
+      "title": "G35 front brake pad replacement - 2003 2004 2005 2006 - same as 350Z",
+      "channel": "Tim Wong",
+      "views": 84497,
+      "duration_s": 327,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:27 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-AM80B (standard front brakes; Brembo and 2007-2008 cars differ, check yours)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "-T9KtK3lZqs",
+      "title": "2003 - 2006 350Z Spark Plug Replacement | How To",
+      "channel": "Z34 Erick",
+      "views": 5131,
+      "duration_s": 1210,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 20:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (VQ35DE), 6 needed",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug (VQ35HR), 6 needed",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S5b"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "hmmVexOnaq0",
+      "title": "2006 Nissan 350z Oil Change (SUPER EASY)",
+      "channel": "Luis The Leader",
+      "views": 2190,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type (halogen or HID)",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

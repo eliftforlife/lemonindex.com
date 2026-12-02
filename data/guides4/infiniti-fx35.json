@@ -1,0 +1,891 @@
+{
+ "model": "infiniti-fx35",
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "InfinitiPartsDeal: 2003 Infiniti FX35 air filter 16546-V0100",
+     "url": "https://www.infinitipartsdeal.com/oem-2003-infiniti-fx35-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "InfinitiPartsDeal: 2008 Infiniti FX35 cabin air filter 27277-VS20A",
+     "url": "https://www.infinitipartsdeal.com/oem-2008-infiniti-fx35-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "InfinitiPartsDeal: 2008 Infiniti FX35 wiper blade 28890-CG00C",
+     "url": "https://www.infinitipartsdeal.com/oem-2008-infiniti-fx35-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "InfinitiPartsDeal: 2008 Infiniti FX35 brake pad set 41060-EG090",
+     "url": "https://www.infinitipartsdeal.com/oem-2008-infiniti-fx35-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "InfinitiPartsDeal: 2003 Infiniti FX35 spark plug 22401-5M015",
+     "url": "https://www.infinitipartsdeal.com/oem-2003-infiniti-fx35-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "InfinitiPartsDeal: 2003 Infiniti FX35 oil filter 15208-65F00",
+     "url": "https://www.infinitipartsdeal.com/oem-2003-infiniti-fx35-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "InfinitiPartsDeal: 2003 Infiniti FX35 headlight bulb 26297-89902",
+     "url": "https://www.infinitipartsdeal.com/oem-2003-infiniti-fx35-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2008 Infiniti FX35 | AQ1087",
+     "url": "https://www.youtube.com/watch?v=KNv2IiLxzGg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "BARRICADE GARAGE: FRONT BRAKE PAD REPLACEMENT (2003-2008 INFINITY FX35)",
+     "url": "https://www.youtube.com/watch?v=EqvfjXUuOqA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "ChasesWRLD: 02-08 infinity fx35 spark plug and coil replacement ",
+     "url": "https://www.youtube.com/watch?v=bK6qZXqHBoU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Jules Mechanics: How to replace head light bulb 2005 infiniti fx35",
+     "url": "https://www.youtube.com/watch?v=k99HwdcKYy8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "StickyWofficial: How to change the oil on infinity 03 to 08 fx35",
+     "url": "https://www.youtube.com/watch?v=rH2Hn59PoFw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-V0100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "KNv2IiLxzGg",
+      "title": "How to Replace Cabin Air Filter 2008 Infiniti FX35 | AQ1087",
+      "channel": "Filterheads",
+      "views": 37617,
+      "duration_s": 410,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2008)",
+       "spec": "Nissan 27277-VS20A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VS20A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade assembly (2008)",
+       "spec": "Nissan 28890-CG00C",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade refill (2008)",
+       "spec": "Nissan 28795-CG00A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "EqvfjXUuOqA",
+      "title": "FRONT BRAKE PAD REPLACEMENT (2003-2008 INFINITY FX35)",
+      "channel": "BARRICADE GARAGE",
+      "views": 28190,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2008; earlier years differ)",
+       "spec": "Nissan D1060-1NC1B",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bK6qZXqHBoU",
+      "title": "02-08 infinity fx35 spark plug and coil replacement ",
+      "channel": "ChasesWRLD",
+      "views": 1258,
+      "duration_s": 573,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:33 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "k99HwdcKYy8",
+      "title": "How to replace head light bulb 2005 infiniti fx35",
+      "channel": "Jules Mechanics",
+      "views": 23920,
+      "duration_s": 486,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Xenon (HID) headlight bulb, if equipped",
+       "spec": "Nissan 26297-89900",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "rH2Hn59PoFw",
+      "title": "How to change the oil on infinity 03 to 08 fx35",
+      "channel": "StickyWofficial",
+      "views": 412,
+      "duration_s": 267,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:27 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L V6)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "rear bank access",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "halogen vs HID by trim",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 air filter 16546-30P00",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 cabin air filter 27277-EG025",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 wiper blade 28890-1CA0A",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 brake pad set 41060-EG090",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 spark plug 22401-EW61C",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "InfinitiPartsDeal: 2009 Infiniti FX35 headlight bulb 26297-89902",
+     "url": "https://www.infinitipartsdeal.com/oem-2009-infiniti-fx35-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": ": How to Replace Cabin Air Filter on Infiniti FX35, FX37, FX50, QX70 (2009+)",
+     "url": "https://www.youtube.com/watch?v=Du8acTfNGBQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "The Mechanic OC: 2009 Infiniti FX35 Remove & Replace Front Brake Pads",
+     "url": "https://www.youtube.com/watch?v=I0JKj8OUrCo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "GoAsFarAsYouCanSee: FX35 INFINITI HOW TO CHANGE IGNITION COILS SPARK PLUGS 2010 2012",
+     "url": "https://www.youtube.com/watch?v=SfjME3dICBc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "In The Garage DIY: Infiniti FX35 - Oil Change DIY - 2009-2012",
+     "url": "https://www.youtube.com/watch?v=qedWnuu0p6E",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Nissan 16546-30P00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-30P00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Du8acTfNGBQ",
+      "title": "How to Replace Cabin Air Filter on Infiniti FX35, FX37, FX50, QX70 (2009+)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 295,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:55 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (3.5L)",
+       "spec": "Nissan 27277-VX01A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VX01A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Nissan 28890-1CA0A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Nissan 28890-1CA1A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "I0JKj8OUrCo",
+      "title": "2009 Infiniti FX35 Remove & Replace Front Brake Pads",
+      "channel": "The Mechanic OC",
+      "views": 4424,
+      "duration_s": 284,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (3.5L)",
+       "spec": "Nissan D1060-1NC1B",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "SfjME3dICBc",
+      "title": "FX35 INFINITI HOW TO CHANGE IGNITION COILS SPARK PLUGS 2010 2012",
+      "channel": "GoAsFarAsYouCanSee",
+      "views": 2451,
+      "duration_s": 2426,
+      "upload": null,
+      "match": "title says 2010-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 40:26 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22401-EW61C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Xenon (HID) headlight bulb, if equipped",
+       "spec": "Nissan 26297-89900",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qedWnuu0p6E",
+      "title": "Infiniti FX35 - Oil Change DIY - 2009-2012",
+      "channel": "In The Garage DIY",
+      "views": 56591,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2009-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "halogen vs HID by trim",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

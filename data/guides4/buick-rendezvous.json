@@ -1,0 +1,502 @@
+{
+ "model": "buick-rendezvous",
+ "diy": {
+  "g1": {
+   "years": [
+    2002,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous air filter 19542283",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2007 Buick Rendezvous air filter 10354942",
+     "url": "https://www.gmpartsgiant.com/oem-2007-buick-rendezvous-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous cabin filter 10322538",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous wiper blade 12494806",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Autopadre: Buick Rendezvous battery size",
+     "url": "https://www.autopadre.com/battery-size/buick-rendezvous",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous spark plug 12681664",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2002 Buick Rendezvous oil filter 12731175",
+     "url": "https://www.gmpartsgiant.com/oem-2002-buick-rendezvous-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "COMO SE HACE: How to Replace the Blower Motor, Resistor, and Cabin Air Filter 2006 Buick Rendezvous",
+     "url": "https://www.youtube.com/watch?v=xOo2JpuV9-0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "BROTHER: 2003 Buick Rendezvous Front Brake Pad And Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=oBSuWPr1S2U",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Engine Ninja: 2003 Buick Rendezvous GM 3.4 Coil Pack and Spark Plug Removal",
+     "url": "https://www.youtube.com/watch?v=PmOBFFKoKzs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "All Out Octane: How to replace a headlight bulb on a 2003 Buick Rendezvous",
+     "url": "https://www.youtube.com/watch?v=-fEhSbWwT8s",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Juan el mecaniquillo: Cambio de aceite y reseteo de oil change 2006 buick rendezvous 3.5l",
+     "url": "https://www.youtube.com/watch?v=7NgHrITvXzg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (3.4L)",
+       "spec": "GM 19542283",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (3.5L)",
+       "spec": "GM 10354942",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "19542283 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xOo2JpuV9-0",
+      "title": "How to Replace the Blower Motor, Resistor, and Cabin Air Filter 2006 Buick Rendezvous",
+      "channel": "COMO SE HACE",
+      "views": 1464,
+      "duration_s": 375,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:15 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 10322538",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "10322538 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade, 600 mm",
+       "spec": "GM 12494806",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Front wiper blade, 550 mm",
+       "spec": "GM 88892786",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade refill",
+       "spec": "GM 10324491",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (most years)",
+       "spec": "Group 78",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (2006, some listings)",
+       "spec": "Group 34",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oBSuWPr1S2U",
+      "title": "2003 Buick Rendezvous Front Brake Pad And Rotor Replacement",
+      "channel": "BROTHER",
+      "views": 1103,
+      "duration_s": 434,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "PmOBFFKoKzs",
+      "title": "2003 Buick Rendezvous GM 3.4 Coil Pack and Spark Plug Removal",
+      "channel": "The Engine Ninja",
+      "views": 71323,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": "Shown on the 3.4L; the 3.6L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.4L and 3.5L)",
+       "spec": "GM 12681664",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "-fEhSbWwT8s",
+      "title": "How to replace a headlight bulb on a 2003 Buick Rendezvous",
+      "channel": "All Out Octane",
+      "views": 35631,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7NgHrITvXzg",
+      "title": "Cambio de aceite y reseteo de oil change 2006 buick rendezvous 3.5l",
+      "channel": "Juan el mecaniquillo",
+      "views": 553,
+      "duration_s": 114,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": "Shown on the 3.5L; the 3.4L is similar.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.4L and 3.5L)",
+       "spec": "GM 12731175",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12731175 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "3.6L plug",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type code",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

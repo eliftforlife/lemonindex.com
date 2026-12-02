@@ -1,0 +1,550 @@
+{
+ "model": "dodge-caliber",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2012 Caliber air filter 4593914AB",
+     "url": "https://www.moparpartsgiant.com/oem-2012-dodge-caliber-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2012 Caliber cabin air filter 5058693AA",
+     "url": "https://www.moparpartsgiant.com/oem-2012-dodge-caliber-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2007 Caliber wiper blade 5183258AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-caliber-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Dodge Caliber battery size by year",
+     "url": "https://www.autopadre.com/battery-size/dodge-caliber",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2007 Caliber headlight bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-caliber-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2012 Caliber oil filter 4892339AA",
+     "url": "https://www.moparpartsgiant.com/oem-2012-dodge-caliber-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2007 Caliber air filter 4891694AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-caliber-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": Dodge Caliber 2.0 (2007-2012) - Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=EW74g0qTJXs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Cabin Filter 07-12 Dodge Caliber",
+     "url": "https://www.youtube.com/watch?v=O1PxJsBB_1A",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Salakka: Dodge Caliber (2006-2012) - Windshield Wipers Replacement",
+     "url": "https://www.youtube.com/watch?v=MhXxzZYo20c",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Dodge Caliber Battery Replacement Guide (2007-2012 Models) | Step-by-Step DIY",
+     "url": "https://www.youtube.com/watch?v=ZfbtRmoJRzI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2007-12 Dodge Caliber",
+     "url": "https://www.youtube.com/watch?v=OU8QCna3vWw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plug 07-12 Dodge Caliber",
+     "url": "https://www.youtube.com/watch?v=LqOJv7NtfHA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 07-12 Dodge Caliber",
+     "url": "https://www.youtube.com/watch?v=Qjyy5YLM-OQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirt Road Auto Repair: How to Change Oil Dodge Caliber 07 08 09 10 11 12 2007 2008 2009 2010 2011 2012",
+     "url": "https://www.youtube.com/watch?v=qhikHavWYD8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "EW74g0qTJXs",
+      "title": "Dodge Caliber 2.0 (2007-2012) - Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2007)",
+       "spec": "Mopar 4891694AA",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Air filter (2012, 2.0L and 2.4L)",
+       "spec": "Mopar 4593914AB",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "4891694AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "O1PxJsBB_1A",
+      "title": "How To Replace Cabin Filter 07-12 Dodge Caliber",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 69597,
+      "duration_s": 103,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:43 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 5058693AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "5058693AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "MhXxzZYo20c",
+      "title": "Dodge Caliber (2006-2012) - Windshield Wipers Replacement",
+      "channel": "Salakka",
+      "views": 3673,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Mopar 5183258AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Mopar 5183260AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ZfbtRmoJRzI",
+      "title": "Dodge Caliber Battery Replacement Guide (2007-2012 Models) | Step-by-Step DIY",
+      "channel": "",
+      "views": 0,
+      "duration_s": 192,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 86",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OU8QCna3vWw",
+      "title": "How To Replace Front Brakes 2007-12 Dodge Caliber",
+      "channel": "TRQ",
+      "views": 31932,
+      "duration_s": 564,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "LqOJv7NtfHA",
+      "title": "How to Replace Spark Plug 07-12 Dodge Caliber",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 144719,
+      "duration_s": 175,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Qjyy5YLM-OQ",
+      "title": "How to Replace Headlight 07-12 Dodge Caliber",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 297229,
+      "duration_s": 439,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:19 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Mopar L0000H13 (H13 type, now 68604855AA)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qhikHavWYD8",
+      "title": "How to Change Oil Dodge Caliber 07 08 09 10 11 12 2007 2008 2009 2010 2011 2012",
+      "channel": "Dirt Road Auto Repair",
+      "views": 1898,
+      "duration_s": 225,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (all engines)",
+       "spec": "Mopar 4892339AA (now 4892339BE)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "4892339AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 4
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

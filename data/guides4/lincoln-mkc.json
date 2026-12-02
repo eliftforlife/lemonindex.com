@@ -1,0 +1,553 @@
+{
+ "model": "lincoln-mkc",
+ "diy": {
+  "g1": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC air filter CV6Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC cabin air filter CV6Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC wiper blades EJ7Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC battery BXT-48H6-610",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC spark plug CYFS-12Y-PCTX",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC HID bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2015 Lincoln MKC oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkc-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "WorkingWithWimberley: How To Replace The Air Filter On Lincoln MKC 2015-2019 Change, Install Ford Escape Engine Air Intake",
+     "url": "https://www.youtube.com/watch?v=Q9qF8VGrWRI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Bent Wrench Garage: 2019 Lincoln MKC Cabin Air Filter, when it’s not directly behind the glove box.",
+     "url": "https://www.youtube.com/watch?v=LeTvQPDSYPg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "WorkingWithWimberley: How To Replace Windshield Wiper Blades On Lincoln MKC 2015-2019 Change, Replace Install Ford Escape",
+     "url": "https://www.youtube.com/watch?v=IZK2mbCAwGY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Ferenzi: 2014-19 Lincoln MKC Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=IjtydzKhOKo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Online Auto Repair Videos: 2015-2019 Lincoln MKC Front Brake Pads Replacement #lincolnmkc",
+     "url": "https://www.youtube.com/watch?v=sM_Q2gYPpHY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Acura Addicted: 2015 LINCOLN MKC 2.3 Spark plugs",
+     "url": "https://www.youtube.com/watch?v=YFXHp6_V0Es",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Head Light 2015-2019 Lincoln MKC",
+     "url": "https://www.youtube.com/watch?v=L5cCZMorqHE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "WorkingWithWimberley: How To Change the Oil & Filter On A 2014-2019 Lincoln MKC 2.0 4 Cyl Ford Escape Oil Life Light Reset",
+     "url": "https://www.youtube.com/watch?v=E2-HwHOfaVc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Q9qF8VGrWRI",
+      "title": "How To Replace The Air Filter On Lincoln MKC 2015-2019 Change, Install Ford Escape Engine Air Intake",
+      "channel": "WorkingWithWimberley",
+      "views": 38306,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford CV6Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "CV6Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "LeTvQPDSYPg",
+      "title": "2019 Lincoln MKC Cabin Air Filter, when it’s not directly behind the glove box.",
+      "channel": "Bent Wrench Garage",
+      "views": 24924,
+      "duration_s": 105,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:45 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford CV6Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "CV6Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "IZK2mbCAwGY",
+      "title": "How To Replace Windshield Wiper Blades On Lincoln MKC 2015-2019 Change, Replace Install Ford Escape",
+      "channel": "WorkingWithWimberley",
+      "views": 39656,
+      "duration_s": 174,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "25 in (635 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "11 in (279 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "25 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "IjtydzKhOKo",
+      "title": "2014-19 Lincoln MKC Battery Replacement",
+      "channel": "Ferenzi",
+      "views": 74122,
+      "duration_s": 837,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:57 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Ford BXT-48H6-610 (group H6 / 48)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "sM_Q2gYPpHY",
+      "title": "2015-2019 Lincoln MKC Front Brake Pads Replacement #lincolnmkc",
+      "channel": "Online Auto Repair Videos",
+      "views": 16050,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "YFXHp6_V0Es",
+      "title": "2015 LINCOLN MKC 2.3 Spark plugs",
+      "channel": "Acura Addicted",
+      "views": 8629,
+      "duration_s": 511,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": "Shown on the 2.3L; the 2.0L is similar.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:31 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "L5cCZMorqHE",
+      "title": "How to Replace Head Light 2015-2019 Lincoln MKC",
+      "channel": "TRQ",
+      "views": 47041,
+      "duration_s": 2187,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 36:27 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (HID)",
+       "spec": "Ford 7L7Z-13N021-A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID headlights: the bulb is a shop-level job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "E2-HwHOfaVc",
+      "title": "How To Change the Oil & Filter On A 2014-2019 Lincoln MKC 2.0 4 Cyl Ford Escape Oil Life Light Reset",
+      "channel": "WorkingWithWimberley",
+      "views": 10648,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

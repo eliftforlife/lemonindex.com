@@ -1,0 +1,555 @@
+{
+ "model": "jeep-patriot",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2007 Patriot air filter 4891694AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-jeep-patriot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2017 Patriot air filter 4593914AB",
+     "url": "https://www.moparpartsgiant.com/oem-2017-jeep-patriot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2007 Patriot cabin air filter 5058693AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-jeep-patriot-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2007 Patriot wiper blade WBF00021AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-jeep-patriot-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Jeep Patriot battery size",
+     "url": "https://www.autopadre.com/battery-size/jeep-patriot",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2007 Patriot headlight bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2007-jeep-patriot-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2017 Patriot oil filter 4892339AA",
+     "url": "https://www.moparpartsgiant.com/oem-2017-jeep-patriot-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Enigine Air Filter 2016 Jeep Patriot L4 2.0L | TA16168, AF3612",
+     "url": "https://www.youtube.com/watch?v=vdTnUvPgerQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2012 Jeep Patriot | AQ1126",
+     "url": "https://www.youtube.com/watch?v=nRwvcnOu6j4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Windshield Wiper Blades 2007-2017 Jeep Patriot",
+     "url": "https://www.youtube.com/watch?v=_7HsQbzqrJ8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2007-2017 Jeep Patriot",
+     "url": "https://www.youtube.com/watch?v=2aQ3nAsStFI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2017 Jeep Patriot 2.4L L4",
+     "url": "https://www.youtube.com/watch?v=y-5gU6DTpZw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2007-2017 Jeep Patriot 2.4L L4",
+     "url": "https://www.youtube.com/watch?v=3bSqvcQJoGs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2007-2017 Jeep Patriot 2.4L L4",
+     "url": "https://www.youtube.com/watch?v=BI6DjMLi0WI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2007-2017 Jeep Patriot",
+     "url": "https://www.youtube.com/watch?v=U2hvcF6qlGI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "vdTnUvPgerQ",
+      "title": "How to Replace Enigine Air Filter 2016 Jeep Patriot L4 2.0L | TA16168, AF3612",
+      "channel": "Filterheads",
+      "views": 25453,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2007-2010",
+       "spec": "Mopar 4891694AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, later years",
+       "spec": "Mopar 4593914AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "4891694AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Check your VIN: the filter changed over the years."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "nRwvcnOu6j4",
+      "title": "How to Replace Cabin Air Filter 2012 Jeep Patriot | AQ1126",
+      "channel": "Filterheads",
+      "views": 169722,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 5058693AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "5058693AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_7HsQbzqrJ8",
+      "title": "How to Replace Windshield Wiper Blades 2007-2017 Jeep Patriot",
+      "channel": "",
+      "views": 0,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front",
+       "spec": "Mopar WBF00021AB",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 68003723AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "2aQ3nAsStFI",
+      "title": "How to Replace Battery 2007-2017 Jeep Patriot",
+      "channel": "TRQ",
+      "views": 9569,
+      "duration_s": 281,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:41 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 86",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "y-5gU6DTpZw",
+      "title": "How to Replace Front Brakes 2007-2017 Jeep Patriot 2.4L L4",
+      "channel": "TRQ",
+      "views": 26014,
+      "duration_s": 732,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:12 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "3bSqvcQJoGs",
+      "title": "How to Replace Spark Plugs 2007-2017 Jeep Patriot 2.4L L4",
+      "channel": "TRQ",
+      "views": 12729,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "BI6DjMLi0WI",
+      "title": "How to Replace Headlights 2007-2017 Jeep Patriot 2.4L L4",
+      "channel": "TRQ",
+      "views": 23488,
+      "duration_s": 576,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:36 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "H13",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "U2hvcF6qlGI",
+      "title": "How to Change Oil 2007-2017 Jeep Patriot",
+      "channel": "TRQ",
+      "views": 13131,
+      "duration_s": 411,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "OEM pad number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

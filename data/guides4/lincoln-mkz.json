@@ -1,0 +1,1061 @@
+{
+ "model": "lincoln-mkz",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2012 MKZ cabin air filter AE5Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-lincoln-mkz-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2007 MKZ wiper blade 6E5Z-17528-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkz-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2007 MKZ battery BXT-96R-590",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkz-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2007 MKZ spark plug AYFS-32Y-RX",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkz-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2012 MKZ oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-lincoln-mkz-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2010 Lincoln MKZ V6 3.5L | TA25699, AF2884",
+     "url": "https://www.youtube.com/watch?v=X-UqsQ8iehw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2012 Lincoln MKZ | AQ1148",
+     "url": "https://www.youtube.com/watch?v=e3GuvHbMmYQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "the occasional mechanic: lincoln mkz wiper blade replacement most inexpensive 2007 2008 2009",
+     "url": "https://www.youtube.com/watch?v=aV5RztR6mEA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "CarParts.com: How to replace the Front Brakes 2006 - 2012 Lincoln MKZ  🚗",
+     "url": "https://www.youtube.com/watch?v=fR8cbcs9o4c",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Dirt Road Auto Repair: Spark Plug Replacement 3.5 v6 Ford Taurus Lincoln MKZ 08 09 10 11 12 2008 2009 2010 2011 2012",
+     "url": "https://www.youtube.com/watch?v=BwFWRNKm3wc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Robert Ferrell: How to easily do a low beam replacement on a 2008 Lincoln MKZ",
+     "url": "https://www.youtube.com/watch?v=2Iz20VW9njw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "EverettEngineers: Oil Change - 2012 Lincoln MKZ Hybrid / Ford Fusion",
+     "url": "https://www.youtube.com/watch?v=uvhOG0Ht3Y4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "X-UqsQ8iehw",
+      "title": "How to Replace Engine Air Filter 2010 Lincoln MKZ V6 3.5L | TA25699, AF2884",
+      "channel": "Filterheads",
+      "views": 14347,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "e3GuvHbMmYQ",
+      "title": "How to Replace Cabin Air Filter 2012 Lincoln MKZ | AQ1148",
+      "channel": "Filterheads",
+      "views": 51160,
+      "duration_s": 156,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2012)",
+       "spec": "Ford AE5Z-19N619-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "AE5Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "aV5RztR6mEA",
+      "title": "lincoln mkz wiper blade replacement most inexpensive 2007 2008 2009",
+      "channel": "the occasional mechanic",
+      "views": 2973,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford 6E5Z-17528-AA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford 6E5Z-17528-AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.5L V6)",
+       "spec": "Group 96R, Ford BXT-96R-590",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "fR8cbcs9o4c",
+      "title": "How to replace the Front Brakes 2006 - 2012 Lincoln MKZ  🚗",
+      "channel": "CarParts.com",
+      "views": 773,
+      "duration_s": 417,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "BwFWRNKm3wc",
+      "title": "Spark Plug Replacement 3.5 v6 Ford Taurus Lincoln MKZ 08 09 10 11 12 2008 2009 2010 2011 2012",
+      "channel": "Dirt Road Auto Repair",
+      "views": 3700,
+      "duration_s": 330,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:30 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6)",
+       "spec": "Motorcraft AYFS-32Y-RX",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-32Y-RX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas V6 only. The 2.5L hybrid uses a different plug."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "2Iz20VW9njw",
+      "title": "How to easily do a low beam replacement on a 2008 Lincoln MKZ",
+      "channel": "Robert Ferrell",
+      "views": 25282,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "uvhOG0Ht3Y4",
+      "title": "Oil Change - 2012 Lincoln MKZ Hybrid / Ford Fusion",
+      "channel": "EverettEngineers",
+      "views": 6853,
+      "duration_s": 137,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:17 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2012)",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "hybrid battery",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2013,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2013 MKZ air filter DG9Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2013 MKZ cabin air filter DG9Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2013 MKZ wiper blade DP5Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2013 MKZ battery BXT-99RT4-A",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2020 MKZ battery BXT-94RH7-730",
+     "url": "https://www.fordpartsgiant.com/oem-2020-lincoln-mkz-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2013 MKZ spark plug CYFS-12Y-PCTX",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2020 MKZ oil filter KU2Z-6731-A",
+     "url": "https://www.fordpartsgiant.com/oem-2020-lincoln-mkz-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2013 MKZ oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2013-lincoln-mkz-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2020 MKZ cabin air filter DG9Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2020-lincoln-mkz-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "321verykind AUTOS: How to Change Engine Air Filter on a Lincoln MKZ | 2013 - 2020 Hybrid",
+     "url": "https://www.youtube.com/watch?v=hPeE7PYxSz4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Undercar Experts: Lincoln MKZ Cabin Air Filter Replacement ( 2013 2014 2015 2016 2017 2018 2019 2020 )",
+     "url": "https://www.youtube.com/watch?v=dPaB4TPGk9c",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "WorkingWithWimberley: How To Replace The Wiper Blades On A Lincoln MKZ 2013-2018 Change, Replace & Install Black Label",
+     "url": "https://www.youtube.com/watch?v=gfOpX9dmJU0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "WorkingWithWimberley: Lincoln MKZ Battery Replacement How To Change A Battery In 2013-2019 2.0L EcoBoost 4 Cylinder Turbo",
+     "url": "https://www.youtube.com/watch?v=Itqq6rMmrtU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WorkingWithWimberley: Lincoln MKZ Brake Pads & Rotors 2013-2018 How To Change, Replace & Install Front & Rear Black Label",
+     "url": "https://www.youtube.com/watch?v=shGUWGID8Zw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "321verykind AUTOS: How to Change Spark Plugs on a Lincoln MKZ | 2013 - 2020 Hybrids",
+     "url": "https://www.youtube.com/watch?v=6lX7TvMtCqw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "RB The Mechanic: How to change oil and filter on 2015 Lincoln MKZ Turbo",
+     "url": "https://www.youtube.com/watch?v=8YgVfE2FXAY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hPeE7PYxSz4",
+      "title": "How to Change Engine Air Filter on a Lincoln MKZ | 2013 - 2020 Hybrid",
+      "channel": "321verykind AUTOS",
+      "views": 12266,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L)",
+       "spec": "Ford DG9Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, left and right (3.7L V6)",
+       "spec": "Ford DS7Z-9601-D",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "DG9Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dPaB4TPGk9c",
+      "title": "Lincoln MKZ Cabin Air Filter Replacement ( 2013 2014 2015 2016 2017 2018 2019 2020 )",
+      "channel": "Undercar Experts",
+      "views": 109676,
+      "duration_s": 248,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2013 to 2019",
+       "spec": "Ford DG9Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2020",
+       "spec": "Ford DG9Z-19N619-AA",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "DG9Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "gfOpX9dmJU0",
+      "title": "How To Replace The Wiper Blades On A Lincoln MKZ 2013-2018 Change, Replace & Install Black Label",
+      "channel": "WorkingWithWimberley",
+      "views": 39534,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford DP5Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford DP5Z-17528-BA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Itqq6rMmrtU",
+      "title": "Lincoln MKZ Battery Replacement How To Change A Battery In 2013-2019 2.0L EcoBoost 4 Cylinder Turbo",
+      "channel": "WorkingWithWimberley",
+      "views": 94436,
+      "duration_s": 302,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:02 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2013 to 2019",
+       "spec": "Ford BXT-99RT4-A or BXT-90T5-590",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2020",
+       "spec": "Ford BXT-94RH7-730 (Group 94R)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "shGUWGID8Zw",
+      "title": "Lincoln MKZ Brake Pads & Rotors 2013-2018 How To Change, Replace & Install Front & Rear Black Label",
+      "channel": "WorkingWithWimberley",
+      "views": 94304,
+      "duration_s": 613,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:13 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "6lX7TvMtCqw",
+      "title": "How to Change Spark Plugs on a Lincoln MKZ | 2013 - 2020 Hybrids",
+      "channel": "321verykind AUTOS",
+      "views": 22161,
+      "duration_s": 283,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:43 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L EcoBoost)",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.7L V6)",
+       "spec": "Motorcraft AYFS-32Y-RX",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Not the 3.0L twin-turbo V6; check the part for that engine."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8YgVfE2FXAY",
+      "title": "How to change oil and filter on 2015 Lincoln MKZ Turbo",
+      "channel": "RB The Mechanic",
+      "views": 16641,
+      "duration_s": 733,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:13 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2013 to 2019",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 2020",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Check your engine; the 3.0L V6 may use a different filter."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "3.0L plug",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

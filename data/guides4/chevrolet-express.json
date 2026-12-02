@@ -1,0 +1,575 @@
+{
+ "model": "chevrolet-express",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2005 Express air filter 19542270",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-express-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2005 Express cabin filter 52472853",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-express-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2005 Express spark plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-express-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2021 Express spark plug 12622441",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-express-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2005 Express headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-express-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2005 Express oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-express-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2021 Express oil filter 12677407",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-express-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2021 Express air filter 84373974",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-express-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Express battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-express-1500",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Chevrolet Express wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-express-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "bullseyenate 231: How to Change the Air Filter on a Chevy Express Van - 2005-2016",
+     "url": "https://www.youtube.com/watch?v=4NrETefwIns",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "GIGWISE OUTDOORS: How to Replace Wiper Blades on a 2013 Chevy Express 1500 Van – Easy DIY Step by Step",
+     "url": "https://www.youtube.com/watch?v=Fq9o_xof06A",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "LSC Car Videos: 2014 Chevy Express Battery Replacement #chevrolet #chevy #express #3500 #battery",
+     "url": "https://www.youtube.com/watch?v=N3KqXdP144A",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "The Backwoods Mechanic: DIY Changing Front Brakes on a 2005 Chevy Express 3500 Box Truck",
+     "url": "https://www.youtube.com/watch?v=B_DCEZAtpXc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "JD Nevals: 2010 GMC Savana Or Chevy Express Van Spark Plugs And Wire Set Replacement",
+     "url": "https://www.youtube.com/watch?v=4AIooUN71cU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "NorthCoastT: Chevy Express headlight replacement! 2010-2017",
+     "url": "https://www.youtube.com/watch?v=wbDgXViEugU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Apple Drains: How To Change The Oil, 2008 Chevy Express, 281,000 High Mileage",
+     "url": "https://www.youtube.com/watch?v=hjty3b0i7SU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "4NrETefwIns",
+      "title": "How to Change the Air Filter on a Chevy Express Van - 2005-2016",
+      "channel": "bullseyenate 231",
+      "views": 37408,
+      "duration_s": 303,
+      "upload": null,
+      "match": "title says 2005-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.3L, 4.8L, 5.3L, 6.0L)",
+       "spec": "GM 19542270",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2021: 2.8L diesel, 4.8L, 6.0L)",
+       "spec": "GM 19542660",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Engine air filter (4.3L and 6.6L, 2021)",
+       "spec": "GM 84612001",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "19542270 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Fq9o_xof06A",
+      "title": "How to Replace Wiper Blades on a 2013 Chevy Express 1500 Van – Easy DIY Step by Step",
+      "channel": "GIGWISE OUTDOORS",
+      "views": 54,
+      "duration_s": 256,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "N3KqXdP144A",
+      "title": "2014 Chevy Express Battery Replacement #chevrolet #chevy #express #3500 #battery",
+      "channel": "LSC Car Videos",
+      "views": 13764,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2005-2014, gas)",
+       "spec": "BCI group 78",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "B_DCEZAtpXc",
+      "title": "DIY Changing Front Brakes on a 2005 Chevy Express 3500 Box Truck",
+      "channel": "The Backwoods Mechanic",
+      "views": 10871,
+      "duration_s": 798,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:18 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4AIooUN71cU",
+      "title": "2010 GMC Savana Or Chevy Express Van Spark Plugs And Wire Set Replacement",
+      "channel": "JD Nevals",
+      "views": 5146,
+      "duration_s": 666,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:06 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 19299585",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug (4.3L V6, 5.0L, 5.7L)",
+       "spec": "GM 12681664",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug (4.3L and 6.6L, 2021)",
+       "spec": "GM 12622441",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Diesel vans have glow plugs instead."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "wbDgXViEugU",
+      "title": "Chevy Express headlight replacement! 2010-2017",
+      "channel": "NorthCoastT",
+      "views": 24516,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "hjty3b0i7SU",
+      "title": "How To Change The Oil, 2008 Chevy Express, 281,000 High Mileage",
+      "channel": "Apple Drains",
+      "views": 35923,
+      "duration_s": 427,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 12731172",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (4.3L V6)",
+       "spec": "GM 12731175",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2.8L diesel)",
+       "spec": "GM 12677407",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (4.3L and 6.6L, 2021)",
+       "spec": "GM 12731742",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2015-2021 group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter",
+     "why": "only a water-core filter listed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

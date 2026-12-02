@@ -1,0 +1,1501 @@
+{
+ "model": "bmw-x1",
+ "diy": {
+  "g1": {
+   "years": [
+    2013,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2013 X1 air filter 13717582908",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x1-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2013 X1 microfilter 64319313519",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x1-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2013 X1 wiper blades 61612158219",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x1-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Wiper Size Chart: 2014 BMW X1",
+     "url": "https://www.wipersizechart.com/make/bmw/x1/2014",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: BMW X1 battery size",
+     "url": "http://autofiles.com/battery-size/bmw/x1/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "BMWPartsDeal: 2013 X1 spark plug 12120039664",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x1-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: BMW X1 bulb size",
+     "url": "http://autofiles.com/bulb-size/bmw/x1/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "BMWPartsDeal: 2013 X1 oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x1-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Drive - Chris Capredoni: Air Filter Replacement BMW X1 | Air Filter Change X1 | BMW X1 28i E84 DIY Tutorial",
+     "url": "https://www.youtube.com/watch?v=UL8A4V11rOM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2014 BMW X1 | AQ1115C",
+     "url": "https://www.youtube.com/watch?v=pjBqfRspBhY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Battery replacement on a 2014 BMW X1",
+     "url": "https://www.youtube.com/watch?v=B69o4XCHLLM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW E84 X1 Front Brake Rotor & Pad Replacement DIY (2013-2015 BMW X1 xDrive35i, sDrive28i)",
+     "url": "https://www.youtube.com/watch?v=M2afAESQewo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": 2013 BMW X1 2.0 How to change spark plugs",
+     "url": "https://www.youtube.com/watch?v=eFyK43l2CxY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "European Auto Repair: 2014 BMW X1 HEADLAMP BULB REPLACEMENT",
+     "url": "https://www.youtube.com/watch?v=hwgudtbQ1ZE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Help Me DIY: BMW X1 (E84) OIL CHANGE and SERVICE LIGHT RESET",
+     "url": "https://www.youtube.com/watch?v=3It787bqdkI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "UL8A4V11rOM",
+      "title": "Air Filter Replacement BMW X1 | Air Filter Change X1 | BMW X1 28i E84 DIY Tutorial",
+      "channel": "Drive - Chris Capredoni",
+      "views": 7526,
+      "duration_s": 329,
+      "upload": null,
+      "match": "title names the e84"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:29 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (option 1)",
+       "spec": "BMW 13717582908",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (option 2)",
+       "spec": "BMW 13717599285",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "13717582908 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "pjBqfRspBhY",
+      "title": "How to Replace Cabin Air Filter 2014 BMW X1 | AQ1115C",
+      "channel": "Filterheads",
+      "views": 78518,
+      "duration_s": 275,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (microfilter)",
+       "spec": "BMW 64319313519",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64319313519 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm), BMW 61622990035",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "B69o4XCHLLM",
+      "title": "Battery replacement on a 2014 BMW X1",
+      "channel": "",
+      "views": 0,
+      "duration_s": 860,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:20 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.0L",
+       "spec": "Group 94R / H7",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 3.0L",
+       "spec": "Group 48 / H6",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "M2afAESQewo",
+      "title": "BMW E84 X1 Front Brake Rotor & Pad Replacement DIY (2013-2015 BMW X1 xDrive35i, sDrive28i)",
+      "channel": "FCP Euro",
+      "views": 47289,
+      "duration_s": 1476,
+      "upload": null,
+      "match": "title says 2013-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 24:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "eFyK43l2CxY",
+      "title": "2013 BMW X1 2.0 How to change spark plugs",
+      "channel": "",
+      "views": 0,
+      "duration_s": 1513,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": "Shown on the 2.0L; the 3.0L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (current number, check your engine)",
+       "spec": "BMW 12120039664",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12120039664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hwgudtbQ1ZE",
+      "title": "2014 BMW X1 HEADLAMP BULB REPLACEMENT",
+      "channel": "European Auto Repair",
+      "views": 111722,
+      "duration_s": 164,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:44 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, xenon cars",
+       "spec": "D1S",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "D1S headlight bulb",
+     "skip_if": "Your car has xenon headlights. Handling the D1S bulb is a shop job.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "3It787bqdkI",
+      "title": "BMW X1 (E84) OIL CHANGE and SERVICE LIGHT RESET",
+      "channel": "Help Me DIY",
+      "views": 165652,
+      "duration_s": 1167,
+      "upload": null,
+      "match": "title names the e84"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:27 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "which number fits which engine",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "which element fits which engine",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "halogen bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2016,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2016 X1 air filter 13718513944",
+     "url": "https://www.bmwpartsdeal.com/oem-2016-bmw-x1-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2016 X1 cabin filter 64116823725",
+     "url": "https://www.bmwpartsdeal.com/oem-2016-bmw-x1-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2016 X1 rear wiper 61627356223",
+     "url": "https://www.bmwpartsdeal.com/oem-2016-bmw-x1-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Wiper Size Chart: 2017 BMW X1",
+     "url": "https://www.wipersizechart.com/make/bmw/x1/2017",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: BMW X1 battery size",
+     "url": "http://autofiles.com/battery-size/bmw/x1/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "BMWPartsDeal: 2016 X1 spark plug 12120040551",
+     "url": "https://www.bmwpartsdeal.com/oem-2016-bmw-x1-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "BMWPartsDeal: 2016 X1 oil filter 11428570590",
+     "url": "https://www.bmwpartsdeal.com/oem-2016-bmw-x1-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Ken KanFix: How to replace an air filter for a 2016 BMW X1 F48 xDrive25i",
+     "url": "https://www.youtube.com/watch?v=pT_DzwlGzng",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "BWORX: BMW X1 F48 Cabin Filter Change | Daily Intro Part II",
+     "url": "https://www.youtube.com/watch?v=hZVGpqc6Mqs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Ken KanFix: How to replace front wiper blades for a BMW X1 2016 F48",
+     "url": "https://www.youtube.com/watch?v=_l0OkHzNn5A",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CRANK UP MOBILE: 2017 BMW X1 Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=1_zv5B3OBd8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "CRANK UP MOBILE: 2017 BMW X1 Brake Pad/Sensor Replacement",
+     "url": "https://www.youtube.com/watch?v=1FsHjD4w1YI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to replace spark plugs of a BMW X1 F48 xDrive25i xDrive28i 2016",
+     "url": "https://www.youtube.com/watch?v=5ROIW-yfS6g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Valeriu Moscalu: BMW X1 2016 low beam headlight bulb replacement fault code 804183 #diy #lightbulb #lowbeam ",
+     "url": "https://www.youtube.com/watch?v=e9pvXGhtAu8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Shawn Barge: 2017 BMW X1 oil change including all the tool you'll need.",
+     "url": "https://www.youtube.com/watch?v=ZQXitQdh_zg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pT_DzwlGzng",
+      "title": "How to replace an air filter for a 2016 BMW X1 F48 xDrive25i",
+      "channel": "Ken KanFix",
+      "views": 4980,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "BMW 13718513944",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "13718513944 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hZVGpqc6Mqs",
+      "title": "BMW X1 F48 Cabin Filter Change | Daily Intro Part II",
+      "channel": "BWORX",
+      "views": 36013,
+      "duration_s": 180,
+      "upload": null,
+      "match": "title names the f48"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:00 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "BMW 64116823725",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64116823725 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_l0OkHzNn5A",
+      "title": "How to replace front wiper blades for a BMW X1 2016 F48",
+      "channel": "Ken KanFix",
+      "views": 15568,
+      "duration_s": 120,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:00 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm), BMW 61627356223",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "1_zv5B3OBd8",
+      "title": "2017 BMW X1 Battery Replacement",
+      "channel": "CRANK UP MOBILE",
+      "views": 87967,
+      "duration_s": 465,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2016-2017 and 2019",
+       "spec": "Group 48 / H6 AGM",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2018 and 2020 on",
+       "spec": "Group 94R / H7 AGM",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1FsHjD4w1YI",
+      "title": "2017 BMW X1 Brake Pad/Sensor Replacement",
+      "channel": "CRANK UP MOBILE",
+      "views": 12291,
+      "duration_s": 1001,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "5ROIW-yfS6g",
+      "title": "How to replace spark plugs of a BMW X1 F48 xDrive25i xDrive28i 2016",
+      "channel": "",
+      "views": 0,
+      "duration_s": 190,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "BMW 12120040551",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12120040551 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "e9pvXGhtAu8",
+      "title": "BMW X1 2016 low beam headlight bulb replacement fault code 804183 #diy #lightbulb #lowbeam ",
+      "channel": "Valeriu Moscalu",
+      "views": 4106,
+      "duration_s": 394,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:34 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZQXitQdh_zg",
+      "title": "2017 BMW X1 oil change including all the tool you'll need.",
+      "channel": "Shawn Barge",
+      "views": 75093,
+      "duration_s": 787,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element set",
+       "spec": "BMW 11428570590",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "11428570590 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2023 X1 air filter 13718472005",
+     "url": "https://www.bmwpartsdeal.com/oem-2023-bmw-x1-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2023 X1 fine-dust filter 64115A4FF59",
+     "url": "https://www.bmwpartsdeal.com/oem-2023-bmw-x1-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2023 X1 wiper blades 61615A974B1",
+     "url": "https://www.bmwpartsdeal.com/oem-2023-bmw-x1-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2023 X1 spark plug 12125A523E0",
+     "url": "https://www.bmwpartsdeal.com/oem-2023-bmw-x1-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2023 X1 oil filter 11428570590",
+     "url": "https://www.bmwpartsdeal.com/oem-2023-bmw-x1-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "simon yu: BMW X1 U11 Cabin filter replacement, 寶馬 X1 U11 冷氣濾芯更換",
+     "url": "https://www.youtube.com/watch?v=fXrP8TTPJUU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Rippon Roadside: HOW TO: Battery Change on a 2023 BMW X1 🔋",
+     "url": "https://www.youtube.com/watch?v=usNbBslMpOk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Dr CPT: BMW X1 U11 FRONT BRAKE DISKS AND PADS REPLACEMENT DIY HOW TO CHANGE BRAKES BMW X1 U11 SDrive18d",
+     "url": "https://www.youtube.com/watch?v=pS19qsLn9qg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": BMW X1 U11 / X2 U10 Spark Plug Replacement DIY | Step-by-Step Tutorial",
+     "url": "https://www.youtube.com/watch?v=kEM6Aixt0uE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "BMW 13718472005",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "13718472005 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "fXrP8TTPJUU",
+      "title": "BMW X1 U11 Cabin filter replacement, 寶馬 X1 U11 冷氣濾芯更換",
+      "channel": "simon yu",
+      "views": 2194,
+      "duration_s": 229,
+      "upload": null,
+      "match": "title names the u11"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (fine dust)",
+       "spec": "BMW 64115A4FF59",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter (activated carbon)",
+       "spec": "BMW 64115A547D9",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64115A4FF59 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade set",
+       "spec": "BMW 61615A974B1",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "BMW 61629478894",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "usNbBslMpOk",
+      "title": "HOW TO: Battery Change on a 2023 BMW X1 🔋",
+      "channel": "Rippon Roadside",
+      "views": 1044,
+      "duration_s": 921,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:21 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pS19qsLn9qg",
+      "title": "BMW X1 U11 FRONT BRAKE DISKS AND PADS REPLACEMENT DIY HOW TO CHANGE BRAKES BMW X1 U11 SDrive18d",
+      "channel": "Dr CPT",
+      "views": 13702,
+      "duration_s": 1048,
+      "upload": null,
+      "match": "title names the u11"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:28 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kEM6Aixt0uE",
+      "title": "BMW X1 U11 / X2 U10 Spark Plug Replacement DIY | Step-by-Step Tutorial",
+      "channel": "",
+      "views": 0,
+      "duration_s": 844,
+      "upload": null,
+      "match": "title names the u11"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:04 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "BMW 12125A523E0",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12125A523E0 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element set",
+       "spec": "BMW 11428570590",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "11428570590 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1137 @@
+{
+ "model": "nissan-xterra",
+ "diy": {
+  "g1": {
+   "years": [
+    2002,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2002 Xterra air filter 16546-86G00",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2002 Xterra wiper blade 28890-8Z300",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2002 Xterra brake pad set 41060-7Z026",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2002 Xterra spark plug 22401-1P116",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2002 Xterra headlight bulb 26296-9B903",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2002 Xterra oil filter 15208-9E01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-xterra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Filterheads: 2004 Xterra cabin air filter AQ1166",
+     "url": "https://www.youtube.com/watch?v=WuNG3dgzFpI",
+     "kind": "video"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Xterra battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-xterra",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Nissan Xterra wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-xterra",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "DIY Dan: OIL CHANGE/SERVICE ON 2004 NISSAN EXTERRA 3.3 W/ AIR FILTER CHANGE & OTHER CHECKS UNDER THE HOOD",
+     "url": "https://www.youtube.com/watch?v=oWtAwPh8AXg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "BundysGarage: DIY:00-04 Nissan Xterra Frontier Cabin Air Filter Replacement - 2.4L - Bundys Garage",
+     "url": "https://www.youtube.com/watch?v=X43tzCFAlxc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIY Dan: 2004 NISSAN XTERRA WINDSHIELD WIPER BLADE REPLACEMENT FRONT &REAR W/HELPFUL TIPS WHEN NOT COMING OFF",
+     "url": "https://www.youtube.com/watch?v=WSdefOJXzuM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How To Replace Front Brake Pads On A Nissan Xterra (00-04)",
+     "url": "https://www.youtube.com/watch?v=gfilD5DTxA8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Grant Varvil: Spark Plug Removal and Installation 2004 Nissan Xterra 3.3L V6 PART 1",
+     "url": "https://www.youtube.com/watch?v=oVhExUmU2ic",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "PistonShack: HEADLIGHT BULB REPLACEMENT NISSAN XTERRA / FRONTIER / PATHFINDER (1999-2004) // 4K",
+     "url": "https://www.youtube.com/watch?v=ipVJMQVJz9U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Andre'S Garage : Complete oil change on a Nissan Xterra 2004",
+     "url": "https://www.youtube.com/watch?v=PQs05nzZR5w",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "oWtAwPh8AXg",
+      "title": "OIL CHANGE/SERVICE ON 2004 NISSAN EXTERRA 3.3 W/ AIR FILTER CHANGE & OTHER CHECKS UNDER THE HOOD",
+      "channel": "DIY Dan",
+      "views": 5595,
+      "duration_s": 615,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": "Shown on the 3.3L.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L)",
+       "spec": "Nissan 16546-86G00",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.3L V6)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-86G00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "X43tzCFAlxc",
+      "title": "DIY:00-04 Nissan Xterra Frontier Cabin Air Filter Replacement - 2.4L - Bundys Garage",
+      "channel": "BundysGarage",
+      "views": 23120,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2002-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Filterheads AQ1166",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1166 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "WSdefOJXzuM",
+      "title": "2004 NISSAN XTERRA WINDSHIELD WIPER BLADE REPLACEMENT FRONT &REAR W/HELPFUL TIPS WHEN NOT COMING OFF",
+      "channel": "DIY Dan",
+      "views": 2413,
+      "duration_s": 282,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:42 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2002-2004)",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2002-2004)",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2002-2004)",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade assembly",
+       "spec": "Nissan 28890-8Z300",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.4L, 2003-2004)",
+       "spec": "Group 24",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "gfilD5DTxA8",
+      "title": "How To Replace Front Brake Pads On A Nissan Xterra (00-04)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 651,
+      "upload": null,
+      "match": "title says 2002-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan 41060-VK190",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "oVhExUmU2ic",
+      "title": "Spark Plug Removal and Installation 2004 Nissan Xterra 3.3L V6 PART 1",
+      "channel": "Grant Varvil",
+      "views": 107641,
+      "duration_s": 892,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": "Shown on the 3.3L V6.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:52 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.4L and 3.3L)",
+       "spec": "Nissan 22401-1P116",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.3L supercharged)",
+       "spec": "Nissan 22401-1P117",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-1P116 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ipVJMQVJz9U",
+      "title": "HEADLIGHT BULB REPLACEMENT NISSAN XTERRA / FRONTIER / PATHFINDER (1999-2004) // 4K",
+      "channel": "PistonShack",
+      "views": 21531,
+      "duration_s": 251,
+      "upload": null,
+      "match": "title says 2002-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:11 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "Nissan 26296-9B903 (12V 65/45W)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "PQs05nzZR5w",
+      "title": "Complete oil change on a Nissan Xterra 2004",
+      "channel": "Andre'S Garage ",
+      "views": 1669,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.3L V6)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2002 and V6 group size",
+     "why": "sources conflict"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2005,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2005 Xterra air filter 16546-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2005 Xterra cabin air filter 27274-EA000",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2005 Xterra brake pad set 41060-ZP025",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2005 Xterra spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2005 Xterra headlight bulb 26296-9B901",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2005 Xterra oil filter 15208-31U00",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-xterra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Xterra battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-xterra",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Nissan Xterra wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-xterra",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "SimpleDIYProjects: EASY DIY | Nissan Xterra Air Filter Change (2005-2015) 5-Minute Swap",
+     "url": "https://www.youtube.com/watch?v=z_aIFAA3MqY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2005-15 Nissan Xterra",
+     "url": "https://www.youtube.com/watch?v=pfqpYnMqDWc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": Nissan Xterra Wiper Blade Replacement 2005-2015",
+     "url": "https://www.youtube.com/watch?v=YZ6X4DTMG44",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "redonKiLaus: 2005-2015 Nissan Xterra Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=lwhwBnpsoRg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2005-15 Nissan Xterra",
+     "url": "https://www.youtube.com/watch?v=7eH0pLesH0I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "How to Automotive: How To: Replace Spark Plugs On A 2005-2016 Nissan Xterra/frontier With 4.0l Engine",
+     "url": "https://www.youtube.com/watch?v=SKj0jNAyIjM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to Change replace Headlight bulb in Nissan Xterra 2005-2015",
+     "url": "https://www.youtube.com/watch?v=M0wzjF31GPI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The_Rev_Room: 05 - 15 Nissan Xterra Oil Change 4.0 Engine",
+     "url": "https://www.youtube.com/watch?v=8gtuPrt6n7w",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "z_aIFAA3MqY",
+      "title": "EASY DIY | Nissan Xterra Air Filter Change (2005-2015) 5-Minute Swap",
+      "channel": "SimpleDIYProjects",
+      "views": 3588,
+      "duration_s": 75,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Nissan 16546-7S000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-7S000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "pfqpYnMqDWc",
+      "title": "How to Replace Cabin Air Filter 2005-15 Nissan Xterra",
+      "channel": "TRQ",
+      "views": 17807,
+      "duration_s": 190,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:10 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-VR00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VR00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "YZ6X4DTMG44",
+      "title": "Nissan Xterra Wiper Blade Replacement 2005-2015",
+      "channel": "",
+      "views": 0,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "lwhwBnpsoRg",
+      "title": "2005-2015 Nissan Xterra Battery Replacement",
+      "channel": "redonKiLaus",
+      "views": 23327,
+      "duration_s": 550,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:10 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2010-2015)",
+       "spec": "Group 35",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (2006-2009)",
+       "spec": "Group 24F",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7eH0pLesH0I",
+      "title": "How To Replace Front Brakes 2005-15 Nissan Xterra",
+      "channel": "TRQ",
+      "views": 49381,
+      "duration_s": 467,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-ZP00C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "SKj0jNAyIjM",
+      "title": "How To: Replace Spark Plugs On A 2005-2016 Nissan Xterra/frontier With 4.0l Engine",
+      "channel": "How to Automotive",
+      "views": 391546,
+      "duration_s": 497,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2015)",
+       "spec": "Nissan 22401-ZE01B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-ZE01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "M0wzjF31GPI",
+      "title": "How to Change replace Headlight bulb in Nissan Xterra 2005-2015",
+      "channel": "repairED",
+      "views": 115221,
+      "duration_s": 113,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:53 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "Nissan 26296-9B903",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8gtuPrt6n7w",
+      "title": "05 - 15 Nissan Xterra Oil Change 4.0 Engine",
+      "channel": "The_Rev_Room",
+      "views": 6376,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "2005-2014 plug numbers",
+     "why": "not clearly listed"
+    },
+    {
+     "job": "battery",
+     "fact": "2005 group size",
+     "why": "sources conflict"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

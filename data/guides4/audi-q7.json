@@ -1,0 +1,928 @@
+{
+ "model": "audi-q7",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi Q7 battery size",
+     "url": "https://www.autopadre.com/battery-size/audi-q7/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Audi Q7 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/audi-q7/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "Audi service document: Q7 3.0L air filter 7L0129620, oil filter 06E115562C",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10120929-9999.pdf",
+     "kind": "manual"
+    },
+    "V1": {
+     "title": "Total Technik: How to Change Air Filter - Audi Q7 - 4L (2005 - 2015) - TOTAL TECHNIK",
+     "url": "https://www.youtube.com/watch?v=pzzJu30D6xo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2009 Audi Q7 | AQ1136C",
+     "url": "https://www.youtube.com/watch?v=SqutSBFV2Ms",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2006-2015 Audi Q7 Front Wiper Replacement Guide - Ensure Clear Visibility with DIY Wiper Replacement",
+     "url": "https://www.youtube.com/watch?v=Xi55V-4zUHY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Audi Q7 (2007 - 2015) - New Battery Install (Under Driver Seat)",
+     "url": "https://www.youtube.com/watch?v=QgzGAsmTWtQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2006-2015 Audi Q7 Front Brake Pads & Rotor Replacement Guide - Ensure Smooth Braking Performance",
+     "url": "https://www.youtube.com/watch?v=MrGns5pmV8Y",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Total Technik: How to Change Spark Plugs - Audi Q7 3.0 TFSI - 4L - 2005-2015 - TOTAL TECHNIK",
+     "url": "https://www.youtube.com/watch?v=B9bo6YQaWCY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2007 - 2015 Audi Q7 oil change",
+     "url": "https://www.youtube.com/watch?v=fDwhJAx8N4Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pzzJu30D6xo",
+      "title": "How to Change Air Filter - Audi Q7 - 4L (2005 - 2015) - TOTAL TECHNIK",
+      "channel": "Total Technik",
+      "views": 21110,
+      "duration_s": 598,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.0L V6, 2015 data)",
+       "spec": "Audi 7L0129620 or 7L0129620A (check your engine)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "7L0129620 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "SqutSBFV2Ms",
+      "title": "How to Replace Cabin Air Filter 2009 Audi Q7 | AQ1136C",
+      "channel": "Filterheads",
+      "views": 185068,
+      "duration_s": 159,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:39 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Xi55V-4zUHY",
+      "title": "2006-2015 Audi Q7 Front Wiper Replacement Guide - Ensure Clear Visibility with DIY Wiper Replacement",
+      "channel": "YOUCANIC",
+      "views": 4551,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QgzGAsmTWtQ",
+      "title": "Audi Q7 (2007 - 2015) - New Battery Install (Under Driver Seat)",
+      "channel": "The Battery Shop",
+      "views": 187760,
+      "duration_s": 774,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:54 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (under the driver seat)",
+       "spec": "Group H9 (95R) for 2007-2009; check the tag for later years",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H9 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The battery sits under the driver seat and may need to be registered with a scan tool."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MrGns5pmV8Y",
+      "title": "2006-2015 Audi Q7 Front Brake Pads & Rotor Replacement Guide - Ensure Smooth Braking Performance",
+      "channel": "YOUCANIC",
+      "views": 13346,
+      "duration_s": 1263,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 21:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "B9bo6YQaWCY",
+      "title": "How to Change Spark Plugs - Audi Q7 3.0 TFSI - 4L - 2005-2015 - TOTAL TECHNIK",
+      "channel": "Total Technik",
+      "views": 39065,
+      "duration_s": 1170,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:30 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "fDwhJAx8N4Y",
+      "title": "2007 - 2015 Audi Q7 oil change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 637,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:37 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.0L V6 gas, 2015 data)",
+       "spec": "Audi 06E115562C (06E115562A on cars built before late 2014)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "06E115562C oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "xenon bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 8,
+    "removed": 1,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2017,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi Q7 battery size",
+     "url": "https://www.autopadre.com/battery-size/audi-q7/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Audi Q7 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/audi-q7/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2017 - 2019 Audi Q7 How to change cabin air filter 2017 - 2019",
+     "url": "https://www.youtube.com/watch?v=i02ceJCia88",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "HustleCarFix: How to change the windshield wipers on a 2017-2019 Audi Q7",
+     "url": "https://www.youtube.com/watch?v=H6bUbcM2Ssc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "K Ziggy: How-to battery replacement for 2017 Audi Q7 3.0T AGM",
+     "url": "https://www.youtube.com/watch?v=ADBz4iCsi5M",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2016-2023 Audi Q7 - Front Brake Pads & Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=2AOJpYMBU3g",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "deamonmachine: 2017 Audi Q7 Spark Plug Access and Change",
+     "url": "https://www.youtube.com/watch?v=TYYNTqyOWi4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Shilpi Arya: How to change headlight globe in an Audi Q7 | 2016-2019 | Headlight bulb replacement | Australia",
+     "url": "https://www.youtube.com/watch?v=c_pstJBMu_w",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Metaloop DIY - Cars and Tools: 2021 Audi Q7 Oil Change - You'll Wish You Knew This Trick!",
+     "url": "https://www.youtube.com/watch?v=kaVUV0-pMMg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "cabin-air-filter": {
+     "video": {
+      "id": "i02ceJCia88",
+      "title": "2017 - 2019 Audi Q7 How to change cabin air filter 2017 - 2019",
+      "channel": "Oil Light Reset ",
+      "views": 47918,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2017-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "H6bUbcM2Ssc",
+      "title": "How to change the windshield wipers on a 2017-2019 Audi Q7",
+      "channel": "HustleCarFix",
+      "views": 26918,
+      "duration_s": 539,
+      "upload": null,
+      "match": "title says 2017-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:59 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ADBz4iCsi5M",
+      "title": "How-to battery replacement for 2017 Audi Q7 3.0T AGM",
+      "channel": "K Ziggy",
+      "views": 33707,
+      "duration_s": 439,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:19 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48), H7 (94R), H8 (49) or H9 (95R) by engine; check the tag",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "2AOJpYMBU3g",
+      "title": "2016-2023 Audi Q7 - Front Brake Pads & Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 119893,
+      "duration_s": 576,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "TYYNTqyOWi4",
+      "title": "2017 Audi Q7 Spark Plug Access and Change",
+      "channel": "deamonmachine",
+      "views": 48414,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "c_pstJBMu_w",
+      "title": "How to change headlight globe in an Audi Q7 | 2016-2019 | Headlight bulb replacement | Australia",
+      "channel": "Shilpi Arya",
+      "views": 43506,
+      "duration_s": 383,
+      "upload": null,
+      "match": "title says 2017-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:23 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kaVUV0-pMMg",
+      "title": "2021 Audi Q7 Oil Change - You'll Wish You Knew This Trick!",
+      "channel": "Metaloop DIY - Cars and Tools",
+      "views": 94335,
+      "duration_s": 476,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "filter number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "filter number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 5,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

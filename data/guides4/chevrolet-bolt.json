@@ -1,0 +1,222 @@
+{
+ "model": "chevrolet-bolt",
+ "diy": {
+  "g1": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "V2": {
+     "title": "EV Outdoors | Electrified & Informed: 2017 - 2021 Chevy Bolt EV Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=F2GhWK9-Qns",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Chevrolet Bolt (2017 - 2023) - New 12-Volt Battery Install",
+     "url": "https://www.youtube.com/watch?v=Dlfg6QViXdU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Kyle Conlon: 2017 - 2019 Chevy Bolt EV HID Headlamp Bulb replacement.",
+     "url": "https://www.youtube.com/watch?v=waZQMuPrk68",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "cabin-air-filter": {
+     "video": {
+      "id": "F2GhWK9-Qns",
+      "title": "2017 - 2021 Chevy Bolt EV Cabin Air Filter Replacement",
+      "channel": "EV Outdoors | Electrified & Informed",
+      "views": 24440,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2017-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Dlfg6QViXdU",
+      "title": "Chevrolet Bolt (2017 - 2023) - New 12-Volt Battery Install",
+      "channel": "The Battery Shop",
+      "views": 34749,
+      "duration_s": 306,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:06 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "waZQMuPrk68",
+      "title": "2017 - 2019 Chevy Bolt EV HID Headlamp Bulb replacement.",
+      "channel": "Kyle Conlon",
+      "views": 13011,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2017-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part spec",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "part spec",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "part spec",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part spec",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part spec",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

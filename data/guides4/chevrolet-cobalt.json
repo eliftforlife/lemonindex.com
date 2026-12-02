@@ -1,0 +1,583 @@
+{
+ "model": "chevrolet-cobalt",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt air filter 21999324",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2010 Chevrolet Cobalt air cleaner element 25894265",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-cobalt-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt cabin filter 52493319",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt wiper blade 20918023",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt spark plug 12681661",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2010 Chevrolet Cobalt spark plug 12681663",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-cobalt-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt headlamp bulb 22715492",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2005 Chevrolet Cobalt oil filter 12605566",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-cobalt-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 05-10 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=l-AmHN8eZvI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 05-10 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=xOj1mxAPCuk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade 2005-2010 Chevrolet Cobalt",
+     "url": "https://www.youtube.com/watch?v=yhx6ayNZfUI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Backyard Chevy: How to Change Battery On A Chevy Cobalt 2005-2010",
+     "url": "https://www.youtube.com/watch?v=D58Lno3pZUI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 05-10 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=qzvPKrrLzuc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2005-2010 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=rwW7_r3-iIg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight and Bulb 05-10 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=ww0l3WB0eWI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2005-2010 Chevy Cobalt",
+     "url": "https://www.youtube.com/watch?v=Ubi-Ulb_ubk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "l-AmHN8eZvI",
+      "title": "How To Replace Engine Air Filter 05-10 Chevy Cobalt",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 40015,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.2L and 2.4L)",
+       "spec": "GM 21999324",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.0L supercharged, 2005)",
+       "spec": "GM 15239447",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.0L turbo, 2010)",
+       "spec": "GM 25894265",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "21999324 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xOj1mxAPCuk",
+      "title": "How to Replace Cabin Air Filter 05-10 Chevy Cobalt",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 28751,
+      "duration_s": 165,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:45 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "GM 52493319",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "52493319 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "yhx6ayNZfUI",
+      "title": "How to Replace Wiper Blade 2005-2010 Chevrolet Cobalt",
+      "channel": "TRQ",
+      "views": 18993,
+      "duration_s": 60,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:00 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade (OEM)",
+       "spec": "GM 20918023",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade (OEM, second size)",
+       "spec": "GM 20918022",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "D58Lno3pZUI",
+      "title": "How to Change Battery On A Chevy Cobalt 2005-2010",
+      "channel": "Backyard Chevy",
+      "views": 112631,
+      "duration_s": 300,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "qzvPKrrLzuc",
+      "title": "How to Replace Front Brakes 05-10 Chevy Cobalt",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 153061,
+      "duration_s": 545,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "rwW7_r3-iIg",
+      "title": "How to Replace Spark Plug 2005-2010 Chevy Cobalt",
+      "channel": "TRQ",
+      "views": 38793,
+      "duration_s": 416,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.2L, 2005 listing)",
+       "spec": "GM 12681661",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plugs (2.2L and 2.4L, 2010 listing)",
+       "spec": "GM 12681663",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs (2.0L supercharged)",
+       "spec": "GM 12680075",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plugs (2.0L turbo, 2010)",
+       "spec": "GM 12681658",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681661 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ww0l3WB0eWI",
+      "title": "How to Replace Headlight and Bulb 05-10 Chevy Cobalt",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 659855,
+      "duration_s": 257,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "GM 22715492",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Ubi-Ulb_ubk",
+      "title": "How to Change Oil 2005-2010 Chevy Cobalt",
+      "channel": "TRQ",
+      "views": 40075,
+      "duration_s": 256,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (all engines)",
+       "spec": "GM 12605566",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12605566 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

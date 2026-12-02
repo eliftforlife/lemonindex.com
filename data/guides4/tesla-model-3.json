@@ -1,0 +1,461 @@
+{
+ "model": "tesla-model-3",
+ "diy": {
+  "g1": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Tesla Model 3 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/tesla-model-3",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Filterheads: Tesla Model 3 cabin air filter AQ1307C",
+     "url": "https://www.youtube.com/watch?v=VpfVgMbUnV4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "2CarPros: DIY Tesla Model 3 2017-2023 Cabin Air Filter Change – Save Money & Breathe Clean Air!",
+     "url": "https://www.youtube.com/watch?v=XgYrHFpr1YQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: How to Replace Windshield Wipers Tesla Model 3 2017-2025 | EASY!",
+     "url": "https://www.youtube.com/watch?v=oBKasJPizW4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: Tesla Model 3 Front Brake Pad Replacement Step by Step (2017-2023)",
+     "url": "https://www.youtube.com/watch?v=AVsNpdL8lcQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "cabin-air-filter": {
+     "video": {
+      "id": "XgYrHFpr1YQ",
+      "title": "DIY Tesla Model 3 2017-2023 Cabin Air Filter Change – Save Money & Breathe Clean Air!",
+      "channel": "2CarPros",
+      "views": 83411,
+      "duration_s": 560,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:20 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Filterheads AQ1307C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1307C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oBKasJPizW4",
+      "title": "How to Replace Windshield Wipers Tesla Model 3 2017-2025 | EASY!",
+      "channel": "2CarPros",
+      "views": 36936,
+      "duration_s": 202,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:22 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2017, 2020-2023)",
+       "spec": "26 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2017, 2020-2023)",
+       "spec": "19 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2018-2019)",
+       "spec": "28 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2018-2019)",
+       "spec": "18 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AVsNpdL8lcQ",
+      "title": "Tesla Model 3 Front Brake Pad Replacement Step by Step (2017-2023)",
+      "channel": "YOUCANIC",
+      "views": 6274,
+      "duration_s": 214,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:34 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "12V battery type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Tesla Model 3 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/tesla-model-3",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "DIY Wrap Club: How to DIY Replace Model 3 Highland Refresh 2024+ Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=BvkYrjvU7EE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Brandon's Garage : HOW TO: 2024 Tesla model 3 highland brake job",
+     "url": "https://www.youtube.com/watch?v=Qy9yg44d4Os",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "cabin-air-filter": {
+     "video": {
+      "id": "BvkYrjvU7EE",
+      "title": "How to DIY Replace Model 3 Highland Refresh 2024+ Cabin Air Filter",
+      "channel": "DIY Wrap Club",
+      "views": 93248,
+      "duration_s": 634,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:34 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2024)",
+       "spec": "19 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2025)",
+       "spec": "22 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Qy9yg44d4Os",
+      "title": "HOW TO: 2024 Tesla model 3 highland brake job",
+      "channel": "Brandon's Garage ",
+      "views": 5887,
+      "duration_s": 1143,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter part number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "12V battery type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

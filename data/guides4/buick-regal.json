@@ -1,0 +1,940 @@
+{
+ "model": "buick-regal",
+ "diy": {
+  "g6": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2011 Buick Regal air filter 55560894",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2017 Buick Regal air filter 20972655",
+     "url": "https://www.gmpartsgiant.com/oem-2017-buick-regal-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2011 Buick Regal cabin filter 13503677",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2011 Buick Regal wiper blade 84574892",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2011 Buick Regal spark plug 12681658",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2017 Buick Regal spark plug 12681659",
+     "url": "https://www.gmpartsgiant.com/oem-2017-buick-regal-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2011 Buick Regal low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2011 Buick Regal oil filter 12605566",
+     "url": "https://www.gmpartsgiant.com/oem-2011-buick-regal-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "My life in the pits: Buick Regal Turbo engine air filter change 2011 - 2017",
+     "url": "https://www.youtube.com/watch?v=SZOEI_Sk81Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2013 Buick Regal | AQ1164",
+     "url": "https://www.youtube.com/watch?v=iCR-nSZOCyA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "My life in the pits: Buick Regal wiper blade change 2011 - 2017",
+     "url": "https://www.youtube.com/watch?v=v0GufEsSEDI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Jake Guenther: Replace battery 2015 Buick Regal",
+     "url": "https://www.youtube.com/watch?v=3hs2xddewoM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WorkingWithWimberley: 2011-2017 Buick Regal Front Brake Pad & Rotor Replacement 1.6 2.0 2.4 CXL Turbo GS 1.6T 2.0T",
+     "url": "https://www.youtube.com/watch?v=B8-R0RIWp6o",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "automotive tech-vet: how to replace spark plugs buick regal 6th generation",
+     "url": "https://www.youtube.com/watch?v=QPvzHVy9V9Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "3 Wheels & A Block: 2012 2013 Buick Regal GS Verano Regal T Oil Change 2.0T LHU 3W1B",
+     "url": "https://www.youtube.com/watch?v=W7cwQq66E_A",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SZOEI_Sk81Y",
+      "title": "Buick Regal Turbo engine air filter change 2011 - 2017",
+      "channel": "My life in the pits",
+      "views": 3635,
+      "duration_s": 326,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.4L)",
+       "spec": "GM 19542273",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.0L turbo, 2011)",
+       "spec": "GM 13319421",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.0L turbo, 2017)",
+       "spec": "GM 20972655",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "19542273 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "iCR-nSZOCyA",
+      "title": "How to Replace Cabin Air Filter 2013 Buick Regal | AQ1164",
+      "channel": "Filterheads",
+      "views": 38690,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "GM 13503677",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13503677 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "v0GufEsSEDI",
+      "title": "Buick Regal wiper blade change 2011 - 2017",
+      "channel": "My life in the pits",
+      "views": 634,
+      "duration_s": 232,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:52 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade (OEM)",
+       "spec": "GM 84574892",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade (OEM, second size)",
+       "spec": "GM 84574893",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "3hs2xddewoM",
+      "title": "Replace battery 2015 Buick Regal",
+      "channel": "Jake Guenther",
+      "views": 27458,
+      "duration_s": 292,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:52 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "B8-R0RIWp6o",
+      "title": "2011-2017 Buick Regal Front Brake Pad & Rotor Replacement 1.6 2.0 2.4 CXL Turbo GS 1.6T 2.0T",
+      "channel": "WorkingWithWimberley",
+      "views": 16513,
+      "duration_s": 223,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:43 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "QPvzHVy9V9Y",
+      "title": "how to replace spark plugs buick regal 6th generation",
+      "channel": "automotive tech-vet",
+      "views": 20353,
+      "duration_s": 425,
+      "upload": null,
+      "match": "title names the 6th gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.4L and 2.0L, early)",
+       "spec": "GM 12681658",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plugs (2.0L turbo, 2017)",
+       "spec": "GM 12681659",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681658 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with the HID headlights use a different bulb and need a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "W7cwQq66E_A",
+      "title": "2012 2013 Buick Regal GS Verano Regal T Oil Change 2.0T LHU 3W1B",
+      "channel": "3 Wheels & A Block",
+      "views": 20517,
+      "duration_s": 770,
+      "upload": null,
+      "match": "title says 2012-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:50 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L and 2.4L, 2011-2016)",
+       "spec": "GM 12605566 (2017 2.0L turbo: GM 25206377)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12605566 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g7": {
+   "years": [
+    2018,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2018 Buick Regal air filter 23430313",
+     "url": "https://www.gmpartsgiant.com/oem-2018-buick-regal-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2018 Buick Regal cabin filter 13356914",
+     "url": "https://www.gmpartsgiant.com/oem-2018-buick-regal-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2018 Buick Regal spark plug 12681659",
+     "url": "https://www.gmpartsgiant.com/oem-2018-buick-regal-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2018 Buick Regal headlamp bulb 13503426",
+     "url": "https://www.gmpartsgiant.com/oem-2018-buick-regal-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2018 Buick Regal oil filter 12699847",
+     "url": "https://www.gmpartsgiant.com/oem-2018-buick-regal-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to replace the air filter on a 2018 Buick Regal TourX",
+     "url": "https://www.youtube.com/watch?v=k8kGi0efBv4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2019 Buick Regal Tourx AQ1223C",
+     "url": "https://www.youtube.com/watch?v=2uQVDIa1U2o",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Buick Regal (2018 - present) – New Battery Install",
+     "url": "https://www.youtube.com/watch?v=c-Y0uR4sAXM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": 2019 Buick Regal Front Brake Pad Replacement (With Flush)",
+     "url": "https://www.youtube.com/watch?v=vAwR7GFMi6k",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "k8kGi0efBv4",
+      "title": "How to replace the air filter on a 2018 Buick Regal TourX",
+      "channel": "",
+      "views": 0,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": "Shown on the TourX wagon.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.0L turbo)",
+       "spec": "GM 23430313",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (3.6L V6)",
+       "spec": "GM 23451060",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23430313 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2uQVDIa1U2o",
+      "title": "How to Replace Cabin Air Filter 2019 Buick Regal Tourx AQ1223C",
+      "channel": "Filterheads",
+      "views": 6238,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": "Shown on the TourX wagon.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "GM 13356914",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13356914 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "c-Y0uR4sAXM",
+      "title": "Buick Regal (2018 - present) – New Battery Install",
+      "channel": "",
+      "views": 0,
+      "duration_s": 382,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:22 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vAwR7GFMi6k",
+      "title": "2019 Buick Regal Front Brake Pad Replacement (With Flush)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 709,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.0L turbo)",
+       "spec": "GM 12681659",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.6L V6)",
+       "spec": "GM 12646780",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "12681659 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "GM 13503426",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L turbo)",
+       "spec": "GM 25206377",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L V6)",
+       "spec": "GM 12742682",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths and part",
+     "why": "only a rear blade is listed"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

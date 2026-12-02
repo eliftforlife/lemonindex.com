@@ -1,0 +1,808 @@
+{
+ "model": "dodge-stratus",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2000
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2000 Dodge Stratus air filter 4882141AB",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-stratus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2000 Dodge Stratus wiper blade 5012357AB",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-stratus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2000 Dodge Stratus battery BA075510EX",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-stratus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2000 Dodge Stratus headlamp bulb L0009006",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-stratus-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2000 Dodge Stratus oil filter 4105409",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-stratus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "DIYNOT3: How to replace air filter - 2000 Dodge Stratus SE 2.4L 4 cylinder",
+     "url": "https://www.youtube.com/watch?v=6T2oqRiPslA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Lyon Brave - How to Replace A Battery On A 2000 Dodge Stratus #cars #stratus #dodge",
+     "url": "https://www.youtube.com/watch?v=gQKvZLfKZkU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Ace Jacobo: Dodge Stratus 2000 How To Change Headlights",
+     "url": "https://www.youtube.com/watch?v=weZupwm1NiI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "6T2oqRiPslA",
+      "title": "How to replace air filter - 2000 Dodge Stratus SE 2.4L 4 cylinder",
+      "channel": "DIYNOT3",
+      "views": 1479,
+      "duration_s": 232,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:52 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Mopar 4882141AB",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "4882141AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Mopar 5012357AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "gQKvZLfKZkU",
+      "title": "Lyon Brave - How to Replace A Battery On A 2000 Dodge Stratus #cars #stratus #dodge",
+      "channel": "",
+      "views": 0,
+      "duration_s": 69,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:09 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Mopar number)",
+       "spec": "Mopar BA075510EX (now BB75F101AA)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "weZupwm1NiI",
+      "title": "Dodge Stratus 2000 How To Change Headlights",
+      "channel": "Ace Jacobo",
+      "views": 7321,
+      "duration_s": 171,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:51 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9006",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L and 2.4L)",
+       "spec": "Mopar 4105409AE",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (2.5L V6)",
+       "spec": "Mopar 1BP00174AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "4105409AE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2001 Dodge Stratus air filter 5011836AA",
+     "url": "https://www.moparpartsgiant.com/oem-2001-dodge-stratus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2001 Dodge Stratus wiper blade 5018263AA",
+     "url": "https://www.moparpartsgiant.com/oem-2001-dodge-stratus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2001 Dodge Stratus battery BA075510EX",
+     "url": "https://www.moparpartsgiant.com/oem-2001-dodge-stratus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2001 Dodge Stratus headlamp bulb L0009007QL",
+     "url": "https://www.moparpartsgiant.com/oem-2001-dodge-stratus-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2001 Dodge Stratus oil filter 4105409",
+     "url": "https://www.moparpartsgiant.com/oem-2001-dodge-stratus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 01-06 Dodge Stratus",
+     "url": "https://www.youtube.com/watch?v=sK02XShGknc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Windshield Wiper Blades 01-06 Chrysler Sebring Dodge Stratus",
+     "url": "https://www.youtube.com/watch?v=u-ioqflGYfA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Fixbook: Battery 01-06 Dodge Stratus Replacement \"How to\"",
+     "url": "https://www.youtube.com/watch?v=TkL7qs37x80",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 01-06 Dodge Stratus",
+     "url": "https://www.youtube.com/watch?v=F2Qqr6tVFi0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": Spark Plug and Spark Plug Wire Replacement 2001-2006 Chrysler Sebring and Doge Stratus!!!",
+     "url": "https://www.youtube.com/watch?v=z47ZTytkWiM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 01-06 Dodge Stratus",
+     "url": "https://www.youtube.com/watch?v=6He0cpWAu88",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "World Mechanics: Dodge Stratus Oil Change 2.4 Engine 2001- 2006 Chrysler Sebring Oil Change 2.4",
+     "url": "https://www.youtube.com/watch?v=B2XrHZHQZBA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sK02XShGknc",
+      "title": "How To Replace Engine Air Filter 01-06 Dodge Stratus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 42309,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L and 2.7L)",
+       "spec": "Mopar 5011836AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (coupe, 2.4L and 3.0L)",
+       "spec": "Mitsubishi MB906051",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "5011836AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "u-ioqflGYfA",
+      "title": "How to Replace Windshield Wiper Blades 01-06 Chrysler Sebring Dodge Stratus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 37923,
+      "duration_s": 65,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:05 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (sedan)",
+       "spec": "Mopar 5018263AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TkL7qs37x80",
+      "title": "Battery 01-06 Dodge Stratus Replacement \"How to\"",
+      "channel": "Fixbook",
+      "views": 31019,
+      "duration_s": 48,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Mopar number)",
+       "spec": "Mopar BA075510EX (now BB75F101AA)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "F2Qqr6tVFi0",
+      "title": "How to Replace Front Brakes 01-06 Dodge Stratus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 118171,
+      "duration_s": 567,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:27 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "z47ZTytkWiM",
+      "title": "Spark Plug and Spark Plug Wire Replacement 2001-2006 Chrysler Sebring and Doge Stratus!!!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6He0cpWAu88",
+      "title": "How to Replace Headlight 01-06 Dodge Stratus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 189248,
+      "duration_s": 382,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:22 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "9007",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "B2XrHZHQZBA",
+      "title": "Dodge Stratus Oil Change 2.4 Engine 2001- 2006 Chrysler Sebring Oil Change 2.4",
+      "channel": "World Mechanics",
+      "views": 70540,
+      "duration_s": 314,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L sedan)",
+       "spec": "Mopar 4105409AE",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (2.4L coupe)",
+       "spec": "Mopar 5142416AC",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (2.7L V6)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L coupe)",
+       "spec": "Mopar 5175567AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "4105409AE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 5
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

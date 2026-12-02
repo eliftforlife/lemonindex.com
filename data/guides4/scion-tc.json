@@ -1,0 +1,1077 @@
+{
+ "model": "scion-tc",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC oil filter 90915-10004",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC air filter 17801-22020",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC cabin air filter 88568-52010",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC spark plug 90919-01237",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC brake pads 04465-21030",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2008 Scion tC battery 28800-54231",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-scion-tc-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autopadre: Scion tC wiper size",
+     "url": "https://www.autopadre.com/wiper-size/scion-tc/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "Autofiles: Scion tC bulb size",
+     "url": "http://autofiles.com/bulb-size/scion/tc/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Cosmic: How To Change Air Filter on Scion tC 2005 - 2010",
+     "url": "https://www.youtube.com/watch?v=2lg_ss1vB5s",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Replace Cabin Air Filter Scion tC 2005 - 2010",
+     "url": "https://www.youtube.com/watch?v=BsJuRB5CnZY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIY-time: How to replace windshield wiper blades on 2005-2010 Scion tC.",
+     "url": "https://www.youtube.com/watch?v=lqngGZzsgDI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "MINUTE DIY VIDEOS: Scion tC Front Brake Pads & Rotors Change - 2004-2010 - 3 Minute DIY Video",
+     "url": "https://www.youtube.com/watch?v=bckNZ6h-Pyo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "EverythingAvron: HOW TO CHANGE YOUR '05-'10 SCION TC SPARK PLUGS| Making quick work of this maintenance! Easy DIY!",
+     "url": "https://www.youtube.com/watch?v=uLxQNKVYFsM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "CarsForNoobs: 2005-2010 Scion TC Drivers Headlight Bulb Replacement Detailed Tutorial",
+     "url": "https://www.youtube.com/watch?v=Kc3Rf9Adoec",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1GEEMAEAUTO: How to Change Oil 2007 Scion TC",
+     "url": "https://www.youtube.com/watch?v=I7UEDuVekt0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2lg_ss1vB5s",
+      "title": "How To Change Air Filter on Scion tC 2005 - 2010",
+      "channel": "Cosmic",
+      "views": 15016,
+      "duration_s": 45,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:45 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-22020 (now 17801-YZZ03)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17801-22020 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "BsJuRB5CnZY",
+      "title": "How to Replace Cabin Air Filter Scion tC 2005 - 2010",
+      "channel": "",
+      "views": 0,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 88568-52010",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "88568-52010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "lqngGZzsgDI",
+      "title": "How to replace windshield wiper blades on 2005-2010 Scion tC.",
+      "channel": "DIY-time",
+      "views": 30751,
+      "duration_s": 57,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:57 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 80D26R (Toyota 28800-54231)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "80D26R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "bckNZ6h-Pyo",
+      "title": "Scion tC Front Brake Pads & Rotors Change - 2004-2010 - 3 Minute DIY Video",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 42848,
+      "duration_s": 180,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-21030",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "uLxQNKVYFsM",
+      "title": "HOW TO CHANGE YOUR '05-'10 SCION TC SPARK PLUGS| Making quick work of this maintenance! Easy DIY!",
+      "channel": "EverythingAvron",
+      "views": 17059,
+      "duration_s": 415,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.4L)",
+       "spec": "Toyota 90919-01237",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01237 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Kc3Rf9Adoec",
+      "title": "2005-2010 Scion TC Drivers Headlight Bulb Replacement Detailed Tutorial",
+      "channel": "CarsForNoobs",
+      "views": 68362,
+      "duration_s": 190,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:10 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2008-2010)",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "I7UEDuVekt0",
+      "title": "How to Change Oil 2007 Scion TC",
+      "channel": "1GEEMAEAUTO",
+      "views": 37457,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10004",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10004 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam type for 2005-2007",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "only an alternator video matched"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2013 Scion tC oil filter 04152-31090",
+     "url": "https://www.toyotapartsdeal.com/oem-2013-scion-tc-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2013 Scion tC air filter 17801-31120",
+     "url": "https://www.toyotapartsdeal.com/oem-2013-scion-tc-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2013 Scion tC cabin air filter 87139-50100",
+     "url": "https://www.toyotapartsdeal.com/oem-2013-scion-tc-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2013 Scion tC spark plug 90919-01233",
+     "url": "https://www.toyotapartsdeal.com/oem-2013-scion-tc-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2013 Scion tC brake pads 04465-42180",
+     "url": "https://www.toyotapartsdeal.com/oem-2013-scion-tc-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Autopadre: Scion tC wiper size",
+     "url": "https://www.autopadre.com/wiper-size/scion-tc/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "Autofiles: Scion tC bulb size",
+     "url": "http://autofiles.com/bulb-size/scion/tc/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): Bosch Engine Air Filter Installation.",
+     "url": "https://www.youtube.com/watch?v=cqWNm7b1htU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Scion TC (2011-2016): Cabin Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=-sdcG1FQCPg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): Windshield Wipers Replacement (Front And Rear).",
+     "url": "https://www.youtube.com/watch?v=K2mFFXryixA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): 12V Battery Replacement.",
+     "url": "https://www.youtube.com/watch?v=f7fQ7Q2C_zU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): Front Brake Pads And Rotors Replacement. Detailed Guide!",
+     "url": "https://www.youtube.com/watch?v=cYHj6gQEPFQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Morozov Automotive: Scion TC (2011-2016) And Toyota Camry (2010-2018 (2AR-FE Engine)): Spark Plugs Replacement.",
+     "url": "https://www.youtube.com/watch?v=bakz8DlBma4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): How To Replace Headlight Bulbs?",
+     "url": "https://www.youtube.com/watch?v=15u7oOLlZ2g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Morozov Automotive: Scion TC (2011-2016): Oil Change (Full Tutorial).",
+     "url": "https://www.youtube.com/watch?v=Qi3tZmsZzgI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "cqWNm7b1htU",
+      "title": "Scion TC (2011-2016): Bosch Engine Air Filter Installation.",
+      "channel": "Morozov Automotive",
+      "views": 4491,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-31120 (now 17801-YZZ06)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17801-31120 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-sdcG1FQCPg",
+      "title": "Scion TC (2011-2016): Cabin Air Filter Replacement.",
+      "channel": "",
+      "views": 0,
+      "duration_s": 95,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50100 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "K2mFFXryixA",
+      "title": "Scion TC (2011-2016): Windshield Wipers Replacement (Front And Rear).",
+      "channel": "Morozov Automotive",
+      "views": 19968,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "f7fQ7Q2C_zU",
+      "title": "Scion TC (2011-2016): 12V Battery Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 9814,
+      "duration_s": 230,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:50 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "cYHj6gQEPFQ",
+      "title": "Scion TC (2011-2016): Front Brake Pads And Rotors Replacement. Detailed Guide!",
+      "channel": "Morozov Automotive",
+      "views": 25732,
+      "duration_s": 1501,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:01 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-42180",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bakz8DlBma4",
+      "title": "Scion TC (2011-2016) And Toyota Camry (2010-2018 (2AR-FE Engine)): Spark Plugs Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 34169,
+      "duration_s": 754,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Toyota 90919-01233",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01233 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "15u7oOLlZ2g",
+      "title": "Scion TC (2011-2016): How To Replace Headlight Bulbs?",
+      "channel": "Morozov Automotive",
+      "views": 95180,
+      "duration_s": 141,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:21 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2011-2013)",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, low beam (2014-2016)",
+       "spec": "9012",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Qi3tZmsZzgI",
+      "title": "Scion TC (2011-2016): Oil Change (Full Tutorial).",
+      "channel": "Morozov Automotive",
+      "views": 84878,
+      "duration_s": 1020,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:00 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element kit",
+       "spec": "Toyota 04152-31090 (now 04152-YZZA1)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Cartridge-style filter: the kit includes the element and seal."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

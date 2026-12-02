@@ -1,0 +1,987 @@
+{
+ "model": "nissan-kicks",
+ "diy": {
+  "g1": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan Parts Deal: 2018 Kicks air filter 16546-5RB1A",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-kicks-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Nissan Parts Deal: 2024 Kicks cabin air filter 27891-5RB0C",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-kicks-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Nissan Parts Deal: 2018 Kicks front pads D1060-5RB0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-kicks-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Nissan Parts Deal: 2018 Kicks spark plug 22401-5RL1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-kicks-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Nissan Parts Deal: 2018 Kicks oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-kicks-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Nissan Parts Deal: 2018 Kicks high beam bulb 26296-8991A",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-kicks-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Nissan Kicks battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-kicks",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: Nissan Kicks wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-kicks",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Morozov Automotive: Nissan Kicks (2018-2024): Engine Air Filter Replacement (Change).",
+     "url": "https://www.youtube.com/watch?v=a75dTqKmexQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Morozov Automotive: Nissan Kicks (2018-2024): Cabin Air Filter Replacement. Air Flow Direction Explained!",
+     "url": "https://www.youtube.com/watch?v=ILvwmiWaP-g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Nissan Kicks (2018-2024): Front Windshield Wipers Replacement.",
+     "url": "https://www.youtube.com/watch?v=bZJFgUg9Ht0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Nissan Kicks (2018-2024)",
+     "url": "https://www.youtube.com/watch?v=_ZgTIeHKGi8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Heart To Engine: Replacing the Brakes on a 2020 Nissan Kicks",
+     "url": "https://www.youtube.com/watch?v=4hhW8aDeA9k",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Espanglish Garage: Nissan Kicks Spark Plug Replacement (2018-2023) Misfire FIXED!",
+     "url": "https://www.youtube.com/watch?v=i0AIJkg5Jik",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Morozov Automotive: Nissan Kicks (2018-2024): How To Replace Headlight (Low And High Beam) And Front Turn Signal Bulbs?",
+     "url": "https://www.youtube.com/watch?v=B6NTHYgD0-4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "small engine guys: 2023 nissan kicks 1.6 oil change",
+     "url": "https://www.youtube.com/watch?v=_QPMXwWEwPg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "a75dTqKmexQ",
+      "title": "Nissan Kicks (2018-2024): Engine Air Filter Replacement (Change).",
+      "channel": "Morozov Automotive",
+      "views": 37324,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.6L)",
+       "spec": "Nissan 16546-5RB1A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-5RB1A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ILvwmiWaP-g",
+      "title": "Nissan Kicks (2018-2024): Cabin Air Filter Replacement. Air Flow Direction Explained!",
+      "channel": "Morozov Automotive",
+      "views": 69413,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27891-5RB0C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27891-5RB0C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "bZJFgUg9Ht0",
+      "title": "Nissan Kicks (2018-2024): Front Windshield Wipers Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 69465,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "_ZgTIeHKGi8",
+      "title": "How to [EASILY] Replace the Battery - Nissan Kicks (2018-2024)",
+      "channel": "Virar Automotive",
+      "views": 15285,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size",
+       "spec": "H5 (47), AGM or EFB",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "4hhW8aDeA9k",
+      "title": "Replacing the Brakes on a 2020 Nissan Kicks",
+      "channel": "Heart To Engine",
+      "views": 10072,
+      "duration_s": 373,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:13 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-5RB0B",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "i0AIJkg5Jik",
+      "title": "Nissan Kicks Spark Plug Replacement (2018-2023) Misfire FIXED!",
+      "channel": "Espanglish Garage",
+      "views": 4911,
+      "duration_s": 263,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:23 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.6L)",
+       "spec": "Nissan 22401-5RL1B",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5RL1B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "B6NTHYgD0-4",
+      "title": "Nissan Kicks (2018-2024): How To Replace Headlight (Low And High Beam) And Front Turn Signal Bulbs?",
+      "channel": "Morozov Automotive",
+      "views": 33702,
+      "duration_s": 175,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:55 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb",
+       "spec": "H9",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "H9 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_QPMXwWEwPg",
+      "title": "2023 nissan kicks 1.6 oil change",
+      "channel": "small engine guys",
+      "views": 8606,
+      "duration_s": 231,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.6L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan Parts Deal: 2025 Kicks air filter 16546-7LG0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Nissan Parts Deal: 2025 Kicks cabin air filter 27891-5RB0C",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Nissan Parts Deal: 2025 Kicks wiper blade 28890-7LF0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Nissan Parts Deal: 2025 Kicks front pads D1060-7LG0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Nissan Parts Deal: 2025 Kicks spark plug 22401-7LX1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Nissan Parts Deal: 2025 Kicks oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-kicks-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Nissan Kicks battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-kicks",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Forevr8 Automotive: 2025+ Nissan Kicks Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=ifLVTbfTxk0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Forevr8 Automotive: 2025+ Nissan Kicks Cabin Filter Replacement How-To",
+     "url": "https://www.youtube.com/watch?v=gB8xioxZFWE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2025 NISSAN KICKS (2.0L MR20DD) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=1OnAFQHgAFg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Nissan Owner Channel: 2025 Nissan Kicks - Headlights and Exterior Lights",
+     "url": "https://www.youtube.com/watch?v=MGGvtMuSv_o",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2025 Nissan kicks sr oil change",
+     "url": "https://www.youtube.com/watch?v=HrdsehdcCmk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ifLVTbfTxk0",
+      "title": "2025+ Nissan Kicks Engine Air Filter Replacement",
+      "channel": "Forevr8 Automotive",
+      "views": 4130,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L)",
+       "spec": "Nissan 16546-7LG0B",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-7LG0B engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gB8xioxZFWE",
+      "title": "2025+ Nissan Kicks Cabin Filter Replacement How-To",
+      "channel": "Forevr8 Automotive",
+      "views": 12265,
+      "duration_s": 354,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:54 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27891-5RB0C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27891-5RB0C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade",
+       "spec": "Nissan 28890-7LF0A or 28890-7LF0B",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size",
+       "spec": "H5 (47), AGM or EFB",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-7LG0A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1OnAFQHgAFg",
+      "title": "2025 NISSAN KICKS (2.0L MR20DD) Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 1086,
+      "duration_s": 691,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:31 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L)",
+       "spec": "Nissan 22401-7LX1C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22401-7LX1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "MGGvtMuSv_o",
+      "title": "2025 Nissan Kicks - Headlights and Exterior Lights",
+      "channel": "Nissan Owner Channel",
+      "views": 6531,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "HrdsehdcCmk",
+      "title": "2025 Nissan kicks sr oil change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

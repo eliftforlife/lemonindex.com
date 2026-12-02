@@ -1,0 +1,558 @@
+{
+ "model": "nissan-juke",
+ "diy": {
+  "g1": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Nissan Juke battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-juke/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Nissan Juke wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-juke/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2011 Nissan Juke air filter 16546-30P00",
+     "url": "https://www.nissanpartsdeal.com/oem-2011-nissan-juke-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2017 Nissan Juke cabin air filter 27891-1FD0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-juke-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2011 Nissan Juke brake pad set D1060-9AJ0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2011-nissan-juke-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2011 Nissan Juke spark plug 22401-1KC1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2011-nissan-juke-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2017 Nissan Juke spark plug 22401-1TT1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-juke-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2017 Nissan Juke oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-juke-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the air filter",
+     "url": "https://www.youtube.com/watch?v=v5gS7IWJA24",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the pollen filter",
+     "url": "https://www.youtube.com/watch?v=2HVG8AbBNAE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the wiper blades",
+     "url": "https://www.youtube.com/watch?v=Xjarm-YYOIA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the battery",
+     "url": "https://www.youtube.com/watch?v=4F68YUpgzBQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the front brake pads",
+     "url": "https://www.youtube.com/watch?v=byROJxiVLUg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2017 Nissan Juke 1.6L L4",
+     "url": "https://www.youtube.com/watch?v=OGmvimGamFI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: Nissan Juke (2010 - 2017) - Replace the headlight bulbs",
+     "url": "https://www.youtube.com/watch?v=6vERhLEqJmw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2011-2017 Nissan Juke 1.6L L4",
+     "url": "https://www.youtube.com/watch?v=P-juVhBB1cg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "v5gS7IWJA24",
+      "title": "Nissan Juke (2010 - 2017) - Replace the air filter",
+      "channel": "Haynes Manuals",
+      "views": 38778,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Nissan 16546-30P00",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "16546-30P00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2HVG8AbBNAE",
+      "title": "Nissan Juke (2010 - 2017) - Replace the pollen filter",
+      "channel": "Haynes Manuals",
+      "views": 177697,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27891-1FD0A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "27891-1FD0A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Xjarm-YYOIA",
+      "title": "Nissan Juke (2010 - 2017) - Replace the wiper blades",
+      "channel": "Haynes Manuals",
+      "views": 118851,
+      "duration_s": 112,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:52 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm) or 22 in (550 mm); check your current blade",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm) or 13 in (330 mm); check your current blade",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "4F68YUpgzBQ",
+      "title": "Nissan Juke (2010 - 2017) - Replace the battery",
+      "channel": "Haynes Manuals",
+      "views": 63708,
+      "duration_s": 165,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "byROJxiVLUg",
+      "title": "Nissan Juke (2010 - 2017) - Replace the front brake pads",
+      "channel": "Haynes Manuals",
+      "views": 60214,
+      "duration_s": 276,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2011-2016)",
+       "spec": "Nissan D1060-9AJ0A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "OGmvimGamFI",
+      "title": "How to Replace Spark Plugs 2011-2017 Nissan Juke 1.6L L4",
+      "channel": "TRQ",
+      "views": 251,
+      "duration_s": 605,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2011-2016)",
+       "spec": "Nissan 22401-1KC1C (DILKAR7C9H)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (2017)",
+       "spec": "Nissan 22401-1TT1C (DILKAR7E9HS)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-1KC1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6vERhLEqJmw",
+      "title": "Nissan Juke (2010 - 2017) - Replace the headlight bulbs",
+      "channel": "Haynes Manuals",
+      "views": 162662,
+      "duration_s": 157,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:37 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "P-juVhBB1cg",
+      "title": "How to Change Oil 2011-2017 Nissan Juke 1.6L L4",
+      "channel": "TRQ",
+      "views": 50856,
+      "duration_s": 307,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

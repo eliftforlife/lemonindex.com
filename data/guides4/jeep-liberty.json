@@ -1,0 +1,1058 @@
+{
+ "model": "jeep-liberty",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2005 Jeep Liberty air filter 5018777AB",
+     "url": "https://www.moparpartsgiant.com/oem-2005-jeep-liberty-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2005 Jeep Liberty oil filter 4781452AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-jeep-liberty-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2005 Jeep Liberty wiper blade WBF00019AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-jeep-liberty-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2005 Jeep Liberty battery BB034600AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-jeep-liberty-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2005 Jeep Liberty headlamp bulb P0009007EB",
+     "url": "https://www.moparpartsgiant.com/oem-2005-jeep-liberty-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 05-07 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=pWw51Q1F4Lw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Vincenacho YT: How to service Cabin Air Filter on 2002-2007 Jeep Liberty KJ",
+     "url": "https://www.youtube.com/watch?v=lkTBXxJu13A",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Mecánicos en Casa: Replacing Wiper Blades / Windscreen Wipers on a 2006 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=FWlpE_Jv-74",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Battery 02-07 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=ny6Ejnu8B8k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 02-07 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=wWgtnbWzEXY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2005-2007 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=Kc3GmG9-ZTg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Headlight and Bulb 05-07 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=2fHLJP4Rh34",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirt Road Auto Repair: How To Change Oil Jeep Liberty 3.7L v6 engine 2002 2003 2004 2005 2006 2007 02 03 04 05 06 07",
+     "url": "https://www.youtube.com/watch?v=leniTaVjNDE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pWw51Q1F4Lw",
+      "title": "How To Replace Engine Air Filter 05-07 Jeep Liberty",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 32405,
+      "duration_s": 74,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:14 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L V6 and 2.8L diesel)",
+       "spec": "Mopar 68678265AA (replaces 5018777AB)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.4L)",
+       "spec": "Mopar 5019443AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68678265AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "lkTBXxJu13A",
+      "title": "How to service Cabin Air Filter on 2002-2007 Jeep Liberty KJ",
+      "channel": "Vincenacho YT",
+      "views": 70859,
+      "duration_s": 915,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:15 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FWlpE_Jv-74",
+      "title": "Replacing Wiper Blades / Windscreen Wipers on a 2006 Jeep Liberty",
+      "channel": "Mecánicos en Casa",
+      "views": 4042,
+      "duration_s": 387,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:27 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front",
+       "spec": "Mopar WBF00019AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ny6Ejnu8B8k",
+      "title": "How To Replace Battery 02-07 Jeep Liberty",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 52087,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Mopar number)",
+       "spec": "Mopar BB034600AA (now BB34F101AA)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "wWgtnbWzEXY",
+      "title": "How to Replace Front Brakes 02-07 Jeep Liberty",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 271434,
+      "duration_s": 418,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:58 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Kc3GmG9-ZTg",
+      "title": "How to Replace Spark Plug 2005-2007 Jeep Liberty",
+      "channel": "TRQ",
+      "views": 34134,
+      "duration_s": 329,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "2fHLJP4Rh34",
+      "title": "How To Replace Headlight and Bulb 05-07 Jeep Liberty",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 185407,
+      "duration_s": 189,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:09 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (9006 or 9007, check your old bulb)",
+       "spec": "9006 or 9007",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "leniTaVjNDE",
+      "title": "How To Change Oil Jeep Liberty 3.7L v6 engine 2002 2003 2004 2005 2006 2007 02 03 04 05 06 07",
+      "channel": "Dirt Road Auto Repair",
+      "views": 35524,
+      "duration_s": 227,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L V6)",
+       "spec": "Mopar 4781452AA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Mopar 4105409",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter (2.8L diesel)",
+       "spec": "Mopar 5003558AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "4781452AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty air filter 68037059AA",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty oil filter 5184231AA",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty wiper blade 68003937AB",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty battery BB034600AA",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty headlamp bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2010 Jeep Liberty cabin air filter 68033193AA",
+     "url": "https://www.moparpartsgiant.com/oem-2010-jeep-liberty-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2008 Jeep Liberty V6 3.7L",
+     "url": "https://www.youtube.com/watch?v=n1D3T9E5neI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Faz Garage: How To Change Cabin Air Filter In a 2008-2012 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=XIZTCXvSlNs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Tools & Cars With Kris: How to Change A Dead Car Battery 2010 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=PBaQE-L7AzU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 08-12 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=mp-oFnIPV2s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs, Ignition Coils, & Spark Plug Wires08-12 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=UALltLeI71w",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2008-2012 Jeep Liberty",
+     "url": "https://www.youtube.com/watch?v=uKT1ghRuwQE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2008-2012 Jeep liberty oil change DIY",
+     "url": "https://www.youtube.com/watch?v=c_Orzoyg7cM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "n1D3T9E5neI",
+      "title": "How to Replace Engine Air Filter 2008 Jeep Liberty V6 3.7L",
+      "channel": "Filterheads",
+      "views": 6830,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L V6)",
+       "spec": "Mopar 68037059AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68037059AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XIZTCXvSlNs",
+      "title": "How To Change Cabin Air Filter In a 2008-2012 Jeep Liberty",
+      "channel": "Faz Garage",
+      "views": 132890,
+      "duration_s": 206,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68033193AA (now 68535612AA)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "68033193AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front",
+       "spec": "Mopar 68003937AB",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 68034342AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "PBaQE-L7AzU",
+      "title": "How to Change A Dead Car Battery 2010 Jeep Liberty",
+      "channel": "Tools & Cars With Kris",
+      "views": 4264,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Mopar number)",
+       "spec": "Mopar BB034600AA (now BB34F101AA)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mp-oFnIPV2s",
+      "title": "How to Replace Front Brakes 08-12 Jeep Liberty",
+      "channel": "TRQ",
+      "views": 64656,
+      "duration_s": 680,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "UALltLeI71w",
+      "title": "How to Replace Spark Plugs, Ignition Coils, & Spark Plug Wires08-12 Jeep Liberty",
+      "channel": "TRQ",
+      "views": 135151,
+      "duration_s": 472,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:52 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "uKT1ghRuwQE",
+      "title": "How to Replace Headlights 2008-2012 Jeep Liberty",
+      "channel": "TRQ",
+      "views": 19373,
+      "duration_s": 449,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:29 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "H13",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "c_Orzoyg7cM",
+      "title": "2008-2012 Jeep liberty oil change DIY",
+      "channel": "",
+      "views": 0,
+      "duration_s": 690,
+      "upload": null,
+      "match": "title says 2008-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L V6)",
+       "spec": "Mopar 5184231AA (now 5184231AB)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "5184231AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

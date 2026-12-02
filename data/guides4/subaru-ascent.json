@@ -1,0 +1,506 @@
+{
+ "model": "subaru-ascent",
+ "diy": {
+  "g1": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2019 Ascent air filter 16546AA16A",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-ascent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2019 Ascent cabin filter 72880FL00A",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-ascent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2019 Ascent wiper blade 86542XC03A",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-ascent-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2019 Ascent battery 82110FL01A",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-ascent-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2025 Ascent front pad kit 26296XC02A",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-ascent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2019 Ascent spark plug 22401AA92A",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-ascent-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2025 Ascent oil filter 15208AA21A",
+     "url": "https://www.subarupartsdeal.com/oem-2025-subaru-ascent-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Subaru Ascent bulb size",
+     "url": "https://autofiles.com/bulb-size/subaru/ascent/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "BajraDIY: SUBARU ASCENT - How to Replace the Engine Air Filter | 2019-2026",
+     "url": "https://www.youtube.com/watch?v=XUNTWlL-SJs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "BajraDIY: SUBARU ASCENT - How to Replace the Cabin Air Filter | 2019-2026",
+     "url": "https://www.youtube.com/watch?v=_b5V1J5ri7g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Seb's Garage : 2020 Subaru Ascent Limited Windshield Wipers Change: Bosch Envision",
+     "url": "https://www.youtube.com/watch?v=nPf07h7t1bo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "K. Bros Automotive: Front & Rear Brake Pad Replacement - Subaru Ascent (2019-2026)",
+     "url": "https://www.youtube.com/watch?v=V4k7aNViASw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Sunshine TV: 2020 Subaru Ascent Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=xnipqd0s7eY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "K. Bros Automotive: How to Change Oil - Subaru Ascent (2019-2026)",
+     "url": "https://www.youtube.com/watch?v=PpZ0BhN3pEQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XUNTWlL-SJs",
+      "title": "SUBARU ASCENT - How to Replace the Engine Air Filter | 2019-2026",
+      "channel": "BajraDIY",
+      "views": 700,
+      "duration_s": 68,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:08 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA16A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_b5V1J5ri7g",
+      "title": "SUBARU ASCENT - How to Replace the Cabin Air Filter | 2019-2026",
+      "channel": "BajraDIY",
+      "views": 20971,
+      "duration_s": 185,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nPf07h7t1bo",
+      "title": "2020 Subaru Ascent Limited Windshield Wipers Change: Bosch Envision",
+      "channel": "Seb's Garage ",
+      "views": 13584,
+      "duration_s": 452,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:32 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm), Subaru 86542XC03A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm), Subaru 86542XC07A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm), Subaru 86542AG09A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 75D23L, Subaru 82110FL01A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "75D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "V4k7aNViASw",
+      "title": "Front & Rear Brake Pad Replacement - Subaru Ascent (2019-2026)",
+      "channel": "K. Bros Automotive",
+      "views": 11632,
+      "duration_s": 801,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:21 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Subaru 26296XC02A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "xnipqd0s7eY",
+      "title": "2020 Subaru Ascent Spark Plug Replacement",
+      "channel": "Sunshine TV",
+      "views": 48954,
+      "duration_s": 1925,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 32:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (set of 4)",
+       "spec": "Subaru 22401AA92A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA92A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2019-2022",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "PpZ0BhN3pEQ",
+      "title": "How to Change Oil - Subaru Ascent (2019-2026)",
+      "channel": "K. Bros Automotive",
+      "views": 4377,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA21A (replaces 15208AA15A)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "2023-2025 bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

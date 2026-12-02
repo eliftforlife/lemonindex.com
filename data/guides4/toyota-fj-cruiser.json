@@ -1,0 +1,543 @@
+{
+ "model": "toyota-fj-cruiser",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2010 FJ Cruiser engine air filter 17801-0P010",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-fj_cruiser-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2010 FJ Cruiser cabin air filter 87139-47010",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-fj_cruiser-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Wiper Size Chart: 2010 Toyota FJ Cruiser",
+     "url": "https://www.wipersizechart.com/make/toyota/fj-cruiser/2010",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2010 FJ Cruiser spark plug 90919-01191",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-fj_cruiser-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoFiles: Toyota FJ Cruiser bulb size",
+     "url": "http://autofiles.com/bulb-size/toyota/fj-cruiser/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2010 FJ Cruiser oil filter element kit 04152-38010",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-fj_cruiser-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=SWESp0tpdu0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2007-2014 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=S_49aTf14-c",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Wiper Blades 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=woaX0z02i3U",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=TLqxMXeGe0o",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=NfBbSRgUCO0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=mlyjSSmJ5LQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2007-2014 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=rgstGRGuZFM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil 07-14 Toyota FJ Cruiser",
+     "url": "https://www.youtube.com/watch?v=bWsIRBJyU5s",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SWESp0tpdu0",
+      "title": "How to Replace Engine Air Filter 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 20596,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P010",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "S_49aTf14-c",
+      "title": "How to Replace Cabin Air Filter 2007-2014 Toyota FJ Cruiser",
+      "channel": "TRQ",
+      "views": 1225,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (dust)",
+       "spec": "Toyota 87139-47010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-47010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "woaX0z02i3U",
+      "title": "How to Replace Wiper Blades 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 30276,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "16 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TLqxMXeGe0o",
+      "title": "How to Replace Battery 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 19432,
+      "duration_s": 551,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:11 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NfBbSRgUCO0",
+      "title": "How to Replace Front Brakes 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 75216,
+      "duration_s": 1357,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:37 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mlyjSSmJ5LQ",
+      "title": "How to Replace Spark Plugs 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 62403,
+      "duration_s": 896,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed)",
+       "spec": "Toyota 90919-01191",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01191 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "rgstGRGuZFM",
+      "title": "How to Replace Headlights 2007-2014 Toyota FJ Cruiser",
+      "channel": "TRQ",
+      "views": 3014,
+      "duration_s": 496,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bWsIRBJyU5s",
+      "title": "How to Change Oil 07-14 Toyota FJ Cruiser",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 83086,
+      "duration_s": 689,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:29 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element kit (4.0L)",
+       "spec": "Toyota 04152-38010",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "04152-38010 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "rear wiper size",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "spin-on 90915-20004 vs element kit",
+     "why": "which one fits is not confirmed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

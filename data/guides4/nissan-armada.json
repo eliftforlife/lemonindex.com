@@ -1,0 +1,1101 @@
+{
+ "model": "nissan-armada",
+ "diy": {
+  "g1": {
+   "years": [
+    2004,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2004 Armada air filter 16546-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2004 Armada cabin filter 27298-7S600",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2004 Armada wiper blades 28895-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2004 Armada battery 24410-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2004 Armada front brake pads 41060-7S027",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2004 Armada spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2004-nissan-armada-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2015 Armada oil filter 15208-9E01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-armada-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2015 Armada spark plug 22401-ZE01B",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-armada-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2015 Armada front brake pads D1060-9FE0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-armada-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "David Evans: How to replace air filter Nissan Armada/Titan 04-15",
+     "url": "https://www.youtube.com/watch?v=ObzyBmVs-Cs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NutzAboutBolts: 2004-2016 Nissan Armada Cabin Air filter replacement",
+     "url": "https://www.youtube.com/watch?v=WSMxU2EQHRA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to: Battery Replace 2008 Nissan Armada SE (24F / 24F AGM)",
+     "url": "https://www.youtube.com/watch?v=sgfcABY0osg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "How to Automotive: How to Replace the Front Brake Pads and Turn Rotors on a 2003-2015 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=nB8MIjNVdXQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "NutzAboutBolts: 2004-2016 Nissan Armada Spark plugs replacement",
+     "url": "https://www.youtube.com/watch?v=GQ8Wh6S1D6c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Paul79UF: 2004 To 2015 Nissan Armada How To Change Low Beam Light Bulbs With Part Number",
+     "url": "https://www.youtube.com/watch?v=sE92n-UGFBQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "NutzAboutBolts: 2004-2015 Nissan Armada SE Oil Change",
+     "url": "https://www.youtube.com/watch?v=tq_XVckk7VI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ObzyBmVs-Cs",
+      "title": "How to replace air filter Nissan Armada/Titan 04-15",
+      "channel": "David Evans",
+      "views": 557,
+      "duration_s": 437,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:17 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.6L V8)",
+       "spec": "Nissan 16546-7S000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-7S000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WSMxU2EQHRA",
+      "title": "2004-2016 Nissan Armada Cabin Air filter replacement",
+      "channel": "NutzAboutBolts",
+      "views": 32178,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (5.6L V8)",
+       "spec": "Nissan 27277-VP00A (replaces 27298-7S600)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VP00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade refill, driver",
+       "spec": "Nissan 28895-7S000",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Nissan 28790-7S000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "sgfcABY0osg",
+      "title": "How to: Battery Replace 2008 Nissan Armada SE (24F / 24F AGM)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 627,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2004-2007 style)",
+       "spec": "Nissan 24410-7S000",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nB8MIjNVdXQ",
+      "title": "How to Replace the Front Brake Pads and Turn Rotors on a 2003-2015 Nissan Armada",
+      "channel": "How to Automotive",
+      "views": 41345,
+      "duration_s": 605,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2004-2007",
+       "spec": "Nissan 41060-7S027",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2015",
+       "spec": "Nissan D1M60-9FE0A (replaces D1060-9FE0A)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "GQ8Wh6S1D6c",
+      "title": "2004-2016 Nissan Armada Spark plugs replacement",
+      "channel": "NutzAboutBolts",
+      "views": 19740,
+      "duration_s": 820,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:40 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2004-2007 (8 needed)",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2015 (8 needed)",
+       "spec": "Nissan 22401-ZE01B",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "sE92n-UGFBQ",
+      "title": "2004 To 2015 Nissan Armada How To Change Low Beam Light Bulbs With Part Number",
+      "channel": "Paul79UF",
+      "views": 1680,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tq_XVckk7VI",
+      "title": "2004-2015 Nissan Armada SE Oil Change",
+      "channel": "NutzAboutBolts",
+      "views": 210858,
+      "duration_s": 463,
+      "upload": null,
+      "match": "title says 2004-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.6L V8)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2017,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2017 Armada air filter 16546-1LA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-armada-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2024 Armada cabin filter 27277-VX01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-armada-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2024 Armada wiper blade 28890-1LB0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-armada-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2017 Armada battery 24410-1LA1A",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-armada-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2024 Armada front brake pads D1060-9FV0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-armada-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2017 Armada spark plug 22401-1LA1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2017-nissan-armada-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2024 Armada oil filter 15208-9E01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-armada-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Engine Air Filter 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=SNs-a7EYc8M",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2012-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=Aane3Bn8j2E",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=pgThiM6LDzU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=MAFWTaouP0s",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=8zx2K-2nqCw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2017-2024 Nissan Armada 5.6L V8",
+     "url": "https://www.youtube.com/watch?v=NWhIs8cOpRY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace High Beam Bulbs 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=loWXNtg2pFo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2017-2024 Nissan Armada",
+     "url": "https://www.youtube.com/watch?v=jEDq_dMi9Yo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SNs-a7EYc8M",
+      "title": "How to Replace Engine Air Filter 2017-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 664,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.6L V8)",
+       "spec": "Nissan 16546-1LA0A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-1LA0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Aane3Bn8j2E",
+      "title": "How to Replace Cabin Air Filter 2012-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 3668,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-VX01A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VX01A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "pgThiM6LDzU",
+      "title": "How to Replace Front Wiper Blade Set 2017-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 1597,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade, driver",
+       "spec": "Nissan 28890-1LB0D",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Front wiper blade, passenger",
+       "spec": "Nissan 28890-1LB1B",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Nissan 28790-1FA0A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "MAFWTaouP0s",
+      "title": "How to Replace Battery 2017-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 2010,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 115D31R (Nissan 24410-1LA1A)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "115D31R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "8zx2K-2nqCw",
+      "title": "How to Replace Front Brakes 2017-2024 Nissan Armada",
+      "channel": "",
+      "views": 0,
+      "duration_s": 586,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2024",
+       "spec": "Nissan D1060-9FV0A",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2017",
+       "spec": "Nissan D1M60-9FE0A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NWhIs8cOpRY",
+      "title": "How to Replace Spark Plugs 2017-2024 Nissan Armada 5.6L V8",
+      "channel": "TRQ",
+      "views": 3394,
+      "duration_s": 316,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:16 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (8 needed)",
+       "spec": "Nissan 22401-1LA1C",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-1LA1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "loWXNtg2pFo",
+      "title": "How to Replace High Beam Bulbs 2017-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 670,
+      "duration_s": 108,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:48 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "jEDq_dMi9Yo",
+      "title": "How to Change Oil 2017-2024 Nissan Armada",
+      "channel": "TRQ",
+      "views": 2354,
+      "duration_s": 315,
+      "upload": null,
+      "match": "title says 2017-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:15 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.6L V8)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,514 @@
+{
+ "model": "dodge-nitro",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2011 Dodge Nitro air filter 68037059AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-nitro-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2011 Dodge Nitro cabin filter 68535612AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-nitro-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2011 Dodge Nitro wiper blade 68003937AB",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-nitro-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2007 Dodge Nitro battery BB34F101AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-nitro-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2007 Dodge Nitro headlamp bulb 68604855AA",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-nitro-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2007 Dodge Nitro oil filter",
+     "url": "https://www.moparpartsgiant.com/oem-2007-dodge-nitro-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2011 Dodge Nitro oil filter",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-nitro-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2007 Dodge Nitro V6 3.7L | TA35670, AF4026",
+     "url": "https://www.youtube.com/watch?v=G7XEhb6tyKc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2010 Dodge Nitro | AQ1131",
+     "url": "https://www.youtube.com/watch?v=Xyo7Y3ZiJqY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fixing cars and stuff: Front brake pad replacement Dodge Nitro 2007 - 2012 disc pads rotors Install Remove Replace",
+     "url": "https://www.youtube.com/watch?v=CyU0lHXdSKU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MechDjango: 2007-2012 Dodge Nitro 3.7L Spark plug replacement",
+     "url": "https://www.youtube.com/watch?v=NSwg9gIt2iI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace Headlight bulb in Dodge Nitro aka Jeep Liberty 2007-2012",
+     "url": "https://www.youtube.com/watch?v=wwmMD_6aTgY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Dodge Nitro 2007-2012",
+     "url": "https://www.youtube.com/watch?v=XDLjDgRFRbw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "G7XEhb6tyKc",
+      "title": "How to Replace Engine Air Filter 2007 Dodge Nitro V6 3.7L | TA35670, AF4026",
+      "channel": "Filterheads",
+      "views": 15487,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (3.7L and 4.0L)",
+       "spec": "Mopar 68037059AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68037059AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Xyo7Y3ZiJqY",
+      "title": "How to Replace Cabin Air Filter 2010 Dodge Nitro | AQ1131",
+      "channel": "Filterheads",
+      "views": 211855,
+      "duration_s": 67,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:07 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68535612AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535612AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front",
+       "spec": "Mopar 68003937AB",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 68057730AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (Mopar)",
+       "spec": "Mopar BB34F101AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "CyU0lHXdSKU",
+      "title": "Front brake pad replacement Dodge Nitro 2007 - 2012 disc pads rotors Install Remove Replace",
+      "channel": "Fixing cars and stuff",
+      "views": 104261,
+      "duration_s": 490,
+      "upload": null,
+      "match": "title says 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:10 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NSwg9gIt2iI",
+      "title": "2007-2012 Dodge Nitro 3.7L Spark plug replacement",
+      "channel": "MechDjango",
+      "views": 82293,
+      "duration_s": 514,
+      "upload": null,
+      "match": "title says 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "wwmMD_6aTgY",
+      "title": "How to change replace Headlight bulb in Dodge Nitro aka Jeep Liberty 2007-2012",
+      "channel": "repairED",
+      "views": 81347,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "Mopar 68604855AA",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XDLjDgRFRbw",
+      "title": "Oil Change & Filter Replacement Dodge Nitro 2007-2012",
+      "channel": "2CarPros",
+      "views": 174624,
+      "duration_s": 238,
+      "upload": null,
+      "match": "title says 2007-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L, 2007 listing)",
+       "spec": "Mopar 4781452BF",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (3.7L, 2011 listing)",
+       "spec": "Mopar 5184231AB",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (4.0L, 2007 listing)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (4.0L, 2011 listing)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "4781452BF oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1726 @@
+{
+ "model": "chevrolet-silverado-hd",
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chevrolet Silverado 2500 HD battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-silverado-2500-hd",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Cory's DIY Auto: 2004 Chevy Silverado 2500hd air filter change",
+     "url": "https://www.youtube.com/watch?v=kPVBGpRrGr4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "jim lopez: Cabin air filter 2003 Silverado 2500hd",
+     "url": "https://www.youtube.com/watch?v=BNfFlz5EbVY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2001-2006 Chevrolet Silverado 2500 HD",
+     "url": "https://www.youtube.com/watch?v=5G4qLeleMpM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2001-2006 Chevrolet Silverado 2500 HD",
+     "url": "https://www.youtube.com/watch?v=NMoGrSwvFQo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Install Replace Front Brake Pads Rotors 2005 Chevy Silverado 2500 HD Diesel",
+     "url": "https://www.youtube.com/watch?v=2nMF4yW6_7E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2001-2006 Chevrolet Silverado 2500 HD (8.1L V8)",
+     "url": "https://www.youtube.com/watch?v=3w4q7BdlQP0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dustin T: Oil Change in 2001 - 2007 Duramax Silverado or Sierra (LB7 LLY LBZ)",
+     "url": "https://www.youtube.com/watch?v=VwbKeqG-gag",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "kPVBGpRrGr4",
+      "title": "2004 Chevy Silverado 2500hd air filter change",
+      "channel": "Cory's DIY Auto",
+      "views": 13085,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "BNfFlz5EbVY",
+      "title": "Cabin air filter 2003 Silverado 2500hd",
+      "channel": "jim lopez",
+      "views": 195729,
+      "duration_s": 120,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:00 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "5G4qLeleMpM",
+      "title": "How to Replace Wiper Blades 2001-2006 Chevrolet Silverado 2500 HD",
+      "channel": "TRQ",
+      "views": 1262,
+      "duration_s": 64,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:04 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "NMoGrSwvFQo",
+      "title": "How to Replace Battery 2001-2006 Chevrolet Silverado 2500 HD",
+      "channel": "TRQ",
+      "views": 1217,
+      "duration_s": 197,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:17 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (6.0L and 8.1L gas, 2001-2006)",
+       "spec": "BCI group 78 or 75DT",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (6.6L diesel, 2001-2006)",
+       "spec": "BCI group 78",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "2nMF4yW6_7E",
+      "title": "How to Install Replace Front Brake Pads Rotors 2005 Chevy Silverado 2500 HD Diesel",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 74515,
+      "duration_s": 592,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "3w4q7BdlQP0",
+      "title": "How to Replace Spark Plugs 2001-2006 Chevrolet Silverado 2500 HD (8.1L V8)",
+      "channel": "TRQ",
+      "views": 3932,
+      "duration_s": 108,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": "Shown on the 8.1L; the 6.0L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:48 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Duramax diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VwbKeqG-gag",
+      "title": "Oil Change in 2001 - 2007 Duramax Silverado or Sierra (LB7 LLY LBZ)",
+      "channel": "Dustin T",
+      "views": 21701,
+      "duration_s": 1323,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": "Shown on the 6.6L diesel; the gas engines differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:03 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all parts",
+     "fact": "part numbers and sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chevrolet Silverado 2500 HD battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-silverado-2500-hd",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement Chevrolet Silverado 2500 HD 2007-2013",
+     "url": "https://www.youtube.com/watch?v=YJ2NHn3gUZo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Wiper Blades 2007-2014 Chevrolet Silverado 2500 HD",
+     "url": "https://www.youtube.com/watch?v=tGB3873yuCc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2014 Chevy Silverado 2500 HD",
+     "url": "https://www.youtube.com/watch?v=y8MgHDy1Aeo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Replace Spark Plugs 2007-2014 Chevrolet Silverado 2500 HD 6.0L V8",
+     "url": "https://www.youtube.com/watch?v=LSZD36FzZT8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Driver Side and Passenger Side Headlight Bulbs 07-13 Silverado 2500HD (Fast and Easy)",
+     "url": "https://www.youtube.com/watch?v=29vfrv2oAck",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "SKPcars: 2007-2014 Chevy Silverado 2500 6.6L Diesel Oil Change",
+     "url": "https://www.youtube.com/watch?v=Ils7gy3JYKg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "YJ2NHn3gUZo",
+      "title": "Air Filter Replacement Chevrolet Silverado 2500 HD 2007-2013",
+      "channel": "2CarPros",
+      "views": 63671,
+      "duration_s": 166,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:46 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "tGB3873yuCc",
+      "title": "How to Replace Wiper Blades 2007-2014 Chevrolet Silverado 2500 HD",
+      "channel": "",
+      "views": 0,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2008-2013, all engines)",
+       "spec": "BCI group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (2014, 6.0L gas)",
+       "spec": "BCI group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (2014, 6.6L diesel)",
+       "spec": "BCI group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "y8MgHDy1Aeo",
+      "title": "How to Replace Front Brakes 2007-2014 Chevy Silverado 2500 HD",
+      "channel": "TRQ",
+      "views": 60473,
+      "duration_s": 679,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:19 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "LSZD36FzZT8",
+      "title": "How to Replace Spark Plugs 2007-2014 Chevrolet Silverado 2500 HD 6.0L V8",
+      "channel": "",
+      "views": 0,
+      "duration_s": 245,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Duramax diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "29vfrv2oAck",
+      "title": "How to Replace Driver Side and Passenger Side Headlight Bulbs 07-13 Silverado 2500HD (Fast and Easy)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 466,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:46 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Ils7gy3JYKg",
+      "title": "2007-2014 Chevy Silverado 2500 6.6L Diesel Oil Change",
+      "channel": "SKPcars",
+      "views": 19356,
+      "duration_s": 443,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": "Shown on the 6.6L diesel; the gas engine differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all parts",
+     "fact": "part numbers and sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chevrolet Silverado 2500 HD battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-silverado-2500-hd",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the air filter",
+     "url": "https://www.youtube.com/watch?v=1m3IDbtqBds",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2015 Chevrolet Silverado 2500 HD | AQ1225",
+     "url": "https://www.youtube.com/watch?v=2T7Wfwt359k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the wiper blades",
+     "url": "https://www.youtube.com/watch?v=7xrIurKx244",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the battery",
+     "url": "https://www.youtube.com/watch?v=o_PdaKvfnaU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the front brake pads",
+     "url": "https://www.youtube.com/watch?v=YyEdXNu7JjM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the spark plugs",
+     "url": "https://www.youtube.com/watch?v=1Lzl3eRs0L0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: Chevrolet Silverado 2500 (2015 - 2019) - Replace the headlight bulbs",
+     "url": "https://www.youtube.com/watch?v=5rXzA-JyyQw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2016 Silverado 2500 6.6 Duramax Oil Change",
+     "url": "https://www.youtube.com/watch?v=DP2vGWgOuCI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "1m3IDbtqBds",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the air filter",
+      "channel": "Haynes Manuals",
+      "views": 18783,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2T7Wfwt359k",
+      "title": "How to Replace Cabin Air Filter 2015 Chevrolet Silverado 2500 HD | AQ1225",
+      "channel": "Filterheads",
+      "views": 312986,
+      "duration_s": 169,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7xrIurKx244",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the wiper blades",
+      "channel": "Haynes Manuals",
+      "views": 50609,
+      "duration_s": 70,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:10 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "o_PdaKvfnaU",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the battery",
+      "channel": "Haynes Manuals",
+      "views": 123566,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (6.0L gas)",
+       "spec": "BCI group H7 (94R) standard, H6 (48) auxiliary",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (6.6L Duramax diesel)",
+       "spec": "BCI group H6 (48); 2016 also lists H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YyEdXNu7JjM",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the front brake pads",
+      "channel": "Haynes Manuals",
+      "views": 136780,
+      "duration_s": 284,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1Lzl3eRs0L0",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the spark plugs",
+      "channel": "Haynes Manuals",
+      "views": 23591,
+      "duration_s": 285,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:45 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Duramax diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5rXzA-JyyQw",
+      "title": "Chevrolet Silverado 2500 (2015 - 2019) - Replace the headlight bulbs",
+      "channel": "Haynes Manuals",
+      "views": 261967,
+      "duration_s": 190,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:10 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DP2vGWgOuCI",
+      "title": "2016 Silverado 2500 6.6 Duramax Oil Change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 196,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": "Shown on the 6.6L diesel; the 6.0L gas engine differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all parts",
+     "fact": "part numbers and sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chevrolet Silverado 2500 HD battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-silverado-2500-hd",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": 2019-2026 Chevy Silverado/GMC Sierra 2500-1500 Engine Air Filter Replacement (5 minutes job) Duramax",
+     "url": "https://www.youtube.com/watch?v=f-7JMXhJj5Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Julio Mendoza: How to replace A/C Cabin Air Filter on a 2020-2027 2500HD Duramax!! *Quick and Easy*",
+     "url": "https://www.youtube.com/watch?v=ERdj_YrZQ2Y",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": Wiper Blade Replacement | 2024 Chevrolet Silverado 2500HD",
+     "url": "https://www.youtube.com/watch?v=YPQV5_5c1aQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": 2022-2026 Chevy Silverado 2500/3500 Diesel: Full Batteries Replacement Step-By-Step!",
+     "url": "https://www.youtube.com/watch?v=o2uv_iwi390",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Montes automotive&Towing: 2021 2025 Chevy Silverado 2500 HD 6.6 gas how to service your front ￼#brakes  #automobile  #2500hd ￼",
+     "url": "https://www.youtube.com/watch?v=8rEq3gP7_hI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "The Sundae Drive: 2020+ Silverado 2500HD Low and High Beam Bulb Replacement 2021 2022 2023 2024",
+     "url": "https://www.youtube.com/watch?v=bc-3jNq4lKY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to change the oil in a 2025 Chevy Silverado HD 6.6 Duramax Diesel.",
+     "url": "https://www.youtube.com/watch?v=k0X9ijUG4U8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "f-7JMXhJj5Y",
+      "title": "2019-2026 Chevy Silverado/GMC Sierra 2500-1500 Engine Air Filter Replacement (5 minutes job) Duramax",
+      "channel": "",
+      "views": 0,
+      "duration_s": 368,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:08 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ERdj_YrZQ2Y",
+      "title": "How to replace A/C Cabin Air Filter on a 2020-2027 2500HD Duramax!! *Quick and Easy*",
+      "channel": "Julio Mendoza",
+      "views": 40523,
+      "duration_s": 87,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:27 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "YPQV5_5c1aQ",
+      "title": "Wiper Blade Replacement | 2024 Chevrolet Silverado 2500HD",
+      "channel": "",
+      "views": 0,
+      "duration_s": 48,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:48 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "o2uv_iwi390",
+      "title": "2022-2026 Chevy Silverado 2500/3500 Diesel: Full Batteries Replacement Step-By-Step!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 833,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (6.6L gas)",
+       "spec": "BCI group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (6.6L Duramax diesel)",
+       "spec": "BCI group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "8rEq3gP7_hI",
+      "title": "2021 2025 Chevy Silverado 2500 HD 6.6 gas how to service your front ￼#brakes  #automobile  #2500hd ￼",
+      "channel": "Montes automotive&Towing",
+      "views": 8384,
+      "duration_s": 387,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:27 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Duramax diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "bc-3jNq4lKY",
+      "title": "2020+ Silverado 2500HD Low and High Beam Bulb Replacement 2021 2022 2023 2024",
+      "channel": "The Sundae Drive",
+      "views": 104470,
+      "duration_s": 445,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "k0X9ijUG4U8",
+      "title": "How to change the oil in a 2025 Chevy Silverado HD 6.6 Duramax Diesel.",
+      "channel": "",
+      "views": 0,
+      "duration_s": 795,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": "Shown on the 6.6L diesel; the gas engine differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:15 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all parts",
+     "fact": "part numbers and sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

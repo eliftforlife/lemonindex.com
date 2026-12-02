@@ -1,0 +1,1006 @@
+{
+ "model": "lincoln-mkx",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX air filter 7T4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX cabin air filter 7T4Z-19N619-B",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX wiper blade 7T4Z-17528-BC, 7T4Z-17528-C",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX car batteries BXT-36-R",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2015 Lincoln MKX car batteries BXT-65-650, BXT-59",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX spark plug AYFS-22F-M",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2015 Lincoln MKX spark plug CYFS-12Y-2",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2007 Lincoln MKX oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2007-lincoln-mkx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2015 Lincoln MKX oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-lincoln-mkx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2011 Lincoln MKX V6 3.7L | TA25699, AF2884",
+     "url": "https://www.youtube.com/watch?v=-h_snraQ7ZA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2011 Lincoln MKX | AQ1109",
+     "url": "https://www.youtube.com/watch?v=Vgp7StD2QxI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Christopher's How To: Ford Edge HOW TO: Replace Windshield Wiper (2007-2014) + Lincoln MKX / Transit Connect",
+     "url": "https://www.youtube.com/watch?v=LJ7aLBr0nmo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Standalone Notbad: 2013 Lincoln MKX Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=GylHFzky9I0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FordTechMakuloco: 2007-2014 Ford Edge & Lincoln MKX Front Brake Repair",
+     "url": "https://www.youtube.com/watch?v=zI5tUAH2F1s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Blue Collar Garage: 2007-2018 Ford Edge/Lincoln MKX Spark Plug Replacement How-To",
+     "url": "https://www.youtube.com/watch?v=Vz267Ko3We0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Christopher's How To: HOW TO: Ford Edge / Lincoln MKX / Headlight Bulb Replacement (2011-2014)",
+     "url": "https://www.youtube.com/watch?v=DeTbLP4TU3Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Zerbin Auto: Lincoln MKX Oil Change 2011-2015",
+     "url": "https://www.youtube.com/watch?v=fDyBtFG7ghA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "-h_snraQ7ZA",
+      "title": "How to Replace Engine Air Filter 2011 Lincoln MKX V6 3.7L | TA25699, AF2884",
+      "channel": "Filterheads",
+      "views": 7987,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7T4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Vgp7StD2QxI",
+      "title": "How to Replace Cabin Air Filter 2011 Lincoln MKX | AQ1109",
+      "channel": "Filterheads",
+      "views": 18635,
+      "duration_s": 78,
+      "upload": null,
+      "match": "title says 2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:18 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford 7T4Z-19N619-B",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-19N619-B cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "LJ7aLBr0nmo",
+      "title": "Ford Edge HOW TO: Replace Windshield Wiper (2007-2014) + Lincoln MKX / Transit Connect",
+      "channel": "Christopher's How To",
+      "views": 92322,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford 7T4Z-17528-BCA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford 7T4Z-17528-CA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 14 in (356 mm)",
+       "spec": "Ford 7T4Z-17528-ACA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GylHFzky9I0",
+      "title": "2013 Lincoln MKX Battery Replacement",
+      "channel": "Standalone Notbad",
+      "views": 18646,
+      "duration_s": 184,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:04 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2007-2010)",
+       "spec": "Ford BXT-36-R",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (2011-2015)",
+       "spec": "Ford BXT-59 or BXT-65-650",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zI5tUAH2F1s",
+      "title": "2007-2014 Ford Edge & Lincoln MKX Front Brake Repair",
+      "channel": "FordTechMakuloco",
+      "views": 163623,
+      "duration_s": 851,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:11 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Vz267Ko3We0",
+      "title": "2007-2018 Ford Edge/Lincoln MKX Spark Plug Replacement How-To",
+      "channel": "Blue Collar Garage",
+      "views": 63188,
+      "duration_s": 2763,
+      "upload": null,
+      "match": "title says 2007-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 46:03 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L)",
+       "spec": "Motorcraft AYFS-22F-MX",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.7L)",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-22F-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "DeTbLP4TU3Y",
+      "title": "HOW TO: Ford Edge / Lincoln MKX / Headlight Bulb Replacement (2011-2014)",
+      "channel": "Christopher's How To",
+      "views": 144649,
+      "duration_s": 564,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:24 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "fDyBtFG7ghA",
+      "title": "Lincoln MKX Oil Change 2011-2015",
+      "channel": "Zerbin Auto",
+      "views": 14863,
+      "duration_s": 189,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:09 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L)",
+       "spec": "Motorcraft E4FZ-6731-AB",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.7L)",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2016,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX air filter DS7Z-9601-D",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX cabin air filter DG9Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX wiper blade FA1Z-17528-AA, FA1Z-17528-BA, BB5Z-17528-FA",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX car batteries BXT-94RH7-730",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX spark plug CYFS-12Y-PC",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX headlight bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2016 Lincoln MKX oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2016-lincoln-mkx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2017 Lincoln mkx cabin filter replacement location / pollen filter / How to / DIY",
+     "url": "https://www.youtube.com/watch?v=3j-pF0bUHns",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "SteveFixingStuff : 2016-2018 Lincoln MKX Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=lnXHjfS_vbU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "DA TRUTH: LINCOLN MKX 2016 FRONT BRAKE PADS AND ROTORS REPLACEMENT",
+     "url": "https://www.youtube.com/watch?v=urCbU0Kw3i8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "RENE Garza: 2016 Lincoln MKX oil change PART 1",
+     "url": "https://www.youtube.com/watch?v=umU7K3I2TWs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford DS7Z-9601-D",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "DS7Z-9601-D engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "3j-pF0bUHns",
+      "title": "2017 Lincoln mkx cabin filter replacement location / pollen filter / How to / DIY",
+      "channel": "Oil Light Reset ",
+      "views": 66023,
+      "duration_s": 135,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:15 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford DG9Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "DG9Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver, 23 in (584 mm)",
+       "spec": "Ford FA1Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger, 17 in (432 mm)",
+       "spec": "Ford FA1Z-17528-BA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 11 in (279 mm)",
+       "spec": "Ford BB5Z-17528-FA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "23 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "lnXHjfS_vbU",
+      "title": "2016-2018 Lincoln MKX Battery Replacement",
+      "channel": "SteveFixingStuff ",
+      "views": 19992,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2016-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Ford BXT-94RH7-730 (group 94R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "urCbU0Kw3i8",
+      "title": "LINCOLN MKX 2016 FRONT BRAKE PADS AND ROTORS REPLACEMENT",
+      "channel": "DA TRUTH",
+      "views": 8677,
+      "duration_s": 190,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:10 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.7L)",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb",
+       "spec": "Ford 7L7Z-13N021-A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID bulbs on equipped trims. Treat as a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "umU7K3I2TWs",
+      "title": "2016 Lincoln MKX oil change PART 1",
+      "channel": "RENE Garza",
+      "views": 12056,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "2.7L EcoBoost plug",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

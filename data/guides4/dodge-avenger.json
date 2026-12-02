@@ -1,0 +1,568 @@
+{
+ "model": "dodge-avenger",
+ "diy": {
+  "g2": {
+   "years": [
+    2008,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2008 Avenger air filter 4891926AB",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-avenger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2014 Avenger air filter 68081249AD",
+     "url": "https://www.moparpartsgiant.com/oem-2014-dodge-avenger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2014 Avenger wiper blade 68101153AB",
+     "url": "https://www.moparpartsgiant.com/oem-2014-dodge-avenger-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Dodge Avenger battery size by year",
+     "url": "https://www.autopadre.com/battery-size/dodge-avenger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2008 Avenger headlight bulb L0009006",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-avenger-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2008 Avenger oil filter 5281090AB",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-avenger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to Replace the air filter on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=QoqyD4EoY6o",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Haynes Manuals: How to Replace the cabin filter on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=v5FUsjGtfxg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: How to Replace the wiper blades on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=ofMR3ufincI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=3Fl1Q2QBxjo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fix it Felix: How to replace front brake pads on a Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=LDkF6yHdUQI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: How to Replace the spark plugs on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=xbhGeuxHdxY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace the headlight bulbs on the Dodge Avenger 2008 - 2014",
+     "url": "https://www.youtube.com/watch?v=pAMkt-Y-jUo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirt Road Auto Repair: Oil Change Dodge Avenger 2.4L 08 09 10 11 12 13 14 2008 2009 2010 2011 2012 2013 2014",
+     "url": "https://www.youtube.com/watch?v=zNR8qhxyGD4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "QoqyD4EoY6o",
+      "title": "How to Replace the air filter on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 15653,
+      "duration_s": 145,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:25 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.4L)",
+       "spec": "Mopar 4891926AB",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.7L and 3.5L V6)",
+       "spec": "Mopar 4891713AB",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (3.6L V6)",
+       "spec": "Mopar 68081249AD",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "4891926AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "v5FUsjGtfxg",
+      "title": "How to Replace the cabin filter on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 3777,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ofMR3ufincI",
+      "title": "How to Replace the wiper blades on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 18931,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2014)",
+       "spec": "Mopar 68101153AB",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2014)",
+       "spec": "Mopar 68101152AB",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "3Fl1Q2QBxjo",
+      "title": "How to Replace the battery on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 60032,
+      "duration_s": 295,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Group 86",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LDkF6yHdUQI",
+      "title": "How to replace front brake pads on a Dodge Avenger 2008 - 2014",
+      "channel": "Fix it Felix",
+      "views": 55128,
+      "duration_s": 302,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "xbhGeuxHdxY",
+      "title": "How to Replace the spark plugs on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 52169,
+      "duration_s": 168,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:48 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "pAMkt-Y-jUo",
+      "title": "How to Replace the headlight bulbs on the Dodge Avenger 2008 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 40002,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Mopar L0009006 (9006 type)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Headlight bulb, other beam",
+       "spec": "Mopar L0009005 (9005 type)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zNR8qhxyGD4",
+      "title": "Oil Change Dodge Avenger 2.4L 08 09 10 11 12 13 14 2008 2009 2010 2011 2012 2013 2014",
+      "channel": "Dirt Road Auto Repair",
+      "views": 28606,
+      "duration_s": 196,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": "Shown on the 2.4L; the V6 engines differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Mopar 1BP01361AB",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2.7L and 3.5L V6)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "1BP01361AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "3.6L filter",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

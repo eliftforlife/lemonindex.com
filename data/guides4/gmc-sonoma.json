@@ -1,0 +1,427 @@
+{
+ "model": "gmc-sonoma",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma air filter 19259086",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma cabin air filter 52475278",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma wiper blade 15757007",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma spark plug 12681665",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2000 GMC Sonoma oil filter 19210286",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sonoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Trucks Of America Media : Changing the air filter in my 2002 gmc Sonoma ",
+     "url": "https://www.youtube.com/watch?v=XFFv40kqFMo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Brake Kit 98-04 GMC S-15 Sonoma",
+     "url": "https://www.youtube.com/watch?v=oYWXz7v_yzw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Headlight 98-04 GMC Sonoma",
+     "url": "https://www.youtube.com/watch?v=UdZmlG3Y3kI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": Sacando El filtro de aceite #s10 #gmc Sonoma #colorado #oil filter cambio de aceite 2001 GMC 2.2",
+     "url": "https://www.youtube.com/watch?v=slR81AL4lBo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XFFv40kqFMo",
+      "title": "Changing the air filter in my 2002 gmc Sonoma ",
+      "channel": "Trucks Of America Media ",
+      "views": 190,
+      "duration_s": 550,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:10 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.2L and 4.3L)",
+       "spec": "GM 19259086",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "19259086 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "A/C evaporator air filter",
+       "spec": "GM 52475278",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "52475278 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade assembly",
+       "spec": "GM 15757007",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade assembly, other side",
+       "spec": "GM 15757008",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oYWXz7v_yzw",
+      "title": "How to Replace Brake Kit 98-04 GMC S-15 Sonoma",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 111747,
+      "duration_s": 575,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:35 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.3L V6)",
+       "spec": "GM 12681664",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug (2.2L four-cylinder)",
+       "spec": "GM 19301812",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "UdZmlG3Y3kI",
+      "title": "How to Replace Headlight 98-04 GMC Sonoma",
+      "channel": "",
+      "views": 0,
+      "duration_s": 243,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:03 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "slR81AL4lBo",
+      "title": "Sacando El filtro de aceite #s10 #gmc Sonoma #colorado #oil filter cambio de aceite 2001 GMC 2.2",
+      "channel": "",
+      "views": 0,
+      "duration_s": 70,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:10 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.3L V6)",
+       "spec": "GM 19210286",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2.2L and 4.3L)",
+       "spec": "GM 12731175",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "19210286 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

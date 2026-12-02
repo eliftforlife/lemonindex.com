@@ -1,0 +1,1116 @@
+{
+ "model": "chrysler-200",
+ "diy": {
+  "g1": {
+   "years": [
+    2011,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2011 Chrysler 200 air filter 68081249AD / 4891926AB",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-200-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Wiper Size Chart: 2013 Chrysler 200",
+     "url": "https://www.wipersizechart.com/make/chrysler/200/2013",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoFiles: Chrysler 200 battery size",
+     "url": "http://autofiles.com/battery-size/chrysler/200/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2011 Chrysler 200 headlight bulb L0009012LL",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-200-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2011 Chrysler 200 oil filter 4892339BE / 68079744AD",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-200-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2014 Chrysler 200 oil filter 68646398AA",
+     "url": "https://www.moparpartsgiant.com/oem-2014-chrysler-200-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "WorkingWithWimberley: How To Change Engine Air Filter On 2011-2014 Chrysler 200 2.4L I4 3.6L V6 Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=p1Qbonjkwew",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 11-14 Chrysler 200",
+     "url": "https://www.youtube.com/watch?v=RvqfPqKYr34",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Paul79UF: 2011 To 2014 Chrysler 200 How To Change Windshield Window Wiper Blades With Sizes & Part Numbers",
+     "url": "https://www.youtube.com/watch?v=BRA4bQf7MeY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Chrysler 200 (2011-2014) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=iCutcihYpGU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 11-14 Chrysler 200",
+     "url": "https://www.youtube.com/watch?v=2NnxnlBIIhc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Ignition Coils and Spark Plugs 11-14 Chrysler 200",
+     "url": "https://www.youtube.com/watch?v=Pqqpc3oNY1g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 11-14 Chrysler 200",
+     "url": "https://www.youtube.com/watch?v=IDsJPnIWSGQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Band Range: How to Change Oil On Chrysler 200 2011-2014 Limited 3.6 L VVT",
+     "url": "https://www.youtube.com/watch?v=1vC2FfVpbfY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "p1Qbonjkwew",
+      "title": "How To Change Engine Air Filter On 2011-2014 Chrysler 200 2.4L I4 3.6L V6 Filter Replacement",
+      "channel": "WorkingWithWimberley",
+      "views": 14946,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L)",
+       "spec": "Mopar 4891926AB",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.6L)",
+       "spec": "Mopar 68081249AD",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "4891926AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "RvqfPqKYr34",
+      "title": "How to Replace Cabin Air Filter 11-14 Chrysler 200",
+      "channel": "TRQ",
+      "views": 34756,
+      "duration_s": 82,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:22 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "BRA4bQf7MeY",
+      "title": "2011 To 2014 Chrysler 200 How To Change Windshield Window Wiper Blades With Sizes & Part Numbers",
+      "channel": "Paul79UF",
+      "views": 479,
+      "duration_s": 55,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:55 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "iCutcihYpGU",
+      "title": "Chrysler 200 (2011-2014) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 389240,
+      "duration_s": 643,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:43 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Group 86-1",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "2NnxnlBIIhc",
+      "title": "How to Replace Front Brakes 11-14 Chrysler 200",
+      "channel": "TRQ",
+      "views": 68143,
+      "duration_s": 376,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Pqqpc3oNY1g",
+      "title": "How to Replace Ignition Coils and Spark Plugs 11-14 Chrysler 200",
+      "channel": "TRQ",
+      "views": 59392,
+      "duration_s": 304,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:04 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "IDsJPnIWSGQ",
+      "title": "How to Replace Headlights 11-14 Chrysler 200",
+      "channel": "TRQ",
+      "views": 179091,
+      "duration_s": 547,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9012",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9012 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "1vC2FfVpbfY",
+      "title": "How to Change Oil On Chrysler 200 2011-2014 Limited 3.6 L VVT",
+      "channel": "Band Range",
+      "views": 30194,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": "Shown on the 3.6L; the 2.4L differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L, 2011)",
+       "spec": "Mopar 68079744AD",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L, 2014)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no dealer line"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2015,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2015 Chrysler 200 air filter 68157194AB",
+     "url": "https://www.moparpartsgiant.com/oem-2015-chrysler-200-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2016 Chrysler 200 air filter 68245454AB",
+     "url": "https://www.moparpartsgiant.com/oem-2016-chrysler-200-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2015 Chrysler 200 cabin air filter 68535619AA",
+     "url": "https://www.moparpartsgiant.com/oem-2015-chrysler-200-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Wiper Size Chart: 2015 Chrysler 200",
+     "url": "https://www.wipersizechart.com/make/chrysler/200/2015",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Chrysler 200 battery size",
+     "url": "http://autofiles.com/battery-size/chrysler/200/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoFiles: Chrysler 200 bulb size",
+     "url": "http://autofiles.com/bulb-size/chrysler/200/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2015 Chrysler 200 headlight bulb L0000D3S",
+     "url": "https://www.moparpartsgiant.com/oem-2015-chrysler-200-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2015 Chrysler 200 oil filter 4892339BE",
+     "url": "https://www.moparpartsgiant.com/oem-2015-chrysler-200-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Joe's Car Smarts-NY: 2015 Chrysler 200C 2.4L Engine Air Filter replacement",
+     "url": "https://www.youtube.com/watch?v=NlAl5MraaHg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2015 Chrysler 200 | AQ1232",
+     "url": "https://www.youtube.com/watch?v=gHgfcDkFO10",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Corner Lot DIY: HOW TO Replace Windshield Wiper Blades on Chrysler 200 and Dodge Dart 2014-2016",
+     "url": "https://www.youtube.com/watch?v=pa1N5Bye3_Y",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Dullah Goso hard: 2015 - 17 Chrysler 200 battery replacement",
+     "url": "https://www.youtube.com/watch?v=9OZWm7mkm8s",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Gearmo Auto: 2015-2017 Chrysler 200 Front Brakes",
+     "url": "https://www.youtube.com/watch?v=vQfgbJzypEE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Joe's Car Smarts-NY: 2015 Chrysler 200C 2.4L Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=6oO7KpX9oZo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2015-2017 Chrysler 200 HID Headlight Bulb Change",
+     "url": "https://www.youtube.com/watch?v=PSb4SE5N650",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Moderate Mods: How To | 2015+ Chrysler 200 Oil Change",
+     "url": "https://www.youtube.com/watch?v=CzMBKTe_A08",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NlAl5MraaHg",
+      "title": "2015 Chrysler 200C 2.4L Engine Air Filter replacement",
+      "channel": "Joe's Car Smarts-NY",
+      "views": 37658,
+      "duration_s": 222,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": "Shown on the 2.4L; the 3.6L differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L)",
+       "spec": "Mopar 68157194AB",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.6L)",
+       "spec": "Mopar 68245454AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68157194AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gHgfcDkFO10",
+      "title": "How to Replace Cabin Air Filter 2015 Chrysler 200 | AQ1232",
+      "channel": "Filterheads",
+      "views": 91325,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68535619AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68535619AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "pa1N5Bye3_Y",
+      "title": "HOW TO Replace Windshield Wiper Blades on Chrysler 200 and Dodge Dart 2014-2016",
+      "channel": "Corner Lot DIY",
+      "views": 52726,
+      "duration_s": 228,
+      "upload": null,
+      "match": "title says 2015-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:48 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "9OZWm7mkm8s",
+      "title": "2015 - 17 Chrysler 200 battery replacement",
+      "channel": "Dullah Goso hard",
+      "views": 126217,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2015-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 3.6L and 2016",
+       "spec": "Group 48 / H6",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2015 2.4L",
+       "spec": "Group 94R / H7",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vQfgbJzypEE",
+      "title": "2015-2017 Chrysler 200 Front Brakes",
+      "channel": "Gearmo Auto",
+      "views": 105378,
+      "duration_s": 315,
+      "upload": null,
+      "match": "title says 2015-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "6oO7KpX9oZo",
+      "title": "2015 Chrysler 200C 2.4L Spark Plug Replacement",
+      "channel": "Joe's Car Smarts-NY",
+      "views": 72442,
+      "duration_s": 321,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": "Shown on the 2.4L; the 3.6L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:21 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PSb4SE5N650",
+      "title": "2015-2017 Chrysler 200 HID Headlight Bulb Change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 92,
+      "upload": null,
+      "match": "title says 2015-2016"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, HID trims",
+       "spec": "D3S",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, halogen trims",
+       "spec": "9012",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "D3S headlight bulb",
+     "skip_if": "Your car has HID headlights. Handling the D3S bulb is a shop job.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "CzMBKTe_A08",
+      "title": "How To | 2015+ Chrysler 200 Oil Change",
+      "channel": "Moderate Mods",
+      "views": 85687,
+      "duration_s": 135,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:15 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

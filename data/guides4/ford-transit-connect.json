@@ -1,0 +1,1030 @@
+{
+ "model": "ford-transit-connect",
+ "diy": {
+  "g1": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2012 Ford Transit Connect oil filter 1S7Z-6731-DA",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-transit_connect-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2012 Ford Transit Connect spark plug AGSF-32Y-R",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-transit_connect-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Autopadre: Ford Transit Connect battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-transit-connect",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "Autopadre: Ford Transit Connect wiper size",
+     "url": "https://www.autopadre.com/wiper-size/ford-transit-connect",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "MR TALENTED REID: how to change air filter in 2012 ford transit connect xl",
+     "url": "https://www.youtube.com/watch?v=-ZK2ZjkzuLQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 2013 ford transit connect cabin air filter replacement",
+     "url": "https://www.youtube.com/watch?v=dowYhLvibu0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Windshield Wipers 2010-2013 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=BdBkn2GhHNQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2013 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=KkmNMgt86Zs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": 2013 Ford Transit Connect XLT Spark Plugs Replacement #diy #fordtransit #fordxlt #howto #sparkplugs",
+     "url": "https://www.youtube.com/watch?v=J1zMm4um0_k",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Jimthecarguy: Headlight Bulb Replacement 2010 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=cOhRSaSeszc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2010-2013 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=MI4e5u04aWc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "-ZK2ZjkzuLQ",
+      "title": "how to change air filter in 2012 ford transit connect xl",
+      "channel": "MR TALENTED REID",
+      "views": 1214,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dowYhLvibu0",
+      "title": "2013 ford transit connect cabin air filter replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "BdBkn2GhHNQ",
+      "title": "How to Replace Windshield Wipers 2010-2013 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 17212,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 96R",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KkmNMgt86Zs",
+      "title": "How to Replace Front Brakes 2010-2013 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 39345,
+      "duration_s": 725,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "J1zMm4um0_k",
+      "title": "2013 Ford Transit Connect XLT Spark Plugs Replacement #diy #fordtransit #fordxlt #howto #sparkplugs",
+      "channel": "",
+      "views": 0,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L)",
+       "spec": "Ford AGSF-32Y-RAX",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32Y-RAX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "cOhRSaSeszc",
+      "title": "Headlight Bulb Replacement 2010 Ford Transit Connect",
+      "channel": "Jimthecarguy",
+      "views": 11322,
+      "duration_s": 229,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:49 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "MI4e5u04aWc",
+      "title": "How to Change Oil 2010-2013 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 36123,
+      "duration_s": 303,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:03 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (2.0L)",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2014,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2016 Ford Transit Connect oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2016-ford-transit_connect-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2016 Ford Transit Connect spark plug AYFS-32Y-R",
+     "url": "https://www.fordpartsgiant.com/oem-2016-ford-transit_connect-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Autopadre: Ford Transit Connect battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-transit-connect",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "Autopadre: Ford Transit Connect wiper size",
+     "url": "https://www.autopadre.com/wiper-size/ford-transit-connect",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2014-2023 Ford Transit Connect 2.5L L4",
+     "url": "https://www.youtube.com/watch?v=FEOthUaXIYw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2014-2023 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=O0LCUU35tWg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2014-2023 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=oZDPl_L4SeA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2014-2023 Ford Transit Connect 2.5L L4",
+     "url": "https://www.youtube.com/watch?v=KirfPnvK15k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2014-2023 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=560MYn3rXWw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2014-2023 Ford Transit Connect 2.5L L4",
+     "url": "https://www.youtube.com/watch?v=cNasv5RiUm8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "The Bravo Connection: 2014 - 2018 Ford Transit connect DIY headlight bulb replacement",
+     "url": "https://www.youtube.com/watch?v=cQvOV7SmoBU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2014-2023 Ford Transit Connect",
+     "url": "https://www.youtube.com/watch?v=OJsvbnRgCz4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FEOthUaXIYw",
+      "title": "How to Replace Air Filter 2014-2023 Ford Transit Connect 2.5L L4",
+      "channel": "TRQ",
+      "views": 745,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": "Shown on the 2.5L; the 2.0L differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "O0LCUU35tWg",
+      "title": "How to Replace Cabin Air Filter 2014-2023 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 7270,
+      "duration_s": 213,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oZDPl_L4SeA",
+      "title": "How to Replace Front Wiper Blades 2014-2023 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 1923,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2014-2017)",
+       "spec": "29 in (735 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2014-2017)",
+       "spec": "29 in (735 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2018-2023)",
+       "spec": "28 in (700 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2018-2023)",
+       "spec": "28 in (700 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "29 inch 28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "KirfPnvK15k",
+      "title": "How to Replace Battery 2014-2023 Ford Transit Connect 2.5L L4",
+      "channel": "TRQ",
+      "views": 6982,
+      "duration_s": 610,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": "Shown on the 2.5L.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:10 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (standard)",
+       "spec": "Group 40R",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Battery (2.0L heavy duty, 2019-2023)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 40R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "560MYn3rXWw",
+      "title": "How to Replace Front Brakes 2014-2023 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 4004,
+      "duration_s": 554,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "cNasv5RiUm8",
+      "title": "How to Replace Spark Plugs 2014-2023 Ford Transit Connect 2.5L L4",
+      "channel": "TRQ",
+      "views": 1566,
+      "duration_s": 209,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": "Shown on the 2.5L; the 2.0L and 1.6L differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Ford AYFS-32Y-RX",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-32Y-RX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "cQvOV7SmoBU",
+      "title": "2014 - 2018 Ford Transit connect DIY headlight bulb replacement",
+      "channel": "The Bravo Connection",
+      "views": 162983,
+      "duration_s": 306,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OJsvbnRgCz4",
+      "title": "How to Change Oil 2014-2023 Ford Transit Connect",
+      "channel": "TRQ",
+      "views": 2691,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (2.0L and 2.5L)",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "1.6L and 2.0L GDI plugs",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

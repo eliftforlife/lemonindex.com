@@ -1,0 +1,966 @@
+{
+ "model": "chevrolet-blazer",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Blazer air filter 19259086",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Blazer cabin filter 52475278",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Blazer wiper blades",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 Blazer spark plug 12681664",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 Blazer headlight bulbs",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2000 Blazer oil filter 19210286",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-blazer-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V4": {
+     "title": "Donovan Swanson: Changing the battery on the 2002 Chevy blazer",
+     "url": "https://www.youtube.com/watch?v=9U4oCObFyt8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs 96-05 Chevy Blazer S10",
+     "url": "https://www.youtube.com/watch?v=_pHjATMUfUA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 98-05 Chevy Blazer S10",
+     "url": "https://www.youtube.com/watch?v=4QOpoNyM4_A",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 98-04  Blazer Jimmy Bravad0 all 4.3l oil change",
+     "url": "https://www.youtube.com/watch?v=GviF3KVjw2I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.3L)",
+       "spec": "GM 19259086",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "19259086 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 52475278",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "52475278 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade",
+       "spec": "GM 15757007",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "GM 15010221",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "9U4oCObFyt8",
+      "title": "Changing the battery on the 2002 Chevy blazer",
+      "channel": "Donovan Swanson",
+      "views": 1734,
+      "duration_s": 218,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:38 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_pHjATMUfUA",
+      "title": "How to Replace Spark Plugs 96-05 Chevy Blazer S10",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 535546,
+      "duration_s": 622,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:22 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.3L V6, six needed)",
+       "spec": "GM 12681664",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4QOpoNyM4_A",
+      "title": "How to Replace Headlights 98-05 Chevy Blazer S10",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 246345,
+      "duration_s": 371,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:11 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "GviF3KVjw2I",
+      "title": "98-04  Blazer Jimmy Bravad0 all 4.3l oil change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 400,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.3L)",
+       "spec": "GM 19210286",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "19210286 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2019 Blazer air filter 23321606",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2019 Blazer cabin filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2019 Blazer wiper blades",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2019 Blazer spark plugs",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2019 Blazer headlamp bulb 13587843",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2019 Blazer oil filters",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-blazer-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Cory's DIY Auto: 2021 Chevy Blazer RS 3.6L air filter change",
+     "url": "https://www.youtube.com/watch?v=d2eMlV-eR7k",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2019 - 2021 Chevy Blazer Cabin Air filter - How To Change Remove Replace - A/C AC Filter Location",
+     "url": "https://www.youtube.com/watch?v=oN__pRMijaw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cory's DIY Auto: 2021 Chevy Blazer wiper blade change",
+     "url": "https://www.youtube.com/watch?v=ZGSLO5vLMWQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Pickle's Garage: Replacing Battery in 2019-2026 Chevy Blazer 3.6L V6 LGX Engine",
+     "url": "https://www.youtube.com/watch?v=szOwcE-mtMk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FriesianCo: 2019-2026 Chevrolet BLAZER Brake service mode /Brake pads replacement",
+     "url": "https://www.youtube.com/watch?v=BmliU_weTb4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Ron Irwin: How To Replace Spark Plugs and Coil Packs | 2021 Chevy Blazer",
+     "url": "https://www.youtube.com/watch?v=7YOLzo28fgc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Ron Irwin: How to: Replace a Headlight Bulb | 2021 Chevy Blazer RS",
+     "url": "https://www.youtube.com/watch?v=ZVItqZfdDE0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The Snyds: 2019-2024 Chevy Blazer Oil Change (In depth How to)",
+     "url": "https://www.youtube.com/watch?v=wflDhEk28ek",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "d2eMlV-eR7k",
+      "title": "2021 Chevy Blazer RS 3.6L air filter change",
+      "channel": "Cory's DIY Auto",
+      "views": 17379,
+      "duration_s": 397,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:37 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L, 2.5L, 3.6L)",
+       "spec": "GM 23321606",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23321606 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Gas engines only; the Blazer EV has none."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "oN__pRMijaw",
+      "title": "2019 - 2021 Chevy Blazer Cabin Air filter - How To Change Remove Replace - A/C AC Filter Location",
+      "channel": "PYR Automotive ",
+      "views": 67732,
+      "duration_s": 145,
+      "upload": null,
+      "match": "title says 2019-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZGSLO5vLMWQ",
+      "title": "2021 Chevy Blazer wiper blade change",
+      "channel": "Cory's DIY Auto",
+      "views": 34990,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade",
+       "spec": "GM 84574892",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "GM 84215609",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "szOwcE-mtMk",
+      "title": "Replacing Battery in 2019-2026 Chevy Blazer 3.6L V6 LGX Engine",
+      "channel": "Pickle's Garage",
+      "views": 33719,
+      "duration_s": 583,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:43 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "BmliU_weTb4",
+      "title": "2019-2026 Chevrolet BLAZER Brake service mode /Brake pads replacement",
+      "channel": "FriesianCo",
+      "views": 15764,
+      "duration_s": 486,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "7YOLzo28fgc",
+      "title": "How To Replace Spark Plugs and Coil Packs | 2021 Chevy Blazer",
+      "channel": "Ron Irwin",
+      "views": 8264,
+      "duration_s": 1746,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 29:06 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.6L V6)",
+       "spec": "GM 12646780",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "GM 12680074",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12646780 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only; the Blazer EV has none. The 2.0L turbo uses a different plug."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZVItqZfdDE0",
+      "title": "How to: Replace a Headlight Bulb | 2021 Chevy Blazer RS",
+      "channel": "Ron Irwin",
+      "views": 26548,
+      "duration_s": 851,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:11 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb (halogen trims)",
+       "spec": "GM 13587843",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wflDhEk28ek",
+      "title": "2019-2024 Chevy Blazer Oil Change (In depth How to)",
+      "channel": "The Snyds",
+      "views": 81120,
+      "duration_s": 982,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:22 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "GM 12742682",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "GM 25206377",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12742682 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas engines only; the Blazer EV has none. The 2.0L turbo may use a different filter."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2.0L turbo plug",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}
