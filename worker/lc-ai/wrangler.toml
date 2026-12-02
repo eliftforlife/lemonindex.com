@@ -1,0 +1,19 @@
+# lemon-lc-ai Worker (12-02, Listing Check). The ONLY place the Anthropic API key lives. No public URL on purpose: workers_dev and
+# preview URLs are off and there are no routes, so nothing on the internet can call it. lemon-store reaches it through its service
+# binding LC_AI (worker/store/wrangler.toml). Model, prompt, max_tokens, timeout and a $100/month spend cap are fixed in ai_worker.js.
+# Deploy: npm ci, then `npx wrangler deploy` from this folder. Schema: `npx wrangler d1 execute lemon-lc-ai --remote --file schema.sql`.
+# Secret (wrangler secret put, piped from a file, never in this file or a log): ANTHROPIC_API_KEY.
+name = "lemon-lc-ai"
+main = "ai_worker.js"
+compatibility_date = "2026-11-03"
+workers_dev = false
+preview_urls = false
+keep_vars = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lemon-lc-ai"
+database_id = "d28b99f8-9c1b-42b4-9849-d41d24d8575f"   # created 12-02: the spend counter only
+
+[observability]
+enabled = true

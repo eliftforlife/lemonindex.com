@@ -21,6 +21,9 @@
 //   POST /answer {gen, s}              (Bearer)  -> step 10 "Your answer": the offer engine (engine.js, private) runs HERE, never in the page
 //   GET  /progress?gen= | PUT /progress {gen, data} (Bearer)
 //   POST /account/delete {confirm}     (Bearer)  -> {ok}: deletes the account, its sessions and progress
+//   GET  /lc/me                        (Bearer)  -> {free, credits, total, paused, rotate?}: 12-02 Listing Check (listing.js): free checks left (5 per account, once), prepaid left
+//   POST /lc/check {text}              (Bearer)  -> the check: free checks first, then prepaid ones; nothing is used when we have no data for the car
+//   POST /lc/buy                       (Bearer)  -> {url}: Stripe Checkout for a 20-check pack ($5, inline price; credited ONLY by the webhook)
 //   POST /webhook                      (Stripe, signed) -> the ONLY place a purchase is granted or revoked (paid / async paid / refund / dispute)
 //   GET  /goal                         (public)  -> {month: 'YYYY-MM', raised: whole dollars, n}: this month's donations (+ renewals from the site's
 //                                                  goal file; this key never reads invoices),
@@ -31,6 +34,7 @@
 // Secrets (wrangler secret put; never in code or logs): STRIPE_SECRET_KEY (restricted: Checkout Sessions write only), STRIPE_WEBHOOK_SECRET,
 // TOKEN_KEY (32+ chars, peppers the hashes), RESEND_KEY, TURNSTILE_SECRET. Vars: wrangler.toml. Local only (.dev.vars): DEV_MODE, DEV_ORIGIN.
 import { disposable } from './disposable.js';
+import { runCheck, LcError, LC } from './listing.js';
 
 export const SITE = 'https://lemonindex.com';
 const MIN = 60, HOUR = 3600, DAY = 86400;
@@ -292,7 +296,8 @@ async function sendMail(env, to, m) {
 }
 
 // ---- Stripe Checkout
-const PRICES = env => ({ one: { price: env.PRICE_ONE, cents: Number(env.AMOUNT_ONE || 799) }, all: { price: env.PRICE_ALL, cents: Number(env.AMOUNT_ALL || 1999) } });
+const PRICES = env => ({ one: { price: env.PRICE_ONE, cents: Number(env.AMOUNT_ONE || 799) }, all: { price: env.PRICE_ALL, cents: Number(env.AMOUNT_ALL || 1999) },
+  lc20: { price: null, cents: LC.PACK_CENTS } });   // 12-02 Listing Check pack: an inline price (the store's key can't create Products); the webhook checks the amount
 async function checkout(env, s, item, gen) {
   const P = PRICES(env)[item];
   if (!P || !/^price_[A-Za-z0-9]{8,64}$/.test(P.price || '')) return { error: 'price-not-configured', status: 503 };
@@ -558,12 +563,108 @@ async function route(ctx) {
     await env.DB.prepare('INSERT INTO progress (uid, gen, data, updated) VALUES (?, ?, ?, ?) ON CONFLICT(uid, gen) DO UPDATE SET data = excluded.data, updated = excluded.updated').bind(s.uid, b.gen, data, t).run();
     return json(ctx, { ok: true, updated: t });
   }
+  if (p.startsWith('/lc/')) return await lcRoute(ctx, s, ip);
   if (m === 'POST' && p === '/account/delete') {
     const b = await body(req);
     if (!b || typeof b.confirm !== 'string' || b.confirm.trim().toLowerCase() !== s.email) return json(ctx, { error: 'confirm' }, 400);
     await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM progress WHERE uid = ?').bind(s.uid),
-      env.DB.prepare('DELETE FROM free_devices WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(s.uid)]);
+      env.DB.prepare('DELETE FROM free_devices WHERE uid = ?').bind(s.uid),
+      env.DB.prepare('DELETE FROM lc_paid WHERE uid = ?').bind(s.uid), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(s.uid)]);
     return json(ctx, { ok: true });            // purchases keep only Stripe ids (for refunds and disputes); the free tombstone is a peppered hash
+  }
+  return json(ctx, { error: 'not-found' }, 404);
+}
+
+// ---- 12-02 Listing Check (listing.js): signed-in only (Elijah 12-02). Every account gets 5 free checks, once (no refill), then prepaid checks:
+// 20 per active 'lc20' purchase (written only by the signed webhook, so a pack can't be credited twice: purchases.session_id is the key)
+// minus lc_paid.used; packs can be bought again and again. Free checks go first. The free count is keyed by a peppered hash of the
+// inbox (freeKey, like the free checklist's tombstone), so deleting the account and signing up again doesn't give 5 more.
+// A check is taken BEFORE the Claude call. It is given back only when nothing was billed (429 / 5xx / connection error, no data for the
+// car) and at most LC_BACK_DAY times per account per day; a billed failure (refusal, cut-off or bad output, timeout) keeps the check and
+// books its cost (12-02 security review: no free retry loop).
+// Spend: lc_spend rows ('m:<YYYY-MM>:free|paid', 'd:<YYYY-MM-DD>:free|paid'), micro-dollars, estimated from the response's token counts.
+// Free checks stop when this month's free spend passes $20 (or today's passes $4, so a burst of sign-ups can't use the month in a day);
+// prepaid checks always run. D1 reads per check: a handful of primary-key / indexed lookups (memory d1-read-limit), no scans.
+const LC_FREE_N = 5, LC_FREE_MONTH = 20e6, LC_FREE_DAY = 4e6;     // micro-dollars
+const LC_ALL_MONTH = 100e6, LC_BACK_DAY = 5;                        // runaway guard on ALL checks (paid too); give-backs per account per day
+const lcDay = () => new Date(Date.now()).toISOString().slice(0, 10);
+const LC_PACKS = "SELECT COUNT(*) FROM purchases WHERE uid = ?1 AND item = 'lc20' AND status = 'active'";
+const lcKey = (env, s) => pep(env, 'lcfree:' + freeKey(s.email));
+async function lcState(env, s) {
+  const d = lcDay(), m = d.slice(0, 7), k = await lcKey(env, s);
+  const [pk, used, fr, sm, sd, sp] = await Promise.all([env.DB.prepare(`SELECT (${LC_PACKS}) AS k`).bind(s.uid).first(), env.DB.prepare('SELECT used FROM lc_paid WHERE uid = ?').bind(s.uid).first(),
+    env.DB.prepare('SELECT used FROM lc_free WHERE k = ?').bind(k).first(),
+    env.DB.prepare('SELECT micro FROM lc_spend WHERE p = ?').bind(`m:${m}:free`).first(), env.DB.prepare('SELECT micro FROM lc_spend WHERE p = ?').bind(`d:${d}:free`).first(),
+    env.DB.prepare('SELECT micro FROM lc_spend WHERE p = ?').bind(`m:${m}:paid`).first()]);
+  const fm = (sm && sm.micro) || 0, all = fm + ((sp && sp.micro) || 0);
+  const capM = fm >= LC_FREE_MONTH, capD = ((sd && sd.micro) || 0) >= LC_FREE_DAY, capAll = all >= LC_ALL_MONTH;
+  const freeLeft = Math.max(0, LC_FREE_N - ((fr && fr.used) || 0)), credits = Math.max(0, ((pk && pk.k) || 0) * LC.PACK - ((used && used.used) || 0));
+  return { k, free: capM || capD || capAll ? 0 : freeLeft, freeLeft, credits, capAll,
+    paused: capAll ? 'all' : freeLeft && (capM || capD) ? (capM ? 'month' : 'day') : null };
+}
+const lcLeft = st => ({ free: st.free, credits: st.credits, total: st.free + st.credits, paused: st.paused });
+async function lcTake(env, s, st) {                   // 'free' | 'paid' | null, atomic in D1 (two tabs can't both spend the last check)
+  if (st.free > 0) {
+    const r = await env.DB.prepare(`INSERT INTO lc_free (k, used, at) VALUES (?1, 1, ?2) ON CONFLICT(k) DO UPDATE SET used = used + 1, at = excluded.at
+        WHERE lc_free.used < ${LC_FREE_N} RETURNING used`).bind(st.k, now()).first();
+    if (r) return 'free';
+  }
+  const r = await env.DB.prepare(`INSERT INTO lc_paid (uid, used) SELECT ?1, 1 WHERE (${LC_PACKS}) > 0
+      ON CONFLICT(uid) DO UPDATE SET used = used + 1 WHERE lc_paid.used < ${LC.PACK} * (${LC_PACKS}) RETURNING used`).bind(s.uid).first();
+  return r ? 'paid' : null;
+}
+async function lcGiveBack(env, s, st, kind) {
+  if (await limited(env, 'lcb|' + s.uid, LC_BACK_DAY, DAY)) return false;   // past today's give-backs: the check stays used
+  if (kind === 'free') await env.DB.prepare('UPDATE lc_free SET used = used - 1 WHERE k = ? AND used > 0').bind(st.k).run();
+  else if (kind === 'paid') await env.DB.prepare('UPDATE lc_paid SET used = used - 1 WHERE uid = ? AND used > 0').bind(s.uid).run();
+  return true;
+}
+async function lcSpend(env, kind, usd) {
+  const micro = Math.max(1, Math.round(usd * 1e6)), d = lcDay();
+  const q = 'INSERT INTO lc_spend (p, micro, n) VALUES (?, ?, 1) ON CONFLICT(p) DO UPDATE SET micro = micro + excluded.micro, n = n + 1';
+  await env.DB.batch([env.DB.prepare(q).bind(`m:${d.slice(0, 7)}:${kind}`, micro), env.DB.prepare(q).bind(`d:${d}:${kind}`, micro)]);
+}
+async function lcRoute(ctx, s, ip) {
+  const { req, env, url } = ctx, p = url.pathname, m = req.method;
+  if (m === 'GET' && p === '/lc/me') {
+    const out = lcLeft(await lcState(env, s)), r = await rotate(env, s);
+    if (r) out.rotate = r;
+    return json(ctx, out);
+  }
+  if (m === 'POST' && p === '/lc/buy') {
+    if (await limited(env, 'co|' + ip, 10, HOUR) || await limited(env, 'cou|' + s.uid, 10, HOUR)) return json(ctx, { error: 'busy' }, 429);
+    if (!env.STRIPE_SECRET_KEY) return json(ctx, { error: 'not-configured' }, 503);
+    const meta = { site: 'lemon-store', item: 'lc20', gen: '', uid: s.uid };
+    const cs = await stripe(env, 'POST', 'checkout/sessions', { mode: 'payment', customer_email: s.email, client_reference_id: s.uid, metadata: meta,
+      line_items: [{ quantity: 1, price_data: { currency: 'usd', unit_amount: LC.PACK_CENTS, product_data: { name: 'Lemon Index Listing Checks, 20 pack', description: '20 listing checks on lemonindex.com. Unused checks never expire.' } } }],
+      payment_intent_data: { metadata: meta, receipt_email: s.email }, submit_type: 'pay',
+      success_url: `${SITE}/listing-check/?paid=1`, cancel_url: `${SITE}/listing-check/` });
+    return json(ctx, { url: cs.url });
+  }
+  if (m === 'POST' && p === '/lc/check') {
+    const b = await body(req, 9000); if (!b || typeof b.text !== 'string') return json(ctx, { error: 'bad' }, 400);
+    const text = b.text.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, ' ').trim();
+    if (text.length < LC.MIN_IN) return json(ctx, { error: 'short' }, 400);
+    if (text.length > LC.MAX_IN) return json(ctx, { error: 'long', max: LC.MAX_IN }, 413);
+    if (await limited(env, 'lcu|' + s.uid, 30, HOUR) || await limited(env, 'lci|' + ip, 60, DAY)) return json(ctx, { error: 'busy' }, 429);
+    if (!env.LC_AI) return json(ctx, { error: 'not-configured' }, 503);           // the AI Worker binding (worker/lc-ai); this Worker never holds the API key
+    const st = await lcState(env, s);
+    if (st.capAll) { console.log('lc: ALL-checks monthly cap reached'); return json(ctx, { error: 'paused', left: lcLeft(st) }, 402); }
+    if (!st.free && !st.credits) return json(ctx, { error: st.paused ? 'paused' : 'none', left: lcLeft(st) }, 402);
+    const kind = await lcTake(env, s, st);
+    if (!kind) return json(ctx, { error: 'none', left: lcLeft(await lcState(env, s)) }, 402);
+    let out;
+    try { out = await runCheck(env, text); }
+    catch (e) {
+      const back = e && e.billed ? false : await lcGiveBack(env, s, st, kind);   // billed (refusal, cut, format, timeout): the check is used
+      if (e && e.cost) await lcSpend(env, kind, e.cost);
+      if (e instanceof LcError) return json(ctx, { error: e.code, used: back ? null : kind, left: lcLeft(await lcState(env, s)) }, e.status);
+      throw e;
+    }
+    if (out.kind === 'nodata') await lcGiveBack(env, s, st, kind);
+    else { await lcSpend(env, kind, out.cost); console.log('lc: check', kind, out.usage.model, out.usage.in, out.usage.out, out.cost.toFixed(4), out.unverified.length); }
+    const { cost, usage, unverified, ...pub } = out;
+    return json(ctx, { ...pub, used: out.kind === 'ok' ? kind : null, left: lcLeft(await lcState(env, s)) });
   }
   return json(ctx, { error: 'not-found' }, 404);
 }
@@ -602,7 +703,11 @@ async function webhook(req, env) {
   const o = (ev.data && ev.data.object) || {}, at = Number(ev.created) || now();
   let st = [];
   if (ev.type === 'checkout.session.completed' || ev.type === 'checkout.session.async_payment_succeeded') st = grantStmts(env, o, at);
-  else if (ev.type === 'charge.refunded') { if (o.refunded === true) st = stateStmts(env, idOf(o.payment_intent), 'refunded', at); }   // full refunds only
+  else if (ev.type === 'charge.refunded') {
+    if (o.refunded === true) st = stateStmts(env, idOf(o.payment_intent), 'refunded', at);   // full refunds
+    else if (o.amount_refunded > 0 && idOf(o.payment_intent))   // 12-02: a partial refund of a listing-check pack ("refund my unused checks") takes that pack's checks away
+      st = [env.DB.prepare("UPDATE purchases SET status = 'refunded', updated = ?1, ev_at = ?2 WHERE payment_intent = ?3 AND item = 'lc20'").bind(now(), at, idOf(o.payment_intent))];
+  }
   else if (ev.type === 'charge.dispute.created') st = stateStmts(env, idOf(o.payment_intent), 'disputed', at);
   else if (ev.type === 'charge.dispute.closed') {
     if (o.status === 'won' || o.status === 'warning_closed') st = stateStmts(env, idOf(o.payment_intent), 'active', at, 'disputed');   // back on only if the dispute took it

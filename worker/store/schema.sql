@@ -34,3 +34,10 @@ CREATE TABLE IF NOT EXISTS progress (uid TEXT NOT NULL, gen TEXT NOT NULL, data 
 -- rate-limit counters for windows longer than the Rate Limiting binding's 60 s (k = hash of key + window)
 CREATE TABLE IF NOT EXISTS hits (k TEXT PRIMARY KEY, n INTEGER NOT NULL, exp INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS hits_exp ON hits (exp);
+-- 12-02 Listing Check (listing.js; routes /lc/* in store_lib.js). Signed-in accounts only. lc_free: 5 free checks per inbox, once (k = peppered
+-- hash of the free key, kept when the account is deleted, like free_used). lc_paid: prepaid checks used (20 per active 'lc20' purchase).
+-- lc_spend: the API spend estimate in micro-dollars per month / day and kind ('m:2026-12:free', 'd:2026-12-02:paid'); free checks stop at
+-- the caps in store_lib.js, paid ones always run.
+CREATE TABLE IF NOT EXISTS lc_free (k TEXT PRIMARY KEY, used INTEGER NOT NULL, at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS lc_paid (uid TEXT PRIMARY KEY, used INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS lc_spend (p TEXT PRIMARY KEY, micro INTEGER NOT NULL, n INTEGER NOT NULL);

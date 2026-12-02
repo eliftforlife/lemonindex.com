@@ -52,5 +52,11 @@ namespace_id = "1127"
   limit = 10
   period = 60
 
+# 12-02 Listing Check: the Claude call runs in the lemon-lc-ai Worker (worker/lc-ai), the only place the API key lives. It has no URL;
+# this binding is the only way to reach it. This Worker never holds the key.
+[[services]]
+binding = "LC_AI"
+service = "lemon-lc-ai"
+
 [observability]
 enabled = true

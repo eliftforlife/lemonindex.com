@@ -1,0 +1,9 @@
+{
+  "name": "lemon-lc-ai",
+  "private": true,
+  "type": "module",
+  "description": "lemon-lc-ai Worker (Listing Check): the only place the Anthropic key lives. No public URL; reached only through lemon-store's LC_AI service binding. Deploy: npm ci, then npx wrangler deploy (see wrangler.toml).",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0"
+  }
+}
