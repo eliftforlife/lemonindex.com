@@ -1,0 +1,1999 @@
+{
+ "model": "chevrolet-equinox",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2005 Equinox air filter 22676970",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-equinox-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2005 Equinox cabin air filter 19210362",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-equinox-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2009 Equinox cabin air filter 15781507",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-equinox-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Equinox battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Equinox wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2005 Equinox spark plug 12681664",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2009 Equinox spark plug 19300872",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Chevrolet Equinox bulb size",
+     "url": "https://autofiles.com/bulb-size/chevrolet/equinox/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2005 Equinox oil filter 12731175",
+     "url": "https://www.gmpartsgiant.com/oem-2005-chevrolet-equinox-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "GMPartsGiant: 2009 Equinox oil filter 12690386",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-equinox-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 05-09 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=h1BJ9riZEZM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Cabin Air Filter 05-09 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=0qQIzPJVqoM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Windshield Wiper Blades 05-09 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=3xDFanaEPl0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 05-09 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=GeBZqhahScw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2005-2009 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=1hNcTfTnJP0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Alegría M ,: 2007 Chevy Equinox spark plug and wire replacement",
+     "url": "https://www.youtube.com/watch?v=znGGP6-HUaA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight 2005-2009 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=hj2akyrMDdo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Turbo231: 2008 Chevy Equinox Oil Change DIY/How to",
+     "url": "https://www.youtube.com/watch?v=7TE4gVhB4I0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "h1BJ9riZEZM",
+      "title": "How To Replace Engine Air Filter 05-09 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 66918,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 22676970",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22676970 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "0qQIzPJVqoM",
+      "title": "How To Replace Cabin Air Filter 05-09 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 157613,
+      "duration_s": 325,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2005-2008",
+       "spec": "GM 19210362",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2009",
+       "spec": "GM 15781507",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19210362 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "3xDFanaEPl0",
+      "title": "How to Replace Windshield Wiper Blades 05-09 Chevy Equinox",
+      "channel": "",
+      "views": 0,
+      "duration_s": 109,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:49 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "15 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GeBZqhahScw",
+      "title": "How to Replace Battery 05-09 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 152292,
+      "duration_s": 274,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:34 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2005-2006",
+       "spec": "Group 75",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2007-2009",
+       "spec": "Group H5 (47)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 75 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1hNcTfTnJP0",
+      "title": "How to Replace Front Brakes 2005-2009 Chevy Equinox",
+      "channel": "TRQ",
+      "views": 16668,
+      "duration_s": 303,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "znGGP6-HUaA",
+      "title": "2007 Chevy Equinox spark plug and wire replacement",
+      "channel": "Alegría M ,",
+      "views": 32717,
+      "duration_s": 719,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "The video shows a 2007 3.4L V6; match the plug to your engine.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.4L V6",
+       "spec": "GM 12681664",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.6L V6",
+       "spec": "GM 19542404",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hj2akyrMDdo",
+      "title": "How to Replace Headlight 2005-2009 Chevy Equinox",
+      "channel": "TRQ",
+      "views": 31341,
+      "duration_s": 354,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:54 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9007",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7TE4gVhB4I0",
+      "title": "2008 Chevy Equinox Oil Change DIY/How to",
+      "channel": "Turbo231",
+      "views": 10586,
+      "duration_s": 347,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.4L V6",
+       "spec": "GM 12731175",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.6L V6",
+       "spec": "GM 19433934",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "12731175 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2010,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2010 Equinox air filter 23335811",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-equinox-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2010 Equinox cabin air filter 20901295",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-equinox-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Chevrolet Equinox wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Equinox battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2010 Equinox spark plug 12681658",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2010 Equinox spark plug 12681660",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Chevrolet Equinox bulb size",
+     "url": "https://autofiles.com/bulb-size/chevrolet/equinox/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2010 Equinox oil filter 12605566",
+     "url": "https://www.gmpartsgiant.com/oem-2010-chevrolet-equinox-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2017 Equinox oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2017-chevrolet-equinox-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 10-17 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=rOXMNqLYF-M",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How To Replace Cabin Air Filter 2010-17 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=aschtnRESDE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Windshield Wipers 10-17 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=-R7JiDTjZk0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "John C RV: How to Replace a Battery 2010 to 2017 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=J8PG6pu3rto",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brake Pads & Rotors 10-17 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=iFMIr812SKI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-17 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=BZ2XvSRr9Xs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 10-17 Chevy Equinox",
+     "url": "https://www.youtube.com/watch?v=PJqvQaHgwxs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "John C RV: How to Change Oil and Filter Chevrolet Equinox 2.4 Liter 2010 to 2017 & Reset Oil Life Indicator",
+     "url": "https://www.youtube.com/watch?v=wzfvAzoVNsw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rOXMNqLYF-M",
+      "title": "How to Replace Air Filter 10-17 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 40214,
+      "duration_s": 202,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:22 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "GM 23335811",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23335811 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "aschtnRESDE",
+      "title": "How To Replace Cabin Air Filter 2010-17 Chevy Equinox",
+      "channel": "TRQ",
+      "views": 52294,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "GM 20901295",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "20901295 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "-R7JiDTjZk0",
+      "title": "How to Replace Front Windshield Wipers 10-17 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 164227,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "13 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "J8PG6pu3rto",
+      "title": "How to Replace a Battery 2010 to 2017 Chevrolet Equinox",
+      "channel": "John C RV",
+      "views": 298594,
+      "duration_s": 401,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:41 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48) or H5 (47); check the label on your old battery",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "iFMIr812SKI",
+      "title": "How to Replace Front Brake Pads & Rotors 10-17 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 246562,
+      "duration_s": 1434,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:54 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "BZ2XvSRr9Xs",
+      "title": "How to Replace Spark Plugs 2010-17 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 143706,
+      "duration_s": 294,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": "Match the plug to your engine; the 2.4L and V6 take different plugs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:54 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.4L",
+       "spec": "GM 12681658",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.0L and 3.6L V6",
+       "spec": "GM 12681660",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681658 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PJqvQaHgwxs",
+      "title": "How to Replace Headlight Bulbs 10-17 Chevy Equinox",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 236199,
+      "duration_s": 189,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:09 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wzfvAzoVNsw",
+      "title": "How to Change Oil and Filter Chevrolet Equinox 2.4 Liter 2010 to 2017 & Reset Oil Life Indicator",
+      "channel": "John C RV",
+      "views": 289488,
+      "duration_s": 331,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:31 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.4L",
+       "spec": "GM 12605566",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.0L and 3.6L V6, 2010",
+       "spec": "GM 19433934",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.0L and 3.6L V6, 2017",
+       "spec": "GM 12731742",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "12605566 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2018 Equinox air filter 84390002",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2018 Equinox cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2018 Equinox wiper blade 84574892",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Equinox wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Equinox battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2018 Equinox spark plug 12683541",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2018 Equinox spark plug 12681659",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Chevrolet Equinox bulb size",
+     "url": "https://autofiles.com/bulb-size/chevrolet/equinox/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2018 Equinox oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-equinox-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2018-2024 Chevrolet Equinox 1.5L L4",
+     "url": "https://www.youtube.com/watch?v=rB54hlxgbbk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Chevrolet Equinox (2018-2024)",
+     "url": "https://www.youtube.com/watch?v=lru9ot5CWVM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2018-2024 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=9sHHifzMrbU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2018-2024 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=_DQDFzyDh4E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2018-2024 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=rhWGxn3buPg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2018-2024 Chevrolet Equinox 1.5L L4",
+     "url": "https://www.youtube.com/watch?v=wJjNOVUZ8Jo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulbs 2018-2024 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=8t3tTyYz4dw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2018-2024 Chevrolet Equinox",
+     "url": "https://www.youtube.com/watch?v=Nk60-ykK8LU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rB54hlxgbbk",
+      "title": "How to Replace Air Filter 2018-2024 Chevrolet Equinox 1.5L L4",
+      "channel": "TRQ",
+      "views": 3949,
+      "duration_s": 211,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.5L and 2.0L)",
+       "spec": "GM 84390002",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84390002 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "lru9ot5CWVM",
+      "title": "How to Replace Cabin Air Filter - Chevrolet Equinox (2018-2024)",
+      "channel": "Virar Automotive",
+      "views": 7505,
+      "duration_s": 150,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9sHHifzMrbU",
+      "title": "How to Replace Wiper Blades 2018-2024 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 5402,
+      "duration_s": 78,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:18 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "_DQDFzyDh4E",
+      "title": "How to Replace Battery 2018-2024 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 10089,
+      "duration_s": 524,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:44 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48); AGM on 2021 and newer",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "rhWGxn3buPg",
+      "title": "How to Replace Front Brakes 2018-2024 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 14826,
+      "duration_s": 1087,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "wJjNOVUZ8Jo",
+      "title": "How to Replace Spark Plug 2018-2024 Chevrolet Equinox 1.5L L4",
+      "channel": "TRQ",
+      "views": 14447,
+      "duration_s": 491,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 1.5L",
+       "spec": "GM 12683541",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.0L",
+       "spec": "GM 12681659",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12683541 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 1.6L diesel has glow plugs, not spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "8t3tTyYz4dw",
+      "title": "How to Replace Headlight Bulbs 2018-2024 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 14260,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9012 or D3S; match your old bulb",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9012 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have the bulb built into the headlight assembly; check before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Nk60-ykK8LU",
+      "title": "How to Change Oil 2018-2024 Chevrolet Equinox",
+      "channel": "TRQ",
+      "views": 11055,
+      "duration_s": 270,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 1.5L and 2.0L",
+       "spec": "GM 25206377",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chevrolet Equinox battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Chevrolet Equinox wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-equinox",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "Filterheads: Chevrolet Equinox 2025 Cabin Air Filter Replacement | AQ1223C",
+     "url": "https://www.youtube.com/watch?v=EbC2hJlY_qY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CAR BATTERIES DIY : DIY 2025 Chevy equinox, how to take the battery out yourself, step by steps instructions ",
+     "url": "https://www.youtube.com/watch?v=VkAmS0Teb_M",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "RAD PERFORMANCE: Oil Change in Under 10 Minutes DIY 2025 Chevy Equinox Ecotec 1.5",
+     "url": "https://www.youtube.com/watch?v=nwnDpVJN6c4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "cabin-air-filter": {
+     "video": {
+      "id": "EbC2hJlY_qY",
+      "title": "Chevrolet Equinox 2025 Cabin Air Filter Replacement | AQ1223C",
+      "channel": "Filterheads",
+      "views": 10432,
+      "duration_s": 95,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VkAmS0Teb_M",
+      "title": "DIY 2025 Chevy equinox, how to take the battery out yourself, step by steps instructions ",
+      "channel": "CAR BATTERIES DIY ",
+      "views": 3551,
+      "duration_s": 1843,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 30:43 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, gas 1.5L",
+       "spec": "Group H6 (48), AGM",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The Equinox EV also has a 12-volt battery, but it is not covered here."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "nwnDpVJN6c4",
+      "title": "Oil Change in Under 10 Minutes DIY 2025 Chevy Equinox Ecotec 1.5",
+      "channel": "RAD PERFORMANCE",
+      "views": 9673,
+      "duration_s": 460,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas 1.5L only. The Equinox EV has no oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

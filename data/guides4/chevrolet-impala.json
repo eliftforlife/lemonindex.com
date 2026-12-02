@@ -1,0 +1,1740 @@
+{
+ "model": "chevrolet-impala",
+ "diy": {
+  "g8": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "A": {
+     "title": "GM Parts Giant: 2000 Chevrolet Impala air filter 15221217",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-impala-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "GM Parts Giant: 2000 Chevrolet Impala cabin air filter 84557894",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-impala-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "GM Parts Giant: 2000 Chevrolet Impala oil filter 12731175",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-impala-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "GM Parts Giant: 2000 Chevrolet Impala spark plug 12681664",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-impala-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "H": {
+     "title": "GM Parts Giant: 2000 Chevrolet Impala headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-impala-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Chevrolet Impala wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "B": {
+     "title": "AutoPadre: Chevrolet Impala battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter Chevy Impala 00-05",
+     "url": "https://www.youtube.com/watch?v=DfzuRRebOtM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2003 Chevrolet Impala | AQ1001",
+     "url": "https://www.youtube.com/watch?v=ptADvMadKRU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": 2005 Chevy Impala wiper assembly installation.",
+     "url": "https://www.youtube.com/watch?v=DsS8PZVHrpM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "NTNS: 2000-2005 Chevy Impala: Battery Replacement! EASY Roadside Removal & Installation (8th Generation)",
+     "url": "https://www.youtube.com/watch?v=bvtxcSPHgzQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Brake Kit 00-05 Chevy Impala",
+     "url": "https://www.youtube.com/watch?v=-VjSDTCOaRE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "brosolution: 2000–2005 Chevy Impala 3.8L & 3.4L Spark Plugs and Wires Replacement (Step-by-Step) #diy #mechanic ",
+     "url": "https://www.youtube.com/watch?v=l0_3muaklbE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Install Replace Headlight and bulb Chevy Impala 00-05 1AAuto.com",
+     "url": "https://www.youtube.com/watch?v=UIPIxTR7uA0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Change the Oil in 00-05 Chevy Impala 3.8L",
+     "url": "https://www.youtube.com/watch?v=De8k9W8uD3c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "DfzuRRebOtM",
+      "title": "How To Replace Engine Air Filter Chevy Impala 00-05",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 117090,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.4L and 3.8L)",
+       "spec": "GM 15221217",
+       "src": [
+        "A"
+       ]
+      }
+     ],
+     "ebay_q": "15221217 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ptADvMadKRU",
+      "title": "How to Replace Cabin Air Filter 2003 Chevrolet Impala | AQ1001",
+      "channel": "Filterheads",
+      "views": 209483,
+      "duration_s": 149,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:29 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 84557894",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "84557894 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "DsS8PZVHrpM",
+      "title": "2005 Chevy Impala wiper assembly installation.",
+      "channel": "",
+      "views": 0,
+      "duration_s": 62,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "bvtxcSPHgzQ",
+      "title": "2000-2005 Chevy Impala: Battery Replacement! EASY Roadside Removal & Installation (8th Generation)",
+      "channel": "NTNS",
+      "views": 11007,
+      "duration_s": 270,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:30 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 78 (34/78 on some)",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-VjSDTCOaRE",
+      "title": "How to Replace Brake Kit 00-05 Chevy Impala",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 190009,
+      "duration_s": 553,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:13 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "l0_3muaklbE",
+      "title": "2000–2005 Chevy Impala 3.8L & 3.4L Spark Plugs and Wires Replacement (Step-by-Step) #diy #mechanic ",
+      "channel": "brosolution",
+      "views": 88848,
+      "duration_s": 1088,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:08 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.4L and 3.8L)",
+       "spec": "GM 12681664",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "12681664 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "UIPIxTR7uA0",
+      "title": "How To Install Replace Headlight and bulb Chevy Impala 00-05 1AAuto.com",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 325423,
+      "duration_s": 407,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:47 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "H"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "De8k9W8uD3c",
+      "title": "How To Change the Oil in 00-05 Chevy Impala 3.8L",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 179478,
+      "duration_s": 434,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": "Shown on the 3.8L; the 3.4L is the same job.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.4L and 3.8L)",
+       "spec": "GM 12731175",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "12731175 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g9": {
+   "years": [
+    2006,
+    2013
+   ],
+   "sources": {
+    "A": {
+     "title": "GM Parts Giant: 2006 Chevrolet Impala air filter 10350737",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-impala-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "A3": {
+     "title": "GM Parts Giant: 2013 Chevrolet Impala air filter 20862288",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-impala-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "GM Parts Giant: 2006 Chevrolet Impala cabin air filter 84557894",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-impala-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "GM Parts Giant: 2006 Chevrolet Impala oil filter 12731179",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-impala-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "O3": {
+     "title": "GM Parts Giant: 2013 Chevrolet Impala oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-impala-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "GM Parts Giant: 2006 Chevrolet Impala spark plug 12681662",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-impala-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "P3": {
+     "title": "GM Parts Giant: 2013 Chevrolet Impala spark plug 12681660",
+     "url": "https://www.gmpartsgiant.com/oem-2013-chevrolet-impala-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "H": {
+     "title": "GM Parts Giant: 2006 Chevrolet Impala headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-impala-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Chevrolet Impala wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "B": {
+     "title": "AutoPadre: Chevrolet Impala battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 06-13 Chevy Impala V6",
+     "url": "https://www.youtube.com/watch?v=knG3BebgRPY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2006-2013 Chevrolet Impala",
+     "url": "https://www.youtube.com/watch?v=hF5vHr9dRXs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "OldGuyDIY: OldGuyDIY Icon Windshield Wiper Install 2013 Chevrolet Impala",
+     "url": "https://www.youtube.com/watch?v=kv_5sLQTrPI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Dead Battery 06-12 Chevy Impala",
+     "url": "https://www.youtube.com/watch?v=4dbyYRTUq1k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Front Brakes 06-12 Chevy Impala",
+     "url": "https://www.youtube.com/watch?v=YZM4hkD6vCY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2006-2013 Chevrolet Impala",
+     "url": "https://www.youtube.com/watch?v=FZgzWnWrrMw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2006-2013 Chevy Impala Head Light Bulb Replacement | EASY TO FOLLOW STEPS",
+     "url": "https://www.youtube.com/watch?v=VO3Swwot1Do",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2006-2013 Chevrolet Impala",
+     "url": "https://www.youtube.com/watch?v=r7zi6dBVlYE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "knG3BebgRPY",
+      "title": "How To Replace Engine Air Filter 06-13 Chevy Impala V6",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 102187,
+      "duration_s": 151,
+      "upload": null,
+      "match": "title says 2006-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L, 3.9L and 5.3L)",
+       "spec": "GM 10350737",
+       "src": [
+        "A"
+       ]
+      },
+      {
+       "p": "Air filter element assembly (3.6L)",
+       "spec": "GM 20862288",
+       "src": [
+        "A3"
+       ]
+      }
+     ],
+     "ebay_q": "10350737 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hF5vHr9dRXs",
+      "title": "How to Replace Cabin Air Filter 2006-2013 Chevrolet Impala",
+      "channel": "TRQ",
+      "views": 80969,
+      "duration_s": 358,
+      "upload": null,
+      "match": "title says 2006-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:58 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 84557894",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "84557894 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "kv_5sLQTrPI",
+      "title": "OldGuyDIY Icon Windshield Wiper Install 2013 Chevrolet Impala",
+      "channel": "OldGuyDIY",
+      "views": 1186,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2006-2010)",
+       "spec": "22 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2011-2013)",
+       "spec": "21 in",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "4dbyYRTUq1k",
+      "title": "How To Replace Dead Battery 06-12 Chevy Impala",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 283509,
+      "duration_s": 266,
+      "upload": null,
+      "match": "title says 2006-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:26 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 34",
+       "src": [
+        "B"
+       ]
+      },
+      {
+       "p": "Battery, 2006-2007 SS and some 2008-2009",
+       "spec": "Group 85",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group 34 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YZM4hkD6vCY",
+      "title": "How To Replace Front Brakes 06-12 Chevy Impala",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 169065,
+      "duration_s": 405,
+      "upload": null,
+      "match": "title says 2006-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:45 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FZgzWnWrrMw",
+      "title": "How to Replace Spark Plug 2006-2013 Chevrolet Impala",
+      "channel": "TRQ",
+      "views": 102026,
+      "duration_s": 805,
+      "upload": null,
+      "match": "title says 2006-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:25 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L and 3.9L)",
+       "spec": "GM 12681662",
+       "src": [
+        "P"
+       ]
+      },
+      {
+       "p": "Spark plug (3.6L)",
+       "spec": "GM 12681660",
+       "src": [
+        "P3"
+       ]
+      }
+     ],
+     "ebay_q": "12681662 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "VO3Swwot1Do",
+      "title": "2006-2013 Chevy Impala Head Light Bulb Replacement | EASY TO FOLLOW STEPS",
+      "channel": "",
+      "views": 0,
+      "duration_s": 265,
+      "upload": null,
+      "match": "title says 2006-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "H"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 10351666",
+       "src": [
+        "H"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "r7zi6dBVlYE",
+      "title": "How to Change Oil 2006-2013 Chevrolet Impala",
+      "channel": "TRQ",
+      "views": 43212,
+      "duration_s": 613,
+      "upload": null,
+      "match": "title says 2006-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:13 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L and 3.9L)",
+       "spec": "GM 12731179",
+       "src": [
+        "O"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "GM 12731742",
+       "src": [
+        "O3"
+       ]
+      },
+      {
+       "p": "Oil filter (5.3L SS)",
+       "spec": "GM 12731172",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "12731179 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "5.3L plug fit",
+     "why": "only a 2006 listing"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g10": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "A": {
+     "title": "GM Parts Giant: 2014 Chevrolet Impala air filter 22753242",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-impala-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "GM Parts Giant: 2014 Chevrolet Impala cabin air filter 13356914",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-impala-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "GM Parts Giant: 2014 Chevrolet Impala oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-impala-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "GM Parts Giant: 2014 Chevrolet Impala spark plug 12681660",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-impala-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "H": {
+     "title": "GM Parts Giant: 2014 Chevrolet Impala headlight bulb 13587719",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-impala-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Chevrolet Impala wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "B": {
+     "title": "AutoPadre: Chevrolet Impala battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-impala",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": 2014-2020 Chevy Impala Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=qEGdrC2LumY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2014 Chevrolet Impala | AQ1223C",
+     "url": "https://www.youtube.com/watch?v=HJaxqY2rKBo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How To Replace the Windshield Wiper Blades On A 2014-2020 Chevy Impala 10th Gen LS LT LTZ Premier",
+     "url": "https://www.youtube.com/watch?v=77HZN6mzyog",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "WorkingWithWimberley: Chevy Impala Battery Replacement & Installation 2014-2020 3.6L V6 2.5L ECOTEC LS LT LTZ Premier",
+     "url": "https://www.youtube.com/watch?v=HLeLGLcAWN8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WorkingWithWimberley: Chevy Impala Front Brake Pad & Rotor Replacement 2014-2019 3.6L VVT V6 2.5L ECOTEC LS LT LTZ Premier",
+     "url": "https://www.youtube.com/watch?v=O2ntrrlIfZM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "D.A.C Auto Repair: 2014-2019 chevy Impala LT  v6  how to replace the spark plug",
+     "url": "https://www.youtube.com/watch?v=EZ3IttXrXLk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Flashback502: Chevy Impala Headlight Change-2014 to 2020",
+     "url": "https://www.youtube.com/watch?v=yIs9oDhmNUM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "WorkingWithWimberley: How To Change the Oil in a 2014-2020 Chevy Impala 3.6L V6 2.5L ECOTEC LT LTZ Premier Oil Reset",
+     "url": "https://www.youtube.com/watch?v=tzkQJH8CNMg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "qEGdrC2LumY",
+      "title": "2014-2020 Chevy Impala Engine Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 199,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:19 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L)",
+       "spec": "GM 22753242 (now 19542263)",
+       "src": [
+        "A"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "GM 20972654",
+       "src": [
+        "A"
+       ]
+      }
+     ],
+     "ebay_q": "22753242 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "HJaxqY2rKBo",
+      "title": "How to Replace Cabin Air Filter 2014 Chevrolet Impala | AQ1223C",
+      "channel": "Filterheads",
+      "views": 80931,
+      "duration_s": 269,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:29 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13356914 or 13508023",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "13356914 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "77HZN6mzyog",
+      "title": "How To Replace the Windshield Wiper Blades On A 2014-2020 Chevy Impala 10th Gen LS LT LTZ Premier",
+      "channel": "",
+      "views": 0,
+      "duration_s": 158,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2014-2016)",
+       "spec": "22 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2014-2016)",
+       "spec": "21 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2017-2019)",
+       "spec": "24 in",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2017-2019)",
+       "spec": "19 in",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "HLeLGLcAWN8",
+      "title": "Chevy Impala Battery Replacement & Installation 2014-2020 3.6L V6 2.5L ECOTEC LS LT LTZ Premier",
+      "channel": "WorkingWithWimberley",
+      "views": 195314,
+      "duration_s": 346,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "B"
+       ]
+      },
+      {
+       "p": "Battery, Start/Stop models",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Impala Limited 2014-2016 uses a Group 34."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "O2ntrrlIfZM",
+      "title": "Chevy Impala Front Brake Pad & Rotor Replacement 2014-2019 3.6L VVT V6 2.5L ECOTEC LS LT LTZ Premier",
+      "channel": "WorkingWithWimberley",
+      "views": 62469,
+      "duration_s": 346,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "EZ3IttXrXLk",
+      "title": "2014-2019 chevy Impala LT  v6  how to replace the spark plug",
+      "channel": "D.A.C Auto Repair",
+      "views": 45922,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": "Shown on the 3.6L; the 2.5L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.6L)",
+       "spec": "GM 12681660",
+       "src": [
+        "P"
+       ]
+      },
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "GM 12680074",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "12681660 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "yIs9oDhmNUM",
+      "title": "Chevy Impala Headlight Change-2014 to 2020",
+      "channel": "Flashback502",
+      "views": 203170,
+      "duration_s": 141,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:21 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlamp bulb",
+       "spec": "GM 13587719",
+       "src": [
+        "H"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have HID headlights; those are a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tzkQJH8CNMg",
+      "title": "How To Change the Oil in a 2014-2020 Chevy Impala 3.6L V6 2.5L ECOTEC LT LTZ Premier Oil Reset",
+      "channel": "WorkingWithWimberley",
+      "views": 116226,
+      "duration_s": 386,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:26 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "GM 12731742",
+       "src": [
+        "O"
+       ]
+      },
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "GM 25206377",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

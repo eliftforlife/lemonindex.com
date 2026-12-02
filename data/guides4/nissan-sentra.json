@@ -1,0 +1,2305 @@
+{
+ "model": "nissan-sentra",
+ "diy": {
+  "g5": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "A2000": {
+     "title": "NissanPartsDeal: 2000 Sentra air filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-sentra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "W2000": {
+     "title": "NissanPartsDeal: 2000 Sentra wiper blade",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-sentra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "K2000": {
+     "title": "NissanPartsDeal: 2000 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "K2006": {
+     "title": "NissanPartsDeal: 2006 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2006-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S2000": {
+     "title": "NissanPartsDeal: 2000 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O2000": {
+     "title": "NissanPartsDeal: 2000 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "O2006": {
+     "title": "NissanPartsDeal: 2006 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2006-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "AutoPadre: Nissan Sentra battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "W": {
+     "title": "AutoPadre: Nissan Sentra wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "L": {
+     "title": "AutoFiles: Nissan Sentra bulb sizes",
+     "url": "http://autofiles.com/bulb-size/nissan/sentra/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 00-06 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=xfMfd9eDc5k",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Plane N Simple Projects: Changing Car Battery 2003 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=l5WoBeNqCrA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Front Brakes 00-06 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=8TiKYQ_bOxM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plug 00-06 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=2C9G8jldf5c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 04-06 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=iElTfFAIzsw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Abraham Arreola#1: 2000-06 Nissan Sentra, a simple oil change",
+     "url": "https://www.youtube.com/watch?v=sDgU08OLPs8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.8L and 2.0L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "A2000"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "A2000"
+       ]
+      }
+     ],
+     "ebay_q": "16546-0Z000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xfMfd9eDc5k",
+      "title": "How to Replace Cabin Air Filter 00-06 Nissan Sentra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 112964,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm); 16 in (405 mm) on 2001-2002",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "l5WoBeNqCrA",
+      "title": "Changing Car Battery 2003 Nissan Sentra",
+      "channel": "Plane N Simple Projects",
+      "views": 1626,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "8TiKYQ_bOxM",
+      "title": "How To Replace Front Brakes 00-06 Nissan Sentra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 197541,
+      "duration_s": 641,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (1.8L)",
+       "spec": "Nissan D106M-6J091",
+       "src": [
+        "K2006"
+       ]
+      },
+      {
+       "p": "Front brake pads (2.5L)",
+       "spec": "Nissan DA06M-2Y991",
+       "src": [
+        "K2006"
+       ]
+      },
+      {
+       "p": "Front brake pads (2.0L)",
+       "spec": "Nissan 41060-5M026",
+       "src": [
+        "K2000"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "2C9G8jldf5c",
+      "title": "How to Replace Spark Plug 00-06 Nissan Sentra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 115258,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.8L and 2.5L)",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S2000"
+       ]
+      },
+      {
+       "p": "Spark plug (2.0L)",
+       "spec": "Nissan 22401-20J06",
+       "src": [
+        "S2000"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "iElTfFAIzsw",
+      "title": "How to Replace Headlight 04-06 Nissan Sentra",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 271963,
+      "duration_s": 338,
+      "upload": null,
+      "match": "title says 2004-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:38 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2000-2003",
+       "spec": "9007",
+       "src": [
+        "L"
+       ]
+      },
+      {
+       "p": "Low beam bulb, 2004-2006",
+       "spec": "H13",
+       "src": [
+        "L"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "sDgU08OLPs8",
+      "title": "2000-06 Nissan Sentra, a simple oil change",
+      "channel": "Abraham Arreola#1",
+      "views": 97782,
+      "duration_s": 637,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:37 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.8L and 2.5L)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "O2000"
+       ]
+      },
+      {
+       "p": "Oil filter (2.0L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "O2000"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number or size",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "video",
+     "why": "none matched"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2000 model bulb for SR20DE",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g6": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "A2007": {
+     "title": "NissanPartsDeal: 2007 Sentra air filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C2007": {
+     "title": "NissanPartsDeal: 2007 Sentra cabin filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "W2007": {
+     "title": "NissanPartsDeal: 2007 Sentra wiper blade",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "K2007": {
+     "title": "NissanPartsDeal: 2007 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "K2012": {
+     "title": "NissanPartsDeal: 2012 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S2007": {
+     "title": "NissanPartsDeal: 2007 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2012": {
+     "title": "NissanPartsDeal: 2012 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O2007": {
+     "title": "NissanPartsDeal: 2007 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "AutoPadre: Nissan Sentra battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "W": {
+     "title": "AutoPadre: Nissan Sentra wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "L": {
+     "title": "AutoFiles: Nissan Sentra bulb sizes",
+     "url": "http://autofiles.com/bulb-size/nissan/sentra/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to replace the air filter on a Nissan Sentra 2007 to 2012",
+     "url": "https://www.youtube.com/watch?v=mIZpvDS_pPA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2009 Nissan Sentra | AQ1114",
+     "url": "https://www.youtube.com/watch?v=jt2ZWNp059Q",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: Replace the wiper blades on the Nissan Sentra 2007 - 2012",
+     "url": "https://www.youtube.com/watch?v=uY92ZyGwZOg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to replace the battery on a Nissan Sentra 2007 to 2012",
+     "url": "https://www.youtube.com/watch?v=smhRotb8p-E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brake Rotors and Pads 2007-12 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=QALFVVLAeYM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: How to replace the spark plugs on a Nissan Sentra 2007 to 2012",
+     "url": "https://www.youtube.com/watch?v=D6ZpqL8BNVU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How To Replace Headlights 2007-2012 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=lTrPtTPd_ro",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The Carizon: 2007 - 2012 Nissan Sentra Oil Change (Detailed Walkthrough)",
+     "url": "https://www.youtube.com/watch?v=ZsS7ejOjMaI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "mIZpvDS_pPA",
+      "title": "How to replace the air filter on a Nissan Sentra 2007 to 2012",
+      "channel": "Haynes Manuals",
+      "views": 7892,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L)",
+       "spec": "Nissan 16546-ET00J",
+       "src": [
+        "A2007"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-30P00",
+       "src": [
+        "A2007"
+       ]
+      }
+     ],
+     "ebay_q": "16546-ET00J engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jt2ZWNp059Q",
+      "title": "How to Replace Cabin Air Filter 2009 Nissan Sentra | AQ1114",
+      "channel": "Filterheads",
+      "views": 234848,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-VS00A",
+       "src": [
+        "C2007"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VS00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "uY92ZyGwZOg",
+      "title": "Replace the wiper blades on the Nissan Sentra 2007 - 2012",
+      "channel": "Haynes Manuals",
+      "views": 39341,
+      "duration_s": 70,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:10 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (405 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "smhRotb8p-E",
+      "title": "How to replace the battery on a Nissan Sentra 2007 to 2012",
+      "channel": "Haynes Manuals",
+      "views": 28009,
+      "duration_s": 120,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35; some 2.5L and SE-R cars use 40R",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "QALFVVLAeYM",
+      "title": "How to Replace Front Brake Rotors and Pads 2007-12 Nissan Sentra",
+      "channel": "TRQ",
+      "views": 34383,
+      "duration_s": 902,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (2.0L)",
+       "spec": "Nissan D1060-EM30C",
+       "src": [
+        "K2007",
+        "K2012"
+       ]
+      },
+      {
+       "p": "Front brake pads (2.5L)",
+       "spec": "Nissan D1061-ZX60A",
+       "src": [
+        "K2007"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "D6ZpqL8BNVU",
+      "title": "How to replace the spark plugs on a Nissan Sentra 2007 to 2012",
+      "channel": "Haynes Manuals",
+      "views": 150483,
+      "duration_s": 504,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:24 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L, 2007)",
+       "spec": "Nissan 22401-CK81B",
+       "src": [
+        "S2007"
+       ]
+      },
+      {
+       "p": "Spark plug (2.0L, 2012)",
+       "spec": "Nissan 22401-JD01B",
+       "src": [
+        "S2012"
+       ]
+      },
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Nissan 22401-JA01B",
+       "src": [
+        "S2007"
+       ]
+      }
+     ],
+     "ebay_q": "22401-CK81B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "lTrPtTPd_ro",
+      "title": "How To Replace Headlights 2007-2012 Nissan Sentra",
+      "channel": "TRQ",
+      "views": 83180,
+      "duration_s": 752,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H13",
+       "src": [
+        "L"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZsS7ejOjMaI",
+      "title": "2007 - 2012 Nissan Sentra Oil Change (Detailed Walkthrough)",
+      "channel": "The Carizon",
+      "views": 46887,
+      "duration_s": 615,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:15 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L and 2.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "O2007"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g7": {
+   "years": [
+    2013,
+    2019
+   ],
+   "sources": {
+    "A2013": {
+     "title": "NissanPartsDeal: 2013 Sentra air filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "A2019": {
+     "title": "NissanPartsDeal: 2019 Sentra air filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-sentra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C2013": {
+     "title": "NissanPartsDeal: 2013 Sentra cabin filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "W2013": {
+     "title": "NissanPartsDeal: 2013 Sentra wiper blade",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "K2013": {
+     "title": "NissanPartsDeal: 2013 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "K2019": {
+     "title": "NissanPartsDeal: 2019 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S2013": {
+     "title": "NissanPartsDeal: 2013 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S2019": {
+     "title": "NissanPartsDeal: 2019 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O2013": {
+     "title": "NissanPartsDeal: 2013 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "O2019": {
+     "title": "NissanPartsDeal: 2019 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "AutoPadre: Nissan Sentra battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "W": {
+     "title": "AutoPadre: Nissan Sentra wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "L": {
+     "title": "AutoFiles: Nissan Sentra bulb sizes",
+     "url": "http://autofiles.com/bulb-size/nissan/sentra/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "YOUCANIC: 2013–2019 Nissan Sentra Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=PsoqstccfKI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "YOUCANIC: 2013–2019 Nissan Sentra Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=UMPSUTaWUgk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": 2013–2019 Nissan Sentra Front Wiper Blades Replacement",
+     "url": "https://www.youtube.com/watch?v=3g8z4scZzfg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2013–2019 Nissan Sentra Car Battery Replacement Guide",
+     "url": "https://www.youtube.com/watch?v=23ru99hmbBw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2013-19 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=T5Uag3x5XnY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2013-2019 Nissan Sentra 1.8L L4",
+     "url": "https://www.youtube.com/watch?v=0HBgkXBglhI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Low Beam Bulbs 2013-2019 Nissan Sentra",
+     "url": "https://www.youtube.com/watch?v=vJ-Kow5b6Xc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: How to Change Oil and Filter Nissan Sentra 2012–2019 | EASY!",
+     "url": "https://www.youtube.com/watch?v=XIM6XVd2xHU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "PsoqstccfKI",
+      "title": "2013–2019 Nissan Sentra Engine Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 21180,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2013-2018)",
+       "spec": "Nissan 16546-30P00",
+       "src": [
+        "A2013"
+       ]
+      },
+      {
+       "p": "Engine air filter (2019)",
+       "spec": "Nissan 16546-JG30A",
+       "src": [
+        "A2019"
+       ]
+      }
+     ],
+     "ebay_q": "16546-30P00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "UMPSUTaWUgk",
+      "title": "2013–2019 Nissan Sentra Cabin Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 73427,
+      "duration_s": 229,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-3DF0A",
+       "src": [
+        "C2013"
+       ]
+      }
+     ],
+     "ebay_q": "27277-3DF0A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "3g8z4scZzfg",
+      "title": "2013–2019 Nissan Sentra Front Wiper Blades Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in (700 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "15 in (380 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 15 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "23ru99hmbBw",
+      "title": "2013–2019 Nissan Sentra Car Battery Replacement Guide",
+      "channel": "YOUCANIC",
+      "views": 103343,
+      "duration_s": 312,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "T5Uag3x5XnY",
+      "title": "How to Replace Front Brakes 2013-19 Nissan Sentra",
+      "channel": "TRQ",
+      "views": 245337,
+      "duration_s": 461,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (1.8L)",
+       "spec": "Nissan D1060-EM30C",
+       "src": [
+        "K2013"
+       ]
+      },
+      {
+       "p": "Front brake pads (1.6L turbo)",
+       "spec": "Nissan D1060-9AJ0A",
+       "src": [
+        "K2019"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "0HBgkXBglhI",
+      "title": "How to Replace Spark Plugs 2013-2019 Nissan Sentra 1.8L L4",
+      "channel": "TRQ",
+      "views": 10315,
+      "duration_s": 387,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:27 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.8L)",
+       "spec": "Nissan 22401-JA01B",
+       "src": [
+        "S2013"
+       ]
+      },
+      {
+       "p": "Spark plug (1.6L turbo)",
+       "spec": "Nissan 22401-1TT1C",
+       "src": [
+        "S2019"
+       ]
+      }
+     ],
+     "ebay_q": "22401-JA01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "vJ-Kow5b6Xc",
+      "title": "How to Replace Low Beam Bulbs 2013-2019 Nissan Sentra",
+      "channel": "",
+      "views": 0,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "L"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XIM6XVd2xHU",
+      "title": "How to Change Oil and Filter Nissan Sentra 2012–2019 | EASY!",
+      "channel": "2CarPros",
+      "views": 64377,
+      "duration_s": 481,
+      "upload": null,
+      "match": "title says 2013-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:01 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.8L and 1.6L turbo)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "O2019"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "A2020": {
+     "title": "NissanPartsDeal: 2020 Sentra air filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C2020": {
+     "title": "NissanPartsDeal: 2020 Sentra cabin filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "W2020": {
+     "title": "NissanPartsDeal: 2020 Sentra wiper blade",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "K2020": {
+     "title": "NissanPartsDeal: 2020 Sentra front brake pads",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S2020": {
+     "title": "NissanPartsDeal: 2020 Sentra spark plug",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O2020": {
+     "title": "NissanPartsDeal: 2020 Sentra oil filter",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-sentra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "AutoPadre: Nissan Sentra battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "W": {
+     "title": "AutoPadre: Nissan Sentra wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-sentra",
+     "kind": "reference"
+    },
+    "L": {
+     "title": "AutoFiles: Nissan Sentra bulb sizes",
+     "url": "http://autofiles.com/bulb-size/nissan/sentra/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2020-2025 Nissan Sentra Air Filter Replacement | How To Replace Nissan Sentra Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=JhZzjUrMz1o",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Nissan Sentra (2020-2025): Cabin Air Filter Replacement!",
+     "url": "https://www.youtube.com/watch?v=htbz3bSJ9K0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Nissan Sentra (2020-2025): Wiper Blades Replacement.",
+     "url": "https://www.youtube.com/watch?v=aLwq-xh774s",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Nissan Sentra (2020-2025)",
+     "url": "https://www.youtube.com/watch?v=EwlzBcojlQU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Automotive Dysfunction: How To | 2020 + | Nissan Sentra | Brakes | DIY |",
+     "url": "https://www.youtube.com/watch?v=-DGld15xchk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Jose Mechanics: 2020 Nissan Sentra 2.0 How to change spark plugs",
+     "url": "https://www.youtube.com/watch?v=-t35GN4nzw4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Morozov Automotive: Nissan Sentra (2020-2025): Low Beam Headlight Bulbs Repalcement.",
+     "url": "https://www.youtube.com/watch?v=7DPLaBq0Nqw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Kaswell's Kappa: Sentra Oil Change (Nissan 2020 - 2025)",
+     "url": "https://www.youtube.com/watch?v=n8Zd6IEOSLs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "JhZzjUrMz1o",
+      "title": "DIY 2020-2025 Nissan Sentra Air Filter Replacement | How To Replace Nissan Sentra Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 3687,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Nissan 16546-6LA0A",
+       "src": [
+        "A2020"
+       ]
+      }
+     ],
+     "ebay_q": "16546-6LA0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "htbz3bSJ9K0",
+      "title": "Nissan Sentra (2020-2025): Cabin Air Filter Replacement!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 201,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:21 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan H7277-5NA0J",
+       "src": [
+        "C2020"
+       ]
+      }
+     ],
+     "ebay_q": "H7277-5NA0J cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "aLwq-xh774s",
+      "title": "Nissan Sentra (2020-2025): Wiper Blades Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 6594,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "EwlzBcojlQU",
+      "title": "How to [EASILY] Replace the Battery - Nissan Sentra (2020-2025)",
+      "channel": "Virar Automotive",
+      "views": 6284,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2020-2023",
+       "spec": "Group H5 (47)",
+       "src": [
+        "B"
+       ]
+      },
+      {
+       "p": "Battery, 2024-2025",
+       "spec": "Group H6 (48)",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-DGld15xchk",
+      "title": "How To | 2020 + | Nissan Sentra | Brakes | DIY |",
+      "channel": "Automotive Dysfunction",
+      "views": 36000,
+      "duration_s": 692,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:32 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Nissan D1060-6LE0A",
+       "src": [
+        "K2020"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "-t35GN4nzw4",
+      "title": "2020 Nissan Sentra 2.0 How to change spark plugs",
+      "channel": "Jose Mechanics",
+      "views": 7064,
+      "duration_s": 510,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:30 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Nissan 22401-6LD1C",
+       "src": [
+        "S2020"
+       ]
+      }
+     ],
+     "ebay_q": "22401-6LD1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "7DPLaBq0Nqw",
+      "title": "Nissan Sentra (2020-2025): Low Beam Headlight Bulbs Repalcement.",
+      "channel": "Morozov Automotive",
+      "views": 3745,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2020-2022",
+       "spec": "H11",
+       "src": [
+        "L"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "n8Zd6IEOSLs",
+      "title": "Sentra Oil Change (Nissan 2020 - 2025)",
+      "channel": "Kaswell's Kappa",
+      "views": 46578,
+      "duration_s": 958,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "O2020"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "2023-2025 low beam bulb",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

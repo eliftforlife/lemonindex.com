@@ -1,0 +1,2098 @@
+{
+ "model": "hyundai-accent",
+ "diy": {
+  "g2": {
+   "years": [
+    2002,
+    2005
+   ],
+   "sources": {
+    "A": {
+     "title": "HyundaiPartsDeal: 2002 Hyundai Accent air filter 28113-22600",
+     "url": "https://www.hyundaipartsdeal.com/oem-2002-hyundai-accent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "A5": {
+     "title": "HyundaiPartsDeal: 2005 Hyundai Accent air filter 28113-1G000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-accent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "HyundaiPartsDeal: 2002 Hyundai Accent cabin filter 08790-37000-A",
+     "url": "https://www.hyundaipartsdeal.com/oem-2002-hyundai-accent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C5": {
+     "title": "HyundaiPartsDeal: 2005 Hyundai Accent cabin filter 08790-1E000-A",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-accent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "HyundaiPartsDeal: 2002 Hyundai Accent front brake pads 58101-25A20",
+     "url": "https://www.hyundaipartsdeal.com/oem-2002-hyundai-accent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "B5": {
+     "title": "HyundaiPartsDeal: 2005 Hyundai Accent front brake pads 58101-1GA00",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-accent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "HyundaiPartsDeal: 2002 Hyundai Accent spark plug 18814-11051",
+     "url": "https://www.hyundaipartsdeal.com/oem-2002-hyundai-accent-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "HyundaiPartsDeal: 2002 Hyundai Accent oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2002-hyundai-accent-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Hyundai Accent wiper size chart",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-accent",
+     "kind": "reference"
+    },
+    "BT": {
+     "title": "AutoFiles: Hyundai Accent battery size",
+     "url": "http://autofiles.com/battery-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "BU": {
+     "title": "AutoFiles: Hyundai Accent bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "pannonic mechanic: How to replace the Cabin Filter on a 2005 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=LQhcuyKWm2E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Jimthecarguy: How To Replace The Battery On A 2004 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=K_CGuLclj_M",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Gettin' Junk Done: Replace Front Brakes - Pads & Rotors: 2002 Hyundai Accent, Similar to Others by @GettinJunkDone",
+     "url": "https://www.youtube.com/watch?v=F8sQDfbvExQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "PNBNC: How to change spark plugs hyundai accent 01 - 05",
+     "url": "https://www.youtube.com/watch?v=tU2vwisJ7v4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "joeybuddy96: Hyundai Accent 2003 headlamp replacement",
+     "url": "https://www.youtube.com/watch?v=PHpLizoVMRk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to change oil hyundai accent 01-05",
+     "url": "https://www.youtube.com/watch?v=dfrrYmO2Vws",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2002-2004)",
+       "spec": "Hyundai 28113-22600",
+       "src": [
+        "A"
+       ]
+      },
+      {
+       "p": "Engine air filter (2005 DOHC)",
+       "spec": "Hyundai 28113-1G000",
+       "src": [
+        "A5"
+       ]
+      }
+     ],
+     "ebay_q": "28113-22600 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "LQhcuyKWm2E",
+      "title": "How to replace the Cabin Filter on a 2005 Hyundai Accent",
+      "channel": "pannonic mechanic",
+      "views": 33178,
+      "duration_s": 508,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2002-2004)",
+       "spec": "Hyundai 08790-37000-A (08790-1C000-A also listed)",
+       "src": [
+        "C"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2005)",
+       "spec": "Hyundai 08790-1E000-A",
+       "src": [
+        "C5"
+       ]
+      }
+     ],
+     "ebay_q": "08790-37000-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (460 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "K_CGuLclj_M",
+      "title": "How To Replace The Battery On A 2004 Hyundai Accent",
+      "channel": "Jimthecarguy",
+      "views": 7406,
+      "duration_s": 444,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:24 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 121R-2",
+       "src": [
+        "BT"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "F8sQDfbvExQ",
+      "title": "Replace Front Brakes - Pads & Rotors: 2002 Hyundai Accent, Similar to Others by @GettinJunkDone",
+      "channel": "Gettin' Junk Done",
+      "views": 7250,
+      "duration_s": 144,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2002-2004)",
+       "spec": "Hyundai 58101-25A20",
+       "src": [
+        "B"
+       ]
+      },
+      {
+       "p": "Front brake pad set (2005 DOHC)",
+       "spec": "Hyundai 58101-1GA00",
+       "src": [
+        "B5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "tU2vwisJ7v4",
+      "title": "How to change spark plugs hyundai accent 01 - 05",
+      "channel": "PNBNC",
+      "views": 102449,
+      "duration_s": 198,
+      "upload": null,
+      "match": "title says 2002-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:18 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (DOHC engines)",
+       "spec": "Hyundai 18814-11051 (BKR5ES-11)",
+       "src": [
+        "P"
+       ]
+      },
+      {
+       "p": "Spark plug (other engines)",
+       "spec": "Hyundai 18823-11101 (RC10YC4)",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "18814-11051 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PHpLizoVMRk",
+      "title": "Hyundai Accent 2003 headlamp replacement",
+      "channel": "joeybuddy96",
+      "views": 5779,
+      "duration_s": 263,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:23 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9003",
+       "src": [
+        "BU"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "dfrrYmO2Vws",
+      "title": "How to change oil hyundai accent 01-05",
+      "channel": "",
+      "views": 0,
+      "duration_s": 246,
+      "upload": null,
+      "match": "title says 2002-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:06 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "video",
+     "why": "none in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 26,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "A": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Accent air filter 28113-1G000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-accent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Accent cabin filter 08790-1E000-A",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-accent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Accent front brake pads 58101-1GA00",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-accent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Accent spark plug 18814-11051",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-accent-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "HyundaiPartsDeal: 2006 Hyundai Accent oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2006-hyundai-accent-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Hyundai Accent wiper size chart",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-accent",
+     "kind": "reference"
+    },
+    "BT": {
+     "title": "AutoFiles: Hyundai Accent battery size",
+     "url": "http://autofiles.com/battery-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "BU": {
+     "title": "AutoFiles: Hyundai Accent bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 05-10 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=3UraJk4_MQY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: how to Replace Cabin Filter 05-10 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=DXRrIIwU5QE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2008 Hyundai Accent Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=VrE9QuEvma0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": Front Disc brake pad change for the 2007 Hyundai Accent by Nyle Sorensen",
+     "url": "https://www.youtube.com/watch?v=by0Kk23R-fI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Interior Auto Mechanic: 2006-2011 Hyundai Accent Spark Plug, Coil Packs, Coil Harness Removal 2006 2007 2008 2009 2010 2011",
+     "url": "https://www.youtube.com/watch?v=KFeuCTiJbLQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 05-10 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=nH3s0SGCQ1c",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Bloeski's Wrecking Crew: 2005 to 2011 Hyundai Accent Oil Change and filter",
+     "url": "https://www.youtube.com/watch?v=OpaRmryGBlQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3UraJk4_MQY",
+      "title": "How to Replace Engine Air Filter 05-10 Hyundai Accent",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 14410,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-1G000",
+       "src": [
+        "A"
+       ]
+      }
+     ],
+     "ebay_q": "28113-1G000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DXRrIIwU5QE",
+      "title": "how to Replace Cabin Filter 05-10 Hyundai Accent",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 51005,
+      "duration_s": 243,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:03 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (listed for 3/4-door sedan)",
+       "spec": "Hyundai 08790-1E000-A",
+       "src": [
+        "C"
+       ]
+      },
+      {
+       "p": "Cabin air filter (listed for 5-door body)",
+       "spec": "Hyundai 08790-2H000-A",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "08790-1E000-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (410 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2007-2011)",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VrE9QuEvma0",
+      "title": "How to Install a 2008 Hyundai Accent Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 2715,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 121R-2",
+       "src": [
+        "BT"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "by0Kk23R-fI",
+      "title": "Front Disc brake pad change for the 2007 Hyundai Accent by Nyle Sorensen",
+      "channel": "",
+      "views": 0,
+      "duration_s": 290,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:50 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-1GA00",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "KFeuCTiJbLQ",
+      "title": "2006-2011 Hyundai Accent Spark Plug, Coil Packs, Coil Harness Removal 2006 2007 2008 2009 2010 2011",
+      "channel": "The Interior Auto Mechanic",
+      "views": 66109,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2006-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Hyundai 18814-11051 (BKR5ES-11)",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "18814-11051 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "nH3s0SGCQ1c",
+      "title": "How to Replace Headlights 05-10 Hyundai Accent",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 77639,
+      "duration_s": 426,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9003",
+       "src": [
+        "BU"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OpaRmryGBlQ",
+      "title": "2005 to 2011 Hyundai Accent Oil Change and filter",
+      "channel": "Bloeski's Wrecking Crew",
+      "views": 20869,
+      "duration_s": 428,
+      "upload": null,
+      "match": "title says 2006-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:08 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "only a wiper arm removal video in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 26,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "A": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Accent air filter 28113-1R100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-accent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Accent cabin filter 2SF79-AQ000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-accent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Accent front brake pads 58101-1RA10",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-accent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Accent spark plug 18846-10060",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-accent-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "HyundaiPartsDeal: 2012 Hyundai Accent oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-accent-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Hyundai Accent wiper size chart",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-accent",
+     "kind": "reference"
+    },
+    "BT": {
+     "title": "AutoFiles: Hyundai Accent battery size",
+     "url": "http://autofiles.com/battery-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "BU": {
+     "title": "AutoFiles: Hyundai Accent bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Hyundai Accent (2012-2017)",
+     "url": "https://www.youtube.com/watch?v=CQOmnTUWoiI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Hyundai Accent (2012-2017)",
+     "url": "https://www.youtube.com/watch?v=Q5bTEI1LGFM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2012-2017 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=FsMXkY2m_HQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Hyundai Accent (2012-2017)",
+     "url": "https://www.youtube.com/watch?v=FLNiR_11vcE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "AutoMotivate: Easily Replace Brake Pads and Rotors 2012-2017 Hyundai Accent + Kia Rio",
+     "url": "https://www.youtube.com/watch?v=_FlRvVq9jnM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Replace Spark Plugs 2012-2017 Hyundai Accent 1.6L L4",
+     "url": "https://www.youtube.com/watch?v=aC1xptJVpLE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Hyundai Accent (2012-2017)",
+     "url": "https://www.youtube.com/watch?v=GwHnXP3o4-Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2012-2017 Hyundai Accent 1.6L L4",
+     "url": "https://www.youtube.com/watch?v=bAJvRiKxOTM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "CQOmnTUWoiI",
+      "title": "How to Replace Engine Air Filter - Hyundai Accent (2012-2017)",
+      "channel": "Virar Automotive",
+      "views": 23146,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-1R100",
+       "src": [
+        "A"
+       ]
+      }
+     ],
+     "ebay_q": "28113-1R100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Q5bTEI1LGFM",
+      "title": "How to Replace Cabin Air Filter - Hyundai Accent (2012-2017)",
+      "channel": "Virar Automotive",
+      "views": 29972,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 2SF79-AQ000",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "2SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FsMXkY2m_HQ",
+      "title": "How to Replace Front Wiper Blades 2012-2017 Hyundai Accent",
+      "channel": "TRQ",
+      "views": 17233,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (410 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "11 in (280 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "FLNiR_11vcE",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Accent (2012-2017)",
+      "channel": "Virar Automotive",
+      "views": 54745,
+      "duration_s": 220,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:40 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2012-2013)",
+       "spec": "Group 121R-2",
+       "src": [
+        "BT"
+       ]
+      },
+      {
+       "p": "Battery (2014-2017)",
+       "spec": "Group 47H5 (H5 AGM also listed)",
+       "src": [
+        "BT"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "_FlRvVq9jnM",
+      "title": "Easily Replace Brake Pads and Rotors 2012-2017 Hyundai Accent + Kia Rio",
+      "channel": "AutoMotivate",
+      "views": 77593,
+      "duration_s": 591,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-1RA10 (58101-1RA00 also listed)",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "aC1xptJVpLE",
+      "title": "How to Replace Spark Plugs 2012-2017 Hyundai Accent 1.6L L4",
+      "channel": "",
+      "views": 0,
+      "duration_s": 222,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.6L GDI)",
+       "spec": "Hyundai 18846-10060",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "18846-10060 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "GwHnXP3o4-Y",
+      "title": "How to Replace Headlight Bulbs - Hyundai Accent (2012-2017)",
+      "channel": "Virar Automotive",
+      "views": 198630,
+      "duration_s": 220,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:40 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9003 (2014-2017 also lists 9005)",
+       "src": [
+        "BU"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bAJvRiKxOTM",
+      "title": "How to Change Oil 2012-2017 Hyundai Accent 1.6L L4",
+      "channel": "TRQ",
+      "views": 16467,
+      "duration_s": 362,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:02 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 9,
+    "checked": 26,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2018,
+    2019
+   ],
+   "sources": {
+    "A": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent air filter 28113-H8100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "C": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent cabin filter F2F79-AC000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "BA": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent battery 37110-F9620",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "B": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent front brake pads 58101-H9A60",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "P": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent spark plug 18846-10061",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "O": {
+     "title": "HyundaiPartsDeal: 2018 Hyundai Accent oil filter 26300-35504",
+     "url": "https://www.hyundaipartsdeal.com/oem-2018-hyundai-accent-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "W": {
+     "title": "AutoPadre: Hyundai Accent wiper size chart",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-accent",
+     "kind": "reference"
+    },
+    "BT": {
+     "title": "AutoFiles: Hyundai Accent battery size",
+     "url": "http://autofiles.com/battery-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "BU": {
+     "title": "AutoFiles: Hyundai Accent bulb size",
+     "url": "http://autofiles.com/bulb-size/hyundai/accent/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": ": DIY | How to remove and install the cabin air filter Hyundai accent 2018",
+     "url": "https://www.youtube.com/watch?v=p3I5u_9dqho",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Deng Auto Tech: Brakes pads replacement 2019 Hyundai Accent SE",
+     "url": "https://www.youtube.com/watch?v=mPyl9BtQfto",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "DiYSpanner: Spark Plug Change || 2018 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=hAQGdHvAHj0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DiYSpanner: Oil Change || 2018 Hyundai Accent",
+     "url": "https://www.youtube.com/watch?v=Sf9aI_Ypdxg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-H8100",
+       "src": [
+        "A"
+       ]
+      }
+     ],
+     "ebay_q": "28113-H8100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "p3I5u_9dqho",
+      "title": "DIY | How to remove and install the cabin air filter Hyundai accent 2018",
+      "channel": "",
+      "views": 0,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai F2F79-AC000",
+       "src": [
+        "C"
+       ]
+      }
+     ],
+     "ebay_q": "F2F79-AC000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (410 mm)",
+       "src": [
+        "W"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "11 in (280 mm)",
+       "src": [
+        "W"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H5 AGM (Hyundai 37110-F9620)",
+       "src": [
+        "BT",
+        "BA"
+       ]
+      }
+     ],
+     "ebay_q": "group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The original battery is AGM. Replace it with another AGM."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mPyl9BtQfto",
+      "title": "Brakes pads replacement 2019 Hyundai Accent SE",
+      "channel": "Deng Auto Tech",
+      "views": 4334,
+      "duration_s": 352,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-H9A60",
+       "src": [
+        "B"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "hAQGdHvAHj0",
+      "title": "Spark Plug Change || 2018 Hyundai Accent",
+      "channel": "DiYSpanner",
+      "views": 15417,
+      "duration_s": 311,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.6L)",
+       "spec": "Hyundai 18846-10061",
+       "src": [
+        "P"
+       ]
+      }
+     ],
+     "ebay_q": "18846-10061 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9003 (9005 also listed)",
+       "src": [
+        "BU"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have lamps built into the headlight, with no standard bulb. Check yours first."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Sf9aI_Ypdxg",
+      "title": "Oil Change || 2018 Hyundai Accent",
+      "channel": "DiYSpanner",
+      "views": 15145,
+      "duration_s": 351,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35504",
+       "src": [
+        "O"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35504 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "none in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

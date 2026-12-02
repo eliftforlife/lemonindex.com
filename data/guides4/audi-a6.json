@@ -1,0 +1,1297 @@
+{
+ "model": "audi-a6",
+ "diy": {
+  "g3": {
+   "years": [
+    2005,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoFiles: Audi A6 headlight bulb sizes by year",
+     "url": "https://www.autofiles.com/bulb-size/audi/a6/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Dom Works: How to replace air filter on Audi A6 C6 (2004-2011)",
+     "url": "https://www.youtube.com/watch?v=RJ3PUVEjIdI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "EDGEMOTORS: 2005-2011 Audi A6 cabin air/pollen filter replaement DIY by Edge Motors",
+     "url": "https://www.youtube.com/watch?v=s1A57wHCoa0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How To Change Wiper Blades On Audi A6 2004-2010 easy Tutorial Flat Tab Heyner",
+     "url": "https://www.youtube.com/watch?v=Sayc6GBm8r0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Auto Fix Guru: It Might Be Your Battery - How to Replace a Dead Battery on Audi A6 2009",
+     "url": "https://www.youtube.com/watch?v=OIEJayqhKYo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Watch Kyc: Audi A6 C6 (2004-2011) How to change front brakes",
+     "url": "https://www.youtube.com/watch?v=VYajLBddkSs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "different car review: How to replace the Spark Plugs + Engine Air Filter - Audi A6 C6 2006-2010, 4.2 FSI V8",
+     "url": "https://www.youtube.com/watch?v=FSCr_oKFbrI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "EDGEMOTORS: 2005 - 2011 Audi A6 left headlight bulb replacement by Edge Motors",
+     "url": "https://www.youtube.com/watch?v=CpM5OX0RKwA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Rogue Rad Ryder : How To | Perform Engine Flush And Oil Change  | 2005-2011 Audi A6 (C6) | DIY",
+     "url": "https://www.youtube.com/watch?v=bD5U-Euxl7U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "RJ3PUVEjIdI",
+      "title": "How to replace air filter on Audi A6 C6 (2004-2011)",
+      "channel": "Dom Works",
+      "views": 25978,
+      "duration_s": 329,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:29 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "s1A57wHCoa0",
+      "title": "2005-2011 Audi A6 cabin air/pollen filter replaement DIY by Edge Motors",
+      "channel": "EDGEMOTORS",
+      "views": 295222,
+      "duration_s": 367,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:07 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Sayc6GBm8r0",
+      "title": "How To Change Wiper Blades On Audi A6 2004-2010 easy Tutorial Flat Tab Heyner",
+      "channel": "",
+      "views": 0,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OIEJayqhKYo",
+      "title": "It Might Be Your Battery - How to Replace a Dead Battery on Audi A6 2009",
+      "channel": "Auto Fix Guru",
+      "views": 35725,
+      "duration_s": 330,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:30 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "VYajLBddkSs",
+      "title": "Audi A6 C6 (2004-2011) How to change front brakes",
+      "channel": "Watch Kyc",
+      "views": 4865,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FSCr_oKFbrI",
+      "title": "How to replace the Spark Plugs + Engine Air Filter - Audi A6 C6 2006-2010, 4.2 FSI V8",
+      "channel": "different car review",
+      "views": 19095,
+      "duration_s": 337,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": "Shown on the 4.2L V8; other engines differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "CpM5OX0RKwA",
+      "title": "2005 - 2011 Audi A6 left headlight bulb replacement by Edge Motors",
+      "channel": "EDGEMOTORS",
+      "views": 194461,
+      "duration_s": 449,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:29 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (xenon cars)",
+       "spec": "D2S (2005-2008), D3S (2009-2011)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "D2S headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Most cars have xenon (HID) headlights. Treat this as a shop job unless you are experienced."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bD5U-Euxl7U",
+      "title": "How To | Perform Engine Flush And Oil Change  | 2005-2011 Audi A6 (C6) | DIY",
+      "channel": "Rogue Rad Ryder ",
+      "views": 15939,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers, wiper sizes, battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2012,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi A6 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/audi-a6",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoFiles: Audi A6 headlight bulb sizes by year",
+     "url": "https://www.autofiles.com/bulb-size/audi/a6/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Felek: How to change engine air filter on 2012-2015 Audi A6 3.0T (C7 4G) - DIY",
+     "url": "https://www.youtube.com/watch?v=AuGLxmhAKFM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Easy Work: How to Replace Cabin Air Filter | Audi A6 C7 (2011-2018) Service Guide",
+     "url": "https://www.youtube.com/watch?v=A8fClbIVjpI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: How to replace windshield wipers on a 2014 Audi A6",
+     "url": "https://www.youtube.com/watch?v=8M2bWkGR9oo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "MidwestDIY: Replace the battery in Audi A6 C7 3.0T (2012–2018)",
+     "url": "https://www.youtube.com/watch?v=FS9iPXS_z_I",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "How to Automotive: Replace the Front Brake Pads and Rotors on a 2012-2018 Audi A6 C7",
+     "url": "https://www.youtube.com/watch?v=-37rUUSb43w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Felek: How to replace spark plugs on 2012 -2018 Audi A6/A7 C7 3.0T - DIY",
+     "url": "https://www.youtube.com/watch?v=HI_7y6e8vX4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "European Auto Repair: 2014 Audi A6 headlamp bulb replacement",
+     "url": "https://www.youtube.com/watch?v=FI09ifxNkGU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Foreign Werks: 2017 Audi A6 2.0T (C7.5) Quick Oil change!!",
+     "url": "https://www.youtube.com/watch?v=RN4wufW7pMw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "AuGLxmhAKFM",
+      "title": "How to change engine air filter on 2012-2015 Audi A6 3.0T (C7 4G) - DIY",
+      "channel": "Felek",
+      "views": 95133,
+      "duration_s": 382,
+      "upload": null,
+      "match": "title says 2012-2015"
+     },
+     "video_note": "Shown on the 3.0T; the 2.0T differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:22 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "A8fClbIVjpI",
+      "title": "How to Replace Cabin Air Filter | Audi A6 C7 (2011-2018) Service Guide",
+      "channel": "Easy Work",
+      "views": 5521,
+      "duration_s": 407,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "8M2bWkGR9oo",
+      "title": "How to replace windshield wipers on a 2014 Audi A6",
+      "channel": "Acura Atlas",
+      "views": 736,
+      "duration_s": 139,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:19 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (525 mm)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "FS9iPXS_z_I",
+      "title": "Replace the battery in Audi A6 C7 3.0T (2012–2018)",
+      "channel": "MidwestDIY",
+      "views": 19285,
+      "duration_s": 429,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:09 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-37rUUSb43w",
+      "title": "Replace the Front Brake Pads and Rotors on a 2012-2018 Audi A6 C7",
+      "channel": "How to Automotive",
+      "views": 214230,
+      "duration_s": 687,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:27 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "HI_7y6e8vX4",
+      "title": "How to replace spark plugs on 2012 -2018 Audi A6/A7 C7 3.0T - DIY",
+      "channel": "Felek",
+      "views": 49454,
+      "duration_s": 396,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": "Shown on the 3.0T; the 2.0T differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "FI09ifxNkGU",
+      "title": "2014 Audi A6 headlamp bulb replacement",
+      "channel": "European Auto Repair",
+      "views": 35448,
+      "duration_s": 75,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (xenon cars)",
+       "spec": "D3S (2012-2015), D5S (2016-2018); some 2015 cars use H7 halogen",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "D3S headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon (HID) headlights. Treat this as a shop job unless you are experienced."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "RN4wufW7pMw",
+      "title": "2017 Audi A6 2.0T (C7.5) Quick Oil change!!",
+      "channel": "Foreign Werks",
+      "views": 48805,
+      "duration_s": 389,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:29 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers, battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Audi A6 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/audi-a6",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "Boosted Films: 2021 Audi Cabin Air Filter Change - Audi RS6 // How to change Audi A6 Cabin Filter",
+     "url": "https://www.youtube.com/watch?v=87ooH9hsgjM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Matthew Varas: 2021 Audi A6 Allroad 12V Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=Kg7oenvf_Gg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Scott N: Audi A6 2019 C8 front brake pad replacement job",
+     "url": "https://www.youtube.com/watch?v=z0f-l8U5RE8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mechanic Mode: 2018-2025 Audi A4/A5/A6/A7 Headlight Bulb Replacement Instruction DIY (10 Min Job)",
+     "url": "https://www.youtube.com/watch?v=W45OOUG-IiU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Sparks Car Care: 2019 Audi A6 Quattro Oil Change",
+     "url": "https://www.youtube.com/watch?v=ZRmR9MBpGxE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "87ooH9hsgjM",
+      "title": "2021 Audi Cabin Air Filter Change - Audi RS6 // How to change Audi A6 Cabin Filter",
+      "channel": "Boosted Films",
+      "views": 13695,
+      "duration_s": 385,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Kg7oenvf_Gg",
+      "title": "2021 Audi A6 Allroad 12V Battery Replacement",
+      "channel": "Matthew Varas",
+      "views": 47080,
+      "duration_s": 1926,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 32:06 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "z0f-l8U5RE8",
+      "title": "Audi A6 2019 C8 front brake pad replacement job",
+      "channel": "Scott N",
+      "views": 12782,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "W45OOUG-IiU",
+      "title": "2018-2025 Audi A4/A5/A6/A7 Headlight Bulb Replacement Instruction DIY (10 Min Job)",
+      "channel": "Mechanic Mode",
+      "views": 12454,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZRmR9MBpGxE",
+      "title": "2019 Audi A6 Quattro Oil Change",
+      "channel": "Sparks Car Care",
+      "views": 12153,
+      "duration_s": 432,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers, battery group, bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 2,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

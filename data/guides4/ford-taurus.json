@@ -1,0 +1,1543 @@
+{
+ "model": "ford-taurus",
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2000 Taurus air filter YF1Z-9601-AC",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2000 Taurus wiper blade 4U2Z-17528-LA",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2000 Taurus car batteries BXT-36-R",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2000 Taurus spark plug AGSF-32N",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2000 Taurus oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2000 Taurus headlight bulb F4TZ-13N021-B",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-taurus-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autofiles: Ford Taurus headlight bulb size",
+     "url": "https://www.autofiles.com/bulb-size/ford/taurus/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 98-07 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=5HZtj0l4-uA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 96-09 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=GlrHPMc95sU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2000-2007 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=SDlnUuboFsA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2000-2007 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=tW5LHv5okYM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 96-07 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=bMYbJ-G0gaU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MotorHeadMadness: 00-07 Ford Taurus/Mercury Sable Intake Removal/Sparkplug Install",
+     "url": "https://www.youtube.com/watch?v=UMVl8AJDGak",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 00-07 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=D1HmNE_Qwlc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Ford Taurus 2000-2007",
+     "url": "https://www.youtube.com/watch?v=9MquMmTKdSA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5HZtj0l4-uA",
+      "title": "How To Replace Engine Air Filter 98-07 Ford Taurus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 42826,
+      "duration_s": 103,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter element",
+       "spec": "Ford YF1Z-9601-AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "YF1Z-9601-AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GlrHPMc95sU",
+      "title": "How to Replace Cabin Air Filter 96-09 Ford Taurus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 179112,
+      "duration_s": 278,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:38 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "SDlnUuboFsA",
+      "title": "How to Replace Wiper Blades 2000-2007 Ford Taurus",
+      "channel": "TRQ",
+      "views": 3752,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford MU2Z-17V528-JA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford MU2Z-17V528-FA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "MU2Z-17V528-JA wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "tW5LHv5okYM",
+      "title": "How to Replace Battery 2000-2007 Ford Taurus",
+      "channel": "TRQ",
+      "views": 5772,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 36R (Ford BXT-36-R)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 36R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "bMYbJ-G0gaU",
+      "title": "How to Replace Front Brakes 96-07 Ford Taurus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 368058,
+      "duration_s": 492,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:12 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "UMVl8AJDGak",
+      "title": "00-07 Ford Taurus/Mercury Sable Intake Removal/Sparkplug Install",
+      "channel": "MotorHeadMadness",
+      "views": 63465,
+      "duration_s": 278,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:38 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2000 model year (check your engine and year)",
+       "spec": "Motorcraft AGSF-32N-X",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32N-X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "D1HmNE_Qwlc",
+      "title": "How to Replace Headlights 00-07 Ford Taurus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 353078,
+      "duration_s": 355,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:55 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam (2000-2006)",
+       "spec": "9007",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9MquMmTKdSA",
+      "title": "Oil Change & Filter Replacement Ford Taurus 2000-2007",
+      "channel": "2CarPros",
+      "views": 79498,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2000-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2000 model year (check your engine)",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g5": {
+   "years": [
+    2008,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2008 Taurus air filter 7T4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-taurus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2008 Taurus wiper blade 6F9Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-taurus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2008 Taurus car batteries BXT-59",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-taurus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2008 Taurus spark plug AYFS-22F-MX",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-taurus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2008 Taurus oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-taurus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2009 Taurus oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2009-ford-taurus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Autofiles: Ford Taurus headlight bulb size",
+     "url": "https://www.autofiles.com/bulb-size/ford/taurus/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "THE Mechanick: Replace The Air Filter in Your 2008-2009 Taurus / Taurus X In Under 4 Minutes",
+     "url": "https://www.youtube.com/watch?v=q9jImkEv9Vg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Screenguy3: 2009 Taurus cabin filter",
+     "url": "https://www.youtube.com/watch?v=d_Kg24Mds00",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Zero to Sixty Car Videos: How to Replace Battery in 2009 Ford Taurus | Step-by-Step DIY!",
+     "url": "https://www.youtube.com/watch?v=nAux8IuqPQ0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Just Try It DIY: 2008 Taurus changed Spark Plugs",
+     "url": "https://www.youtube.com/watch?v=UXA7b8maEZM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "3 Acres in Suburbia: Oil change 2008 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=kxF6BwBMvEg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "q9jImkEv9Vg",
+      "title": "Replace The Air Filter in Your 2008-2009 Taurus / Taurus X In Under 4 Minutes",
+      "channel": "THE Mechanick",
+      "views": 15348,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2008-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "Ford 7T4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "d_Kg24Mds00",
+      "title": "2009 Taurus cabin filter",
+      "channel": "Screenguy3",
+      "views": 11312,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (Ford 6F9Z-17528-A)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (Ford 6F9Z-17528-B)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "nAux8IuqPQ0",
+      "title": "How to Replace Battery in 2009 Ford Taurus | Step-by-Step DIY!",
+      "channel": "Zero to Sixty Car Videos",
+      "views": 6418,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 59 (Ford BXT-59)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 59 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "UXA7b8maEZM",
+      "title": "2008 Taurus changed Spark Plugs",
+      "channel": "Just Try It DIY",
+      "views": 16510,
+      "duration_s": 502,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:22 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6",
+       "spec": "Motorcraft AYFS-22F-MX",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-22F-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kxF6BwBMvEg",
+      "title": "Oil change 2008 Ford Taurus",
+      "channel": "3 Acres in Suburbia",
+      "views": 3535,
+      "duration_s": 347,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2008",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter, 2009",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g6": {
+   "years": [
+    2010,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2010 Taurus air filter 7T4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2010 Taurus cabin air filter AE9Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2010 Taurus wiper blade 8A5Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2010 Taurus car batteries BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2010 Taurus spark plug AYFS-22F-MX",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2010 Taurus oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2010 Taurus headlight bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2010-ford-taurus-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Ford Taurus headlight bulb size",
+     "url": "https://www.autofiles.com/bulb-size/ford/taurus/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Spot On Works: Twin Turbo Ecoboost 3.5L Engine Air Filter Replacement Lincoln MKS,Ford Taurus SHO. EASY DIY (09-19)",
+     "url": "https://www.youtube.com/watch?v=SUpbbHrvUVI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2010-2019 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=gZg510pC9dM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Martin's Used Cars & Collectibles LLC: How To Replace Wiper Blades On A 2010-2019 Ford Taurus - Duralast Flex Wiper Blades",
+     "url": "https://www.youtube.com/watch?v=7D7rmxZ50NE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2010-2019 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=Os7mMKDpIlM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2019 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=tVbivNl5Lro",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-2019 Ford Taurus (3.5L V6)",
+     "url": "https://www.youtube.com/watch?v=sezmLT2vRZM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulbs 2010-2019 Ford Taurus",
+     "url": "https://www.youtube.com/watch?v=XgALFvk4OBk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2010-2019 Ford Taurus 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=zadNES2v8Pc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SUpbbHrvUVI",
+      "title": "Twin Turbo Ecoboost 3.5L Engine Air Filter Replacement Lincoln MKS,Ford Taurus SHO. EASY DIY (09-19)",
+      "channel": "Spot On Works",
+      "views": 484,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "Ford 7T4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gZg510pC9dM",
+      "title": "How to Replace Cabin Filter 2010-2019 Ford Taurus",
+      "channel": "TRQ",
+      "views": 6602,
+      "duration_s": 247,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:07 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford AE9Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "AE9Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7D7rmxZ50NE",
+      "title": "How To Replace Wiper Blades On A 2010-2019 Ford Taurus - Duralast Flex Wiper Blades",
+      "channel": "Martin's Used Cars & Collectibles LLC",
+      "views": 60115,
+      "duration_s": 165,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:45 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford 8A5Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford 8G1Z-17528-AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "8A5Z-17528-AA wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Os7mMKDpIlM",
+      "title": "How to Replace Battery 2010-2019 Ford Taurus",
+      "channel": "TRQ",
+      "views": 6713,
+      "duration_s": 175,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 3.5L V6",
+       "spec": "Group 65 (Ford BXT-65-750)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, some trims",
+       "spec": "Group 59 (Ford BXT-59)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "tVbivNl5Lro",
+      "title": "How to Replace Front Brakes 2010-2019 Ford Taurus",
+      "channel": "TRQ",
+      "views": 17282,
+      "duration_s": 1588,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 26:28 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "sezmLT2vRZM",
+      "title": "How to Replace Spark Plugs 2010-2019 Ford Taurus (3.5L V6)",
+      "channel": "TRQ",
+      "views": 21833,
+      "duration_s": 1188,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:48 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 non-turbo (2010 listing)",
+       "spec": "Motorcraft AYFS-22F-MX",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-22F-MX spark plugs",
+     "skip_if": "You are not comfortable removing the upper intake to reach the rear plugs.",
+     "note": "Non-turbo 3.5L shown from the 2010 listing. Check your engine and year."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "XgALFvk4OBk",
+      "title": "How to Replace Headlight Bulbs 2010-2019 Ford Taurus",
+      "channel": "TRQ",
+      "views": 19125,
+      "duration_s": 216,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:36 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID bulb",
+       "spec": "Ford 7L7Z-13N021-A (D3S type)",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "D3S headlight bulb",
+     "skip_if": "You have HID headlights. Have a shop replace the bulb.",
+     "note": "HID bulbs carry high voltage."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zadNES2v8Pc",
+      "title": "How to Change Oil 2010-2019 Ford Taurus 3.5L V6",
+      "channel": "TRQ",
+      "views": 13355,
+      "duration_s": 452,
+      "upload": null,
+      "match": "title says 2010-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:32 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6 (check your engine)",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "EcoBoost plug",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

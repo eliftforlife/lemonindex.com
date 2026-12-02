@@ -1,0 +1,2195 @@
+{
+ "model": "chevrolet-tahoe",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Chevrolet Tahoe air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-tahoe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Chevrolet Tahoe cabin filter 19257782",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-tahoe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Chevrolet Tahoe plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-tahoe-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 Chevrolet Tahoe oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-tahoe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 Chevrolet Tahoe high beam bulb 9441732",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-tahoe-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Chevrolet Tahoe battery group size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Tahoe wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement 2000-2006 Chevrolet Tahoe, Suburban, Silverado",
+     "url": "https://www.youtube.com/watch?v=ouFYv-4zpf0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "2CarPros: Air Cabin Filter Replacement on a 2000-2003 Chevrolet Tahoe, Suburban, Silverado",
+     "url": "https://www.youtube.com/watch?v=Z1IPPJU68KA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Front Wiper Blades 2000-2006 Chevrolet Tahoe",
+     "url": "https://www.youtube.com/watch?v=9BdcxeANm-I",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": 2000 to 2006 GM Chevrolet Tahoe - How To Change 12V Car Battery - DIY Instructions + Tools & Parts",
+     "url": "https://www.youtube.com/watch?v=F7_gHaJ9qSg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: Front Brake Pads & Rotor Replacement Chevrolet Tahoe, Suburban, Silverado 2000-2006",
+     "url": "https://www.youtube.com/watch?v=9pwFodKAl5A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How To Replace Spark Plugs 2000-2006 Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=9iHMmTCK4R4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace High Beam Head Light Bulb 2000-2006 Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=X3GXm3RpRlY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement 1999-2006 Chevrolet Tahoe, Suburban, Silverado",
+     "url": "https://www.youtube.com/watch?v=FWQLJLjHfdk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ouFYv-4zpf0",
+      "title": "Air Filter Replacement 2000-2006 Chevrolet Tahoe, Suburban, Silverado",
+      "channel": "2CarPros",
+      "views": 97649,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (4.8L and 5.3L)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (5.7L, 2000 only)",
+       "spec": "GM 19542274",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Z1IPPJU68KA",
+      "title": "Air Cabin Filter Replacement on a 2000-2003 Chevrolet Tahoe, Suburban, Silverado",
+      "channel": "2CarPros",
+      "views": 633807,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 89022576",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "89022576 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9BdcxeANm-I",
+      "title": "How to Replace Front Wiper Blades 2000-2006 Chevrolet Tahoe",
+      "channel": "",
+      "views": 0,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "F7_gHaJ9qSg",
+      "title": "2000 to 2006 GM Chevrolet Tahoe - How To Change 12V Car Battery - DIY Instructions + Tools & Parts",
+      "channel": "",
+      "views": 0,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 78",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "9pwFodKAl5A",
+      "title": "Front Brake Pads & Rotor Replacement Chevrolet Tahoe, Suburban, Silverado 2000-2006",
+      "channel": "2CarPros",
+      "views": 161426,
+      "duration_s": 767,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9iHMmTCK4R4",
+      "title": "How To Replace Spark Plugs 2000-2006 Chevy Tahoe",
+      "channel": "TRQ",
+      "views": 94541,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.8L and 5.3L)",
+       "spec": "GM 19299585",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug (5.7L, 2000 only)",
+       "spec": "GM 12681664",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "X3GXm3RpRlY",
+      "title": "How to Replace High Beam Head Light Bulb 2000-2006 Chevy Tahoe",
+      "channel": "",
+      "views": 0,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FWQLJLjHfdk",
+      "title": "Oil Change & Filter Replacement 1999-2006 Chevrolet Tahoe, Suburban, Silverado",
+      "channel": "2CarPros",
+      "views": 469086,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.8L and 5.3L)",
+       "spec": "GM 12731172",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L, 2000 only)",
+       "spec": "GM 19210286",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g3": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2007 Chevrolet Tahoe air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-tahoe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2007 Chevrolet Tahoe cabin filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-tahoe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2007 Chevrolet Tahoe plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-tahoe-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2007 Chevrolet Tahoe oil filter 19433934",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-tahoe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2007 Chevrolet Tahoe low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-tahoe-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Chevrolet Tahoe battery group size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Tahoe wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "S5b": {
+     "title": "GMPartsGiant: 2014 Chevrolet Tahoe high beam bulb 13589425",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-tahoe-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "S.O.G: How To Change Air Filter 2007-2014 Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=Hayve78B06Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Joe Luis Ornelas: 2007-14 Chevy Tahoe cabin filter install",
+     "url": "https://www.youtube.com/watch?v=RNn9s3jmKHo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Granddaddy Loves Cars: How to replace wiper blades on 07 - 14 Tahoe, Yukon, Escalade",
+     "url": "https://www.youtube.com/watch?v=UUmt0b_rJ5E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "QuiteAlright: Chevrolet Tahoe - BATTERY REPLACEMENT / REMOVAL (2007-2014)",
+     "url": "https://www.youtube.com/watch?v=A6HQxAV9dE0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Educated Grease Monkey: How to change the front brakes & rotors on a 2007 - 2014 Chevrolet Tahoe - EGM DIY",
+     "url": "https://www.youtube.com/watch?v=7dR7omqv5Ko",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "S.O.G: How To Change Spark Plugs 2007-2014 Chevy Tahoe/Suburban/Silverado",
+     "url": "https://www.youtube.com/watch?v=V1TkzR0GvvM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to replace Headlight bulbs in Chevrolet Tahoe 07-14",
+     "url": "https://www.youtube.com/watch?v=Q7jEDLfuPWc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "S.O.G: 2007-2014 Chevy Tahoe Oil Change",
+     "url": "https://www.youtube.com/watch?v=7pR1-c2viXQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Hayve78B06Y",
+      "title": "How To Change Air Filter 2007-2014 Chevy Tahoe",
+      "channel": "S.O.G",
+      "views": 99291,
+      "duration_s": 189,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:09 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "RNn9s3jmKHo",
+      "title": "2007-14 Chevy Tahoe cabin filter install",
+      "channel": "Joe Luis Ornelas",
+      "views": 369087,
+      "duration_s": 156,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "UUmt0b_rJ5E",
+      "title": "How to replace wiper blades on 07 - 14 Tahoe, Yukon, Escalade",
+      "channel": "Granddaddy Loves Cars",
+      "views": 16196,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "A6HQxAV9dE0",
+      "title": "Chevrolet Tahoe - BATTERY REPLACEMENT / REMOVAL (2007-2014)",
+      "channel": "QuiteAlright",
+      "views": 47092,
+      "duration_s": 322,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:22 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7dR7omqv5Ko",
+      "title": "How to change the front brakes & rotors on a 2007 - 2014 Chevrolet Tahoe - EGM DIY",
+      "channel": "Educated Grease Monkey",
+      "views": 122768,
+      "duration_s": 614,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "V1TkzR0GvvM",
+      "title": "How To Change Spark Plugs 2007-2014 Chevy Tahoe/Suburban/Silverado",
+      "channel": "S.O.G",
+      "views": 197999,
+      "duration_s": 405,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:45 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 19417055",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19417055 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Q7jEDLfuPWc",
+      "title": "How to replace Headlight bulbs in Chevrolet Tahoe 07-14",
+      "channel": "repairED",
+      "views": 359150,
+      "duration_s": 277,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:37 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb (2007-2013)",
+       "spec": "GM 1999437",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb (2014)",
+       "spec": "GM 13589425",
+       "src": [
+        "S5b"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7pR1-c2viXQ",
+      "title": "2007-2014 Chevy Tahoe Oil Change",
+      "channel": "S.O.G",
+      "views": 175384,
+      "duration_s": 525,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 19433934",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19433934 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2015 Chevrolet Tahoe air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-tahoe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S1b": {
+     "title": "GMPartsGiant: 2020 Chevrolet Tahoe air filter 23349854",
+     "url": "https://www.gmpartsgiant.com/oem-2020-chevrolet-tahoe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2015 Chevrolet Tahoe cabin filter 84977005",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-tahoe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2015 Chevrolet Tahoe plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-tahoe-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2015 Chevrolet Tahoe oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-tahoe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2015 Chevrolet Tahoe low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-tahoe-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Chevrolet Tahoe battery group size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Tahoe wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "PYR Automotive : 2015 - 2020 Chevy Tahoe & Suburban Engine Air Filter - How to Change Remove Replace - Chevrolet 5.3",
+     "url": "https://www.youtube.com/watch?v=9K8RGZaFZh8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2015 - 2020 Chevy Tahoe Cabin Air Filter - How To Change Replace Remove Location - Chevrolet",
+     "url": "https://www.youtube.com/watch?v=XUBzaV5KoUw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Charles Gowans: 2015-17 Suburban or Tahoe Wiper blade change",
+     "url": "https://www.youtube.com/watch?v=SxXMcn1RUnE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Quick & Easy Battery Replacement Process for 2015-2020 Suburban and Tahoe",
+     "url": "https://www.youtube.com/watch?v=b3lkcN_OHS8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: Front Brake Pads & Rotor Replacement 2015-Present Chevrolet Tahoe",
+     "url": "https://www.youtube.com/watch?v=jlKijXftTmw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Lalo G Vlogs: 2016 CHEVY TAHOE / GMC YUKON SPARK PLUG CHANGE | HOW TO",
+     "url": "https://www.youtube.com/watch?v=pMC_SnhT9Lk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Danny Johnson’s Garage: Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+     "url": "https://www.youtube.com/watch?v=KYVhW80OcOM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Chevrolet Tahoe 2015-present",
+     "url": "https://www.youtube.com/watch?v=mJBhqpsL_uU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9K8RGZaFZh8",
+      "title": "2015 - 2020 Chevy Tahoe & Suburban Engine Air Filter - How to Change Remove Replace - Chevrolet 5.3",
+      "channel": "PYR Automotive ",
+      "views": 82435,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2015 models)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2020 models, 5.3L and 6.2L)",
+       "spec": "GM 23349854",
+       "src": [
+        "S1b"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XUBzaV5KoUw",
+      "title": "2015 - 2020 Chevy Tahoe Cabin Air Filter - How To Change Replace Remove Location - Chevrolet",
+      "channel": "PYR Automotive ",
+      "views": 202813,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 84977005",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "84977005 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "SxXMcn1RUnE",
+      "title": "2015-17 Suburban or Tahoe Wiper blade change",
+      "channel": "Charles Gowans",
+      "views": 61455,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2015-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2015",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2016-2020",
+       "spec": "13 in (330 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "b3lkcN_OHS8",
+      "title": "Quick & Easy Battery Replacement Process for 2015-2020 Suburban and Tahoe",
+      "channel": "",
+      "views": 0,
+      "duration_s": 389,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2015-2018 (most)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Battery, 2015 and 2019-2020 (5.3L)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "jlKijXftTmw",
+      "title": "Front Brake Pads & Rotor Replacement 2015-Present Chevrolet Tahoe",
+      "channel": "2CarPros",
+      "views": 110721,
+      "duration_s": 367,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "pMC_SnhT9Lk",
+      "title": "2016 CHEVY TAHOE / GMC YUKON SPARK PLUG CHANGE | HOW TO",
+      "channel": "Lalo G Vlogs",
+      "views": 76293,
+      "duration_s": 799,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:19 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.2L)",
+       "spec": "GM 19459511",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "KYVhW80OcOM",
+      "title": "Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+      "channel": "Danny Johnson’s Garage",
+      "views": 486821,
+      "duration_s": 292,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:52 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 13589425",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have HID headlamps, which are a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "mJBhqpsL_uU",
+      "title": "Oil Change & Filter Replacement Chevrolet Tahoe 2015-present",
+      "channel": "2CarPros",
+      "views": 46755,
+      "duration_s": 329,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:29 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2021 Chevrolet Tahoe air filter 84121217",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-tahoe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2021 Chevrolet Tahoe cabin filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-tahoe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2021 Chevrolet Tahoe plug 12622441",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-tahoe-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2021 Chevrolet Tahoe oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-tahoe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Chevrolet Tahoe battery group size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Tahoe wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-tahoe",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Lee Marlowe: Replace engine air filter 2021 Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=nMqvRcYtTsM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : How To Change A 2021- 2023 Chevy Tahoe Cabin Air filter - Replace Replacement Location Chevrolet",
+     "url": "https://www.youtube.com/watch?v=DT-PlV4cVmM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: How to replace windshield wipers on a 2021 Chevrolet Tahoe",
+     "url": "https://www.youtube.com/watch?v=EoU7o_JvoRM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": [HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+     "url": "https://www.youtube.com/watch?v=wQEXHcB3XsI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Salman Bhatti: 2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=xrnibWwmyOA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Full Power Motorsports: 2021-2023 Tahoe Oil Change",
+     "url": "https://www.youtube.com/watch?v=ZmdMxLyzJrs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "nMqvRcYtTsM",
+      "title": "Replace engine air filter 2021 Chevy Tahoe",
+      "channel": "Lee Marlowe",
+      "views": 23089,
+      "duration_s": 70,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:10 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (5.3L and 6.2L)",
+       "spec": "GM 84121217",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (3.0L diesel)",
+       "spec": "GM 84121219",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84121217 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DT-PlV4cVmM",
+      "title": "How To Change A 2021- 2023 Chevy Tahoe Cabin Air filter - Replace Replacement Location Chevrolet",
+      "channel": "PYR Automotive ",
+      "views": 86433,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2021-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "EoU7o_JvoRM",
+      "title": "How to replace windshield wipers on a 2021 Chevrolet Tahoe",
+      "channel": "Acura Atlas",
+      "views": 8108,
+      "duration_s": 156,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:36 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2021 and 2024-2025",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2022-2023",
+       "spec": "13 in (330 mm)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wQEXHcB3XsI",
+      "title": "[HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 526,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 5.3L and 6.2L",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Battery, 3.0L diesel",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xrnibWwmyOA",
+      "title": "2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+      "channel": "Salman Bhatti",
+      "views": 9393,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.2L)",
+       "spec": "GM 12622441",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "12622441 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZmdMxLyzJrs",
+      "title": "2021-2023 Tahoe Oil Change",
+      "channel": "Full Power Motorsports",
+      "views": 36416,
+      "duration_s": 319,
+      "upload": null,
+      "match": "title says 2021-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:19 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L and 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L diesel)",
+       "spec": "GM 19433936",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

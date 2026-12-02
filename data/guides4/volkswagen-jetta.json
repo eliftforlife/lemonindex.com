@@ -1,0 +1,1927 @@
+{
+ "model": "volkswagen-jetta",
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volkswagen Jetta battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volkswagen Jetta wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPartsPrime: 2007 Volkswagen Jetta 2.5L air filter 07K129620",
+     "url": "https://www.autopartsprime.com/p/2007-volkswagen-jetta-air-filter",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 00-05 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=BL1LyA6l4Lo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 97-05 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=tyqs1gmM8nY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 00-05  Volkswagen Jetta or Golf",
+     "url": "https://www.youtube.com/watch?v=qsFn_MNgjJk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 00-05 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=xDWHgOsPr2I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Project Auto : 2004 VW Jetta 2.0 Spark plug Replacement | THE EASY WAY!",
+     "url": "https://www.youtube.com/watch?v=m6w0PPYIu24",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "BMAC VAGS: VW Golf Jetta Mk4 Headlight Bulb Replacement 1999-2005",
+     "url": "https://www.youtube.com/watch?v=9CWtsSGAReQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How To Do An Oil Change 1999-2005 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=L2OnMo4TcyU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "BL1LyA6l4Lo",
+      "title": "How to Replace Engine Air Filter 00-05 Volkswagen Jetta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 36043,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "tyqs1gmM8nY",
+      "title": "How to Replace Cabin Air Filter 97-05 Volkswagen Jetta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 127487,
+      "duration_s": 171,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:51 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "21 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "21 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "qsFn_MNgjJk",
+      "title": "How to Replace Battery 00-05  Volkswagen Jetta or Golf",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 147060,
+      "duration_s": 261,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:21 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) on most; 47 (H5) or 94R (H7) on some",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xDWHgOsPr2I",
+      "title": "How to Replace Front Brakes 00-05 Volkswagen Jetta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 69387,
+      "duration_s": 480,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "m6w0PPYIu24",
+      "title": "2004 VW Jetta 2.0 Spark plug Replacement | THE EASY WAY!",
+      "channel": "Project Auto ",
+      "views": 27242,
+      "duration_s": 930,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:30 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. TDI diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "9CWtsSGAReQ",
+      "title": "VW Golf Jetta Mk4 Headlight Bulb Replacement 1999-2005",
+      "channel": "BMAC VAGS",
+      "views": 916335,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "L2OnMo4TcyU",
+      "title": "How To Do An Oil Change 1999-2005 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 16081,
+      "duration_s": 353,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:53 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 1,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volkswagen Jetta battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volkswagen Jetta wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPartsPrime: 2007 Volkswagen Jetta 2.5L air filter 07K129620",
+     "url": "https://www.autopartsprime.com/p/2007-volkswagen-jetta-air-filter",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to R&R the Engine Air Filter on your Mk5 (2006 -  2011) VW Jetta!",
+     "url": "https://www.youtube.com/watch?v=VFT6W_btDp4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How To Replace Cabin Air Filter 2005-10 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=o24oXbR5Kxw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Blade Replacement Volkswagen Jetta 2005-2010",
+     "url": "https://www.youtube.com/watch?v=HDwJaGY4Dis",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Auto Repair Guys: VW Golf Jetta MK5 Battery Replacement and Removal 2005 2006 2007 2008 2009 2010",
+     "url": "https://www.youtube.com/watch?v=5t2j_LjI1XQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace a Front Disc Brakes 05-13 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=bajDnsNbrCw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Hecho en Nueva York: VW Jetta 2.5 L (2005-2010) Spark Plug & Ignition Coil Replacement",
+     "url": "https://www.youtube.com/watch?v=ws9oyf2dlX0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "2CarPros: Headlight Bulb Replacement Volkswagen Jetta 2005-2010",
+     "url": "https://www.youtube.com/watch?v=LGpmP37bH8U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Oil Filter Replacement Volkswagen Jetta 2.5L 2005-2010",
+     "url": "https://www.youtube.com/watch?v=_Ls4M8TXtJo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VFT6W_btDp4",
+      "title": "How to R&R the Engine Air Filter on your Mk5 (2006 -  2011) VW Jetta!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 453,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "VW 07K129620 (2.5L only; other engines differ)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "07K129620 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "o24oXbR5Kxw",
+      "title": "How To Replace Cabin Air Filter 2005-10 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 28783,
+      "duration_s": 82,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:22 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "HDwJaGY4Dis",
+      "title": "Windshield Wiper Blade Replacement Volkswagen Jetta 2005-2010",
+      "channel": "2CarPros",
+      "views": 77602,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (21 in on 2005; 20 in on City trim)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (18 in on City trim)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "5t2j_LjI1XQ",
+      "title": "VW Golf Jetta MK5 Battery Replacement and Removal 2005 2006 2007 2008 2009 2010",
+      "channel": "Auto Repair Guys",
+      "views": 25817,
+      "duration_s": 328,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) on most; 47 (H5) or 94R (H7) on some",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "bajDnsNbrCw",
+      "title": "How to Replace a Front Disc Brakes 05-13 Volkswagen Jetta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 361228,
+      "duration_s": 482,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ws9oyf2dlX0",
+      "title": "VW Jetta 2.5 L (2005-2010) Spark Plug & Ignition Coil Replacement",
+      "channel": "Hecho en Nueva York",
+      "views": 3513,
+      "duration_s": 370,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. TDI diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "LGpmP37bH8U",
+      "title": "Headlight Bulb Replacement Volkswagen Jetta 2005-2010",
+      "channel": "2CarPros",
+      "views": 396286,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_Ls4M8TXtJo",
+      "title": "Oil Change & Oil Filter Replacement Volkswagen Jetta 2.5L 2005-2010",
+      "channel": "2CarPros",
+      "views": 425253,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g6": {
+   "years": [
+    2011,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volkswagen Jetta battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volkswagen Jetta wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPartsPrime: 2007 Volkswagen Jetta 2.5L air filter 07K129620",
+     "url": "https://www.autopartsprime.com/p/2007-volkswagen-jetta-air-filter",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 11-18 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=TdxBUSW16Mk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=16Be6Kwalbo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Wiper Blades 11-18 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=zN4bc-yqdh4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=n2XCxjT62jk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=LO5urWxEzMA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=NG9ffcNYw7o",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=1IiI6JmTUfk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2011-2018 Volkswagen Jetta",
+     "url": "https://www.youtube.com/watch?v=yeUTOx76-CE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "TdxBUSW16Mk",
+      "title": "How to Replace Engine Air Filter 11-18 Volkswagen Jetta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 43315,
+      "duration_s": 92,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:32 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "16Be6Kwalbo",
+      "title": "How to Replace Cabin Air Filter 2011-2018 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 131785,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "zN4bc-yqdh4",
+      "title": "How to Replace Wiper Blades 11-18 Volkswagen Jetta",
+      "channel": "",
+      "views": 0,
+      "duration_s": 76,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "n2XCxjT62jk",
+      "title": "How to Replace Battery 2011-2018 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 12736,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) or 47 (H5), by trim",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LO5urWxEzMA",
+      "title": "How to Replace Front Brakes 2011-2018 Volkswagen Jetta",
+      "channel": "",
+      "views": 0,
+      "duration_s": 596,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:56 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NG9ffcNYw7o",
+      "title": "How to Replace Spark Plugs 2011-2018 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 93040,
+      "duration_s": 260,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:20 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. TDI diesels have no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "1IiI6JmTUfk",
+      "title": "How to Replace Headlights 2011-2018 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 184114,
+      "duration_s": 524,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:44 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yeUTOx76-CE",
+      "title": "How to Change Oil 2011-2018 Volkswagen Jetta",
+      "channel": "TRQ",
+      "views": 5877,
+      "duration_s": 540,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:00 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g7": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volkswagen Jetta battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volkswagen Jetta wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-jetta",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPartsPrime: 2007 Volkswagen Jetta 2.5L air filter 07K129620",
+     "url": "https://www.autopartsprime.com/p/2007-volkswagen-jetta-air-filter",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Volkswagen Jetta (2019-2024)",
+     "url": "https://www.youtube.com/watch?v=1aWxb_sv3b8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "How It's Fixed: DIY 2019-2026 Volkswagen Jetta Cabin Air Filter Replacement | How To Replace Jetta Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=-9C3CiqfXX4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Best Hombre: How to Install TRICO ICE Wiper blades on MK7 2019-2021 VW JETTA",
+     "url": "https://www.youtube.com/watch?v=U75Momk2Rmo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Volkswagen Jetta (2019-2024)",
+     "url": "https://www.youtube.com/watch?v=N4sAtJ7uZ4o",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "MUHSIN ZAINUDHEEN: 2019 Volkswagen Jetta front brake pads and rotors replacement.",
+     "url": "https://www.youtube.com/watch?v=Xt6dOPoj2II",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Blauparts: How to Change the Oil on a 2019-2026 VW Taos Jetta Golf 1.4T or 1.5T",
+     "url": "https://www.youtube.com/watch?v=5GNkvMd_AW4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "1aWxb_sv3b8",
+      "title": "How to Replace Engine Air Filter - Volkswagen Jetta (2019-2024)",
+      "channel": "Virar Automotive",
+      "views": 41327,
+      "duration_s": 168,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:48 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-9C3CiqfXX4",
+      "title": "DIY 2019-2026 Volkswagen Jetta Cabin Air Filter Replacement | How To Replace Jetta Cabin Air Filter",
+      "channel": "How It's Fixed",
+      "views": 14010,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "U75Momk2Rmo",
+      "title": "How to Install TRICO ICE Wiper blades on MK7 2019-2021 VW JETTA",
+      "channel": "Best Hombre",
+      "views": 12282,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2019-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (20 in on 2024-2025)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "N4sAtJ7uZ4o",
+      "title": "How to [EASILY] Replace the Battery - Volkswagen Jetta (2019-2024)",
+      "channel": "Virar Automotive",
+      "views": 133749,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 48 (H6) or 47 (H5), by trim",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Xt6dOPoj2II",
+      "title": "2019 Volkswagen Jetta front brake pads and rotors replacement.",
+      "channel": "MUHSIN ZAINUDHEEN",
+      "views": 32665,
+      "duration_s": 434,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "5GNkvMd_AW4",
+      "title": "How to Change the Oil on a 2019-2026 VW Taos Jetta Golf 1.4T or 1.5T",
+      "channel": "Blauparts",
+      "views": 127367,
+      "duration_s": 341,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

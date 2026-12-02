@@ -1,0 +1,2113 @@
+{
+ "model": "gmc-yukon",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "GM Parts Giant: 2000 GMC Yukon air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-yukon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GM Parts Giant: 2000 GMC Yukon cabin air filter 52480251",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-yukon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GM Parts Giant: 2000 GMC Yukon spark plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-yukon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GM Parts Giant: 2000 GMC Yukon oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-yukon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GM Parts Giant: 2000 GMC Yukon headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-yukon-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: GMC Yukon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "PYR Automotive : 2000 - 2006 Yukon & Yukon XL Engine Air Filter - How to Remove Replace Change -  5.3 Replacement",
+     "url": "https://www.youtube.com/watch?v=TAKUKVe12pA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Erich Skaggs: Cabin Air Filter Replacement - 1999- 2007 - Yukon - Suburban - Tahoe",
+     "url": "https://www.youtube.com/watch?v=-Ec-EPm0lCM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Blade Replacement GMC Yukon, XL 2000-2006",
+     "url": "https://www.youtube.com/watch?v=HEgC4t9JoXs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Matt's Garage & Misc. DIY: 2001 GMC Yukon Battery Replacement | Interstate Battery from Costco",
+     "url": "https://www.youtube.com/watch?v=TY8Md_AjqSQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2000-06 GMC Yukon",
+     "url": "https://www.youtube.com/watch?v=MsHtRQM1cL8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2000-09 GMC Yukon",
+     "url": "https://www.youtube.com/watch?v=3-uorr6y3jw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "2CarPros: Headlight Bulb Replacement 2000-2006 GMC Yukon, XL, Sierra",
+     "url": "https://www.youtube.com/watch?v=4dsoNWsULDs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Notsofast: 1999-2006 GMC Yukon Denali XL 6.0 - Oil Change - DIY - Valvoline oil change - Oil change near me",
+     "url": "https://www.youtube.com/watch?v=VZCbZNjT5HM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "TAKUKVe12pA",
+      "title": "2000 - 2006 Yukon & Yukon XL Engine Air Filter - How to Remove Replace Change -  5.3 Replacement",
+      "channel": "PYR Automotive ",
+      "views": 20763,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "2000 trucks with the 5.7L engine use a different part. Check your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-Ec-EPm0lCM",
+      "title": "Cabin Air Filter Replacement - 1999- 2007 - Yukon - Suburban - Tahoe",
+      "channel": "Erich Skaggs",
+      "views": 379276,
+      "duration_s": 217,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:37 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 52480251",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "52480251 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": "Many early trucks have no cabin filter from the factory. A retrofit kit exists."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "HEgC4t9JoXs",
+      "title": "Windshield Wiper Blade Replacement GMC Yukon, XL 2000-2006",
+      "channel": "2CarPros",
+      "views": 83502,
+      "duration_s": 64,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:04 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TY8Md_AjqSQ",
+      "title": "2001 GMC Yukon Battery Replacement | Interstate Battery from Costco",
+      "channel": "Matt's Garage & Misc. DIY",
+      "views": 32352,
+      "duration_s": 344,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:44 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MsHtRQM1cL8",
+      "title": "How to Replace Front Brakes 2000-06 GMC Yukon",
+      "channel": "TRQ",
+      "views": 84716,
+      "duration_s": 473,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:53 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "3-uorr6y3jw",
+      "title": "How to Replace Spark Plugs 2000-09 GMC Yukon",
+      "channel": "TRQ",
+      "views": 101827,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 19299585",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Eight plugs. Some sit behind brackets. 2000 trucks with the 5.7L use a different plug."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4dsoNWsULDs",
+      "title": "Headlight Bulb Replacement 2000-2006 GMC Yukon, XL, Sierra",
+      "channel": "2CarPros",
+      "views": 154098,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "GM 19257054",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VZCbZNjT5HM",
+      "title": "1999-2006 GMC Yukon Denali XL 6.0 - Oil Change - DIY - Valvoline oil change - Oil change near me",
+      "channel": "Notsofast",
+      "views": 11499,
+      "duration_s": 424,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.8L, 5.3L, 6.0L)",
+       "spec": "GM 12731172",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "2000 trucks with the 5.7L engine use a different part. Check your engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "sources disagree: group 75 or 78 by year"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no part page in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "GM Parts Giant: 2007 GMC Yukon cabin air filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-yukon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GM Parts Giant: 2007 GMC Yukon air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-yukon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GM Parts Giant: 2007 GMC Yukon spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-yukon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GM Parts Giant: 2007 GMC Yukon oil filter 19433934",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-yukon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GM Parts Giant: 2014 GMC Yukon low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-yukon-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: GMC Yukon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Yukon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "WorkingWithWimberley: How To Change Engine Air Filter On 2007-2014 Cadillac Escalade GMC Yukon Denali Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=zbmF1kWEoek",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Craig Wright: Retrofit Cabin Air Filter for 07-14 Tahoe, Yukon, Suburban, Denali, Escalade, Silverado, Sierra",
+     "url": "https://www.youtube.com/watch?v=GGFCJePBn0Q",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Wander Travel Blog - Virtual Lab Rats: Replace 2013 GMC Yukon Windshield Wipers 2007 2008 2009 2010 2011 2012 Chevy Truck Silvarado Sierra",
+     "url": "https://www.youtube.com/watch?v=k8dY1xE8A7w",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Replace Battery on 2007-2014 GMC Yukon XL How to Diagnose Chevy Suburban Tahoe Cadillac Escalade",
+     "url": "https://www.youtube.com/watch?v=aERxzEwf_fY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TheRykerDane: How to Change Front Brake Pads and Rotors 2007-2014 GMC YUKON Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=e5CCXtpxz2s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MBJ DIY: 2006-2014 Yukon,Suburban,Escalade 6.2L 90k-100k spark plug change & info - works for me God Bless",
+     "url": "https://www.youtube.com/watch?v=t3GmgExy3Wo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "An_Auto _Addiction: 2007-2014 GMC Yukon headlamp bulb replacement",
+     "url": "https://www.youtube.com/watch?v=PVdSyE2AbGI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Apache Ranch: How to Change the Oil on a 2007–2014 GMC Yukon or Chevy Tahoe",
+     "url": "https://www.youtube.com/watch?v=8Fylx3bm1a4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "zbmF1kWEoek",
+      "title": "How To Change Engine Air Filter On 2007-2014 Cadillac Escalade GMC Yukon Denali Filter Replacement",
+      "channel": "WorkingWithWimberley",
+      "views": 16930,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 22845992",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GGFCJePBn0Q",
+      "title": "Retrofit Cabin Air Filter for 07-14 Tahoe, Yukon, Suburban, Denali, Escalade, Silverado, Sierra",
+      "channel": "Craig Wright",
+      "views": 2180,
+      "duration_s": 157,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:37 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": "Early trucks had no cabin filter. The video shows a retrofit."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "k8dY1xE8A7w",
+      "title": "Replace 2013 GMC Yukon Windshield Wipers 2007 2008 2009 2010 2011 2012 Chevy Truck Silvarado Sierra",
+      "channel": "Wander Travel Blog - Virtual Lab Rats",
+      "views": 1752,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "aERxzEwf_fY",
+      "title": "Replace Battery on 2007-2014 GMC Yukon XL How to Diagnose Chevy Suburban Tahoe Cadillac Escalade",
+      "channel": "",
+      "views": 0,
+      "duration_s": 739,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:19 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "e5CCXtpxz2s",
+      "title": "How to Change Front Brake Pads and Rotors 2007-2014 GMC YUKON Chevy Tahoe",
+      "channel": "TheRykerDane",
+      "views": 86578,
+      "duration_s": 736,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "t3GmgExy3Wo",
+      "title": "2006-2014 Yukon,Suburban,Escalade 6.2L 90k-100k spark plug change & info - works for me God Bless",
+      "channel": "MBJ DIY",
+      "views": 11982,
+      "duration_s": 587,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:47 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (all V8s)",
+       "spec": "GM 19417055",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19417055 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Eight plugs. The rear ones are tight on some engines."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "PVdSyE2AbGI",
+      "title": "2007-2014 GMC Yukon headlamp bulb replacement",
+      "channel": "An_Auto _Addiction",
+      "views": 79892,
+      "duration_s": 616,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "This number is listed for 2014. Check the bulb type on earlier years."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8Fylx3bm1a4",
+      "title": "How to Change the Oil on a 2007–2014 GMC Yukon or Chevy Tahoe",
+      "channel": "Apache Ranch",
+      "views": 29474,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (all V8s)",
+       "spec": "GM 19433934",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19433934 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no part page in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "GM Parts Giant: 2020 GMC Yukon air filter 23349854",
+     "url": "https://www.gmpartsgiant.com/oem-2020-gmc-yukon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GM Parts Giant: 2015 GMC Yukon cabin air filter 84977005",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-yukon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GM Parts Giant: 2015 GMC Yukon spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-yukon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GM Parts Giant: 2015 GMC Yukon oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-yukon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GM Parts Giant: 2015 GMC Yukon low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-yukon-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: GMC Yukon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Yukon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Engine Air Filter 2015-2020 GMC Yukon",
+     "url": "https://www.youtube.com/watch?v=0geuzhTo5QU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2015 - 2020 GMC Yukon Cabin Air Filter - How to Change Remove Replace - Replacement Location",
+     "url": "https://www.youtube.com/watch?v=ym5msyZYeik",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2015-2020 GMC Yukon XL",
+     "url": "https://www.youtube.com/watch?v=N0YssVZPjVo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Danny Johnson’s Garage: Yukon battery replacement 2015-2020 GMC CHEVY Tahoe, Escalade Sierra, Silverado, suburban",
+     "url": "https://www.youtube.com/watch?v=QIvi453fstI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2015-2020 GMC Yukon",
+     "url": "https://www.youtube.com/watch?v=5wfXIE-kDhA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Lalo G Vlogs: 2016 CHEVY TAHOE / GMC YUKON SPARK PLUG CHANGE | HOW TO",
+     "url": "https://www.youtube.com/watch?v=pMC_SnhT9Lk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Danny Johnson’s Garage: Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+     "url": "https://www.youtube.com/watch?v=KYVhW80OcOM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil Yourself on GMC Yukon 4th Generation 2015-20",
+     "url": "https://www.youtube.com/watch?v=RvE3O-CPJDU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "0geuzhTo5QU",
+      "title": "How to Replace Engine Air Filter 2015-2020 GMC Yukon",
+      "channel": "TRQ",
+      "views": 23079,
+      "duration_s": 223,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.3L, 6.2L)",
+       "spec": "GM 23349854",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23349854 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ym5msyZYeik",
+      "title": "2015 - 2020 GMC Yukon Cabin Air Filter - How to Change Remove Replace - Replacement Location",
+      "channel": "PYR Automotive ",
+      "views": 170583,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 84977005",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "84977005 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "N0YssVZPjVo",
+      "title": "How to Replace Front Wiper Blade Set 2015-2020 GMC Yukon XL",
+      "channel": "TRQ",
+      "views": 668,
+      "duration_s": 75,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:15 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "13 in",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QIvi453fstI",
+      "title": "Yukon battery replacement 2015-2020 GMC CHEVY Tahoe, Escalade Sierra, Silverado, suburban",
+      "channel": "Danny Johnson’s Garage",
+      "views": 197587,
+      "duration_s": 334,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:34 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48) or H7 (94R). Match your old battery.",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "5wfXIE-kDhA",
+      "title": "How to Replace Front Brakes 2015-2020 GMC Yukon",
+      "channel": "",
+      "views": 0,
+      "duration_s": 780,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "pMC_SnhT9Lk",
+      "title": "2016 CHEVY TAHOE / GMC YUKON SPARK PLUG CHANGE | HOW TO",
+      "channel": "Lalo G Vlogs",
+      "views": 76293,
+      "duration_s": 799,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:19 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L, 6.2L)",
+       "spec": "GM 19459511",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Eight plugs with coil packs to pull."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "KYVhW80OcOM",
+      "title": "Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+      "channel": "Danny Johnson’s Garage",
+      "views": 486802,
+      "duration_s": 292,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:52 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID and LED trims (often Denali) are not a simple bulb swap. See a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "RvE3O-CPJDU",
+      "title": "How to Change Oil Yourself on GMC Yukon 4th Generation 2015-20",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 58348,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L, 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no part page in pack"
+    },
+    {
+     "job": "battery",
+     "fact": "single group size",
+     "why": "varies by year"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GM Parts Giant: 2021 GMC Yukon air filter 84121217",
+     "url": "https://www.gmpartsgiant.com/oem-2021-gmc-yukon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GM Parts Giant: 2021 GMC Yukon cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2021-gmc-yukon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GM Parts Giant: 2021 GMC Yukon spark plug 12622441",
+     "url": "https://www.gmpartsgiant.com/oem-2021-gmc-yukon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GM Parts Giant: 2021 GMC Yukon oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2021-gmc-yukon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GM Parts Giant: 2021 GMC Yukon wiper blade 84278338",
+     "url": "https://www.gmpartsgiant.com/oem-2021-gmc-yukon-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: GMC Yukon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Yukon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-yukon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Myks Garage: 2021-2024 GMC Yukon Chevy Tahoe Suburban Engine Air Filter Change 3.0L Duramax",
+     "url": "https://www.youtube.com/watch?v=tvthAv2cMlY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : How To Change A 2021 - 2023 GMC Yukon Cabin Air Filter - Remove Replace Replacement Filter Location",
+     "url": "https://www.youtube.com/watch?v=6X42b4m2duI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to replace windshield wipers on a 2021 GMC Yukon Denali",
+     "url": "https://www.youtube.com/watch?v=h9by1ajosqY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Fondupot's Garage: [HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+     "url": "https://www.youtube.com/watch?v=wQEXHcB3XsI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Salman Bhatti: 2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=xrnibWwmyOA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The Engine Room: 2024 GMC Yukon Denali L87 6.2l Amsoil 0w-30 Oil Change",
+     "url": "https://www.youtube.com/watch?v=XQIoyDnsKXU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "tvthAv2cMlY",
+      "title": "2021-2024 GMC Yukon Chevy Tahoe Suburban Engine Air Filter Change 3.0L Duramax",
+      "channel": "Myks Garage",
+      "views": 58030,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.3L, 6.2L)",
+       "spec": "GM 84121217",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.0L diesel)",
+       "spec": "GM 84121219",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84121217 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "6X42b4m2duI",
+      "title": "How To Change A 2021 - 2023 GMC Yukon Cabin Air Filter - Remove Replace Replacement Filter Location",
+      "channel": "PYR Automotive ",
+      "views": 46337,
+      "duration_s": 121,
+      "upload": null,
+      "match": "title says 2021-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "h9by1ajosqY",
+      "title": "How to replace windshield wipers on a 2021 GMC Yukon Denali",
+      "channel": "",
+      "views": 0,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "13 in (12 in on 2024-25)",
+       "src": [
+        "S6",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wQEXHcB3XsI",
+      "title": "[HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+      "channel": "Fondupot's Garage",
+      "views": 97749,
+      "duration_s": 526,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (5.3L, 6.2L)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Battery (3.0L diesel)",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xrnibWwmyOA",
+      "title": "2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+      "channel": "Salman Bhatti",
+      "views": 9393,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      150
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L, 6.2L)",
+       "spec": "GM 12622441",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "12622441 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The diesel has glow plugs, not spark plugs."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XQIoyDnsKXU",
+      "title": "2024 GMC Yukon Denali L87 6.2l Amsoil 0w-30 Oil Change",
+      "channel": "The Engine Room",
+      "views": 22538,
+      "duration_s": 933,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L, 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L diesel)",
+       "spec": "GM 19433936",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no part page in pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 19,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1661 @@
+{
+ "model": "nissan-pathfinder",
+ "diy": {
+  "g3": {
+   "years": [
+    2005,
+    2012
+   ],
+   "sources": {
+    "A1": {
+     "title": "AutoPadre: Nissan Pathfinder wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "A2": {
+     "title": "AutoPadre: Nissan Pathfinder battery sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "N1": {
+     "title": "NissanPartsDeal: 2005 Pathfinder air filter 16546-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-pathfinder-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N2": {
+     "title": "NissanPartsDeal: 2005 Pathfinder cabin filter 27274-EA000",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-pathfinder-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N3": {
+     "title": "NissanPartsDeal: 2012 Pathfinder cabin filter 27274-9CH0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-pathfinder-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N4": {
+     "title": "NissanPartsDeal: 2012 Pathfinder brake pads D1060-ZS60A",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-pathfinder-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "N5": {
+     "title": "NissanPartsDeal: 2005 Pathfinder brake pads 41060-ZP025",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-pathfinder-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "N6": {
+     "title": "NissanPartsDeal: 2012 Pathfinder spark plug 22401-ZE01B",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-pathfinder-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "N7": {
+     "title": "NissanPartsDeal: 2005 Pathfinder spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-pathfinder-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "N8": {
+     "title": "NissanPartsDeal: 2005 Pathfinder headlight bulb 26261-89900",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-pathfinder-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "N9": {
+     "title": "NissanPartsDeal: 2012 Pathfinder oil filter 15208-31U0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-pathfinder-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to Replace the air filter on a Nissan Pathfinder 2005 to 2014",
+     "url": "https://www.youtube.com/watch?v=t9O0BlnIuZc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How To Replace Cabin Filter on 2005-2012 Nissan Pathfinder",
+     "url": "https://www.youtube.com/watch?v=JixatgEe4pg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How top Replace the battery on the Nissan Pathfinder 2005 to 2014",
+     "url": "https://www.youtube.com/watch?v=CcPs0m__KTk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Vegan Mechanic Repairs: 2005 -2012 Nissan Pathfinder front brakes And rotors install",
+     "url": "https://www.youtube.com/watch?v=6aGw-06Qfgs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "KG auto repair: Nissan Pathfinder 2005 / 2012  Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=lHQGmQNmx14",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace a headlight bulb on the Nissan Pathfinder 2005 to 2014",
+     "url": "https://www.youtube.com/watch?v=3E80KBQpSF8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "MERICA MARK: STEP-BY-STEP DIY Oil Change 2005-2012 Nissan Pathfinder/Frontier 4.0l V-6",
+     "url": "https://www.youtube.com/watch?v=qott_NbVC00",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "t9O0BlnIuZc",
+      "title": "How to Replace the air filter on a Nissan Pathfinder 2005 to 2014",
+      "channel": "Haynes Manuals",
+      "views": 6029,
+      "duration_s": 72,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.0L and 5.6L)",
+       "spec": "Nissan 16546-7S000",
+       "src": [
+        "N1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-7S000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "JixatgEe4pg",
+      "title": "How To Replace Cabin Filter on 2005-2012 Nissan Pathfinder",
+      "channel": "",
+      "views": 0,
+      "duration_s": 266,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2005-2012",
+       "spec": "Nissan 27277-VR00A",
+       "src": [
+        "N2",
+        "N3"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VR00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "A1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "A1"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "A1"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CcPs0m__KTk",
+      "title": "How top Replace the battery on the Nissan Pathfinder 2005 to 2014",
+      "channel": "",
+      "views": 0,
+      "duration_s": 159,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:39 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2005-2011",
+       "spec": "Group 24F (34R also fits 2005-2008)",
+       "src": [
+        "A2"
+       ]
+      },
+      {
+       "p": "Battery, 2012",
+       "spec": "Group 35, 24F or 34R",
+       "src": [
+        "A2"
+       ]
+      }
+     ],
+     "ebay_q": "Group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6aGw-06Qfgs",
+      "title": "2005 -2012 Nissan Pathfinder front brakes And rotors install",
+      "channel": "Vegan Mechanic Repairs",
+      "views": 57794,
+      "duration_s": 297,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 4.0L V6",
+       "spec": "Nissan D1060-ZP00C",
+       "src": [
+        "N5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2012 5.6L V8",
+       "spec": "Nissan D1060-1NC1B",
+       "src": [
+        "N4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "lHQGmQNmx14",
+      "title": "Nissan Pathfinder 2005 / 2012  Spark Plugs Replacement",
+      "channel": "KG auto repair",
+      "views": 3853,
+      "duration_s": 2136,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 35:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2012 (4.0L and 5.6L)",
+       "spec": "Nissan 22401-ZE01B",
+       "src": [
+        "N6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2005 4.0L",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "N7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-ZE01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "3E80KBQpSF8",
+      "title": "How to Replace a headlight bulb on the Nissan Pathfinder 2005 to 2014",
+      "channel": "Haynes Manuals",
+      "views": 75812,
+      "duration_s": 187,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Nissan 26261-89900",
+       "src": [
+        "N8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qott_NbVC00",
+      "title": "STEP-BY-STEP DIY Oil Change 2005-2012 Nissan Pathfinder/Frontier 4.0l V-6",
+      "channel": "MERICA MARK",
+      "views": 36598,
+      "duration_s": 1539,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:39 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 4.0L V6 and 5.6L V8",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "N9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "V6 rear plugs under intake",
+     "why": "no written source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "only a rear wiper video"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 6
+   }
+  },
+  "g4": {
+   "years": [
+    2013,
+    2020
+   ],
+   "sources": {
+    "A1": {
+     "title": "AutoPadre: Nissan Pathfinder wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "A2": {
+     "title": "AutoPadre: Nissan Pathfinder battery sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "N1": {
+     "title": "NissanPartsDeal: 2013 Pathfinder air filter 16546-0Z000",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N2": {
+     "title": "NissanPartsDeal: 2020 Pathfinder air filter 16546-V0100",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-pathfinder-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N3": {
+     "title": "NissanPartsDeal: 2013 Pathfinder cabin filter 27277-3JC1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N4": {
+     "title": "NissanPartsDeal: 2020 Pathfinder cabin filter 27277-9NM0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-pathfinder-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N6": {
+     "title": "NissanPartsDeal: 2013 Pathfinder front pads D1060-3JA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "N7": {
+     "title": "NissanPartsDeal: 2013 Pathfinder spark plug 22401-EW61C",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "N8": {
+     "title": "NissanPartsDeal: 2013 Pathfinder headlight bulb 26261-89969",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "N9": {
+     "title": "NissanPartsDeal: 2020 Pathfinder oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-pathfinder-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "N10": {
+     "title": "NissanPartsDeal: 2013 Pathfinder oil filter 15200-AR000",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-pathfinder-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: 2017 Nissan Pathfinder V6 3.5L Engine Air Filter Installation | TA24278, AF293",
+     "url": "https://www.youtube.com/watch?v=r8Bab_5nSfY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Replace Cabin Air Filter 2013-2020 Nissan Pathfinder",
+     "url": "https://www.youtube.com/watch?v=Sb3E1l51-68",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2013-2020 Nissan Pathfinder",
+     "url": "https://www.youtube.com/watch?v=BXWbO4D1ZhA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Nissan Pathfinder (2013-2018) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=i58K5Q1SGgE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2012-2020 Nissan Pathfinder",
+     "url": "https://www.youtube.com/watch?v=pH1JbjCAa2Q",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Automotive Insight: 2012-2020 Nissan Pathfinder Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=YYB1reMVpGQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to Change Replace Headlight bulbs in Nissan Pathfinder 2013-2020",
+     "url": "https://www.youtube.com/watch?v=ZSE4eIWQ9ZM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Homeowner Repair: How To Change Oil In Nissan Pathfinder 2013-2020",
+     "url": "https://www.youtube.com/watch?v=TqWsmLvKl-Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "r8Bab_5nSfY",
+      "title": "2017 Nissan Pathfinder V6 3.5L Engine Air Filter Installation | TA24278, AF293",
+      "channel": "Filterheads",
+      "views": 29356,
+      "duration_s": 97,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:37 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2013 (3.5L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "N1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2020 (3.5L)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "N2"
+       ]
+      }
+     ],
+     "ebay_q": "16546-0Z000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Sb3E1l51-68",
+      "title": "How to Replace Cabin Air Filter 2013-2020 Nissan Pathfinder",
+      "channel": "",
+      "views": 0,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2013",
+       "spec": "Nissan 27277-3JC1C",
+       "src": [
+        "N3"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2020",
+       "spec": "Nissan 27277-9NM0A",
+       "src": [
+        "N4"
+       ]
+      }
+     ],
+     "ebay_q": "27277-3JC1C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "BXWbO4D1ZhA",
+      "title": "How to Replace Front Wiper Blades 2013-2020 Nissan Pathfinder",
+      "channel": "TRQ",
+      "views": 28723,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "A1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in",
+       "src": [
+        "A1"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "A1"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "i58K5Q1SGgE",
+      "title": "Nissan Pathfinder (2013-2018) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 21863,
+      "duration_s": 409,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:49 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2013-2018",
+       "spec": "Group 35",
+       "src": [
+        "A2"
+       ]
+      },
+      {
+       "p": "Battery, 2019-2020",
+       "spec": "Group H5 (47)",
+       "src": [
+        "A2"
+       ]
+      }
+     ],
+     "ebay_q": "Group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pH1JbjCAa2Q",
+      "title": "How to Replace Front Brakes 2012-2020 Nissan Pathfinder",
+      "channel": "TRQ",
+      "views": 79112,
+      "duration_s": 1431,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-3JA0A",
+       "src": [
+        "N6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "YYB1reMVpGQ",
+      "title": "2012-2020 Nissan Pathfinder Spark Plug Replacement",
+      "channel": "Automotive Insight",
+      "views": 152171,
+      "duration_s": 555,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:15 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "N7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-EW61C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZSE4eIWQ9ZM",
+      "title": "How to Change Replace Headlight bulbs in Nissan Pathfinder 2013-2020",
+      "channel": "repairED",
+      "views": 61058,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Nissan 26261-89969",
+       "src": [
+        "N8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "TqWsmLvKl-Y",
+      "title": "How To Change Oil In Nissan Pathfinder 2013-2020",
+      "channel": "Homeowner Repair",
+      "views": 72857,
+      "duration_s": 808,
+      "upload": null,
+      "match": "title says 2013-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:28 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2013 (3.5L)",
+       "spec": "Nissan 15200-AR000",
+       "src": [
+        "N10"
+       ]
+      },
+      {
+       "p": "Oil filter, 2020 (3.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "N9"
+       ]
+      }
+     ],
+     "ebay_q": "15200-AR000 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "hybrid 2014-2015 battery",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "A1": {
+     "title": "AutoPadre: Nissan Pathfinder wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "A2": {
+     "title": "AutoPadre: Nissan Pathfinder battery sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-pathfinder",
+     "kind": "reference"
+    },
+    "N1": {
+     "title": "NissanPartsDeal: 2022 Pathfinder air filter 16546-6TA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2022-nissan-pathfinder-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N2": {
+     "title": "NissanPartsDeal: 2022 Pathfinder cabin filter 27277-6RC0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2022-nissan-pathfinder-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "N3": {
+     "title": "NissanPartsDeal: 2022 Pathfinder brake pads 41060-6TA9A",
+     "url": "https://www.nissanpartsdeal.com/oem-2022-nissan-pathfinder-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "N4": {
+     "title": "NissanPartsDeal: 2022 Pathfinder spark plug 22401-EW61C",
+     "url": "https://www.nissanpartsdeal.com/oem-2022-nissan-pathfinder-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "N5": {
+     "title": "NissanPartsDeal: 2022 Pathfinder oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2022-nissan-pathfinder-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "Oil Light Reset : How To Replace Cabin Air Filter 2022–2027 Nissan Pathfinder | Step-by-Step",
+     "url": "https://www.youtube.com/watch?v=_Jn4pr0Zmvk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "360transformers: How to change windshield wipers for 2022+ Nissan Pathfinder.",
+     "url": "https://www.youtube.com/watch?v=1TgsyJ2xEQA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Car Doctor 804: Nissan Pathfinder 2025 Battery Replacement & Jump Start | Battery Location & Size",
+     "url": "https://www.youtube.com/watch?v=Gi9u9EwSbUg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2022-2025 Nissan Pathfinder",
+     "url": "https://www.youtube.com/watch?v=RDtgjEUMROo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Lift Life Daily: How to change spark plugs on 2022 Nissan pathfinder v6",
+     "url": "https://www.youtube.com/watch?v=e469lFICe84",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "PRviewsvlogs: 2022-2025 Nissan Pathfinder oil change and oil life reset",
+     "url": "https://www.youtube.com/watch?v=JeD0yWsxToo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Nissan 16546-6TA0A",
+       "src": [
+        "N1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-6TA0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_Jn4pr0Zmvk",
+      "title": "How To Replace Cabin Air Filter 2022–2027 Nissan Pathfinder | Step-by-Step",
+      "channel": "Oil Light Reset ",
+      "views": 9858,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-6RC0B",
+       "src": [
+        "N2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-6RC0B cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "1TgsyJ2xEQA",
+      "title": "How to change windshield wipers for 2022+ Nissan Pathfinder.",
+      "channel": "360transformers",
+      "views": 6347,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "A1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "A1"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Gi9u9EwSbUg",
+      "title": "Nissan Pathfinder 2025 Battery Replacement & Jump Start | Battery Location & Size",
+      "channel": "Car Doctor 804",
+      "views": 217,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2022-2024)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "A2"
+       ]
+      }
+     ],
+     "ebay_q": "Group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "RDtgjEUMROo",
+      "title": "How to Replace Front Brakes 2022-2025 Nissan Pathfinder",
+      "channel": "",
+      "views": 0,
+      "duration_s": 652,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan 41060-6TA9A",
+       "src": [
+        "N3"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "e469lFICe84",
+      "title": "How to change spark plugs on 2022 Nissan pathfinder v6",
+      "channel": "Lift Life Daily",
+      "views": 599,
+      "duration_s": 1043,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:23 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "N4"
+       ]
+      }
+     ],
+     "ebay_q": "22401-EW61C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "JeD0yWsxToo",
+      "title": "2022-2025 Nissan Pathfinder oil change and oil life reset",
+      "channel": "PRviewsvlogs",
+      "views": 29256,
+      "duration_s": 628,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:28 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "N5"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "LED headlight confirmation",
+     "why": "no written source; skipped on video titles"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

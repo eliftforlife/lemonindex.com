@@ -1,0 +1,1673 @@
+{
+ "model": "toyota-sienna",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2000 Sienna air filter 17801-03010",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2000 Sienna wiper blade 85222-02130",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2000 Sienna battery 28800-03044",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2000 Sienna front brake pad 04465-45021",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2000 Sienna spark plug 90080-91180",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2000 Sienna headlight bulb 90084-98033",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2000 Sienna oil filter 90915-20003",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-sienna-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Toyota Sienna battery group size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Toyota Sienna wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Andrew Ball: 1998 - 2003 Toyota Sienna Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=9jXfAxMvkGU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Andrew Ball: 1998 - 2003 Toyota Sienna window wipers replacement",
+     "url": "https://www.youtube.com/watch?v=DUOZ-BhrWis",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Dean Ferraro: EASY 2000 Toyota Sienna Battery Removal",
+     "url": "https://www.youtube.com/watch?v=8kjEuhGtAAE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brake Pads and Rotors 98-03 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=KCPnRw_HBOI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "whiteboardcoder: Replace Headlights on 2000 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=pclI2XpE9Nc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Rhyan Vibez: How to change oil on Toyota Sienna (1999-2003)",
+     "url": "https://www.youtube.com/watch?v=l1NFgJVwaRA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9jXfAxMvkGU",
+      "title": "1998 - 2003 Toyota Sienna Air Filter Replacement",
+      "channel": "Andrew Ball",
+      "views": 13494,
+      "duration_s": 279,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:39 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.0L V6)",
+       "spec": "Toyota 17801-03010",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-03010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "DUOZ-BhrWis",
+      "title": "1998 - 2003 Toyota Sienna window wipers replacement",
+      "channel": "Andrew Ball",
+      "views": 7964,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in; Toyota 85222-02130",
+       "src": [
+        "S2",
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in; Toyota 85212-02121",
+       "src": [
+        "S2",
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "17 in; Toyota 85242-08010",
+       "src": [
+        "S2",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "8kjEuhGtAAE",
+      "title": "EASY 2000 Toyota Sienna Battery Removal",
+      "channel": "Dean Ferraro",
+      "views": 24432,
+      "duration_s": 94,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:34 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2000-2001",
+       "spec": "Group 24F (34R also fits)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Battery, 2002-2003",
+       "spec": "Group 35 (24F and 34R also fit)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KCPnRw_HBOI",
+      "title": "How to Replace Front Brake Pads and Rotors 98-03 Toyota Sienna",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 213487,
+      "duration_s": 693,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:33 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-45021",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.0L V6)",
+       "spec": "Toyota 90080-91180",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "90080-91180 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "pclI2XpE9Nc",
+      "title": "Replace Headlights on 2000 Toyota Sienna",
+      "channel": "whiteboardcoder",
+      "views": 6369,
+      "duration_s": 302,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:02 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90084-98033",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90084-98033 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "l1NFgJVwaRA",
+      "title": "How to change oil on Toyota Sienna (1999-2003)",
+      "channel": "Rhyan Vibez",
+      "views": 19246,
+      "duration_s": 442,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:22 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.0L V6)",
+       "spec": "Toyota 90915-YZZD1",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam vs high beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "video",
+     "why": "no usable video"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2004,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2004 Sienna air filter 17801-0H010",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2004 Sienna cabin filter 87139-06030",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2004 Sienna wiper blade 85222-AE010",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2004 Sienna front brake pad 04465-08030",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2004 Sienna spark plug 90080-91180",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2010 Sienna spark plug 90919-01247",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-sienna-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2004 Sienna headlight bulb 90981-13047",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2004 Sienna oil filter 90915-20003",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-sienna-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "ToyotaPartsDeal: 2010 Sienna oil filter element kit 04152-31090",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-sienna-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "AutoPadre: Toyota Sienna battery group size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "AutoPadre: Toyota Sienna wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2004 Toyota Sienna V6 3.3L | TA35432, AF9010",
+     "url": "https://www.youtube.com/watch?v=pYrJfV3hJGA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2008 Toyota Sienna | AQ1048C",
+     "url": "https://www.youtube.com/watch?v=gOghwM0Qli8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "ArtFilCan for fun: How to install wipers for Toyota Sienna 2006 model.  Easy installation.",
+     "url": "https://www.youtube.com/watch?v=h4qAhlPhtY4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "How2Helen: How to: 2006 Toyota Sienna Battery Change (Battery Type 24F)",
+     "url": "https://www.youtube.com/watch?v=VoFoI_AqWHk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2004-10 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=IB7o1HGAEHw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Valley Mobile Automotive: 2004-2006 Toyota Sienna Spark Plug (How To) DIY Replacement",
+     "url": "https://www.youtube.com/watch?v=QLx8wArDpnQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How To Replace Headlights 2004-10 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=fZYTMcQ9ilI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Axtuo Ax: Save Money: DIY Toyota Sienna Oil Change (2004-2010)",
+     "url": "https://www.youtube.com/watch?v=in2n8w3YVic",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pYrJfV3hJGA",
+      "title": "How to Replace Engine Air Filter 2004 Toyota Sienna V6 3.3L | TA35432, AF9010",
+      "channel": "Filterheads",
+      "views": 52904,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-YZZ01 (replaces 17801-0H010)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-YZZ01 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gOghwM0Qli8",
+      "title": "How to Replace Cabin Air Filter 2008 Toyota Sienna | AQ1048C",
+      "channel": "Filterheads",
+      "views": 22711,
+      "duration_s": 113,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:53 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-06030",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-06030 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "h4qAhlPhtY4",
+      "title": "How to install wipers for Toyota Sienna 2006 model.  Easy installation.",
+      "channel": "ArtFilCan for fun",
+      "views": 4129,
+      "duration_s": 394,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:34 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in; Toyota 85222-AE010",
+       "src": [
+        "S3",
+        "S11"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in; Toyota 85212-0C012",
+       "src": [
+        "S3",
+        "S11"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear, 2004",
+       "spec": "14 in; Toyota 85242-AE010",
+       "src": [
+        "S3",
+        "S11"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear, 2005-2010",
+       "spec": "16 in; Toyota 85242-AE010",
+       "src": [
+        "S3",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VoFoI_AqWHk",
+      "title": "How to: 2006 Toyota Sienna Battery Change (Battery Type 24F)",
+      "channel": "How2Helen",
+      "views": 6725,
+      "duration_s": 255,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:15 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (34R also fits)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "IB7o1HGAEHw",
+      "title": "How To Replace Front Brakes 2004-10 Toyota Sienna",
+      "channel": "TRQ",
+      "views": 68315,
+      "duration_s": 450,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:30 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-08030",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "QLx8wArDpnQ",
+      "title": "2004-2006 Toyota Sienna Spark Plug (How To) DIY Replacement",
+      "channel": "Valley Mobile Automotive",
+      "views": 163393,
+      "duration_s": 1084,
+      "upload": null,
+      "match": "title says 2004-2006"
+     },
+     "video_note": "Shown on the 3.3L; the 3.5L (2007-2010) differs.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:04 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.3L V6 (2004-2006)",
+       "spec": "Toyota 90080-91180",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L V6 (2007-2010)",
+       "spec": "Toyota 90919-01247",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90080-91180 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the V6 the rear plugs sit under the intake plenum, which has to come off."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "fZYTMcQ9ilI",
+      "title": "How To Replace Headlights 2004-10 Toyota Sienna",
+      "channel": "TRQ",
+      "views": 49004,
+      "duration_s": 537,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:57 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90981-13047",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90981-13047 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Models with HID headlights use a different bulb and need a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "in2n8w3YVic",
+      "title": "Save Money: DIY Toyota Sienna Oil Change (2004-2010)",
+      "channel": "Axtuo Ax",
+      "views": 35640,
+      "duration_s": 234,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.3L V6 (2004-2006)",
+       "spec": "Toyota 90915-YZZD1",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter element, 3.5L V6 (2007-2010)",
+       "spec": "Toyota 04152-YZZA1 (replaces 04152-31090)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "The 3.5L uses a cartridge element in a housing, not a spin-on can."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2011,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2011 Sienna air filter 17801-0P051",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2011 Sienna cabin filter 87139-07010",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2011 Sienna wiper blade 85222-08020",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2011 Sienna front brake pad 04465-0E010",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2011 Sienna spark plug 90919-01233",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2020 Sienna spark plug 90919-01263",
+     "url": "https://www.toyotapartsdeal.com/oem-2020-toyota-sienna-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2011 Sienna low beam bulb 90981-AD008",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2011 Sienna oil filter element kit 04152-31090",
+     "url": "https://www.toyotapartsdeal.com/oem-2011-toyota-sienna-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Toyota Sienna battery group size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Toyota Sienna wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-sienna",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "ToyotaPartsDeal: 2020 Sienna cabin filter 87139-07020",
+     "url": "https://www.toyotapartsdeal.com/oem-2020-toyota-sienna-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Morozov Automotive: Toyota Sienna (2011-2020): Engine Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=B8B7hW4_Kig",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Morozov Automotive: Toyota Sienna (2011-2020): Cabin Air Filter Replacement (2017 Model Shown).",
+     "url": "https://www.youtube.com/watch?v=Dw6UHf283YI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2011-2020 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=2_MJHiKESjk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Viktor G Automotive: 2011-2020 Toyota Sienna Vehicle Battery Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=QVKycoe3uAA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2011-2020 Toyota Sienna",
+     "url": "https://www.youtube.com/watch?v=rzVsLerjhmI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2020 Toyota Sienna 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=atJyzcOTXrk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Headlight Bulbs - Toyota Sienna (2011-2020)",
+     "url": "https://www.youtube.com/watch?v=iDpO2dtoN4A",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "MrRangerZr1: 2011-2020 Toyota Sienna Oil Change DIY EASY",
+     "url": "https://www.youtube.com/watch?v=7qZBLEp0uAE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "B8B7hW4_Kig",
+      "title": "Toyota Sienna (2011-2020): Engine Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 31044,
+      "duration_s": 50,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:50 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P051",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Dw6UHf283YI",
+      "title": "Toyota Sienna (2011-2020): Cabin Air Filter Replacement (2017 Model Shown).",
+      "channel": "Morozov Automotive",
+      "views": 183334,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-07020 (87139-07010 on early years)",
+       "src": [
+        "S2",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07020 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "2_MJHiKESjk",
+      "title": "How to Replace Front Wiper Blades 2011-2020 Toyota Sienna",
+      "channel": "TRQ",
+      "views": 46268,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in; Toyota 85222-08020",
+       "src": [
+        "S3",
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in; Toyota 85212-0E050 (85212-06110 on early years)",
+       "src": [
+        "S3",
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in; Toyota 85242-08020",
+       "src": [
+        "S3",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QVKycoe3uAA",
+      "title": "2011-2020 Toyota Sienna Vehicle Battery Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 12378,
+      "duration_s": 527,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:47 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (34R also fits some years)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "rzVsLerjhmI",
+      "title": "How to Replace Front Brakes 2011-2020 Toyota Sienna",
+      "channel": "TRQ",
+      "views": 34206,
+      "duration_s": 992,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:32 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-0E010",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "atJyzcOTXrk",
+      "title": "How to Replace Spark Plugs 2011-2020 Toyota Sienna 3.5L V6",
+      "channel": "TRQ",
+      "views": 87399,
+      "duration_s": 2451,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": "Shown on the 3.5L V6; the 2.7L four-cylinder is easier.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 40:51 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.7L and 3.5L (2011-2016)",
+       "spec": "Toyota 90919-01233",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L (2017-2020)",
+       "spec": "Toyota 90919-01263",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01233 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the 3.5L V6 the rear plugs and coils sit under the intake, which takes extra time."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "iDpO2dtoN4A",
+      "title": "How to Replace Headlight Bulbs - Toyota Sienna (2011-2020)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 253,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:13 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "Toyota 90981-AD008",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90981-AD008 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Models with HID headlights use a different bulb and need a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7qZBLEp0uAE",
+      "title": "2011-2020 Toyota Sienna Oil Change DIY EASY",
+      "channel": "MrRangerZr1",
+      "views": 237990,
+      "duration_s": 179,
+      "upload": null,
+      "match": "title says 2011-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:59 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element kit",
+       "spec": "Toyota 04152-YZZA1 (replaces 04152-31090)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-YZZA1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Uses a cartridge element in a housing, not a spin-on can."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "year-by-year group size",
+     "why": "only AutoPadre listing found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

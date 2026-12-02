@@ -1,0 +1,2687 @@
+{
+ "model": "kia-optima",
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2001 Optima air filter 2811337101",
+     "url": "https://www.kiapartsnow.com/oem-2001-kia-optima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2006 Optima air filter 281132G000",
+     "url": "https://www.kiapartsnow.com/oem-2006-kia-optima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2006 Optima cabin air filter P87902G000A",
+     "url": "https://www.kiapartsnow.com/oem-2006-kia-optima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2001 Optima wiper blade 00009ADU22KA",
+     "url": "https://www.kiapartsnow.com/oem-2001-kia-optima-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Kia Optima battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-optima",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Kia Optima wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-optima",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2006 Optima brake pad set 581013CA70",
+     "url": "https://www.kiapartsnow.com/oem-2006-kia-optima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2001 Optima spark plug 1881811051",
+     "url": "https://www.kiapartsnow.com/oem-2001-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2006 Optima spark plug 1884011051",
+     "url": "https://www.kiapartsnow.com/oem-2006-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2001 Optima headlight bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2001-kia-optima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "KiaPartsNow: 2001 Optima oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2001-kia-optima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "Fixing cars and stuff: 2006 Kia Optima V6 2.7L spark plugs, intake manifold removal",
+     "url": "https://www.youtube.com/watch?v=AUekpDhEWFY",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Two Idiot's Garage : 2000-2006 Kia Optima Air Filter Change",
+     "url": "https://www.youtube.com/watch?v=GL_QEYExGUU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Neil Richard: How to change the battery in a 2004 KIA Optima",
+     "url": "https://www.youtube.com/watch?v=rJg0MYZu22Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Dan the Fix it Man: 2004 Kia Optima Front Brake Pad Replacement - DIY",
+     "url": "https://www.youtube.com/watch?v=xyYB61RRWSc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Kevin Heitz: 2003 kia optima 2.7 L spark plug change",
+     "url": "https://www.youtube.com/watch?v=JqK-4sT_7yg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Papa Van Twee: 2005 Kia Optima Headlight replacement",
+     "url": "https://www.youtube.com/watch?v=Y8aHznsxZnY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Neil Richard: How To Change Oil In A 2004 KIA Optima - 2.7L Engine",
+     "url": "https://www.youtube.com/watch?v=plKyGc6dlgs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "GL_QEYExGUU",
+      "title": "2000-2006 Kia Optima Air Filter Change",
+      "channel": "Two Idiot's Garage ",
+      "views": 943,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2001 cars",
+       "spec": "Kia 2811337101",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2006 cars",
+       "spec": "Kia 281132G000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2811337101 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2006 cars",
+       "spec": "Kia P87902G000A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "P87902G000A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (2001-2005), 24 in (2006); Kia 00009ADU22KA for the 22 in",
+       "src": [
+        "S4",
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in; Kia 00009ADU20KA",
+       "src": [
+        "S4",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "rJg0MYZu22Q",
+      "title": "How to change the battery in a 2004 KIA Optima",
+      "channel": "Neil Richard",
+      "views": 6253,
+      "duration_s": 436,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:16 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2002-2006 cars",
+       "spec": "Group 24",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xyYB61RRWSc",
+      "title": "2004 Kia Optima Front Brake Pad Replacement - DIY",
+      "channel": "Dan the Fix it Man",
+      "views": 5864,
+      "duration_s": 270,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:30 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 581013CA70",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JqK-4sT_7yg",
+      "title": "2003 kia optima 2.7 L spark plug change",
+      "channel": "Kevin Heitz",
+      "views": 31136,
+      "duration_s": 233,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": "Shown on the 2.7L V6. The 2.4L differs.",
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.4L (2001 cars)",
+       "spec": "Kia 1881811051",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.4L (2006 cars)",
+       "spec": "Kia 2741025000",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L V6 (2006 cars, iridium)",
+       "spec": "Kia 1884011051",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.5L and 2.7L V6 (2001 cars)",
+       "spec": "Kia 2741037100",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "1884011051 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the V6, the rear plugs sit under the intake manifold, which has to come off. The 2.4L is much easier."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Y8aHznsxZnY",
+      "title": "2005 Kia Optima Headlight replacement",
+      "channel": "Papa Van Twee",
+      "views": 40283,
+      "duration_s": 375,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, H7",
+       "spec": "Kia 1864755007L",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Headlight bulb, 9006 (HB4)",
+       "spec": "Kia 1864955009",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "The catalog lists both bulb types. Check the old bulb before you buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "plKyGc6dlgs",
+      "title": "How To Change Oil In A 2004 KIA Optima - 2.7L Engine",
+      "channel": "Neil Richard",
+      "views": 15543,
+      "duration_s": 1141,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": "Shown on the 2.7L. The 2.4L differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:01 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2001 group size",
+     "why": "sources disagree"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "2001-2005 part",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "2006 passenger part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 26,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2007 Optima air filter 281132G000",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2007 Optima cabin air filter P87902G000A",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2007 Optima wiper blade 00009ADU24KA",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Optima wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-optima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Kia Optima battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-optima",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2007 Optima brake pad set 581013CA70",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2007 Optima spark plug 2741025000",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2007 Optima spark plug 1884011051",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2007 Optima headlight bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2007 Optima oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2007-kia-optima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "Fixing cars and stuff: 2006 Kia Optima V6 2.7L spark plugs, intake manifold removal",
+     "url": "https://www.youtube.com/watch?v=AUekpDhEWFY",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2009 Kia Optima L4 2.4L",
+     "url": "https://www.youtube.com/watch?v=xDM-sTuUmu4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2008 Kia Optima | AQ1154",
+     "url": "https://www.youtube.com/watch?v=3qL8OZBHdY4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Prometheus Automotive: 2008 Kia Optima Brake Replacement",
+     "url": "https://www.youtube.com/watch?v=rIJ8i5RjQlI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Zachj2k2: 2007 Kia Optima 2.4L spark plug change",
+     "url": "https://www.youtube.com/watch?v=RtF-Km3MpzI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Man’s Man’s Van: How to Change Oil in 2008 Optima HTWL",
+     "url": "https://www.youtube.com/watch?v=wHZiNmZdI7I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "xDM-sTuUmu4",
+      "title": "How to Replace Engine Air Filter 2009 Kia Optima L4 2.4L",
+      "channel": "Filterheads",
+      "views": 4218,
+      "duration_s": 135,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 281132G000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "281132G000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "3qL8OZBHdY4",
+      "title": "How to Replace Cabin Air Filter 2008 Kia Optima | AQ1154",
+      "channel": "Filterheads",
+      "views": 42034,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia P87902G000A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "P87902G000A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in; Kia 00009ADU24KA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in; Kia 00009ADU18UKA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most years",
+       "spec": "Group 24",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "2009 cars list a different size (124R). Match the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "rIJ8i5RjQlI",
+      "title": "2008 Kia Optima Brake Replacement",
+      "channel": "Prometheus Automotive",
+      "views": 3460,
+      "duration_s": 934,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:34 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 581013CA70",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "RtF-Km3MpzI",
+      "title": "2007 Kia Optima 2.4L spark plug change",
+      "channel": "Zachj2k2",
+      "views": 5845,
+      "duration_s": 406,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "Shown on the 2.4L. The 2.7L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.4L",
+       "spec": "Kia 2741025000",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L V6",
+       "spec": "Kia 1884011051",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "2741025000 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the 2.7L V6 the rear plugs sit under the intake manifold, which makes it a longer job."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, H7",
+       "spec": "Kia 1864755007L",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Headlight bulb, H11B",
+       "spec": "Kia 1864955009H",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "The catalog lists both bulb types. Check the old bulb before you buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wHZiNmZdI7I",
+      "title": "How to Change Oil in 2008 Optima HTWL",
+      "channel": "Man’s Man’s Van",
+      "views": 14170,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2009 group size",
+     "why": "source lists a different size for that year"
+    },
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "only video found was for another car"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which bulb is the low beam",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2011,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2011 Optima air filter 281132P100",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2011 Optima cabin air filter 2TF79AQ000",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2011 Optima wiper blade 00009ADU24KA",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Optima wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-optima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Kia Optima battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-optima",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2011 Optima brake pad set 581013VA50",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2015 Optima spark plug 1884909085",
+     "url": "https://www.kiapartsnow.com/oem-2015-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2011 Optima spark plug 1885111060",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2011 Optima headlight bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2011 Optima oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-optima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2013 Kia Optima L4 2.4L | TA36124, AF5185",
+     "url": "https://www.youtube.com/watch?v=L3jh80hvzMg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2012 Kia Optima | AQ1144",
+     "url": "https://www.youtube.com/watch?v=xjquxBsnGpc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade Set 2011-2016 Kia Optima",
+     "url": "https://www.youtube.com/watch?v=zFnwEXmaVOQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2011-2016 Kia Optima",
+     "url": "https://www.youtube.com/watch?v=t6ETF3bKQNc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2011-2016 Kia Optima",
+     "url": "https://www.youtube.com/watch?v=ye-7TVQH6lY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "BeeCee Built: 2010-2015 Kia Optima Spark Plug Replacement (2.4L GDI)",
+     "url": "https://www.youtube.com/watch?v=MYgzjhmUwZ4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "DruManjiDrew: How to EASILY Change Headlight Bulbs on Kia Optima 2011-2015",
+     "url": "https://www.youtube.com/watch?v=ZvdLjyFJa8g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2011-2016 Kia Optima 2.4L L4",
+     "url": "https://www.youtube.com/watch?v=J4h3zEpONFw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "L3jh80hvzMg",
+      "title": "How to Replace Engine Air Filter 2013 Kia Optima L4 2.4L | TA36124, AF5185",
+      "channel": "Filterheads",
+      "views": 11969,
+      "duration_s": 142,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:22 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (one of two listed numbers)",
+       "spec": "Kia 281132P100",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (other listed number)",
+       "spec": "Kia 281133S100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "281132P100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Which number fits depends on your engine. Check yours before you buy."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xjquxBsnGpc",
+      "title": "How to Replace Cabin Air Filter 2012 Kia Optima | AQ1144",
+      "channel": "Filterheads",
+      "views": 197206,
+      "duration_s": 112,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 2TF79AQ000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2TF79AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "zFnwEXmaVOQ",
+      "title": "How to Replace Wiper Blade Set 2011-2016 Kia Optima",
+      "channel": "TRQ",
+      "views": 1827,
+      "duration_s": 94,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:34 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in; Kia 00009ADU24KA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in; Kia 00009ADU18KA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "t6ETF3bKQNc",
+      "title": "How to Replace Battery 2011-2016 Kia Optima",
+      "channel": "TRQ",
+      "views": 2167,
+      "duration_s": 267,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2011 and 2015 cars",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2012-2013 cars",
+       "spec": "Group 24",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Group size changed between years. 2014 cars list 124R. Match the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ye-7TVQH6lY",
+      "title": "How to Replace Front Brakes 2011-2016 Kia Optima",
+      "channel": "TRQ",
+      "views": 5055,
+      "duration_s": 703,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:43 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 581013VA50",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "MYgzjhmUwZ4",
+      "title": "2010-2015 Kia Optima Spark Plug Replacement (2.4L GDI)",
+      "channel": "BeeCee Built",
+      "views": 96584,
+      "duration_s": 751,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": "Shown on the 2.4L GDI.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:31 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (listed for 2011-2015 sedans)",
+       "spec": "Kia 1884909085",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (other listed number)",
+       "spec": "Kia 1885111060",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "1884909085 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The hybrid is not covered. Which number fits depends on your engine, so check yours."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZvdLjyFJa8g",
+      "title": "How to EASILY Change Headlight Bulbs on Kia Optima 2011-2015",
+      "channel": "DruManjiDrew",
+      "views": 740901,
+      "duration_s": 262,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:22 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, H7",
+       "spec": "Kia 1864755007L",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Headlight bulb, H11B",
+       "spec": "Kia 1864955009H",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "The catalog lists both bulb types. Some trims have HID headlights (D1S), which is a shop job. Check the old bulb before you buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "J4h3zEpONFw",
+      "title": "How to Change Oil 2011-2016 Kia Optima 2.4L L4",
+      "channel": "TRQ",
+      "views": 1586,
+      "duration_s": 316,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "which number fits which engine",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which bulb is the low beam",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 28,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g4": {
+   "years": [
+    2016,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2016 Optima air filter 28113C1500",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2016 Optima cabin air filter D5C79AC000",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2016 Optima wiper blade 00009ADU26UKA",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Optima wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-optima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Kia Optima battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-optima",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2016 Optima brake pad set 58101D4A20",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2016 Optima spark plug 1884911070",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2020 Optima spark plug 1885709085",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-optima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2016 Optima headlight bulb 1864755007S",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-optima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2020 Optima oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-optima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "YOUCANIC: 2015-2020 Kia Optima Replace Air Filter",
+     "url": "https://www.youtube.com/watch?v=tdPLxUSJbCA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Kia Optima Cabin Air Filter Replacement ( 2016 2017 2018 2019 2020 )",
+     "url": "https://www.youtube.com/watch?v=WAR2GG3Uo6c",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": 2016 To 2020 Kia Optima How To Change Wiper Blades With Sizes & Part Numbers - Quick & Easy",
+     "url": "https://www.youtube.com/watch?v=Ez5n8gVPnvQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2015-2020 Kia Optima Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=yRKgYEEwtR4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2015-2020 Kia Optima Front Brake Pad and Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=MoEyHnUCMuc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2015-2020 Kia Optima Coil Pack and Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=DTnNfeOklgs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "YOUCANIC: 2016-2020 Kia Optima Low Beam Light Bulb Replacement",
+     "url": "https://www.youtube.com/watch?v=1B_LvuC6HTo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Sergey Pip: DIY: 2015 - 2020 Kia Optima 2.4 liter oil change | How to",
+     "url": "https://www.youtube.com/watch?v=by661mzVbEM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "tdPLxUSJbCA",
+      "title": "2015-2020 Kia Optima Replace Air Filter",
+      "channel": "YOUCANIC",
+      "views": 19202,
+      "duration_s": 65,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:05 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (one of two listed numbers)",
+       "spec": "Kia 28113C1500",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (other listed number)",
+       "spec": "Kia 28113C1100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113C1500 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Which number fits depends on your engine. Check yours before you buy."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WAR2GG3Uo6c",
+      "title": "Kia Optima Cabin Air Filter Replacement ( 2016 2017 2018 2019 2020 )",
+      "channel": "",
+      "views": 0,
+      "duration_s": 110,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia D5C79AC000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "D5C79AC000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Ez5n8gVPnvQ",
+      "title": "2016 To 2020 Kia Optima How To Change Wiper Blades With Sizes & Part Numbers - Quick & Easy",
+      "channel": "",
+      "views": 0,
+      "duration_s": 82,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:22 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in; Kia 00009ADU26UKA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in; Kia 00009ADU18UKA",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "yRKgYEEwtR4",
+      "title": "2015-2020 Kia Optima Battery Replacement",
+      "channel": "YOUCANIC",
+      "views": 77309,
+      "duration_s": 264,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:24 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018-2020 cars",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2016-2017 cars",
+       "spec": "Group H7 (94R) or H6 (48)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MoEyHnUCMuc",
+      "title": "2015-2020 Kia Optima Front Brake Pad and Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 19028,
+      "duration_s": 248,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:08 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 58101D4A20 (58101D5A10 on some cars)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DTnNfeOklgs",
+      "title": "2015-2020 Kia Optima Coil Pack and Spark Plug Replacement",
+      "channel": "YOUCANIC",
+      "views": 51250,
+      "duration_s": 684,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:24 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (listed for 2016-2020 sedans)",
+       "spec": "Kia 1884911070",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (other listed number)",
+       "spec": "Kia 1884908080",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2020 cars)",
+       "spec": "Kia 1885709085",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "1884911070 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The hybrids are not covered. Which number fits depends on your engine, so check yours."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "1B_LvuC6HTo",
+      "title": "2016-2020 Kia Optima Low Beam Light Bulb Replacement",
+      "channel": "YOUCANIC",
+      "views": 172141,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, H7 halogen",
+       "spec": "Kia 1864755007S",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some cars have HID headlights (D3S bulb), which is a shop job. Check the old bulb before you buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "by661mzVbEM",
+      "title": "DIY: 2015 - 2020 Kia Optima 2.4 liter oil change | How to",
+      "channel": "Sergey Pip",
+      "views": 50660,
+      "duration_s": 318,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "air filter and spark plugs",
+     "fact": "which number fits which engine",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 27,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia K5 battery size",
+     "url": "https://www.autopadre.com/battery-size/kia-k5",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia K5 wiper size",
+     "url": "https://www.autopadre.com/wiper-size/kia-k5",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2023 Kia K5 (AQ1295)",
+     "url": "https://www.youtube.com/watch?v=IJBaEZygT98",
+     "kind": "video"
+    },
+    "V1": {
+     "title": ": 2021 KIA K5 Air Filter Change",
+     "url": "https://www.youtube.com/watch?v=-wWefp35Go4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2023 Kia K5 | AQ1295",
+     "url": "https://www.youtube.com/watch?v=IJBaEZygT98",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fuller Boy: 2022 Kia K5 GT Line Front Brake Change & Grease",
+     "url": "https://www.youtube.com/watch?v=H3rLkXiSoLs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": A 60k Miles Spark Plugs Replacement on 2022-24 KIA K5//Complete Guide//Torque Value @WrenchingRyan",
+     "url": "https://www.youtube.com/watch?v=zpjGw2L56As",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "903GMC: 2025 Kia k5 Gt line how to oil change",
+     "url": "https://www.youtube.com/watch?v=e7yQsesBGVU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "-wWefp35Go4",
+      "title": "2021 KIA K5 Air Filter Change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "IJBaEZygT98",
+      "title": "How to Replace Cabin Air Filter 2023 Kia K5 | AQ1295",
+      "channel": "Filterheads",
+      "views": 16153,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (aftermarket)",
+       "spec": "AQ1295",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "AQ1295 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48); AGM on 2022-2025 cars",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "H3rLkXiSoLs",
+      "title": "2022 Kia K5 GT Line Front Brake Change & Grease",
+      "channel": "Fuller Boy",
+      "views": 34684,
+      "duration_s": 523,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:43 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "zpjGw2L56As",
+      "title": "A 60k Miles Spark Plugs Replacement on 2022-24 KIA K5//Complete Guide//Torque Value @WrenchingRyan",
+      "channel": "",
+      "views": 0,
+      "duration_s": 628,
+      "upload": null,
+      "match": "title says 2022-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:28 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "e7yQsesBGVU",
+      "title": "2025 Kia k5 Gt line how to oil change",
+      "channel": "903GMC",
+      "views": 10201,
+      "duration_s": 560,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:20 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type and video",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

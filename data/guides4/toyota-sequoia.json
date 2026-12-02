@@ -1,0 +1,1548 @@
+{
+ "model": "toyota-sequoia",
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2001 Sequoia air filter 17801-07010",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-sequoia-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2001 Sequoia wiper blade 85222-0C012",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-sequoia-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2001 Sequoia brake pad 04465-0C012",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-sequoia-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2007 Sequoia brake pad 04465-35290",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-sequoia-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2001 Sequoia spark plug 90919-01166",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-sequoia-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2007 Sequoia spark plug 90080-91180",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-sequoia-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2001 Sequoia oil filter 90915-20004",
+     "url": "https://www.toyotapartsdeal.com/oem-2001-toyota-sequoia-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Toyota Sequoia battery size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sequoia",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Autofiles: Toyota Sequoia headlight bulb size",
+     "url": "https://www.autofiles.com/bulb-size/toyota/sequoia/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 01-04 Toyota Sequoia",
+     "url": "https://www.youtube.com/watch?v=8UdmwNIlvFk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Rough&Ready: Cabin Air Filter  |  1st Gen Tundra/Sequoia (2001-2007)",
+     "url": "https://www.youtube.com/watch?v=f2JCVgYtD44",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "VITO'S GARAGE: 2005 Toyota Sequoia installing new battery/ Hовая батарея",
+     "url": "https://www.youtube.com/watch?v=mmF6pOV_Mj4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2001-07 Toyota Sequoia",
+     "url": "https://www.youtube.com/watch?v=45kou_OwVBw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Daryl D: 2001 Toyota Sequoia 4.7L spark plugs",
+     "url": "https://www.youtube.com/watch?v=KI_tDC_bwV8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2001-07 Toyota Sequoia",
+     "url": "https://www.youtube.com/watch?v=LvTV5wRD5Kw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Trail Runner Customs: 2001-2007 Toyota Sequoia Oil Change (1st Gen)",
+     "url": "https://www.youtube.com/watch?v=X7aSJLFNnCM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8UdmwNIlvFk",
+      "title": "How To Replace Engine Air Filter 01-04 Toyota Sequoia",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 27264,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2001-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.7L V8)",
+       "spec": "Toyota 17801-07010",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-07010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "f2JCVgYtD44",
+      "title": "Cabin Air Filter  |  1st Gen Tundra/Sequoia (2001-2007)",
+      "channel": "Rough&Ready",
+      "views": 90216,
+      "duration_s": 109,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Toyota 85222-0C012",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Toyota 85212-0C012",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Toyota 85242-34011",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "mmF6pOV_Mj4",
+      "title": "2005 Toyota Sequoia installing new battery/ Hовая батарея",
+      "channel": "VITO'S GARAGE",
+      "views": 14017,
+      "duration_s": 385,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:25 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size (check the label on yours)",
+       "spec": "Group 27F, 24F or 34R",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 27F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "45kou_OwVBw",
+      "title": "How to Replace Front Brakes 2001-07 Toyota Sequoia",
+      "channel": "TRQ",
+      "views": 46595,
+      "duration_s": 545,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad set, 2001-2006",
+       "spec": "Toyota 04465-0C012",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Front pad set, 2007",
+       "spec": "Toyota 04465-35290",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": "Part numbers are confirmed for 2001 and 2007. Check your year before buying."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "KI_tDC_bwV8",
+      "title": "2001 Toyota Sequoia 4.7L spark plugs",
+      "channel": "Daryl D",
+      "views": 30329,
+      "duration_s": 471,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:51 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2001-2006 (8 needed)",
+       "spec": "Toyota 90919-01166",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2007 (8 needed)",
+       "spec": "Toyota 90080-91180",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01166 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Part numbers are confirmed for 2001 and 2007. Check your year before buying."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "LvTV5wRD5Kw",
+      "title": "How to Replace Headlights 2001-07 Toyota Sequoia",
+      "channel": "TRQ",
+      "views": 55307,
+      "duration_s": 340,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:40 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9003",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "X7aSJLFNnCM",
+      "title": "2001-2007 Toyota Sequoia Oil Change (1st Gen)",
+      "channel": "Trail Runner Customs",
+      "views": 37664,
+      "duration_s": 332,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:32 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.7L V8)",
+       "spec": "Toyota 90915-YZZD3",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD3 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 38,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2008 Sequoia air filter 17801-0S010",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-toyota-sequoia-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2022 Sequoia air filter 17801-0P100",
+     "url": "https://www.toyotapartsdeal.com/oem-2022-toyota-sequoia-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2008 Sequoia cabin air filter 87139-07010",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-toyota-sequoia-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2022 Sequoia cabin air filter 87139-50100",
+     "url": "https://www.toyotapartsdeal.com/oem-2022-toyota-sequoia-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Sequoia wiper size",
+     "url": "https://www.autopadre.com/wiper-size/toyota-sequoia",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Toyota Sequoia battery size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sequoia",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2008 Sequoia brake pad 04465-0C020",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-toyota-sequoia-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2022 Sequoia brake pad 04465-02440",
+     "url": "https://www.toyotapartsdeal.com/oem-2022-toyota-sequoia-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "ToyotaPartsDeal: 2008 Sequoia spark plug 90919-01191",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-toyota-sequoia-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Autofiles: Toyota Sequoia headlight bulb size",
+     "url": "https://www.autofiles.com/bulb-size/toyota/sequoia/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "ToyotaPartsDeal: 2008 Sequoia oil filter 90915-20004",
+     "url": "https://www.toyotapartsdeal.com/oem-2008-toyota-sequoia-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": 2008–2022 Toyota Sequoia Engine Air Filter Replacement – Easy 5 Minute DIY",
+     "url": "https://www.youtube.com/watch?v=LeqYmq8aH8U",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2008 Toyota Sequoia",
+     "url": "https://www.youtube.com/watch?v=6__lWRka1pg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "eaglejfm: 2007-2013 Toyota Tundra or Toyota Sequoia wiper blade replacement",
+     "url": "https://www.youtube.com/watch?v=R14qCz2V-Ko",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Toyota Tundra and Sequoia battery replacement 27F EASY! 2008-2022",
+     "url": "https://www.youtube.com/watch?v=Obe5NGKaHhQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Trick Shift Garage: 2007-2021 Toyota TUNDRA and 2008-2022 Toyota SEQUOIA Brake Pad and Rotor Replacement!",
+     "url": "https://www.youtube.com/watch?v=5cVOmGricGQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Mend and Make: How to replace Sparkplugs on a Toyota Sequoia/Tundra 2007-2019",
+     "url": "https://www.youtube.com/watch?v=Ilk38Q2Lepk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "repairvehicle: 2008-2020 Toyota Sequoia/Tundra GX460 oil change and filter, Amsoil oil, 1st option",
+     "url": "https://www.youtube.com/watch?v=Vt7DJpU_0eM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "LeqYmq8aH8U",
+      "title": "2008–2022 Toyota Sequoia Engine Air Filter Replacement – Easy 5 Minute DIY",
+      "channel": "",
+      "views": 0,
+      "duration_s": 347,
+      "upload": null,
+      "match": "title says 2008-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2008-2021",
+       "spec": "Toyota 17801-0S010",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2022 (5.7L)",
+       "spec": "Toyota 17801-0P100",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0S010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "The 2008 listing also covers later years. Check your engine and VIN before buying."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "6__lWRka1pg",
+      "title": "How to Replace Cabin Air Filter 2008 Toyota Sequoia",
+      "channel": "Filterheads",
+      "views": 4469,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2008-2021",
+       "spec": "Toyota 87139-07010",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2022",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": "The 2008 listing shows two cabin filter numbers. Check your VIN with a dealer."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "R14qCz2V-Ko",
+      "title": "2007-2013 Toyota Tundra or Toyota Sequoia wiper blade replacement",
+      "channel": "eaglejfm",
+      "views": 189907,
+      "duration_s": 215,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:35 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver, 2008-2009",
+       "spec": "24 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger, 2008-2014",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver, 2010-2022",
+       "spec": "26 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger, 2015-2022",
+       "spec": "24 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "11 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Obe5NGKaHhQ",
+      "title": "Toyota Tundra and Sequoia battery replacement 27F EASY! 2008-2022",
+      "channel": "",
+      "views": 0,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2008-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size (check the label on yours)",
+       "spec": "Group 27F (24F or 34R also listed)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 27F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "5cVOmGricGQ",
+      "title": "2007-2021 Toyota TUNDRA and 2008-2022 Toyota SEQUOIA Brake Pad and Rotor Replacement!",
+      "channel": "Trick Shift Garage",
+      "views": 48116,
+      "duration_s": 3142,
+      "upload": null,
+      "match": "title says 2008-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 52:22 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad set, 2008-2021",
+       "spec": "Toyota 04465-0C020",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front pad set, 2022",
+       "spec": "Toyota 04465-02440",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Ilk38Q2Lepk",
+      "title": "How to replace Sparkplugs on a Toyota Sequoia/Tundra 2007-2019",
+      "channel": "Mend and Make",
+      "views": 4739,
+      "duration_s": 597,
+      "upload": null,
+      "match": "title says 2008-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (8 needed)",
+       "spec": "Toyota 90919-01191",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01191 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2008-2017",
+       "spec": "H11",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "High beam bulb, 2008-2017",
+       "spec": "9005",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Vt7DJpU_0eM",
+      "title": "2008-2020 Toyota Sequoia/Tundra GX460 oil change and filter, Amsoil oil, 1st option",
+      "channel": "repairvehicle",
+      "views": 116431,
+      "duration_s": 872,
+      "upload": null,
+      "match": "title says 2008-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:32 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZD3",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Oil filter element kit (cartridge style)",
+       "spec": "Toyota 04152-YZZA4",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD3 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Two oil filter parts are listed for this generation. Check your engine before buying."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type 2018-2022",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "video",
+     "why": "pack videos are headlight upgrades, not bulb swaps"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 40,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia air filter 17801-F4010",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia cabin air filter 87139-0C010",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia wiper blade 85212-0C040",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Sequoia wiper size",
+     "url": "https://www.autopadre.com/wiper-size/toyota-sequoia",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Sequoia battery size",
+     "url": "https://www.autopadre.com/battery-size/toyota-sequoia",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia brake pad 04465-02580",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia spark plug 90919-A1006",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2023 Sequoia oil filter 90915-10010",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-sequoia-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Apex Overland: How to change the Engine Air Filters on a 2023 Toyota Sequoia",
+     "url": "https://www.youtube.com/watch?v=Wb1f9k9qQ0A",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2023 - 2024 Toyota Sequoia Cabin Air filter Replacement - How To Change Replace AC Filter Location",
+     "url": "https://www.youtube.com/watch?v=V960F4JcwdY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Morozov Automotive: Toyota Sequoia (2023-2026): Windshield Wipers Change! Front And Rear.",
+     "url": "https://www.youtube.com/watch?v=sUZJwW1EZUg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "NitroZ18 Fishing: How to Change Your Oil in a 3rd Gen Toyota Sequoia TRD Pro, and Add the Proper Fumoto Valve!",
+     "url": "https://www.youtube.com/watch?v=X5DdTMBEpo4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Wb1f9k9qQ0A",
+      "title": "How to change the Engine Air Filters on a 2023 Toyota Sequoia",
+      "channel": "Apex Overland",
+      "views": 2560,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-F4010",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-F4010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "V960F4JcwdY",
+      "title": "2023 - 2024 Toyota Sequoia Cabin Air filter Replacement - How To Change Replace AC Filter Location",
+      "channel": "PYR Automotive ",
+      "views": 7909,
+      "duration_s": 184,
+      "upload": null,
+      "match": "title says 2023-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-0C010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-0C010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "sUZJwW1EZUg",
+      "title": "Toyota Sequoia (2023-2026): Windshield Wipers Change! Front And Rear.",
+      "channel": "Morozov Automotive",
+      "views": 1056,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front passenger",
+       "spec": "Toyota 85212-0C040",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, front, driver and passenger",
+       "spec": "24 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Toyota 85242-0E110",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear, 2025",
+       "spec": "10 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12 volt battery group size",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Hybrid model. Do not touch the orange high-voltage cables; only the 12 volt battery is a DIY job."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front pad set",
+       "spec": "Toyota 04465-02580",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Rear pad set",
+       "spec": "Toyota 04466-60191",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed)",
+       "spec": "Toyota 90919-01295",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01295 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "X5DdTMBEpo4",
+      "title": "How to Change Your Oil in a 3rd Gen Toyota Sequoia TRD Pro, and Add the Proper Fumoto Valve!",
+      "channel": "NitroZ18 Fishing",
+      "views": 5688,
+      "duration_s": 858,
+      "upload": null,
+      "match": "title names the 3rd gen"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZN3",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZN3 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "2023-2024 rear size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 28,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

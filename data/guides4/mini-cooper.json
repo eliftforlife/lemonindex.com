@@ -1,0 +1,1184 @@
+{
+ "model": "mini-cooper",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Mini Cooper battery sizes 2002-2012",
+     "url": "https://www.autofiles.com/battery-size/mini/cooper/",
+     "kind": "reference"
+    },
+    "V6": {
+     "title": "JbP Garage: 2005 MINI COOPER S BASIC SERVICES ( Oil, Spark Plugs, and Filter Change)",
+     "url": "https://www.youtube.com/watch?v=jHsJRvb4ckE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Economy 9015: 2006 Mini Cooper S Oil Change",
+     "url": "https://www.youtube.com/watch?v=ilHk1GGnzx0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2005-2006 Cooper and Cooper S",
+       "spec": "Group H5 (47H5)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "jHsJRvb4ckE",
+      "title": "2005 MINI COOPER S BASIC SERVICES ( Oil, Spark Plugs, and Filter Change)",
+      "channel": "JbP Garage",
+      "views": 6164,
+      "duration_s": 446,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:26 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ilHk1GGnzx0",
+      "title": "2006 Mini Cooper S Oil Change",
+      "channel": "Economy 9015",
+      "views": 22164,
+      "duration_s": 643,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers, wiper lengths, bulb types",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Mini Cooper battery sizes 2002-2012",
+     "url": "https://www.autofiles.com/battery-size/mini/cooper/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: MINI Cooper Engine Air Filter Replacement DIY (2007-2012 R56 MINI Cooper, Coopers, JCW)",
+     "url": "https://www.youtube.com/watch?v=KBt0V_WbsT4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2007-2013 Mini Cooper",
+     "url": "https://www.youtube.com/watch?v=XUEkITojBM0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade 2007-2013 Mini Cooper",
+     "url": "https://www.youtube.com/watch?v=5FSGMMIcEjg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "EricTheCarGuy: 2007-2013 Mini Cooper S (R56) Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=3WpqmJT_Wc0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2013 Mini Cooper",
+     "url": "https://www.youtube.com/watch?v=6JEhJpjf04s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Metaloop DIY - Cars and Tools: Complete 2007-2013 Mini Cooper S Oil Change and Spark Plug 60k Service Guide (2nd Gen R56)",
+     "url": "https://www.youtube.com/watch?v=O0eUbJHJ9Nw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulb 2007-2013 Mini Cooper",
+     "url": "https://www.youtube.com/watch?v=EoVtzBN2RaI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Mini Cooper 2007-2013",
+     "url": "https://www.youtube.com/watch?v=UqjgiYFCRGo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "KBt0V_WbsT4",
+      "title": "MINI Cooper Engine Air Filter Replacement DIY (2007-2012 R56 MINI Cooper, Coopers, JCW)",
+      "channel": "FCP Euro",
+      "views": 33465,
+      "duration_s": 272,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:32 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XUEkITojBM0",
+      "title": "How to Replace Cabin Air Filter 2007-2013 Mini Cooper",
+      "channel": "TRQ",
+      "views": 73722,
+      "duration_s": 162,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:42 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "5FSGMMIcEjg",
+      "title": "How to Replace Wiper Blade 2007-2013 Mini Cooper",
+      "channel": "TRQ",
+      "views": 38468,
+      "duration_s": 62,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "3WpqmJT_Wc0",
+      "title": "2007-2013 Mini Cooper S (R56) Battery Replacement",
+      "channel": "EricTheCarGuy",
+      "views": 300112,
+      "duration_s": 406,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2007-2012 Cooper and Cooper S",
+       "spec": "Group H4 (AGM: H6 or H7, by year and engine)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H4 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6JEhJpjf04s",
+      "title": "How to Replace Front Brakes 2007-2013 Mini Cooper",
+      "channel": "TRQ",
+      "views": 42470,
+      "duration_s": 583,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:43 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "O0eUbJHJ9Nw",
+      "title": "Complete 2007-2013 Mini Cooper S Oil Change and Spark Plug 60k Service Guide (2nd Gen R56)",
+      "channel": "Metaloop DIY - Cars and Tools",
+      "views": 18602,
+      "duration_s": 1228,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 20:28 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "EoVtzBN2RaI",
+      "title": "How to Replace Headlight Bulb 2007-2013 Mini Cooper",
+      "channel": "TRQ",
+      "views": 72864,
+      "duration_s": 110,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:50 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "UqjgiYFCRGo",
+      "title": "Oil Change & Filter Replacement Mini Cooper 2007-2013",
+      "channel": "2CarPros",
+      "views": 149391,
+      "duration_s": 270,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "sources conflicted (halogen vs xenon)"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "part number",
+     "why": "source could not be opened to confirm engine fitment"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 2,
+    "removed": 1,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2024
+   ],
+   "sources": {
+    "V1": {
+     "title": "FCP Euro: MINI Cooper Engine Air Filter Replacement DIY (2014-2024 MINI F60 Countryman, F54 Clubman, BMW X1)",
+     "url": "https://www.youtube.com/watch?v=3r6f3vxoKYk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: MINI Cooper Cabin Air Filter Replacement DIY (2014-2024 MINI F60 Countryman, F54 Clubman, BMW X1)",
+     "url": "https://www.youtube.com/watch?v=PDgxaKm6ddw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: MINI Cooper Front & Rear Wiper Blade Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+     "url": "https://www.youtube.com/watch?v=8VrilpplUgs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Cooper & Bimmer Experts: Mini Cooper F56 Car Battery Exchange (2014, 2015, 2016, 2017, 2018, 2019)",
+     "url": "https://www.youtube.com/watch?v=OfEeHuRCGCU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: MINI Cooper Front Brake Pad & Rotor Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+     "url": "https://www.youtube.com/watch?v=14gV57zwzH8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: MINI Cooper Spark Plug & Ignition Coil Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+     "url": "https://www.youtube.com/watch?v=4Cn1-j61DXc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Paul79UF: 2014 To 2024 MINI Cooper How To Change Headlight Bulbs With Part Number - Low Beam & High Beam",
+     "url": "https://www.youtube.com/watch?v=oVwDjVShyBg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Kies Motorsports: MINI COOPER OIL CHANGE DIY (2013-2023) + RESET THE OIL LIGHT",
+     "url": "https://www.youtube.com/watch?v=LzOXi5iDtAI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3r6f3vxoKYk",
+      "title": "MINI Cooper Engine Air Filter Replacement DIY (2014-2024 MINI F60 Countryman, F54 Clubman, BMW X1)",
+      "channel": "FCP Euro",
+      "views": 2222,
+      "duration_s": 230,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:50 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PDgxaKm6ddw",
+      "title": "MINI Cooper Cabin Air Filter Replacement DIY (2014-2024 MINI F60 Countryman, F54 Clubman, BMW X1)",
+      "channel": "FCP Euro",
+      "views": 7689,
+      "duration_s": 245,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "8VrilpplUgs",
+      "title": "MINI Cooper Front & Rear Wiper Blade Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+      "channel": "FCP Euro",
+      "views": 4761,
+      "duration_s": 213,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OfEeHuRCGCU",
+      "title": "Mini Cooper F56 Car Battery Exchange (2014, 2015, 2016, 2017, 2018, 2019)",
+      "channel": "Cooper & Bimmer Experts",
+      "views": 401893,
+      "duration_s": 225,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "14gV57zwzH8",
+      "title": "MINI Cooper Front Brake Pad & Rotor Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+      "channel": "FCP Euro",
+      "views": 3329,
+      "duration_s": 1024,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:04 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4Cn1-j61DXc",
+      "title": "MINI Cooper Spark Plug & Ignition Coil Replacement DIY (2014-2024 MINI Countryman, Clubman, BMW X1)",
+      "channel": "FCP Euro",
+      "views": 2220,
+      "duration_s": 614,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:14 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "oVwDjVShyBg",
+      "title": "2014 To 2024 MINI Cooper How To Change Headlight Bulbs With Part Number - Low Beam & High Beam",
+      "channel": "Paul79UF",
+      "views": 5357,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2014-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "LzOXi5iDtAI",
+      "title": "MINI COOPER OIL CHANGE DIY (2013-2023) + RESET THE OIL LIGHT",
+      "channel": "Kies Motorsports",
+      "views": 144452,
+      "duration_s": 405,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers, sizes",
+     "why": "no usable source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 1,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

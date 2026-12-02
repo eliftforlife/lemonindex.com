@@ -1,0 +1,1572 @@
+{
+ "model": "ford-ranger",
+ "diy": {
+  "g3": {
+   "years": [
+    2005,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2005 Ranger air filter 2L2Z-9601-AC",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-ranger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "AutoPadre: Ford Ranger wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Ranger battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "Headlight Size: Ford Ranger bulb chart",
+     "url": "http://headlightsize.com/ford/ranger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2005 Ranger battery BXL-59",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-ranger-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Rookie Repairs: How to Replace Air Filter Ford Ranger 1998 - 2011",
+     "url": "https://www.youtube.com/watch?v=ymeUyHc_wxY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Nicholas Ryan: How To Change a Cabin Air Filter For a 2001-2012 Ford Ranger",
+     "url": "https://www.youtube.com/watch?v=Pt6tbThc0EQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Homeowner Repair: How To Replace Ford Ranger Windshield Wiper Blades 2001-2011",
+     "url": "https://www.youtube.com/watch?v=YVe_SV7Ks80",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Rifter: How to Change a Vehicle Battery - 2010 Ford Ranger XLT Battery Replacement - Group Size 58",
+     "url": "https://www.youtube.com/watch?v=F6RPzFPrZfQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 1998-2011 Ford Ranger",
+     "url": "https://www.youtube.com/watch?v=zJeLgGwjYSc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 1998-2011 Ford Ranger 3.0L V6",
+     "url": "https://www.youtube.com/watch?v=bDRYC-Tpsjs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 01-11 Ford Ranger",
+     "url": "https://www.youtube.com/watch?v=b-8HfOcOjuk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Another AG: 2010 Ford Ranger 2.3L Oil Change",
+     "url": "https://www.youtube.com/watch?v=L5G4S5mRaeY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ymeUyHc_wxY",
+      "title": "How to Replace Air Filter Ford Ranger 1998 - 2011",
+      "channel": "Rookie Repairs",
+      "views": 11112,
+      "duration_s": 220,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:40 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 2L2Z-9601-AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "2L2Z-9601-AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Fits the 2.3L, 3.0L and 4.0L engines."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Pt6tbThc0EQ",
+      "title": "How To Change a Cabin Air Filter For a 2001-2012 Ford Ranger",
+      "channel": "Nicholas Ryan",
+      "views": 157195,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "YVe_SV7Ks80",
+      "title": "How To Replace Ford Ranger Windshield Wiper Blades 2001-2011",
+      "channel": "Homeowner Repair",
+      "views": 28719,
+      "duration_s": 178,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:58 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "18 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "F6RPzFPrZfQ",
+      "title": "How to Change a Vehicle Battery - 2010 Ford Ranger XLT Battery Replacement - Group Size 58",
+      "channel": "The Rifter",
+      "views": 3776,
+      "duration_s": 374,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:14 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 59 (Motorcraft BXT-59)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 59 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zJeLgGwjYSc",
+      "title": "How To Replace Front Brakes 1998-2011 Ford Ranger",
+      "channel": "TRQ",
+      "views": 87213,
+      "duration_s": 644,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bDRYC-Tpsjs",
+      "title": "How to Replace Spark Plugs 1998-2011 Ford Ranger 3.0L V6",
+      "channel": "TRQ",
+      "views": 31117,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": "Shown on the 3.0L V6; the 2.3L and 4.0L differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plug type depends on the engine. Check yours before buying."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "b-8HfOcOjuk",
+      "title": "How to Replace Headlight 01-11 Ford Ranger",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 287960,
+      "duration_s": 255,
+      "upload": null,
+      "match": "title says 2005-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (one dual-beam bulb for low and high)",
+       "spec": "9007 (HB5)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "L5G4S5mRaeY",
+      "title": "2010 Ford Ranger 2.3L Oil Change",
+      "channel": "Another AG",
+      "views": 8837,
+      "duration_s": 279,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": "Shown on the 2.3L; the V6 filters sit differently.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:39 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number by engine",
+     "why": "dealer lines do not say which engine"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number by engine",
+     "why": "dealer lines do not say which engine"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2019 Ranger air filter EB3Z-9601-B",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-ranger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2019 Ranger cabin filter KB3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-ranger-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Ranger wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Ranger battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2019 Ranger spark plug CYFS-12Y-PCT",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-ranger-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2023 Ranger spark plug CYFS-12Y-RT3",
+     "url": "https://www.fordpartsgiant.com/oem-2023-ford-ranger-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Headlight Size: Ford Ranger bulb chart",
+     "url": "http://headlightsize.com/ford/ranger",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2019 Ranger oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-ranger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TDTVGarage: 2019-2023 Ford Ranger: Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=KOW_BBYKZFA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : How To Replace A 2019 - 2023 Ford Ranger Cabin Air Filter - Remove Change Replacement Location",
+     "url": "https://www.youtube.com/watch?v=-e1jxch_fek",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "findyourwiper: BFGoodrich Wiper Blades Installation Help: How to Install Wiper Blades on Ford Ranger (2021)",
+     "url": "https://www.youtube.com/watch?v=Dp2p19tkOcM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CAR BATTERIES DIY : DIY 2021 ford ranger how to take the battery out and put it back in",
+     "url": "https://www.youtube.com/watch?v=zTVYJqh-LmM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "This Man's Workshop: Ford Ranger 2.3 Ecoboost- Brake Job How To in 17 minutes (2019-2023 5th Gen)",
+     "url": "https://www.youtube.com/watch?v=syXBzwrDCNU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "This Man's Workshop: Ford Ranger 2.3 Ecoboost Tune Up- Spark plugs & air filters in 20 mins (2019-2023 5th Gen)",
+     "url": "https://www.youtube.com/watch?v=4uzPIIm_dq8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FUZED LED: 2019-2023 Ford Ranger Low Beam Headlight Bulb Replacement: LED Install",
+     "url": "https://www.youtube.com/watch?v=KUrClKiO6j8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Gearmo Auto: 2019 - 2023 FORD RANGER 2.3L TURBO OIL CHANGE TUTORIAL | 2019 2020 2021 2022 2023",
+     "url": "https://www.youtube.com/watch?v=CCA7JwtDRWQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "KOW_BBYKZFA",
+      "title": "2019-2023 Ford Ranger: Air Filter Replacement",
+      "channel": "TDTVGarage",
+      "views": 40463,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford EB3Z-9601-B",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "EB3Z-9601-B engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-e1jxch_fek",
+      "title": "How To Replace A 2019 - 2023 Ford Ranger Cabin Air Filter - Remove Change Replacement Location",
+      "channel": "PYR Automotive ",
+      "views": 190323,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford KB3Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "KB3Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Dp2p19tkOcM",
+      "title": "BFGoodrich Wiper Blades Installation Help: How to Install Wiper Blades on Ford Ranger (2021)",
+      "channel": "findyourwiper",
+      "views": 150,
+      "duration_s": 67,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:07 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "zTVYJqh-LmM",
+      "title": "DIY 2021 ford ranger how to take the battery out and put it back in",
+      "channel": "CAR BATTERIES DIY ",
+      "views": 19711,
+      "duration_s": 436,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:16 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (standard)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (optional or higher-output)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "syXBzwrDCNU",
+      "title": "Ford Ranger 2.3 Ecoboost- Brake Job How To in 17 minutes (2019-2023 5th Gen)",
+      "channel": "This Man's Workshop",
+      "views": 7245,
+      "duration_s": 1064,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4uzPIIm_dq8",
+      "title": "Ford Ranger 2.3 Ecoboost Tune Up- Spark plugs & air filters in 20 mins (2019-2023 5th Gen)",
+      "channel": "This Man's Workshop",
+      "views": 31706,
+      "duration_s": 1181,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:41 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2019-2022",
+       "spec": "Ford CYFS-12Y-PCTX (replaces CYFS-12Y-PCT)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2023",
+       "spec": "Ford CYFS-12Y-RT3",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "KUrClKiO6j8",
+      "title": "2019-2023 Ford Ranger Low Beam Headlight Bulb Replacement: LED Install",
+      "channel": "FUZED LED",
+      "views": 110430,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": "Shows an LED bulb upgrade; the removal steps match a stock halogen bulb.",
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen trims)",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Bulb sizes are confirmed for 2019-2022. Some trims have LED headlights with no bulb to swap. Have a shop check yours."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "CCA7JwtDRWQ",
+      "title": "2019 - 2023 FORD RANGER 2.3L TURBO OIL CHANGE TUTORIAL | 2019 2020 2021 2022 2023",
+      "channel": "Gearmo Auto",
+      "views": 52412,
+      "duration_s": 543,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:03 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.3L)",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2024 Ranger air filter MB3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2024 Ranger cabin filter MB3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2024 Ranger wiper blade N1WZ-17528",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Ranger wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2024 Ranger battery BAGM-94RH7-800",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: Ford Ranger battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-ranger",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2024 Ranger spark plug CYFS-12Y-RT3",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2024 Ranger oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-ranger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "S&B : How To Replace Air Filter 2024-25 Ford Ranger 2.3L | S&B 66-5016",
+     "url": "https://www.youtube.com/watch?v=_5l6UnTfZQ0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "ImRED Mechanic: Ford Ranger XL 2024 4x4  Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=d_2sBi0kURc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Jose Gregorio: Ford Transit/Ranger 2023-2026 brakes maintenance mode ON & OFF without diagnostic tool",
+     "url": "https://www.youtube.com/watch?v=XKeEKZc7Hdo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Micah Martin DIY: Upgrading Ignition Coils and Changing Spark Plugs on my 2024 Ford Ranger XLT 2.3L 4x4",
+     "url": "https://www.youtube.com/watch?v=J-gGXs3rH8U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "My Torino (my73Torino): First Oil Change for my 2025 Ford Ranger. ",
+     "url": "https://www.youtube.com/watch?v=MORvQ6w_Umk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "_5l6UnTfZQ0",
+      "title": "How To Replace Air Filter 2024-25 Ford Ranger 2.3L | S&B 66-5016",
+      "channel": "S&B ",
+      "views": 8299,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": "Shown on the 2.3L; the V6 differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, Ford number 1",
+       "spec": "Ford MB3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, Ford number 2",
+       "spec": "Ford NB3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "MB3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Two Ford numbers are listed. Match yours by engine at the parts counter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "d_2sBi0kURc",
+      "title": "Ford Ranger XL 2024 4x4  Cabin Air Filter Replacement",
+      "channel": "ImRED Mechanic",
+      "views": 3988,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford MB3Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "MB3Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (Ford N1WZ-17528-A)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "15 in (Ford N1WZ-17528-B)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 15 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (standard)",
+       "spec": "Group H6 (48), Ford BAGM-48H6-760",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery (larger engines or optional)",
+       "spec": "Group H7 (94R), Ford BAGM-94RH7-800",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "XKeEKZc7Hdo",
+      "title": "Ford Transit/Ranger 2023-2026 brakes maintenance mode ON & OFF without diagnostic tool",
+      "channel": "Jose Gregorio",
+      "views": 12577,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": "Shows how to put the electronic parking brake into service mode, which this job needs.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "J-gGXs3rH8U",
+      "title": "Upgrading Ignition Coils and Changing Spark Plugs on my 2024 Ford Ranger XLT 2.3L 4x4",
+      "channel": "Micah Martin DIY",
+      "views": 1717,
+      "duration_s": 237,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": "Shown on the 2.3L; the V6 engines differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Ford CYFS-12Y-RT3",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-RT3 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many trims have LED headlights with no bulb to swap. Have a shop check yours."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "MORvQ6w_Umk",
+      "title": "First Oil Change for my 2025 Ford Ranger. ",
+      "channel": "My Torino (my73Torino)",
+      "views": 11033,
+      "duration_s": 551,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:11 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, alternate Ford number",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Two Ford numbers are listed. Match yours by engine at the parts counter."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

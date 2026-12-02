@@ -1,0 +1,2366 @@
+{
+ "model": "bmw-5-series",
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2002 530i oil filter 11427512300",
+     "url": "https://www.bmwpartsdeal.com/oem-2002-bmw-530i-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2002 530i air filter 13721730449",
+     "url": "https://www.bmwpartsdeal.com/oem-2002-bmw-530i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2002 530i cabin air filter 64312207985",
+     "url": "https://www.bmwpartsdeal.com/oem-2002-bmw-530i-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2002 530i spark plug 12120037607",
+     "url": "https://www.bmwpartsdeal.com/oem-2002-bmw-530i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2002 530i front brake pads 34116761252",
+     "url": "https://www.bmwpartsdeal.com/oem-2002-bmw-530i-brake_pads.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Pelican Parts: BMW E39 5-Series Air Filter Replacement | 1997-2003 525i, 528i, 530i and 540i",
+     "url": "https://www.youtube.com/watch?v=c9SM0rICN8E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2002 BMW 530i | AQ1055C",
+     "url": "https://www.youtube.com/watch?v=99TR5y12Pqg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "BIMMER ZEIT: BMW E39 5 Series Wiper Blade Removal and Installation",
+     "url": "https://www.youtube.com/watch?v=oJ6Ba-NxJY4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Pelican Parts: BMW E39 5-Series Brake Pad Replacement | 1997-2003 525i, 528i, 530i and 540i",
+     "url": "https://www.youtube.com/watch?v=vE6sevJP_tI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "different car review: BMW 5 E39-How To Replace Spark Plugs and Ignition Coils",
+     "url": "https://www.youtube.com/watch?v=uTunR_CNP_E",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Metaloop DIY - Cars and Tools: BMW E39 Oil Change Guide 1997 to 2003 528i Step-by-Step Instructions",
+     "url": "https://www.youtube.com/watch?v=eW-npLqr4PM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "c9SM0rICN8E",
+      "title": "BMW E39 5-Series Air Filter Replacement | 1997-2003 525i, 528i, 530i and 540i",
+      "channel": "Pelican Parts",
+      "views": 2991,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (530i)",
+       "spec": "BMW 13721730449",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13721730449 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "99TR5y12Pqg",
+      "title": "How to Replace Cabin Air Filter 2002 BMW 530i | AQ1055C",
+      "channel": "Filterheads",
+      "views": 57458,
+      "duration_s": 109,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (530i)",
+       "spec": "BMW 64312207985",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64312207985 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oJ6Ba-NxJY4",
+      "title": "BMW E39 5 Series Wiper Blade Removal and Installation",
+      "channel": "BIMMER ZEIT",
+      "views": 89694,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title names the e39"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "vE6sevJP_tI",
+      "title": "BMW E39 5-Series Brake Pad Replacement | 1997-2003 525i, 528i, 530i and 540i",
+      "channel": "Pelican Parts",
+      "views": 4649,
+      "duration_s": 388,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:28 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (530i)",
+       "spec": "BMW 34116761252",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "uTunR_CNP_E",
+      "title": "BMW 5 E39-How To Replace Spark Plugs and Ignition Coils",
+      "channel": "different car review",
+      "views": 74372,
+      "duration_s": 151,
+      "upload": null,
+      "match": "title names the e39"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:31 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 6 needed (530i)",
+       "spec": "BMW 12120037607",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12120037607 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "eW-npLqr4PM",
+      "title": "BMW E39 Oil Change Guide 1997 to 2003 528i Step-by-Step Instructions",
+      "channel": "Metaloop DIY - Cars and Tools",
+      "views": 22247,
+      "duration_s": 216,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:36 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (530i)",
+       "spec": "BMW 11427512300",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "11427512300 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found for 2001-2003"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "V8 (540i) plug number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2004,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2008 535i oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2008-bmw-535i-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2008 535i air filter 13717556961",
+     "url": "https://www.bmwpartsdeal.com/oem-2008-bmw-535i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2008 535i cabin air filter 64319171858",
+     "url": "https://www.bmwpartsdeal.com/oem-2008-bmw-535i-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2008 535i spark plug 12120037244",
+     "url": "https://www.bmwpartsdeal.com/oem-2008-bmw-535i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2008 535i front brake pads 34116794915",
+     "url": "https://www.bmwpartsdeal.com/oem-2008-bmw-535i-brake_pads.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: BMW 5 Series wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-5-series",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "autodoc.co.uk: How to change air filter on BMW E60 [TUTORIAL AUTODOC]",
+     "url": "https://www.youtube.com/watch?v=eGy8OgZ4yoA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Mike's Garage: How to replace air cabin filter BMW E60 2004-2010",
+     "url": "https://www.youtube.com/watch?v=Ln5O6TRq2-M",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Mike's Garage: EASIEST 1-Minute DIY: Wiper Blade Replacement on BMW E60 (2004-2010) | Quick & Tool-Free!",
+     "url": "https://www.youtube.com/watch?v=Jd4AMd8rhac",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: BMW Battery Replacement 5 Series E60: Step-by-Step Guide (2004-2010)",
+     "url": "https://www.youtube.com/watch?v=dSK4tFZjl3Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Reach Auto: How replace the Front Brake pads on a Bmw 528I 530I 535I 545I 550I  2004-2010 E60",
+     "url": "https://www.youtube.com/watch?v=OAsWd3aa6DM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Reach Auto: How to Replace the Spark plugs on a BMW E60 525-528-530-535- 2004-2011",
+     "url": "https://www.youtube.com/watch?v=k3MiE4g1OXQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "DaringBeefcake: BMW e60 5 series 2008 headlight main beam bulb H7 removal and replacement",
+     "url": "https://www.youtube.com/watch?v=K68xpP2MKQs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement BMW 5 Series 2003-2010",
+     "url": "https://www.youtube.com/watch?v=tybS3XcYM7E",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "eGy8OgZ4yoA",
+      "title": "How to change air filter on BMW E60 [TUTORIAL AUTODOC]",
+      "channel": "autodoc.co.uk",
+      "views": 60879,
+      "duration_s": 427,
+      "upload": null,
+      "match": "title names the e60"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:07 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (535i)",
+       "spec": "BMW 13717556961",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13717556961 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Ln5O6TRq2-M",
+      "title": "How to replace air cabin filter BMW E60 2004-2010",
+      "channel": "Mike's Garage",
+      "views": 12209,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (535i)",
+       "spec": "BMW 64319171858",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64319171858 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Jd4AMd8rhac",
+      "title": "EASIEST 1-Minute DIY: Wiper Blade Replacement on BMW E60 (2004-2010) | Quick & Tool-Free!",
+      "channel": "Mike's Garage",
+      "views": 12337,
+      "duration_s": 54,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "dSK4tFZjl3Q",
+      "title": "BMW Battery Replacement 5 Series E60: Step-by-Step Guide (2004-2010)",
+      "channel": "YOUCANIC",
+      "views": 37189,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OAsWd3aa6DM",
+      "title": "How replace the Front Brake pads on a Bmw 528I 530I 535I 545I 550I  2004-2010 E60",
+      "channel": "Reach Auto",
+      "views": 102513,
+      "duration_s": 1189,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (535i)",
+       "spec": "BMW 34116794915",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "k3MiE4g1OXQ",
+      "title": "How to Replace the Spark plugs on a BMW E60 525-528-530-535- 2004-2011",
+      "channel": "Reach Auto",
+      "views": 90658,
+      "duration_s": 1157,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 6 needed (535i)",
+       "spec": "BMW 12120037244",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12120037244 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "K68xpP2MKQs",
+      "title": "BMW e60 5 series 2008 headlight main beam bulb H7 removal and replacement",
+      "channel": "DaringBeefcake",
+      "views": 61359,
+      "duration_s": 315,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tybS3XcYM7E",
+      "title": "Oil Change & Filter Replacement BMW 5 Series 2003-2010",
+      "channel": "2CarPros",
+      "views": 260378,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2004-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (535i)",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size and location",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "V8 and V10 plug numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g6": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2013 535i oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-535i-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2013 535i air filter 13717605913",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-535i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2013 528i air filter 13717582908",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-528i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2013 535i cabin air filter 64119272642",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-535i-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2013 535i spark plugs 12120037582",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-535i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "BMWPartsDeal: 2013 528i spark plug 12120039664",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-528i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "BMWPartsDeal: 2013 535i front brake pads 34116851269",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-535i-brake_pads.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: BMW 5 Series wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-5-series",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: BMW 535i Engine Air Filter Replacement DIY (2010-2016 BMW F10 535i, ActiveHybrid 5, 640i Gran Coupe)",
+     "url": "https://www.youtube.com/watch?v=sPkshpvE9bo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: BMW 535i Cabin Air Filter Replacement DIY (2010-2016 BMW F10 5-Series 535i, 550i, M5)",
+     "url": "https://www.youtube.com/watch?v=xZ6Nx3g_aY0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Euro Auto Enthusiast: How To Change BMW F10 5 Series Windshield Wiper Blades In Service Position",
+     "url": "https://www.youtube.com/watch?v=fZ-4WNcYFKk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Burnable Snippets: BMW 5 series F10 - Battery replacement DIY how to",
+     "url": "https://www.youtube.com/watch?v=GacyCmfL4xQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW 550i Front Brake Pad & Rotor Replacement DIY (2011-2016 BMW F10 550i, F12 650i, Gran Coupe)",
+     "url": "https://www.youtube.com/watch?v=F44eUe_8jTE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Friendly Mechanic: BMW How To Replace Spark Plugs N55 F10, F01, F02 535i 2010 - 2016",
+     "url": "https://www.youtube.com/watch?v=QasHF2BVxOw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TUTORIALE AUTO: TUTORIAL: How to remove / replace low beam bulb H7 on BMW 5 Series F10 F11 (2011-2017) in 8 steps",
+     "url": "https://www.youtube.com/watch?v=Xup5qJxvHuo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: BMW 550i Oil Change DIY (2011-2016 BMW F10, N63 V8 engine)",
+     "url": "https://www.youtube.com/watch?v=CgKHhoP-R28",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sPkshpvE9bo",
+      "title": "BMW 535i Engine Air Filter Replacement DIY (2010-2016 BMW F10 535i, ActiveHybrid 5, 640i Gran Coupe)",
+      "channel": "FCP Euro",
+      "views": 15238,
+      "duration_s": 232,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:52 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (535i)",
+       "spec": "BMW 13717605913",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.0L 528i)",
+       "spec": "BMW 13717582908",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13717605913 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xZ6Nx3g_aY0",
+      "title": "BMW 535i Cabin Air Filter Replacement DIY (2010-2016 BMW F10 5-Series 535i, 550i, M5)",
+      "channel": "FCP Euro",
+      "views": 52094,
+      "duration_s": 521,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:41 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (535i)",
+       "spec": "BMW 64119272642",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "64119272642 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "fZ-4WNcYFKk",
+      "title": "How To Change BMW F10 5 Series Windshield Wiper Blades In Service Position",
+      "channel": "Euro Auto Enthusiast",
+      "views": 96566,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title names the f10"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2012-2016)",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2012-2016)",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2011)",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2011)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GacyCmfL4xQ",
+      "title": "BMW 5 series F10 - Battery replacement DIY how to",
+      "channel": "Burnable Snippets",
+      "views": 338534,
+      "duration_s": 553,
+      "upload": null,
+      "match": "title names the f10"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:13 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "F44eUe_8jTE",
+      "title": "BMW 550i Front Brake Pad & Rotor Replacement DIY (2011-2016 BMW F10 550i, F12 650i, Gran Coupe)",
+      "channel": "FCP Euro",
+      "views": 70908,
+      "duration_s": 1400,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (535i)",
+       "spec": "BMW 34116851269",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "QasHF2BVxOw",
+      "title": "BMW How To Replace Spark Plugs N55 F10, F01, F02 535i 2010 - 2016",
+      "channel": "Friendly Mechanic",
+      "views": 57520,
+      "duration_s": 1750,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 29:10 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 6 needed (535i)",
+       "spec": "BMW 12120037582",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 4 needed (2.0L 528i)",
+       "spec": "BMW 12120039664",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12120037582 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 535d diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Xup5qJxvHuo",
+      "title": "TUTORIAL: How to remove / replace low beam bulb H7 on BMW 5 Series F10 F11 (2011-2017) in 8 steps",
+      "channel": "TUTORIALE AUTO",
+      "views": 229837,
+      "duration_s": 282,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:42 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "CgKHhoP-R28",
+      "title": "BMW 550i Oil Change DIY (2011-2016 BMW F10, N63 V8 engine)",
+      "channel": "FCP Euro",
+      "views": 46629,
+      "duration_s": 570,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (535i)",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "V8 (550i) filter number",
+     "why": "engine not listed on the parts page"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g7": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2019 530i oil filter 11428575211",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-530i-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2019 530i air filter 13718577170",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-530i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2019 530i cabin air filter 64115A1BDB6",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-530i-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2019 530i spark plug 12120040551",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-530i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2019 530i front brake pads 34116888457",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-530i-brake_pads.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: BMW 5 Series wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-5-series",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: BMW 5 Series battery size",
+     "url": "https://www.autopadre.com/battery-size/bmw-5-series",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "수소몰 TV: BMW 5 Series Air Filter Replacement | G30 (17-23)",
+     "url": "https://www.youtube.com/watch?v=8f5lqV801UE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "MvpFix: How to replace cabin filter on BMW 5series G30 540i",
+     "url": "https://www.youtube.com/watch?v=gnaAp8eHh2U",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "WickedCrew: [HOW TO] BMW G30 WIPER UP CHANGE REPLACEMENT WINDSHIELD WIPER BLADE",
+     "url": "https://www.youtube.com/watch?v=D_utNqC53zs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "X.Coastie: 2019 BMW 540i G30 - Battery Replacement & Battery Registration via the Carly Device",
+     "url": "https://www.youtube.com/watch?v=AwoG0DcFx7k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Low Boost Films: 2017 BMW 540i BRAKE PAD AND ROTOR REPLACEMENT, G30: Tips and Tricks to make the job easier!",
+     "url": "https://www.youtube.com/watch?v=5RTingY6pFs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Low Boost Films: B58 SPARK PLUG REPLACEMENT: 2017 BMW 540i",
+     "url": "https://www.youtube.com/watch?v=UFVdZ63AsDw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Friendly Mechanic: BMW Engine oil service G30 B46D 2019 - 2022+ Complete Guide With Oil Reset",
+     "url": "https://www.youtube.com/watch?v=5p6Q2DcVyUw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8f5lqV801UE",
+      "title": "BMW 5 Series Air Filter Replacement | G30 (17-23)",
+      "channel": "수소몰 TV",
+      "views": 15709,
+      "duration_s": 225,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:45 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (530i)",
+       "spec": "BMW 13718577170",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13718577170 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gnaAp8eHh2U",
+      "title": "How to replace cabin filter on BMW 5series G30 540i",
+      "channel": "MvpFix",
+      "views": 94055,
+      "duration_s": 121,
+      "upload": null,
+      "match": "title names the g30"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (530i)",
+       "spec": "BMW 64115A1BDB6",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64115A1BDB6 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "D_utNqC53zs",
+      "title": "[HOW TO] BMW G30 WIPER UP CHANGE REPLACEMENT WINDSHIELD WIPER BLADE",
+      "channel": "WickedCrew",
+      "views": 46332,
+      "duration_s": 97,
+      "upload": null,
+      "match": "title names the g30"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:37 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "AwoG0DcFx7k",
+      "title": "2019 BMW 540i G30 - Battery Replacement & Battery Registration via the Carly Device",
+      "channel": "X.Coastie",
+      "views": 57634,
+      "duration_s": 485,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:05 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2017, 3.0L 6-cyl; check your engine)",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "5RTingY6pFs",
+      "title": "2017 BMW 540i BRAKE PAD AND ROTOR REPLACEMENT, G30: Tips and Tricks to make the job easier!",
+      "channel": "Low Boost Films",
+      "views": 45570,
+      "duration_s": 739,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:19 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (530i)",
+       "spec": "BMW 34116889570",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "UFVdZ63AsDw",
+      "title": "B58 SPARK PLUG REPLACEMENT: 2017 BMW 540i",
+      "channel": "Low Boost Films",
+      "views": 2183,
+      "duration_s": 478,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": "Shown on the 540i B58; the 530i 4-cylinder differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:58 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (530i)",
+       "spec": "BMW 12120040551",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12120040551 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas and plug-in hybrid engines only. The 540d diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "5p6Q2DcVyUw",
+      "title": "BMW Engine oil service G30 B46D 2019 - 2022+ Complete Guide With Oil Reset",
+      "channel": "Friendly Mechanic",
+      "views": 41935,
+      "duration_s": 457,
+      "upload": null,
+      "match": "title says 2019-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:37 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (530i)",
+       "spec": "BMW 11428575211",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "11428575211 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type and whether LED",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size for 530i",
+     "why": "only the 2017 540i was listed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g8": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2025 530i oil filter 11428575211",
+     "url": "https://www.bmwpartsdeal.com/oem-2025-bmw-530i-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2025 530i air filter 13715A1BC47",
+     "url": "https://www.bmwpartsdeal.com/oem-2025-bmw-530i-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2025 530i cabin air filter 64115A547D4",
+     "url": "https://www.bmwpartsdeal.com/oem-2025-bmw-530i-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2025 530i spark plug 12125A523E0",
+     "url": "https://www.bmwpartsdeal.com/oem-2025-bmw-530i-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V8": {
+     "title": "BJFWAY Automotive: 2024 BMW 540i xDrive (G60) Oil Change & Service Reset | Complete DIY Guide",
+     "url": "https://www.youtube.com/watch?v=lTjyP0ZAGFc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L 530i)",
+       "spec": "BMW 13715A1BC47",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13715A1BC47 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2.0L 530i)",
+       "spec": "BMW 64115A547D4",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64115A547D4 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L 530i)",
+       "spec": "BMW 12125A523E0",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12125A523E0 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "lTjyP0ZAGFc",
+      "title": "2024 BMW 540i xDrive (G60) Oil Change & Service Reset | Complete DIY Guide",
+      "channel": "BJFWAY Automotive",
+      "views": 163,
+      "duration_s": 213,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": "Shown on the 540i; the 530i filter differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (2.0L 530i)",
+       "spec": "BMW 11428575211",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "11428575211 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found for 2024-2025"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1746,45 +1746,6 @@
      "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
      "note": null
     },
-    "headlight-bulbs": {
-     "video": {
-      "id": "ti6UFpEDgLQ",
-      "title": "How to Replace Headlight in Mercedes Benz C300 W205 W206 and E300 W213",
-      "channel": "Newroad",
-      "views": 309273,
-      "duration_s": 613,
-      "upload": null,
-      "match": "title names the w213"
-     },
-     "video_note": null,
-     "difficulty": 4,
-     "minutes": [
-      10,
-      30
-     ],
-     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:13 video (V7)",
-     "risk": {
-      "level": "low",
-      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
-      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
-      "src": [
-       "V7"
-      ]
-     },
-     "tools": [
-      {
-       "t": "Usually none (a screwdriver or trim tool on some cars)",
-       "src": [
-        "V7"
-       ]
-      }
-     ],
-     "torque": [],
-     "parts": [],
-     "ebay_q": "headlight bulb",
-     "skip_if": "The LED headlight unit is sealed and the bumper may have to come off, so let a shop do it.",
-     "note": "These cars have sealed LED headlights, so there is no bulb to swap. The linked video shows replacing the whole headlight."
-    },
     "oil-filter": {
      "video": {
       "id": "Jixk-njWpo4",
@@ -1848,6 +1809,11 @@
      "job": "all",
      "fact": "part numbers",
      "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb",
+     "why": "sealed LED headlights, no bulb to swap"
     }
    ],
    "review": {

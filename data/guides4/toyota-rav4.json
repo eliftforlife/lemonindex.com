@@ -2436,12 +2436,7 @@
       15
      ],
      "basis": "Video does the swap in under 3 minutes; padded for a first-timer",
-     "risk": {
-      "level": "low",
-      "what": "Housing lid or clips not seated, letting unfiltered air in",
-      "how_bad": "Dirt reaches the engine if the lid isn't sealed",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -2488,12 +2483,7 @@
       10
      ],
      "basis": "Video is 32 seconds long",
-     "risk": {
-      "level": "low",
-      "what": "Wiper arm snapping back onto the glass",
-      "how_bad": "Can crack a windshield; lower the arm gently",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -2540,12 +2530,7 @@
       30
      ],
      "basis": "Video is under 2 minutes; terminals and hold-down need basic hand tools",
-     "risk": {
-      "level": "medium",
-      "what": "Shorting the wrench across the positive terminal, or reversing cables",
-      "how_bad": "Sparks or blown fuses; clock and radio presets reset",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -2578,12 +2563,7 @@
       120
      ],
      "basis": "Video is under 4 minutes but needs jack, stands and caliper work",
-     "risk": {
-      "level": "high",
-      "what": "Caliper bolts not re-tightened, or pedal not pumped before driving",
-      "how_bad": "Brake failure; this is a safety job",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -3004,13 +2984,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Wiper blades",
-       "spec": "Sizes not sourced; measure your old blades or check the fitment guide",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "wiper blades",
      "skip_if": "Almost never; this is a no-tools job.",
      "note": "Front and rear blades; sizes not confirmed in a written source, so compare to your old blades."
@@ -3049,13 +3023,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Battery",
-       "spec": "Group size not sourced; match your old battery or check the fitment guide",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "battery",
      "skip_if": "If the terminals are corroded or the hold-down is rusted through, let a shop handle it.",
      "note": "Match your old battery before buying; no written size source found."
@@ -3112,13 +3080,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front brake pads",
-       "spec": "Pad number not sourced; match by VIN or old pad",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "front brake pads",
      "skip_if": "If you have not done brakes before, or a bolt or pin is seized, pay a shop.",
      "note": "Torque for caliper and wheel bolts not sourced from a manual; use a repair manual."
@@ -3330,6 +3292,21 @@
      "job": "spark-plugs",
      "fact": "01210 alone as the 2.0L/2.4L plug",
      "why": "Parts listing shows two numbers (01210 and 01237); both kept"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Wiper blades",
+     "why": "no source"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery",
+     "why": "no source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads",
+     "why": "no source"
     }
    ],
    "review": {

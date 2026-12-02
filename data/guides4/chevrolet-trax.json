@@ -1,0 +1,1135 @@
+{
+ "model": "chevrolet-trax",
+ "diy": {
+  "g1": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax air filter 95021102",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax cabin air filter 13503675",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax wiper blade 95915137",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax spark plug 12681656",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2022 Chevrolet Trax spark plug 12683541",
+     "url": "https://www.gmpartsgiant.com/oem-2022-chevrolet-trax-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2015 Chevrolet Trax oil filter 55594651",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-trax-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2022 Chevrolet Trax oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2022-chevrolet-trax-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Chevrolet Trax battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-trax",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Chevrolet Trax wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-trax",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "YOUCANIC: 2015-2023 Chevrolet Trax 1.4L Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=wcDcBYsv-qo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "YOUCANIC: 2015-2023 Chevrolet Trax - Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=OQWv7Cv-paw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2015-2023 Chevrolet Trax - Windshield Wiper Blades Replacement",
+     "url": "https://www.youtube.com/watch?v=2RL7T29t5ak",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2015-2023 Chevrolet Trax - Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=nLzk89hANds",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2014-2022 Chevrolet Trax",
+     "url": "https://www.youtube.com/watch?v=12LkMWO7Nsw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2015-2023 1.4L Chevrolet Trax - Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=1Co9V2jGR4w",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "YOUCANIC: 2015+ Chevrolet Trax - Headlight Light Bulbs Low Beam, Highbeam, Turn Signal, Side Marker",
+     "url": "https://www.youtube.com/watch?v=ojoO1RL6Ff4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "YOUCANIC: 2015-2023 Chevrolet Trax - Engine Oil Change and Oil Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=hZ-FITMzkTA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "wcDcBYsv-qo",
+      "title": "2015-2023 Chevrolet Trax 1.4L Engine Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 43002,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.4L)",
+       "spec": "GM 95021102",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "95021102 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "OQWv7Cv-paw",
+      "title": "2015-2023 Chevrolet Trax - Cabin Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 18027,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2015-2022)",
+       "spec": "GM 13503675",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13503675 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "2RL7T29t5ak",
+      "title": "2015-2023 Chevrolet Trax - Windshield Wiper Blades Replacement",
+      "channel": "YOUCANIC",
+      "views": 71238,
+      "duration_s": 145,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:25 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "GM 95915137",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "nLzk89hANds",
+      "title": "2015-2023 Chevrolet Trax - Battery Replacement",
+      "channel": "YOUCANIC",
+      "views": 30650,
+      "duration_s": 257,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:17 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most 2015-2022",
+       "spec": "Group H5 (47)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Battery, 2019-2020 with Start/Stop",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "12LkMWO7Nsw",
+      "title": "How to Replace Front Brakes 2014-2022 Chevrolet Trax",
+      "channel": "TRQ",
+      "views": 52840,
+      "duration_s": 908,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:08 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1Co9V2jGR4w",
+      "title": "2015-2023 1.4L Chevrolet Trax - Spark Plugs Replacement",
+      "channel": "YOUCANIC",
+      "views": 83124,
+      "duration_s": 253,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 1.4L (2015-2021)",
+       "spec": "GM 12681656",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug, 1.4L (2022)",
+       "spec": "GM 12683541",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "12681656 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ojoO1RL6Ff4",
+      "title": "2015+ Chevrolet Trax - Headlight Light Bulbs Low Beam, Highbeam, Turn Signal, Side Marker",
+      "channel": "YOUCANIC",
+      "views": 53698,
+      "duration_s": 246,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 13589425",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "hZ-FITMzkTA",
+      "title": "2015-2023 Chevrolet Trax - Engine Oil Change and Oil Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 137951,
+      "duration_s": 334,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:34 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2015-2021)",
+       "spec": "GM 55594651",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (2022)",
+       "spec": "GM 25206377",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "55594651 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "not in the dealer catalog pack"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type letters",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "T1": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax air filter 42712666",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax wiper blade 42709518",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "T4": {
+     "title": "AutoPadre: Chevrolet Trax battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-trax",
+     "kind": "reference"
+    },
+    "T5": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax spark plug 12683541",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax turn signal bulb 13596817",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "GMPartsGiant: 2024 Chevrolet Trax oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-trax-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "SteeveGMTECH: 2024+ Chevy Trax engine air filter replacement and reset procedure",
+     "url": "https://www.youtube.com/watch?v=U3C3ZuRW2ns",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2024 - 2025 Chevrolet Trax Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=8G2GJgUhG0g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "It's Me Pauly C  : How To: Wiper Installation Front & Rear | 2024 + Chevrolet Trax   4K",
+     "url": "https://www.youtube.com/watch?v=It7fXtm_9I8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CAR BATTERIES DIY : DIY 2024 Chevy trax step by step instructions on how to remove and replace the battery",
+     "url": "https://www.youtube.com/watch?v=q6aq_9Ffs4Y",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Anthony Nastasi  : 2025 Chevy Trax brake job",
+     "url": "https://www.youtube.com/watch?v=OoPmQRXhoT4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2023-2025 CHEVY TRAX LT (1.2L LIH turbo I3) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=KPTCLS4Bfx0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "datboi fixit: How to change the oil on a 2024 Chevy Trax! - 1st change",
+     "url": "https://www.youtube.com/watch?v=KUs2MAYLp40",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "U3C3ZuRW2ns",
+      "title": "2024+ Chevy Trax engine air filter replacement and reset procedure",
+      "channel": "SteeveGMTECH",
+      "views": 12731,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.2L)",
+       "spec": "GM 42712666",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "42712666 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "8G2GJgUhG0g",
+      "title": "2024 - 2025 Chevrolet Trax Cabin Air Filter Replacement",
+      "channel": "Oil Light Reset ",
+      "views": 22336,
+      "duration_s": 83,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:23 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "It7fXtm_9I8",
+      "title": "How To: Wiper Installation Front & Rear | 2024 + Chevrolet Trax   4K",
+      "channel": "It's Me Pauly C  ",
+      "views": 25829,
+      "duration_s": 398,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (one of the pair)",
+       "spec": "GM 42920366",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, front (other of the pair)",
+       "spec": "GM 42920365",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "GM 42709518",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "q6aq_9Ffs4Y",
+      "title": "DIY 2024 Chevy trax step by step instructions on how to remove and replace the battery",
+      "channel": "CAR BATTERIES DIY ",
+      "views": 25098,
+      "duration_s": 1674,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 27:54 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "T4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OoPmQRXhoT4",
+      "title": "2025 Chevy Trax brake job",
+      "channel": "Anthony Nastasi  ",
+      "views": 2004,
+      "duration_s": 141,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:21 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "KPTCLS4Bfx0",
+      "title": "2023-2025 CHEVY TRAX LT (1.2L LIH turbo I3) Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 5428,
+      "duration_s": 576,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 1.2L",
+       "spec": "GM 12683541",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "12683541 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Turn signal bulb",
+       "spec": "GM 13596817",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Only the turn signal bulb is confirmed here. Check your owner manual for the headlight bulb type."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "KUs2MAYLp40",
+      "title": "How to change the oil on a 2024 Chevy Trax! - 1st change",
+      "channel": "datboi fixit",
+      "views": 32696,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.2L)",
+       "spec": "GM 25206377",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "not in the dealer catalog pack"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "headlight bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "difficulty/time/coil note",
+     "why": "not supported by dealer page"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "driver vs passenger side for front blades",
+     "why": "dealer page does not state side"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

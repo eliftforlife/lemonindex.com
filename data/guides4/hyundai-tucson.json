@@ -1,0 +1,2316 @@
+{
+ "model": "hyundai-tucson",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson air filter 28113-08000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson cabin air filter 97133-2E200",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2007 Hyundai Tucson cabin air filter 97133-2E210",
+     "url": "https://www.hyundaipartsdeal.com/oem-2007-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson wiper blade 98350-2E100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson battery 37110-2E000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson brake pad set 58101-2EA21",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson spark plug 27410-23700",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Hyundai Parts Deal: 2005 Hyundai Tucson oil filter 26300-35501",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-tucson-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Hyundai Tucson wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Hyundai Tucson battery sizes",
+     "url": "https://www.autopadre.com/battery-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "AutoFiles: Hyundai Tucson headlight bulb sizes",
+     "url": "https://autofiles.com/bulb-size/hyundai/tucson/",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "FoMoBro: Changing spark plugs/removing and installing upper intake on 2004 through 2009 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=Nu117lve3lo",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2006 Hyundai Tucson L4 2.0L | TA25584, AF3993",
+     "url": "https://www.youtube.com/watch?v=YOVDQ6kEUjA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2005 Hyundai Tucson | AQ1191",
+     "url": "https://www.youtube.com/watch?v=wAMwfNzqp6g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2006 Hyundai Tucson Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=h8jZC-15ERU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Jared Cleary: How to replace brake pads on a 2006 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=nHIuzGz68XM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FoMoBro's: Changing spark plugs/removing and installing upper intake on 2004 through 2009 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=Nu117lve3lo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to replace change Headlight bulb in Hyundai Tucson 05-09",
+     "url": "https://www.youtube.com/watch?v=4xuhB82D1mY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "YOVDQ6kEUjA",
+      "title": "How to Replace Engine Air Filter 2006 Hyundai Tucson L4 2.0L | TA25584, AF3993",
+      "channel": "Filterheads",
+      "views": 15557,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": "Shown on the 2.0L.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-08000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-08000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wAMwfNzqp6g",
+      "title": "How to Replace Cabin Air Filter 2005 Hyundai Tucson | AQ1191",
+      "channel": "Filterheads",
+      "views": 96337,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 2SF79-AQ000 (replaces 97133-2E200 and 97133-2E210)",
+       "src": [
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter, alternate fitment",
+       "spec": "Hyundai 08790-2E250-A (replaces 97133-2E250 and 97133-2E260)",
+       "src": [
+        "S2",
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Hyundai 98820-2E000 (replaced by 2EH09-AK012-R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "h8jZC-15ERU",
+      "title": "How to Install a 2006 Hyundai Tucson Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 8847,
+      "duration_s": 197,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:17 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Battery, factory number",
+       "spec": "Hyundai 37110-1D600 (replaces 37110-2E000)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nHIuzGz68XM",
+      "title": "How to replace brake pads on a 2006 Hyundai Tucson",
+      "channel": "Jared Cleary",
+      "views": 3536,
+      "duration_s": 417,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-1FA50 (replaces 58101-2EA21)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Nu117lve3lo",
+      "title": "Changing spark plugs/removing and installing upper intake on 2004 through 2009 Hyundai Tucson",
+      "channel": "FoMoBro's",
+      "views": 17699,
+      "duration_s": 702,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      240
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, option 1 (check your engine)",
+       "spec": "Hyundai 27410-23700 (NGK IFR5G-II)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, option 2 (check your engine)",
+       "spec": "Hyundai 27410-37100 (RC10PYPB4)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "27410-23700 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the 2.7L V6 the upper intake comes off to reach the rear plugs. The 2.0L four-cylinder is easier."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4xuhB82D1mY",
+      "title": "How to replace change Headlight bulb in Hyundai Tucson 05-09",
+      "channel": "repairED",
+      "views": 85996,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2005-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "9003 (H4)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505 (replaces 26300-35501, 26300-35502 and 26300-35503)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "which plug fits the 2.0L vs the 2.7L",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "rear blade length",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson air filter 28113-2S000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2015 Hyundai Tucson air filter 28113-4W000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-tucson-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson cabin air filter 97133-2E210",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Hyundai Parts Deal: 2015 Hyundai Tucson cabin air filter 97133-2H001",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson wiper blade 98350-2S010",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson battery 37110-2E000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson brake pad set 58101-2SA51",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson spark plug 18845-11160",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Hyundai Parts Deal: 2015 Hyundai Tucson spark plug 18846-11070",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-tucson-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Hyundai Parts Deal: 2010 Hyundai Tucson oil filter 26300-35503",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-tucson-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "AutoPadre: Hyundai Tucson wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "AutoPadre: Hyundai Tucson battery sizes",
+     "url": "https://www.autopadre.com/battery-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "AutoFiles: Hyundai Tucson headlight bulb sizes",
+     "url": "https://autofiles.com/bulb-size/hyundai/tucson/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Hyundai Tucson (2010-2015)",
+     "url": "https://www.youtube.com/watch?v=NBUx18ZDCEk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Hyundai Tucson (2010-2015)",
+     "url": "https://www.youtube.com/watch?v=rMsQlwiY810",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Paul79UF: 2010 To 2015 Hyundai Tucson How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+     "url": "https://www.youtube.com/watch?v=ZUhxkd_U5w0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Hyundai Tucson (2010-2015)",
+     "url": "https://www.youtube.com/watch?v=XZo6KaUgAGQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "James Bond: 2013 Hyundai Tucson Brake Pad Replacement",
+     "url": "https://www.youtube.com/watch?v=dIlOC_f-Gg0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FixAlex: How to replace Spark Plugs on Hyundai Tucson 2010-2015",
+     "url": "https://www.youtube.com/watch?v=O_J6Qti3rZ4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Headlight Bulbs - Hyundai Tucson (2010-2015)",
+     "url": "https://www.youtube.com/watch?v=XeMVv3EGRYg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "JB's Garage Talk: HOW TO: 2013 Hyundai Tucson Oil Change",
+     "url": "https://www.youtube.com/watch?v=mRKQxVqJUKg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NBUx18ZDCEk",
+      "title": "How to Replace Engine Air Filter - Hyundai Tucson (2010-2015)",
+      "channel": "Virar Automotive",
+      "views": 9669,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2010-2014",
+       "spec": "Hyundai 28113-2S000",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2015",
+       "spec": "Hyundai 28113-4W000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2S000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "rMsQlwiY810",
+      "title": "How to Replace Cabin Air Filter - Hyundai Tucson (2010-2015)",
+      "channel": "Virar Automotive",
+      "views": 16188,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2010-2014",
+       "spec": "Hyundai 2SF79-AQ000 (replaces 97133-2E210)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2015",
+       "spec": "Hyundai 08790-2H000-A (replaces 97133-2H001)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "2SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZUhxkd_U5w0",
+      "title": "2010 To 2015 Hyundai Tucson How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+      "channel": "Paul79UF",
+      "views": 639,
+      "duration_s": 40,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:40 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Hyundai 98850-1H000",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "XZo6KaUgAGQ",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Tucson (2010-2015)",
+      "channel": "Virar Automotive",
+      "views": 18689,
+      "duration_s": 339,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:39 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Battery, factory number (2010)",
+       "spec": "Hyundai 37110-1D600 (replaces 37110-2E000)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "dIlOC_f-Gg0",
+      "title": "2013 Hyundai Tucson Brake Pad Replacement",
+      "channel": "James Bond",
+      "views": 41986,
+      "duration_s": 456,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-2SA51",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "O_J6Qti3rZ4",
+      "title": "How to replace Spark Plugs on Hyundai Tucson 2010-2015",
+      "channel": "FixAlex",
+      "views": 23025,
+      "duration_s": 71,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2010-2013",
+       "spec": "Hyundai 18845-11160 (iridium)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug, 2014-2015",
+       "spec": "Hyundai 18846-11070 (18847-11160 also listed)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "18845-11160 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "XeMVv3EGRYg",
+      "title": "How to Replace Headlight Bulbs - Hyundai Tucson (2010-2015)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2010-2013",
+       "spec": "9003 (H4)",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Low beam bulb, 2014-2015",
+       "spec": "9012 (HIR2)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "mRKQxVqJUKg",
+      "title": "HOW TO: 2013 Hyundai Tucson Oil Change",
+      "channel": "JB's Garage Talk",
+      "views": 23142,
+      "duration_s": 214,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:34 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505 (replaces 26300-35503)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "which 2014-2015 number goes with which engine",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2016 Hyundai Tucson air filter 28113-D3300",
+     "url": "https://www.hyundaipartsdeal.com/oem-2016-hyundai-tucson-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2016 Hyundai Tucson cabin air filter 97133-D3200",
+     "url": "https://www.hyundaipartsdeal.com/oem-2016-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Hyundai Tucson wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Hyundai Tucson battery sizes",
+     "url": "https://www.autopadre.com/battery-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Hyundai Tucson headlight bulb sizes",
+     "url": "https://autofiles.com/bulb-size/hyundai/tucson/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "Hyundai Parts Deal: 2021 Hyundai Tucson brake pad set 58101-D3A11",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-tucson-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Hyundai Parts Deal: 2016 Hyundai Tucson spark plug 18846-11070",
+     "url": "https://www.hyundaipartsdeal.com/oem-2016-hyundai-tucson-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Hyundai Parts Deal: 2016 Hyundai Tucson oil filter 26300-35504",
+     "url": "https://www.hyundaipartsdeal.com/oem-2016-hyundai-tucson-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Hyundai Parts Deal: 2021 Hyundai Tucson oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-tucson-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to Replace Engine Air Filter - Hyundai Tucson (2016-2021)",
+     "url": "https://www.youtube.com/watch?v=cUaadrXS4gI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Hyundai Tucson (2016-2021)",
+     "url": "https://www.youtube.com/watch?v=tlTT59vMWm8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2016-2021 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=3xK97CZMw1I",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Automotive Dysfunction: How To | Replace Car Battery | 2016-2021 Hyundai Tucson |",
+     "url": "https://www.youtube.com/watch?v=WMDppIEeGBQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2015-20 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=df8cKK3gVF4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Garage Doctor: How to Change Spark Plugs & Ignition Coils on a Hyundai Tucson 2016–2021 ",
+     "url": "https://www.youtube.com/watch?v=JyobxnHYeds",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2016-2021 Hyundai Tucson",
+     "url": "https://www.youtube.com/watch?v=7hT7UiwYDkI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Automotive Dysfunction: 2016-2021 Hyundai Tucson Oil Change  |  Maintenance Light Reset",
+     "url": "https://www.youtube.com/watch?v=BGKaQclsUyg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "cUaadrXS4gI",
+      "title": "How to Replace Engine Air Filter - Hyundai Tucson (2016-2021)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-D3300",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-D3300 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "tlTT59vMWm8",
+      "title": "How to Replace Cabin Air Filter - Hyundai Tucson (2016-2021)",
+      "channel": "Virar Automotive",
+      "views": 8167,
+      "duration_s": 130,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:10 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai K2C79-AC001 (replaces 97133-D3200)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "K2C79-AC001 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "3xK97CZMw1I",
+      "title": "How to Replace Front Wiper Blade Set 2016-2021 Hyundai Tucson",
+      "channel": "TRQ",
+      "views": 672,
+      "duration_s": 109,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:49 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "WMDppIEeGBQ",
+      "title": "How To | Replace Car Battery | 2016-2021 Hyundai Tucson |",
+      "channel": "Automotive Dysfunction",
+      "views": 150389,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018-2021",
+       "spec": "Group 48 (H6)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2017",
+       "spec": "Group 47 (H5)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "df8cKK3gVF4",
+      "title": "How To Replace Front Brakes 2015-20 Hyundai Tucson",
+      "channel": "TRQ",
+      "views": 147351,
+      "duration_s": 462,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:42 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-D3A11",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JyobxnHYeds",
+      "title": "How to Change Spark Plugs & Ignition Coils on a Hyundai Tucson 2016–2021 ",
+      "channel": "Garage Doctor",
+      "views": 21524,
+      "duration_s": 314,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:14 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Hyundai 18846-11070",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, alternate fitment (check your engine)",
+       "spec": "Hyundai 18849-11070",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "18846-11070 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "7hT7UiwYDkI",
+      "title": "How to Replace Low Beam Bulbs 2016-2021 Hyundai Tucson",
+      "channel": "TRQ",
+      "views": 5122,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2016-2018 HID trims",
+       "spec": "D3S",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "D3S headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Only trims with HID (xenon) headlights use a D3S bulb. Check which bulb your car has before you buy."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "BGKaQclsUyg",
+      "title": "2016-2021 Hyundai Tucson Oil Change  |  Maintenance Light Reset",
+      "channel": "Automotive Dysfunction",
+      "views": 64456,
+      "duration_s": 264,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:24 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2016-2020",
+       "spec": "Hyundai 26300-35504",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 2021",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35504 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2016 group size",
+     "why": "source lists several sizes"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2019-2021 low beam bulb",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Hyundai Parts Deal: 2022 Hyundai Tucson air filter 28113-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Hyundai Parts Deal: 2022 Hyundai Tucson cabin air filter 97133-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Hyundai Tucson wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Hyundai Tucson battery sizes",
+     "url": "https://www.autopadre.com/battery-size/hyundai-tucson",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Hyundai Parts Deal: 2022 Hyundai Tucson brake pad set 58101-N9A11",
+     "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Hyundai Parts Deal: 2022 Hyundai Tucson spark plug 18875-08085",
+     "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Hyundai Parts Deal: 2022 Hyundai Tucson oil filter 26350-2S001",
+     "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "FIX STUFF MAKE STUFF: Hyundai Tucson - Engine air filter replacement for 2022 to 2025",
+     "url": "https://www.youtube.com/watch?v=80mu10917JE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2023 Hyundai Tucson | AQ1295",
+     "url": "https://www.youtube.com/watch?v=x32REuH2dW4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cory's DIY Auto: 2023 Hyundai Tucson wiper blade change",
+     "url": "https://www.youtube.com/watch?v=9Ejiu_yoHCM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Cars You Can Fix: 2022- 2026 Hyundai Tucson Battery REPLACEMENT",
+     "url": "https://www.youtube.com/watch?v=OUanJ5klFD8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Cars You Can Fix: 2022 - 2026 Hyundai Tucson EASY Front Brake Pads Replacement",
+     "url": "https://www.youtube.com/watch?v=pXD-2qwhtyw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Cars You Can Fix: 2022 - 2026 Hyundai Tucson Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=kd5user1TKg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "CarFix Daily: 2021-2026 Hyundai Tucson Low Beam Headlight Bulb Replacement (Step-by-Step DIY)",
+     "url": "https://www.youtube.com/watch?v=McBBmMR8QYQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Cars You Can Fix: 2022-2026 Hyundai Tucson EASY Oil Change",
+     "url": "https://www.youtube.com/watch?v=a6GBE91AW4o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "80mu10917JE",
+      "title": "Hyundai Tucson - Engine air filter replacement for 2022 to 2025",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 24549,
+      "duration_s": 131,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:11 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-L1000 (28113-N9000 and 28113-P0400 also listed)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-L1000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "x32REuH2dW4",
+      "title": "How to Replace Cabin Air Filter 2023 Hyundai Tucson | AQ1295",
+      "channel": "Filterheads",
+      "views": 56998,
+      "duration_s": 69,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:09 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai KLC79-AC001 (replaces 97133-L1000)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "KLC79-AC001 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9Ejiu_yoHCM",
+      "title": "2023 Hyundai Tucson wiper blade change",
+      "channel": "Cory's DIY Auto",
+      "views": 121420,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2022",
+       "spec": "11 in (280 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2023-2024",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OUanJ5klFD8",
+      "title": "2022- 2026 Hyundai Tucson Battery REPLACEMENT",
+      "channel": "Cars You Can Fix",
+      "views": 43756,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas, hybrid and plug-in)",
+       "spec": "Group 48 (H6)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pXD-2qwhtyw",
+      "title": "2022 - 2026 Hyundai Tucson EASY Front Brake Pads Replacement",
+      "channel": "Cars You Can Fix",
+      "views": 78002,
+      "duration_s": 280,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:40 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-N9A11",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kd5user1TKg",
+      "title": "2022 - 2026 Hyundai Tucson Spark Plugs Replacement",
+      "channel": "Cars You Can Fix",
+      "views": 13277,
+      "duration_s": 405,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:45 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Hyundai 18875-08085",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, alternate fitment (check your engine)",
+       "spec": "Hyundai 18871-11070",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "18875-08085 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "McBBmMR8QYQ",
+      "title": "2021-2026 Hyundai Tucson Low Beam Headlight Bulb Replacement (Step-by-Step DIY)",
+      "channel": "CarFix Daily",
+      "views": 1988,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "a6GBE91AW4o",
+      "title": "2022-2026 Hyundai Tucson EASY Oil Change",
+      "channel": "Cars You Can Fix",
+      "views": 156613,
+      "duration_s": 355,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26350-2S001 (26300-2MHA5 also listed)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26350-2S001 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "which filter fits gas vs hybrid",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

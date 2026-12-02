@@ -2192,12 +2192,7 @@
        "S3"
       ]
      },
-     "tools": [
-      {
-       "t": "Basic screwdriver or socket set (size not sourced)",
-       "src": []
-      }
-     ],
+     "tools": [],
      "torque": [],
      "parts": [
       {
@@ -2276,12 +2271,7 @@
        "S5"
       ]
      },
-     "tools": [
-      {
-       "t": "No tools",
-       "src": []
-      }
-     ],
+     "tools": [],
      "torque": [],
      "parts": [
       {
@@ -2320,12 +2310,7 @@
        "S7"
       ]
      },
-     "tools": [
-      {
-       "t": "Basic hand tools (sizes not sourced)",
-       "src": []
-      }
-     ],
+     "tools": [],
      "torque": [],
      "parts": [
       {
@@ -2374,13 +2359,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front brake pads",
-       "spec": "Part number not sourced for gen 1; match by VIN",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "toyota prius front brake pads 2001-2003",
      "skip_if": "Brakes are safety critical: if you have never done a brake job, a shop is the better call",
      "note": "Video has few views (45). Torque specs dropped for lack of a written source."
@@ -2457,12 +2436,7 @@
        "S13"
       ]
      },
-     "tools": [
-      {
-       "t": "Basic hand tools (not sourced)",
-       "src": []
-      }
-     ],
+     "tools": [],
      "torque": [],
      "parts": [
       {
@@ -2562,6 +2536,11 @@
      "job": "headlight-bulbs",
      "fact": "'low beam' label on bulb",
      "why": "parts page does not state beam position"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads",
+     "why": "no source"
     }
    ],
    "review": {
@@ -4184,12 +4163,7 @@
      "difficulty": null,
      "minutes": null,
      "basis": "No sourced bulb type or procedure for this generation",
-     "risk": {
-      "level": null,
-      "what": null,
-      "how_bad": null,
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],

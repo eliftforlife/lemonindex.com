@@ -2425,11 +2425,6 @@
        "src": [
         "S6"
        ]
-      },
-      {
-       "p": "Engine air filter (2.5 L)",
-       "spec": "Not sourced; check the old filter's number",
-       "src": []
       }
      ],
      "ebay_q": "mazda 3 engine air filter 2010-2013",
@@ -2485,15 +2480,7 @@
      "note": "This car has two cabin filters; the arrows on the upper one point toward the rear."
     },
     "wiper-blades": {
-     "video": {
-      "id": "ZYxQhrhFo2w",
-      "title": "How to Replace Mazda 3 Wiper Blades in Under 2 Minutes",
-      "channel": "Oliver Porter",
-      "views": 198375,
-      "duration_s": 107,
-      "upload": "20181112",
-      "match": "Description says 2012 Mazda 3 2.0L sedan"
-     },
+     "video": null,
      "video_note": null,
      "difficulty": 1,
      "minutes": [
@@ -2699,11 +2686,6 @@
        "src": [
         "S4"
        ]
-      },
-      {
-       "p": "Spark plugs, 2.0 L MZR (2010-2011) and 2.5 L",
-       "spec": "Not sourced in writing; check the old plug",
-       "src": []
       }
      ],
      "ebay_q": "mazda 3 spark plugs 2.0 skyactiv",
@@ -2920,6 +2902,16 @@
      "job": "oil-filter",
      "fact": "Drain bolt, 2.0 L Skyactiv: 23-30 lbf·ft (30-41 N·m), per the service manual as quoted by the guide",
      "why": "Torque spec only second-hand from a blog (S3/S4/S5) quoting the manual; manual/OEM not verified"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Engine air filter (2.5 L)",
+     "why": "no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plugs, 2.0 L MZR (2010-2011) and 2.5 L",
+     "why": "no source"
     }
    ],
    "review": {
@@ -3026,13 +3018,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Engine air filter",
-       "spec": "Part number not confirmed; match to your car and engine",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2014-2018 Mazda 3 engine air filter",
      "skip_if": "If the airbox looks cracked or full of debris, have a shop check it.",
      "note": "No part number: the only one found (a video description) was dropped. 2.0 L vs 2.5 L fitment not sourced."
@@ -3071,13 +3057,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Cabin air filter",
-       "spec": "No part number found in a written source",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2014-2018 Mazda 3 cabin air filter",
      "skip_if": "If the housing is broken or won't close, a shop is cheaper than guessing.",
      "note": null
@@ -3116,13 +3096,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front wiper blades",
-       "spec": "Sizes not found in a written source for this generation (driver/passenger left out)",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2014-2018 Mazda 3 wiper blades",
      "skip_if": "If the arm is bent or the wipers are dead, new blades won't fix it.",
      "note": "Wiper lengths dropped: no written source opened."
@@ -3220,13 +3194,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front brake pads (rotors optional)",
-       "spec": "No written fitment source opened",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2014-2018 Mazda 3 front brake pads",
      "skip_if": "If you haven't done brakes before, or the caliper bolts won't budge, use a shop.",
      "note": "Caliper and wheel-lug torque are not listed: only the TRQ app gave them, and a spec seen only in a video is dropped."
@@ -3277,13 +3245,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Spark plugs (2.0 L)",
-       "spec": "Plug model and gap not confirmed; check your owner's manual",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "Mazda 3 2.0L spark plugs",
      "skip_if": "If the plugs have 100K+ miles on them, a seized plug can strip the head; use a shop.",
      "note": "Torque and plug spec left out: only a blog for 2012-2014 gave them. Use the owner's manual or a shop."
@@ -3322,13 +3284,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Headlight bulbs (halogen)",
-       "spec": "Bulb types not confirmed; check your owner's manual",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2014-2018 Mazda 3 headlight bulb",
      "skip_if": "If your car has HID or LED headlights, bulb swaps are for a shop.",
      "note": "Bulb types dropped: video description only. HID or LED trims differ."
@@ -3385,13 +3341,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Engine oil and filter",
-       "spec": "Grade, capacity and filter number not confirmed; check your owner's manual",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "Mazda 3 2.0L oil filter",
      "skip_if": "If you have no safe way to lift the car, a quick-lube shop is fine for this one.",
      "note": "Oil spec, capacity, drain-bolt torque and filter numbers left out: blog-only (2012-2014). Use your manual."
@@ -3472,6 +3422,41 @@
      "job": "oil-filter",
      "fact": "Filter numbers LF05-14-302B / PH6607 / 51348",
      "why": "blog list, no parts-maker confirmation"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Engine air filter",
+     "why": "no source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Cabin air filter",
+     "why": "no source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Front wiper blades",
+     "why": "no source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads (rotors optional)",
+     "why": "no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plugs (2.0 L)",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Headlight bulbs (halogen)",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Engine oil and filter",
+     "why": "no source"
     }
    ],
    "review": {
@@ -3705,12 +3690,7 @@
       45
      ],
      "basis": "Our rating: basic hand tools and a heavy part; the manual (S6) gives no steps or time",
-     "risk": {
-      "level": "medium",
-      "what": "Radio and trip settings may reset; a wrench across the terminals can spark (our rating)",
-      "how_bad": "A reset car or sparks; the manual (S6) gives no disconnect steps, so follow a service source",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [

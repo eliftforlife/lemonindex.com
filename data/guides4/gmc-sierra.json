@@ -1,0 +1,2303 @@
+{
+ "model": "gmc-sierra",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 GMC Sierra air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 GMC Sierra cabin filter 19257782",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 GMC Sierra wiper blade 87814153",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 GMC Sierra spark plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2000 GMC Sierra headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2000 GMC Sierra oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2000-gmc-sierra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Sierra 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: GMC Sierra 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "PYR Automotive : How To Change The Engine Air Filter In A 2000 - 2006 GMC Sierra - Remove Replace Location Tutorial",
+     "url": "https://www.youtube.com/watch?v=rauHaP8PJiM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "NO BO NO! Hell I thought you said GO!: 2000-2006 Tahoe/Yukon/Suburban/Silverado/Sierra cabin air filter retro fit kit install!",
+     "url": "https://www.youtube.com/watch?v=uL7ejP6yfRc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "lmfscrew: 99-07 Wiper Blade Replacement - HOW TO - SILVERADO - SIERRA - TAHOE - YUKON",
+     "url": "https://www.youtube.com/watch?v=BUs92JgsEGg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Danny Johnson’s Garage: Battery replacement 2000-2006 Silverado, Sierra, Suburban, Escalade, GM, Chevrolet group size 78  ",
+     "url": "https://www.youtube.com/watch?v=yYVvhL3DdKM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 1999-2007 GMC Sierra",
+     "url": "https://www.youtube.com/watch?v=m0X4zYy55yI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Change Spark Plugs and Wires on 99-06 GMC SIERRA/ CHEVY SILVERADO NBS",
+     "url": "https://www.youtube.com/watch?v=YCRWBeDJVDY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "2CarPros: Headlight Bulb Replacement 2000-2006 GMC Yukon, XL, Sierra",
+     "url": "https://www.youtube.com/watch?v=4dsoNWsULDs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Change Oil 00-06 GMC Sierra 2500HD 6.0L",
+     "url": "https://www.youtube.com/watch?v=HvKFIL2Wbn4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rauHaP8PJiM",
+      "title": "How To Change The Engine Air Filter In A 2000 - 2006 GMC Sierra - Remove Replace Location Tutorial",
+      "channel": "PYR Automotive ",
+      "views": 17602,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (gas engines)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "uL7ejP6yfRc",
+      "title": "2000-2006 Tahoe/Yukon/Suburban/Silverado/Sierra cabin air filter retro fit kit install!",
+      "channel": "NO BO NO! Hell I thought you said GO!",
+      "views": 1295,
+      "duration_s": 519,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": "This video installs a retrofit kit.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:39 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 19257782",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "19257782 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "BUs92JgsEGg",
+      "title": "99-07 Wiper Blade Replacement - HOW TO - SILVERADO - SIERRA - TAHOE - YUKON",
+      "channel": "lmfscrew",
+      "views": 39510,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, both sides (2004-2006)",
+       "spec": "GM 87814153 (replaces 15214346)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade length",
+       "spec": "22 in (550 mm), both sides",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "yYVvhL3DdKM",
+      "title": "Battery replacement 2000-2006 Silverado, Sierra, Suburban, Escalade, GM, Chevrolet group size 78  ",
+      "channel": "Danny Johnson’s Garage",
+      "views": 3276,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 78 (some 2005-2006 trucks use group 75 or 75DT)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "m0X4zYy55yI",
+      "title": "How to Replace Front Brakes 1999-2007 GMC Sierra",
+      "channel": "TRQ",
+      "views": 38801,
+      "duration_s": 700,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:40 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "YCRWBeDJVDY",
+      "title": "How to Change Spark Plugs and Wires on 99-06 GMC SIERRA/ CHEVY SILVERADO NBS",
+      "channel": "",
+      "views": 0,
+      "duration_s": 212,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:32 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.8L, 5.3L and 6.0L V8",
+       "spec": "GM 19299585",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug, 4.3L V6",
+       "spec": "GM 12681664 (replaces 12681665)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "4dsoNWsULDs",
+      "title": "Headlight Bulb Replacement 2000-2006 GMC Yukon, XL, Sierra",
+      "channel": "2CarPros",
+      "views": 154098,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "HvKFIL2Wbn4",
+      "title": "How To Change Oil 00-06 GMC Sierra 2500HD 6.0L",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 222539,
+      "duration_s": 411,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": "Shown on the 6.0L; other engines are similar.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 4.8L, 5.3L and 6.0L V8",
+       "spec": "GM 12731172",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter, 4.3L V6",
+       "spec": "GM 12731175",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "wiper length for 2000-2003",
+     "why": "source starts at 2004"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2007 GMC Sierra air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2007 GMC Sierra cabin filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2007 GMC Sierra wiper blade 25877402",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2007 GMC Sierra spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2007 GMC Sierra headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2007 GMC Sierra oil filter 12690386",
+     "url": "https://www.gmpartsgiant.com/oem-2007-gmc-sierra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Sierra 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: GMC Sierra 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement GMC Sierra 2007-2013",
+     "url": "https://www.youtube.com/watch?v=2go7RgEG2oU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2007-14 GMC Sierra 3500HD",
+     "url": "https://www.youtube.com/watch?v=p5SYH2zV8IQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: How to Replace Windshield Wiper Blades on 2007-2013 Chevy Silverado & GMC Sierra (GMT900 Chassis)",
+     "url": "https://www.youtube.com/watch?v=nyJQaanYh9M",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "603 Mechanic vids: Battery replacement 2007 - 2013 Chevy Silverado & GMC Sierra",
+     "url": "https://www.youtube.com/watch?v=DZi_hi8d5h4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: Front Brake Pads & Rotor Replacement GMC Sierra 2007-2013",
+     "url": "https://www.youtube.com/watch?v=X6wsJA9fIiA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "2CarPros: Spark Plugs and Wires Replacement GMC Sierra 5.3L V8 2006-2013",
+     "url": "https://www.youtube.com/watch?v=h3Jmg2HRVYk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2007-2014 GMC Sierra 2500 HD",
+     "url": "https://www.youtube.com/watch?v=bZpsS_Mvcn8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement GMC Sierra 2007-2013",
+     "url": "https://www.youtube.com/watch?v=FApiQ_yM8Cg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2go7RgEG2oU",
+      "title": "Air Filter Replacement GMC Sierra 2007-2013",
+      "channel": "2CarPros",
+      "views": 82410,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (gas engines)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "p5SYH2zV8IQ",
+      "title": "How to Replace Cabin Air Filter 2007-14 GMC Sierra 3500HD",
+      "channel": "TRQ",
+      "views": 318604,
+      "duration_s": 142,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:22 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nyJQaanYh9M",
+      "title": "How to Replace Windshield Wiper Blades on 2007-2013 Chevy Silverado & GMC Sierra (GMT900 Chassis)",
+      "channel": "YOUCANIC",
+      "views": 10550,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, both sides",
+       "spec": "GM 25877402",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade length",
+       "spec": "22 in (550 mm), both sides (2008-2013)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "DZi_hi8d5h4",
+      "title": "Battery replacement 2007 - 2013 Chevy Silverado & GMC Sierra",
+      "channel": "603 Mechanic vids",
+      "views": 63074,
+      "duration_s": 239,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:59 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2008-2013",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Battery, 2007",
+       "spec": "Group H6 (48), or group 78 on some trucks",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "X6wsJA9fIiA",
+      "title": "Front Brake Pads & Rotor Replacement GMC Sierra 2007-2013",
+      "channel": "2CarPros",
+      "views": 241434,
+      "duration_s": 564,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "h3Jmg2HRVYk",
+      "title": "Spark Plugs and Wires Replacement GMC Sierra 5.3L V8 2006-2013",
+      "channel": "2CarPros",
+      "views": 316691,
+      "duration_s": 296,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": "Shown on the 5.3L; other V8s are similar.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.8L, 5.3L, 6.0L and 6.2L V8",
+       "spec": "GM 19417055",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug, 4.3L V6",
+       "spec": "GM 12681664",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19417055 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "bZpsS_Mvcn8",
+      "title": "How to Replace Low Beam Bulbs 2007-2014 GMC Sierra 2500 HD",
+      "channel": "TRQ",
+      "views": 9319,
+      "duration_s": 177,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:57 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 1999437",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FApiQ_yM8Cg",
+      "title": "Oil Change & Filter Replacement GMC Sierra 2007-2013",
+      "channel": "2CarPros",
+      "views": 277476,
+      "duration_s": 198,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, V8 engines",
+       "spec": "GM 19433934 (replaces 12690386 and 12710960)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter, 4.3L V6",
+       "spec": "GM 12731175",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "19433934 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2014 GMC Sierra air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2014 GMC Sierra cabin filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2014 GMC Sierra wiper blade 23417074",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2014 GMC Sierra spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2014 and 2018 GMC Sierra headlight bulbs",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2014 GMC Sierra oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2014-gmc-sierra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Sierra 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: GMC Sierra 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": How To: 2014 - 2018 Silverado Sierra Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=fnleAbYIZHo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Tony The Truck Guy: GMC Sierra/Chevy Silverado Cabin Air Filter Replacement (2014-2018)",
+     "url": "https://www.youtube.com/watch?v=49MLX9K-dwM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "The Sundae Drive: How to change 2014-2018 Silverado Sierra Wiper Blades 1500 2500 3500",
+     "url": "https://www.youtube.com/watch?v=CvSrCYaLZyE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2014-2018 GMC Sierra 1500",
+     "url": "https://www.youtube.com/watch?v=lNAfwch-kTw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2014-2018 GMC Sierra 1500",
+     "url": "https://www.youtube.com/watch?v=I3o-0jGwR-w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2014-2018 GMC Sierra 1500 5.3L V8",
+     "url": "https://www.youtube.com/watch?v=FR0fpIKvbL8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mark Jenkins: Replace Headlight Bulb GMC Sierra Silverado (2014-2018) - 9012 HIR2 or H11 9005 | Passenger Side",
+     "url": "https://www.youtube.com/watch?v=ow9E7qeVLkk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2014-2018 GMC Sierra 1500",
+     "url": "https://www.youtube.com/watch?v=o4jQ8LkUQWg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "fnleAbYIZHo",
+      "title": "How To: 2014 - 2018 Silverado Sierra Engine Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2014",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter, 2018",
+       "spec": "GM 23349854",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "49MLX9K-dwM",
+      "title": "GMC Sierra/Chevy Silverado Cabin Air Filter Replacement (2014-2018)",
+      "channel": "Tony The Truck Guy",
+      "views": 1448273,
+      "duration_s": 414,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:54 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2014",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2018",
+       "spec": "GM 84977005",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "CvSrCYaLZyE",
+      "title": "How to change 2014-2018 Silverado Sierra Wiper Blades 1500 2500 3500",
+      "channel": "The Sundae Drive",
+      "views": 287428,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, both sides",
+       "spec": "GM 84992571 (replaces 23417074)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade length",
+       "spec": "22 in (550 mm), both sides",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "lNAfwch-kTw",
+      "title": "How to Replace Battery 2014-2018 GMC Sierra 1500",
+      "channel": "TRQ",
+      "views": 63021,
+      "duration_s": 222,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48) or H7 (94R); check the label on the old battery",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "I3o-0jGwR-w",
+      "title": "How to Replace Front Brakes 2014-2018 GMC Sierra 1500",
+      "channel": "",
+      "views": 0,
+      "duration_s": 1175,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:35 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FR0fpIKvbL8",
+      "title": "How to Replace Spark Plugs 2014-2018 GMC Sierra 1500 5.3L V8",
+      "channel": "TRQ",
+      "views": 64503,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": "Shown on the 5.3L.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.3L V6, 5.3L and 6.2L V8",
+       "spec": "GM 19459511",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ow9E7qeVLkk",
+      "title": "Replace Headlight Bulb GMC Sierra Silverado (2014-2018) - 9012 HIR2 or H11 9005 | Passenger Side",
+      "channel": "Mark Jenkins",
+      "views": 281688,
+      "duration_s": 507,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:27 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2014",
+       "spec": "GM 13503417",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb, 2014",
+       "spec": "GM 1999437",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Headlight bulb, 2018",
+       "spec": "GM 19542782 (replaces 13594523)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "o4jQ8LkUQWg",
+      "title": "How to Change Oil 2014-2018 GMC Sierra 1500",
+      "channel": "",
+      "views": 0,
+      "duration_s": 474,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 4.3L V6, 5.3L and 6.2L V8",
+       "spec": "GM 12731742",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "which filter fits 2015-2017",
+     "why": "source shows 2014 and 2018 only"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2019 GMC Sierra air filter 84121219",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2019 GMC Sierra cabin filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2019 GMC Sierra wiper blade 84578275",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2019 GMC Sierra spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2019 GMC Sierra headlight bulb 19542782",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2019 GMC Sierra oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2019-gmc-sierra-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: GMC Sierra 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: GMC Sierra 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/gmc-sierra-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Jr's Gasoline Alley: How to Replace Air Filter on a 2019-2024 GMC Sierra 1500 & Chevy Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=46tgFFPgUmM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2019 - 2022 GMC Sierra Cabin Air filter Replacement - How To Change Or Replace AC Filter Location",
+     "url": "https://www.youtube.com/watch?v=ObL3csQ70GA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Jr's Gasoline Alley: 2019+ GMC Sierra / Chevy Silverado Windshield Wiper Blade Removal & Replacement",
+     "url": "https://www.youtube.com/watch?v=GMfMaMZfIz8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Lemon Branch DIY: How to Replace the Battery in a 2020 GMC Sierra Denali & Chevy Silverado (with Auto Start)",
+     "url": "https://www.youtube.com/watch?v=jJPkngKr5q4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Tech28: 2019-2023 GMC Sierra Chevrolet Silverado 1500 Front Brake Pad Change",
+     "url": "https://www.youtube.com/watch?v=iUx4IaFBQFE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pointers And Hooks: How To Change Spark Plugs & Wires ( 2019-2026 Sierra/Silverado 1500) 5.3 Liter ",
+     "url": "https://www.youtube.com/watch?v=ZS7Z8hxNzss",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Bourbon Motorsports: How to Change Headlight Bulbs in a 2018-2024 GM Truck - Denali, Sierra, Silverado",
+     "url": "https://www.youtube.com/watch?v=hYzogLxoJpI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "A&A Mustangs: 2021 GMC Sierra 1500 5.3 first oil change",
+     "url": "https://www.youtube.com/watch?v=tD03HthbqOI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "46tgFFPgUmM",
+      "title": "How to Replace Air Filter on a 2019-2024 GMC Sierra 1500 & Chevy Silverado 1500",
+      "channel": "Jr's Gasoline Alley",
+      "views": 160740,
+      "duration_s": 262,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:22 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, most engines",
+       "spec": "GM 84121219 (some trucks use 84121217; match your old filter)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84121219 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ObL3csQ70GA",
+      "title": "2019 - 2022 GMC Sierra Cabin Air filter Replacement - How To Change Or Replace AC Filter Location",
+      "channel": "PYR Automotive ",
+      "views": 304509,
+      "duration_s": 206,
+      "upload": null,
+      "match": "title says 2019-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GMfMaMZfIz8",
+      "title": "2019+ GMC Sierra / Chevy Silverado Windshield Wiper Blade Removal & Replacement",
+      "channel": "Jr's Gasoline Alley",
+      "views": 158908,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blades, both sides",
+       "spec": "GM 84578275",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade length",
+       "spec": "22 in (550 mm), both sides",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "jJPkngKr5q4",
+      "title": "How to Replace the Battery in a 2020 GMC Sierra Denali & Chevy Silverado (with Auto Start)",
+      "channel": "Lemon Branch DIY",
+      "views": 51506,
+      "duration_s": 1265,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": "Shown on a 2020 Denali with stop-start.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 21:05 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most trucks",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Battery, 2020 and some other years",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Battery, 2022 and newer",
+       "spec": "Group H8 (49) on some trucks",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "iUx4IaFBQFE",
+      "title": "2019-2023 GMC Sierra Chevrolet Silverado 1500 Front Brake Pad Change",
+      "channel": "Tech28",
+      "views": 139174,
+      "duration_s": 1009,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ZS7Z8hxNzss",
+      "title": "How To Change Spark Plugs & Wires ( 2019-2026 Sierra/Silverado 1500) 5.3 Liter ",
+      "channel": "Pointers And Hooks",
+      "views": 12978,
+      "duration_s": 512,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": "Shown on the 5.3L.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:32 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.3L V6, 5.3L and 6.2L V8",
+       "spec": "GM 19459511",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L turbo",
+       "spec": "GM 12688094",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 3.0L diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "hYzogLxoJpI",
+      "title": "How to Change Headlight Bulbs in a 2018-2024 GM Truck - Denali, Sierra, Silverado",
+      "channel": "Bourbon Motorsports",
+      "views": 15416,
+      "duration_s": 309,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:09 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, halogen trucks",
+       "spec": "GM 19542782 (replaces 13594523)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many trims have LED headlights. Check yours before buying a bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tD03HthbqOI",
+      "title": "2021 GMC Sierra 1500 5.3 first oil change",
+      "channel": "A&A Mustangs",
+      "views": 47631,
+      "duration_s": 685,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": "Shown on the 5.3L.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:25 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 4.3L, 5.3L and 6.2L",
+       "spec": "GM 12731742",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.7L turbo",
+       "spec": "GM 19433936",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type by trim (halogen vs LED)",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

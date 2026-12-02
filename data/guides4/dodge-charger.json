@@ -1,0 +1,1099 @@
+{
+ "model": "dodge-charger",
+ "diy": {
+  "g6": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "Mopar Parts Giant: 2006 Dodge Charger air filter 5037615AA, 68678266AA",
+     "url": "https://www.moparpartsgiant.com/oem-2006-dodge-charger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Mopar Parts Giant: 2006 Dodge Charger cabin air filter 68535608AA",
+     "url": "https://www.moparpartsgiant.com/oem-2006-dodge-charger-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Dodge Charger wiper blade size",
+     "url": "https://www.autopadre.com/wiper-size/dodge-charger",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Dodge Charger battery size",
+     "url": "https://www.autopadre.com/battery-size/dodge-charger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Mopar Parts Giant: 2010 Dodge Charger headlamp bulb L0009006PV, L00000H9",
+     "url": "https://www.moparpartsgiant.com/oem-2010-dodge-charger-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Mopar Parts Giant: 2006 Dodge Charger oil filter 5281090BB",
+     "url": "https://www.moparpartsgiant.com/oem-2006-dodge-charger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Mopar Parts Giant: 2010 Dodge Charger oil filter 4884899AC",
+     "url": "https://www.moparpartsgiant.com/oem-2010-dodge-charger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement Dodge Charger 2006-2014",
+     "url": "https://www.youtube.com/watch?v=MPXr3VdF9Ps",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2006-10 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=DfPtLu8ZvWI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2008 Dodge Charger Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=JUEZ0EoVM98",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2006-10 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=CIOdMf-SvFc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2006-10 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=PbrzmqZPwN8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change Headlight bulbs in Dodge Charger 2006-2010",
+     "url": "https://www.youtube.com/watch?v=5vf2MvdW3xM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "How To with Lech: DODGE CHARGER OIL CHANGE 2006-2010 etc..  Full process (+ filter & oil specs) +Chrysler",
+     "url": "https://www.youtube.com/watch?v=rGzX5z4jFRg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "MPXr3VdF9Ps",
+      "title": "Air Filter Replacement Dodge Charger 2006-2014",
+      "channel": "2CarPros",
+      "views": 66771,
+      "duration_s": 69,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:09 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.7L and 3.5L V6, most 5.7L)",
+       "spec": "Mopar 68678266AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (6.1L V8, some 5.7L)",
+       "spec": "Mopar 5037615AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68678266AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DfPtLu8ZvWI",
+      "title": "How to Replace Cabin Air Filter 2006-10 Dodge Charger",
+      "channel": "TRQ",
+      "views": 86798,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68535608AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535608AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "JUEZ0EoVM98",
+      "title": "How to Install a 2008 Dodge Charger Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 7683,
+      "duration_s": 168,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (common on V6 and base trims, check your car)",
+       "spec": "Group 94R (H7)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (common on V8 and police trims, check your car)",
+       "spec": "Group 49 (H8)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "CIOdMf-SvFc",
+      "title": "How to Replace Front Brakes 2006-10 Dodge Charger",
+      "channel": "TRQ",
+      "views": 72775,
+      "duration_s": 333,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:33 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "PbrzmqZPwN8",
+      "title": "How to Replace Spark Plugs 2006-10 Dodge Charger",
+      "channel": "TRQ",
+      "views": 61623,
+      "duration_s": 237,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5vf2MvdW3xM",
+      "title": "How to change Headlight bulbs in Dodge Charger 2006-2010",
+      "channel": "repairED",
+      "views": 111620,
+      "duration_s": 279,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:39 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "9006",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "High beam bulb (check your bulb)",
+       "spec": "9005 or H9",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "rGzX5z4jFRg",
+      "title": "DODGE CHARGER OIL CHANGE 2006-2010 etc..  Full process (+ filter & oil specs) +Chrysler",
+      "channel": "How To with Lech",
+      "views": 57724,
+      "duration_s": 521,
+      "upload": null,
+      "match": "title says 2006-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2006 models)",
+       "spec": "Mopar 5281090BB",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (2010 models)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "5281090BB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "no matching how-to"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g7": {
+   "years": [
+    2011,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "Mopar Parts Giant: 2011 Dodge Charger air filter 4861746AB",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-charger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Mopar Parts Giant: 2011 Dodge Charger cabin air filter 68071668AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-charger-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Dodge Charger wiper blade size",
+     "url": "https://www.autopadre.com/wiper-size/dodge-charger",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Dodge Charger battery size",
+     "url": "https://www.autopadre.com/battery-size/dodge-charger",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "Mopar Parts Giant: 2011 Dodge Charger headlamp bulb L0000D3S",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-charger-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Mopar Parts Giant: 2011 Dodge Charger oil filter 68079744AD",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-charger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": Dodge Charger - ENGINE AIR FILTER REPLACEMENT / REMOVAL (2011 - 2023)",
+     "url": "https://www.youtube.com/watch?v=rJUS0n4MZSY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2011-2023 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=pF-3NYOnoxs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2011-2023 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=nGfe9kLxl3M",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2011-2023 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=M7nJH6XnBgE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2011-2023 Dodge Charger",
+     "url": "https://www.youtube.com/watch?v=64TT3FIeLN8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2023 Dodge Charger (3.6L V6)",
+     "url": "https://www.youtube.com/watch?v=-5WD7XuJuu4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Paul79UF: 2011 To 2023 Dodge Charger How To Change Headlight Bulbs Quick & Easy Version",
+     "url": "https://www.youtube.com/watch?v=SWijH3LsZ2c",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change Dodge Charger V6 2011-2014",
+     "url": "https://www.youtube.com/watch?v=2mAuoS-QIYc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rJUS0n4MZSY",
+      "title": "Dodge Charger - ENGINE AIR FILTER REPLACEMENT / REMOVAL (2011 - 2023)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (3.6L V6, 5.7L and 6.4L V8)",
+       "spec": "Mopar 68646405AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68646405AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "pF-3NYOnoxs",
+      "title": "How to Replace Cabin Air Filter 2011-2023 Dodge Charger",
+      "channel": "TRQ",
+      "views": 23001,
+      "duration_s": 83,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:23 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68535614AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535614AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nGfe9kLxl3M",
+      "title": "How to Replace Wiper Blades 2011-2023 Dodge Charger",
+      "channel": "TRQ",
+      "views": 25404,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "M7nJH6XnBgE",
+      "title": "How to Replace Battery 2011-2023 Dodge Charger",
+      "channel": "TRQ",
+      "views": 66635,
+      "duration_s": 317,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:17 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (most V6 and 5.7L V8, check your car)",
+       "spec": "Group 49 (H8)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (6.2L, 6.4L and some 5.7L)",
+       "spec": "Group 94R (H7)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "64TT3FIeLN8",
+      "title": "How to Replace Front Brakes 2011-2023 Dodge Charger",
+      "channel": "TRQ",
+      "views": 44072,
+      "duration_s": 632,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:32 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "-5WD7XuJuu4",
+      "title": "How to Replace Spark Plugs 2011-2023 Dodge Charger (3.6L V6)",
+      "channel": "TRQ",
+      "views": 88413,
+      "duration_s": 1153,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "SWijH3LsZ2c",
+      "title": "2011 To 2023 Dodge Charger How To Change Headlight Bulbs Quick & Easy Version",
+      "channel": "Paul79UF",
+      "views": 3180,
+      "duration_s": 315,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb (HID-equipped trims)",
+       "spec": "D3S",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "D3S bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Trims with HID headlights use D3S bulbs. Halogen trims use a different bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "2mAuoS-QIYc",
+      "title": "Oil Change Dodge Charger V6 2011-2014",
+      "channel": "2CarPros",
+      "views": 355849,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2011-2014"
+     },
+     "video_note": "Shown on the 3.6L V6. The V8s use a different filter.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L V6)",
+       "spec": "Mopar 68079744AD",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L, 6.2L and 6.4L V8)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "68079744AD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "halogen low beam type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 2,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

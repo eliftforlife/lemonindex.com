@@ -1,0 +1,2219 @@
+{
+ "model": "chevrolet-silverado",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Silverado air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-silverado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Silverado cabin air filter 19257782",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-silverado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Silverado spark plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-silverado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2000 Silverado oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-silverado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Silverado 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-silverado-1500",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GarageDex: Chevrolet Silverado 1500 battery size by year",
+     "url": "https://garagedex.com/battery/chevrolet/silverado-1500/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2000 Silverado headlight bulb 9441732",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-silverado-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement 2000-2006 Chevrolet Tahoe, Suburban, Silverado",
+     "url": "https://www.youtube.com/watch?v=ouFYv-4zpf0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 1999-2006 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=DHU_OLtNND4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to replace Wiper Blades 1999-2006 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=P9NYGCRfO_E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 1999-2006 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=ZCeQE7DaV6g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: Front Brake Pads & Rotor Replacement Chevrolet Tahoe, Suburban, Silverado 2000-2006",
+     "url": "https://www.youtube.com/watch?v=9pwFodKAl5A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 1999-2007 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=kU6sjqEYPKU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulbs 1999-2006 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=UDxDY9UxxiI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement 1999-2006 Chevrolet Tahoe, Suburban, Silverado",
+     "url": "https://www.youtube.com/watch?v=FWQLJLjHfdk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ouFYv-4zpf0",
+      "title": "Air Filter Replacement 2000-2006 Chevrolet Tahoe, Suburban, Silverado",
+      "channel": "2CarPros",
+      "views": 97649,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (V6 and V8 gas)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DHU_OLtNND4",
+      "title": "How to Replace Cabin Air Filter 1999-2006 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 428871,
+      "duration_s": 163,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:43 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 19257782",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "19257782 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "P9NYGCRfO_E",
+      "title": "How to replace Wiper Blades 1999-2006 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 37024,
+      "duration_s": 131,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:11 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": "This size is listed for 2003-2006 trucks. On 2000-2002, check your old blade."
+    },
+    "battery": {
+     "video": {
+      "id": "ZCeQE7DaV6g",
+      "title": "How to Replace Battery 1999-2006 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 20807,
+      "duration_s": 287,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:47 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size",
+       "spec": "BCI Group 78 (some trucks use 75)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "9pwFodKAl5A",
+      "title": "Front Brake Pads & Rotor Replacement Chevrolet Tahoe, Suburban, Silverado 2000-2006",
+      "channel": "2CarPros",
+      "views": 161426,
+      "duration_s": 767,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kU6sjqEYPKU",
+      "title": "How to Replace Spark Plugs 1999-2007 Chevy Silverado",
+      "channel": "TRQ",
+      "views": 302519,
+      "duration_s": 237,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": "Shown on the V8. The 4.3L V6 differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.8L, 5.3L and 6.0L V8",
+       "spec": "GM 19299585",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug, 4.3L V6",
+       "spec": "GM 12681664",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "UDxDY9UxxiI",
+      "title": "How to Replace Headlight Bulbs 1999-2006 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 46427,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb",
+       "spec": "GM 9441732",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FWQLJLjHfdk",
+      "title": "Oil Change & Filter Replacement 1999-2006 Chevrolet Tahoe, Suburban, Silverado",
+      "channel": "2CarPros",
+      "views": 469086,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, V8",
+       "spec": "GM 12731172",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter, 4.3L V6",
+       "spec": "GM 12731175",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 21,
+    "removed": 1,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2007 Silverado air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-silverado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2007 Silverado cabin air filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-silverado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2007 Silverado spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-silverado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2007 Silverado oil filter 12669842",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-silverado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Silverado 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-silverado-1500",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GarageDex: Chevrolet Silverado 1500 battery size by year",
+     "url": "https://garagedex.com/battery/chevrolet/silverado-1500/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2007 Silverado headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-silverado-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 07-13 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=nhPqBBrDV18",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2007-2013 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=PmT7WVVth5U",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Windshield Wiper Blades on 2007-2013 Chevy Silverado & GMC Sierra (GMT900 Chassis)",
+     "url": "https://www.youtube.com/watch?v=nyJQaanYh9M",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "603 Mechanic vids: Battery replacement 2007 - 2013 Chevy Silverado & GMC Sierra",
+     "url": "https://www.youtube.com/watch?v=DZi_hi8d5h4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 07-14 Chevy Silverado Truck",
+     "url": "https://www.youtube.com/watch?v=6O-iCG-DSRY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MasterJacks: 2007-2013 Silverado: How to replace the Spark Plugs",
+     "url": "https://www.youtube.com/watch?v=hMjBuYc_bC8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "2CarPros: Headlight Bulb Replacement Chevrolet Silverado 2006-2013",
+     "url": "https://www.youtube.com/watch?v=e-gDH1Ce_7E",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2007-2013 Chevrolet Silverado",
+     "url": "https://www.youtube.com/watch?v=AP8fUBln_3g",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "nhPqBBrDV18",
+      "title": "How to Replace Air Filter 07-13 Chevy Silverado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 57119,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (V6 and V8 gas)",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PmT7WVVth5U",
+      "title": "How to Replace Cabin Air Filter 2007-2013 Chevy Silverado",
+      "channel": "TRQ",
+      "views": 867091,
+      "duration_s": 288,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:48 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nyJQaanYh9M",
+      "title": "How to Replace Windshield Wiper Blades on 2007-2013 Chevy Silverado & GMC Sierra (GMT900 Chassis)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": "This size is listed for 2008-2013 trucks. On a 2007, check your old blade."
+    },
+    "battery": {
+     "video": {
+      "id": "DZi_hi8d5h4",
+      "title": "Battery replacement 2007 - 2013 Chevy Silverado & GMC Sierra",
+      "channel": "603 Mechanic vids",
+      "views": 63074,
+      "duration_s": 239,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:59 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size",
+       "spec": "BCI Group 48 (some trucks use 78)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6O-iCG-DSRY",
+      "title": "How to Replace Front Brakes 07-14 Chevy Silverado Truck",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 833963,
+      "duration_s": 497,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:17 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "hMjBuYc_bC8",
+      "title": "2007-2013 Silverado: How to replace the Spark Plugs",
+      "channel": "MasterJacks",
+      "views": 319659,
+      "duration_s": 282,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": "Shown on the V8. The 4.3L V6 differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, V8",
+       "spec": "GM 19417055",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug, 4.3L V6",
+       "spec": "GM 12681664",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19417055 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "e-gDH1Ce_7E",
+      "title": "Headlight Bulb Replacement Chevrolet Silverado 2006-2013",
+      "channel": "2CarPros",
+      "views": 368215,
+      "duration_s": 104,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:44 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 1999437",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AP8fUBln_3g",
+      "title": "How to Change Oil 2007-2013 Chevrolet Silverado",
+      "channel": "TRQ",
+      "views": 243609,
+      "duration_s": 328,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:28 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter assembly, V8",
+       "spec": "GM 12669842",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter, 4.3L V6",
+       "spec": "GM 12731175",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12669842 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "The V8 filter is a cartridge style assembly. Check yours before buying."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2014 Silverado air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-silverado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2014 Silverado cabin air filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-silverado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2014 Silverado spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-silverado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2014 Silverado oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-silverado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Silverado 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-silverado-1500",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GarageDex: Chevrolet Silverado 1500 battery size by year",
+     "url": "https://garagedex.com/battery/chevrolet/silverado-1500/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2014 Silverado headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2014-chevrolet-silverado-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2018 Silverado air filter 23349854",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-silverado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 14-19 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=NZp38dDxfMI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Replace Cabin Air Filter 2014-2018 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=G0xbZo_HK5k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Windshield Wipers 2014-2018 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=ZE07BU3kCxo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 14-19 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=aBflExNpySA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2014-2018 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=SdM0e09ajKk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2014-2018 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=HmZc-d1X1sg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 14-19 Chevy Silverado LT",
+     "url": "https://www.youtube.com/watch?v=QASPxsOqBPw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2014-2018 Chevrolet Silverado 1500",
+     "url": "https://www.youtube.com/watch?v=FLXNIR6HO_Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NZp38dDxfMI",
+      "title": "How to Replace Air Filter 14-19 Chevy Silverado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 74234,
+      "duration_s": 309,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:09 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2014",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2018",
+       "spec": "GM 23349854",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "G0xbZo_HK5k",
+      "title": "How to Replace Cabin Air Filter 2014-2018 Chevrolet Silverado 1500",
+      "channel": "",
+      "views": 0,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZE07BU3kCxo",
+      "title": "How to Replace Windshield Wipers 2014-2018 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 27580,
+      "duration_s": 62,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "aBflExNpySA",
+      "title": "How to Replace Battery 14-19 Chevy Silverado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 424654,
+      "duration_s": 551,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:11 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size",
+       "spec": "BCI Group 48 (some trucks use 94R)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "SdM0e09ajKk",
+      "title": "How to Replace Front Brakes 2014-2018 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 122033,
+      "duration_s": 471,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "HmZc-d1X1sg",
+      "title": "How to Replace Spark Plugs 2014-2018 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 71510,
+      "duration_s": 334,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": "Shown on the 5.3L V8.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.3L, 5.3L and 6.2L",
+       "spec": "GM 19459511",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "QASPxsOqBPw",
+      "title": "How to Replace Headlight Bulbs 14-19 Chevy Silverado LT",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 712176,
+      "duration_s": 469,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:49 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 1999437",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FLXNIR6HO_Y",
+      "title": "How to Change Oil 2014-2018 Chevrolet Silverado 1500",
+      "channel": "TRQ",
+      "views": 20116,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.3L, 5.3L, 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2019 Silverado air filter 84121219",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2019 Silverado cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2019 Silverado spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2019 Silverado oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Silverado 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-silverado-1500",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GarageDex: Chevrolet Silverado 1500 battery size by year",
+     "url": "https://garagedex.com/battery/chevrolet/silverado-1500/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2019 Silverado headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2019 Silverado spark plug 12688094",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2019 Silverado oil filter 19433936",
+     "url": "https://www.gmpartsgiant.com/oem-2019-chevrolet-silverado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2021 Chevrolet Silverado 1500 5.3L V8 | A31481, AF9244",
+     "url": "https://www.youtube.com/watch?v=vbJww9RFvZo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2019 Chevrolet Silverado 1500 | AQ1223C",
+     "url": "https://www.youtube.com/watch?v=cXoH8tyrSmM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Jr's Gasoline Alley: 2019+ GMC Sierra / Chevy Silverado Windshield Wiper Blade Removal & Replacement",
+     "url": "https://www.youtube.com/watch?v=GMfMaMZfIz8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The How to Channel: 2019-2024 Chevrolet Silverado battery replacement | How to replace battery | DIY | H7 94R Battery",
+     "url": "https://www.youtube.com/watch?v=VnGnhO7v-3g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "DIY Andrew Flockhart: Front Brake Replacement Made EASY! | 2019-2026 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=LNoN80VvDNY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2019-2027 Chevrolet Silverado 1500 5.3L V8",
+     "url": "https://www.youtube.com/watch?v=dqQTu22sOas",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DIY Andrew Flockhart: Learn to Change Your Oil as a BEGINNER! | 2019-2026 Chevy Silverado",
+     "url": "https://www.youtube.com/watch?v=W1YgXegmEDo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "vbJww9RFvZo",
+      "title": "How to Replace Engine Air Filter 2021 Chevrolet Silverado 1500 5.3L V8 | A31481, AF9244",
+      "channel": "Filterheads",
+      "views": 60255,
+      "duration_s": 104,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:44 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.7L, 4.3L, 5.3L, 6.2L, 3.0L diesel)",
+       "spec": "GM 84121219",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84121219 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Check your engine before you buy. A second filter number, 84121217, is listed for some gas engines."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cXoH8tyrSmM",
+      "title": "How to Replace Cabin Air Filter 2019 Chevrolet Silverado 1500 | AQ1223C",
+      "channel": "Filterheads",
+      "views": 59152,
+      "duration_s": 96,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "GMfMaMZfIz8",
+      "title": "2019+ GMC Sierra / Chevy Silverado Windshield Wiper Blade Removal & Replacement",
+      "channel": "Jr's Gasoline Alley",
+      "views": 158898,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VnGnhO7v-3g",
+      "title": "2019-2024 Chevrolet Silverado battery replacement | How to replace battery | DIY | H7 94R Battery",
+      "channel": "The How to Channel",
+      "views": 90770,
+      "duration_s": 487,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:07 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, group size",
+       "spec": "BCI Group 94R (H7), AGM type",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some trucks use group 48 or 49. Match the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LNoN80VvDNY",
+      "title": "Front Brake Replacement Made EASY! | 2019-2026 Chevy Silverado",
+      "channel": "DIY Andrew Flockhart",
+      "views": 526722,
+      "duration_s": 604,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:04 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "dqQTu22sOas",
+      "title": "How to Replace Spark Plugs 2019-2027 Chevrolet Silverado 1500 5.3L V8",
+      "channel": "TRQ",
+      "views": 2797,
+      "duration_s": 281,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": "Shown on the 5.3L V8.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:41 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.3L, 5.3L and 6.2L",
+       "spec": "GM 19459511",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L turbo",
+       "spec": "GM 12688094",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 3.0L diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen trucks)",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many trims have LED headlights. Those are a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "W1YgXegmEDo",
+      "title": "Learn to Change Your Oil as a BEGINNER! | 2019-2026 Chevy Silverado",
+      "channel": "DIY Andrew Flockhart",
+      "views": 130542,
+      "duration_s": 536,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.3L, 5.3L, 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter assembly, 2.7L gas and 3.0L diesel",
+       "spec": "GM 19433936",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

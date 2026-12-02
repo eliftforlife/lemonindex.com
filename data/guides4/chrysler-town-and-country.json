@@ -1,0 +1,1048 @@
+{
+ "model": "chrysler-town-and-country",
+ "diy": {
+  "g4": {
+   "years": [
+    2005,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chrysler Town & Country battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chrysler-town-and-country",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Chrysler Town & Country wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chrysler-town-and-country",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: Town & Country oil filter 4105409AC",
+     "url": "https://www.moparpartsgiant.com/oem-mopar-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: Town & Country headlight bulb L0009007QL",
+     "url": "https://www.moparpartsgiant.com/oem-mopar-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "NoneMechanic101: 2005 Town And Country Chrysler Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=hm5jMfV4erw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Colgate Shank: 2006 Town and Country Touring cabin air filter location",
+     "url": "https://www.youtube.com/watch?v=h6oE37Ru4KQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "NoneMechanic101: 2005 Town and Country Wiper Blades Replacement",
+     "url": "https://www.youtube.com/watch?v=EkdS6cOsbG4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Jacob Barneck: 2006 Chrysler Town and Country Battery",
+     "url": "https://www.youtube.com/watch?v=sFUwzwJz5JM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "thomas brian: 2005 Chrysler Town and Country Front Brakes and Rotors Replacement",
+     "url": "https://www.youtube.com/watch?v=cIMejvC-I3w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Sam Vore: 2006 Town and Country - Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=amkNQLiW5Pc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "thomas brian: 2005 Chrysler Town and Country 3.8 Liter Oil Change",
+     "url": "https://www.youtube.com/watch?v=8LrctJhkkV8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hm5jMfV4erw",
+      "title": "2005 Town And Country Chrysler Air Filter Replacement",
+      "channel": "NoneMechanic101",
+      "views": 9881,
+      "duration_s": 414,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:54 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "h6oE37Ru4KQ",
+      "title": "2006 Town and Country Touring cabin air filter location",
+      "channel": "Colgate Shank",
+      "views": 69555,
+      "duration_s": 56,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:56 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "EkdS6cOsbG4",
+      "title": "2005 Town and Country Wiper Blades Replacement",
+      "channel": "NoneMechanic101",
+      "views": 9841,
+      "duration_s": 306,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "28 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "sFUwzwJz5JM",
+      "title": "2006 Chrysler Town and Country Battery",
+      "channel": "Jacob Barneck",
+      "views": 6468,
+      "duration_s": 49,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:49 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2005-2006 (some trims: group 34 or 78DT)",
+       "spec": "Group 78",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2007",
+       "spec": "Group 34",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 34 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "cIMejvC-I3w",
+      "title": "2005 Chrysler Town and Country Front Brakes and Rotors Replacement",
+      "channel": "thomas brian",
+      "views": 47173,
+      "duration_s": 454,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:34 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "amkNQLiW5Pc",
+      "title": "2006 Town and Country - Spark Plug Replacement",
+      "channel": "Sam Vore",
+      "views": 17325,
+      "duration_s": 1033,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (Mopar)",
+       "spec": "9007",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "8LrctJhkkV8",
+      "title": "2005 Chrysler Town and Country 3.8 Liter Oil Change",
+      "channel": "thomas brian",
+      "views": 22377,
+      "duration_s": 354,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2007 (3.3L and 3.8L)",
+       "spec": "Mopar 4105409AC (now 4105409AE)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "4105409AC oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "2005-2006 filter number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2008,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Chrysler Town & Country battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chrysler-town-and-country",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Chrysler Town & Country wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chrysler-town-and-country",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: Town & Country oil filter 4105409AC",
+     "url": "https://www.moparpartsgiant.com/oem-mopar-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: Town & Country cabin air filter 68042866AB",
+     "url": "https://www.moparpartsgiant.com/oem-mopar-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2008-2016 Chrysler Town & Country 3.8L V6",
+     "url": "https://www.youtube.com/watch?v=orUGp59fvMs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2013 Chrysler Town & Country | AQ1119",
+     "url": "https://www.youtube.com/watch?v=DasP30WrECE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2008-2016 Chrysler Town & Country",
+     "url": "https://www.youtube.com/watch?v=ZKWosOXQmTA",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2008-2016 Chrysler Town & Country",
+     "url": "https://www.youtube.com/watch?v=OQLENhfXtHA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2008-2016 Chrysler Town & Country",
+     "url": "https://www.youtube.com/watch?v=_Zdg_CqwR2k",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Valley Mobile Automotive: 2011-2016 Chrysler Town and Country, Dodge Grand Caravan 3.6 Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=zJkDWY0l7Ws",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Headlight Bulbs 2008-2016 Chrysler Town & Country",
+     "url": "https://www.youtube.com/watch?v=NKLSmXjW8Xg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Change Oil Yourself on Chrysler Town & Country 5th Gen 2008-16",
+     "url": "https://www.youtube.com/watch?v=WQXkuAqO9Aw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "orUGp59fvMs",
+      "title": "How to Replace Air Filter 2008-2016 Chrysler Town & Country 3.8L V6",
+      "channel": "TRQ",
+      "views": 1443,
+      "duration_s": 160,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:40 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DasP30WrECE",
+      "title": "How to Replace Cabin Air Filter 2013 Chrysler Town & Country | AQ1119",
+      "channel": "Filterheads",
+      "views": 10588,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2010-2015)",
+       "spec": "Mopar 68042866AB (now 68606188AA)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "68042866AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZKWosOXQmTA",
+      "title": "How to Replace Front Wiper Blade Set 2008-2016 Chrysler Town & Country",
+      "channel": "TRQ",
+      "views": 1206,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OQLENhfXtHA",
+      "title": "How to Replace Battery 2008-2016 Chrysler Town & Country",
+      "channel": "TRQ",
+      "views": 2353,
+      "duration_s": 295,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2008-2010 (3.3L, 3.8L, 4.0L)",
+       "spec": "Group 34",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2011-2016 (3.6L)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 34 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "_Zdg_CqwR2k",
+      "title": "How to Replace Front Brakes 2008-2016 Chrysler Town & Country",
+      "channel": "TRQ",
+      "views": 9393,
+      "duration_s": 925,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:25 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "zJkDWY0l7Ws",
+      "title": "2011-2016 Chrysler Town and Country, Dodge Grand Caravan 3.6 Spark Plug Replacement",
+      "channel": "Valley Mobile Automotive",
+      "views": 93709,
+      "duration_s": 640,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:40 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "NKLSmXjW8Xg",
+      "title": "How to Replace Low Beam Headlight Bulbs 2008-2016 Chrysler Town & Country",
+      "channel": "TRQ",
+      "views": 4652,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "WQXkuAqO9Aw",
+      "title": "How To Change Oil Yourself on Chrysler Town & Country 5th Gen 2008-16",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 119003,
+      "duration_s": 298,
+      "upload": null,
+      "match": "title says 2008-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.3L, 3.8L (2008-2010)",
+       "spec": "Mopar 4105409AC (now 4105409AE)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.6L (2011-2013)",
+       "spec": "Mopar 68079744AB",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter, 4.0L (2009-2010)",
+       "spec": "Mopar 4892339AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "4105409AC oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "engine note",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

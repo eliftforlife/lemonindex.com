@@ -1,0 +1,1740 @@
+{
+ "model": "nissan-rogue",
+ "diy": {
+  "g1": {
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2008 Rogue air filter 16546-30P00",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-rogue-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2013 Rogue cabin air filter 27277-JM01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-rogue-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Rogue wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Rogue battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2008 Rogue front brake pads D1060-JE00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-rogue-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2013 Rogue front brake pads D1M60-9N00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-rogue-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2008 Rogue spark plug 22401-JA01B",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-rogue-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Nissan Rogue bulb size",
+     "url": "http://autofiles.com/bulb-size/nissan/rogue/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2008 Rogue oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-rogue-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "NissanPartsDeal: 2008 Rogue cabin air filter 27277-VS00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2008-nissan-rogue-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": DIY 2008-2013 Nissan Rogue Air Filter Replacement | How To Replace Nissan Rogue Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=hdX2Drqxq9g",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 08-13 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=EU303G9vaw8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front and Rear Wiper Blades 08-14 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=Hs9osv9L4Rk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: Nissan Rogue (2008 - 2015) - Replace the battery",
+     "url": "https://www.youtube.com/watch?v=Nv380EtRMZE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2008-2013 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=oM02ZMSbKn8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2008-2013 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=FVyQx2IqxmI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 07-13 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=OcxPmlLKs4g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2008-2013 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=aYUuezBsAsU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hdX2Drqxq9g",
+      "title": "DIY 2008-2013 Nissan Rogue Air Filter Replacement | How To Replace Nissan Rogue Engine Air Filter",
+      "channel": "",
+      "views": 0,
+      "duration_s": 162,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-30P00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-30P00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "EU303G9vaw8",
+      "title": "How to Replace Cabin Air Filter 08-13 Nissan Rogue",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 107547,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2.5L, 2008)",
+       "spec": "Nissan 27277-VS00A",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2.5L, 2013)",
+       "spec": "Nissan 27277-JM01A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VS00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Hs9osv9L4Rk",
+      "title": "How to Replace Front and Rear Wiper Blades 08-14 Nissan Rogue",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 63925,
+      "duration_s": 131,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:11 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Nv380EtRMZE",
+      "title": "Nissan Rogue (2008 - 2015) - Replace the battery",
+      "channel": "Haynes Manuals",
+      "views": 32198,
+      "duration_s": 156,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:36 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L)",
+       "spec": "Group 35",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oM02ZMSbKn8",
+      "title": "How To Replace Front Brakes 2008-2013 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 45219,
+      "duration_s": 393,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:33 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (2008)",
+       "spec": "Nissan D1060-JE00A",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pads (2013)",
+       "spec": "Nissan D1M60-9N00A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FVyQx2IqxmI",
+      "title": "How to Replace Spark Plug 2008-2013 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 55134,
+      "duration_s": 253,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L, 4 needed)",
+       "spec": "Nissan 22401-JA01B",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-JA01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "OcxPmlLKs4g",
+      "title": "How to Replace Headlight Bulbs 07-13 Nissan Rogue",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 115440,
+      "duration_s": 230,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:50 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11 (some trims use D2R, a shop job)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "aYUuezBsAsU",
+      "title": "How to Change Oil 2008-2013 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 43856,
+      "duration_s": 523,
+      "upload": null,
+      "match": "title says 2008-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "rear blade size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2014,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2014 Rogue air filter 16546-4BA1J",
+     "url": "https://www.nissanpartsdeal.com/oem-2014-nissan-rogue-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2014 Rogue cabin air filter 27277-4BU0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2014-nissan-rogue-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Rogue wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Rogue battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2020 Rogue front pads D1060-4BT0C",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-rogue-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2020 Rogue spark plug 22401-5YT1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-rogue-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Nissan Rogue bulb size",
+     "url": "http://autofiles.com/bulb-size/nissan/rogue/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2020 Rogue oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-rogue-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": 2014 - 2020 Nissan Rogue engine air filter replacement - DIY video",
+     "url": "https://www.youtube.com/watch?v=XtT4jH5p66Q",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2014-2020 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=ri_rsSnqYog",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Front Windshield Wipers 2014-2020 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=sGnbC4nkrOc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2014-2020 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=VkcwNvNQotA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2014-2020 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=5DwkNh5eMyc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2014-2020 Nissan Rogue 2.5L",
+     "url": "https://www.youtube.com/watch?v=p9RCFwSYajs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "How It's Fixed: DIY 2014-2020 Nissan Rogue Headlight Bulb Replacement | How To Replace Nissan Rogue Bulbs",
+     "url": "https://www.youtube.com/watch?v=RhTwI2jm63g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Matt SR: 2014 - 2020 Nissan Rogue Oil Change (2.5 Liter QR25DE Engine)",
+     "url": "https://www.youtube.com/watch?v=jNG7054Eb7I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "XtT4jH5p66Q",
+      "title": "2014 - 2020 Nissan Rogue engine air filter replacement - DIY video",
+      "channel": "",
+      "views": 0,
+      "duration_s": 247,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:07 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-4BA1J",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-4BA1J engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ri_rsSnqYog",
+      "title": "How to Replace Cabin Filter 2014-2020 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 72172,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2.5L and 2.0L)",
+       "spec": "Nissan 27277-4BU0A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-4BU0A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "sGnbC4nkrOc",
+      "title": "How to Replace Front Windshield Wipers 2014-2020 Nissan Rogue",
+      "channel": "",
+      "views": 0,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm); Rogue Sport 28 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2014 to 2015)",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2016 on)",
+       "spec": "17 in (430 mm); Rogue Sport 18 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade (2017 to 2020)",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VkcwNvNQotA",
+      "title": "How to Replace Battery 2014-2020 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 26604,
+      "duration_s": 233,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2014 to 2018)",
+       "spec": "Group 35",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (2019 to 2020, 2.0L)",
+       "spec": "Group H5 / 47",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "5DwkNh5eMyc",
+      "title": "How To Replace Front Brakes 2014-2020 Nissan Rogue",
+      "channel": "TRQ",
+      "views": 235891,
+      "duration_s": 701,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (2.5L)",
+       "spec": "Nissan D1060-4BT0C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "p9RCFwSYajs",
+      "title": "How to Replace Spark Plugs 2014-2020 Nissan Rogue 2.5L",
+      "channel": "TRQ",
+      "views": 54014,
+      "duration_s": 305,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": "Shown on the 2.5L.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L, 4 needed)",
+       "spec": "Nissan 22401-5YT1B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5YT1B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Not for the hybrid."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "RhTwI2jm63g",
+      "title": "DIY 2014-2020 Nissan Rogue Headlight Bulb Replacement | How To Replace Nissan Rogue Bulbs",
+      "channel": "How It's Fixed",
+      "views": 87575,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "H9",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have LED headlights that are not a bulb swap."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "jNG7054Eb7I",
+      "title": "2014 - 2020 Nissan Rogue Oil Change (2.5 Liter QR25DE Engine)",
+      "channel": "Matt SR",
+      "views": 272833,
+      "duration_s": 623,
+      "upload": null,
+      "match": "title says 2014-2020"
+     },
+     "video_note": "Shown on the 2.5L.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "2.0L filter number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2021 Rogue air filter 16546-6RA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2021-nissan-rogue-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2021 Rogue cabin air filter B7277-6RC0J",
+     "url": "https://www.nissanpartsdeal.com/oem-2021-nissan-rogue-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Rogue wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Rogue battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-rogue",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2021 Rogue front pads D1060-6RR0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2021-nissan-rogue-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2021 Rogue spark plug 22401-6LD1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2021-nissan-rogue-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2025 Rogue spark plug 22401-6RC1E",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-rogue-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Nissan Rogue bulb size",
+     "url": "http://autofiles.com/bulb-size/nissan/rogue/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2021 Rogue oil filter 15208-65F1E",
+     "url": "https://www.nissanpartsdeal.com/oem-2021-nissan-rogue-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "NissanPartsDeal: 2025 Rogue front pads D1060-6RR0D",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-rogue-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2021-2026 Nissan Rogue Air Filter Replacement | How To Replace Nissan Rogue Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=u1YPyCh1HoU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "How It's Fixed: DIY 2021-2026 Nissan Rogue Cabin Air Filter Replacement | Replace Nissan Rogue Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=G-Bw20X6LC4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How To Remove/Replace Wipers On A 2021-2025 Nissan Rogue. Front And Rear Wipers.",
+     "url": "https://www.youtube.com/watch?v=23PqFpjTrwk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Battery Guyz: How to Install a 2021 Nissan Rogue Battery | Step by Step",
+     "url": "https://www.youtube.com/watch?v=Li_piALGtAw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Master Tech: How to replace front and rear brake pads on Nissan Rogue 2021 and up ",
+     "url": "https://www.youtube.com/watch?v=pGBbeo3Tono",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "A v o a l: How To Replace Spark Plugs and Ignition Coils on a 2023 Nissan Rogue",
+     "url": "https://www.youtube.com/watch?v=fMaKshJf-Lw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "dial2fast: Nissan Rogue Oil Change | 1.5L 3 Cylinder Turbo VC | Reset Oil Maintenance | 2022 2023 2024",
+     "url": "https://www.youtube.com/watch?v=lQlpfLjmLjw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "u1YPyCh1HoU",
+      "title": "DIY 2021-2026 Nissan Rogue Air Filter Replacement | How To Replace Nissan Rogue Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 22339,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-6RA0A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (1.5L turbo)",
+       "spec": "Nissan 16546-6RC1A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-6RA0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "G-Bw20X6LC4",
+      "title": "DIY 2021-2026 Nissan Rogue Cabin Air Filter Replacement | Replace Nissan Rogue Cabin Air Filter",
+      "channel": "How It's Fixed",
+      "views": 47578,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Nissan B7277-6RC0J",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "B7277-6RC0J cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "23PqFpjTrwk",
+      "title": "How To Remove/Replace Wipers On A 2021-2025 Nissan Rogue. Front And Rear Wipers.",
+      "channel": "",
+      "views": 0,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm); Sport 28 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm); Sport 18 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Li_piALGtAw",
+      "title": "How to Install a 2021 Nissan Rogue Battery | Step by Step",
+      "channel": "Battery Guyz",
+      "views": 33280,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 1.5L)",
+       "spec": "Group H6 / 48",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pGBbeo3Tono",
+      "title": "How to replace front and rear brake pads on Nissan Rogue 2021 and up ",
+      "channel": "Master Tech",
+      "views": 25650,
+      "duration_s": 1369,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads (2021 to 2022)",
+       "spec": "Nissan D1060-6RR0A",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pads (1.5L, 2025)",
+       "spec": "Nissan D1060-6RR0D",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "fMaKshJf-Lw",
+      "title": "How To Replace Spark Plugs and Ignition Coils on a 2023 Nissan Rogue",
+      "channel": "A v o a l",
+      "views": 7359,
+      "duration_s": 445,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": "Shown on the 1.5L turbo.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:25 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L, 4 needed)",
+       "spec": "Nissan 22401-6LD1C",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (1.5L turbo, 3 needed)",
+       "spec": "Nissan 22401-6RC1E",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-6LD1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (2021 to 2022)",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb (2021 to 2022)",
+       "spec": "H9",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many trims have LED headlights that are not a bulb swap. Check yours first."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "lQlpfLjmLjw",
+      "title": "Nissan Rogue Oil Change | 1.5L 3 Cylinder Turbo VC | Reset Oil Maintenance | 2022 2023 2024",
+      "channel": "dial2fast",
+      "views": 96022,
+      "duration_s": 883,
+      "upload": null,
+      "match": "title says 2022-2024"
+     },
+     "video_note": "Shown on the 1.5L turbo.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 1.5L turbo)",
+       "spec": "Nissan 15208-65F1E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F1E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "2023 to 2025 bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

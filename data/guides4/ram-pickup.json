@@ -1,0 +1,2040 @@
+{
+ "model": "ram-pickup",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Dodge Ram 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Dodge Ram 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2000 Dodge Ram 1500 air filter 53004383AC",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-ram-1500-air-filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2000 Dodge Ram 1500 oil filter 5281090",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-ram-1500-oil-filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Matt Payne: 2001 Dodge Ram 1500 - Replacing The Air Filter",
+     "url": "https://www.youtube.com/watch?v=IQ6sa6idtxw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Clueless Customs: Changing the wiper blades on a 2000 Dodge Ram 1500",
+     "url": "https://www.youtube.com/watch?v=F1CM-KylxQ0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Matt Payne: 2001 Dodge Ram 1500 - Front Brake Pads and Rotors Replacement - Part 1",
+     "url": "https://www.youtube.com/watch?v=MZPgKC8uYQk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Charles And Cars: 2001 Dodge Ram 5.9 liter tuneup",
+     "url": "https://www.youtube.com/watch?v=OsbPcH6blaw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Travis Gjerdahl: 2001 Dodge Ram 1500 Sport Headlights removal/replacement help",
+     "url": "https://www.youtube.com/watch?v=Dtv97oP0tcU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Handy-Mann & More: 2001 Dodge Ram 1500 5.9L oil change",
+     "url": "https://www.youtube.com/watch?v=AlaiBe3OCTs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "IQ6sa6idtxw",
+      "title": "2001 Dodge Ram 1500 - Replacing The Air Filter",
+      "channel": "Matt Payne",
+      "views": 18915,
+      "duration_s": 570,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:30 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.9L, 5.2L, 5.9L)",
+       "spec": "Mopar 53004383AC",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "53004383AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "F1CM-KylxQ0",
+      "title": "Changing the wiper blades on a 2000 Dodge Ram 1500",
+      "channel": "Clueless Customs",
+      "views": 2769,
+      "duration_s": 166,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (5.2L and 5.9L V8)",
+       "spec": "BCI group 78",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "MZPgKC8uYQk",
+      "title": "2001 Dodge Ram 1500 - Front Brake Pads and Rotors Replacement - Part 1",
+      "channel": "Matt Payne",
+      "views": 99490,
+      "duration_s": 882,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:42 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "OsbPcH6blaw",
+      "title": "2001 Dodge Ram 5.9 liter tuneup",
+      "channel": "Charles And Cars",
+      "views": 100043,
+      "duration_s": 817,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Dtv97oP0tcU",
+      "title": "2001 Dodge Ram 1500 Sport Headlights removal/replacement help",
+      "channel": "Travis Gjerdahl",
+      "views": 1243,
+      "duration_s": 76,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AlaiBe3OCTs",
+      "title": "2001 Dodge Ram 1500 5.9L oil change",
+      "channel": "Handy-Mann & More",
+      "views": 40562,
+      "duration_s": 525,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.9L, 5.2L, 5.9L)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "5281090AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter fit",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug type",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2002,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Dodge Ram 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Dodge Ram 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2004 Dodge Ram 1500 air filter 53032404AA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-ram-1500-air-filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2004 Dodge Ram 1500 oil filter 5281090BA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-ram-1500-oil-filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 02-08 Dodge Ram",
+     "url": "https://www.youtube.com/watch?v=VIeJdwhXI1k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to replace the Windshield Wipers Blades 2002 - 2008 Dodge RAM 1500 🚗",
+     "url": "https://www.youtube.com/watch?v=gRklZxVvRlo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CarParts.com: How to replace the Battery 2002 - 2008 4.7 Dodge RAM 1500 ⚡",
+     "url": "https://www.youtube.com/watch?v=SYbHoOyXF0Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2002-2008 Dodge Ram 1500",
+     "url": "https://www.youtube.com/watch?v=NyY6RlBiCEs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to replace the Spark Plugs 2002 - 2008 4.7 Dodge RAM 1500 ⚡",
+     "url": "https://www.youtube.com/watch?v=X-6Vx1S4cLo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 02-05 Dodge Ram 1500",
+     "url": "https://www.youtube.com/watch?v=RiMO8L8-rqo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil 02-08 Dodge Ram 1500 5.7L Hemi",
+     "url": "https://www.youtube.com/watch?v=1zZC_v8CrkY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VIeJdwhXI1k",
+      "title": "How To Replace Engine Air Filter 02-08 Dodge Ram",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 86099,
+      "duration_s": 195,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L, 4.7L, 5.7L, 5.9L)",
+       "spec": "Mopar 68646406AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter (8.3L V10)",
+       "spec": "Mopar 5029703AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68646406AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "gRklZxVvRlo",
+      "title": "How to replace the Windshield Wipers Blades 2002 - 2008 Dodge RAM 1500 🚗",
+      "channel": "",
+      "views": 0,
+      "duration_s": 65,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:05 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "SYbHoOyXF0Q",
+      "title": "How to replace the Battery 2002 - 2008 4.7 Dodge RAM 1500 ⚡",
+      "channel": "CarParts.com",
+      "views": 4604,
+      "duration_s": 141,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:21 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (most 2004-2008 engines)",
+       "spec": "BCI group 65",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Early 2003 V8 trucks use group 78."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NyY6RlBiCEs",
+      "title": "How to Replace Front Brakes 2002-2008 Dodge Ram 1500",
+      "channel": "TRQ",
+      "views": 69038,
+      "duration_s": 751,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:31 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "X-6Vx1S4cLo",
+      "title": "How to replace the Spark Plugs 2002 - 2008 4.7 Dodge RAM 1500 ⚡",
+      "channel": "",
+      "views": 0,
+      "duration_s": 180,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:00 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "RiMO8L8-rqo",
+      "title": "How to Replace Headlights 02-05 Dodge Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 818780,
+      "duration_s": 573,
+      "upload": null,
+      "match": "title says 2002-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:33 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "1zZC_v8CrkY",
+      "title": "How to Change Oil 02-08 Dodge Ram 1500 5.7L Hemi",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 139569,
+      "duration_s": 367,
+      "upload": null,
+      "match": "title says 2002-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.7L, 5.7L, 5.9L V8)",
+       "spec": "Mopar 5281090BB",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (3.7L V6)",
+       "spec": "Mopar 4781452AA",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (8.3L V10)",
+       "spec": "Mopar 5037836AC",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "5281090BB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter fit",
+     "why": "no source found; many 2002-2008 trucks have none"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug type",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2009,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Ram 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ram-1500",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Dodge Ram 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2015 Ram 1500 air filter 53032404AB",
+     "url": "https://www.moparpartsgiant.com/oem-2015-ram-1500-air-filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2015 Ram 1500 oil filter 4892339AA",
+     "url": "https://www.moparpartsgiant.com/oem-2015-ram-1500-oil-filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Dodge Ram 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 09-18 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=4VCroSC_i4M",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2011-2018 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=vr2JV9c2z_U",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Revit Auto: 2009-2018 Dodge Ram Windshield Wiper Change (Detailed How-To) | Fix It Friday",
+     "url": "https://www.youtube.com/watch?v=eI4zRC8Mrec",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 2011-2018 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=7kjL8PAPP_U",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 09-18 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=zVYcsSMmbsY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs 09-18 RAM 1500",
+     "url": "https://www.youtube.com/watch?v=mcfOlK_U3pE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 2011-2018 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=n4gnyTydk_0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil 09-18 Ram 1500",
+     "url": "https://www.youtube.com/watch?v=3UCpd4heY6o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "4VCroSC_i4M",
+      "title": "How to Replace Engine Air Filter 09-18 Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 53131,
+      "duration_s": 120,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:00 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L, 4.7L, 5.7L)",
+       "spec": "Mopar 68646406AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.0L EcoDiesel)",
+       "spec": "Mopar 68678264AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68646406AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "vr2JV9c2z_U",
+      "title": "How to Replace Cabin Air Filter 2011-2018 Ram 1500",
+      "channel": "TRQ",
+      "views": 218026,
+      "duration_s": 136,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:16 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "eI4zRC8Mrec",
+      "title": "2009-2018 Dodge Ram Windshield Wiper Change (Detailed How-To) | Fix It Friday",
+      "channel": "Revit Auto",
+      "views": 274388,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "7kjL8PAPP_U",
+      "title": "How to Replace Battery 2011-2018 Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 61402,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas engines, 2010 and newer)",
+       "spec": "BCI group H7 (94R)",
+       "src": [
+        "S1",
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (3.0L EcoDiesel)",
+       "spec": "BCI group H8 (49)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (2009 4.7L V8)",
+       "spec": "BCI group 65",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zVYcsSMmbsY",
+      "title": "How to Replace Front Brakes 09-18 Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 331345,
+      "duration_s": 951,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mcfOlK_U3pE",
+      "title": "How to Replace Spark Plugs 09-18 RAM 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 511550,
+      "duration_s": 1625,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 27:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "n4gnyTydk_0",
+      "title": "How to Replace Headlight Bulbs 2011-2018 Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 487151,
+      "duration_s": 434,
+      "upload": null,
+      "match": "title says 2011-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "3UCpd4heY6o",
+      "title": "How to Change Oil 09-18 Ram 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 116103,
+      "duration_s": 499,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:19 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.7L Hemi)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L V6)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L EcoDiesel)",
+       "spec": "Mopar 68492616AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter fit",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug type",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g5": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Ram 1500 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ram-1500",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Dodge Ram 1500 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/dodge-ram-1500",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "The DIY Depot: DIY Ram 1500 Engine Air Filter Change (5th Gen 2019-2026)",
+     "url": "https://www.youtube.com/watch?v=xJbxiJq-xOg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "The DIY Depot: Ram 1500 Cabin Air Filter Replacement (2019-2026)",
+     "url": "https://www.youtube.com/watch?v=rsW97oqBNEk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to replace the Windshield Wipers Blades 2019 - 2025 RAM 1500 🚗",
+     "url": "https://www.youtube.com/watch?v=_zET9W1yeDc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "CarParts.com: How to replace the Battery 2019 - 2025 5.7 RAM 1500 ⚡",
+     "url": "https://www.youtube.com/watch?v=365Azb8E-zw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "CarParts.com: How to replace the Front Brakes 2019 - 2025 RAM 1500  🚗",
+     "url": "https://www.youtube.com/watch?v=EQHXKskaTnU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Bennie Aust: 🔧 Replacing the spark plugs - 2019-2024 Ram 1500 Hemi E-torque",
+     "url": "https://www.youtube.com/watch?v=a5g5bEe2fOw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: Dodge Ram headlight bulb change replace 2020 2021 2022 2023 2024 and newer",
+     "url": "https://www.youtube.com/watch?v=iQKz5Rcje9M",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "CarParts.com: How to Change the Oil and the Oil Filter 2019 - 2025 5.7 RAM 1500 🛢",
+     "url": "https://www.youtube.com/watch?v=Vene2X1hXhw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "xJbxiJq-xOg",
+      "title": "DIY Ram 1500 Engine Air Filter Change (5th Gen 2019-2026)",
+      "channel": "The DIY Depot",
+      "views": 10750,
+      "duration_s": 312,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "rsW97oqBNEk",
+      "title": "Ram 1500 Cabin Air Filter Replacement (2019-2026)",
+      "channel": "The DIY Depot",
+      "views": 99591,
+      "duration_s": 516,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_zET9W1yeDc",
+      "title": "How to replace the Windshield Wipers Blades 2019 - 2025 RAM 1500 🚗",
+      "channel": "",
+      "views": 0,
+      "duration_s": 58,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:58 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (Ram 1500)",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (Ram 1500)",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blades (1500 Classic)",
+       "spec": "22 in each",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "365Azb8E-zw",
+      "title": "How to replace the Battery 2019 - 2025 5.7 RAM 1500 ⚡",
+      "channel": "CarParts.com",
+      "views": 39518,
+      "duration_s": 222,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas engines)",
+       "spec": "BCI group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (3.0L EcoDiesel)",
+       "spec": "BCI group H8 (49)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "EQHXKskaTnU",
+      "title": "How to replace the Front Brakes 2019 - 2025 RAM 1500  🚗",
+      "channel": "CarParts.com",
+      "views": 43458,
+      "duration_s": 426,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "a5g5bEe2fOw",
+      "title": "🔧 Replacing the spark plugs - 2019-2024 Ram 1500 Hemi E-torque",
+      "channel": "Bennie Aust",
+      "views": 110777,
+      "duration_s": 574,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "iQKz5Rcje9M",
+      "title": "Dodge Ram headlight bulb change replace 2020 2021 2022 2023 2024 and newer",
+      "channel": "repairED",
+      "views": 223131,
+      "duration_s": 161,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Vene2X1hXhw",
+      "title": "How to Change the Oil and the Oil Filter 2019 - 2025 5.7 RAM 1500 🛢",
+      "channel": "CarParts.com",
+      "views": 17171,
+      "duration_s": 296,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "filter number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "filter fit",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug type",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "filter number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

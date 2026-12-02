@@ -1,0 +1,2306 @@
+{
+ "model": "ford-expedition",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2000 Expedition air filter F5OZ-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-expedition-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2000 Expedition cabin air filter F65Z-19N619-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-expedition-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Expedition wiper blade size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2000 Expedition battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-expedition-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2002 Expedition spark plug AGSF-22F-M1X",
+     "url": "https://www.fordpartsgiant.com/oem-2002-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "XenonPro: 1999-2002 Ford Expedition headlight bulb sizes",
+     "url": "https://www.xenonpro.com/blogs/home/1999-to-2002-ford-expedition-headlight-bulb-sizes",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2000 Expedition oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-expedition-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Ford Expedition battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Jon's Channel: How to clean mass airflow sensor/engine air filter/throttlebody Ford Expedition 2001",
+     "url": "https://www.youtube.com/watch?v=Z3MyR079BMs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": 1997-2002 Ford Expedition Windshield  Wiper Blade Replacement",
+     "url": "https://www.youtube.com/watch?v=KpYU0-LjAJw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Beyond the Workshop: Quick Fix: Replacing vehicle battery in a 2000Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=znQK8iSEqJE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": FORD EXPEDITION 2000 FRONT BRAKE PADS REPLACEMENT",
+     "url": "https://www.youtube.com/watch?v=oTLfvVhvV6I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "David Vissers: 2000 Ford Expedition  5.4L 2V spark plug change pt.1",
+     "url": "https://www.youtube.com/watch?v=UlYtJMIYgLE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Headlights on a 98-03 Ford F-150 or Expedition (Quick DIY Tutorial!)",
+     "url": "https://www.youtube.com/watch?v=rifu3X3_4fM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Buehler Videos: Oil Change Ford 5.4L Expedition 1997-2002F150-F250",
+     "url": "https://www.youtube.com/watch?v=sObTq45opsk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Z3MyR079BMs",
+      "title": "How to clean mass airflow sensor/engine air filter/throttlebody Ford Expedition 2001",
+      "channel": "Jon's Channel",
+      "views": 676,
+      "duration_s": 198,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Motorcraft F5OZ-9601-BA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Motorcraft F65Z-19N619-AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "F65Z-19N619-AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "KpYU0-LjAJw",
+      "title": "1997-2002 Ford Expedition Windshield  Wiper Blade Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "znQK8iSEqJE",
+      "title": "Quick Fix: Replacing vehicle battery in a 2000Ford Expedition",
+      "channel": "Beyond the Workshop",
+      "views": 1119,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S4",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oTLfvVhvV6I",
+      "title": "FORD EXPEDITION 2000 FRONT BRAKE PADS REPLACEMENT",
+      "channel": "",
+      "views": 0,
+      "duration_s": 232,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "UlYtJMIYgLE",
+      "title": "2000 Ford Expedition  5.4L 2V spark plug change pt.1",
+      "channel": "David Vissers",
+      "views": 93153,
+      "duration_s": 243,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:03 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4.6L and 5.4L 2-valve (2002 listing)",
+       "spec": "Motorcraft AGSF-22F-M1X",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, alternate service listing (check your engine)",
+       "spec": "Motorcraft AGSF-22W-MX",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-22F-M1X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "rifu3X3_4fM",
+      "title": "How to Replace Headlights on a 98-03 Ford F-150 or Expedition (Quick DIY Tutorial!)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 511,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:31 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9007 (HB5)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "sObTq45opsk",
+      "title": "Oil Change Ford 5.4L Expedition 1997-2002F150-F250",
+      "channel": "Buehler Videos",
+      "views": 127074,
+      "duration_s": 474,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "how-to video",
+     "why": "no matching video"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2003,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2003 Expedition air filter F5OZ-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2003-ford-expedition-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2006 Expedition air filter 4L3Z-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-expedition-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Expedition wiper blade size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2003 Expedition battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2003-ford-expedition-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2003 Expedition spark plug AGSF-32P-MX",
+     "url": "https://www.fordpartsgiant.com/oem-2003-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2006 Expedition spark plug PZK-14F-X",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "XenonPro: 2003-2006 Ford Expedition headlight bulb sizes",
+     "url": "https://www.xenonpro.com/blogs/home/2003-to-2006-ford-expedition-headlight-bulb-sizes",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2003 Expedition oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2003-ford-expedition-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Ford Expedition battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "YouTube: Trying to Change Spark Plugs on a 2003 Ford Expedition Without Head Damage",
+     "url": "https://www.youtube.com/watch?v=QrtpJxMEjCI",
+     "kind": "video"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2003 Ford Expedition 5.4L V8",
+     "url": "https://www.youtube.com/watch?v=Vm6Pen_ilnU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "LOBSTER: How to Garage - 2006 Ford Expedition - Cabin Air Filter - Good & Bad News #shorts",
+     "url": "https://www.youtube.com/watch?v=f5x0bK0iuq8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "O Jacks Do It Yourself: How To Replace Windshield Wiper on 2004 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=i02TZBc7Y0g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "LOBSTER: 2006 Ford Expedition | Tips | Battery replaced. Ep. 131 (part 1 of 2)",
+     "url": "https://www.youtube.com/watch?v=TNWv76UZOdA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WrenchTheory501: How replace Expedition/Navigator front brakes 2003-2006",
+     "url": "https://www.youtube.com/watch?v=AajB0eqv_vQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Sell Those Flipping Cars: 2003 Ford Expedition Spark Plug Replacement Made Simple!",
+     "url": "https://www.youtube.com/watch?v=9qDcK2haOoo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "QuiteAlright: Ford Expedition - HEADLIGHT REPLACEMENT / REMOVAL (2003 - 2006)",
+     "url": "https://www.youtube.com/watch?v=p-Wz-kD0htM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Mechanical Mikes Roadside Repair: 2003-2006 Ford/Lincoln Expedition/F150/Navigator 5.4L Triton Oil Change",
+     "url": "https://www.youtube.com/watch?v=yZKY-ZpJfZk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Vm6Pen_ilnU",
+      "title": "How to Replace Engine Air Filter 2003 Ford Expedition 5.4L V8",
+      "channel": "Filterheads",
+      "views": 6166,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2003-2004 (4.6L and 5.4L 2-valve)",
+       "spec": "Motorcraft F5OZ-9601-BA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2005-2006 (5.4L 3-valve)",
+       "spec": "Motorcraft 4L3Z-9601-BA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "f5x0bK0iuq8",
+      "title": "How to Garage - 2006 Ford Expedition - Cabin Air Filter - Good & Bad News #shorts",
+      "channel": "LOBSTER",
+      "views": 100059,
+      "duration_s": 68,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "i02TZBc7Y0g",
+      "title": "How To Replace Windshield Wiper on 2004 Ford Expedition",
+      "channel": "O Jacks Do It Yourself",
+      "views": 18350,
+      "duration_s": 131,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:11 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TNWv76UZOdA",
+      "title": "2006 Ford Expedition | Tips | Battery replaced. Ep. 131 (part 1 of 2)",
+      "channel": "LOBSTER",
+      "views": 3531,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S4",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AajB0eqv_vQ",
+      "title": "How replace Expedition/Navigator front brakes 2003-2006",
+      "channel": "WrenchTheory501",
+      "views": 35720,
+      "duration_s": 795,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9qDcK2haOoo",
+      "title": "2003 Ford Expedition Spark Plug Replacement Made Simple!",
+      "channel": "Sell Those Flipping Cars",
+      "views": 104131,
+      "duration_s": 1062,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 5.4L 2-valve (2003-2004)",
+       "spec": "Motorcraft AGSF-32P-MX",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 5.4L 3-valve (2005-2006)",
+       "spec": "Motorcraft PZK-14F-X",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32P-MX spark plugs",
+     "skip_if": "The plugs are stuck or you have no way to get broken plug pieces out. Pay a shop.",
+     "note": "Ford plugs on these engines can seize, and the plug can snap in the head. 4.6L engines may use a different plug, so check your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "p-Wz-kD0htM",
+      "title": "Ford Expedition - HEADLIGHT REPLACEMENT / REMOVAL (2003 - 2006)",
+      "channel": "QuiteAlright",
+      "views": 21005,
+      "duration_s": 294,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:54 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9006 (HB4)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "9005 (HB3)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yZKY-ZpJfZk",
+      "title": "2003-2006 Ford/Lincoln Expedition/F150/Navigator 5.4L Triton Oil Change",
+      "channel": "Mechanical Mikes Roadside Repair",
+      "views": 4545,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2003-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2007,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2007 Expedition air filter 7C3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-expedition-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Expedition wiper blade size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2007 Expedition battery BXT-65-750",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-expedition-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2007 Expedition spark plug PZK-14F-X",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2017 Expedition spark plug CYFS-12-YT4X",
+     "url": "https://www.fordpartsgiant.com/oem-2017-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "XenonPro: 2007-2014 Ford Expedition headlight bulb sizes",
+     "url": "https://www.xenonpro.com/blogs/home/2007-to-2014-ford-expedition-headlight-bulb-sizes",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2007 Expedition oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-expedition-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2017 Expedition oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2017-ford-expedition-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "AutoPadre: Ford Expedition battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Homeowner Repair: How To Replace 2007-2014 Ford Expedition 5.4 Air Filter",
+     "url": "https://www.youtube.com/watch?v=mr6KmC2PU-U",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Homeowner Repair: Where Is The Cabin Filter Located on a 2013-2016 Ford Expedition ?",
+     "url": "https://www.youtube.com/watch?v=E6CZETLanSI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2007-2017 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=kiLA_NtEohE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to change replace battery in 2007-17 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=duJg9JRI3U0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2017 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=ZdPLJ973dmY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2007-2017 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=ncLHjh6HWMw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace headlight bulb and turn sinal in 2007-2017 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=BgYg0Q3PcBo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil Yourself on Ford Expedition 3rd Generation 2007-17",
+     "url": "https://www.youtube.com/watch?v=Pj5KWdHouQc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "mr6KmC2PU-U",
+      "title": "How To Replace 2007-2014 Ford Expedition 5.4 Air Filter",
+      "channel": "Homeowner Repair",
+      "views": 77877,
+      "duration_s": 317,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": "Shown on the 5.4L. The 2015-2017 3.5L EcoBoost differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:17 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Motorcraft 7C3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "E6CZETLanSI",
+      "title": "Where Is The Cabin Filter Located on a 2013-2016 Ford Expedition ?",
+      "channel": "Homeowner Repair",
+      "views": 12284,
+      "duration_s": 68,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "kiLA_NtEohE",
+      "title": "How to Replace Front Wiper Blades 2007-2017 Ford Expedition",
+      "channel": "TRQ",
+      "views": 3050,
+      "duration_s": 105,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:45 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2008-2017)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2008-2017)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade (2008-2017)",
+       "spec": "16 in (410 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Front wiper blades, 2007 only",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2007 only",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "duJg9JRI3U0",
+      "title": "How to change replace battery in 2007-17 Ford Expedition",
+      "channel": "",
+      "views": 0,
+      "duration_s": 380,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:20 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (Motorcraft BXT-65-750)",
+       "src": [
+        "S4",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ZdPLJ973dmY",
+      "title": "How to Replace Front Brakes 2007-2017 Ford Expedition",
+      "channel": "TRQ",
+      "views": 62853,
+      "duration_s": 505,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:25 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ncLHjh6HWMw",
+      "title": "How to Replace Spark Plugs 2007-2017 Ford Expedition",
+      "channel": "TRQ",
+      "views": 80138,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": "Shown on the 5.4L 3-valve. The EcoBoost differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 5.4L 3-valve (2007-2014)",
+       "spec": "Motorcraft PZK-14F-X",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L EcoBoost (2015-2017)",
+       "spec": "Motorcraft CYFS-12-YT4X",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "PZK-14F-X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "BgYg0Q3PcBo",
+      "title": "How to change replace headlight bulb and turn sinal in 2007-2017 Ford Expedition",
+      "channel": "repairED",
+      "views": 77947,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam, 2007-2014 (5.4L years)",
+       "spec": "H13",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Pj5KWdHouQc",
+      "title": "How to Change Oil Yourself on Ford Expedition 3rd Generation 2007-17",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 66502,
+      "duration_s": 265,
+      "upload": null,
+      "match": "title says 2007-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:25 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 5.4L (2007-2014)",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.5L EcoBoost (2015-2017)",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2015-2017 bulb type",
+     "why": "sources disagree"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2018,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2018 Expedition air filter 7C3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-expedition-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2018 Expedition cabin air filter KL3Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-expedition-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Expedition wiper blade size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2018 Expedition battery BAGM-94RH7-800",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-expedition-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Ford Expedition battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-expedition/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2018 Expedition spark plug CYFS-12Y-PCTX",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "XenonPro: 2019-2022 Ford Expedition headlight bulb sizes",
+     "url": "https://www.xenonpro.com/blogs/home/2019-to-2022-ford-expedition-headlight-bulb-sizes",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2018 Expedition oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-expedition-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2025 Expedition spark plug DYFS-12Y-PT",
+     "url": "https://www.fordpartsgiant.com/oem-2025-ford-expedition-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "FordPartsGiant: 2025 Expedition cabin air filter SL1Z-19N619-B",
+     "url": "https://www.fordpartsgiant.com/oem-2025-ford-expedition-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "PYR Automotive : How To Replace Engine Air Filter In 2018 - 2024 FORD EXPEDITION - Remove & Change 3.5L V6 Filter DIY",
+     "url": "https://www.youtube.com/watch?v=fNN5HFVilnE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Change the Ford Expedition Cabin Filter | 2018 - 2024 | Quick Tutorial",
+     "url": "https://www.youtube.com/watch?v=gj1sIRhy4WI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Horse With No Name: Front Windshield Wiper Blade Replacement 2018 to 2022 Ford Expedition",
+     "url": "https://www.youtube.com/watch?v=mM0sWZCzdA8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Ford Expedition (2018 - 2025) - New Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=D2kGxy0Ndq0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Paul79UF: 2018 To 2024 Ford Expedition How To Change Front Brake Pads With Part Numbers",
+     "url": "https://www.youtube.com/watch?v=mufGn8Wga_I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Paul79UF: 2018 To 2024 Ford Expedition How To Change Spark Plugs With Part Numbers - EcoBoost 3.5L Turbo V6",
+     "url": "https://www.youtube.com/watch?v=QcOKcoTWEpI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2018 To 2024 Ford Expedition How To Change Headlight Bulbs With Part Numbers",
+     "url": "https://www.youtube.com/watch?v=8DqI3YxSOI0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Engineered Mojo: 2020 Ford Expedition Oil Change | Quick DIY",
+     "url": "https://www.youtube.com/watch?v=Odxz0no-OS0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "fNN5HFVilnE",
+      "title": "How To Replace Engine Air Filter In 2018 - 2024 FORD EXPEDITION - Remove & Change 3.5L V6 Filter DIY",
+      "channel": "PYR Automotive ",
+      "views": 8462,
+      "duration_s": 105,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:45 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Motorcraft 7C3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gj1sIRhy4WI",
+      "title": "How to Change the Ford Expedition Cabin Filter | 2018 - 2024 | Quick Tutorial",
+      "channel": "",
+      "views": 0,
+      "duration_s": 372,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:12 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2018-2024",
+       "spec": "Motorcraft KL3Z-19N619-AA (replaces FL3Z-19N619-A)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2025",
+       "spec": "Motorcraft SL1Z-19N619-B",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "KL3Z-19N619-AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "mM0sWZCzdA8",
+      "title": "Front Windshield Wiper Blade Replacement 2018 to 2022 Ford Expedition",
+      "channel": "Horse With No Name",
+      "views": 24887,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2018-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "11 in (280 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "D2kGxy0Ndq0",
+      "title": "Ford Expedition (2018 - 2025) - New Battery Replacement",
+      "channel": "The Battery Shop",
+      "views": 48798,
+      "duration_s": 297,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:57 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018-2020 and 2025",
+       "spec": "Group H7 / 94R (Motorcraft BAGM-94RH7-800)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2022-2024",
+       "spec": "Group H6 / 48",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "2021 can use either H7 or H6. Check the size on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mufGn8Wga_I",
+      "title": "2018 To 2024 Ford Expedition How To Change Front Brake Pads With Part Numbers",
+      "channel": "Paul79UF",
+      "views": 8112,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "QcOKcoTWEpI",
+      "title": "2018 To 2024 Ford Expedition How To Change Spark Plugs With Part Numbers - EcoBoost 3.5L Turbo V6",
+      "channel": "Paul79UF",
+      "views": 12103,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L EcoBoost, 2018-2024",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2025",
+       "spec": "Motorcraft DYFS-12Y-PT",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "8DqI3YxSOI0",
+      "title": "2018 To 2024 Ford Expedition How To Change Headlight Bulbs With Part Numbers",
+      "channel": "",
+      "views": 0,
+      "duration_s": 97,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:37 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2019-2022 halogen)",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam (2019-2022 halogen)",
+       "spec": "9005 (HB3)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "Your headlights are factory LED. Those lights are not a bulb swap, so see a shop.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Odxz0no-OS0",
+      "title": "2020 Ford Expedition Oil Change | Quick DIY",
+      "channel": "Engineered Mojo",
+      "views": 39336,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L EcoBoost",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set part number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "2021 group size",
+     "why": "sources split between H7 and H6"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 4
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

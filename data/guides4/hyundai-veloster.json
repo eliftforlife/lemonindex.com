@@ -1,0 +1,1115 @@
+{
+ "model": "hyundai-veloster",
+ "diy": {
+  "g1": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2012 Veloster air filter 28113-1R100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2012 Veloster cabin air filter 97133-2E210",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2012 Veloster wiper blade 98350-2V100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HyundaiPartsDeal: 2012 Veloster battery 37110-2V360",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HyundaiPartsDeal: 2012 Veloster brake pad kit 58101-2VA20",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HyundaiPartsDeal: 2012 Veloster spark plug 18846-10060",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HyundaiPartsDeal: 2012 Veloster oil filter 26300-35503",
+     "url": "https://www.hyundaipartsdeal.com/oem-2012-hyundai-veloster-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Wiper Size Chart: 2014 Hyundai Veloster",
+     "url": "https://www.wipersizechart.com/make/hyundai/veloster/2014",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "Autofiles: Hyundai Veloster battery size",
+     "url": "https://www.autofiles.com/battery-size/hyundai/veloster/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "Autofiles: Hyundai Veloster bulb size",
+     "url": "https://www.autofiles.com/bulb-size/hyundai/veloster/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2017 Hyundai Veloster L4 1.6L | TA16200, AF5206",
+     "url": "https://www.youtube.com/watch?v=rX1fSKM-VQM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2012 Hyundai Veloster | AQ1118",
+     "url": "https://www.youtube.com/watch?v=LME-t6wEe4M",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Paul79UF: 2012 To 2018 Hyundai Veloster How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+     "url": "https://www.youtube.com/watch?v=1vRtp8Ddwyo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "GEORGE LOPEZ HOW TO DO IT YOUR SELF: How to: Remove a Battery from a 2014 Hyundai Veloster",
+     "url": "https://www.youtube.com/watch?v=Pf67a1kOAak",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Warren’s Garage: 2013 hyundai Veloster front brake pad replacement",
+     "url": "https://www.youtube.com/watch?v=HQngfS6Dmek",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "baldassassin1: Spark Plug and Coil Replacement for 2013 Hyundai Veloster Turbo",
+     "url": "https://www.youtube.com/watch?v=k2fsL73JQ1E",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to replace headlight bulb in Hyundai Veloster 2011-2017",
+     "url": "https://www.youtube.com/watch?v=8y2qYyddZoc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Equalized Sound & Auto repair: 2012 - 2018 Hyundai Veloster 1.6l GDI oil change",
+     "url": "https://www.youtube.com/watch?v=mq7Ib36bzkI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rX1fSKM-VQM",
+      "title": "How to Replace Engine Air Filter 2017 Hyundai Veloster L4 1.6L | TA16200, AF5206",
+      "channel": "Filterheads",
+      "views": 17229,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-1R100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-1R100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "LME-t6wEe4M",
+      "title": "How to Replace Cabin Air Filter 2012 Hyundai Veloster | AQ1118",
+      "channel": "Filterheads",
+      "views": 10448,
+      "duration_s": 144,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 2SF79-AQ000 (replaces 97133-2E210)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "2SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "1vRtp8Ddwyo",
+      "title": "2012 To 2018 Hyundai Veloster How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+      "channel": "Paul79UF",
+      "views": 979,
+      "duration_s": 43,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:43 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Pf67a1kOAak",
+      "title": "How to: Remove a Battery from a 2014 Hyundai Veloster",
+      "channel": "GEORGE LOPEZ HOW TO DO IT YOUR SELF",
+      "views": 20819,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 121R (H5 / 47 also listed)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Battery, Hyundai OEM",
+       "spec": "Hyundai 37110-2V360",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HQngfS6Dmek",
+      "title": "2013 hyundai Veloster front brake pad replacement",
+      "channel": "Warren’s Garage",
+      "views": 16023,
+      "duration_s": 777,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-2VA20",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "k2fsL73JQ1E",
+      "title": "Spark Plug and Coil Replacement for 2013 Hyundai Veloster Turbo",
+      "channel": "baldassassin1",
+      "views": 46307,
+      "duration_s": 94,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Hyundai 18846-10060 (turbo models may differ, check your engine)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "18846-10060 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "8y2qYyddZoc",
+      "title": "How to replace headlight bulb in Hyundai Veloster 2011-2017",
+      "channel": "repairED",
+      "views": 192842,
+      "duration_s": 211,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:31 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11B",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11B headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "mq7Ib36bzkI",
+      "title": "2012 - 2018 Hyundai Veloster 1.6l GDI oil change",
+      "channel": "Equalized Sound & Auto repair",
+      "views": 5152,
+      "duration_s": 357,
+      "upload": null,
+      "match": "title says 2012-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:57 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505 (replaces 26300-35503)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "rear wiper size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "which plug fits turbo vs non-turbo",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2019,
+    2022
+   ],
+   "sources": {
+    "T1": {
+     "title": "HyundaiPartsDeal: 2019 Veloster air filter 28113-F2000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "HyundaiPartsDeal: 2019 Veloster cabin air filter 97133-J9000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "HyundaiPartsDeal: 2019 Veloster wiper blade 98350-3X000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "T4": {
+     "title": "HyundaiPartsDeal: 2019 Veloster battery 37110-2V480",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "T5": {
+     "title": "HyundaiPartsDeal: 2019 Veloster brake pad kit 58101-J3A10",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "HyundaiPartsDeal: 2019 Veloster spark plug 18867-09095",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "HyundaiPartsDeal: 2019 Veloster oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-veloster-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "Wiper Size Chart: 2019 Hyundai Veloster",
+     "url": "https://www.wipersizechart.com/make/hyundai/veloster/2019",
+     "kind": "reference"
+    },
+    "T9": {
+     "title": "Autofiles: Hyundai Veloster battery size",
+     "url": "https://www.autofiles.com/battery-size/hyundai/veloster/",
+     "kind": "reference"
+    },
+    "T10": {
+     "title": "Autofiles: Hyundai Veloster bulb size",
+     "url": "https://www.autofiles.com/bulb-size/hyundai/veloster/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Edwardolardo Plays: How to Change the Engine Air Filter? - [Hyundai Veloster N 2021]",
+     "url": "https://www.youtube.com/watch?v=pFxw6K_l-L4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: Hyundai Veloster 2019 Cabin Air Filter Replacement | AQ1261",
+     "url": "https://www.youtube.com/watch?v=ji22DC9ZfY8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Jason Fraser: 2022 Veloster N Battery Replacement — Fast, Simple, DIY! with basic tools",
+     "url": "https://www.youtube.com/watch?v=JXQuRCOAxvw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "LSC Car Videos: 2021 Hyundai Veloster N Front Pad Replacement #hyundai #velostern #brakepads",
+     "url": "https://www.youtube.com/watch?v=mAPsZPuHo0E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Synergy Media: How To Install Spark Plugs On Your Hyundai Veloster N / 2nd Gen Veloster",
+     "url": "https://www.youtube.com/watch?v=z59dUvD1Ku4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "karzNstuff: How to Change Oil on 2019+ Hyundai Veloster N",
+     "url": "https://www.youtube.com/watch?v=YFle5tY1pQ4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pFxw6K_l-L4",
+      "title": "How to Change the Engine Air Filter? - [Hyundai Veloster N 2021]",
+      "channel": "Edwardolardo Plays",
+      "views": 814,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": "Shown on the Veloster N; other engines differ.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-F2000",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "28113-F2000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ji22DC9ZfY8",
+      "title": "Hyundai Veloster 2019 Cabin Air Filter Replacement | AQ1261",
+      "channel": "Filterheads",
+      "views": 2224,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai K2C79-AC001 (replaces 97133-J9000)",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "K2C79-AC001 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "T8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "JXQuRCOAxvw",
+      "title": "2022 Veloster N Battery Replacement — Fast, Simple, DIY! with basic tools",
+      "channel": "Jason Fraser",
+      "views": 823,
+      "duration_s": 567,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": "Shown on the Veloster N.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H5 / 47 (121R also listed for the 1.6L)",
+       "src": [
+        "T9"
+       ]
+      },
+      {
+       "p": "Battery, Hyundai OEM",
+       "spec": "Hyundai 37110-2V480",
+       "src": [
+        "T4"
+       ]
+      }
+     ],
+     "ebay_q": "Group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mAPsZPuHo0E",
+      "title": "2021 Hyundai Veloster N Front Pad Replacement #hyundai #velostern #brakepads",
+      "channel": "LSC Car Videos",
+      "views": 3979,
+      "duration_s": 331,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": "Shown on the Veloster N.",
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:31 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Hyundai 58101-J3A10",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "z59dUvD1Ku4",
+      "title": "How To Install Spark Plugs On Your Hyundai Veloster N / 2nd Gen Veloster",
+      "channel": "Synergy Media",
+      "views": 14121,
+      "duration_s": 897,
+      "upload": null,
+      "match": "title names the 2nd gen"
+     },
+     "video_note": "Shown on the Veloster N.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (option 1, check your engine)",
+       "spec": "Hyundai 18867-09095",
+       "src": [
+        "T6"
+       ]
+      },
+      {
+       "p": "Spark plug (option 2, check your engine)",
+       "spec": "Hyundai 18849-08080",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "18867-09095 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H7",
+       "src": [
+        "T10"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005 (HB3)",
+       "src": [
+        "T10"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "YFle5tY1pQ4",
+      "title": "How to Change Oil on 2019+ Hyundai Veloster N",
+      "channel": "karzNstuff",
+      "views": 27625,
+      "duration_s": 403,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": "Shown on the Veloster N.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "rear wiper size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "which plug fits 2.0L vs 1.6L",
+     "why": "engine fit not stated by dealer"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

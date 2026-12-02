@@ -3273,13 +3273,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "12V battery",
-       "spec": "Group size not sourced; check your old battery's label",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "subaru forester battery",
      "skip_if": "If the terminals are corroded or the car idles badly after, a shop can retrain it.",
      "note": "Group size not sourced; match the label on your battery."
@@ -3414,13 +3408,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Spark plugs (4)",
-       "spec": "Plug model and gap not sourced; use your owner's manual",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "subaru forester 2.5 spark plugs",
      "skip_if": "If plugs have never been changed or a plug feels stuck, let a shop do it.",
      "note": "Plug torque and gap dropped (no written source)."
@@ -3545,11 +3533,6 @@
        "src": [
         "S1"
        ]
-      },
-      {
-       "p": "Oil filter",
-       "spec": "Part number not sourced",
-       "src": []
       }
      ],
      "ebay_q": "subaru forester oil filter",
@@ -3582,6 +3565,21 @@
      "job": "oil-filter",
      "fact": "Oil capacities (4.2/4.8/5.1 L)",
      "why": "Only source is a reference site covering 2013-2026 with conflicting 2.5i rows"
+    },
+    {
+     "job": "battery",
+     "fact": "12V battery",
+     "why": "no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plugs (4)",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter",
+     "why": "no source"
     }
    ],
    "review": {
@@ -4124,12 +4122,7 @@
       10
      ],
      "basis": "OUR rating from the 78-second video; no source states a time",
-     "risk": {
-      "level": "low",
-      "what": "Clips not fully seated, so the lid leaks dirty air",
-      "how_bad": "Cheap fix: reseat the lid",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -4162,12 +4155,7 @@
       10
      ],
      "basis": "OUR rating from the 161-second video",
-     "risk": {
-      "level": "low",
-      "what": "Breaking a glovebox tab when pulling it down",
-      "how_bad": "Small plastic part",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -4200,12 +4188,7 @@
       10
      ],
      "basis": "OUR rating from the 156-second video",
-     "risk": {
-      "level": "low",
-      "what": "Letting the wiper arm snap back onto the glass",
-      "how_bad": "Can chip or crack the windshield",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -4237,12 +4220,7 @@
       25
      ],
      "basis": "OUR rating; no 2025 source loaded",
-     "risk": {
-      "level": "low",
-      "what": "Radio and clock settings resetting",
-      "how_bad": "Annoying, no damage",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],
@@ -4267,12 +4245,7 @@
       120
      ],
      "basis": "OUR rating from the 640-second video plus jack and stands",
-     "risk": {
-      "level": "high",
-      "what": "Wrong reassembly or a stuck caliper bolt",
-      "how_bad": "Brakes are safety-critical",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -4304,12 +4277,7 @@
       90
      ],
      "basis": "OUR rating; no 2025 source",
-     "risk": {
-      "level": "medium",
-      "what": "Cross-threading or over-tightening a plug",
-      "how_bad": "Damaged cylinder head",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -4334,12 +4302,7 @@
       45
      ],
      "basis": "OUR rating; no source",
-     "risk": {
-      "level": "medium",
-      "what": "Unknown; bulb type not sourced",
-      "how_bad": "n/a",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],
@@ -4364,12 +4327,7 @@
       60
      ],
      "basis": "OUR rating from the 13-minute video",
-     "risk": {
-      "level": "medium",
-      "what": "Double gasket or over-tightened drain plug",
-      "how_bad": "Leak or stripped pan",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [

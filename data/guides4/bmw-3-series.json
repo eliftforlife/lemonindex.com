@@ -3460,11 +3460,6 @@
         "S7",
         "S8"
        ]
-      },
-      {
-       "p": "Plugs, B48 (2016-2018 320i/330i) and B58 (340i)",
-       "spec": "Not sourced; do not buy from this card",
-       "src": []
       }
      ],
      "ebay_q": "NGK SILZKBR8D8S spark plug",
@@ -3525,11 +3520,6 @@
        "src": [
         "S10"
        ]
-      },
-      {
-       "p": "High beam, fog, xenon and LED cars",
-       "spec": "Not sourced",
-       "src": []
       }
      ],
      "ebay_q": "H7 headlight bulb BMW 3 series F30",
@@ -3614,11 +3604,6 @@
        "src": [
         "S8"
        ]
-      },
-      {
-       "p": "Oil, 2016-2018 B48 and 340i B58",
-       "spec": "Not sourced; check the owner's manual",
-       "src": []
       }
      ],
      "ebay_q": "BMW N20 oil change kit 5W30 LL-01 HU816Z",
@@ -3701,6 +3686,21 @@
      "job": "battery",
      "fact": "H8 in eBay search",
      "why": "Group size is from a video description only"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Plugs, B48 (2016-2018 320i/330i) and B58 (340i)",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "High beam, fog, xenon and LED cars",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil, 2016-2018 B48 and 340i B58",
+     "why": "no source"
     }
    ],
    "review": {
@@ -4080,10 +4080,6 @@
      "video": null,
      "video_note": "Not a bulb job: G20 headlights are sealed LED units, so there is no bulb how-to.",
      "difficulty": 5,
-     "minutes": [
-      0,
-      0
-     ],
      "basis": "S6: Wikipedia says full LED headlights are standard and LaserLight is optional",
      "risk": {
       "level": "high",

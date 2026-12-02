@@ -1,0 +1,1713 @@
+{
+ "model": "nissan-versa",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2007 Versa air filter 16546-ED000",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-versa-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2012 Versa air filter 16546-1HK0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2007 Versa cabin filter 27277-EL00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-versa-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Versa wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Versa battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2012 Versa front pads D1060-EM30C",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2007 Versa spark plug 22401-JD01B",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-versa-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2012 Versa spark plug 22401-1HC1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoFiles: Nissan Versa bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/versa/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "NissanPartsDeal: 2007 Versa oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-versa-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Pen-Pusher: 2007-2012 Nissan Versa Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=Qq2EuNW1CT8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "StephenFixesThings: 2007-2012 Nissan Versa Cabin Air Filter [WITHOUT REMOVING GLOVE BOX]",
+     "url": "https://www.youtube.com/watch?v=-MpR7y7-h0Q",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "ImTheMechanic: How to change Windshield Wipers 2009 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=hXaGhJWwADo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Center 4 Nerds: Changing a car battery on a 2012 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=BDNEPHCi3jQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2010-2013 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=J_12o_xJlUA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Brian Balatbat: 2006 - 2012 Nissan Versa Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=jztj7eu4AmE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Donny Q Nguyen: Change head light bulb Nissan Versa 2007-2012",
+     "url": "https://www.youtube.com/watch?v=yWydcMTRUAg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2007-2012 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=0cE4RhURAyw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Qq2EuNW1CT8",
+      "title": "2007-2012 Nissan Versa Engine Air Filter Replacement",
+      "channel": "Pen-Pusher",
+      "views": 3134,
+      "duration_s": 126,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:06 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (1.8L and 2007-2011 1.6L)",
+       "spec": "Nissan 16546-ED000",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2012 1.6L)",
+       "spec": "Nissan 16546-1HK0A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "16546-ED000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-MpR7y7-h0Q",
+      "title": "2007-2012 Nissan Versa Cabin Air Filter [WITHOUT REMOVING GLOVE BOX]",
+      "channel": "StephenFixesThings",
+      "views": 32089,
+      "duration_s": 169,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-EL00A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "27277-EL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hXaGhJWwADo",
+      "title": "How to change Windshield Wipers 2009 Nissan Versa",
+      "channel": "ImTheMechanic",
+      "views": 39255,
+      "duration_s": 44,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:44 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper, hatchback",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "BDNEPHCi3jQ",
+      "title": "Changing a car battery on a 2012 Nissan Versa",
+      "channel": "Center 4 Nerds",
+      "views": 30504,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 51R (some years use T4 or 90; match your old battery)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Group 51R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "J_12o_xJlUA",
+      "title": "How To Replace Front Brakes 2010-2013 Nissan Versa",
+      "channel": "TRQ",
+      "views": 38231,
+      "duration_s": 865,
+      "upload": null,
+      "match": "title says 2010-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:25 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, 1.8L",
+       "spec": "Nissan D1060-EM30C",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pads, 1.6L",
+       "spec": "Nissan D1060-1HL0B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "jztj7eu4AmE",
+      "title": "2006 - 2012 Nissan Versa Spark Plugs Replacement",
+      "channel": "Brian Balatbat",
+      "views": 83550,
+      "duration_s": 411,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:51 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 1.8L",
+       "spec": "Nissan 22401-JD01B",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 1.6L",
+       "spec": "Nissan 22401-1HC1B",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22401-JD01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "yWydcMTRUAg",
+      "title": "Change head light bulb Nissan Versa 2007-2012",
+      "channel": "Donny Q Nguyen",
+      "views": 5664,
+      "duration_s": 196,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "0cE4RhURAyw",
+      "title": "How to Change Oil 2007-2012 Nissan Versa",
+      "channel": "TRQ",
+      "views": 30844,
+      "duration_s": 333,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "one group size per year",
+     "why": "source lists different sizes by trim and year"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2012,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2012 Versa air filter 16546-1HK0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2019 Versa air filter 16546-3AW0J",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-versa-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2012 Versa cabin filter 27277-EL00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2019 Versa cabin filter 27277-9ME0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-versa-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Versa wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Nissan Versa battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2012 Versa front pads D1060-1HL0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2012 Versa spark plug 22401-1HC1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2012-nissan-versa-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoFiles: Nissan Versa bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/versa/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "NissanPartsDeal: 2019 Versa oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-versa-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=Abn-lUwQKig",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 2012-2019 Nissan Versa Cabin Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=urASeByJ5YM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Wiper Blades 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=blxTO2CRgSo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Battery 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=NX7QSgDrHpU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brake Pads & Rotors 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=00dO_5PH1ro",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=bWn6OzVACT4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Remove Headlight Bulbs 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=TvjvJM8qYY4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Perform Oil Change 12-19 Nissan Versa",
+     "url": "https://www.youtube.com/watch?v=a206WA12fIA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Abn-lUwQKig",
+      "title": "How to Replace Air Filter 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 47170,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2012-2018",
+       "spec": "Nissan 16546-1HK0A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter, 2019",
+       "spec": "Nissan 16546-3AW0J",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "16546-1HK0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "urASeByJ5YM",
+      "title": "2012-2019 Nissan Versa Cabin Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2012-2018",
+       "spec": "Nissan 27277-EL00A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2019",
+       "spec": "Nissan 27277-9ME0A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "27277-EL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "blxTO2CRgSo",
+      "title": "How to Replace Wiper Blades 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 51685,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "2012: 26 in; 2013: 24 in; 2014-2019: 28 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "2012-2013: 14 in; 2014-2016: 12 in; 2017-2019: 14 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "NX7QSgDrHpU",
+      "title": "How to Change Battery 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 103619,
+      "duration_s": 442,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:22 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group T4 (some 2012-2018 cars use 51R; match your old battery)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Group T4 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "00dO_5PH1ro",
+      "title": "How to Replace Front Brake Pads & Rotors 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 200294,
+      "duration_s": 748,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:28 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads, 1.6L",
+       "spec": "Nissan D1060-1HL0B",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bWn6OzVACT4",
+      "title": "How to Replace Spark Plugs 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 236773,
+      "duration_s": 1399,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:19 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 1.6L",
+       "spec": "Nissan 22401-1HC1B",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22401-1HC1B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "TvjvJM8qYY4",
+      "title": "How to Remove Headlight Bulbs 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 37654,
+      "duration_s": 300,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:00 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "a206WA12fIA",
+      "title": "How to Perform Oil Change 12-19 Nissan Versa",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 105790,
+      "duration_s": 501,
+      "upload": null,
+      "match": "title says 2012-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:21 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2020 Versa air filter 16546-5RB1A",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-versa-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2020 Versa cabin filter 27891-5RB0C",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-versa-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Versa wiper sizes by year",
+     "url": "https://www.autopadre.com/wiper-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Versa battery group size by year",
+     "url": "https://www.autopadre.com/battery-size/nissan-versa",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2020 Versa front pads D1060-5EA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-versa-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2020 Versa spark plug 22401-5RL1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-versa-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Nissan Versa bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/versa/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2020 Versa oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2020-nissan-versa-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2020-2025 Nissan Versa Engine Air Filter Replacement | How To Replace Versa Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=zYni2-JDEuQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "How It's Fixed: DIY 2020-2025 Nissan Versa Cabin Air Filter Replacement | How To Replace Versa Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=jD7Ft1kPIDA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FIX STUFF MAKE STUFF: Nissan Versa - How to install windshield wiper blades on year models 2020 2021 2022 2023 and 2024",
+     "url": "https://www.youtube.com/watch?v=Gh0w8yrjmuU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Nissan Versa (2020-2026)",
+     "url": "https://www.youtube.com/watch?v=ypiR0AcrTzo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Barhm Mohamad: Nissan Versa 2020 1.6L front brake pad replacement",
+     "url": "https://www.youtube.com/watch?v=gEktISZ3yAY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2019-2024 NISSAN VERSA 1.6L SV, Replace Spark Plugs and Inspect Coils (HR16DE)",
+     "url": "https://www.youtube.com/watch?v=bqpZpTthGcM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Nissan Versa (2020-2026)",
+     "url": "https://www.youtube.com/watch?v=GZ-KILTs3Ds",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Jack In Trades: 2020 - 2024 Nissan versa oil change",
+     "url": "https://www.youtube.com/watch?v=7cV5O8JS4x8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "zYni2-JDEuQ",
+      "title": "DIY 2020-2025 Nissan Versa Engine Air Filter Replacement | How To Replace Versa Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 7686,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "Nissan 16546-5RB1A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-5RB1A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jD7Ft1kPIDA",
+      "title": "DIY 2020-2025 Nissan Versa Cabin Air Filter Replacement | How To Replace Versa Cabin Air Filter",
+      "channel": "How It's Fixed",
+      "views": 19996,
+      "duration_s": 151,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:31 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27891-5RB0C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27891-5RB0C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Gh0w8yrjmuU",
+      "title": "Nissan Versa - How to install windshield wiper blades on year models 2020 2021 2022 2023 and 2024",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 10284,
+      "duration_s": 74,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:14 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ypiR0AcrTzo",
+      "title": "How to [EASILY] Replace the Battery - Nissan Versa (2020-2026)",
+      "channel": "Virar Automotive",
+      "views": 4466,
+      "duration_s": 242,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:02 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H5 (47)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "gEktISZ3yAY",
+      "title": "Nissan Versa 2020 1.6L front brake pad replacement",
+      "channel": "Barhm Mohamad",
+      "views": 9006,
+      "duration_s": 769,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pads",
+       "spec": "Nissan D1060-5EA0A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bqpZpTthGcM",
+      "title": "2019-2024 NISSAN VERSA 1.6L SV, Replace Spark Plugs and Inspect Coils (HR16DE)",
+      "channel": "Pro Tips Plus",
+      "views": 13745,
+      "duration_s": 757,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Nissan 22401-5RL1B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5RL1B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "GZ-KILTs3Ds",
+      "title": "How to Replace Headlight Bulbs - Nissan Versa (2020-2026)",
+      "channel": "Virar Automotive",
+      "views": 5815,
+      "duration_s": 212,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have sealed LED lamps with no bulb to swap. Check yours first."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7cV5O8JS4x8",
+      "title": "2020 - 2024 Nissan versa oil change",
+      "channel": "Jack In Trades",
+      "views": 9040,
+      "duration_s": 274,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:34 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1709 @@
+{
+ "model": "bmw-x3",
+ "diy": {
+  "g1": {
+   "years": [
+    2004,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2004 X3 air filter 13721744869",
+     "url": "https://www.bmwpartsdeal.com/oem-2004-bmw-x3-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2007 X3 air filter 13717542545",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x3-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2004 X3 microfilter 64319216590",
+     "url": "https://www.bmwpartsdeal.com/oem-2004-bmw-x3-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2004 X3 wiper blades 61613424489",
+     "url": "https://www.bmwpartsdeal.com/oem-2004-bmw-x3-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Wiper Size Chart: 2006 BMW X3",
+     "url": "https://www.wipersizechart.com/make/bmw/x3/2006",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoFiles: BMW X3 battery size",
+     "url": "http://autofiles.com/battery-size/bmw/x3/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "BMWPartsDeal: 2004 X3 spark plug 12120037607",
+     "url": "https://www.bmwpartsdeal.com/oem-2004-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "BMWPartsDeal: 2007 X3 spark plug 12120037663",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoFiles: BMW X3 bulb size",
+     "url": "http://autofiles.com/bulb-size/bmw/x3/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "BMWPartsDeal: 2004 X3 oil filter 11427512300",
+     "url": "https://www.bmwpartsdeal.com/oem-2004-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "BMWPartsDeal: 2007 X3 oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "HASAWN TUCKER : BMW X3 [E83] 2004-2010 Engine Air Filter Replacement DIY!",
+     "url": "https://www.youtube.com/watch?v=igGe4m_nUlc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "HASAWN TUCKER : BMW X3 [E83] 2004-2010 Cabin Air Filter Replacement DIY!",
+     "url": "https://www.youtube.com/watch?v=OSFT1jsEVSc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2004-2010 BMW X3",
+     "url": "https://www.youtube.com/watch?v=uNB2R2rA4s4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "HASAWN TUCKER : BMW X3 [E83] 2004-2010 Battery Replacement DIY!",
+     "url": "https://www.youtube.com/watch?v=5T6rqVD2ZMw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2004-10 BMW X3",
+     "url": "https://www.youtube.com/watch?v=viDuxpBn4FU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Replace Spark Plugs 2003-2010 BMW X3",
+     "url": "https://www.youtube.com/watch?v=xbKGs420CWc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "HASAWN TUCKER : BMW X3 [E83] 2004-2010 How to change the oil on a BMW X3 2.5 3.0 Engine | Liqui Moly Engine Flush!",
+     "url": "https://www.youtube.com/watch?v=tR7TgLVcx1U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "igGe4m_nUlc",
+      "title": "BMW X3 [E83] 2004-2010 Engine Air Filter Replacement DIY!",
+      "channel": "HASAWN TUCKER ",
+      "views": 18601,
+      "duration_s": 175,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2004-2006 six-cylinder)",
+       "spec": "BMW 13721744869",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2007 on, N52)",
+       "spec": "BMW 13717542545",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13721744869 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "OSFT1jsEVSc",
+      "title": "BMW X3 [E83] 2004-2010 Cabin Air Filter Replacement DIY!",
+      "channel": "HASAWN TUCKER ",
+      "views": 17154,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (microfilter)",
+       "spec": "BMW 64319216590",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64319216590 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "uNB2R2rA4s4",
+      "title": "How to Replace Wiper Blades 2004-2010 BMW X3",
+      "channel": "TRQ",
+      "views": 15444,
+      "duration_s": 71,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:11 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (rubber refill BMW 61613424489)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (rubber refill BMW 61613424490)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "BMW 61623428599",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "5T6rqVD2ZMw",
+      "title": "BMW X3 [E83] 2004-2010 Battery Replacement DIY!",
+      "channel": "HASAWN TUCKER ",
+      "views": 45987,
+      "duration_s": 582,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2007 on",
+       "spec": "Group 48 / H6",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery, 2004-2006",
+       "spec": "Group 49 / H8",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "viDuxpBn4FU",
+      "title": "How to Replace Front Brakes 2004-10 BMW X3",
+      "channel": "TRQ",
+      "views": 25599,
+      "duration_s": 651,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "xbKGs420CWc",
+      "title": "How to Replace Spark Plugs 2003-2010 BMW X3",
+      "channel": "",
+      "views": 0,
+      "duration_s": 517,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2004-2006 six-cylinder (6 needed)",
+       "spec": "BMW 12120037607",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2007 on (N52, up to 12/2009)",
+       "spec": "BMW 12122158253",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug, 2007 on (N52, from 12/2009)",
+       "spec": "BMW 12120037663",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12120037607 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam xenon bulb, 2004-2006",
+       "spec": "D2S",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Low beam xenon bulb, 2007",
+       "spec": "D1S",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "D2S headlight bulb",
+     "skip_if": "You are not comfortable working near high-voltage xenon parts. Have a shop do it.",
+     "note": "Xenon bulbs. Do not touch the glass."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tR7TgLVcx1U",
+      "title": "BMW X3 [E83] 2004-2010 How to change the oil on a BMW X3 2.5 3.0 Engine | Liqui Moly Engine Flush!",
+      "channel": "HASAWN TUCKER ",
+      "views": 23684,
+      "duration_s": 1767,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 29:27 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2004-2006 six-cylinder",
+       "spec": "BMW 11427512300",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter, 2007 on (N52)",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "11427512300 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "AGM option by year",
+     "why": "source lists several sizes per year"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g2": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "T1": {
+     "title": "BMWPartsDeal: 2011 X3 air filter 13717571355",
+     "url": "https://www.bmwpartsdeal.com/oem-2011-bmw-x3-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "BMWPartsDeal: 2011 X3 microfilter 64319312318",
+     "url": "https://www.bmwpartsdeal.com/oem-2011-bmw-x3-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "BMWPartsDeal: 2011 X3 rear wiper blade 61627213241",
+     "url": "https://www.bmwpartsdeal.com/oem-2011-bmw-x3-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "T4": {
+     "title": "Wiper Size Chart: 2014 BMW X3",
+     "url": "https://www.wipersizechart.com/make/bmw/x3/2014",
+     "kind": "reference"
+    },
+    "T5": {
+     "title": "AutoFiles: BMW X3 battery size",
+     "url": "http://autofiles.com/battery-size/bmw/x3/",
+     "kind": "reference"
+    },
+    "T6": {
+     "title": "BMWPartsDeal: 2011 X3 spark plug 12120037582",
+     "url": "https://www.bmwpartsdeal.com/oem-2011-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "BMWPartsDeal: 2017 X3 spark plug 12120039664",
+     "url": "https://www.bmwpartsdeal.com/oem-2017-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "AutoFiles: BMW X3 bulb size",
+     "url": "http://autofiles.com/bulb-size/bmw/x3/",
+     "kind": "reference"
+    },
+    "T9": {
+     "title": "BMWPartsDeal: 2011 X3 oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2011-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T10": {
+     "title": "BMWPartsDeal: 2017 X3 oil filter 11428507683",
+     "url": "https://www.bmwpartsdeal.com/oem-2017-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Dach's Autos: 2012 BMW X3 (F25): Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=kEoM-eaH5rM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "YOUCANIC: 2011-2017 BMW X3 F25 Interior Cabin Air Filter Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=NcvQhNjgf9k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2011-2017 BMW X3 F25 Front Windshield Wiper Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=vq3ksLZ0jr8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2011-2017 BMW X3 F25 Battery Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=fbVrya93L0Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW X3 Front Brake Pad & Rotor Replacement DIY (2011-2017 BMW F25 X3, X4, xDrive28i, xDrive35i)",
+     "url": "https://www.youtube.com/watch?v=FDbJCpzYoi0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2011-2017 BMW X3 F25 Spark Plugs and Ignition Coils Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=Jjb9OOlY4VI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "AnimationGoneWrong: DIY - BMW 2013 X3 D1S Low Beam Headlight Replacement",
+     "url": "https://www.youtube.com/watch?v=XsXjVVi9Uok",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "savethev8: How to Perform BMW X3 Oil Change (F25 -- 2009-2017)",
+     "url": "https://www.youtube.com/watch?v=xOT6NoN-f58",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "kEoM-eaH5rM",
+      "title": "2012 BMW X3 (F25): Air Filter Replacement",
+      "channel": "Dach's Autos",
+      "views": 50974,
+      "duration_s": 541,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:01 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (match to your engine and VIN)",
+       "spec": "BMW 13717571355",
+       "src": [
+        "T1"
+       ]
+      },
+      {
+       "p": "Engine air filter, alternate fit",
+       "spec": "BMW 13717601868",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "13717571355 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "NcvQhNjgf9k",
+      "title": "2011-2017 BMW X3 F25 Interior Cabin Air Filter Replacement DIY",
+      "channel": "YOUCANIC",
+      "views": 28431,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (microfilter)",
+       "spec": "BMW 64319312318",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "64319312318 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "vq3ksLZ0jr8",
+      "title": "2011-2017 BMW X3 F25 Front Windshield Wiper Replacement DIY",
+      "channel": "YOUCANIC",
+      "views": 18518,
+      "duration_s": 186,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "T4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "T4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "BMW 61627213241",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "fbVrya93L0Q",
+      "title": "2011-2017 BMW X3 F25 Battery Replacement DIY",
+      "channel": "YOUCANIC",
+      "views": 74543,
+      "duration_s": 548,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:08 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2011-2015",
+       "spec": "Group H9 (AGM; 95R in 2011-2013)",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Battery, 2016-2017",
+       "spec": "Group H8 (AGM)",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "H9 AGM battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The new battery must be registered with the car after install. See the registration video in the guide."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "FDbJCpzYoi0",
+      "title": "BMW X3 Front Brake Pad & Rotor Replacement DIY (2011-2017 BMW F25 X3, X4, xDrive28i, xDrive35i)",
+      "channel": "FCP Euro",
+      "views": 34756,
+      "duration_s": 1001,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Jjb9OOlY4VI",
+      "title": "2011-2017 BMW X3 F25 Spark Plugs and Ignition Coils Replacement DIY",
+      "channel": "YOUCANIC",
+      "views": 20251,
+      "duration_s": 449,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, xDrive35i (six-cylinder turbo)",
+       "spec": "BMW 12120037582",
+       "src": [
+        "T6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2011 xDrive28i (six-cylinder)",
+       "spec": "BMW 12120037663",
+       "src": [
+        "T6"
+       ]
+      },
+      {
+       "p": "Spark plug, sDrive28i / xDrive28i (four-cylinder turbo)",
+       "spec": "BMW 12120039664",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "12120037582 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "XsXjVVi9Uok",
+      "title": "DIY - BMW 2013 X3 D1S Low Beam Headlight Replacement",
+      "channel": "AnimationGoneWrong",
+      "views": 48897,
+      "duration_s": 367,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam xenon bulb",
+       "spec": "D1S",
+       "src": [
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "D1S headlight bulb",
+     "skip_if": "You are not comfortable working near high-voltage xenon parts. Have a shop do it.",
+     "note": "Xenon bulbs. Do not touch the glass."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "xOT6NoN-f58",
+      "title": "How to Perform BMW X3 Oil Change (F25 -- 2009-2017)",
+      "channel": "savethev8",
+      "views": 248319,
+      "duration_s": 1502,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:02 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element, gas engines",
+       "spec": "BMW 11427953129",
+       "src": [
+        "T9"
+       ]
+      },
+      {
+       "p": "Oil filter, xDrive28d diesel",
+       "spec": "BMW 11428507683",
+       "src": [
+        "T10"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 19,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g3": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "U1": {
+     "title": "BMWPartsDeal: 2018 X3 air filter 13718577171",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U2": {
+     "title": "BMWPartsDeal: 2018 X3 cabin filter 64119382886",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U3": {
+     "title": "BMWPartsDeal: 2018 X3 wiper blade set 61617469820",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "U4": {
+     "title": "AutoFiles: BMW X3 battery size",
+     "url": "http://autofiles.com/battery-size/bmw/x3/",
+     "kind": "reference"
+    },
+    "U5": {
+     "title": "BMWPartsDeal: 2018 X3 spark plug 12120040551",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U6": {
+     "title": "BMWPartsDeal: 2024 X3 spark plug 12122455258",
+     "url": "https://www.bmwpartsdeal.com/oem-2024-bmw-x3-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U7": {
+     "title": "BMWPartsDeal: 2018 X3 oil filter 11428575211",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "U8": {
+     "title": "BMWPartsDeal: 2018 X3 M40i oil filter 11428583898",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x3-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "FCP Euro: BMW X3 Engine Air Filter Replacement DIY (2018-2024 BMW G01 X3 M40i, G02 X4 M40i)",
+     "url": "https://www.youtube.com/watch?v=TJdEHHOehi8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: BMW X3 Cabin Air Filter Replacement DIY (2018-2025 BMW G01 X3, G02 X4)",
+     "url": "https://www.youtube.com/watch?v=QbdE50kEYZE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: BMW X3 Wiper Blade replacement DIY (2019-2025 BMW G01 X3 M40i, xDrive30i, F97 X3 M)",
+     "url": "https://www.youtube.com/watch?v=UOsjVnj11z4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Eroad Car Battery Replacement: 2018-2025 BMW X3 Battery Replacement That Will Save You Time and Money!",
+     "url": "https://www.youtube.com/watch?v=5sr-1fsQ15s",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW X3 Front Brake Rotor & Pad Replacement DIY (2018-2023 BMW G01 X3 xDrive30i, sDrive30i)",
+     "url": "https://www.youtube.com/watch?v=g7mRq83fTVI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: BMW X3 Spark Plug & Ignition Coil Replacement DIY (2018-2024 BMW G01 X3, G02 X4, M40i, B58 Engine)",
+     "url": "https://www.youtube.com/watch?v=pnLttUDsh5c",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DIY Daddy: BMW X3 Oil Change (2018-2021) 4Cyl 2.0 Turbo",
+     "url": "https://www.youtube.com/watch?v=_nrsrj0APmY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "TJdEHHOehi8",
+      "title": "BMW X3 Engine Air Filter Replacement DIY (2018-2024 BMW G01 X3 M40i, G02 X4 M40i)",
+      "channel": "FCP Euro",
+      "views": 43861,
+      "duration_s": 408,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": "Shown on the M40i; the four-cylinder differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:48 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 30i / 30e (four-cylinder)",
+       "spec": "BMW 13718577171",
+       "src": [
+        "U1"
+       ]
+      },
+      {
+       "p": "Engine air filter, M40i (six-cylinder)",
+       "spec": "BMW 13718691835",
+       "src": [
+        "U1"
+       ]
+      }
+     ],
+     "ebay_q": "13718577171 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "QbdE50kEYZE",
+      "title": "BMW X3 Cabin Air Filter Replacement DIY (2018-2025 BMW G01 X3, G02 X4)",
+      "channel": "FCP Euro",
+      "views": 91890,
+      "duration_s": 408,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:48 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (microfilter)",
+       "spec": "BMW 64115BA6609",
+       "src": [
+        "U2"
+       ]
+      }
+     ],
+     "ebay_q": "64115BA6609 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "UOsjVnj11z4",
+      "title": "BMW X3 Wiper Blade replacement DIY (2019-2025 BMW G01 X3 M40i, xDrive30i, F97 X3 M)",
+      "channel": "FCP Euro",
+      "views": 46295,
+      "duration_s": 384,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:24 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade set",
+       "spec": "BMW 61617469820",
+       "src": [
+        "U3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "BMW 61625A9D574",
+       "src": [
+        "U3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "5sr-1fsQ15s",
+      "title": "2018-2025 BMW X3 Battery Replacement That Will Save You Time and Money!",
+      "channel": "Eroad Car Battery Replacement",
+      "views": 34045,
+      "duration_s": 347,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:47 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018-2022",
+       "spec": "Group H8 (AGM)",
+       "src": [
+        "U4"
+       ]
+      }
+     ],
+     "ebay_q": "H8 AGM battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "g7mRq83fTVI",
+      "title": "BMW X3 Front Brake Rotor & Pad Replacement DIY (2018-2023 BMW G01 X3 xDrive30i, sDrive30i)",
+      "channel": "FCP Euro",
+      "views": 58203,
+      "duration_s": 1331,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:11 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "pnLttUDsh5c",
+      "title": "BMW X3 Spark Plug & Ignition Coil Replacement DIY (2018-2024 BMW G01 X3, G02 X4, M40i, B58 Engine)",
+      "channel": "FCP Euro",
+      "views": 21201,
+      "duration_s": 1862,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": "Shown on the M40i; the four-cylinder differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 31:02 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2018 listing (check your engine)",
+       "spec": "BMW 12120040551",
+       "src": [
+        "U5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2024 listing (all engines)",
+       "spec": "BMW 12122455258",
+       "src": [
+        "U6"
+       ]
+      }
+     ],
+     "ebay_q": "12120040551 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_nrsrj0APmY",
+      "title": "BMW X3 Oil Change (2018-2021) 4Cyl 2.0 Turbo",
+      "channel": "DIY Daddy",
+      "views": 138847,
+      "duration_s": 632,
+      "upload": null,
+      "match": "title says 2018-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:32 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element, 30i / 30e (four-cylinder)",
+       "spec": "BMW 11428575211",
+       "src": [
+        "U7"
+       ]
+      },
+      {
+       "p": "Oil filter element, M40i (six-cylinder)",
+       "spec": "BMW 11425B95014",
+       "src": [
+        "U8"
+       ]
+      }
+     ],
+     "ebay_q": "11428575211 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "sources disagree"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

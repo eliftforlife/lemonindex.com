@@ -2031,13 +2031,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Engine air filter",
-       "spec": "Match by year and engine on the part's fit checker",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2004 Hyundai Elantra engine air filter",
      "skip_if": "Almost never; this is a first-timer job.",
      "note": null
@@ -2076,13 +2070,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Cabin air filter",
-       "spec": "Match by year on the part's fit checker",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2004 Hyundai Elantra cabin air filter",
      "skip_if": "Almost never.",
      "note": null
@@ -2228,13 +2216,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front brake pads",
-       "spec": "Front pads, fit by year; replace rotors if grooved",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "2004 Hyundai Elantra front brake pads",
      "skip_if": "If you have never done brakes, a stuck caliper bolt, or the brake pedal feels soft.",
      "note": null
@@ -2433,6 +2415,21 @@
      "job": "headlight-bulbs",
      "fact": "H1 = high beam",
      "why": "Source lists bulb numbers without positions"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "Engine air filter",
+     "why": "no source"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "Cabin air filter",
+     "why": "no source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads",
+     "why": "no source"
     }
    ],
    "review": {

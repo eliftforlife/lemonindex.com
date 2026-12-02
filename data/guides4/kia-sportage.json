@@ -1,0 +1,2690 @@
+{
+ "model": "kia-sportage",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia Sportage battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia Sportage wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2000 Sportage air filter 0K01113Z40",
+     "url": "https://www.kiapartsnow.com/oem-2000-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2000 Sportage front pads 0K0453323Z",
+     "url": "https://www.kiapartsnow.com/oem-2000-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2000 Sportage spark plug 0K01C18110",
+     "url": "https://www.kiapartsnow.com/oem-2000-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2000 Sportage bulb M997038605",
+     "url": "https://www.kiapartsnow.com/oem-2000-kia-sportage-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2000 Sportage oil filter 0FE3R14302",
+     "url": "https://www.kiapartsnow.com/oem-2000-kia-sportage-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V5": {
+     "title": "Toe Thumb Mechanics: 2001 Kia Sportage Brake replacemnet PT2 Front Brakes",
+     "url": "https://www.youtube.com/watch?v=3UFuCz1qtwg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Simpsons Repair And Service: 2000 Kia Sportage Spark plug change. #sparkplug #kia",
+     "url": "https://www.youtube.com/watch?v=b3_oYpEiTY8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Precision Knights: OIL CHANGE AND GREASE 2002 KIA SPORTAGE",
+     "url": "https://www.youtube.com/watch?v=RfZdpsZMqAw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 0K01113Z40",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "0K01113Z40 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 86",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "3UFuCz1qtwg",
+      "title": "2001 Kia Sportage Brake replacemnet PT2 Front Brakes",
+      "channel": "Toe Thumb Mechanics",
+      "views": 989,
+      "duration_s": 850,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:10 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 0K0453323Z",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "b3_oYpEiTY8",
+      "title": "2000 Kia Sportage Spark plug change. #sparkplug #kia",
+      "channel": "Simpsons Repair And Service",
+      "views": 17846,
+      "duration_s": 825,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:45 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed)",
+       "spec": "Kia 0K23A18110",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "0K23A18110 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "12V 60/55W",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "60/55W headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "RfZdpsZMqAw",
+      "title": "OIL CHANGE AND GREASE 2002 KIA SPORTAGE",
+      "channel": "Precision Knights",
+      "views": 5472,
+      "duration_s": 351,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter cartridge",
+       "spec": "Kia 0FE3R14302",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "0FE3R14302 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Cartridge-style filter. Check the fit first."
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "none listed"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type name",
+     "why": "only the wattage is listed"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia Sportage battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia Sportage wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2005 Sportage air filter 2811308000",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2005 Sportage cabin filter 971332E200",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2005 Sportage rear wiper 988501F000",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2005 Sportage front pad kit 581011FA50",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2005 Sportage spark plug 2741037100",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Video: 2007 Kia Sportage EX rear spark plug replacement",
+     "url": "https://www.youtube.com/watch?v=_LWOhb-bKt8",
+     "kind": "video"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2010 Sportage bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-sportage-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2005 Sportage oil filter 2630035502",
+     "url": "https://www.kiapartsnow.com/oem-2005-kia-sportage-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement 2004-2010 KIA Sportage",
+     "url": "https://www.youtube.com/watch?v=IzcpdAh_h6w",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PsychOtto: Changing The Cabin Air Filter In A 2005 Through 2010 Kia Sportage",
+     "url": "https://www.youtube.com/watch?v=DWWnoGS4Eqg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Replacement Kia Sportage 2004-2010",
+     "url": "https://www.youtube.com/watch?v=Sm4srMy50Kk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Kia Sportage/Hyundai Tucson (2005 - 2016) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=TrjVfPiQocU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: Front Brake Pads & Rotors Replacement Kia Sportage 2004-2010",
+     "url": "https://www.youtube.com/watch?v=UnYZUNnG8mw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "madwldgrp1: 2007 Kia Sportage EX rear spark plug replacement",
+     "url": "https://www.youtube.com/watch?v=_LWOhb-bKt8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FixAlex: How to replace Headlight Bulb On Kia Sportage 2005 2006 2007 2008 2009 2010",
+     "url": "https://www.youtube.com/watch?v=050NmSRKFI0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: How to Change Oil and Filter Kia Sportage V6 2.7L 2005-2010 - EASY!",
+     "url": "https://www.youtube.com/watch?v=Bw1vPqAtQqY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "IzcpdAh_h6w",
+      "title": "Air Filter Replacement 2004-2010 KIA Sportage",
+      "channel": "2CarPros",
+      "views": 46568,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L and 2.7L)",
+       "spec": "Kia 2811308000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "2811308000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "DWWnoGS4Eqg",
+      "title": "Changing The Cabin Air Filter In A 2005 Through 2010 Kia Sportage",
+      "channel": "PsychOtto",
+      "views": 11760,
+      "duration_s": 278,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:38 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia P87901F200A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "P87901F200A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Sm4srMy50Kk",
+      "title": "Windshield Wiper Replacement Kia Sportage 2004-2010",
+      "channel": "2CarPros",
+      "views": 99523,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Rear wiper blade assembly",
+       "spec": "Kia 988501F000",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TrjVfPiQocU",
+      "title": "Kia Sportage/Hyundai Tucson (2005 - 2016) - New Battery Install",
+      "channel": "",
+      "views": 0,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "UnYZUNnG8mw",
+      "title": "Front Brake Pads & Rotors Replacement Kia Sportage 2004-2010",
+      "channel": "2CarPros",
+      "views": 178498,
+      "duration_s": 353,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:53 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Kia 581011FA50",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_LWOhb-bKt8",
+      "title": "2007 Kia Sportage EX rear spark plug replacement",
+      "channel": "madwldgrp1",
+      "views": 93495,
+      "duration_s": 397,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L (4 needed)",
+       "spec": "Kia 2741037100",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L V6 (6 needed)",
+       "spec": "Kia 2741023700",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "2741037100 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "On the 2.7L V6 the rear plugs sit under the intake, so it is a harder job. The 2.0L is easier."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "050NmSRKFI0",
+      "title": "How to replace Headlight Bulb On Kia Sportage 2005 2006 2007 2008 2009 2010",
+      "channel": "FixAlex",
+      "views": 45199,
+      "duration_s": 55,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:55 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (check your year)",
+       "spec": "H7 (55W)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Bw1vPqAtQqY",
+      "title": "How to Change Oil and Filter Kia Sportage V6 2.7L 2005-2010 - EASY!",
+      "channel": "2CarPros",
+      "views": 33994,
+      "duration_s": 702,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:42 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L and 2.7L)",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "rear wiper size",
+     "why": "not listed"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2005-2006 bulb type",
+     "why": "only 2010 lists H7"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia Sportage battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia Sportage wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2011 Sportage air filter 281133W500",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2016 Sportage air filter 28113D3300",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2011 Sportage cabin filter 971332E210",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-sportage-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2016 Sportage cabin filter 97133D3200",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-sportage-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2011 Sportage front pad kit 581012SA51",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2011 Sportage spark plug 1884511160",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2011 Sportage bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2011-kia-sportage-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2016 Sportage oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-sportage-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "KiaPartsNow: 2016 Sportage front pad kit 58101D3A11",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "KiaPartsNow: 2016 Sportage spark plug 1884911070",
+     "url": "https://www.kiapartsnow.com/oem-2016-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2013 Kia Sportage 2.4L L4 | AF5187, TA26118",
+     "url": "https://www.youtube.com/watch?v=vEhgnJB0xpw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2015 Kia Sportage | AQ1118",
+     "url": "https://www.youtube.com/watch?v=kSsnukP5JC4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Paul79UF: 2011 To 2016 Kia Sportage How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+     "url": "https://www.youtube.com/watch?v=-HF6FExOulk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Kia Sportage/Hyundai Tucson (2005 - 2016) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=TrjVfPiQocU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Homeowner Repair: DIY 2011-2016 Kia Sportage Front Brake Pad and Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=V63PiakDreA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Carl’s Garage: Kia Sportage tune up/replace spark plugs 2.4L 2.0L turbo 2011-2016",
+     "url": "https://www.youtube.com/watch?v=9xmFb69oW9A",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Abe-Z Channel: 2011-2016 Kia Sportage Headlight Bulb Replacement",
+     "url": "https://www.youtube.com/watch?v=5xEmvNcUgC4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Drinking and DIYing: How to change the oil in a 2011/2012 Kia Sportage",
+     "url": "https://www.youtube.com/watch?v=bDnlQCfqFCU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "vEhgnJB0xpw",
+      "title": "How to Replace Engine Air Filter 2013 Kia Sportage 2.4L L4 | AF5187, TA26118",
+      "channel": "Filterheads",
+      "views": 5102,
+      "duration_s": 82,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:22 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2011-2013",
+       "spec": "Kia 281133W500",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2016",
+       "spec": "Kia 28113D3300",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "28113D3300 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Years in between may use either. Match the old filter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "kSsnukP5JC4",
+      "title": "How to Replace Cabin Air Filter 2015 Kia Sportage | AQ1118",
+      "channel": "Filterheads",
+      "views": 33993,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2011-2015",
+       "spec": "Kia P87901F200A",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2016",
+       "spec": "Kia 97133D3200",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "P87901F200A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": "Years in between may use either. Match the old filter."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "-HF6FExOulk",
+      "title": "2011 To 2016 Kia Sportage How To Change Windshield Wiper Blades With Sizes & Part Numbers",
+      "channel": "Paul79UF",
+      "views": 4449,
+      "duration_s": 46,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TrjVfPiQocU",
+      "title": "Kia Sportage/Hyundai Tucson (2005 - 2016) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 120191,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most years",
+       "spec": "Group 24",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, some years (2014, 2016)",
+       "spec": "Group 124R",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "Group 24 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Check the group size printed on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "V63PiakDreA",
+      "title": "DIY 2011-2016 Kia Sportage Front Brake Pad and Rotor Replacement",
+      "channel": "Homeowner Repair",
+      "views": 43966,
+      "duration_s": 928,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:28 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit, 2011",
+       "spec": "Kia 581013RA05",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front brake pad kit, 2016",
+       "spec": "Kia 58101D3A11",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": "Years in between may use either. Match your old pads."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9xmFb69oW9A",
+      "title": "Kia Sportage tune up/replace spark plugs 2.4L 2.0L turbo 2011-2016",
+      "channel": "Carl’s Garage",
+      "views": 20976,
+      "duration_s": 275,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:35 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2011 (4 needed)",
+       "spec": "Kia 1884511160",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug, 2016, option 1",
+       "spec": "Kia 1884911070",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Spark plug, 2016, option 2",
+       "spec": "Kia 1885709085",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "1884511160 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plug numbers change by year and engine. Match yours before you buy."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5xEmvNcUgC4",
+      "title": "2011-2016 Kia Sportage Headlight Bulb Replacement",
+      "channel": "Abe-Z Channel",
+      "views": 347697,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H7 (55W)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Headlight bulb, xenon trims",
+       "spec": "HID D1S (35W)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon trims use D1S bulbs, which are best left to a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bDnlQCfqFCU",
+      "title": "How to change the oil in a 2011/2012 Kia Sportage",
+      "channel": "Drinking and DIYing",
+      "views": 125011,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2011-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "2.0L turbo plug",
+     "why": "engine not shown on the parts page"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g4": {
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia Sportage battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia Sportage wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2017 Sportage air filter 28113D3300",
+     "url": "https://www.kiapartsnow.com/oem-2017-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2017 Sportage cabin filter 97133D3200",
+     "url": "https://www.kiapartsnow.com/oem-2017-kia-sportage-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2022 Sportage front pad kit 58101D3A11",
+     "url": "https://www.kiapartsnow.com/oem-2022-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2017 Sportage spark plug 1884911070",
+     "url": "https://www.kiapartsnow.com/oem-2017-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2017 Sportage bulb 1864955009",
+     "url": "https://www.kiapartsnow.com/oem-2017-kia-sportage-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2017 Sportage oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2017-kia-sportage-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2022 Sportage front pad kit 58101D9A00",
+     "url": "https://www.kiapartsnow.com/oem-2022-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "DeuceLiter: How to Change Engine Air Filter Kia Sportage 2.4L 2020 - 2022",
+     "url": "https://www.youtube.com/watch?v=rRlIglDcmGA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Change Cabin Air Filter Kia Sportage (2017 – 2022)",
+     "url": "https://www.youtube.com/watch?v=di5onKuupyI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Homeowner Repair: KIA Sportage Windshield Wiper Replacement 2017-2019",
+     "url": "https://www.youtube.com/watch?v=YRsXvn5CvDY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Wrenching Ryan: HOW TO | REPLACE 12 VOLT BATTERY ON [2017-2022] KIA SPORTAGE",
+     "url": "https://www.youtube.com/watch?v=01v6QrePfLg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Homeowner Repair: How To Replace Kia Sportage Front Brake Pads and Rotors 2017-2021",
+     "url": "https://www.youtube.com/watch?v=2vkEH_72SMk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "DeuceLiter: How to Change Spark Plugs on Kia 2.4L Engine – Sportage, Sorento & Optima (2017–2022)",
+     "url": "https://www.youtube.com/watch?v=zJJDueqSWmo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mechanic Mode: 2017-2022 Kia Sportage Headlight Replacement (Quick Removal DIY)",
+     "url": "https://www.youtube.com/watch?v=Z5dlzXIZpVE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Homeowner Repair: How To Change The Oil 2018 Kia Sportage 2.4 Engine",
+     "url": "https://www.youtube.com/watch?v=Eoot2Ng9DIs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rRlIglDcmGA",
+      "title": "How to Change Engine Air Filter Kia Sportage 2.4L 2020 - 2022",
+      "channel": "DeuceLiter",
+      "views": 25759,
+      "duration_s": 137,
+      "upload": null,
+      "match": "title says 2020-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:17 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 28113D3300",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28113D3300 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "di5onKuupyI",
+      "title": "How to Change Cabin Air Filter Kia Sportage (2017 – 2022)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 97133D3200",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "97133D3200 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "YRsXvn5CvDY",
+      "title": "KIA Sportage Windshield Wiper Replacement 2017-2019",
+      "channel": "Homeowner Repair",
+      "views": 91706,
+      "duration_s": 150,
+      "upload": null,
+      "match": "title says 2017-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:30 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "01v6QrePfLg",
+      "title": "HOW TO | REPLACE 12 VOLT BATTERY ON [2017-2022] KIA SPORTAGE",
+      "channel": "Wrenching Ryan",
+      "views": 23913,
+      "duration_s": 301,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:01 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "2vkEH_72SMk",
+      "title": "How To Replace Kia Sportage Front Brake Pads and Rotors 2017-2021",
+      "channel": "Homeowner Repair",
+      "views": 67051,
+      "duration_s": 1161,
+      "upload": null,
+      "match": "title says 2017-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:21 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Kia 58101D3A11",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad kit, alternate",
+       "spec": "Kia 58101D9A00",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": "Two front pad numbers are listed. Match your old pads."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "zJJDueqSWmo",
+      "title": "How to Change Spark Plugs on Kia 2.4L Engine – Sportage, Sorento & Optima (2017–2022)",
+      "channel": "DeuceLiter",
+      "views": 49755,
+      "duration_s": 276,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": "Shown on the 2.4L.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, option 1 (4 needed)",
+       "spec": "Kia 1884911070",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, option 2",
+       "spec": "Kia 1885709085",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "1884911070 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Two plug numbers are listed. Match your engine before you buy."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Z5dlzXIZpVE",
+      "title": "2017-2022 Kia Sportage Headlight Replacement (Quick Removal DIY)",
+      "channel": "Mechanic Mode",
+      "views": 29409,
+      "duration_s": 449,
+      "upload": null,
+      "match": "title says 2017-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:29 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "9006 (HB4) 55W",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, xenon trims",
+       "spec": "HID D3S (35W)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon trims use D3S bulbs, which are best left to a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Eoot2Ng9DIs",
+      "title": "How To Change The Oil 2018 Kia Sportage 2.4 Engine",
+      "channel": "Homeowner Repair",
+      "views": 106527,
+      "duration_s": 686,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:26 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "which plug fits which engine",
+     "why": "not shown"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Kia Sportage battery size by year",
+     "url": "https://www.autopadre.com/battery-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Kia Sportage wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/kia-sportage",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2023 Sportage air filter 28113N9000",
+     "url": "https://www.kiapartsnow.com/oem-2023-kia-sportage-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "KiaPartsNow: 2023 Sportage cabin filter 97133L1000",
+     "url": "https://www.kiapartsnow.com/oem-2023-kia-sportage-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2023 Sportage front pad kit 58101N9A11",
+     "url": "https://www.kiapartsnow.com/oem-2023-kia-sportage-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2023 Sportage spark plug 1887508085",
+     "url": "https://www.kiapartsnow.com/oem-2023-kia-sportage-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2023 Sportage oil filter 263502S001",
+     "url": "https://www.kiapartsnow.com/oem-2023-kia-sportage-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2023-2025 Kia Sportage Air Filter Replacement | How To Replace Kia Sportage Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=SfJEUCFjBBE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": DIY 2023-2025 Kia Sportage Cabin Air Filter Replacement | Replace Kia Sportage Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=2wvkLJ7um8I",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Rich Ideates: How To Replace 2023-2025 Kia Sportage / Kia K4 Windshield Wipers.",
+     "url": "https://www.youtube.com/watch?v=8lrcMCbUxuw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Wrenching Ryan: How to Change a Car Battery | DIY Car Repairs | 2023 KIA SPORTAGE  @WrenchingRyan",
+     "url": "https://www.youtube.com/watch?v=7BeHzQsv9qs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2023-2026 KIA SPORTAGE (NQ5) 2.5L (GDi) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=iCMI4fllUzc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Wrenching Ryan: KIA SPORTAGE 2.5L GDI 2023-2026 Oil Change Service -  POV - DYI @WrenchingRyan",
+     "url": "https://www.youtube.com/watch?v=cgUSiuYgZro",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SfJEUCFjBBE",
+      "title": "DIY 2023-2025 Kia Sportage Air Filter Replacement | How To Replace Kia Sportage Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 17807,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 28113N9000",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Engine air filter, alternate",
+       "spec": "Kia 28113P0400",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28113N9000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Two filter numbers are listed. Match the old filter."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2wvkLJ7um8I",
+      "title": "DIY 2023-2025 Kia Sportage Cabin Air Filter Replacement | Replace Kia Sportage Cabin Air Filter",
+      "channel": "",
+      "views": 0,
+      "duration_s": 101,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:41 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 97133L1000",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Cabin air filter, alternate",
+       "spec": "Kia 97133N9100",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "97133L1000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "8lrcMCbUxuw",
+      "title": "How To Replace 2023-2025 Kia Sportage / Kia K4 Windshield Wipers.",
+      "channel": "Rich Ideates",
+      "views": 61311,
+      "duration_s": 104,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:44 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "7BeHzQsv9qs",
+      "title": "How to Change a Car Battery | DIY Car Repairs | 2023 KIA SPORTAGE  @WrenchingRyan",
+      "channel": "Wrenching Ryan",
+      "views": 28781,
+      "duration_s": 228,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Hybrid and plug-in hybrid models also have a high-voltage pack. This card is for the 12V battery only."
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Kia 58101N9A11",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad kit, alternate",
+       "spec": "Kia 58101P0A11",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": "Two front pad numbers are listed. Match your old pads."
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "iCMI4fllUzc",
+      "title": "2023-2026 KIA SPORTAGE (NQ5) 2.5L (GDi) Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 2380,
+      "duration_s": 876,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": "Shown on the 2.5L gas engine.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, option 1 (4 needed)",
+       "spec": "Kia 1887508085",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, option 2",
+       "spec": "Kia 1887111070",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "1887508085 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Two plug numbers are listed. Match your engine before you buy. Hybrids may differ."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "The bulb type is not confirmed for this generation. Check your owner's manual first."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "cgUSiuYgZro",
+      "title": "KIA SPORTAGE 2.5L GDI 2023-2026 Oil Change Service -  POV - DYI @WrenchingRyan",
+      "channel": "Wrenching Ryan",
+      "views": 36022,
+      "duration_s": 731,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:11 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter service kit",
+       "spec": "Kia 263502S001",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "263502S001 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

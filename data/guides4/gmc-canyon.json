@@ -1,0 +1,1543 @@
+{
+ "model": "gmc-canyon",
+ "diy": {
+  "g1": {
+   "years": [
+    2004,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2004 GMC Canyon air filter 15202408",
+     "url": "https://www.gmpartsgiant.com/oem-2004-gmc-canyon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2012 GMC Canyon air filter 15942429",
+     "url": "https://www.gmpartsgiant.com/oem-2012-gmc-canyon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2004 GMC Canyon cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2004-gmc-canyon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2004 GMC Canyon spark plug 12681663",
+     "url": "https://www.gmpartsgiant.com/oem-2004-gmc-canyon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2012 GMC Canyon spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2012-gmc-canyon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2004 GMC Canyon oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2004-gmc-canyon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2012 GMC Canyon oil filter 19433934",
+     "url": "https://www.gmpartsgiant.com/oem-2012-gmc-canyon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2004 GMC Canyon headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2004-gmc-canyon-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: GMC Canyon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: GMC Canyon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Backyard Chevy: How to Replace Engine Air Filter Chevy Colorado & GMC Canyon 2003-2007",
+     "url": "https://www.youtube.com/watch?v=5lakmbzHySE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Adam Davenport: Installing an aftermarket cabin air filter in a 2004-2012 GMC Canyon or Chevy Colorado",
+     "url": "https://www.youtube.com/watch?v=qgZKQM9OP6g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Backyard Chevy: Chevy Colorado Front Brakes and Rotor Replacement 2004-2008 | How to Replace GMC Canyon Brakes",
+     "url": "https://www.youtube.com/watch?v=S23c1fH-7LA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": HOW TO REPLACE 2004-2012 CHEVY COLORADO & GMC CANYON SPARK PLUGS",
+     "url": "https://www.youtube.com/watch?v=CgYnjOjc6lM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Badland Industries: How to Change your Oil [04-12 Colorado and Canyon]",
+     "url": "https://www.youtube.com/watch?v=P0NzdCRLMMg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5lakmbzHySE",
+      "title": "How to Replace Engine Air Filter Chevy Colorado & GMC Canyon 2003-2007",
+      "channel": "Backyard Chevy",
+      "views": 11412,
+      "duration_s": 129,
+      "upload": null,
+      "match": "title says 2004-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:09 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2004-2006 (all engines)",
+       "spec": "GM 15202408",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter, 2007-2012 (2.9L, 3.7L, 5.3L)",
+       "spec": "GM 15942429",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15202408 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "qgZKQM9OP6g",
+      "title": "Installing an aftermarket cabin air filter in a 2004-2012 GMC Canyon or Chevy Colorado",
+      "channel": "Adam Davenport",
+      "views": 67205,
+      "duration_s": 445,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2005-2009)",
+       "spec": "18 in",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2004 and 2010-2012)",
+       "spec": "19 in",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 86",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "Group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "S23c1fH-7LA",
+      "title": "Chevy Colorado Front Brakes and Rotor Replacement 2004-2008 | How to Replace GMC Canyon Brakes",
+      "channel": "Backyard Chevy",
+      "views": 188987,
+      "duration_s": 963,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "CgYnjOjc6lM",
+      "title": "HOW TO REPLACE 2004-2012 CHEVY COLORADO & GMC CANYON SPARK PLUGS",
+      "channel": "",
+      "views": 0,
+      "duration_s": 779,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.8L, 2.9L, 3.5L, 3.7L), need 4 or 5",
+       "spec": "GM 12681663",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plug (5.3L V8), need 8",
+       "spec": "GM 19417055",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "12681663 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "P0NzdCRLMMg",
+      "title": "How to Change your Oil [04-12 Colorado and Canyon]",
+      "channel": "Badland Industries",
+      "views": 2422,
+      "duration_s": 810,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.8L and 2.9L 4-cyl)",
+       "spec": "GM 12731172",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (3.5L and 3.7L 5-cyl)",
+       "spec": "GM 12731179",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter (5.3L V8)",
+       "spec": "GM 19433934",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {
+    "T1": {
+     "title": "GMPartsGiant: 2015 GMC Canyon air filter 94775933",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-canyon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "GMPartsGiant: 2015 GMC Canyon cabin air filter 23135671",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-canyon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T5": {
+     "title": "GMPartsGiant: 2015 GMC Canyon spark plug 12680074",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-canyon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "GMPartsGiant: 2022 GMC Canyon spark plug 12646780",
+     "url": "https://www.gmpartsgiant.com/oem-2022-gmc-canyon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "GMPartsGiant: 2015 GMC Canyon headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-canyon-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "GMPartsGiant: 2015 GMC Canyon oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2015-gmc-canyon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T9": {
+     "title": "GMPartsGiant: 2022 GMC Canyon oil filter 55594651",
+     "url": "https://www.gmpartsgiant.com/oem-2022-gmc-canyon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T10": {
+     "title": "AutoPadre: GMC Canyon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "T11": {
+     "title": "AutoPadre: GMC Canyon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Fondupot's Garage: [HOW TO] Change the Engine Air Filter on a 2015-2022 Colorado / Canyon (Gas & Diesel) (EASY)",
+     "url": "https://www.youtube.com/watch?v=dsbvHrWURq4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Fondupot's Garage: [HOW TO] Replace your Cabin Air Filter on a 2015-2022 Colorado / Canyon (Easy)",
+     "url": "https://www.youtube.com/watch?v=PWIZU0hwQGU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Fondupot's Garage: [HOW TO] Replace Windshield Wiper Blades 2015+ Chevy Colorado/GMC Canyon (J-Hook & Top Lock)",
+     "url": "https://www.youtube.com/watch?v=QAFLJyBc9Ik",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": [HOW TO] Replace the battery on a 2015-2022 Chevy Colorado/GMC Canyon (Gas & Diesel)",
+     "url": "https://www.youtube.com/watch?v=EuUAoJwFq9o",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Wild Frontier Garage: How to Replace Front Brake Pads and Rotors 2015–2022 Chevy Colorado/GMC Canyon Detailed DIY Guide!",
+     "url": "https://www.youtube.com/watch?v=04GGdlpKOIw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Wild Frontier Garage: Replace Spark Plugs, Coils, & Remove Air Intake Manifold 2015-2022 2nd Gen Chevy Colorado GMC Canyon",
+     "url": "https://www.youtube.com/watch?v=eoToaHExYSQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Wild Frontier Garage: Easy Oil & Oil Filter Change 2015-2022 2nd Gen 2018 Chevy Colorado GMC Canyon 3.6L V6 Simple DIY",
+     "url": "https://www.youtube.com/watch?v=EV1kCk6ONsw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "dsbvHrWURq4",
+      "title": "[HOW TO] Change the Engine Air Filter on a 2015-2022 Colorado / Canyon (Gas & Diesel) (EASY)",
+      "channel": "Fondupot's Garage",
+      "views": 130904,
+      "duration_s": 284,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:44 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2.5L and 3.6L)",
+       "spec": "GM 94775933",
+       "src": [
+        "T1"
+       ]
+      },
+      {
+       "p": "Air filter (2.8L diesel)",
+       "spec": "GM 23353916",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "94775933 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "PWIZU0hwQGU",
+      "title": "[HOW TO] Replace your Cabin Air Filter on a 2015-2022 Colorado / Canyon (Easy)",
+      "channel": "Fondupot's Garage",
+      "views": 282765,
+      "duration_s": 185,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23135671",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "23135671 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "QAFLJyBc9Ik",
+      "title": "[HOW TO] Replace Windshield Wiper Blades 2015+ Chevy Colorado/GMC Canyon (J-Hook & Top Lock)",
+      "channel": "Fondupot's Garage",
+      "views": 23559,
+      "duration_s": 383,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:23 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "T11"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "T11"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "EuUAoJwFq9o",
+      "title": "[HOW TO] Replace the battery on a 2015-2022 Chevy Colorado/GMC Canyon (Gas & Diesel)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 503,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 3.6L gas)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "T10"
+       ]
+      },
+      {
+       "p": "Battery (2.8L diesel)",
+       "spec": "Group H8 (49)",
+       "src": [
+        "T10"
+       ]
+      }
+     ],
+     "ebay_q": "H6 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "04GGdlpKOIw",
+      "title": "How to Replace Front Brake Pads and Rotors 2015–2022 Chevy Colorado/GMC Canyon Detailed DIY Guide!",
+      "channel": "Wild Frontier Garage",
+      "views": 28661,
+      "duration_s": 1447,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 24:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "eoToaHExYSQ",
+      "title": "Replace Spark Plugs, Coils, & Remove Air Intake Manifold 2015-2022 2nd Gen Chevy Colorado GMC Canyon",
+      "channel": "Wild Frontier Garage",
+      "views": 81872,
+      "duration_s": 2337,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": "Shown on the 3.6L V6; the 2.5L is easier.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 38:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L), need 4",
+       "spec": "GM 12680074",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug (3.6L V6, 2015-2016), need 6",
+       "spec": "GM 12681660",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug (3.6L V6, 2017-2022), need 6",
+       "spec": "GM 12646780",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "12680074 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "T7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 13589425",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "EV1kCk6ONsw",
+      "title": "Easy Oil & Oil Filter Change 2015-2022 2nd Gen 2018 Chevy Colorado GMC Canyon 3.6L V6 Simple DIY",
+      "channel": "Wild Frontier Garage",
+      "views": 46451,
+      "duration_s": 396,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": "Shown on the 3.6L V6; other engines are similar.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:36 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "GM 25206377",
+       "src": [
+        "T8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L V6, 2015-2016)",
+       "spec": "GM 19542678",
+       "src": [
+        "T8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L V6, 2017-2022)",
+       "spec": "GM 55594651",
+       "src": [
+        "T9"
+       ]
+      },
+      {
+       "p": "Oil filter (2.8L diesel)",
+       "spec": "GM 12679114",
+       "src": [
+        "T9"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "U1": {
+     "title": "GMPartsGiant: 2023 GMC Canyon air filter 84848112",
+     "url": "https://www.gmpartsgiant.com/oem-2023-gmc-canyon-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U2": {
+     "title": "GMPartsGiant: 2023 GMC Canyon cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2023-gmc-canyon-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U3": {
+     "title": "GMPartsGiant: 2023 GMC Canyon spark plug 12688094",
+     "url": "https://www.gmpartsgiant.com/oem-2023-gmc-canyon-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U4": {
+     "title": "GMPartsGiant: 2023 GMC Canyon oil filter 19433936",
+     "url": "https://www.gmpartsgiant.com/oem-2023-gmc-canyon-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "U5": {
+     "title": "AutoPadre: GMC Canyon battery size",
+     "url": "https://www.autopadre.com/battery-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "U6": {
+     "title": "AutoPadre: GMC Canyon wiper size",
+     "url": "https://www.autopadre.com/wiper-size/gmc-canyon",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Driven276: 2023-2026 Chevy Colorado/ GMC Canyon Air Filter Change + MAF Sensor Cleaning | Maintenance Guide",
+     "url": "https://www.youtube.com/watch?v=3eiiI2oqQxs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "wisconsin Greg: How to change your cabin filter, 2023–2026 Chevy Colorado's and GMC Canyon's",
+     "url": "https://www.youtube.com/watch?v=yv8995LUzlo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Brandon Boarts: Changing Front Brakes on 2023+ Gmc Canyon Denali or AT4X and Colorado ZR2",
+     "url": "https://www.youtube.com/watch?v=zGggNch1io8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Top Line Automotive: Spark plugs 2024 gmc canyon 2.7 L3B",
+     "url": "https://www.youtube.com/watch?v=EZaqdzpz0VI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Jason Explains Things: Chevy Colorado / GMC Canyon Oil Change FULL SERVICE (2023 and UP)",
+     "url": "https://www.youtube.com/watch?v=NQu30h5im4g",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3eiiI2oqQxs",
+      "title": "2023-2026 Chevy Colorado/ GMC Canyon Air Filter Change + MAF Sensor Cleaning | Maintenance Guide",
+      "channel": "Driven276",
+      "views": 1923,
+      "duration_s": 1075,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "GM 84848112",
+       "src": [
+        "U1"
+       ]
+      }
+     ],
+     "ebay_q": "84848112 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "yv8995LUzlo",
+      "title": "How to change your cabin filter, 2023–2026 Chevy Colorado's and GMC Canyon's",
+      "channel": "wisconsin Greg",
+      "views": 1308,
+      "duration_s": 321,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:21 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "U2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "U6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2023-2024)",
+       "spec": "17 in",
+       "src": [
+        "U6"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2025)",
+       "spec": "18 in",
+       "src": [
+        "U6"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "U5"
+       ]
+      }
+     ],
+     "ebay_q": "H7 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zGggNch1io8",
+      "title": "Changing Front Brakes on 2023+ Gmc Canyon Denali or AT4X and Colorado ZR2",
+      "channel": "Brandon Boarts",
+      "views": 276,
+      "duration_s": 439,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:19 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "EZaqdzpz0VI",
+      "title": "Spark plugs 2024 gmc canyon 2.7 L3B",
+      "channel": "Top Line Automotive",
+      "views": 568,
+      "duration_s": 96,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:36 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, need 4",
+       "spec": "GM 12688094",
+       "src": [
+        "U3"
+       ]
+      }
+     ],
+     "ebay_q": "12688094 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "NQu30h5im4g",
+      "title": "Chevy Colorado / GMC Canyon Oil Change FULL SERVICE (2023 and UP)",
+      "channel": "Jason Explains Things",
+      "views": 69644,
+      "duration_s": 706,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.7L)",
+       "spec": "GM 19433936",
+       "src": [
+        "U4"
+       ]
+      }
+     ],
+     "ebay_q": "19433936 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type and LED vs halogen",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

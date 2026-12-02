@@ -1,0 +1,2126 @@
+{
+ "model": "toyota-tacoma",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2000 Tacoma air filter 17801-07020",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-tacoma-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2000 Tacoma battery 28800-0C010",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-tacoma-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2004 Tacoma brake pad 04465-04050",
+     "url": "https://www.toyotapartsdeal.com/oem-2004-toyota-tacoma-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2000 Tacoma spark plug 90919-01192",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-tacoma-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2000 Tacoma oil filter 90915-20003",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-tacoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Toyota Tacoma wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoFiles: Toyota Tacoma bulb sizes",
+     "url": "https://autofiles.com/bulb-size/toyota/tacoma/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 95-04 Toyota Tacoma 2.4L/2.7L",
+     "url": "https://www.youtube.com/watch?v=3xlS7a78Sq8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Replacement Toyota Tacoma 1995-2004",
+     "url": "https://www.youtube.com/watch?v=_T_DGGKEeK4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "2CarPros: How to Replace Battery Toyota Tacoma 2.4L 1995-2004 | EASY!",
+     "url": "https://www.youtube.com/watch?v=m2p4bgdZubM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to: 95-04 Toyota Tacoma Front Brake Rotor and Pad Replacement",
+     "url": "https://www.youtube.com/watch?v=g-RaHeDFVt0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "2CarPros: Spark Plug Replacement Toyota Tacoma 1995-2004",
+     "url": "https://www.youtube.com/watch?v=rU6uxV5dLoA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 01-04 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=WwSyjKVwl-k",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Toyota Tacoma 1995-2004",
+     "url": "https://www.youtube.com/watch?v=y1-axr13fyM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3xlS7a78Sq8",
+      "title": "How to Replace Engine Air Filter 95-04 Toyota Tacoma 2.4L/2.7L",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 24698,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-07020",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-07020 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_T_DGGKEeK4",
+      "title": "Windshield Wiper Replacement Toyota Tacoma 1995-2004",
+      "channel": "2CarPros",
+      "views": 48878,
+      "duration_s": 69,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:09 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "m2p4bgdZubM",
+      "title": "How to Replace Battery Toyota Tacoma 2.4L 1995-2004 | EASY!",
+      "channel": "2CarPros",
+      "views": 13135,
+      "duration_s": 461,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:41 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "JIS 55D23L (Toyota 28800-0C010)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "g-RaHeDFVt0",
+      "title": "How to: 95-04 Toyota Tacoma Front Brake Rotor and Pad Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 504,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-04050",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "rU6uxV5dLoA",
+      "title": "Spark Plug Replacement Toyota Tacoma 1995-2004",
+      "channel": "2CarPros",
+      "views": 115167,
+      "duration_s": 201,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:21 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Toyota 90919-01192",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01192 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "WwSyjKVwl-k",
+      "title": "How to Replace Headlight 01-04 Toyota Tacoma",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 254832,
+      "duration_s": 381,
+      "upload": null,
+      "match": "title says 2001-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:21 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003 (H4)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "y1-axr13fyM",
+      "title": "Oil Change & Filter Replacement Toyota Tacoma 1995-2004",
+      "channel": "2CarPros",
+      "views": 74522,
+      "duration_s": 198,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-20003 (now 90915-YZZD1)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20003 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug per engine",
+     "why": "catalog does not split by engine"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2005,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2005 Tacoma air filter 17801-0C040",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-tacoma-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2005 Tacoma cabin air filter 88508-01010",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-tacoma-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Toyota Tacoma wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Tacoma battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2005 Tacoma brake pad 04465-04080",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-tacoma-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2005 Tacoma spark plug 90919-01235",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-tacoma-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Toyota Tacoma bulb sizes",
+     "url": "https://autofiles.com/bulb-size/toyota/tacoma/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2005 Tacoma oil filter 90915-20004",
+     "url": "https://www.toyotapartsdeal.com/oem-2005-toyota-tacoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement Toyota Tacoma V6 2005-2015",
+     "url": "https://www.youtube.com/watch?v=P7iq_R2Tt88",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2005-2015 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=3JigWd4F62k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Blade Replacement Toyota Tacoma 2005-2015",
+     "url": "https://www.youtube.com/watch?v=oDr4lqrFj9o",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Christopher Hutton: 2012 Toyota Tacoma TRD Battery Change",
+     "url": "https://www.youtube.com/watch?v=CRoq0BaqnOw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2005-2015 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=3qxwFUVph8Q",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2005-2015 Toyota Tacoma 2.7L L4",
+     "url": "https://www.youtube.com/watch?v=3px2ohAkNPQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2005-15 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=q4tQ2yXtKrw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": Oil Change & Filter Replacement Toyota Tacoma V6 2005-2015",
+     "url": "https://www.youtube.com/watch?v=VucjMR7cmwQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "P7iq_R2Tt88",
+      "title": "Air Filter Replacement Toyota Tacoma V6 2005-2015",
+      "channel": "2CarPros",
+      "views": 80837,
+      "duration_s": 64,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:04 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0C040 (or 17801-0P010)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0C040 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "3JigWd4F62k",
+      "title": "How to Replace Cabin Air Filter 2005-2015 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 42722,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 88508-01010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "88508-01010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oDr4lqrFj9o",
+      "title": "Windshield Wiper Blade Replacement Toyota Tacoma 2005-2015",
+      "channel": "2CarPros",
+      "views": 103907,
+      "duration_s": 53,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:53 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CRoq0BaqnOw",
+      "title": "2012 Toyota Tacoma TRD Battery Change",
+      "channel": "Christopher Hutton",
+      "views": 3153,
+      "duration_s": 175,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (27F or 34R on some trucks)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "3qxwFUVph8Q",
+      "title": "How to Replace Front Brakes 2005-2015 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 92571,
+      "duration_s": 735,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-04080",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "3px2ohAkNPQ",
+      "title": "How to Replace Spark Plugs 2005-2015 Toyota Tacoma 2.7L L4",
+      "channel": "TRQ",
+      "views": 71780,
+      "duration_s": 497,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": "Shown on the 2.7L. The 4.0L V6 takes a different plug, so check your engine.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.7L",
+       "spec": "Toyota 90919-01235 (now 90919-01236)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01235 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "q4tQ2yXtKrw",
+      "title": "How to Replace Headlights 2005-15 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 183084,
+      "duration_s": 532,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:52 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003 (H4)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VucjMR7cmwQ",
+      "title": "Oil Change & Filter Replacement Toyota Tacoma V6 2005-2015",
+      "channel": "",
+      "views": 0,
+      "duration_s": 261,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:21 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-20004 (now 90915-YZZD3)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20004 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size per engine",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "4.0L V6 plug",
+     "why": "catalog does not split by engine"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2016,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2016 Tacoma air filter 17801-0P100",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-tacoma-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2016 Tacoma cabin air filter 88508-01010",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-tacoma-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Toyota Tacoma wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Tacoma battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2016 Tacoma brake pad 04465-04090",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-tacoma-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2016 Tacoma spark plug 90919-01263",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-tacoma-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Toyota Tacoma bulb sizes",
+     "url": "https://autofiles.com/bulb-size/toyota/tacoma/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2023 Tacoma oil filter 90915-20005",
+     "url": "https://www.toyotapartsdeal.com/oem-2023-toyota-tacoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "ToyotaPartsDeal: 2016 Tacoma oil filter 90915-20004",
+     "url": "https://www.toyotapartsdeal.com/oem-2016-toyota-tacoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Cars You Can Fix: Toyota Tacoma 2016-2023 Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=aajDTrbncP4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Front Cabin Air Filter 2016-2023 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=IMB-nkwASGE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade Set 2016-2023 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=sir0kw7uacU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to Replace Battery 2016-2023 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=ufvgghSDcI4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2016-2023 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=EKuw71LHi2k",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2016-2023 Toyota Tacoma 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=XG0tn0FwQVc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2016-2023 Toyota Tacoma",
+     "url": "https://www.youtube.com/watch?v=bk_kHOFr5WQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: How to Change Oil and Filter Toyota Tacoma V6 3.5L 2016-2023 | EASY!",
+     "url": "https://www.youtube.com/watch?v=bzfKsbvPBlg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "aajDTrbncP4",
+      "title": "Toyota Tacoma 2016-2023 Air Filter Replacement",
+      "channel": "Cars You Can Fix",
+      "views": 4624,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "IMB-nkwASGE",
+      "title": "How to Replace Front Cabin Air Filter 2016-2023 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 1438,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 88508-01010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "88508-01010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "sir0kw7uacU",
+      "title": "How to Replace Wiper Blade Set 2016-2023 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 4083,
+      "duration_s": 118,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:58 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ufvgghSDcI4",
+      "title": "How to Replace Battery 2016-2023 Toyota Tacoma",
+      "channel": "",
+      "views": 0,
+      "duration_s": 201,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:21 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (34R on some 2021-2023 trucks)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "EKuw71LHi2k",
+      "title": "How to Replace Front Brakes 2016-2023 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 6196,
+      "duration_s": 958,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:58 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-04090",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "XG0tn0FwQVc",
+      "title": "How to Replace Spark Plugs 2016-2023 Toyota Tacoma 3.5L V6",
+      "channel": "TRQ",
+      "views": 4627,
+      "duration_s": 959,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": "Shown on the 3.5L V6; the 2.7L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6",
+       "spec": "Toyota 90919-01263",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01263 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "bk_kHOFr5WQ",
+      "title": "How to Replace Low Beam Bulbs 2016-2023 Toyota Tacoma",
+      "channel": "TRQ",
+      "views": 1938,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11 (2016-2022)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "H9 (2016-2022)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have LED headlights with no bulb to swap."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bzfKsbvPBlg",
+      "title": "How to Change Oil and Filter Toyota Tacoma V6 3.5L 2016-2023 | EASY!",
+      "channel": "2CarPros",
+      "views": 124954,
+      "duration_s": 885,
+      "upload": null,
+      "match": "title says 2016-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-20004 (2016) or 90915-20005 (2023)",
+       "src": [
+        "S9",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20004 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "2023 bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma air filter 17801-0P051",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma cabin air filter 87139-0C010",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma wiper blade 85222-AK010",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Tacoma battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Tacoma wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-tacoma",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma brake pad 04465-02630",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma spark plug 90919-A1008",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2024 Tacoma oil filter 90915-10009",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-tacoma-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TDTVGarage: 2024-2026 Toyota Tacoma: Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=8cNiGr-wN0I",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Morozov Automotive: Toyota Tacoma (2024-2026): Cabin Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=Sx52vCiI0k8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cory's DIY Auto: 2024 Toyota Tacoma wiper blade change",
+     "url": "https://www.youtube.com/watch?v=Wmf8J-VW1hw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TacoTunes: 2024+ Toyota Tacoma Double Cab How to remove battery Non-Hybrid How to upgrade audio in your taco!",
+     "url": "https://www.youtube.com/watch?v=lpTX6E8ytxk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Team Oil Drop: DIY Front Brakes - 4th Gen Tacoma 6th Gen 4Runner",
+     "url": "https://www.youtube.com/watch?v=WMtpnquEvao",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": 2022-2025 TOYOTA TACOMA 2.4L (T24A-FTS) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=48B0x4eN040",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": Oil Change (and filter) - 2026 Toyota Tacoma, 2.4L (2024-2026)",
+     "url": "https://www.youtube.com/watch?v=XUZ0QkP0zkU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8cNiGr-wN0I",
+      "title": "2024-2026 Toyota Tacoma: Air Filter Replacement",
+      "channel": "TDTVGarage",
+      "views": 10393,
+      "duration_s": 64,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:04 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0P051",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Sx52vCiI0k8",
+      "title": "Toyota Tacoma (2024-2026): Cabin Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 8498,
+      "duration_s": 131,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:11 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-0C010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-0C010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Wmf8J-VW1hw",
+      "title": "2024 Toyota Tacoma wiper blade change",
+      "channel": "Cory's DIY Auto",
+      "views": 5209,
+      "duration_s": 101,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:41 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm), Toyota 85222-AK010",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm), Toyota 85212-AK010",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "lpTX6E8ytxk",
+      "title": "2024+ Toyota Tacoma Double Cab How to remove battery Non-Hybrid How to upgrade audio in your taco!",
+      "channel": "TacoTunes",
+      "views": 1103,
+      "duration_s": 64,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:04 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Hybrid trucks may use a different 12 volt battery. Check yours before buying."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "WMtpnquEvao",
+      "title": "DIY Front Brakes - 4th Gen Tacoma 6th Gen 4Runner",
+      "channel": "Team Oil Drop",
+      "views": 8648,
+      "duration_s": 316,
+      "upload": null,
+      "match": "title names the 4th gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-02630",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "48B0x4eN040",
+      "title": "2022-2025 TOYOTA TACOMA 2.4L (T24A-FTS) Replace Spark Plugs and Coils",
+      "channel": "",
+      "views": 0,
+      "duration_s": 482,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:02 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.4L turbo",
+       "spec": "Toyota 90919-A1008",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90919-A1008 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XUZ0QkP0zkU",
+      "title": "Oil Change (and filter) - 2026 Toyota Tacoma, 2.4L (2024-2026)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 390,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-10009 (now 90915-YZZN1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10009 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

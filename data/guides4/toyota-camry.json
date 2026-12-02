@@ -3824,13 +3824,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front brake pads",
-       "spec": "Part number not found in a written source; buy by VIN",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "toyota camry 2002-2006 front brake pads",
      "skip_if": "If you have never used jack stands or a torque wrench, or brakes feel soft, use a shop.",
      "note": null
@@ -3934,13 +3928,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Headlamp bulb",
-       "spec": "Bulb type not found in a written source; check your owner's manual or old bulb",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "toyota camry 2002-2006 headlight bulb",
      "skip_if": "If the lens is foggy or cracked or the new bulb keeps failing, a shop should check the lamp or wiring.",
      "note": "No written source loaded for bulb type or part number."
@@ -4071,6 +4059,16 @@
      "job": "wiper-blades",
      "fact": "lengths",
      "why": "parts page gives unlabeled dimensions (about 20-21 in) with no stated length; kept dropped"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads",
+     "why": "no source"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "Headlamp bulb",
+     "why": "no source"
     }
    ],
    "review": {
@@ -4313,12 +4311,7 @@
       30
      ],
      "basis": "V4: the video runs about 5.5 minutes. Our rating; no tool list available.",
-     "risk": {
-      "level": "medium",
-      "what": "Hooking the terminals up backwards, or losing radio and clock memory",
-      "how_bad": "Wrong polarity can damage electronics (our rating, not from the video)",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [
@@ -5896,12 +5889,7 @@
       15
      ],
      "basis": "V1: the video does it in under 2 minutes; steps are unplug 3 connectors, release 2 clips, swap the filter.",
-     "risk": {
-      "level": "low",
-      "what": "Cover clips not seated or connectors left unplugged (our rating)",
-      "how_bad": "Unfiltered air or a check-engine light; redo it",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "No tools named in the video description (3 connectors, 2 clips)",
@@ -5933,12 +5921,7 @@
       15
      ],
      "basis": "V2: the video does it in about 3.5 minutes; filter sits behind the glovebox.",
-     "risk": {
-      "level": "low",
-      "what": "Forcing the glovebox or access panel and snapping a clip (our rating)",
-      "how_bad": "A cheap plastic clip",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "No tools named; access panel behind the glovebox",
@@ -5970,12 +5953,7 @@
       10
      ],
      "basis": "V3: the video does it in 60 seconds.",
-     "risk": {
-      "level": "low",
-      "what": "Letting the wiper arm snap back onto the glass (our rating)",
-      "how_bad": "A cracked windshield",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "No tools shown (a 1-minute video)",
@@ -5999,12 +5977,7 @@
       60
      ],
      "basis": "No sourced time; OUR rating for a hybrid 12V swap.",
-     "risk": {
-      "level": "medium",
-      "what": "Disconnecting the 12V on a hybrid in the wrong order or without a memory saver",
-      "how_bad": "Warning lights or a shop reset",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],
@@ -6045,12 +6018,7 @@
       120
      ],
      "basis": "No sourced time; OUR rating for a 4-cyl plug job.",
-     "risk": {
-      "level": "medium",
-      "what": "Cross-threading or over-tightening a plug",
-      "how_bad": "A damaged head or a misfire",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],
@@ -6114,12 +6082,7 @@
       60
      ],
      "basis": "V5: the video is about 8 minutes; the rest is OUR rating for an oil change.",
-     "risk": {
-      "level": "medium",
-      "what": "A double gasket or a loose drain plug (our rating)",
-      "how_bad": "An oil leak that can damage the engine",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "Basic hand tools (video description); drain pan and filter wrench not confirmed",

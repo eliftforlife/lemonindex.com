@@ -1,0 +1,1542 @@
+{
+ "model": "dodge-durango",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2000 Durango air filter 53004383AC",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-durango-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2000 Durango wiper blade WBF00021AB",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-durango-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2000 Durango battery VU01205",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-durango-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2000 Durango headlight bulb L0009007QL",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-durango-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2000 Durango oil filter 5281090AB",
+     "url": "https://www.moparpartsgiant.com/oem-2000-dodge-durango-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 98-03 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=z9DAkQW-ORU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: How to replace the wiper blades on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=ZCCamIY0LPM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to remove and replace the battery on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=GlmMs77psyI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: How to replace the front brake pads on a Dodge Dakota (2000 - 2004) / Dodge Durango (20)0 - 2003)",
+     "url": "https://www.youtube.com/watch?v=dJViahNd1oQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the spark plugs",
+     "url": "https://www.youtube.com/watch?v=vqlHlbSGISc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the headlights - Haynes Ma",
+     "url": "https://www.youtube.com/watch?v=mlYMYwKmz3c",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Haynes Manuals: How to change the oil on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+     "url": "https://www.youtube.com/watch?v=9XyFifW-b0c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "z9DAkQW-ORU",
+      "title": "How to Replace Air Filter 98-03 Dodge Durango",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 61563,
+      "duration_s": 115,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "Mopar 53004383AC",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "53004383AC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZCCamIY0LPM",
+      "title": "How to replace the wiper blades on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 17181,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front wiper blade",
+       "spec": "Mopar WBF00021AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GlmMs77psyI",
+      "title": "How to remove and replace the battery on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 22609,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Mopar VU01205",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "dJViahNd1oQ",
+      "title": "How to replace the front brake pads on a Dodge Dakota (2000 - 2004) / Dodge Durango (20)0 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 57583,
+      "duration_s": 296,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:56 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "vqlHlbSGISc",
+      "title": "Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the spark plugs",
+      "channel": "Haynes Manuals",
+      "views": 88701,
+      "duration_s": 415,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mlYMYwKmz3c",
+      "title": "Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003) - How to replace the headlights - Haynes Ma",
+      "channel": "",
+      "views": 0,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (2000-2003)",
+       "spec": "9007",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9007 bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9XyFifW-b0c",
+      "title": "How to change the oil on a Dodge Dakota (2000 - 2004) / Dodge Durango (2000 - 2003)",
+      "channel": "Haynes Manuals",
+      "views": 54310,
+      "duration_s": 281,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.9L, 4.7L, 5.2L, 5.9L)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "5281090AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2004,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2008 Durango air filter 53032527AB",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-durango-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2004 Durango wiper blades 5135561AA 5135560AA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-durango-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2008 Durango rear wiper blade 5135584AD",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-durango-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2004 Durango battery BB065850AA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-durango-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2004 Durango headlight bulb L0009006",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-durango-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2008 Durango oil filter 4884899AC",
+     "url": "https://www.moparpartsgiant.com/oem-2008-dodge-durango-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2004 Durango oil filter 4781452AA",
+     "url": "https://www.moparpartsgiant.com/oem-2004-dodge-durango-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 04-09 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=CTmPZv3j1K4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Dirt Road Auto Repair: Battery Replacement Dodge Durango 3.7 4.7 5.7 04 05 06 07 08 09 2004 2005 2006 2007 2008 2009",
+     "url": "https://www.youtube.com/watch?v=fNbJM33gp84",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Front Brakes 04-09 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=zV2hs7uadfA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2004-2009 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=impOTkgNz6Y",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2004-2009 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=AGefbk1Z2AI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirt Road Auto Repair: How To Change Oil Dodge Durango 5.7 Hemi v8 04 05 06 07 08 09 2004 2005 2006 2007 2008 2009",
+     "url": "https://www.youtube.com/watch?v=9yzSEEwIjVk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "CTmPZv3j1K4",
+      "title": "How To Replace Engine Air Filter 04-09 Dodge Durango",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 29387,
+      "duration_s": 104,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:44 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L, 4.7L, 5.7L)",
+       "spec": "Mopar 68678268AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68678268AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Mopar 5135561AA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Mopar 5135560AA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 5135584AD",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "fNbJM33gp84",
+      "title": "Battery Replacement Dodge Durango 3.7 4.7 5.7 04 05 06 07 08 09 2004 2005 2006 2007 2008 2009",
+      "channel": "Dirt Road Auto Repair",
+      "views": 4185,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.7L, 4.7L, 5.7L)",
+       "spec": "Mopar BB65F121AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zV2hs7uadfA",
+      "title": "How To Replace Front Brakes 04-09 Dodge Durango",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 200757,
+      "duration_s": 691,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:31 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "impOTkgNz6Y",
+      "title": "How to Replace Spark Plugs 2004-2009 Dodge Durango",
+      "channel": "TRQ",
+      "views": 34217,
+      "duration_s": 483,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:03 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "AGefbk1Z2AI",
+      "title": "How to Replace Headlights 2004-2009 Dodge Durango",
+      "channel": "TRQ",
+      "views": 45011,
+      "duration_s": 459,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:39 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "9006",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9006 bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9yzSEEwIjVk",
+      "title": "How To Change Oil Dodge Durango 5.7 Hemi v8 04 05 06 07 08 09 2004 2005 2006 2007 2008 2009",
+      "channel": "Dirt Road Auto Repair",
+      "views": 10829,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2004-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L)",
+       "spec": "Mopar 4781452BF",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (4.7L and 5.7L)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "4781452BF oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2011,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2011 Durango air filter 4861756AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2011 Durango cabin air filter 68079487AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2011 Durango wiper blades 68079859AA 68079858AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2025 Durango wiper blades 68194931AB 68194930AB",
+     "url": "https://www.moparpartsgiant.com/oem-2025-dodge-durango-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2011 Durango battery BBAH7800AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2011 Durango HID bulb 4865941AC",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2011 Durango oil filter 68079744AD",
+     "url": "https://www.moparpartsgiant.com/oem-2011-dodge-durango-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2025 Durango oil filter 68646398AA",
+     "url": "https://www.moparpartsgiant.com/oem-2025-dodge-durango-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2011-2025 Dodge Durango Air Filter Replacement | How To Replace Dodge Durango Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=125rt_xfPDQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": DIY 2011-2025 Dodge Durango Cabin Air Filter Replacement | How To Replace Durango Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=dndFhYhYOAg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2011-2025 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=UGJ1njxB-gs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2011-2023 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=SsdXx112eOw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2011-2025 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=o3kg9ISbnP4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2026 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=U37s391EnH8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2011-2027 Dodge Durango",
+     "url": "https://www.youtube.com/watch?v=J5Vb1ZaUPbc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "My life in the pits: Dodge Durango V6 oil change 2011-2026",
+     "url": "https://www.youtube.com/watch?v=DWP5Xn3V1Cc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "125rt_xfPDQ",
+      "title": "DIY 2011-2025 Dodge Durango Air Filter Replacement | How To Replace Dodge Durango Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 3571,
+      "duration_s": 243,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L, 5.7L, 6.4L)",
+       "spec": "Mopar 68646404AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68646404AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dndFhYhYOAg",
+      "title": "DIY 2011-2025 Dodge Durango Cabin Air Filter Replacement | How To Replace Durango Cabin Air Filter",
+      "channel": "",
+      "views": 0,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68606182AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68606182AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "UGJ1njxB-gs",
+      "title": "How to Replace Front Wiper Blades 2011-2025 Dodge Durango",
+      "channel": "TRQ",
+      "views": 10903,
+      "duration_s": 92,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:32 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (before 2025)",
+       "spec": "Mopar 68079859AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (before 2025)",
+       "spec": "Mopar 68079858AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2025)",
+       "spec": "Mopar 68194931AB",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2025)",
+       "spec": "Mopar 68194930AB",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 68079869AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "SsdXx112eOw",
+      "title": "How to Replace Battery 2011-2023 Dodge Durango",
+      "channel": "TRQ",
+      "views": 12427,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.6L, 5.7L)",
+       "spec": "Mopar BBH7A001AA",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "o3kg9ISbnP4",
+      "title": "How to Replace Front Brakes 2011-2025 Dodge Durango",
+      "channel": "TRQ",
+      "views": 62717,
+      "duration_s": 752,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:32 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "U37s391EnH8",
+      "title": "How to Replace Spark Plugs 2011-2026 Dodge Durango",
+      "channel": "TRQ",
+      "views": 10989,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "J5Vb1ZaUPbc",
+      "title": "How to Replace Headlights 2011-2027 Dodge Durango",
+      "channel": "TRQ",
+      "views": 21103,
+      "duration_s": 475,
+      "upload": null,
+      "match": "title says 2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:55 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb (2011-2013 trims with HID)",
+       "spec": "Mopar 4865941AC",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some 2011-2013 trims use an HID bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DWP5Xn3V1Cc",
+      "title": "Dodge Durango V6 oil change 2011-2026",
+      "channel": "My life in the pits",
+      "views": 3950,
+      "duration_s": 612,
+      "upload": null,
+      "match": "title says 2011-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L, before 2025)",
+       "spec": "Mopar 68079744AD",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L, before 2025)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (2025)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "68079744AD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 5
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

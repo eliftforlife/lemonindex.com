@@ -1,0 +1,2373 @@
+{
+ "model": "bmw-x5",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2000 X5 air filter 13721736675",
+     "url": "https://www.bmwpartsdeal.com/oem-2000-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2000 X5 cabin filter 64312218428",
+     "url": "https://www.bmwpartsdeal.com/oem-2000-bmw-x5-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2000 X5 spark plugs 12120037607",
+     "url": "https://www.bmwpartsdeal.com/oem-2000-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2000 X5 oil filter 11427510717",
+     "url": "https://www.bmwpartsdeal.com/oem-2000-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2006 X5 oil filter 11427512300",
+     "url": "https://www.bmwpartsdeal.com/oem-2006-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: BMW X5 battery group by year",
+     "url": "https://www.autopadre.com/battery-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: BMW X5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "BMWPartsDeal: 2006 X5 air filter 13721702908",
+     "url": "https://www.bmwpartsdeal.com/oem-2006-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "BMWPartsDeal: 2007 X5 spark plugs 12122158252",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: Air Filter Replacement BMW X5 2000-2006",
+     "url": "https://www.youtube.com/watch?v=3fzdNgDpmpo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "2CarPros: Air Cabin Filter Replacement BMW X5 2000-2006",
+     "url": "https://www.youtube.com/watch?v=IWpDHSVGT6g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2000-2006 BMW X5",
+     "url": "https://www.youtube.com/watch?v=7zAN3Rx26E4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2000-2006 BMW X5",
+     "url": "https://www.youtube.com/watch?v=a2gpH4QKnsA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2000-2006 BMW X5",
+     "url": "https://www.youtube.com/watch?v=K5tlB022tK8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2000-2006 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=mab69sSAwYE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "BMW Repair Guide: BMW Xenon Headlight Bulb Replacement - 2000-2006 X5 (E53)",
+     "url": "https://www.youtube.com/watch?v=qrFdV72WHvc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2000-2006 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=k3jKmSCBYc4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3fzdNgDpmpo",
+      "title": "Air Filter Replacement BMW X5 2000-2006",
+      "channel": "2CarPros",
+      "views": 23179,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (4.4i / 4.6is V8, 2000-2006)",
+       "spec": "BMW 13721736675",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (3.0i, 2006; also listed for 4.8is)",
+       "spec": "BMW 13721702908",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "13721736675 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "The dealer lists the 4.8is under both filters, and 2001-2005 3.0i sixes may differ. Check your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "IWpDHSVGT6g",
+      "title": "Air Cabin Filter Replacement BMW X5 2000-2006",
+      "channel": "2CarPros",
+      "views": 20696,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin filter",
+       "spec": "BMW 64312218428",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64312218428 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7zAN3Rx26E4",
+      "title": "How to Replace Front Wiper Blades 2000-2006 BMW X5",
+      "channel": "TRQ",
+      "views": 1985,
+      "duration_s": 59,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:59 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "a2gpH4QKnsA",
+      "title": "How to Replace Battery 2000-2006 BMW X5",
+      "channel": "TRQ",
+      "views": 16425,
+      "duration_s": 312,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "K5tlB022tK8",
+      "title": "How to Replace Front Brakes 2000-2006 BMW X5",
+      "channel": "TRQ",
+      "views": 4675,
+      "duration_s": 487,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mab69sSAwYE",
+      "title": "How to Replace Spark Plugs 2000-2006 BMW X5 3.0L L6",
+      "channel": "TRQ",
+      "views": 4634,
+      "duration_s": 394,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (3.0i, 4.4i, 4.6is, 2000-2006)",
+       "spec": "BMW 12120037607",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (4.8is V8)",
+       "spec": "BMW 12122158252",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "12120037607 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plug number changes by engine and year. Check your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "qrFdV72WHvc",
+      "title": "BMW Xenon Headlight Bulb Replacement - 2000-2006 X5 (E53)",
+      "channel": "BMW Repair Guide",
+      "views": 89876,
+      "duration_s": 348,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:48 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "k3jKmSCBYc4",
+      "title": "How to Change Oil 2000-2006 BMW X5 3.0L L6",
+      "channel": "",
+      "views": 0,
+      "duration_s": 365,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:05 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (4.4i / 4.6is V8, 2000)",
+       "spec": "BMW 11427510717",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter element (3.0i, 2006)",
+       "spec": "BMW 11427512300",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter element (4.4i / 4.8is V8, 2006)",
+       "spec": "BMW 11427511161",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "11427510717 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Filter changes by engine. Check your engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog pack"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2007 X5 air filter 13717548888",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2013 X5 air filter 13717571355",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2007 X5 cabin filter 64319194098",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2007 X5 spark plugs 12120037663",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2013 X5 spark plugs 12120037582",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "BMWPartsDeal: 2007 X5 oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "BMWPartsDeal: 2013 X5 oil filter 11427583220",
+     "url": "https://www.bmwpartsdeal.com/oem-2013-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: BMW X5 battery group by year",
+     "url": "https://www.autopadre.com/battery-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: BMW X5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "BMWPartsDeal: 2007 X5 wiper blades 61627161029",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "BMWPartsDeal: 2007 X5 headlight bulb 63217217509",
+     "url": "https://www.bmwpartsdeal.com/oem-2007-bmw-x5-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Engine Air Filter 2007-2013 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=8mpQ4KI99qc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filters 2007-2013 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=wGpAukDf_vI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2007-2013 BMW X5",
+     "url": "https://www.youtube.com/watch?v=wSB8xS_D_Jw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2007-2013 BMW X5",
+     "url": "https://www.youtube.com/watch?v=vw-JTT3YaWE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2007-2013 BMW X5",
+     "url": "https://www.youtube.com/watch?v=SE-BIanQQec",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2007-2013 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=IBdq4aVakcI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Motors, Megabytes, & Mods: How To Change a BMW X5 Headlight Bulb (E70 2007-2013)",
+     "url": "https://www.youtube.com/watch?v=bPeVE4mf-oA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2007-2013 BMW X5 3.0L L6",
+     "url": "https://www.youtube.com/watch?v=KhSniIh3rig",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8mpQ4KI99qc",
+      "title": "How to Replace Engine Air Filter 2007-2013 BMW X5 3.0L L6",
+      "channel": "TRQ",
+      "views": 4429,
+      "duration_s": 105,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:45 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2007-2010 6-cyl)",
+       "spec": "BMW 13717548888",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2011-2013 6-cyl)",
+       "spec": "BMW 13717571355",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive48i V8, 2007-2010, one per side)",
+       "spec": "BMW 13717548897 and 13717548898",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive50i V8, 2011-2013, one per side)",
+       "spec": "BMW 13717577457 and 13717577458",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive35d diesel)",
+       "spec": "BMW 13717798342",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13717548888 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Pick the row that matches your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wGpAukDf_vI",
+      "title": "How to Replace Cabin Filters 2007-2013 BMW X5 3.0L L6",
+      "channel": "TRQ",
+      "views": 6982,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin filter",
+       "spec": "BMW 64319194098",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "64319194098 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "wSB8xS_D_Jw",
+      "title": "How to Replace Front Wiper Blades 2007-2013 BMW X5",
+      "channel": "TRQ",
+      "views": 8431,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm), 22 in on 2007",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "BMW 61627161029",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "vw-JTT3YaWE",
+      "title": "How to Replace Battery 2007-2013 BMW X5",
+      "channel": "TRQ",
+      "views": 11947,
+      "duration_s": 369,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:09 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H8 (49); some 2011-2013 use H6 (48) or H9 (95R)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The battery is in the trunk floor. A new one must be registered to the car with a BMW scan tool."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "SE-BIanQQec",
+      "title": "How to Replace Front Brakes 2007-2013 BMW X5",
+      "channel": "TRQ",
+      "views": 11278,
+      "duration_s": 831,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "IBdq4aVakcI",
+      "title": "How to Replace Spark Plugs 2007-2013 BMW X5 3.0L L6",
+      "channel": "TRQ",
+      "views": 7054,
+      "duration_s": 802,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:22 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (3.0si / xDrive30i, to 12/2009)",
+       "spec": "BMW 12122158253",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.0si / xDrive30i, from 12/2009)",
+       "spec": "BMW 12120037663",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive48i V8)",
+       "spec": "BMW 12122158252",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive35i, 2013)",
+       "spec": "BMW 12120037582",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive50i V8, 2013)",
+       "spec": "BMW 12120037580",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "12122158253 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 35d diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "bPeVE4mf-oA",
+      "title": "How To Change a BMW X5 Headlight Bulb (E70 2007-2013)",
+      "channel": "Motors, Megabytes, & Mods",
+      "views": 637647,
+      "duration_s": 166,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:46 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "BMW 63217217509",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Check whether you have halogen or xenon headlights before ordering."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "KhSniIh3rig",
+      "title": "How to Change Oil 2007-2013 BMW X5 3.0L L6",
+      "channel": "",
+      "views": 0,
+      "duration_s": 380,
+      "upload": null,
+      "match": "title says 2007-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:20 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (3.0L six)",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive50i V8, 2013)",
+       "spec": "BMW 11427583220",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive48i V8, 2007-2010)",
+       "spec": "BMW 11427542021",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive35d diesel)",
+       "spec": "BMW 11427788460",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Filter changes by engine. Check your engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog pack"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 30,
+    "removed": 0,
+    "fixed": 5
+   }
+  },
+  "g3": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2014 X5 air filter 13717571355",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2014 X5 cabin filter 64319194098",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2014 X5 spark plugs 12120037582",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2014 X5 oil filter 11427953129",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2014 X5 oil filter 11427583220",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: BMW X5 battery group by year",
+     "url": "https://www.autopadre.com/battery-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: BMW X5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "BMWPartsDeal: 2014 X5 wiper blades 61610039697",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "BMWPartsDeal: 2014 X5 headlight bulb 63217217509",
+     "url": "https://www.bmwpartsdeal.com/oem-2014-bmw-x5-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "BMWPartsDeal: 2018 X5 air filter 13718626739",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "BMWPartsDeal: 2018 X5 spark plugs 12120039664",
+     "url": "https://www.bmwpartsdeal.com/oem-2018-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Pete's Pit: 2017 X5 xdrive 35i engine air filter",
+     "url": "https://www.youtube.com/watch?v=PFnxpHWvcTY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": BMW X5 Cabin Air Filter Replacement DIY (2014-2018 BMW F15 X5, F16 X6)",
+     "url": "https://www.youtube.com/watch?v=zQSKtZ-5Y8A",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: BMW X5 Windshield Wiper Blade Replacement DIY (2014-2018 BMW F15 X5 & BMW F16 X6)",
+     "url": "https://www.youtube.com/watch?v=NA4izNOsIRQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": BMW X5 (F15) 2014-2018 Battery Replacement 🔋 | 95Ah AGM Battery Install & Registration (DIY)",
+     "url": "https://www.youtube.com/watch?v=Di4ovTHCVzY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "UNDERGROUND ENGINEERING: BMW X5 Front Brake Pad & Rotor Replacement (2013-2018)",
+     "url": "https://www.youtube.com/watch?v=lO6WBpA_c6A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "DIY Yud: HOW TO CHANGE SPARKPLUGS ON A BMW X5 2014-2018 AT HOME",
+     "url": "https://www.youtube.com/watch?v=lAHG8pWs-dY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Gerard Burke: How To Change A HID Headlight Bulb - BMW X5 F15",
+     "url": "https://www.youtube.com/watch?v=aCNQW4zGJFM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: BMW X5 Oil Change DIY (2014-2018 BMW F15 X5, BMW F16 X6)",
+     "url": "https://www.youtube.com/watch?v=ob8WOMfFsV4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "PFnxpHWvcTY",
+      "title": "2017 X5 xdrive 35i engine air filter",
+      "channel": "Pete's Pit",
+      "views": 3069,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (35i six)",
+       "spec": "BMW 13717571355",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive35d diesel)",
+       "spec": "BMW 13718518111",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive50i V8)",
+       "spec": "BMW 13717638566",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (xDrive40e plug-in hybrid)",
+       "spec": "BMW 13718626739",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "13717571355 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Pick the row that matches your engine."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "zQSKtZ-5Y8A",
+      "title": "BMW X5 Cabin Air Filter Replacement DIY (2014-2018 BMW F15 X5, F16 X6)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin filter",
+       "spec": "BMW 64319194098",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64319194098 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "NA4izNOsIRQ",
+      "title": "BMW X5 Windshield Wiper Blade Replacement DIY (2014-2018 BMW F15 X5 & BMW F16 X6)",
+      "channel": "FCP Euro",
+      "views": 63390,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Di4ovTHCVzY",
+      "title": "BMW X5 (F15) 2014-2018 Battery Replacement 🔋 | 95Ah AGM Battery Install & Registration (DIY)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 355,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:55 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H8 (49) or H9 (95R)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The battery is in the trunk. A new one must be registered to the car with a BMW scan tool."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "lO6WBpA_c6A",
+      "title": "BMW X5 Front Brake Pad & Rotor Replacement (2013-2018)",
+      "channel": "UNDERGROUND ENGINEERING",
+      "views": 6370,
+      "duration_s": 1516,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "lAHG8pWs-dY",
+      "title": "HOW TO CHANGE SPARKPLUGS ON A BMW X5 2014-2018 AT HOME",
+      "channel": "DIY Yud",
+      "views": 5981,
+      "duration_s": 1080,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:00 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (35i)",
+       "spec": "BMW 12120037582",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive50i V8)",
+       "spec": "BMW 12120040581",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive40e plug-in hybrid)",
+       "spec": "BMW 12120039664",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "12120037582 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 35d diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "aCNQW4zGJFM",
+      "title": "How To Change A HID Headlight Bulb - BMW X5 F15",
+      "channel": "Gerard Burke",
+      "views": 8488,
+      "duration_s": 432,
+      "upload": null,
+      "match": "title names the f15"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:12 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "BMW 63217217509",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Check your headlight type first. LED headlights have no bulb to change."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ob8WOMfFsV4",
+      "title": "BMW X5 Oil Change DIY (2014-2018 BMW F15 X5, BMW F16 X6)",
+      "channel": "FCP Euro",
+      "views": 190262,
+      "duration_s": 965,
+      "upload": null,
+      "match": "title says 2014-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:05 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (35i and 40e)",
+       "spec": "BMW 11427953129",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive50i V8)",
+       "spec": "BMW 11427583220",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive35d diesel)",
+       "spec": "BMW 11428507683",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "11427953129 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog pack"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 28,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "BMWPartsDeal: 2019 X5 air filter 13718577170",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-x5-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "BMWPartsDeal: 2019 X5 cabin filter 64116996208",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-x5-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "BMWPartsDeal: 2019 X5 spark plugs 12122455258",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "BMWPartsDeal: 2019 X5 oil filter 11427583220",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-x5-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "BMWPartsDeal: 2019 X5 wiper blades 61619466377",
+     "url": "https://www.bmwpartsdeal.com/oem-2019-bmw-x5-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: BMW X5 battery group by year",
+     "url": "https://www.autopadre.com/battery-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: BMW X5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/bmw-x5",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "BMWPartsDeal: 2025 X5 spark plugs 12120057704",
+     "url": "https://www.bmwpartsdeal.com/oem-2025-bmw-x5-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Mike Life: Dealership Wanted $500 To Install This! 2019-2023 BMW X5 G05 Air Filter Install",
+     "url": "https://www.youtube.com/watch?v=4wqmM6wKCQ0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: BMW Cabin Air Filter Replacement DIY (2016-2026 BMW CLAR Platform, G05 X5, G06 X6, And More!)",
+     "url": "https://www.youtube.com/watch?v=oRcQI1-wSdA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: How to replace windshield wipers on a 2022 BMW X5",
+     "url": "https://www.youtube.com/watch?v=alvpstBUhxs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Eroad Car Battery Replacement: Before Replacing the Battery on your 2019-2026 BMW X5, Watch this video.",
+     "url": "https://www.youtube.com/watch?v=tFaf5OIwZYY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: BMW X5 Front Brake Pad & Rotor Replacement DIY (2019-2026 BMW G05 X5, G06 X6)",
+     "url": "https://www.youtube.com/watch?v=C_6U91gdMWk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": BMW X5 Ignition Coil & Spark Plug Replacement DIY (2019-2020 BMW G05 X5, G06 X6, G07 X7, N63TU3)",
+     "url": "https://www.youtube.com/watch?v=NKIgy30IZN4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Swift Developments: BMW X5 Oil Change DIY (2019+ G05 30d)",
+     "url": "https://www.youtube.com/watch?v=bBBbC0s2w6g",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "4wqmM6wKCQ0",
+      "title": "Dealership Wanted $500 To Install This! 2019-2023 BMW X5 G05 Air Filter Install",
+      "channel": "Mike Life",
+      "views": 13610,
+      "duration_s": 524,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:44 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2019, xDrive40i)",
+       "spec": "BMW 13718577170",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "13718577170 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "The xDrive50i V8 uses two filters, one per side (13718613250 and 13718613251)."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "oRcQI1-wSdA",
+      "title": "BMW Cabin Air Filter Replacement DIY (2016-2026 BMW CLAR Platform, G05 X5, G06 X6, And More!)",
+      "channel": "FCP Euro",
+      "views": 32168,
+      "duration_s": 472,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin filter (2019)",
+       "spec": "BMW 64116996208 (now 64115A1BDB6)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "64116996208 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "alvpstBUhxs",
+      "title": "How to replace windshield wipers on a 2022 BMW X5",
+      "channel": "Acura Atlas",
+      "views": 6044,
+      "duration_s": 211,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:31 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade set (2019)",
+       "spec": "BMW 61619466377",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "tFaf5OIwZYY",
+      "title": "Before Replacing the Battery on your 2019-2026 BMW X5, Watch this video.",
+      "channel": "Eroad Car Battery Replacement",
+      "views": 6704,
+      "duration_s": 402,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H8 (49), some 2020+ use H7 (94R)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The battery must be registered to the car with a BMW scan tool."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "C_6U91gdMWk",
+      "title": "BMW X5 Front Brake Pad & Rotor Replacement DIY (2019-2026 BMW G05 X5, G06 X6)",
+      "channel": "FCP Euro",
+      "views": 43031,
+      "duration_s": 1012,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:52 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "NKIgy30IZN4",
+      "title": "BMW X5 Ignition Coil & Spark Plug Replacement DIY (2019-2020 BMW G05 X5, G06 X6, G07 X7, N63TU3)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 1159,
+      "upload": null,
+      "match": "title says 2019-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:19 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (xDrive40i)",
+       "spec": "BMW 12122455258",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (xDrive50i / M50i V8, 2019-2023)",
+       "spec": "BMW 12120050948",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Spark plugs (V8, 2024-2025)",
+       "spec": "BMW 12120057704",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12122455258 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Coils come out first. Plug-in hybrids may differ. Check your engine."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bBBbC0s2w6g",
+      "title": "BMW X5 Oil Change DIY (2019+ G05 30d)",
+      "channel": "Swift Developments",
+      "views": 27000,
+      "duration_s": 1038,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element (xDrive40i)",
+       "spec": "BMW 11428583898 (now 11425B95014)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Oil filter element (xDrive50i / M50i V8)",
+       "spec": "BMW 11427583220",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "11428583898 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "not in catalog pack"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

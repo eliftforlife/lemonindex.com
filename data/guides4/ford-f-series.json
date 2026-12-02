@@ -1,0 +1,1501 @@
+{
+ "model": "ford-f-series",
+ "diy": {
+  "g10": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Ford F-150 battery group sizes",
+     "url": "http://autofiles.com/battery-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: Ford F-150 headlight bulb sizes",
+     "url": "http://autofiles.com/bulb-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford F-150 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/ford-f-150",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Ford F-150 spark plugs",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Ford F-150 oil filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Ford F-150 air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: Ford F-150 cabin air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-cabin_air_filter.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.2L, 4.6L, 5.4L)",
+       "spec": "Ford F5OZ-9601-BA",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford F65Z-19N619-AB (replaces -AA)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "F65Z-19N619-AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (5.4L V8)",
+       "spec": "Ford AGSF-22F-M1",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-22F-M1 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "9007",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.6L and 5.4L V8)",
+       "spec": "Ford F1AZ-6731-BD",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (4.2L V6)",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plugs for the 4.2L and 4.6L",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g11": {
+   "years": [
+    2004,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Ford F-150 battery group sizes",
+     "url": "http://autofiles.com/battery-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: Ford F-150 headlight bulb sizes",
+     "url": "http://autofiles.com/bulb-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford F-150 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/ford-f-150",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Ford F-150 spark plugs",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Ford F-150 oil filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Ford F-150 air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-air_filter.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.2L, 4.6L, 5.4L 2V)",
+       "spec": "Ford F5OZ-9601-BA",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Engine air filter (5.4L 3V)",
+       "spec": "Ford 4L3Z-9601-BA",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2004-2007)",
+       "spec": "20 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2004-2007)",
+       "spec": "20 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2008)",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2008)",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65 (59 also fits the V8s)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (5.4L V8)",
+       "spec": "Ford PZT-14F",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (4.6L V8)",
+       "spec": "Ford AGSF-32P-MF4",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "PZT-14F spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H13",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.6L and 5.4L V8)",
+       "spec": "Ford F1AZ-6731-BD",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Oil filter (4.2L V6)",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plugs for the 4.2L",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g12": {
+   "years": [
+    2009,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Ford F-150 battery group sizes",
+     "url": "http://autofiles.com/battery-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: Ford F-150 headlight bulb sizes",
+     "url": "http://autofiles.com/bulb-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford F-150 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/ford-f-150",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Ford F-150 spark plugs",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Ford F-150 oil filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Ford F-150 air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Ford 2011 F-150 owners manual: Motorcraft part numbers",
+     "url": "https://www.manualsdir.com/manuals/602142/ford-2011-f-150-v2.html?page=410",
+     "kind": "reference"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2010-2014, all engines)",
+       "spec": "Ford 7C3Z-9601-A (Motorcraft FA-1883)",
+       "src": [
+        "S6",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 65",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (3.7L V6)",
+       "spec": "Ford CYFS-12F-5",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (5.0L V8)",
+       "spec": "Ford CYFS-12F-1",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (6.2L V8)",
+       "spec": "Ford CYFS-12-FP",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.5L EcoBoost, 2013-2014)",
+       "spec": "Ford CYFS-12-YT3",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.5L EcoBoost, 2011-2012)",
+       "spec": "Ford CYFS-12-Y3",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12F-5 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H13",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "2013-2014 trucks with HID headlights use a D3S bulb instead, which is a shop job."
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L, 3.5L EcoBoost, 5.0L)",
+       "spec": "Ford AA5Z-6714-A (Motorcraft FL-500S)",
+       "src": [
+        "S5",
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (4.6L, 5.4L, 6.2L)",
+       "spec": "Ford F1AZ-6731-BD (Motorcraft FL-820S)",
+       "src": [
+        "S5",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "5.4L and 4.6L plugs for 2009-2010",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g13": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Ford F-150 battery group sizes",
+     "url": "http://autofiles.com/battery-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: Ford F-150 headlight bulb sizes",
+     "url": "http://autofiles.com/bulb-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford F-150 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/ford-f-150",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Ford F-150 spark plugs",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Ford F-150 oil filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Ford F-150 air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: Ford F-150 cabin air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-cabin_air_filter.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7C3Z-9601-A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford KL3Z-19N619-AA",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "KL3Z-19N619-AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.5L EcoBoost, 5.0L V8)",
+       "spec": "Group H6 or H7 AGM, depending on year (check your old battery)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (3.3L V6)",
+       "spec": "Group H6 AGM",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (3.0L diesel)",
+       "spec": "Group H8 AGM",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.7L EcoBoost)",
+       "spec": "Ford CYFS-092-YPT",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.3L V6)",
+       "spec": "Ford CYFS-12F-5",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (3.5L EcoBoost, 2017-2019)",
+       "spec": "Ford CYFS-12Y-PCT",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Spark plugs (5.0L V8, 2018-2019)",
+       "spec": "Ford CYFS-O92-FT",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-092-YPT spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter cartridge (2.7L, 3.3L, 3.5L, 5.0L, 3.0L diesel)",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "KU2Z-6731-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Cartridge element that sits in a housing on the engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2015-2017 5.0L and 3.5L EcoBoost plug numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g14": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: Ford F-150 battery group sizes",
+     "url": "http://autofiles.com/battery-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: Ford F-150 headlight bulb sizes",
+     "url": "http://autofiles.com/bulb-size/ford/f-150/",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford F-150 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/ford-f-150",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "FordPartsGiant: Ford F-150 spark plugs",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: Ford F-150 oil filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: Ford F-150 air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: Ford F-150 cabin air filters",
+     "url": "https://www.fordpartsgiant.com/oem-ford-f_150-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Al Mach: 2023 F Series engine air filter replacement",
+     "url": "https://www.youtube.com/watch?v=DeuHoiPqInA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Al Mach: 2023 F series cabin air filter replacement",
+     "url": "https://www.youtube.com/watch?v=hcvDFFuqo_I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "DeuHoiPqInA",
+      "title": "2023 F Series engine air filter replacement",
+      "channel": "Al Mach",
+      "views": 579,
+      "duration_s": 238,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": "Shown on a 2023 truck.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2021-2022, all engines)",
+       "spec": "Ford 7C3Z-9601-A",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Engine air filter (2023 and later: 2.7L, 5.0L)",
+       "spec": "Ford FR3Z-9601-B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "7C3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hcvDFFuqo_I",
+      "title": "2023 F series cabin air filter replacement",
+      "channel": "Al Mach",
+      "views": 6243,
+      "duration_s": 202,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:22 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford KL3Z-19N619-AA",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Cabin air filter, odor and particle type",
+       "spec": "Ford MU2Z-19N619-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "KL3Z-19N619-AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.3L, 3.5L EcoBoost, 5.0L, 2021-2022)",
+       "spec": "Group H7 AGM",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery (3.0L diesel, 2021)",
+       "spec": "Group H8 AGM",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (gas and hybrid engines)",
+       "spec": "Ford DYFS-12Y-PT",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "DYFS-12Y-PT spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas and hybrid engines only. Not for the Lightning EV or the diesel."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (2021-2022)",
+       "spec": "H11",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter cartridge (2.7L, 3.3L, 3.5L, 5.0L, 3.0L diesel)",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "KU2Z-6731-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Cartridge element in a housing. Not for the Lightning EV, which has no engine oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad part number",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "hybrid and 2023+ group size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb for 2023+",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

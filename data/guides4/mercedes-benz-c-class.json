@@ -1,0 +1,1382 @@
+{
+ "model": "mercedes-benz-c-class",
+ "diy": {
+  "g2": {
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Mercedes-Benz C230 battery size",
+     "url": "https://www.autopadre.com/battery-size/mercedes-benz-c-230",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to Replace the air filter on the Mercedes-Benz C-Class 2000 to 2007",
+     "url": "https://www.youtube.com/watch?v=a2BGZnLqtKI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Pelican Parts: Mercedes-Benz W203 C-Class Cabin Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=Nis3cnoC0ls",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "2CarPros: Windshield Wiper Replacement Mercedes Benz C Class 2001-2007",
+     "url": "https://www.youtube.com/watch?v=AEvR6qVm3yI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Mercedes C Class W203 Battery Replacement: EASY DIY No Dealer! (02-07 C230, C240, C320)",
+     "url": "https://www.youtube.com/watch?v=RVuC7OXldSY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "fupabox: How to..Mercedes w203 c-class 2001-2007 front brake rotors and pads replacement",
+     "url": "https://www.youtube.com/watch?v=z16Yd1kGwHo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "2CarPros: Spark Plug Replacement Mercedes Benz C230 2001-2007",
+     "url": "https://www.youtube.com/watch?v=a6e8vSLmNx4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "World Mechanics: Mercedes w203 Headlight Removal and Replacement  C160 C180 C200 C230 C240 C270 C320",
+     "url": "https://www.youtube.com/watch?v=Y6vUW7ajwRw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "World Mechanics: How to Change Oil & Filter on Mercedes-Benz C-Class (W203) 2001-2007",
+     "url": "https://www.youtube.com/watch?v=4Bi2-DZ_GEQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "a2BGZnLqtKI",
+      "title": "How to Replace the air filter on the Mercedes-Benz C-Class 2000 to 2007",
+      "channel": "Haynes Manuals",
+      "views": 7209,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Nis3cnoC0ls",
+      "title": "Mercedes-Benz W203 C-Class Cabin Filter Replacement",
+      "channel": "Pelican Parts",
+      "views": 30300,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title names the w203"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "AEvR6qVm3yI",
+      "title": "Windshield Wiper Replacement Mercedes Benz C Class 2001-2007",
+      "channel": "2CarPros",
+      "views": 107582,
+      "duration_s": 129,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:09 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "RVuC7OXldSY",
+      "title": "Mercedes C Class W203 Battery Replacement: EASY DIY No Dealer! (02-07 C230, C240, C320)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 501,
+      "upload": null,
+      "match": "title says 2002-2007"
+     },
+     "video_note": "Shown on the 2002-2007 C230, C240 and C320.",
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:21 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (C230, 2002-2007)",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "z16Yd1kGwHo",
+      "title": "How to..Mercedes w203 c-class 2001-2007 front brake rotors and pads replacement",
+      "channel": "fupabox",
+      "views": 2409,
+      "duration_s": 1607,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 26:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "a6e8vSLmNx4",
+      "title": "Spark Plug Replacement Mercedes Benz C230 2001-2007",
+      "channel": "2CarPros",
+      "views": 117915,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Y6vUW7ajwRw",
+      "title": "Mercedes w203 Headlight Removal and Replacement  C160 C180 C200 C230 C240 C270 C320",
+      "channel": "World Mechanics",
+      "views": 420280,
+      "duration_s": 108,
+      "upload": null,
+      "match": "title names the w203"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:48 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "4Bi2-DZ_GEQ",
+      "title": "How to Change Oil & Filter on Mercedes-Benz C-Class (W203) 2001-2007",
+      "channel": "World Mechanics",
+      "views": 1162,
+      "duration_s": 578,
+      "upload": null,
+      "match": "title says 2001-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:38 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, plug, wiper, bulb part numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2008,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Mercedes-Benz C300 battery size",
+     "url": "https://www.autopadre.com/battery-size/mercedes-benz-c-300",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Mercedes-Benz C-Class wiper size",
+     "url": "https://www.autopadre.com/wiper-size/mercedes-benz-c-class",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=KGMUK1beEKQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=H3qP1GAiHAY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=T9X7Tf20T7Y",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to Replace Battery 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=Fyq_xEc73AA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=KRaL91Vd7X4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=8eDJV-Olnfo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Low Beam Bulbs 2008-2014 Mercedes-Benz C300",
+     "url": "https://www.youtube.com/watch?v=RwPIkMU6fsQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement 2008-2014 Mercedes-Benz C300 3.0L",
+     "url": "https://www.youtube.com/watch?v=aNvfRHuZTFY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "KGMUK1beEKQ",
+      "title": "How to Replace Air Filter 2008-2014 Mercedes-Benz C300",
+      "channel": "TRQ",
+      "views": 4751,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "H3qP1GAiHAY",
+      "title": "How to Replace Cabin Filter 2008-2014 Mercedes-Benz C300",
+      "channel": "TRQ",
+      "views": 9312,
+      "duration_s": 324,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "T9X7Tf20T7Y",
+      "title": "How to Replace Wiper Blades 2008-2014 Mercedes-Benz C300",
+      "channel": "TRQ",
+      "views": 6294,
+      "duration_s": 139,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:19 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Fyq_xEc73AA",
+      "title": "How to Replace Battery 2008-2014 Mercedes-Benz C300",
+      "channel": "",
+      "views": 0,
+      "duration_s": 294,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:54 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (C300, 2008-2012)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some 2012 cars have an optional trunk AGM battery (Group H8), so check yours."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KRaL91Vd7X4",
+      "title": "How to Replace Front Brakes 2008-2014 Mercedes-Benz C300",
+      "channel": "TRQ",
+      "views": 9938,
+      "duration_s": 981,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:21 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "8eDJV-Olnfo",
+      "title": "How to Replace Spark Plugs 2008-2014 Mercedes-Benz C300",
+      "channel": "TRQ",
+      "views": 12539,
+      "duration_s": 401,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:41 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "RwPIkMU6fsQ",
+      "title": "How to Replace Low Beam Bulbs 2008-2014 Mercedes-Benz C300",
+      "channel": "",
+      "views": 0,
+      "duration_s": 112,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:52 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "aNvfRHuZTFY",
+      "title": "Oil Change & Filter Replacement 2008-2014 Mercedes-Benz C300 3.0L",
+      "channel": "2CarPros",
+      "views": 537490,
+      "duration_s": 393,
+      "upload": null,
+      "match": "title says 2008-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, plug, bulb part numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2015,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Mercedes-Benz C300 battery size",
+     "url": "https://www.autopadre.com/battery-size/mercedes-benz-c-300",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Mercedes-Benz C-Class wiper size",
+     "url": "https://www.autopadre.com/wiper-size/mercedes-benz-c-class",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: Mercedes-Benz C300 Engine Air Filter Replacement DIY (W205 Mercedes-Benz M274 engine)",
+     "url": "https://www.youtube.com/watch?v=68pP9ybljfg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Undercar Experts: Mercedes-Benz C300 Cabin Air Filter Replacement ( 2015 2016 2017 2018 2019 2020 2021 2022 )",
+     "url": "https://www.youtube.com/watch?v=Tz2pxQcerOw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "MyMerc: Replace Wiper blades on 2015 Mercedes Benz C300 W205",
+     "url": "https://www.youtube.com/watch?v=Nh_j3xlhc1I",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FCP Euro: Mercedes-Benz W205 C300 Battery Replacement DIY (2012-2018 C250 & C350)",
+     "url": "https://www.youtube.com/watch?v=d_zcfRgyXAM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Mercedes-Benz W205 C300 Front Brake Replacement (2015-2018 W205 C300)",
+     "url": "https://www.youtube.com/watch?v=bbOHNiiCsWI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "FCP Euro: Mercedes-Benz C300 Spark Plug & Ignition Coil Replacement DIY (2015-2021 Mercedes W205, M274 Engine)",
+     "url": "https://www.youtube.com/watch?v=Nx7V7_ZCJFU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: 2015-2018 Mercedes C-Class, E-Class, GLC- Oil Change + Service Indicator Reset M274 (W205,W213,W253)",
+     "url": "https://www.youtube.com/watch?v=Jixk-njWpo4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "68pP9ybljfg",
+      "title": "Mercedes-Benz C300 Engine Air Filter Replacement DIY (W205 Mercedes-Benz M274 engine)",
+      "channel": "FCP Euro",
+      "views": 80202,
+      "duration_s": 326,
+      "upload": null,
+      "match": "title names the w205"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Tz2pxQcerOw",
+      "title": "Mercedes-Benz C300 Cabin Air Filter Replacement ( 2015 2016 2017 2018 2019 2020 2021 2022 )",
+      "channel": "Undercar Experts",
+      "views": 149813,
+      "duration_s": 147,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:27 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Nh_j3xlhc1I",
+      "title": "Replace Wiper blades on 2015 Mercedes Benz C300 W205",
+      "channel": "MyMerc",
+      "views": 197999,
+      "duration_s": 50,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:50 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2016-2017)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2016-2017)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "d_zcfRgyXAM",
+      "title": "Mercedes-Benz W205 C300 Battery Replacement DIY (2012-2018 C250 & C350)",
+      "channel": "FCP Euro",
+      "views": 311398,
+      "duration_s": 582,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (C300, 2016-2018)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "bbOHNiiCsWI",
+      "title": "Mercedes-Benz W205 C300 Front Brake Replacement (2015-2018 W205 C300)",
+      "channel": "FCP Euro",
+      "views": 106436,
+      "duration_s": 1116,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Nx7V7_ZCJFU",
+      "title": "Mercedes-Benz C300 Spark Plug & Ignition Coil Replacement DIY (2015-2021 Mercedes W205, M274 Engine)",
+      "channel": "FCP Euro",
+      "views": 114957,
+      "duration_s": 686,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:26 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Jixk-njWpo4",
+      "title": "2015-2018 Mercedes C-Class, E-Class, GLC- Oil Change + Service Indicator Reset M274 (W205,W213,W253)",
+      "channel": "FCP Euro",
+      "views": 196147,
+      "duration_s": 991,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:31 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, plug part numbers; 2015 wiper size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

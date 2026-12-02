@@ -1,0 +1,1006 @@
+{
+ "model": "volkswagen-tiguan",
+ "diy": {
+  "g1": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volkswagen Tiguan battery size",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-tiguan",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volkswagen Tiguan wiper size",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-tiguan",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "YOUCANIC: 2009-2016 Volkswagen Tiguan - Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=VIwuyaOAVNI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2009-2017 Volkswagen Tiguan",
+     "url": "https://www.youtube.com/watch?v=7xJ9NG3rmvM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2009-2016 Volkswagen Tiguan - Front Windshield Wiper Blade Replacement",
+     "url": "https://www.youtube.com/watch?v=M4xBuQAKTPo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2009-2016 Volkswagen Tiguan - Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=zsKnU66vSBE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2009-2016 Volkswagen Tiguan - Front Brake Pads and Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=SU7C9xVOUyw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2009-2016 2.0L Volkswagen Tiguan - Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=dD7s0ORkK5o",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "How It's Fixed: DIY 2009-2017 Volkswagen Tiguan Headlight Bulb Replacement | How To Replace Volkswagen Tiguan Bulbs",
+     "url": "https://www.youtube.com/watch?v=ysKGdTq1Hs0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2009-2017 Volkswagen Tiguan",
+     "url": "https://www.youtube.com/watch?v=-yqnYUCemC0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VIwuyaOAVNI",
+      "title": "2009-2016 Volkswagen Tiguan - Engine Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 24984,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "7xJ9NG3rmvM",
+      "title": "How to Replace Cabin Air Filter 2009-2017 Volkswagen Tiguan",
+      "channel": "TRQ",
+      "views": 57674,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "M4xBuQAKTPo",
+      "title": "2009-2016 Volkswagen Tiguan - Front Windshield Wiper Blade Replacement",
+      "channel": "YOUCANIC",
+      "views": 8934,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2011-2016)",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2011-2016)",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2017, standard trim)",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2017, standard trim)",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2017, standard trim)",
+       "spec": "15 in (380 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "zsKnU66vSBE",
+      "title": "2009-2016 Volkswagen Tiguan - Battery Replacement",
+      "channel": "YOUCANIC",
+      "views": 65812,
+      "duration_s": 209,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size",
+       "spec": "H6 (group 48) or H5 (group 47), 2017 also H7 (94R); match your old battery",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "SU7C9xVOUyw",
+      "title": "2009-2016 Volkswagen Tiguan - Front Brake Pads and Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 33423,
+      "duration_s": 684,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "dD7s0ORkK5o",
+      "title": "2009-2016 2.0L Volkswagen Tiguan - Spark Plugs Replacement",
+      "channel": "YOUCANIC",
+      "views": 62890,
+      "duration_s": 417,
+      "upload": null,
+      "match": "title says 2011-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:57 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ysKGdTq1Hs0",
+      "title": "DIY 2009-2017 Volkswagen Tiguan Headlight Bulb Replacement | How To Replace Volkswagen Tiguan Bulbs",
+      "channel": "How It's Fixed",
+      "views": 104441,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "-yqnYUCemC0",
+      "title": "How to Change Oil 2009-2017 Volkswagen Tiguan",
+      "channel": "",
+      "views": 0,
+      "duration_s": 535,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found for this engine"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "source blocked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g2": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S3": {
+     "title": "AutoPadre: Volkswagen Tiguan battery size",
+     "url": "https://www.autopadre.com/battery-size/volkswagen-tiguan",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Volkswagen Tiguan wiper size",
+     "url": "https://www.autopadre.com/wiper-size/volkswagen-tiguan",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "How It's Fixed: DIY 2018-2024 Volkswagen Tiguan Air Filter Replacement | How To Replace Tiguan Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=pJ3jImEv-bI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "How It's Fixed: DIY 2018-2024 Volkswagen Tiguan Cabin Air Filter Replacement | How To Replace Tiguan Air Filter",
+     "url": "https://www.youtube.com/watch?v=JuJxw_P_FKI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Crew Volkswagen: How to Monday - 2021 Volkswagen Tiguan Wiper Blades",
+     "url": "https://www.youtube.com/watch?v=V93f99H8_QY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "MB Performance: How to change the battery on a 2021 VW Tiguan.",
+     "url": "https://www.youtube.com/watch?v=OD7C59DP25s",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Volkswagen Tiguan Front Brake Pad & Rotor Replacement DIY (2018-2021 VW Tiguan R-Line)",
+     "url": "https://www.youtube.com/watch?v=LzxsfZ7t91A",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "In The Garage DIY: 2018-22 VW Tiguan MQB | Spark Plug DIY",
+     "url": "https://www.youtube.com/watch?v=DAM5kNBd2Ec",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: 2018 - 2021 Volkswagen Tiguan Oil Change & Service Indicator Reset (MQB - GTI,Jetta,Golf,Gen3 TSI)",
+     "url": "https://www.youtube.com/watch?v=dCiqVzLAzdY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pJ3jImEv-bI",
+      "title": "DIY 2018-2024 Volkswagen Tiguan Air Filter Replacement | How To Replace Tiguan Engine Air Filter",
+      "channel": "How It's Fixed",
+      "views": 33594,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "JuJxw_P_FKI",
+      "title": "DIY 2018-2024 Volkswagen Tiguan Cabin Air Filter Replacement | How To Replace Tiguan Air Filter",
+      "channel": "How It's Fixed",
+      "views": 26707,
+      "duration_s": 161,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:41 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "V93f99H8_QY",
+      "title": "How to Monday - 2021 Volkswagen Tiguan Wiper Blades",
+      "channel": "Crew Volkswagen",
+      "views": 42397,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2019-2023)",
+       "spec": "15 in (380 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "OD7C59DP25s",
+      "title": "How to change the battery on a 2021 VW Tiguan.",
+      "channel": "MB Performance",
+      "views": 29467,
+      "duration_s": 605,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:05 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery group size",
+       "spec": "H6 (group 48), H5 (47), H4 or H7 (94R); match your old battery",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LzxsfZ7t91A",
+      "title": "Volkswagen Tiguan Front Brake Pad & Rotor Replacement DIY (2018-2021 VW Tiguan R-Line)",
+      "channel": "FCP Euro",
+      "views": 210793,
+      "duration_s": 829,
+      "upload": null,
+      "match": "title says 2018-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:49 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DAM5kNBd2Ec",
+      "title": "2018-22 VW Tiguan MQB | Spark Plug DIY",
+      "channel": "In The Garage DIY",
+      "views": 135510,
+      "duration_s": 616,
+      "upload": null,
+      "match": "title says 2018-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:16 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "dCiqVzLAzdY",
+      "title": "2018 - 2021 Volkswagen Tiguan Oil Change & Service Indicator Reset (MQB - GTI,Jetta,Golf,Gen3 TSI)",
+      "channel": "FCP Euro",
+      "views": 257472,
+      "duration_s": 835,
+      "upload": null,
+      "match": "title says 2018-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "source blocked"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "source blocked"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "source blocked"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "source blocked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 6,
+    "removed": 5,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

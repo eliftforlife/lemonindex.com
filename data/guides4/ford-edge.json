@@ -1,0 +1,1184 @@
+{
+ "model": "ford-edge",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2007 Edge air filter 7T4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-edge-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2007 Edge cabin air filter 7T4Z-19N619-B",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-edge-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2007 Edge wiper blade 7T4Z-17528-C",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-edge-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2014 Edge battery BXT-59",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-edge-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2007 Edge spark plug AYFS-22F-M",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-edge-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2014 Edge spark plug CYFS-12Y-2",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-edge-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2007 Edge oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2007-ford-edge-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2014 Edge oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-edge-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Autofiles: Ford Edge bulb size",
+     "url": "https://www.autofiles.com/bulb-size/ford/edge/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Haynes Manuals: How to Replace the air filter Ford Edge 2007 - 2014",
+     "url": "https://www.youtube.com/watch?v=N8M2MzL7CZw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "2CarPros: Cabin Air Filter Replacement Ford Edge 2006-2014",
+     "url": "https://www.youtube.com/watch?v=nb3b5C8GvJU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to Replace Wiper Blades 2007-2014 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=M6Y5QJLFTao",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery Ford Edge 2007 - 2014",
+     "url": "https://www.youtube.com/watch?v=XJa1akHk230",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2007-2014 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=LKHwsEgp138",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: How to Replace the spark plugs Ford Edge 2007 - 2014",
+     "url": "https://www.youtube.com/watch?v=oGMREMydO3c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace the headlight bulbs Ford Edge 2007 - 2014",
+     "url": "https://www.youtube.com/watch?v=Ed-piMZ8tSc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2007-2014 Ford Edge 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=F_mkUXnkfyg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "N8M2MzL7CZw",
+      "title": "How to Replace the air filter Ford Edge 2007 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 4616,
+      "duration_s": 114,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:54 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 7T4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "nb3b5C8GvJU",
+      "title": "Cabin Air Filter Replacement Ford Edge 2006-2014",
+      "channel": "2CarPros",
+      "views": 26387,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford 7T4Z-19N619-B",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "7T4Z-19N619-B cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "M6Y5QJLFTao",
+      "title": "How to Replace Wiper Blades 2007-2014 Ford Edge",
+      "channel": "",
+      "views": 0,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford 7T4Z-17528-BCA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford 7T4Z-17528-CA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "XJa1akHk230",
+      "title": "How to Replace the battery Ford Edge 2007 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 40808,
+      "duration_s": 216,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:36 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2014 (Ford list)",
+       "spec": "Ford BXT-59",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 59 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Battery size changes by year and engine. Check the label on your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "LKHwsEgp138",
+      "title": "How to Replace Front Brakes 2007-2014 Ford Edge",
+      "channel": "",
+      "views": 0,
+      "duration_s": 903,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "oGMREMydO3c",
+      "title": "How to Replace the spark plugs Ford Edge 2007 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 56642,
+      "duration_s": 298,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:58 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (2007)",
+       "spec": "Motorcraft AYFS-22F-MX",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2014 3.5L and 3.7L V6",
+       "spec": "Motorcraft CYFS-12Y-T6",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2014 2.0L EcoBoost",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AYFS-22F-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Check the plug number for your engine and year in the owner's manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Ed-piMZ8tSc",
+      "title": "How to Replace the headlight bulbs Ford Edge 2007 - 2014",
+      "channel": "Haynes Manuals",
+      "views": 49042,
+      "duration_s": 101,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2007-2010",
+       "spec": "H11",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some 2011-2014 cars have HID headlights, where the bulb is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "F_mkUXnkfyg",
+      "title": "How to Change Oil 2007-2014 Ford Edge 3.5L V6",
+      "channel": "",
+      "views": 0,
+      "duration_s": 431,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:11 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2007 3.5L",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 2014 3.5L and 3.7L",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter kit (element and gasket), 2014 2.0L EcoBoost",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size by engine",
+     "why": "sources disagree"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 26,
+    "removed": 0,
+    "fixed": 4
+   }
+  },
+  "g2": {
+   "years": [
+    2015,
+    2024
+   ],
+   "sources": {
+    "T1": {
+     "title": "FordPartsGiant: 2015 Edge air filter DS7Z-9601-D",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "FordPartsGiant: 2024 Edge cabin air filter DG9Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-edge-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "FordPartsGiant: 2015 Edge wiper blade FT4Z-17528-B",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "T4": {
+     "title": "FordPartsGiant: 2015 Edge battery BXT-90T5-590",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "T5": {
+     "title": "FordPartsGiant: 2015 Edge spark plug CYFS-12F-5",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "FordPartsGiant: 2015 Edge headlight bulb 7L7Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "FordPartsGiant: 2015 Edge oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "Autofiles: Ford Edge battery size",
+     "url": "https://www.autofiles.com/battery-size/ford/edge/",
+     "kind": "reference"
+    },
+    "T9": {
+     "title": "FordPartsGiant: 2015 Edge cabin air filter DG9Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-edge-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=okyhadIilK4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=u-jtT4mlq0E",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Windshield Wiper Blades 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=Kl1fiadHWHk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=0vpuY22Gdcc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=iG_ic9xK0Wk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2015-2024 Ford Edge",
+     "url": "https://www.youtube.com/watch?v=D9zuuGhsf3s",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Paul79UF: 2015 To 2024 Ford Edge How To Change Headlight Bulbs With Part Numbers - Quick & Easy",
+     "url": "https://www.youtube.com/watch?v=_GzpzSFjtFk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2015-2024 Ford Edge 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=Q4aqvhmhfOs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "okyhadIilK4",
+      "title": "How to Replace Air Filter 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 1437,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford DS7Z-9601-D",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "DS7Z-9601-D engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "u-jtT4mlq0E",
+      "title": "How to Replace Cabin Filter 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 2226,
+      "duration_s": 178,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:58 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2015",
+       "spec": "Ford DG9Z-19N619-A",
+       "src": [
+        "T9"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2024",
+       "spec": "Ford DG9Z-19N619-AA",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "DG9Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Kl1fiadHWHk",
+      "title": "How to Replace Windshield Wiper Blades 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 1888,
+      "duration_s": 114,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Ford FT4Z-17528-BA, 28 in (711 mm)",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Ford FT4Z-17528-CA",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "0vpuY22Gdcc",
+      "title": "How to Replace Battery 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 6675,
+      "duration_s": 404,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:44 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, gas engines",
+       "spec": "Ford BXT-90T5-590 (group 90/T5)",
+       "src": [
+        "T4",
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "Group 90 T5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "iG_ic9xK0Wk",
+      "title": "How to Replace Front Brakes 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 10813,
+      "duration_s": 587,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "D9zuuGhsf3s",
+      "title": "How to Replace Spark Plugs 2015-2024 Ford Edge",
+      "channel": "TRQ",
+      "views": 5745,
+      "duration_s": 372,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:12 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L EcoBoost",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.7L V6",
+       "spec": "Motorcraft CYFS-12Y-RT3",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L V6",
+       "spec": "Motorcraft CYFS-12Y-T6",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-PCTX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plugs differ by engine. Check your engine in the owner's manual."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "_GzpzSFjtFk",
+      "title": "2015 To 2024 Ford Edge How To Change Headlight Bulbs With Part Numbers - Quick & Easy",
+      "channel": "Paul79UF",
+      "views": 4969,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "HID headlight bulb",
+       "spec": "Ford 7L7Z-13N021-A",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many Edges have HID or LED headlights. This is often a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Q4aqvhmhfOs",
+      "title": "How to Change Oil 2015-2024 Ford Edge 2.0L L4",
+      "channel": "",
+      "views": 0,
+      "duration_s": 378,
+      "upload": null,
+      "match": "title says 2015-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6",
+       "spec": "Ford AA5Z-6714-A",
+       "src": [
+        "T7"
+       ]
+      },
+      {
+       "p": "Oil filter kit (element and gasket), 2.0L EcoBoost",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "T7"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.7L V6",
+       "spec": "Ford KU2Z-6731-A",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "AGM vs standard by trim",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

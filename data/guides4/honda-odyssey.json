@@ -1,0 +1,1927 @@
+{
+ "model": "honda-odyssey",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2000 Odyssey air filter 17220-P8F-A00",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2004 Odyssey air filter 17220-P8F-A10",
+     "url": "https://www.hondapartsnow.com/oem-2004-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2000 Odyssey cabin filter 80290-S0X-A02",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2000 Odyssey wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2000 Odyssey battery 31500-S0X-A02",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2000 Odyssey front pads 45022-S0X-406",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2000 Odyssey spark plug 98079-5514N",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2000 Odyssey headlight bulb",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2000 Odyssey oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2000-honda-odyssey-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 99-04 Honda Odyssey",
+     "url": "https://www.youtube.com/watch?v=J_1LzU9bLWE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 99-04 Honda Odyssey",
+     "url": "https://www.youtube.com/watch?v=LgTB1qnooyM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Ratto's World: How to install windshield wipers for the Honda Odyssey  2003",
+     "url": "https://www.youtube.com/watch?v=RlmrXU89O-Y",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Replace Spark Plug 99-04 Honda Odyssey",
+     "url": "https://www.youtube.com/watch?v=kHvIVzeU3U0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": Honda Odyssey Headlight Bulb Replacement - How to Install Headlight & Bulb Honda Odyssey 1999 - 2004",
+     "url": "https://www.youtube.com/watch?v=6whIMCI-GFc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Moetoe Scooter: How To Change Oil on a Honda Odyssey 99-05 Plus Changing Engine Air Filter: Auto 11",
+     "url": "https://www.youtube.com/watch?v=ZapJkYD0Ahc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "J_1LzU9bLWE",
+      "title": "How To Replace Engine Air Filter 99-04 Honda Odyssey",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 11061,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2000-2003, 4-speed auto)",
+       "spec": "Honda 17220-P8F-A00",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2004, 5-speed auto)",
+       "spec": "Honda 17220-P8F-A10",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17220-P8F-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "LgTB1qnooyM",
+      "title": "How to Replace Cabin Air Filter 99-04 Honda Odyssey",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 91687,
+      "duration_s": 396,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80290-S0X-A02",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "80290-S0X-A02 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "RlmrXU89O-Y",
+      "title": "How to install windshield wipers for the Honda Odyssey  2003",
+      "channel": "Ratto's World",
+      "views": 4699,
+      "duration_s": 306,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (525 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "17 in (425 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Honda 31500-SD4-A11AH (size 80D26L)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "80D26L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kHvIVzeU3U0",
+      "title": "How to Replace Spark Plug 99-04 Honda Odyssey",
+      "channel": "",
+      "views": 0,
+      "duration_s": 438,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:18 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "NGK PZFR5F-11 (Honda 98079-5514N)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "PZFR5F-11 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6whIMCI-GFc",
+      "title": "Honda Odyssey Headlight Bulb Replacement - How to Install Headlight & Bulb Honda Odyssey 1999 - 2004",
+      "channel": "",
+      "views": 0,
+      "duration_s": 374,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "HB2 (H4)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H4 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZapJkYD0Ahc",
+      "title": "How To Change Oil on a Honda Odyssey 99-05 Plus Changing Engine Air Filter: Auto 11",
+      "channel": "Moetoe Scooter",
+      "views": 68328,
+      "duration_s": 361,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:01 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "no matching how-to in the pack"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2005 Odyssey air filter 17220-RGL-A00",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2010 Odyssey air filter 17220-RGW-A00",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2005 Odyssey cabin filter 80292-SDA-407",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2005 Odyssey wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2010 Odyssey battery 31500-TK8-A2100M",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-odyssey-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2005 Odyssey front pads 45022-SHJ-406",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2005 Odyssey spark plug 9807B-5517W",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2010 Odyssey spark plug 12290-R70-A01",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-odyssey-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "HondaPartsNow: 2010 Odyssey headlight bulb H11",
+     "url": "https://www.hondapartsnow.com/oem-2010-honda-odyssey-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "HondaPartsNow: 2005 Odyssey headlight bulb HB3",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "HondaPartsNow: 2005 Odyssey oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2005 Odyssey battery 31500-SHJ-A01",
+     "url": "https://www.hondapartsnow.com/oem-2005-honda-odyssey-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2005-2010 Honda Odyssey V6 3.5L",
+     "url": "https://www.youtube.com/watch?v=Idldq9Fhlfk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "YOUCANIC: 2005-2010 Honda Odyssey - Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=xzQTvRuQFwY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Wiper Blade 05-14 Honda Odyssey",
+     "url": "https://www.youtube.com/watch?v=XfVa0H3bNxc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Paul79UF: 2005 To 2010 Honda Odyssey How To Change 12V Car Battery With Group Size & Part Numbers",
+     "url": "https://www.youtube.com/watch?v=lhKo84L3RFQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MrRangerZr1: 2005-2010 Honda Odyssey Spark Plug Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=OSmkajn7BKM",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "MrRangerZr1: 2005-2010 Honda Odyssey Headlight Bulb Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=tJCLSqmEb98",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "dial2fast: Honda Odyssey Oil Change & Reset Maintenance Light 2005 - 2010",
+     "url": "https://www.youtube.com/watch?v=6R4W0PQGE9w",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Idldq9Fhlfk",
+      "title": "How to Replace Engine Air Filter 2005-2010 Honda Odyssey V6 3.5L",
+      "channel": "Filterheads",
+      "views": 4069,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (2005-2009)",
+       "spec": "Honda 17220-RGL-A00",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2010)",
+       "spec": "Honda 17220-RGW-A00",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RGL-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xzQTvRuQFwY",
+      "title": "2005-2010 Honda Odyssey - Cabin Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 1208,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "XfVa0H3bNxc",
+      "title": "How to Replace Front Wiper Blade 05-14 Honda Odyssey",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 53329,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "lhKo84L3RFQ",
+      "title": "2005 To 2010 Honda Odyssey How To Change 12V Car Battery With Group Size & Part Numbers",
+      "channel": "Paul79UF",
+      "views": 715,
+      "duration_s": 58,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:58 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2005)",
+       "spec": "Group 80D26L (Honda 31500-SD4-A11AH)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (2010)",
+       "spec": "Group 24F (Honda 31500-TK8-A2100M)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "OSmkajn7BKM",
+      "title": "2005-2010 Honda Odyssey Spark Plug Replacement DIY",
+      "channel": "MrRangerZr1",
+      "views": 189438,
+      "duration_s": 898,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:58 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2005-2009, 6 needed)",
+       "spec": "NGK IZFR5K11 (Honda 9807B-5517W)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug (2010, 6 needed)",
+       "spec": "NGK ILZKR7B11 (Honda 12290-R70-A01)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "IZFR5K11 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "tJCLSqmEb98",
+      "title": "2005-2010 Honda Odyssey Headlight Bulb Replacement DIY",
+      "channel": "MrRangerZr1",
+      "views": 198986,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (2005)",
+       "spec": "HB4 (Honda 33116-TA0-A01)",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Headlight bulb, low beam (2010)",
+       "spec": "H11",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam (2005)",
+       "spec": "HB3 (9005)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "HB4 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "6R4W0PQGE9w",
+      "title": "Honda Odyssey Oil Change & Reset Maintenance Light 2005 - 2010",
+      "channel": "dial2fast",
+      "views": 192169,
+      "duration_s": 378,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "2005-2009 group size",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "rear plug difficulty",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2006-2009 and 2010 high beam bulb",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 20,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2011 Odyssey air filter 17220-RV0-A00",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2011 Odyssey cabin filter 80292-SDA-407",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2011 Odyssey wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2017 Odyssey wiper blades 76620-TK8-A03",
+     "url": "https://www.hondapartsnow.com/oem-2017-honda-odyssey-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2011 Odyssey battery 31500-TK8-A2100M",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2011 Odyssey front pads 45022-TK8-A01",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2011 Odyssey spark plug 12290-R71-L01",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2011 Odyssey headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2011 Odyssey oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2011-honda-odyssey-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Honda Odyssey (2011-2017)",
+     "url": "https://www.youtube.com/watch?v=FKXqUtEeJn4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "dial2fast: Honda Odyssey Change In Cabin Air Filter ( 2011 - 2017 )",
+     "url": "https://www.youtube.com/watch?v=R05ZOSvABpo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "repairED: How to change replace Battery in Honda Odyssey 2011-2017",
+     "url": "https://www.youtube.com/watch?v=CAtBOiTUvl4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MrRangerZr1: 2011-2017 Honda Odyssey Spark Plug Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=pqdZBDt4QR8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Honda Odyssey (2011-2017)",
+     "url": "https://www.youtube.com/watch?v=O-1ZcBjpbi0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Perform Oil Change 11-17 Honda Odyssey",
+     "url": "https://www.youtube.com/watch?v=S8cPF0W-7D8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FKXqUtEeJn4",
+      "title": "How to Replace Engine Air Filter - Honda Odyssey (2011-2017)",
+      "channel": "Virar Automotive",
+      "views": 13178,
+      "duration_s": 158,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:38 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "Honda 17220-RV0-A00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RV0-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "R05ZOSvABpo",
+      "title": "Honda Odyssey Change In Cabin Air Filter ( 2011 - 2017 )",
+      "channel": "dial2fast",
+      "views": 365610,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CAtBOiTUvl4",
+      "title": "How to change replace Battery in Honda Odyssey 2011-2017",
+      "channel": "repairED",
+      "views": 69731,
+      "duration_s": 401,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:41 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (Honda 31500-TK8-A2100M)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "pqdZBDt4QR8",
+      "title": "2011-2017 Honda Odyssey Spark Plug Replacement DIY",
+      "channel": "MrRangerZr1",
+      "views": 309870,
+      "duration_s": 811,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:31 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed)",
+       "spec": "NGK DILZKR7A11G (Honda 12290-R71-L01)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "DILZKR7A11G spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "O-1ZcBjpbi0",
+      "title": "How to Replace Headlight Bulbs - Honda Odyssey (2011-2017)",
+      "channel": "Virar Automotive",
+      "views": 160677,
+      "duration_s": 452,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam (halogen)",
+       "spec": "HB3 (9005)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Touring trims with HID headlights use a D2S bulb (Honda 33116-SL0-003). That is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "S8cPF0W-7D8",
+      "title": "How to Perform Oil Change 11-17 Honda Odyssey",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 27177,
+      "duration_s": 638,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:38 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "pack videos cover the rear blade only"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2018,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2018 Odyssey air filter 17220-5J6-A10",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2018 Odyssey cabin filter 80291-TF3-E01",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2018 Odyssey wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2018 Odyssey battery 31500-TZ3-100M",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2018 Odyssey front pads 45022-THR-A02",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2025 Odyssey front pads 45022-THR-A51",
+     "url": "https://www.hondapartsnow.com/oem-2025-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2018 Odyssey spark plug 12290-R9P-A01",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2018 Odyssey headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2018 Odyssey oil filter 15400-PLM-A02",
+     "url": "https://www.hondapartsnow.com/oem-2018-honda-odyssey-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "HondaPartsNow: 2022 Odyssey front pads 45022-THR-A51",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-odyssey-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Mobile Car Mechanic: DIY 2018 2019 2020 2021 2022 2023 2024 2025 Honda Odyssey Replacing Engine Air Filter",
+     "url": "https://www.youtube.com/watch?v=oMxSVJ0ZEmE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Rich Ideates: How To Replace 2018 to 2025 Honda Odyssey Cabin Air Filter.",
+     "url": "https://www.youtube.com/watch?v=URgmFnFfHJU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "dial2fast: Replace Honda Odyssey Car Battery AGM | 2018 - 2025",
+     "url": "https://www.youtube.com/watch?v=k1DCCwgds1U",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "737mechanic: How to Change Spark Plugs on a 2019 Honda Odyssey with the 3.5L V6 Engine.",
+     "url": "https://www.youtube.com/watch?v=IIvfYzrVIbs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "How It's Fixed: DIY 2018-2023 Honda Odyssey Headlight Bulb Replacement | How To Replace Honda Odyssey Bulbs",
+     "url": "https://www.youtube.com/watch?v=2_0tyiEEeRs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "oMxSVJ0ZEmE",
+      "title": "DIY 2018 2019 2020 2021 2022 2023 2024 2025 Honda Odyssey Replacing Engine Air Filter",
+      "channel": "Mobile Car Mechanic",
+      "views": 7971,
+      "duration_s": 192,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter",
+       "spec": "Honda 17220-5J6-A10",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5J6-A10 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "URgmFnFfHJU",
+      "title": "How To Replace 2018 to 2025 Honda Odyssey Cabin Air Filter.",
+      "channel": "Rich Ideates",
+      "views": 6369,
+      "duration_s": 61,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80291-TF3-E01",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80291-TF3-E01 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "23 in (575 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 23 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "k1DCCwgds1U",
+      "title": "Replace Honda Odyssey Car Battery AGM | 2018 - 2025",
+      "channel": "dial2fast",
+      "views": 149249,
+      "duration_s": 525,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (AGM)",
+       "spec": "Group H6 AGM (Honda 31500-TZ7-AGM100M)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (standard)",
+       "spec": "Group H6 (Honda 31500-TZ3-100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "H6 AGM battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "IIvfYzrVIbs",
+      "title": "How to Change Spark Plugs on a 2019 Honda Odyssey with the 3.5L V6 Engine.",
+      "channel": "737mechanic",
+      "views": 17919,
+      "duration_s": 1306,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 21:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (6 needed)",
+       "spec": "NGK DILZKR (Honda 12290-R9P-A01)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R9P-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "2_0tyiEEeRs",
+      "title": "DIY 2018-2023 Honda Odyssey Headlight Bulb Replacement | How To Replace Honda Odyssey Bulbs",
+      "channel": "How It's Fixed",
+      "views": 25173,
+      "duration_s": 185,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:05 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam (halogen)",
+       "spec": "HB3 (9005)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Trims with LED headlights do not use bulbs. That is a shop job."
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "video",
+     "why": "pack videos have no channel or views"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "full plug code",
+     "why": "dealer line is cut off"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

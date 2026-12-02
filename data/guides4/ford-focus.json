@@ -1,0 +1,1728 @@
+{
+ "model": "ford-focus",
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2001 Focus air filter YS4Z-9601-CC",
+     "url": "https://www.fordpartsgiant.com/oem-2001-ford-focus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2006 Focus air filter 8S4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-focus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2001 Focus cabin air filter XS4Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2001-ford-focus-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2006 Focus cabin air filter 4S4Z-19N619-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-focus-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2001 Focus battery BXT-96R-500",
+     "url": "https://www.fordpartsgiant.com/oem-2001-ford-focus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2006 Focus battery BXT-40-R",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-focus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2001 Focus spark plug AZFS-32F-EX",
+     "url": "https://www.fordpartsgiant.com/oem-2001-ford-focus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2006 Focus spark plug AGSF-32Y-RAX",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-focus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2001 Focus oil filter E4FZ-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2001-ford-focus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "FordPartsGiant: 2006 Focus oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2006-ford-focus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "AutoPadre: Ford Focus battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-focus",
+     "kind": "reference"
+    },
+    "S12": {
+     "title": "AutoPadre: Ford Focus wiper size",
+     "url": "https://www.autopadre.com/wiper-size/ford-focus",
+     "kind": "reference"
+    },
+    "S13": {
+     "title": "AutoFiles: Ford Focus bulb size",
+     "url": "https://autofiles.com/bulb-size/ford/focus/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": 2000-2008 Ford Focus Air Filter",
+     "url": "https://www.youtube.com/watch?v=VkxN0yYmLUA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 00-04 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=J0e_rcX79Qg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 00-07 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=UwK7zSpEMv4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2000-2007 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=r4uNuyc4Ess",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Spark Plugs 00-07 Ford Focus 2.0L",
+     "url": "https://www.youtube.com/watch?v=BSUCOE3Sn2c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2000-2007 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=uDaNFgtfy0U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How To Change Oil 2000-2007 Ford Focus 2.0L | Easy DIY Oil Change",
+     "url": "https://www.youtube.com/watch?v=tR6ctWC3KOg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VkxN0yYmLUA",
+      "title": "2000-2008 Ford Focus Air Filter",
+      "channel": "",
+      "views": 0,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2001-2005)",
+       "spec": "Ford YS4Z-9601-CC",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2006)",
+       "spec": "Ford 8S4Z-9601-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "YS4Z-9601-CC engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "J0e_rcX79Qg",
+      "title": "How to Replace Cabin Air Filter 00-04 Ford Focus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 112684,
+      "duration_s": 359,
+      "upload": null,
+      "match": "title says 2001-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:59 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2001-2005)",
+       "spec": "Ford XS4Z-19N619-AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2006)",
+       "spec": "Ford 4S4Z-19N619-AB",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "XS4Z-19N619-AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S12"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "UwK7zSpEMv4",
+      "title": "How to Replace Battery 00-07 Ford Focus",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 229839,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (most trims)",
+       "spec": "Group 96R",
+       "src": [
+        "S11",
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (some 2001-2007 cars)",
+       "spec": "Group 40R",
+       "src": [
+        "S11",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "r4uNuyc4Ess",
+      "title": "How to Replace Front Brakes 2000-2007 Ford Focus",
+      "channel": "TRQ",
+      "views": 34986,
+      "duration_s": 601,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:01 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "BSUCOE3Sn2c",
+      "title": "How To Replace Spark Plugs 00-07 Ford Focus 2.0L",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 156222,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L (2001-2004)",
+       "spec": "Motorcraft AZFS-32F-EX",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2005-2006",
+       "spec": "Motorcraft AGSF-32Y-RAX",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "AZFS-32F-EX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "The 2.3L engine (2003 on) may use a different plug. Check your engine before buying."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "uDaNFgtfy0U",
+      "title": "How to Replace Headlights 2000-2007 Ford Focus",
+      "channel": "TRQ",
+      "views": 40292,
+      "duration_s": 366,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:06 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (2001)",
+       "spec": "9003",
+       "src": [
+        "S13"
+       ]
+      },
+      {
+       "p": "Low beam bulb (2005-2006)",
+       "spec": "9007",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "tR6ctWC3KOg",
+      "title": "How To Change Oil 2000-2007 Ford Focus 2.0L | Easy DIY Oil Change",
+      "channel": "",
+      "views": 0,
+      "duration_s": 581,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:41 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2001-2005)",
+       "spec": "Ford E4FZ-6731-AB",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (2006)",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "E4FZ-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type 2002-2004",
+     "why": "sources conflict"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "video",
+     "why": "pack videos are for a different car"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2008,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2008 Focus air filter 8S4Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-focus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2008 Focus cabin air filter 4S4Z-19N619-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-focus-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2008 Focus battery BXL-96-RA",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-focus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2008 Focus spark plug AGSF-32Y-RAX",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-focus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2008 Focus oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2008-ford-focus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoPadre: Ford Focus battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-focus",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoPadre: Ford Focus wiper size",
+     "url": "https://www.autopadre.com/wiper-size/ford-focus",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoFiles: Ford Focus bulb size",
+     "url": "https://autofiles.com/bulb-size/ford/focus/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Tinker Forward: How To Replace Engine Air Filter In A Ford Focus (2008-2011)",
+     "url": "https://www.youtube.com/watch?v=bxbAAMGEr_s",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "BMW FanBoy Baby (George): Ford Focus 2010 model. Pollen/Cabin filter change",
+     "url": "https://www.youtube.com/watch?v=rVN-H-1U4pI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2008-2011 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=wbQ-IDy4Y0g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2008-2011 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=J2NBUFJtFB0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "2CarPros: How to Replace Front Brake Pads and Rotors Ford Focus 2008-2011 - EASY!",
+     "url": "https://www.youtube.com/watch?v=zI-kCtIID3U",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2008-2011 Ford Focus 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=e5P5xzBXK_Q",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulbs 2008-2011 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=yp8ason5pwI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "fixitonyourown: How to change the oil on a 2008 - 2011 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=lznYw48pWMc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "bxbAAMGEr_s",
+      "title": "How To Replace Engine Air Filter In A Ford Focus (2008-2011)",
+      "channel": "Tinker Forward",
+      "views": 41014,
+      "duration_s": 495,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford 8S4Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "8S4Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "rVN-H-1U4pI",
+      "title": "Ford Focus 2010 model. Pollen/Cabin filter change",
+      "channel": "BMW FanBoy Baby (George)",
+      "views": 18901,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford 4S4Z-19N619-AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "4S4Z-19N619-AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "wbQ-IDy4Y0g",
+      "title": "How to Replace Wiper Blades 2008-2011 Ford Focus",
+      "channel": "TRQ",
+      "views": 2213,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "J2NBUFJtFB0",
+      "title": "How to Replace Battery 2008-2011 Ford Focus",
+      "channel": "TRQ",
+      "views": 3778,
+      "duration_s": 345,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 96R",
+       "src": [
+        "S6",
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zI-kCtIID3U",
+      "title": "How to Replace Front Brake Pads and Rotors Ford Focus 2008-2011 - EASY!",
+      "channel": "2CarPros",
+      "views": 80504,
+      "duration_s": 907,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "e5P5xzBXK_Q",
+      "title": "How to Replace Spark Plugs 2008-2011 Ford Focus 2.0L L4",
+      "channel": "TRQ",
+      "views": 3222,
+      "duration_s": 249,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L",
+       "spec": "Motorcraft AGSF-32Y-RAX",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32Y-RAX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "yp8ason5pwI",
+      "title": "How to Replace Headlight Bulbs 2008-2011 Ford Focus",
+      "channel": "TRQ",
+      "views": 14187,
+      "duration_s": 313,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:13 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H13",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "lznYw48pWMc",
+      "title": "How to change the oil on a 2008 - 2011 Ford Focus",
+      "channel": "fixitonyourown",
+      "views": 100333,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2012,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2012 Focus air filter CV6Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2012 Focus cabin air filter CV6Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2012 Focus wiper blades CP9Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2012 Focus battery BXT-96R-590",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2018 Focus battery BAGM-48H6-760",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-focus-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2012 Focus spark plug CYFS-12-Y1X",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2018 Focus spark plug CYFS-12Y-PCTX",
+     "url": "https://www.fordpartsgiant.com/oem-2018-ford-focus-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2012 Focus oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Ford Focus battery size",
+     "url": "https://www.autopadre.com/battery-size/ford-focus",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoFiles: Ford Focus bulb size",
+     "url": "https://autofiles.com/bulb-size/ford/focus/",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "FordPartsGiant: 2012 Focus headlight bulb CM5Z-13N021-A",
+     "url": "https://www.fordpartsgiant.com/oem-2012-ford-focus-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2012-2018 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=ZlVM03PUGiI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2012-2018 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=hOQb_H5k0TU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2012-2020 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=npOwQ_nGKuY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2012-2019 Ford Focus - Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=4mhLxrSfz4w",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2012-2020 Ford Focus",
+     "url": "https://www.youtube.com/watch?v=9GWh8VjTxTk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2012-2018 Ford Focus 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=2c4Nt803N0s",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Newbies Work on Cars: 2012 to 2018 Ford Focus headlight bulb replacement DIY",
+     "url": "https://www.youtube.com/watch?v=VEiCEX_6asc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2012-2018 Ford Focus 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=feJgSwFnNQ8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ZlVM03PUGiI",
+      "title": "How to Replace Air Filter 2012-2018 Ford Focus",
+      "channel": "TRQ",
+      "views": 9921,
+      "duration_s": 223,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford CV6Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "CV6Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hOQb_H5k0TU",
+      "title": "How to Replace Cabin Air Filter 2012-2018 Ford Focus",
+      "channel": "TRQ",
+      "views": 27521,
+      "duration_s": 197,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:17 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford CV6Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "CV6Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "npOwQ_nGKuY",
+      "title": "How to Replace Wiper Blades 2012-2020 Ford Focus",
+      "channel": "TRQ",
+      "views": 220501,
+      "duration_s": 160,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:40 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "28 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "4mhLxrSfz4w",
+      "title": "2012-2019 Ford Focus - Battery Replacement",
+      "channel": "YOUCANIC",
+      "views": 105850,
+      "duration_s": 536,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:56 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (gas, most cars)",
+       "spec": "Group 96R (some 2013 cars and the Electric use 67R)",
+       "src": [
+        "S9",
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (1.0L, 2015-2018)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S9",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "9GWh8VjTxTk",
+      "title": "How to Replace Front Brakes 2012-2020 Ford Focus",
+      "channel": "TRQ",
+      "views": 237602,
+      "duration_s": 787,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "2c4Nt803N0s",
+      "title": "How to Replace Spark Plugs 2012-2018 Ford Focus 2.0L L4",
+      "channel": "TRQ",
+      "views": 10243,
+      "duration_s": 129,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L (2012)",
+       "spec": "Motorcraft CYFS-12-Y1X",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.0L (2018)",
+       "spec": "Motorcraft CYFS-12Y-PCTX",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12-Y1X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The turbo ST and RS engines use different plugs; check fit by VIN."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "VEiCEX_6asc",
+      "title": "2012 to 2018 Ford Focus headlight bulb replacement DIY",
+      "channel": "Newbies Work on Cars",
+      "views": 142987,
+      "duration_s": 288,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:48 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "H11",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon (HID) headlights are a shop job. They use a different bulb, Ford CM5Z-13N021-A."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "feJgSwFnNQ8",
+      "title": "How to Change Oil 2012-2018 Ford Focus 2.0L L4",
+      "channel": "TRQ",
+      "views": 7897,
+      "duration_s": 323,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Fits the 2.0L gas engine. Check your engine before buying; the 1.0L and turbo engines may differ. The Focus Electric has no oil to change."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug by engine (1.0L, ST, RS)",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

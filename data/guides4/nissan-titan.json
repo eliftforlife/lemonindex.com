@@ -1,0 +1,1159 @@
+{
+ "model": "nissan-titan",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2005 Nissan Titan air filter 16546-7S000",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-titan-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2005 Nissan Titan cabin air filter 27277-VP00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-titan-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2005 Nissan Titan wiper blade refill 28895-ZC30A",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-titan-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Titan battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-titan",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Titan wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-titan",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2005 Nissan Titan front brake pads 41060-7S027",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-titan-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2005 Nissan Titan spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2005-nissan-titan-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2015 Nissan Titan oil filter 15208-9E01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-titan-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 04-12 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=53nVBSm2sN0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=X4FGbLWDXYY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blade 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=N_OjvM3V4-E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Ray Lujan: 2008 Nissan Titan Project - Battery Swap - O'Reilly - Super Start",
+     "url": "https://www.youtube.com/watch?v=CB-pgxenDmk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=Wyr9FB1r5w0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=9ik7hnv5EEw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulb 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=zaF7W1wdick",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2004-2015 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=VuMXZPpNm4o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "53nVBSm2sN0",
+      "title": "How To Replace Engine Air Filter 04-12 Nissan Titan",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 24435,
+      "duration_s": 76,
+      "upload": null,
+      "match": "title says 2005-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:16 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.6L V8)",
+       "spec": "Nissan 16546-7S000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-7S000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "X4FGbLWDXYY",
+      "title": "How to Replace Cabin Filter 2004-2015 Nissan Titan",
+      "channel": "TRQ",
+      "views": 37844,
+      "duration_s": 276,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:36 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (5.6L V8)",
+       "spec": "Nissan 27277-VP00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VP00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "N_OjvM3V4-E",
+      "title": "How to Replace Wiper Blade 2004-2015 Nissan Titan",
+      "channel": "TRQ",
+      "views": 9591,
+      "duration_s": 66,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:06 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (560 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CB-pgxenDmk",
+      "title": "2008 Nissan Titan Project - Battery Swap - O'Reilly - Super Start",
+      "channel": "Ray Lujan",
+      "views": 621,
+      "duration_s": 780,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2004-2006, 2008 and 2014",
+       "spec": "Group 24F",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2007 and 2010",
+       "spec": "Group 27",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, some years and trims (check your fitment)",
+       "spec": "Group 27F or 34R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "Group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Wyr9FB1r5w0",
+      "title": "How to Replace Front Brakes 2004-2015 Nissan Titan",
+      "channel": "",
+      "views": 0,
+      "duration_s": 957,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:57 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan 41060-7S027",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9ik7hnv5EEw",
+      "title": "How to Replace Spark Plug 2004-2015 Nissan Titan",
+      "channel": "TRQ",
+      "views": 58659,
+      "duration_s": 317,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (8 needed, 5.6L V8)",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "zaF7W1wdick",
+      "title": "How to Replace Low Beam Bulb 2004-2015 Nissan Titan",
+      "channel": "TRQ",
+      "views": 43777,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VuMXZPpNm4o",
+      "title": "How to Change Oil 2004-2015 Nissan Titan",
+      "channel": "TRQ",
+      "views": 57281,
+      "duration_s": 473,
+      "upload": null,
+      "match": "title says 2005-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:53 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.6L V8)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low and high beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2016,
+    2024
+   ],
+   "sources": {
+    "T1": {
+     "title": "NissanPartsDeal: 2016 Nissan Titan air filter 16546-EZ31A",
+     "url": "https://www.nissanpartsdeal.com/oem-2016-nissan-titan-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "NissanPartsDeal: 2024 Nissan Titan cabin air filter 27277-VX01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2024-nissan-titan-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "AutoPadre: Nissan Titan wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-titan",
+     "kind": "reference"
+    },
+    "T4": {
+     "title": "AutoPadre: Nissan Titan battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-titan",
+     "kind": "reference"
+    },
+    "T5": {
+     "title": "NissanPartsDeal: 2016 Nissan Titan front brake pads D1060-9FE0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2016-nissan-titan-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "NissanPartsDeal: 2016 Nissan Titan spark plug 22401-1LA1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2016-nissan-titan-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "NissanPartsDeal: 2016 Nissan Titan headlight bulb 26296-9B92B",
+     "url": "https://www.nissanpartsdeal.com/oem-2016-nissan-titan-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "NissanPartsDeal: 2016 Nissan Titan oil filter 15208-9E01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2016-nissan-titan-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Dad does stuff for fun: Air filter change 2018 Nissan Titan",
+     "url": "https://www.youtube.com/watch?v=5v0CI3pqgTE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "The Reel W Dad: 2016-2024 Nissan Titan Cabin Air Filter DIY in under 5 minutes!!",
+     "url": "https://www.youtube.com/watch?v=wXYp8_naWqE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Seb's Garage : New Bosch Wiper Blades on my 2018 Nissan Titan SV 4x4",
+     "url": "https://www.youtube.com/watch?v=R3bhJXXYaIM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Dad does stuff for fun: 2018 Nissan Titan battery replacement",
+     "url": "https://www.youtube.com/watch?v=ziw0IcKcDag",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "737mechanic: Brake pad and Rotor Replacement on a 2018 Nissan Armada / Titan.",
+     "url": "https://www.youtube.com/watch?v=YL4xcU0i5Ro",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Valley Mobile Automotive: 2017-2023 Nissan Titan Spark Plug Replacement How To DIY",
+     "url": "https://www.youtube.com/watch?v=DXH_1nQ2do4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Chris Riviers: Replacing Headlight Bulbs On A 2017 Nissan Titan XD (high and low)",
+     "url": "https://www.youtube.com/watch?v=K9teqNufUOM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "4K Motoring: 2017+ Nissan Titan/ Titan XD Oil Change 5.6L Pro-4X",
+     "url": "https://www.youtube.com/watch?v=gwRB-NYfBZQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "5v0CI3pqgTE",
+      "title": "Air filter change 2018 Nissan Titan",
+      "channel": "Dad does stuff for fun",
+      "views": 13713,
+      "duration_s": 411,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.6L V8)",
+       "spec": "Nissan 16546-EZ31A",
+       "src": [
+        "T1"
+       ]
+      },
+      {
+       "p": "Engine air filter (5.0L diesel, Titan XD)",
+       "spec": "Nissan 16546-EZ40A",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-EZ31A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wXYp8_naWqE",
+      "title": "2016-2024 Nissan Titan Cabin Air Filter DIY in under 5 minutes!!",
+      "channel": "The Reel W Dad",
+      "views": 16542,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2016-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (5.6L V8 and 5.0L diesel)",
+       "spec": "Nissan 27277-VX01A",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VX01A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "R3bhJXXYaIM",
+      "title": "New Bosch Wiper Blades on my 2018 Nissan Titan SV 4x4",
+      "channel": "Seb's Garage ",
+      "views": 13835,
+      "duration_s": 269,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:29 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ziw0IcKcDag",
+      "title": "2018 Nissan Titan battery replacement",
+      "channel": "Dad does stuff for fun",
+      "views": 9424,
+      "duration_s": 662,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:02 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2016 5.6L V8",
+       "spec": "Group 27",
+       "src": [
+        "T4"
+       ]
+      },
+      {
+       "p": "Battery, 2020 and newer 5.6L V8",
+       "spec": "Group H6 (48)",
+       "src": [
+        "T4"
+       ]
+      },
+      {
+       "p": "Battery, 5.0L diesel (Titan XD)",
+       "spec": "Group 35",
+       "src": [
+        "T4"
+       ]
+      }
+     ],
+     "ebay_q": "Group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YL4xcU0i5Ro",
+      "title": "Brake pad and Rotor Replacement on a 2018 Nissan Armada / Titan.",
+      "channel": "737mechanic",
+      "views": 23493,
+      "duration_s": 788,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:08 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (5.6L V8)",
+       "spec": "Nissan D1M60-9FE0A",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Front brake pad set (5.0L diesel and some trucks)",
+       "spec": "Nissan D1060-EZ00A",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DXH_1nQ2do4",
+      "title": "2017-2023 Nissan Titan Spark Plug Replacement How To DIY",
+      "channel": "Valley Mobile Automotive",
+      "views": 12765,
+      "duration_s": 697,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:37 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (8 needed, 5.6L V8)",
+       "spec": "Nissan 22401-1LA1C",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-1LA1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 5.0L diesel has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "K9teqNufUOM",
+      "title": "Replacing Headlight Bulbs On A 2017 Nissan Titan XD (high and low)",
+      "channel": "Chris Riviers",
+      "views": 19584,
+      "duration_s": 505,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, halogen",
+       "spec": "Nissan 26296-9B92B",
+       "src": [
+        "T7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gwRB-NYfBZQ",
+      "title": "2017+ Nissan Titan/ Titan XD Oil Change 5.6L Pro-4X",
+      "channel": "4K Motoring",
+      "views": 23115,
+      "duration_s": 465,
+      "upload": null,
+      "match": "title says 2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:45 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.6L V8)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "T8"
+       ]
+      },
+      {
+       "p": "Oil filter (5.0L diesel, Titan XD)",
+       "spec": "Nissan 15208-EZ40A",
+       "src": [
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "LED or HID trims",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

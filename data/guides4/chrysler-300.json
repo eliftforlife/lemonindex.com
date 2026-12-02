@@ -1,0 +1,1186 @@
+{
+ "model": "chrysler-300",
+ "diy": {
+  "g1": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 air filter 5037615AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 cabin air filter 4596501AB",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 wiper blade 68015148AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 battery BD0H7750AA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoFiles: Chrysler 300 battery size 2005-2019",
+     "url": "https://www.autofiles.com/battery-size/chrysler/300/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoFiles: Chrysler 300 bulb size 2005-2019",
+     "url": "https://www.autofiles.com/bulb-size/chrysler/300/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 headlight bulb L0009006PV",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2005 Chrysler 300 oil filter 5281090BA",
+     "url": "https://www.moparpartsgiant.com/oem-2005-chrysler-300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "MoparPartsGiant: 2010 Chrysler 300 oil filter 4884899AB",
+     "url": "https://www.moparpartsgiant.com/oem-2010-chrysler-300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 05-10 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=QHamacXQErc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2005-2010 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=A32dmR_jeCY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Windshield Wipers 05-10 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=bymS6IVagoc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to Replace Dead Battery 05-10 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=pigND4IhmcM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2005-2010 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=pY1HkFauFBA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2005-2010 Chrysler 300 5.7 L",
+     "url": "https://www.youtube.com/watch?v=IHFOygEd56U",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How to Replace Low Beam Light Bulb 2005-2010 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=rsADTMeiSMk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How To Change Oil 2005-2010 Chrysler 300",
+     "url": "https://www.youtube.com/watch?v=5bnRU9wfcJ0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "QHamacXQErc",
+      "title": "How to Replace Engine Air Filter 05-10 Chrysler 300",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 12186,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (5.7L and 6.1L V8)",
+       "spec": "Mopar 5037615AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter (2.7L and 3.5L V6)",
+       "spec": "Mopar 68678266AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "5037615AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "A32dmR_jeCY",
+      "title": "How to Replace Cabin Air Filter 2005-2010 Chrysler 300",
+      "channel": "TRQ",
+      "views": 10072,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Mopar 68535608AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535608AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "bymS6IVagoc",
+      "title": "How to Replace Windshield Wipers 05-10 Chrysler 300",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 42013,
+      "duration_s": 75,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:15 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (refill)",
+       "spec": "Mopar WBF00022AB",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "pigND4IhmcM",
+      "title": "How to Replace Dead Battery 05-10 Chrysler 300",
+      "channel": "",
+      "views": 0,
+      "duration_s": 219,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:39 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S5",
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some cars may use an AGM battery. Match the type already installed."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "pY1HkFauFBA",
+      "title": "How to Replace Front Brakes 2005-2010 Chrysler 300",
+      "channel": "",
+      "views": 0,
+      "duration_s": 761,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:41 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "IHFOygEd56U",
+      "title": "How to Replace Spark Plugs 2005-2010 Chrysler 300 5.7 L",
+      "channel": "TRQ",
+      "views": 5375,
+      "duration_s": 554,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": "Shown on the 5.7L V8; the V6 engines differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:14 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "rsADTMeiSMk",
+      "title": "How to Replace Low Beam Light Bulb 2005-2010 Chrysler 300",
+      "channel": "",
+      "views": 0,
+      "duration_s": 319,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:19 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "9006",
+       "src": [
+        "S6",
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb (halogen)",
+       "spec": "9005",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Low beam bulb (HID trims, 5.7L and 6.1L)",
+       "spec": "D1S",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID headlights are a shop job. Check which type your car has before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "5bnRU9wfcJ0",
+      "title": "How To Change Oil 2005-2010 Chrysler 300",
+      "channel": "TRQ",
+      "views": 34773,
+      "duration_s": 378,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2005 models, all engines)",
+       "spec": "Mopar 5281090BB",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (2010 V6)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (2010 V8)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "5281090BB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 19,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2011,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 air filter 4861746AB",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 cabin air filter 68071668AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 wiper blade 68082556AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2019 Chrysler 300 wiper blade 5182439AA",
+     "url": "https://www.moparpartsgiant.com/oem-2019-chrysler-300-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "MoparPartsGiant: 2019 Chrysler 300 battery 56029635AD",
+     "url": "https://www.moparpartsgiant.com/oem-2019-chrysler-300-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoFiles: Chrysler 300 battery size 2005-2019",
+     "url": "https://www.autofiles.com/battery-size/chrysler/300/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "AutoFiles: Chrysler 300 bulb size 2005-2019",
+     "url": "https://www.autofiles.com/bulb-size/chrysler/300/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 headlight bulb L0009012LL",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 oil filter 68079744AB",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "MoparPartsGiant: 2019 Chrysler 300 oil filter 68191349AC",
+     "url": "https://www.moparpartsgiant.com/oem-2019-chrysler-300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "MoparPartsGiant: 2011 Chrysler 300 battery BD0H7750AA",
+     "url": "https://www.moparpartsgiant.com/oem-2011-chrysler-300-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "repairED: How to Change air filter in Chrysler 300 2011-2019",
+     "url": "https://www.youtube.com/watch?v=xW581ojNuvg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How To Change A 2011 - 2021 Chrysler 300 Cabin Air Filter - Remove Replace Filter Location",
+     "url": "https://www.youtube.com/watch?v=ItpGBK_Rplo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2011-2023 Chrysler 300 Windshield Wiper Replacement",
+     "url": "https://www.youtube.com/watch?v=oz6jpPMeINo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "YOUCANIC: 2011–2023 Chrysler 300 Battery Replacement Guide - Ensure Reliable Starting Power DIY Replacement",
+     "url": "https://www.youtube.com/watch?v=YckfCnuOBaU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2011–2023 Chrysler 300 Front Brake Pads and Rotor Disc Replacement Guide - Ensure Reliable Braking",
+     "url": "https://www.youtube.com/watch?v=AM6bVdBNuvg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "BigGirlsGarage: How To Change Spark Plugs on 2011-2023 Dodge Charger & Chrysler 300 V6 3.6L",
+     "url": "https://www.youtube.com/watch?v=kNoTMOiTVDU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace Headlight bulbs in Chrysler 300 2011-2019",
+     "url": "https://www.youtube.com/watch?v=-SofD_GTjz8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "ReggieJaySneakz: Chrysler 300 2011-2025  Oil Change And Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=7jyubRSvT3I",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "xW581ojNuvg",
+      "title": "How to Change air filter in Chrysler 300 2011-2019",
+      "channel": "repairED",
+      "views": 28719,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter (all engines)",
+       "spec": "Mopar 68646405AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68646405AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "ItpGBK_Rplo",
+      "title": "How To Change A 2011 - 2021 Chrysler 300 Cabin Air Filter - Remove Replace Filter Location",
+      "channel": "",
+      "views": 0,
+      "duration_s": 95,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Mopar 68535614AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68535614AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oz6jpPMeINo",
+      "title": "2011-2023 Chrysler 300 Windshield Wiper Replacement",
+      "channel": "YOUCANIC",
+      "views": 11100,
+      "duration_s": 250,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:10 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (refill)",
+       "spec": "Mopar WBF00021AB",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, front (2019)",
+       "spec": "Mopar 5182439AB",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "YckfCnuOBaU",
+      "title": "2011–2023 Chrysler 300 Battery Replacement Guide - Ensure Reliable Starting Power DIY Replacement",
+      "channel": "YOUCANIC",
+      "views": 46451,
+      "duration_s": 359,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:59 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S6",
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some years may use an AGM battery. Match the type already installed."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "AM6bVdBNuvg",
+      "title": "2011–2023 Chrysler 300 Front Brake Pads and Rotor Disc Replacement Guide - Ensure Reliable Braking",
+      "channel": "YOUCANIC",
+      "views": 27221,
+      "duration_s": 662,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "kNoTMOiTVDU",
+      "title": "How To Change Spark Plugs on 2011-2023 Dodge Charger & Chrysler 300 V6 3.6L",
+      "channel": "BigGirlsGarage",
+      "views": 18506,
+      "duration_s": 469,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": "Shown on the 3.6L V6. The 5.7L V8 differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:49 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "The video covers the 3.6L V6."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "-SofD_GTjz8",
+      "title": "How to change replace Headlight bulbs in Chrysler 300 2011-2019",
+      "channel": "repairED",
+      "views": 319002,
+      "duration_s": 264,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:24 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb (halogen, 2011-2016)",
+       "spec": "9012",
+       "src": [
+        "S7",
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb (halogen, 2017-2019)",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Low beam bulb (HID trims)",
+       "spec": "D3S",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9012 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID headlights are a shop job. Check which type your car has before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "7jyubRSvT3I",
+      "title": "Chrysler 300 2011-2025  Oil Change And Filter Replacement",
+      "channel": "ReggieJaySneakz",
+      "views": 112761,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L V6, 2011)",
+       "spec": "Mopar 68079744AD",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L V6, 2019)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L V8)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter (6.4L V8)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "68079744AD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

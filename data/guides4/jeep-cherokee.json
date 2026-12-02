@@ -1,0 +1,622 @@
+{
+ "model": "jeep-cherokee",
+ "diy": {
+  "g5": {
+   "years": [
+    2014,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2014 Jeep Cherokee air filter 52022378AA",
+     "url": "https://www.moparpartsgiant.com/oem-2014-jeep-cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2023 Jeep Cherokee air filter 68245310AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2014 Jeep Cherokee cabin air filter 68223044AA",
+     "url": "https://www.moparpartsgiant.com/oem-2014-jeep-cherokee-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2023 Jeep Cherokee cabin air filter 68568673AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-cherokee-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Jeep Cherokee wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/jeep-cherokee",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Jeep Cherokee battery size",
+     "url": "https://www.autopadre.com/battery-size/jeep-cherokee",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2014 Jeep Cherokee headlight bulb L0009012LL",
+     "url": "https://www.moparpartsgiant.com/oem-2014-jeep-cherokee-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2014 Jeep Cherokee oil filter 4892339AA",
+     "url": "https://www.moparpartsgiant.com/oem-2014-jeep-cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "MoparPartsGiant: 2023 Jeep Cherokee oil filter 4892339BE",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2014-2023 Jeep Cherokee",
+     "url": "https://www.youtube.com/watch?v=e9GGW4aGP7E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2014-2023 Jeep Cherokee",
+     "url": "https://www.youtube.com/watch?v=r8YyjnF7Qls",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2014-2023 Jeep Cherokee",
+     "url": "https://www.youtube.com/watch?v=8GGEnnByl3c",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "IN OVERDRIVE: Jeep Cherokee battery replacement 2014-2023 | Quick and easy",
+     "url": "https://www.youtube.com/watch?v=gwSxykmySCs",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2014-2023 Jeep Cherokee",
+     "url": "https://www.youtube.com/watch?v=4MJFZNqZzKA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2014-2023 Jeep Cherokee 2.4L L4",
+     "url": "https://www.youtube.com/watch?v=D8Zq-hUbRNE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlight Bulbs 2014-2023 Jeep Cherokee",
+     "url": "https://www.youtube.com/watch?v=usYs7OIqKl4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2014-2023 Jeep Cherokee 2.4L",
+     "url": "https://www.youtube.com/watch?v=leFTKtxols0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "e9GGW4aGP7E",
+      "title": "How to Replace Air Filter 2014-2023 Jeep Cherokee",
+      "channel": "TRQ",
+      "views": 4888,
+      "duration_s": 216,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:36 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2014-2022, 2.4L and 3.2L)",
+       "spec": "Mopar 52022378AB",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2023, 2.4L)",
+       "spec": "Mopar 68245310AA",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Engine air filter (2023, 2.0L turbo)",
+       "spec": "Mopar 68320315AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "52022378AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "r8YyjnF7Qls",
+      "title": "How to Replace Cabin Filter 2014-2023 Jeep Cherokee",
+      "channel": "TRQ",
+      "views": 13278,
+      "duration_s": 180,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:00 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2014-2022)",
+       "spec": "Mopar 68535619AA",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2023)",
+       "spec": "Mopar 68568673AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "68535619AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "8GGEnnByl3c",
+      "title": "How to Replace Front Wiper Blades 2014-2023 Jeep Cherokee",
+      "channel": "TRQ",
+      "views": 4302,
+      "duration_s": 89,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:29 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2014-2022)",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2023)",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2014)",
+       "spec": "17 in (430 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2015-2022)",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "gwSxykmySCs",
+      "title": "Jeep Cherokee battery replacement 2014-2023 | Quick and easy",
+      "channel": "IN OVERDRIVE",
+      "views": 115135,
+      "duration_s": 307,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:07 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2014 2.4L, 2018 2.4L, some 2015-2016)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery (3.2L V6, 2.0L turbo, 2019-2023, some 2015-2016)",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "4MJFZNqZzKA",
+      "title": "How to Replace Front Brakes 2014-2023 Jeep Cherokee",
+      "channel": "TRQ",
+      "views": 107449,
+      "duration_s": 965,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:05 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "D8Zq-hUbRNE",
+      "title": "How to Replace Spark Plugs 2014-2023 Jeep Cherokee 2.4L L4",
+      "channel": "TRQ",
+      "views": 14309,
+      "duration_s": 191,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": "Shown on the 2.4L; the 3.2L V6 differs",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "usYs7OIqKl4",
+      "title": "How to Replace Headlight Bulbs 2014-2023 Jeep Cherokee",
+      "channel": "TRQ",
+      "views": 12110,
+      "duration_s": 328,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:28 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen headlights)",
+       "spec": "9012 (HIR2)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Low beam bulb (HID headlights)",
+       "spec": "D3S",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9012 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID headlights use a D3S bulb and are best left to a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "leFTKtxols0",
+      "title": "How to Change Oil 2014-2023 Jeep Cherokee 2.4L",
+      "channel": "TRQ",
+      "views": 8366,
+      "duration_s": 249,
+      "upload": null,
+      "match": "title says 2014-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:09 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L and 2.0L)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S8",
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (3.2L V6)",
+       "spec": "Mopar 68646398AA",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no dealer line in pack"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "2023 passenger size",
+     "why": "not listed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 1,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1042 @@
+{
+ "model": "volvo-xc90",
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volvo XC90 battery group size",
+     "url": "https://www.autopadre.com/battery-size/volvo-xc90",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volvo XC90 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/volvo-xc90",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoFiles: Volvo XC90 bulb sizes",
+     "url": "https://autofiles.com/bulb-size/volvo/xc90/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: Volvo XC90 Engine Air Filter Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+     "url": "https://www.youtube.com/watch?v=tVXnK-uUm9E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: Volvo XC90 Cabin Air Filter Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+     "url": "https://www.youtube.com/watch?v=M3-hm1ccbq4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: Volvo XC90 Wiper Blade Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+     "url": "https://www.youtube.com/watch?v=FuoUmDCb36U",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FCP Euro: Volvo XC90 Battery Replacement DIY (2003-2014 P2 Volvo XC90 4.4 V8, 3.2 SI6, 2.9 T6, 2.5 T5)",
+     "url": "https://www.youtube.com/watch?v=Lm5y-U6rPQ4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 02-14 Volvo XC90",
+     "url": "https://www.youtube.com/watch?v=yxgGRUkWjHM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2003-2014 Volvo XC90 3.2L L6",
+     "url": "https://www.youtube.com/watch?v=dbQU5wHH2W8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Headlight and Bulb 03-12 Volvo XC90",
+     "url": "https://www.youtube.com/watch?v=AIockA2qhEY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Perform Oil Change 03-12 Volvo XC90",
+     "url": "https://www.youtube.com/watch?v=HMdEDCUltWE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "tVXnK-uUm9E",
+      "title": "Volvo XC90 Engine Air Filter Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+      "channel": "FCP Euro",
+      "views": 15825,
+      "duration_s": 387,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:27 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "M3-hm1ccbq4",
+      "title": "Volvo XC90 Cabin Air Filter Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+      "channel": "FCP Euro",
+      "views": 59312,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "FuoUmDCb36U",
+      "title": "Volvo XC90 Wiper Blade Replacement DIY (2003-2014 P2 Volvo XC90 V8, T5, T6, 3.2 SI6)",
+      "channel": "FCP Euro",
+      "views": 25505,
+      "duration_s": 325,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:25 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2004-2014)",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver (2003)",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2003-2004)",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2005-2006)",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2007-2011)",
+       "spec": "21 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2012-2014)",
+       "spec": "22 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Lm5y-U6rPQ4",
+      "title": "Volvo XC90 Battery Replacement DIY (2003-2014 P2 Volvo XC90 4.4 V8, 3.2 SI6, 2.9 T6, 2.5 T5)",
+      "channel": "FCP Euro",
+      "views": 45690,
+      "duration_s": 340,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:40 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most 2003-2014 (group size)",
+       "spec": "H6 (group 48)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, some trims (group size)",
+       "spec": "H8 (group 49)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "H6 48 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "yxgGRUkWjHM",
+      "title": "How to Replace Front Brakes 02-14 Volvo XC90",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 88094,
+      "duration_s": 1297,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 21:37 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "dbQU5wHH2W8",
+      "title": "How to Replace Spark Plugs 2003-2014 Volvo XC90 3.2L L6",
+      "channel": "TRQ",
+      "views": 2368,
+      "duration_s": 350,
+      "upload": null,
+      "match": "title says 2003-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:50 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 5-cylinder turbo has a coil on each plug."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "AIockA2qhEY",
+      "title": "How To Replace Headlight and Bulb 03-12 Volvo XC90",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 242418,
+      "duration_s": 375,
+      "upload": null,
+      "match": "title says 2003-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, halogen",
+       "spec": "H11",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Low beam bulb, xenon, 2003-2006 (if equipped)",
+       "spec": "D2R",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Low beam bulb, xenon, 2007-2014 (if equipped)",
+       "spec": "D1S",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon headlights are a shop job. Check which type your car has."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "HMdEDCUltWE",
+      "title": "How to Perform Oil Change 03-12 Volvo XC90",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 65305,
+      "duration_s": 689,
+      "upload": null,
+      "match": "title says 2003-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:29 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number by engine",
+     "why": "no source ties it to years"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source ties it to years"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g2": {
+   "years": [
+    2016,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volvo XC90 battery group size",
+     "url": "https://www.autopadre.com/battery-size/volvo-xc90",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volvo XC90 wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/volvo-xc90",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoFiles: Volvo XC90 bulb sizes",
+     "url": "https://autofiles.com/bulb-size/volvo/xc90/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FCP Euro: Volvo XC90 Engine Air Filter Replacement (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8)",
+     "url": "https://www.youtube.com/watch?v=RiACC35Tks8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FCP Euro: Volvo XC90 Cabin Air Filter Replacement (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8)",
+     "url": "https://www.youtube.com/watch?v=faIsoEGkE0Q",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Steve's Garage: 2016-2025 SPA Volvo XC90 Front Windshield Wiper Blade Replacement",
+     "url": "https://www.youtube.com/watch?v=l25usARTRwk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Eroad Car Battery Replacement: 2016-2026 Volvo XC90 Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=FFjOkNeprpI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Volvo XC90 Front Brake Pad & Rotor Replacement DIY (2016-2021 Volvo SPA XC90 T6 Inscription, T5)",
+     "url": "https://www.youtube.com/watch?v=Hfswff4ScV4",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": Spark Plug Replacement - Volvo XC90 (2016-2025)",
+     "url": "https://www.youtube.com/watch?v=5RdsJ3Sklv8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "FCP Euro: Volvo XC90 Oil Change DIY (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8 R-Design)",
+     "url": "https://www.youtube.com/watch?v=qdVWr6GKoM4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "RiACC35Tks8",
+      "title": "Volvo XC90 Engine Air Filter Replacement (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8)",
+      "channel": "FCP Euro",
+      "views": 31167,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "faIsoEGkE0Q",
+      "title": "Volvo XC90 Cabin Air Filter Replacement (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8)",
+      "channel": "FCP Euro",
+      "views": 113498,
+      "duration_s": 346,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:46 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "l25usARTRwk",
+      "title": "2016-2025 SPA Volvo XC90 Front Windshield Wiper Blade Replacement",
+      "channel": "Steve's Garage",
+      "views": 36872,
+      "duration_s": 124,
+      "upload": null,
+      "match": "title says 2016-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:04 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "FFjOkNeprpI",
+      "title": "2016-2026 Volvo XC90 Battery Replacement",
+      "channel": "Eroad Car Battery Replacement",
+      "views": 9508,
+      "duration_s": 194,
+      "upload": null,
+      "match": "title says 2016-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:14 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 12 V (group size)",
+       "spec": "H7 (group 94R)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, alternate (group size)",
+       "spec": "H8 (group 49)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "H7 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Volvo wants a new battery registered with the car after install."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Hfswff4ScV4",
+      "title": "Volvo XC90 Front Brake Pad & Rotor Replacement DIY (2016-2021 Volvo SPA XC90 T6 Inscription, T5)",
+      "channel": "FCP Euro",
+      "views": 71688,
+      "duration_s": 875,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:35 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "5RdsJ3Sklv8",
+      "title": "Spark Plug Replacement - Volvo XC90 (2016-2025)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2016-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Plug-in hybrids use the same 2.0L engine plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 5,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Most 2016 and newer XC90s have LED headlights. The lamp is part of the assembly, so this is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "qdVWr6GKoM4",
+      "title": "Volvo XC90 Oil Change DIY (2016-2021 SPA Volvo XC90 T5 Momentum, T6 Inscription, T8 R-Design)",
+      "channel": "FCP Euro",
+      "views": 109608,
+      "duration_s": 700,
+      "upload": null,
+      "match": "title says 2016-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source ties it to years"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "source does not tie it to years or engine"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 1,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

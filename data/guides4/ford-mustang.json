@@ -1,0 +1,2115 @@
+{
+ "model": "ford-mustang",
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2004 Mustang air filter F5OZ-9601-BA",
+     "url": "https://www.fordpartsgiant.com/oem-2004-ford-mustang-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2000 Mustang wiper blade 2U2Z-17528-JA",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-mustang-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Mustang wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Mustang battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2004 Mustang battery BXL-59",
+     "url": "https://www.fordpartsgiant.com/oem-2004-ford-mustang-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2004 Mustang spark plug AGSF-42F-M",
+     "url": "https://www.fordpartsgiant.com/oem-2004-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2000 Mustang spark plug AGSF-32P-M",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2000 Mustang oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2000-ford-mustang-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "DIYNOT3: How to replace air filter / air filter housing - 2004 mustang V6 3.9L",
+     "url": "https://www.youtube.com/watch?v=BrXB2NEYdHg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How To Change The Windshield Wipers On A 1999-2004 Ford Mustang (And Most Other Cars)",
+     "url": "https://www.youtube.com/watch?v=Z__8j8x8-M8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "ghetto van adventures: Ford Mustang Battery Replacement...New Edge (99-04)... It’s Easy!",
+     "url": "https://www.youtube.com/watch?v=9rKJn0KWkFs",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Danny.LS9: HOW TO CHANGE YOUR BRAKE PADS AND ROTORS | 2002 FORD MUSTANG | EASY BRAKE PAD REPLACEMENT | 99-04+GT",
+     "url": "https://www.youtube.com/watch?v=-yFYiIQmJT0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "𝐋𝐢𝐯𝐢𝐧𝐖𝐢𝐭𝐡𝟑𝐌  𝐀𝐮𝐭𝐨 𝐕𝐥𝐨𝐠𝐠𝐢𝐧𝐠: 99-04 Mustang GT 4.6L. Spark Plug Change. How It’s Done!!!",
+     "url": "https://www.youtube.com/watch?v=yio7gqN2mMg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 99-04 Ford Mustang",
+     "url": "https://www.youtube.com/watch?v=rLA-HIbsEv0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "ImTheMechanic: 1999-2004 Ford Mustang V6 - How to Change Oil and Filter",
+     "url": "https://www.youtube.com/watch?v=01E5-Ci4Ed0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "BrXB2NEYdHg",
+      "title": "How to replace air filter / air filter housing - 2004 mustang V6 3.9L",
+      "channel": "DIYNOT3",
+      "views": 2300,
+      "duration_s": 613,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": "Shown on the 2004 3.9L V6. The V8 housing differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:13 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2004 models",
+       "spec": "Ford F5OZ-9601-BA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2000 models",
+       "spec": "Ford F4ZZ-9601-AX (replaces F4ZZ-9601-A)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "F5OZ-9601-BA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Z__8j8x8-M8",
+      "title": "How To Change The Windshield Wipers On A 1999-2004 Ford Mustang (And Most Other Cars)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 134,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:14 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "9rKJn0KWkFs",
+      "title": "Ford Mustang Battery Replacement...New Edge (99-04)... It’s Easy!",
+      "channel": "ghetto van adventures",
+      "views": 10300,
+      "duration_s": 262,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:22 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 59 (Ford BXL-59, now BXT-59)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 59 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some 2000 cars list group 58. Check your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "-yFYiIQmJT0",
+      "title": "HOW TO CHANGE YOUR BRAKE PADS AND ROTORS | 2002 FORD MUSTANG | EASY BRAKE PAD REPLACEMENT | 99-04+GT",
+      "channel": "Danny.LS9",
+      "views": 7600,
+      "duration_s": 602,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yio7gqN2mMg",
+      "title": "99-04 Mustang GT 4.6L. Spark Plug Change. How It’s Done!!!",
+      "channel": "𝐋𝐢𝐯𝐢𝐧𝐖𝐢𝐭𝐡𝟑𝐌  𝐀𝐮𝐭𝐨 𝐕𝐥𝐨𝐠𝐠𝐢𝐧𝐠",
+      "views": 18045,
+      "duration_s": 1436,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": "Shown on the 4.6L GT. Check your engine before you buy plugs: the 2004 V6 and the Cobra and Mach 1 differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 23:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.8L V6 (2000)",
+       "spec": "Motorcraft AGSF-32P-MX (replaces AGSF-32P-M)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 4.6L V8 (2004)",
+       "spec": "Motorcraft AGSF-32W-MX (replaces AGSF-32W-MF4)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "AGSF-32P-MX spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "rLA-HIbsEv0",
+      "title": "How to Replace Headlight 99-04 Ford Mustang",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 173294,
+      "duration_s": 269,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:29 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "01E5-Ci4Ed0",
+      "title": "1999-2004 Ford Mustang V6 - How to Change Oil and Filter",
+      "channel": "ImTheMechanic",
+      "views": 44015,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "2004 V6 and 4-valve plug",
+     "why": "engine not confirmed"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 1,
+    "fixed": 3
+   }
+  },
+  "g5": {
+   "years": [
+    2005,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2014 Mustang air filter AR3Z-9601-B",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-mustang-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S1b": {
+     "title": "FordPartsGiant: 2005 Mustang air filter 4R3Z-9601-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-mustang-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2005 Mustang cabin filter 4R3Z-19N619-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-mustang-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2014 Mustang cabin filter DR3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-mustang-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Mustang wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Ford Mustang battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2005 Mustang battery BXT-96R-590",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-mustang-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2005 Mustang spark plug PZT-1F",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2014 Mustang spark plug CYFS-12F-5",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2014 Mustang oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2014-ford-mustang-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "FordPartsGiant: 2005 Mustang oil filter F1AZ-6731-BD",
+     "url": "https://www.fordpartsgiant.com/oem-2005-ford-mustang-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Dungeon Motorsport: HOW TO: Ford Mustang Engine Air Filter Replacement / Installation (2010-2014)",
+     "url": "https://www.youtube.com/watch?v=ZkmJN0uyDeU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "CJ Pony Parts: Mustang Cabin Air Filter 2005-2014 Installation",
+     "url": "https://www.youtube.com/watch?v=W3Eh1q8ubhQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2005-14 Ford Mustang",
+     "url": "https://www.youtube.com/watch?v=T6QxOO0eLl4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Cars Simplified: How to Replace a 2005-2018 Mustang Battery • Cars Simplified Quick Tips",
+     "url": "https://www.youtube.com/watch?v=tjNagSJdRLY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 05-16 Ford Mustang",
+     "url": "https://www.youtube.com/watch?v=OpROfh80an8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 05-16 Ford Mustang",
+     "url": "https://www.youtube.com/watch?v=q6UwNLCS0UE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Martin's Used Cars & Collectibles LLC: How To Replace 2005-2009 Ford Mustang Headlights",
+     "url": "https://www.youtube.com/watch?v=5peaAdZwz3s",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Late Model Restoration (LMR): How To Change 2005-2014 Mustang Engine Oil | S197 Mustang Oil Change",
+     "url": "https://www.youtube.com/watch?v=akibpufyUfY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ZkmJN0uyDeU",
+      "title": "HOW TO: Ford Mustang Engine Air Filter Replacement / Installation (2010-2014)",
+      "channel": "Dungeon Motorsport",
+      "views": 48553,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": "Shown on 2010 to 2014 cars.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2005 models",
+       "spec": "Ford 4R3Z-9601-AB (replaces 4R3Z-9601-AA)",
+       "src": [
+        "S1b"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2014 models",
+       "spec": "Ford AR3Z-9601-B",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "4R3Z-9601-AB engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "W3Eh1q8ubhQ",
+      "title": "Mustang Cabin Air Filter 2005-2014 Installation",
+      "channel": "CJ Pony Parts",
+      "views": 308074,
+      "duration_s": 179,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:59 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2005 models",
+       "spec": "Ford 4R3Z-19N619-AC (replaces 4R3Z-19N619-AA)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2014 models",
+       "spec": "Ford DR3Z-19N619-A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "4R3Z-19N619-AC cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "T6QxOO0eLl4",
+      "title": "How to Replace Wiper Blades 2005-14 Ford Mustang",
+      "channel": "TRQ",
+      "views": 39063,
+      "duration_s": 55,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:55 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "tjNagSJdRLY",
+      "title": "How to Replace a 2005-2018 Mustang Battery • Cars Simplified Quick Tips",
+      "channel": "Cars Simplified",
+      "views": 92724,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 96R (Ford BXT-96R-590)",
+       "src": [
+        "S5",
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some 2005 to 2010 cars use group 40R."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OpROfh80an8",
+      "title": "How to Replace Front Brakes 05-16 Ford Mustang",
+      "channel": "TRQ",
+      "views": 60004,
+      "duration_s": 598,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:58 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "q6UwNLCS0UE",
+      "title": "How to Replace Spark Plugs 05-16 Ford Mustang",
+      "channel": "TRQ",
+      "views": 78476,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2005 models",
+       "spec": "Motorcraft PZK-1F-X (replaces PZT-1F)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2011-2014 engines",
+       "spec": "Motorcraft CYFS-12Y-T6 (replaces CYFS-12F-5)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "PZK-1F-X spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Plugs differ by engine. Check your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "5peaAdZwz3s",
+      "title": "How To Replace 2005-2009 Ford Mustang Headlights",
+      "channel": "Martin's Used Cars & Collectibles LLC",
+      "views": 233127,
+      "duration_s": 634,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:34 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "akibpufyUfY",
+      "title": "How To Change 2005-2014 Mustang Engine Oil | S197 Mustang Oil Change",
+      "channel": "Late Model Restoration (LMR)",
+      "views": 7315,
+      "duration_s": 228,
+      "upload": null,
+      "match": "title says 2005-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:48 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2005-2010",
+       "spec": "Motorcraft F1AZ-6731-BD",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter, 2011-2014 engines",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "F1AZ-6731-BD oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type (halogen or HID by year)",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g6": {
+   "years": [
+    2015,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2015 Mustang air filter FR3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2015 Mustang cabin filter FR3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Mustang wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Mustang battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2015 Mustang battery BXT-96R-590",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2015 Mustang spark plug CYFS-12Y-2",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2015 Mustang oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2015 Mustang wiper blade FR3Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2015-ford-mustang-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "2CarPros: How to Replace Air Filter Ford Mustang 2.3L I4 2015-2023 - NO TOOLS NEEDED!",
+     "url": "https://www.youtube.com/watch?v=ENWY-JYcUi4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "CJ Pony Parts: 2015-2023 S550 Mustang Cabin Air Filter Installation",
+     "url": "https://www.youtube.com/watch?v=wGj4bHpU1Yw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Paul79UF: 2015 To 2023 Ford Mustang How To Change Wiper Blades With Sizes & Part Numbers - Quick & Easy",
+     "url": "https://www.youtube.com/watch?v=SGQX71pJkKE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Electrical Car Repair LIVE: FORD MUSTANG BATTERY REPLACEMENT 2015 2016 2017 2018 2019 2020 2021 2022 2023",
+     "url": "https://www.youtube.com/watch?v=Dc8mRjvI4XY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Late Model Restoration (LMR): How To Change Mustang Brake Pads & Rotors (2015-2023)",
+     "url": "https://www.youtube.com/watch?v=cDwjhn_D_O0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Alex Melko DIY: FORD MUSTANG ECOBOOST SPARK PLUG REPLACEMENT (2015–2023 S550) Fixty #Fixty",
+     "url": "https://www.youtube.com/watch?v=JaApgExkQf8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Tools And Tactics: 2015 Ford Mustang HID D3s Head Light Replace  EASY!  WATCH THIS FIRST",
+     "url": "https://www.youtube.com/watch?v=Jlhp5ZKf2hk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Matt Maran Motoring: How to Change Oil in a 2015 Mustang EcoBoost!",
+     "url": "https://www.youtube.com/watch?v=uD47VccZob4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ENWY-JYcUi4",
+      "title": "How to Replace Air Filter Ford Mustang 2.3L I4 2015-2023 - NO TOOLS NEEDED!",
+      "channel": "2CarPros",
+      "views": 12474,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": "Shown on the 2.3L. The V8 filter box differs.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford FR3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "FR3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wGj4bHpU1Yw",
+      "title": "2015-2023 S550 Mustang Cabin Air Filter Installation",
+      "channel": "CJ Pony Parts",
+      "views": 142376,
+      "duration_s": 302,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford FR3Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "FR3Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "SGQX71pJkKE",
+      "title": "2015 To 2023 Ford Mustang How To Change Wiper Blades With Sizes & Part Numbers - Quick & Easy",
+      "channel": "Paul79UF",
+      "views": 1669,
+      "duration_s": 48,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:48 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Dc8mRjvI4XY",
+      "title": "FORD MUSTANG BATTERY REPLACEMENT 2015 2016 2017 2018 2019 2020 2021 2022 2023",
+      "channel": "Electrical Car Repair LIVE",
+      "views": 77193,
+      "duration_s": 380,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:20 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 96R (Ford BXT-96R-590)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some cars use group T4 or 67R."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "cDwjhn_D_O0",
+      "title": "How To Change Mustang Brake Pads & Rotors (2015-2023)",
+      "channel": "Late Model Restoration (LMR)",
+      "views": 204504,
+      "duration_s": 398,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:38 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "JaApgExkQf8",
+      "title": "FORD MUSTANG ECOBOOST SPARK PLUG REPLACEMENT (2015–2023 S550) Fixty #Fixty",
+      "channel": "Alex Melko DIY",
+      "views": 9203,
+      "duration_s": 431,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": "Shown on the 2.3L EcoBoost.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.3L EcoBoost and V8",
+       "spec": "Motorcraft CYFS-12Y-T6 (replaces CYFS-12F-5)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, alternate",
+       "spec": "Motorcraft CYFS-12Y-PCTX (replaces CYFS-12Y-2)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-T6 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Jlhp5ZKf2hk",
+      "title": "2015 Ford Mustang HID D3s Head Light Replace  EASY!  WATCH THIS FIRST",
+      "channel": "Tools And Tactics",
+      "views": 46778,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "uD47VccZob4",
+      "title": "How to Change Oil in a 2015 Mustang EcoBoost!",
+      "channel": "Matt Maran Motoring",
+      "views": 130135,
+      "duration_s": 496,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": "Shown on the 2.3L EcoBoost.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g7": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2024 Mustang air filter PR3Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2024 Mustang cabin filter FR3Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Ford Mustang wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Ford Mustang battery size by year",
+     "url": "https://www.autopadre.com/battery-size/ford-mustang",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2024 Mustang battery BAGM-48H6-760",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2024 Mustang spark plug CYFS-12Y-T6",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2024 Mustang oil filter AA5Z-6714-A",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2024 Mustang wiper blade FR3Z-17528-AA",
+     "url": "https://www.fordpartsgiant.com/oem-2024-ford-mustang-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "JLT Performance, Inc.: How to Change Air Filter 2024-2026 Mustang GT | JLT Performance",
+     "url": "https://www.youtube.com/watch?v=-SNAc0DvJqw",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to locate and replace cabin air filter 2024 Ford Mustang 2025 s650",
+     "url": "https://www.youtube.com/watch?v=-weC5dmwn80",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Hec: Brake Pad Replacement Tutorial for 2024-2026+ Ford Mustang (Ecoboost non-performance package/brembo)",
+     "url": "https://www.youtube.com/watch?v=fqMl5V3oGpg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Engineered For Speed: How to Change Spark Plugs on a 2024 S650 Mustang EcoBoost ",
+     "url": "https://www.youtube.com/watch?v=Xox0IgMC1OA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "CJ Pony Parts: How to Change the Oil in a 2024 Mustang | S650 Mustang Oil Change",
+     "url": "https://www.youtube.com/watch?v=1tnm-YnxBsw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "-SNAc0DvJqw",
+      "title": "How to Change Air Filter 2024-2026 Mustang GT | JLT Performance",
+      "channel": "JLT Performance, Inc.",
+      "views": 5277,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": "Shown on the 5.0L GT.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Ford PR3Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "PR3Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-weC5dmwn80",
+      "title": "How to locate and replace cabin air filter 2024 Ford Mustang 2025 s650",
+      "channel": "",
+      "views": 0,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford FR3Z-19N619-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "FR3Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "21 in (530 mm); Ford FR3Z-17528-BA",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (480 mm); Ford FR3Z-17528-AA",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "21 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 / 48 (Ford BAGM-48H6-760)",
+       "src": [
+        "S4",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "fqMl5V3oGpg",
+      "title": "Brake Pad Replacement Tutorial for 2024-2026+ Ford Mustang (Ecoboost non-performance package/brembo)",
+      "channel": "Hec",
+      "views": 1292,
+      "duration_s": 1207,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 20:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Xox0IgMC1OA",
+      "title": "How to Change Spark Plugs on a 2024 S650 Mustang EcoBoost ",
+      "channel": "Engineered For Speed",
+      "views": 214,
+      "duration_s": 230,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": "Shown on the 2.3L EcoBoost.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:50 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.3L and 5.0L",
+       "spec": "Motorcraft CYFS-12Y-T6",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, alternate",
+       "spec": "Motorcraft JYSP-12Y-PTX",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12Y-T6 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "1tnm-YnxBsw",
+      "title": "How to Change the Oil in a 2024 Mustang | S650 Mustang Oil Change",
+      "channel": "CJ Pony Parts",
+      "views": 30672,
+      "duration_s": 626,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:26 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Motorcraft AA5Z-6714-A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "AA5Z-6714-A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1170 @@
+{
+ "model": "toyota-yaris",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2007 Yaris air filter 17801-21050",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-yaris-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2007 Yaris cabin filter 87139-52020",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-yaris-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2010 Yaris cabin filter 87139-50060",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-yaris-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Yaris wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-yaris",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Yaris battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-yaris",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2007 Yaris brake pad 04465-52260",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-yaris-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2007 Yaris spark plug 90919-01240",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-yaris-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Toyota Yaris bulb sizes",
+     "url": "https://autofiles.com/bulb-size/toyota/yaris/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "ToyotaPartsDeal: 2007 Yaris oil filter 90915-10003",
+     "url": "https://www.toyotapartsdeal.com/oem-2007-toyota-yaris-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to Replace Engine Air Filter 2007-2012 Toyota Yaris",
+     "url": "https://www.youtube.com/watch?v=AeGUmOboYBE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Craig's DIY Car: How to: Replace cabin air filter (Toyota Yaris/Vitz 2nd gen 2006-2011)",
+     "url": "https://www.youtube.com/watch?v=vyx9fccnDk0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "MINUTE DIY VIDEOS: Toyota Yaris Windshield Wipers Replacement 2007 2008  - 1 1/2 Minute DIY Video",
+     "url": "https://www.youtube.com/watch?v=J3qOw6lLsCs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "RB The Mechanic: How to replace Battery on Toyota Yaris 2007 to 2011   Toyota NO START dead battery",
+     "url": "https://www.youtube.com/watch?v=SDhTGDfbbWo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "LolosGarageDIY: How to replace Front Brake Pads and Rotors Toyota Yaris 2006-2011 Quick and Easy DIY",
+     "url": "https://www.youtube.com/watch?v=7Es-CU1KDCc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Frank's Garage Auto Repair: How to Replace Spark Plugs - 2010 Toyota Yaris",
+     "url": "https://www.youtube.com/watch?v=a6lcS6HMyT0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1NE LIFE CARS: Toyota Yaris - How to Remove and Replace Headlights 2006 - 2011",
+     "url": "https://www.youtube.com/watch?v=W3p6hbBZ1b4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2007-2012 Toyota Yaris 1.5L I4",
+     "url": "https://www.youtube.com/watch?v=FnuyNUoEops",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "AeGUmOboYBE",
+      "title": "How to Replace Engine Air Filter 2007-2012 Toyota Yaris",
+      "channel": "",
+      "views": 0,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-0T030",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0T030 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "vyx9fccnDk0",
+      "title": "How to: Replace cabin air filter (Toyota Yaris/Vitz 2nd gen 2006-2011)",
+      "channel": "Craig's DIY Car",
+      "views": 53590,
+      "duration_s": 255,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:15 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2007-2009",
+       "spec": "Toyota 87139-02090",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2010",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "87139-02090 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "J3qOw6lLsCs",
+      "title": "Toyota Yaris Windshield Wipers Replacement 2007 2008  - 1 1/2 Minute DIY Video",
+      "channel": "MINUTE DIY VIDEOS",
+      "views": 81898,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2007-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "SDhTGDfbbWo",
+      "title": "How to replace Battery on Toyota Yaris 2007 to 2011   Toyota NO START dead battery",
+      "channel": "RB The Mechanic",
+      "views": 7309,
+      "duration_s": 391,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:31 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 26R",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 26R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7Es-CU1KDCc",
+      "title": "How to replace Front Brake Pads and Rotors Toyota Yaris 2006-2011 Quick and Easy DIY",
+      "channel": "LolosGarageDIY",
+      "views": 5608,
+      "duration_s": 431,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:11 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-52260",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "a6lcS6HMyT0",
+      "title": "How to Replace Spark Plugs - 2010 Toyota Yaris",
+      "channel": "Frank's Garage Auto Repair",
+      "views": 21121,
+      "duration_s": 199,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:19 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed, 1.5L)",
+       "spec": "Toyota 90080-91184",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90080-91184 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "W3p6hbBZ1b4",
+      "title": "Toyota Yaris - How to Remove and Replace Headlights 2006 - 2011",
+      "channel": "1NE LIFE CARS",
+      "views": 52371,
+      "duration_s": 633,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:33 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9003 (H4)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FnuyNUoEops",
+      "title": "How to Change Oil 2007-2012 Toyota Yaris 1.5L I4",
+      "channel": "TRQ",
+      "views": 1875,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2007-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1.5L)",
+       "spec": "Toyota 90915-YZZN1",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZN1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 9,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2012,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2012 Yaris air filter 17801-21050",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-yaris-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2018 Yaris air filter 17801-0D060",
+     "url": "https://www.toyotapartsdeal.com/oem-2018-toyota-yaris-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2012 Yaris cabin filter 87139-50100",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-yaris-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Yaris wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-yaris",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Yaris battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-yaris",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2018 Yaris battery 28800-0T060",
+     "url": "https://www.toyotapartsdeal.com/oem-2018-toyota-yaris-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2012 Yaris brake pad 04465-52260",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-yaris-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2012 Yaris spark plug 90919-01240",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-yaris-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "Autofiles: Toyota Yaris bulb sizes",
+     "url": "https://autofiles.com/bulb-size/toyota/yaris/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "ToyotaPartsDeal: 2012 Yaris oil filter 90915-10003",
+     "url": "https://www.toyotapartsdeal.com/oem-2012-toyota-yaris-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "ToyotaPartsDeal: 2018 Yaris brake pad 04465-52310",
+     "url": "https://www.toyotapartsdeal.com/oem-2018-toyota-yaris-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to Replace Engine Air Filter 2012 Toyota Yaris L4 1.5L | TA25655, AF4015",
+     "url": "https://www.youtube.com/watch?v=jvVQXOMRmB8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TickTime: How to replace cabin air filter - Toyota Yaris 2011-2019",
+     "url": "https://www.youtube.com/watch?v=A2KEYW9tjrM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "HEYNER TV: How To Replace Front Wiper Blade On Toyota Yaris 2011-2019 Easy and Quick",
+     "url": "https://www.youtube.com/watch?v=ZMPgiX5mWFQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Toyota Yaris (2011 - 2018) Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=Yzj_cjTtueI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": 2006-2018 Toyota Yaris Front Brake Pad/Rotor Replacement #diyautorepair #mechanic #tireguy",
+     "url": "https://www.youtube.com/watch?v=hTqhjHL5tJU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "The Interior Auto Mechanic: 2006-2018 Toyota Yaris 1NZFE 1NZ-FE Coil Pack and Spark Plug Removal Procedure",
+     "url": "https://www.youtube.com/watch?v=eV65Nr63Qvo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Giannis Papadimas: Toyota Yaris  2011 – 2020  how to remove and replace headlight",
+     "url": "https://www.youtube.com/watch?v=FqAS_W6xfhc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Backyard Chevy: Oil Change Toyota Yaris 1.5L 2007-2018",
+     "url": "https://www.youtube.com/watch?v=3YR-bemDMtg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "jvVQXOMRmB8",
+      "title": "How to Replace Engine Air Filter 2012 Toyota Yaris L4 1.5L | TA25655, AF4015",
+      "channel": "",
+      "views": 0,
+      "duration_s": 117,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2012-2017",
+       "spec": "Toyota 17801-0T030",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2018",
+       "spec": "Toyota 17801-0D060",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0T030 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "A2KEYW9tjrM",
+      "title": "How to replace cabin air filter - Toyota Yaris 2011-2019",
+      "channel": "TickTime",
+      "views": 47465,
+      "duration_s": 109,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:49 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50100 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ZMPgiX5mWFQ",
+      "title": "How To Replace Front Wiper Blade On Toyota Yaris 2011-2019 Easy and Quick",
+      "channel": "HEYNER TV",
+      "views": 143766,
+      "duration_s": 99,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:39 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver, 2012-2015",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger, 2012-2015",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, driver, 2016-2018",
+       "spec": "28 in (700 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 14 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Yzj_cjTtueI",
+      "title": "Toyota Yaris (2011 - 2018) Battery Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2012-2014",
+       "spec": "Group 26R",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2018 hatchback",
+       "spec": "Group LN2 (H5)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 26R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "hTqhjHL5tJU",
+      "title": "2006-2018 Toyota Yaris Front Brake Pad/Rotor Replacement #diyautorepair #mechanic #tireguy",
+      "channel": "",
+      "views": 0,
+      "duration_s": 990,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:30 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2012",
+       "spec": "Toyota 04465-52260",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2018",
+       "spec": "Toyota 04465-52310",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "eV65Nr63Qvo",
+      "title": "2006-2018 Toyota Yaris 1NZFE 1NZ-FE Coil Pack and Spark Plug Removal Procedure",
+      "channel": "The Interior Auto Mechanic",
+      "views": 58377,
+      "duration_s": 454,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed, 1NZ-FE 1.5L)",
+       "spec": "Toyota 90080-91184",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90080-91184 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Hatchback 1NZ-FE engine only. The Mazda-built Yaris iA engine uses different plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "FqAS_W6xfhc",
+      "title": "Toyota Yaris  2011 – 2020  how to remove and replace headlight",
+      "channel": "Giannis Papadimas",
+      "views": 48188,
+      "duration_s": 205,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:25 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9003 (H4)",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "3YR-bemDMtg",
+      "title": "Oil Change Toyota Yaris 1.5L 2007-2018",
+      "channel": "Backyard Chevy",
+      "views": 133793,
+      "duration_s": 418,
+      "upload": null,
+      "match": "title says 2012-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (1NZ-FE 1.5L)",
+       "spec": "Toyota 90915-YZZN1",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZN1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "passenger size 2016-2018",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "group size 2015-2016",
+     "why": "sources conflict"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad number 2013-2017",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

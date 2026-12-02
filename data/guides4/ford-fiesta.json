@@ -1,0 +1,594 @@
+{
+ "model": "ford-fiesta",
+ "diy": {
+  "g6": {
+   "years": [
+    2011,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta air filter BE8Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "FordPartsGiant: 2019 Ford Fiesta air filter CN1Z-9601-A",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-fiesta-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta cabin air filter BE8Z-19N619-A",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta wiper blade BE8Z-17528-A",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta battery BXT-96R-500",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "FordPartsGiant: 2019 Ford Fiesta battery BXT-96R-590",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-fiesta-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta spark plug CYFS-12-YEC",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "FordPartsGiant: 2019 Ford Fiesta spark plug HYFS-093-YEC",
+     "url": "https://www.fordpartsgiant.com/oem-2019-ford-fiesta-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "FordPartsGiant: 2011 Ford Fiesta oil filter BE8Z-6731-AB",
+     "url": "https://www.fordpartsgiant.com/oem-2011-ford-fiesta-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "AutoFiles: 2014 Ford Fiesta bulb size",
+     "url": "http://autofiles.com/bulb-size/ford/fiesta/2014/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 09-19 Ford Fiesta",
+     "url": "https://www.youtube.com/watch?v=Ig6OjceDYD4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Undercar Experts: Ford Fiesta Cabin Air Filter Replacement ( 2011 2012 2013 2014 2015 2016 2017 2018 2019 )",
+     "url": "https://www.youtube.com/watch?v=Wrmw0MmD_V0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Flashback502: Ford Fiesta Windshield Wiper Change for years 2011- 2019",
+     "url": "https://www.youtube.com/watch?v=Sx-sQG0csQc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Auto Repair Guys: HOW TO REPLACE BATTERY ON FORD FIESTA MK7 2008 - 2017",
+     "url": "https://www.youtube.com/watch?v=9KsS_A-F8D0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brake Kit 2011-2019 Ford Fiesta",
+     "url": "https://www.youtube.com/watch?v=6YjpaSwINpk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2019 Ford Fiesta",
+     "url": "https://www.youtube.com/watch?v=tcPACry0gx4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: Ford Fiesta (2013 - 2017) - Replace the headlight bulbs",
+     "url": "https://www.youtube.com/watch?v=uDGE2EkL40s",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Oil 09-19 Ford Fiesta",
+     "url": "https://www.youtube.com/watch?v=cdIS9pMULE0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Ig6OjceDYD4",
+      "title": "How to Replace Engine Air Filter 09-19 Ford Fiesta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 78081,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2011 to 2018 cars)",
+       "spec": "Ford BE8Z-9601-A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2019 cars)",
+       "spec": "Ford CN1Z-9601-A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-9601-A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Wrmw0MmD_V0",
+      "title": "Ford Fiesta Cabin Air Filter Replacement ( 2011 2012 2013 2014 2015 2016 2017 2018 2019 )",
+      "channel": "Undercar Experts",
+      "views": 237509,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Ford BE8Z-19N619-A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-19N619-A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Sx-sQG0csQc",
+      "title": "Ford Fiesta Windshield Wiper Change for years 2011- 2019",
+      "channel": "Flashback502",
+      "views": 84347,
+      "duration_s": 68,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:08 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm), Ford BE8Z-17528-AA",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (406 mm), Ford BE8Z-17528-BA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "9KsS_A-F8D0",
+      "title": "HOW TO REPLACE BATTERY ON FORD FIESTA MK7 2008 - 2017",
+      "channel": "Auto Repair Guys",
+      "views": 148706,
+      "duration_s": 354,
+      "upload": null,
+      "match": "title says 2011-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:54 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2011 to 2018 cars)",
+       "spec": "Ford BXT-96R-500, group 96R",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery (2019 cars)",
+       "spec": "Ford BXT-96R-590, group 96R",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "group 96R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "6YjpaSwINpk",
+      "title": "How to Replace Front Brake Kit 2011-2019 Ford Fiesta",
+      "channel": "TRQ",
+      "views": 48917,
+      "duration_s": 702,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:42 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "tcPACry0gx4",
+      "title": "How to Replace Spark Plugs 2011-2019 Ford Fiesta",
+      "channel": "TRQ",
+      "views": 68490,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (1.6L, 2011 to 2018 cars)",
+       "spec": "Motorcraft CYFS-12-YEC",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2019 cars)",
+       "spec": "Motorcraft HYFS-093-YEC",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "CYFS-12-YEC spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines. The 1.0L and 1.6L turbo engines use different plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "uDGE2EkL40s",
+      "title": "Ford Fiesta (2013 - 2017) - Replace the headlight bulbs",
+      "channel": "Haynes Manuals",
+      "views": 211354,
+      "duration_s": 244,
+      "upload": null,
+      "match": "title says 2013-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:04 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen, 2014 cars)",
+       "spec": "H11",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam (halogen, 2014 cars)",
+       "spec": "H1",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "cdIS9pMULE0",
+      "title": "How to Change Oil 09-19 Ford Fiesta",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 70576,
+      "duration_s": 418,
+      "upload": null,
+      "match": "title says 2011-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Ford BE8Z-6731-AB",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "BE8Z-6731-AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "catalog does not label front sets"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "year-by-year bulb type",
+     "why": "only one year sourced"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

@@ -1,0 +1,1585 @@
+{
+ "model": "chevrolet-traverse",
+ "diy": {
+  "g1": {
+   "years": [
+    2009,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2009 Traverse air filter 15278634",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2009 Traverse cabin air filter 20958479",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2009 Traverse wiper blade 19432590",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Traverse battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Traverse wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2009 Traverse spark plug 19300872",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2017 Traverse spark plug 12681660",
+     "url": "https://www.gmpartsgiant.com/oem-2017-chevrolet-traverse-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2009 Traverse low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2009 Traverse oil filter 12690386",
+     "url": "https://www.gmpartsgiant.com/oem-2009-chevrolet-traverse-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "GMPartsGiant: 2017 Traverse oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2017-chevrolet-traverse-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 09-17 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=Dh9JVe7FZGM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2012 Chevrolet Traverse | AQ1205C",
+     "url": "https://www.youtube.com/watch?v=_0coY6rE5Y4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How To Replace Front Windshield Wiper Blades 2009-2017 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=Dg8W5csa7ug",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "repairED: Chevrolet Traverse Battery Replacement 2009-2017",
+     "url": "https://www.youtube.com/watch?v=5gOK-9HhCA4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How To Replace Front Brakes 2009-2017 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=U81hnClCRKw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Valley Mobile Automotive: 2010-2017 Chevy Traverse Spark Plug Replacement Complete DIY Guide",
+     "url": "https://www.youtube.com/watch?v=bh4RLlnKEjA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How To Replace Headlights 2009-17 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=B1ydYrcuPCI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Perform Oil Change 09-17 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=bMs2H2-FMXc",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Dh9JVe7FZGM",
+      "title": "How to Replace Air Filter 09-17 Chevy Traverse",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 56338,
+      "duration_s": 319,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:19 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 15278634",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "15278634 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_0coY6rE5Y4",
+      "title": "How to Replace Cabin Air Filter 2012 Chevrolet Traverse | AQ1205C",
+      "channel": "Filterheads",
+      "views": 227484,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 20958479",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "20958479 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Dg8W5csa7ug",
+      "title": "How To Replace Front Windshield Wiper Blades 2009-2017 Chevy Traverse",
+      "channel": "",
+      "views": 0,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (2012: 26 in)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2009-2013",
+       "spec": "13 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2014-2017",
+       "spec": "11 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 26 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "5gOK-9HhCA4",
+      "title": "Chevrolet Traverse Battery Replacement 2009-2017",
+      "channel": "repairED",
+      "views": 126158,
+      "duration_s": 428,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:08 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "U81hnClCRKw",
+      "title": "How To Replace Front Brakes 2009-2017 Chevy Traverse",
+      "channel": "TRQ",
+      "views": 81926,
+      "duration_s": 491,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:11 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bh4RLlnKEjA",
+      "title": "2010-2017 Chevy Traverse Spark Plug Replacement Complete DIY Guide",
+      "channel": "Valley Mobile Automotive",
+      "views": 105997,
+      "duration_s": 800,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:20 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2009",
+       "spec": "GM 19542404",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2010-2017",
+       "spec": "GM 12681660",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "19542404 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "B1ydYrcuPCI",
+      "title": "How To Replace Headlights 2009-17 Chevy Traverse",
+      "channel": "TRQ",
+      "views": 182072,
+      "duration_s": 577,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:37 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bMs2H2-FMXc",
+      "title": "How to Perform Oil Change 09-17 Chevy Traverse",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 167180,
+      "duration_s": 575,
+      "upload": null,
+      "match": "title says 2009-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:35 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2009",
+       "spec": "GM 19433934",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter, 2010-2017",
+       "spec": "GM 12731742",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "19433934 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type for eBay",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 19,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2018 Traverse air filter 23321606",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2018 Traverse cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2018 Traverse wiper blades 84580859, 84580856",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Traverse battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Traverse wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2018 Traverse spark plug 12681660",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2018 Traverse headlamp bulb 13587843",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2018 Traverse oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2018-chevrolet-traverse-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Trick Shift Garage: 2018 - 2023 Chevy Traverse Air Filter Replacement - Quick Guide!",
+     "url": "https://www.youtube.com/watch?v=3-E3QHOHo0o",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : How To Replace A 2018 - 2023 Chevy Traverse Cabin Air filter - Change Chevrolet Replacement Location",
+     "url": "https://www.youtube.com/watch?v=HTIMmK7qHIg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Sapaugh Chevrolet Buick GMC: How To Change Wiper Blades 2018 Chevy Traverse",
+     "url": "https://www.youtube.com/watch?v=hgbmIynG8X4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Trick Shift Garage: 2018 - 2023 Chevy Traverse Battery Replacement - Full Walkthrough!",
+     "url": "https://www.youtube.com/watch?v=QJcaOI0vb6E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Carl’s Garage: 2018-2024 front brake pad replacement Acadia Enclave Traverse Blazer",
+     "url": "https://www.youtube.com/watch?v=JF-iVgeAzp0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Random Car knowledge : 2018-2020 Chevy Traverse 3.6L V6 \"Detailed\" Spark Plug replacement tune up",
+     "url": "https://www.youtube.com/watch?v=_KjeaLN-kK8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "916nando: 2019 Chevy Traverse Headlight Bulb Replacement",
+     "url": "https://www.youtube.com/watch?v=d23nJjd1l_U",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2018 - 2023 Chevy Traverse 3.6L Oil Change - Full Walk-through!",
+     "url": "https://www.youtube.com/watch?v=vUyxx9oxK68",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3-E3QHOHo0o",
+      "title": "2018 - 2023 Chevy Traverse Air Filter Replacement - Quick Guide!",
+      "channel": "Trick Shift Garage",
+      "views": 31800,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "GM 23321606",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23321606 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "HTIMmK7qHIg",
+      "title": "How To Replace A 2018 - 2023 Chevy Traverse Cabin Air filter - Change Chevrolet Replacement Location",
+      "channel": "PYR Automotive ",
+      "views": 206905,
+      "duration_s": 201,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:21 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hgbmIynG8X4",
+      "title": "How To Change Wiper Blades 2018 Chevy Traverse",
+      "channel": "Sapaugh Chevrolet Buick GMC",
+      "views": 22038,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QJcaOI0vb6E",
+      "title": "2018 - 2023 Chevy Traverse Battery Replacement - Full Walkthrough!",
+      "channel": "Trick Shift Garage",
+      "views": 99911,
+      "duration_s": 1053,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "JF-iVgeAzp0",
+      "title": "2018-2024 front brake pad replacement Acadia Enclave Traverse Blazer",
+      "channel": "Carl’s Garage",
+      "views": 8121,
+      "duration_s": 726,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_KjeaLN-kK8",
+      "title": "2018-2020 Chevy Traverse 3.6L V6 \"Detailed\" Spark Plug replacement tune up",
+      "channel": "Random Car knowledge ",
+      "views": 30406,
+      "duration_s": 795,
+      "upload": null,
+      "match": "title says 2018-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:15 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.6L V6",
+       "spec": "GM 12681660",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.0L turbo",
+       "spec": "GM 12681659",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681660 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "d23nJjd1l_U",
+      "title": "2019 Chevy Traverse Headlight Bulb Replacement",
+      "channel": "916nando",
+      "views": 139384,
+      "duration_s": 415,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:55 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (2018 listing)",
+       "spec": "GM 13587843",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "vUyxx9oxK68",
+      "title": "2018 - 2023 Chevy Traverse 3.6L Oil Change - Full Walk-through!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 579,
+      "upload": null,
+      "match": "title says 2018-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:39 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.6L V6",
+       "spec": "GM 12731742",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.0L turbo (RS)",
+       "spec": "GM 19417843 (now 12743716)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have LED lights",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "which GM number is driver vs passenger",
+     "why": "side not stated"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 2,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2024 Traverse air filter 23321606",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-traverse-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2024 Traverse cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-traverse-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2024 Traverse wiper blades 84580859, 84580856",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-traverse-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Traverse battery size by year",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Traverse wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-traverse",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2024 Traverse spark plug 12698807",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-traverse-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2024 Traverse oil filter 12727115",
+     "url": "https://www.gmpartsgiant.com/oem-2024-chevrolet-traverse-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": Chevy Traverse - Replace Engine Air Filter - DIY -  2024 and Newer - Buick Enclave - GMC Acadia",
+     "url": "https://www.youtube.com/watch?v=IHD9nWcLoME",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 2024-2026 Chevrolet Traverse Cabin Air Filter Replacement ",
+     "url": "https://www.youtube.com/watch?v=SKTSaEPnzDU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Knights Templar Free Roadside Assistance: Front Brake Pads & Rotor Replacement: 2024 Chevy Traverse Z71",
+     "url": "https://www.youtube.com/watch?v=X-t95m2R0Ro",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Omar Stookey: 2024 Chevrolet Traverse oil change. Oil filter and plug location.",
+     "url": "https://www.youtube.com/watch?v=cu7GHg6F_TI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "IHD9nWcLoME",
+      "title": "Chevy Traverse - Replace Engine Air Filter - DIY -  2024 and Newer - Buick Enclave - GMC Acadia",
+      "channel": "",
+      "views": 0,
+      "duration_s": 177,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 23321606",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23321606 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "SKTSaEPnzDU",
+      "title": "2024-2026 Chevrolet Traverse Cabin Air Filter Replacement ",
+      "channel": "",
+      "views": 0,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "X-t95m2R0Ro",
+      "title": "Front Brake Pads & Rotor Replacement: 2024 Chevy Traverse Z71",
+      "channel": "Knights Templar Free Roadside Assistance",
+      "views": 3802,
+      "duration_s": 1512,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:12 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.5L turbo",
+       "spec": "GM 12698807",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2024 3.6L V6",
+       "spec": "GM 12681660",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12698807 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "cu7GHg6F_TI",
+      "title": "2024 Chevrolet Traverse oil change. Oil filter and plug location.",
+      "channel": "Omar Stookey",
+      "views": 8077,
+      "duration_s": 166,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L turbo",
+       "spec": "GM 12727115",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 2024 3.6L V6",
+       "spec": "GM 12731742",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12727115 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "which GM number is driver vs passenger",
+     "why": "side not stated"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 2,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

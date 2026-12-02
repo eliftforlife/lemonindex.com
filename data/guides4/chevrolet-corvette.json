@@ -2547,13 +2547,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Battery",
-       "spec": "Group size not verified; match your old battery label or a store fitment lookup",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "C7 Corvette AGM battery",
      "skip_if": "If the car has battery-registration needs after a swap, a shop can do it.",
      "note": "The video description mentions a 48 AGM battery, but only in a video, so it is not given as a spec."
@@ -2729,13 +2723,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Engine oil",
-       "spec": "Grade and capacity: use your owner's manual (no written source loaded)",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "C7 Corvette oil filter",
      "skip_if": "Dry sump systems must be filled correctly; if unsure, use a shop.",
      "note": "Filter tightening: follow the factory service manual; no written source loaded, so no turn count or torque given."
@@ -2786,6 +2774,16 @@
      "job": "battery",
      "fact": "Group 48 AGM",
      "why": "stated only in a video description (and ambiguous: it describes a temporary battery)"
+    },
+    {
+     "job": "battery",
+     "fact": "Battery",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Engine oil",
+     "why": "no source"
     }
    ],
    "review": {
@@ -2845,12 +2843,7 @@
       20
      ],
      "basis": "S1: the video runs 10 min with an aftermarket filter swap",
-     "risk": {
-      "level": "low",
-      "what": "Dropping debris into the intake or a loose airbox cover (our estimate)",
-      "how_bad": "A cheap re-do; debris in the intake is the real risk",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "Basic hand tools (see video; tool list not sourced)",
@@ -2890,12 +2883,7 @@
       10
      ],
      "basis": "S2: the video does it in about 5 minutes and calls it quick and easy",
-     "risk": {
-      "level": "low",
-      "what": "Breaking a trim clip while pulling a panel (our estimate)",
-      "how_bad": "A few dollars for a clip",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "No or minimal tools (see video)",
@@ -2927,18 +2915,8 @@
       10
      ],
      "basis": "OUR estimate: wiper blades are a no-tools job on most cars; no C8 source found",
-     "risk": {
-      "level": "low",
-      "what": "Letting the wiper arm snap onto the glass",
-      "how_bad": "A cracked windshield, hundreds of dollars",
-      "src": []
-     },
-     "tools": [
-      {
-       "t": "No tools",
-       "src": []
-      }
-     ],
+     "risk": {},
+     "tools": [],
      "torque": [],
      "parts": [],
      "ebay_q": "C8 Corvette wiper blades",
@@ -3048,18 +3026,8 @@
       240
      ],
      "basis": "OUR estimate: mid-engine layout makes plug access harder; no written source found",
-     "risk": {
-      "level": "high",
-      "what": "Cross-threading a plug or damaging a coil boot",
-      "how_bad": "A damaged cylinder head thread",
-      "src": []
-     },
-     "tools": [
-      {
-       "t": "Spark plug socket and torque wrench",
-       "src": []
-      }
-     ],
+     "risk": {},
+     "tools": [],
      "torque": [],
      "parts": [],
      "ebay_q": "C8 Corvette spark plugs",
@@ -3070,17 +3038,8 @@
      "video": null,
      "video_note": "C8 uses sealed LED headlights; no matching bulb-swap video",
      "difficulty": 5,
-     "minutes": [
-      0,
-      0
-     ],
      "basis": "S: no replaceable bulb is documented in the sources found",
-     "risk": {
-      "level": "low",
-      "what": "Not applicable",
-      "how_bad": "Not a bulb job; a failed unit means a headlight assembly",
-      "src": []
-     },
+     "risk": {},
      "tools": [],
      "torque": [],
      "parts": [],

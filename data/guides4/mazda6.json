@@ -2169,12 +2169,7 @@
       10
      ],
      "basis": "Video is 81 s; S13 says swap both blades",
-     "risk": {
-      "level": "low",
-      "what": "Letting the wiper arm snap back onto the glass",
-      "how_bad": "Can chip or crack the glass (our estimate, not sourced)",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "No tools needed for a standard blade (video is 81 s)",
@@ -2253,12 +2248,7 @@
       120
      ],
      "basis": "Video is about 10 min of work; first-timers need jacking time. Our estimate",
-     "risk": {
-      "level": "high",
-      "what": "Caliper bolts or pads put back wrong (our rating)",
-      "how_bad": "Reduced braking; this is a safety job",
-      "src": []
-     },
+     "risk": {},
      "tools": [
       {
        "t": "Floor jack and jack stands (never work under a car on a jack alone)",
@@ -2766,13 +2756,7 @@
       }
      ],
      "torque": [],
-     "parts": [
-      {
-       "p": "Front wiper blades",
-       "spec": "Driver and passenger lengths not sourced; match the old blades",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "mazda 6 wiper blades",
      "skip_if": "Never; hold the arm so it cannot slam the glass",
      "note": "Mazda's manual says to set the wiper lever to OFF when servicing, and keep solvents and hot wax off the blades (S6). The manual gives no sizes."
@@ -2881,13 +2865,7 @@
        ]
       }
      ],
-     "parts": [
-      {
-       "p": "Front brake pads (and rotors if worn)",
-       "spec": "Not sourced by trim; match your VIN",
-       "src": []
-      }
-     ],
+     "parts": [],
      "ebay_q": "mazda 6 front brake pads",
      "skip_if": "If you have never used jack stands or a torque wrench, or the pedal feels soft, use a shop",
      "note": "Caliper bolt torque was only given in video form, so it is left out. Use a service manual."
@@ -2934,11 +2912,6 @@
         "S2",
         "S8"
        ]
-      },
-      {
-       "p": "Spark plugs, 2.5 L turbo (2018-2019)",
-       "spec": "Not covered by the 2016 manual; not sourced",
-       "src": []
       }
      ],
      "ebay_q": "PE5R-18-110 spark plug",
@@ -3054,11 +3027,6 @@
         "S3",
         "S10"
        ]
-      },
-      {
-       "p": "Oil filter",
-       "spec": "Part number not sourced",
-       "src": []
       }
      ],
      "ebay_q": "0W-20 oil mazda 6 oil filter",
@@ -3116,6 +3084,26 @@
      "job": "headlight-bulbs",
      "fact": "Which trims and years have LED headlights",
      "why": "Only the manual's general LED option listing opened; the research file says LED headlamps on the 2016 Grand Touring"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "Front wiper blades",
+     "why": "no source"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "Front brake pads (and rotors if worn)",
+     "why": "no source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "Spark plugs, 2.5 L turbo (2018-2019)",
+     "why": "no source"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "Oil filter",
+     "why": "no source"
     }
    ],
    "review": {

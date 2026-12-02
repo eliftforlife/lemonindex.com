@@ -1,0 +1,1609 @@
+{
+ "model": "chevrolet-colorado",
+ "diy": {
+  "g1": {
+   "years": [
+    2004,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "GM Parts Giant: 2004 Chevrolet Colorado air filter 15202408",
+     "url": "https://www.gmpartsgiant.com/oem-2004-chevrolet-colorado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GM Parts Giant: 2012 Chevrolet Colorado air filter 15942429",
+     "url": "https://www.gmpartsgiant.com/oem-2012-chevrolet-colorado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GM Parts Giant: 2004 Chevrolet Colorado cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2004-chevrolet-colorado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Colorado wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Colorado battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GM Parts Giant: 2004 Chevrolet Colorado spark plug 12681663",
+     "url": "https://www.gmpartsgiant.com/oem-2004-chevrolet-colorado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GM Parts Giant: 2012 Chevrolet Colorado spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2012-chevrolet-colorado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Chevrolet Colorado bulb size",
+     "url": "https://www.autofiles.com/bulb-size/chevrolet/colorado/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "GM Parts Giant: 2004 Chevrolet Colorado oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2004-chevrolet-colorado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "GM Parts Giant: 2012 Chevrolet Colorado oil filter 19433934",
+     "url": "https://www.gmpartsgiant.com/oem-2012-chevrolet-colorado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 04-12 Chevy Colorado",
+     "url": "https://www.youtube.com/watch?v=j_2OgTjwbfM",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Installing an aftermarket cabin air filter in a 2004-2012 GMC Canyon or Chevy Colorado",
+     "url": "https://www.youtube.com/watch?v=qgZKQM9OP6g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2004-2012 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=52aBr_37Nto",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2004-2012 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=fHCu49V3RR8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2003-2012 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=GE0_GXZqI3s",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plug 04-16 Chevy Colorado",
+     "url": "https://www.youtube.com/watch?v=ONZoudrrDNg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 04-12 Chevy Colorado",
+     "url": "https://www.youtube.com/watch?v=tnJcPgG6qFw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Backyard Chevy: Oil Change Chevy Colorado 2004-2006 (How to Change Oil GMC Canyon)",
+     "url": "https://www.youtube.com/watch?v=IHqub5pPlTY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "j_2OgTjwbfM",
+      "title": "How To Replace Engine Air Filter 04-12 Chevy Colorado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 49843,
+      "duration_s": 105,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:45 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2.8L, 2.9L, 3.5L and 3.7L (2004 style)",
+       "spec": "GM 15202408",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Air filter, 2.9L, 3.7L and 5.3L (2012 style)",
+       "spec": "GM 15942429",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "15202408 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "qgZKQM9OP6g",
+      "title": "Installing an aftermarket cabin air filter in a 2004-2012 GMC Canyon or Chevy Colorado",
+      "channel": "",
+      "views": 0,
+      "duration_s": 445,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "52aBr_37Nto",
+      "title": "How to Replace Wiper Blades 2004-2012 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 2861,
+      "duration_s": 133,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:13 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "fHCu49V3RR8",
+      "title": "How to Replace Battery 2004-2012 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 5913,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, all engines",
+       "spec": "Group 86",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 86 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "GE0_GXZqI3s",
+      "title": "How to Replace Front Brakes 2003-2012 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 92907,
+      "duration_s": 1045,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:25 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ONZoudrrDNg",
+      "title": "How to Replace Spark Plug 04-16 Chevy Colorado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 332532,
+      "duration_s": 569,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 4 and 5 cylinder",
+       "spec": "GM 12681663",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 5.3L V8",
+       "spec": "GM 19417055",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12681663 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "tnJcPgG6qFw",
+      "title": "How to Replace Headlight 04-12 Chevy Colorado",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 363407,
+      "duration_s": 420,
+      "upload": null,
+      "match": "title says 2004-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:00 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "IHqub5pPlTY",
+      "title": "Oil Change Chevy Colorado 2004-2006 (How to Change Oil GMC Canyon)",
+      "channel": "Backyard Chevy",
+      "views": 81634,
+      "duration_s": 413,
+      "upload": null,
+      "match": "title says 2004-2006"
+     },
+     "video_note": "Shown on the 2004-2006 truck; later years are similar.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:53 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.8L and 2.9L",
+       "spec": "GM 12731172",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.5L and 3.7L",
+       "spec": "GM 12731179",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter, 5.3L V8",
+       "spec": "GM 19433934",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {
+    "T1": {
+     "title": "GM Parts Giant: 2015 Chevrolet Colorado air filter 94775933",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-colorado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T1b": {
+     "title": "GM Parts Giant: 2022 Chevrolet Colorado air filter 23248945",
+     "url": "https://www.gmpartsgiant.com/oem-2022-chevrolet-colorado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "GM Parts Giant: 2015 Chevrolet Colorado cabin air filter 23135671",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-colorado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "AutoPadre: Chevrolet Colorado wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "T4": {
+     "title": "AutoPadre: Chevrolet Colorado battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "T5": {
+     "title": "GM Parts Giant: 2015 Chevrolet Colorado spark plug 12680074",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-colorado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T5b": {
+     "title": "GM Parts Giant: 2022 Chevrolet Colorado spark plug 12646780",
+     "url": "https://www.gmpartsgiant.com/oem-2022-chevrolet-colorado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "AutoFiles: Chevrolet Colorado bulb size",
+     "url": "https://www.autofiles.com/bulb-size/chevrolet/colorado/",
+     "kind": "reference"
+    },
+    "T7": {
+     "title": "GM Parts Giant: 2015 Chevrolet Colorado oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-colorado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T7b": {
+     "title": "GM Parts Giant: 2022 Chevrolet Colorado oil filter 55594651",
+     "url": "https://www.gmpartsgiant.com/oem-2022-chevrolet-colorado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Fix it Flip: Chevrolet Colorado Engine Air Filter Replacement ( 2015 - 2022 )",
+     "url": "https://www.youtube.com/watch?v=B0OdqBlFmq8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Chevrolet Colorado Cabin Air Filter Replacement ( 2015 - 2022 )",
+     "url": "https://www.youtube.com/watch?v=_fKvhk0guIc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2015-2022 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=g0g6ahipevk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2015-2022 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=gtAKmHjif2E",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2015-2022 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=ALPLwPaaYas",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": How to Replace Spark Plugs 2015-2022 Chevrolet Colorado 3.6L V6",
+     "url": "https://www.youtube.com/watch?v=frynJ3BbKaY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2015-2022 Chevrolet Colorado",
+     "url": "https://www.youtube.com/watch?v=529WflvpzGs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2015-2022 Chevrolet Colorado 3.6L V6",
+     "url": "https://www.youtube.com/watch?v=O-_MdX154zY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "B0OdqBlFmq8",
+      "title": "Chevrolet Colorado Engine Air Filter Replacement ( 2015 - 2022 )",
+      "channel": "Fix it Flip",
+      "views": 29170,
+      "duration_s": 267,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:27 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2.5L and 3.6L",
+       "spec": "GM 94775933",
+       "src": [
+        "T1"
+       ]
+      },
+      {
+       "p": "Air filter, 2.8L diesel",
+       "spec": "GM 23248945",
+       "src": [
+        "T1b"
+       ]
+      }
+     ],
+     "ebay_q": "94775933 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_fKvhk0guIc",
+      "title": "Chevrolet Colorado Cabin Air Filter Replacement ( 2015 - 2022 )",
+      "channel": "",
+      "views": 0,
+      "duration_s": 281,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:41 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23135671",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "23135671 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "g0g6ahipevk",
+      "title": "How to Replace Front Wiper Blades 2015-2022 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 2499,
+      "duration_s": 94,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:34 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "gtAKmHjif2E",
+      "title": "How to Replace Battery 2015-2022 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 3920,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.5L and 3.6L gas",
+       "spec": "Group H6 (48)",
+       "src": [
+        "T4"
+       ]
+      },
+      {
+       "p": "Battery, 2.8L diesel",
+       "spec": "Group H8 (49)",
+       "src": [
+        "T4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ALPLwPaaYas",
+      "title": "How to Replace Front Brakes 2015-2022 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 25198,
+      "duration_s": 680,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "frynJ3BbKaY",
+      "title": "How to Replace Spark Plugs 2015-2022 Chevrolet Colorado 3.6L V6",
+      "channel": "",
+      "views": 0,
+      "duration_s": 672,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": "Shown on the 3.6L; the 2.5L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:12 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.5L",
+       "spec": "GM 12680074",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.6L V6 (2015-2016)",
+       "spec": "GM 12681660",
+       "src": [
+        "T5"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.6L V6 (2017-2022)",
+       "spec": "GM 12646780",
+       "src": [
+        "T5b"
+       ]
+      }
+     ],
+     "ebay_q": "12680074 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 2.8L diesel has glow plugs, not spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "529WflvpzGs",
+      "title": "How to Replace Low Beam Bulbs 2015-2022 Chevrolet Colorado",
+      "channel": "TRQ",
+      "views": 8906,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "T6"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "O-_MdX154zY",
+      "title": "How to Change Oil 2015-2022 Chevrolet Colorado 3.6L V6",
+      "channel": "TRQ",
+      "views": 6191,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": "Shown on the 3.6L; the 2.5L and diesel differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L",
+       "spec": "GM 25206377",
+       "src": [
+        "T7"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.6L V6",
+       "spec": "GM 55594651",
+       "src": [
+        "T7b"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.8L diesel",
+       "spec": "GM 12679114",
+       "src": [
+        "T7b"
+       ]
+      }
+     ],
+     "ebay_q": "25206377 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Early 3.6L trucks may use a different filter; check your engine."
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "U1": {
+     "title": "GM Parts Giant: 2023 Chevrolet Colorado air filter 84848112",
+     "url": "https://www.gmpartsgiant.com/oem-2023-chevrolet-colorado-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U2": {
+     "title": "GM Parts Giant: 2023 Chevrolet Colorado cabin air filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2023-chevrolet-colorado-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U3": {
+     "title": "AutoPadre: Chevrolet Colorado wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "U4": {
+     "title": "AutoPadre: Chevrolet Colorado battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-colorado",
+     "kind": "reference"
+    },
+    "U5": {
+     "title": "GM Parts Giant: 2023 Chevrolet Colorado spark plug 12688094",
+     "url": "https://www.gmpartsgiant.com/oem-2023-chevrolet-colorado-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U6": {
+     "title": "GM Parts Giant: 2023 Chevrolet Colorado low beam bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2023-chevrolet-colorado-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "U7": {
+     "title": "GM Parts Giant: 2023 Chevrolet Colorado oil filter 19433936",
+     "url": "https://www.gmpartsgiant.com/oem-2023-chevrolet-colorado-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Driven276: 2023-2026 Chevy Colorado/ GMC Canyon Air Filter Change + MAF Sensor Cleaning | Maintenance Guide",
+     "url": "https://www.youtube.com/watch?v=3eiiI2oqQxs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2023 2024 Chevrolet Colorado Cabin air filter replacement  2025",
+     "url": "https://www.youtube.com/watch?v=q0BhJcLaOwI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TonyTheTechnician: 23-25 Chevy Colorado New Front Brakes Rotors and Wear Sensor from Power Stop A look at my Issues",
+     "url": "https://www.youtube.com/watch?v=NFHE-eYQtlY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Jason Explains Things: Chevy Colorado / GMC Canyon Oil Change FULL SERVICE (2023 and UP)",
+     "url": "https://www.youtube.com/watch?v=NQu30h5im4g",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3eiiI2oqQxs",
+      "title": "2023-2026 Chevy Colorado/ GMC Canyon Air Filter Change + MAF Sensor Cleaning | Maintenance Guide",
+      "channel": "Driven276",
+      "views": 1923,
+      "duration_s": 1075,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:55 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 2.7L",
+       "spec": "GM 84848112",
+       "src": [
+        "U1"
+       ]
+      }
+     ],
+     "ebay_q": "84848112 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "q0BhJcLaOwI",
+      "title": "2023 2024 Chevrolet Colorado Cabin air filter replacement  2025",
+      "channel": "Oil Light Reset ",
+      "views": 21808,
+      "duration_s": 92,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:32 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "U2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "U3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "U3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.7L",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "U4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NFHE-eYQtlY",
+      "title": "23-25 Chevy Colorado New Front Brakes Rotors and Wear Sensor from Power Stop A look at my Issues",
+      "channel": "TonyTheTechnician",
+      "views": 12527,
+      "duration_s": 1047,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:27 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.7L",
+       "spec": "GM 12688094",
+       "src": [
+        "U5"
+       ]
+      }
+     ],
+     "ebay_q": "12688094 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "U6"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "NQu30h5im4g",
+      "title": "Chevy Colorado / GMC Canyon Oil Change FULL SERVICE (2023 and UP)",
+      "channel": "Jason Explains Things",
+      "views": 69638,
+      "duration_s": 706,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.7L",
+       "spec": "GM 19433936",
+       "src": [
+        "U7"
+       ]
+      }
+     ],
+     "ebay_q": "19433936 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no direct source for 2023-2025"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

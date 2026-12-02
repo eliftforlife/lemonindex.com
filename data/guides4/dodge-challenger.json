@@ -1,0 +1,615 @@
+{
+ "model": "dodge-challenger",
+ "diy": {
+  "g3": {
+   "years": [
+    2009,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2009 Challenger air filter 5037615AA",
+     "url": "https://www.moparpartsgiant.com/oem-2009-dodge-challenger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2023 Challenger air filter 68322213AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-dodge-challenger-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2023 Challenger cabin air filter 68575487AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-dodge-challenger-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2009 Challenger wiper blade 68015148AA",
+     "url": "https://www.moparpartsgiant.com/oem-2009-dodge-challenger-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Dodge Challenger wiper size",
+     "url": "https://www.autopadre.com/wiper-size/dodge-challenger",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "MoparPartsGiant: 2009 Challenger battery 4608719AE",
+     "url": "https://www.moparpartsgiant.com/oem-2009-dodge-challenger-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "MoparPartsGiant: 2023 Challenger battery 56029635AD",
+     "url": "https://www.moparpartsgiant.com/oem-2023-dodge-challenger-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "MoparPartsGiant: 2009 Challenger headlamp bulb L0000H13",
+     "url": "https://www.moparpartsgiant.com/oem-2009-dodge-challenger-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "MoparPartsGiant: 2023 Challenger headlamp bulb L0000D3S",
+     "url": "https://www.moparpartsgiant.com/oem-2023-dodge-challenger-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "MoparPartsGiant: 2009 Challenger oil filter 4884899AC",
+     "url": "https://www.moparpartsgiant.com/oem-2009-dodge-challenger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "MoparPartsGiant: 2023 Challenger oil filter 4892339BE",
+     "url": "https://www.moparpartsgiant.com/oem-2023-dodge-challenger-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": ": How to Replace the air filter on the Dodge Challenger 2008-2018",
+     "url": "https://www.youtube.com/watch?v=v4XrWuIvia8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2016 Dodge Challenger | AQ1209",
+     "url": "https://www.youtube.com/watch?v=WFnmYlUZ1Xs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Flashback502: Dodge Challenger 2015-2019 Windshield Wiper Change-Easy!",
+     "url": "https://www.youtube.com/watch?v=awvshNZD4no",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Dodge Challenger 2008-2018",
+     "url": "https://www.youtube.com/watch?v=oZpiaF3vhHk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": 2008 To 2023 Dodge Challenger How To Change Front Brake Pads With Part Numbers",
+     "url": "https://www.youtube.com/watch?v=k8Ye6xpIB1E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: How to Replace the spark plugs on the Dodge Challenger 2008-2018",
+     "url": "https://www.youtube.com/watch?v=PFMyK4yzrso",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Flashback502: Dodge Challenger 2015-2019 Headlight Change",
+     "url": "https://www.youtube.com/watch?v=iZTrWzTHkzg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Buckeye Ballistics: 11-23 Dodge Challenger 3.6 Oil Change & Filter GT SXT AWD V6",
+     "url": "https://www.youtube.com/watch?v=LI7tNf-yjRU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "v4XrWuIvia8",
+      "title": "How to Replace the air filter on the Dodge Challenger 2008-2018",
+      "channel": "",
+      "views": 0,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Mopar 68678266AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (5.7L and 6.1L V8)",
+       "spec": "Mopar 5037615AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (6.4L V8)",
+       "spec": "Mopar 68322213AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68678266AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Check your engine: the 3.6L V6 and 6.2L V8 use a different filter than the ones listed."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "WFnmYlUZ1Xs",
+      "title": "How to Replace Cabin Air Filter 2016 Dodge Challenger | AQ1209",
+      "channel": "Filterheads",
+      "views": 13216,
+      "duration_s": 121,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Mopar 68575487AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68575487AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "awvshNZD4no",
+      "title": "Dodge Challenger 2015-2019 Windshield Wiper Change-Easy!",
+      "channel": "Flashback502",
+      "views": 56684,
+      "duration_s": 65,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:05 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, factory (all engines)",
+       "spec": "Mopar 68015148AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "oZpiaF3vhHk",
+      "title": "How to Replace the battery on the Dodge Challenger 2008-2018",
+      "channel": "Haynes Manuals",
+      "views": 119130,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2009-2010 models)",
+       "spec": "Mopar 4608719AE",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery (2023 models)",
+       "spec": "Mopar 56029635AD",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "4608719AE battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "k8Ye6xpIB1E",
+      "title": "2008 To 2023 Dodge Challenger How To Change Front Brake Pads With Part Numbers",
+      "channel": "",
+      "views": 0,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "PFMyK4yzrso",
+      "title": "How to Replace the spark plugs on the Dodge Challenger 2008-2018",
+      "channel": "Haynes Manuals",
+      "views": 77610,
+      "duration_s": 574,
+      "upload": null,
+      "match": "title says 2009-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "iZTrWzTHkzg",
+      "title": "Dodge Challenger 2015-2019 Headlight Change",
+      "channel": "Flashback502",
+      "views": 383754,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, halogen",
+       "spec": "H13",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Low beam bulb, HID headlights",
+       "spec": "D3S",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H13 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID headlights use a D3S bulb. Replacing it is a shop job on most cars."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "LI7tNf-yjRU",
+      "title": "11-23 Dodge Challenger 3.6 Oil Change & Filter GT SXT AWD V6",
+      "channel": "Buckeye Ballistics",
+      "views": 60411,
+      "duration_s": 424,
+      "upload": null,
+      "match": "title says 2011-2023"
+     },
+     "video_note": "Shown on the 3.6L V6; the V8 filter is a different part.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L and 3.6L V6)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L, 6.1L, 6.2L and 6.4L V8)",
+       "spec": "Mopar 4884899AC",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "4892339BE oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "varies by trim, no single source"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "3.6L V6 and 6.2L V8 filter numbers",
+     "why": "not matched to an engine on the source"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

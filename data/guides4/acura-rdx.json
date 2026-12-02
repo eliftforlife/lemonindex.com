@@ -1,0 +1,1554 @@
+{
+ "model": "acura-rdx",
+ "diy": {
+  "g1": {
+   "years": [
+    2007,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "Acura Parts Warehouse: 2007 RDX air filter 17220-RWC-A00",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Acura Parts Warehouse: 2007 RDX cabin air filter 80292-SDA-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Acura Parts Warehouse: 2007 RDX front brake pad set 45022-SHJ-415",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Acura Parts Warehouse: 2007 RDX spark plug 12290-RWC-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Acura Parts Warehouse: 2007 RDX oil filter 15400-PLM-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Acura Parts Warehouse: 2007 RDX wiper blades 76620-STK-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2007-acura-rdx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Acura RDX battery size",
+     "url": "https://www.autopadre.com/battery-size/acura-rdx",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: Acura RDX wiper size",
+     "url": "https://www.autopadre.com/wiper-size/acura-rdx",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoFiles: Acura RDX bulb size",
+     "url": "https://autofiles.com/bulb-size/acura/rdx/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Techs&Tricks: HOW TO REPLACE AIR FILTER ON ACURA RDX 2007",
+     "url": "https://www.youtube.com/watch?v=xhfUYwmVdew",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fixing cars and stuff: Front brake pad replacement 2007 Acura RDX install front pads",
+     "url": "https://www.youtube.com/watch?v=HRodLdQeV4o",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "MotorStuff: Replacing spark plugs, ignition coil - '07 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=BzR6O3LjqZc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Parks and Pizza: 2007 Acura RDX Oil Change and Air Filter Change",
+     "url": "https://www.youtube.com/watch?v=g_YdoyYBuW4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "xhfUYwmVdew",
+      "title": "HOW TO REPLACE AIR FILTER ON ACURA RDX 2007",
+      "channel": "Techs&Tricks",
+      "views": 1453,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.3L turbo)",
+       "spec": "Acura 17220-RWC-A00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RWC-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Acura 80292-SDA-A01 (older 80292-SDA-407 also listed)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-A01 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm), Acura 76620-STK-A02",
+       "src": [
+        "S6",
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm), Acura 76630-STK-A01",
+       "src": [
+        "S6",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HRodLdQeV4o",
+      "title": "Front brake pad replacement 2007 Acura RDX install front pads",
+      "channel": "Fixing cars and stuff",
+      "views": 6092,
+      "duration_s": 839,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:59 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Acura 45022-SHJ-415",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "BzR6O3LjqZc",
+      "title": "Replacing spark plugs, ignition coil - '07 Acura RDX",
+      "channel": "MotorStuff",
+      "views": 13150,
+      "duration_s": 711,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:51 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.3L turbo)",
+       "spec": "Acura 12290-RWC-A01",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "12290-RWC-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (HID)",
+       "spec": "D2S",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "D2S headlight bulb",
+     "skip_if": "You are not comfortable working around HID parts.",
+     "note": "The low beams are HID. Most owners leave this to a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "g_YdoyYBuW4",
+      "title": "2007 Acura RDX Oil Change and Air Filter Change",
+      "channel": "Parks and Pizza",
+      "views": 7133,
+      "duration_s": 397,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:37 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Acura 15400-PLM-A02",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "matching video",
+     "why": "none in pack"
+    },
+    {
+     "job": "battery",
+     "fact": "video",
+     "why": "pack video is not a replacement"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "Acura Parts Warehouse: 2013 RDX air filter 17220-R8A-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Acura Parts Warehouse: 2013 RDX cabin air filter 80292-SDA-407",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Acura Parts Warehouse: 2013 RDX wiper blades 76620-TX4-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Acura Parts Warehouse: 2013 RDX battery 31500-TK8-A2100M",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Acura Parts Warehouse: 2013 RDX front brake pad set 45022-TX4-305",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Acura Parts Warehouse: 2013 RDX spark plug 12290-R70-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Acura Parts Warehouse: 2013 RDX oil filter 15400-PLM-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2013-acura-rdx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Acura RDX wiper size",
+     "url": "https://www.autopadre.com/wiper-size/acura-rdx",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoFiles: Acura RDX bulb size",
+     "url": "https://autofiles.com/bulb-size/acura/rdx/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "AutoPadre: Acura RDX battery size",
+     "url": "https://www.autopadre.com/battery-size/acura-rdx",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": 5-Minute Air Filter Change on Acura RDX 2013-2018",
+     "url": "https://www.youtube.com/watch?v=ugN2sAjUBVo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2013-2018 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=LJMCBeJnDYA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2013-2018 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=MfGz8pdrjAY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2013-2018 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=UnHU97ybJLA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2012-2018 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=7j0WSH84ZGo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2013-2018 Acura RDX 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=SvV-_FgkrKs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2013-2018 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=esgim3LDFbU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2013-2018 Acura RDX 3.5L V6",
+     "url": "https://www.youtube.com/watch?v=oUyIgak0Pww",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ugN2sAjUBVo",
+      "title": "5-Minute Air Filter Change on Acura RDX 2013-2018",
+      "channel": "",
+      "views": 0,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Acura 17220-R8A-A01",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-R8A-A01 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "LJMCBeJnDYA",
+      "title": "How to Replace Cabin Filter 2013-2018 Acura RDX",
+      "channel": "TRQ",
+      "views": 678,
+      "duration_s": 111,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:51 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Acura 80292-SDA-407",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "MfGz8pdrjAY",
+      "title": "How to Replace Front Wiper Blade Set 2013-2018 Acura RDX",
+      "channel": "TRQ",
+      "views": 738,
+      "duration_s": 60,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:00 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm), Acura 76620-TX4-A02",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm), Acura 76630-TX4-A02",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "14 in, Acura 76730-S2X-003",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "UnHU97ybJLA",
+      "title": "How to Replace Battery 2013-2018 Acura RDX",
+      "channel": "TRQ",
+      "views": 1604,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (Acura 31500-TK8-A2100M, 630 CCA)",
+       "src": [
+        "S4",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "7j0WSH84ZGo",
+      "title": "How to Replace Front Brakes 2012-2018 Acura RDX",
+      "channel": "TRQ",
+      "views": 1035,
+      "duration_s": 538,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:58 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Acura 45022-TX4-305",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "SvV-_FgkrKs",
+      "title": "How to Replace Spark Plugs 2013-2018 Acura RDX 3.5L V6",
+      "channel": "TRQ",
+      "views": 2416,
+      "duration_s": 154,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      90,
+      180
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (3.5L V6)",
+       "spec": "Acura 12290-R70-A01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R70-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "The V6 rear plugs sit under the intake manifold, so this takes longer than a four cylinder."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "esgim3LDFbU",
+      "title": "How to Replace Low Beam Bulbs 2013-2018 Acura RDX",
+      "channel": "TRQ",
+      "views": 1510,
+      "duration_s": 191,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:11 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (H11, 2013-2015 halogen)",
+       "spec": "H11",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID headlights use a D2S low beam bulb and should go to a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "oUyIgak0Pww",
+      "title": "How to Change Oil 2013-2018 Acura RDX 3.5L V6",
+      "channel": "TRQ",
+      "views": 1115,
+      "duration_s": 235,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:55 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Acura 15400-PLM-A02",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Acura Parts Warehouse: 2019 RDX air filter 17220-5MS-H00",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "Acura Parts Warehouse: 2019 RDX cabin air filter 80291-T5R-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "Acura Parts Warehouse: 2019 RDX wiper blades 76620-TJB-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "Acura Parts Warehouse: 2019 RDX battery 31500-TZ7-AGM100M",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "Acura Parts Warehouse: 2019 RDX front pad set 45022-TJB-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "Acura Parts Warehouse: 2019 RDX spark plug 12290-6A0-A01",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "Acura Parts Warehouse: 2019 RDX oil filter 15400-PLM-A02",
+     "url": "https://www.acurapartswarehouse.com/oem-2019-acura-rdx-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoPadre: Acura RDX wiper size",
+     "url": "https://www.autopadre.com/wiper-size/acura-rdx",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "AutoPadre: Acura RDX battery size",
+     "url": "https://www.autopadre.com/battery-size/acura-rdx",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "CarCareKiosk: Breathe Easy! Replacing Your Acura RDX Engine Air Filter (2019-2020) - DIY & Save!",
+     "url": "https://www.youtube.com/watch?v=rcbA1KbL5VI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "CarCareKiosk: Breathe Easy! Replace Your Acura RDX Cabin Air Filter (2019-2020)",
+     "url": "https://www.youtube.com/watch?v=xtsaRSAt5hE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "CarCareKiosk: Wipe Away Worries! Replacing Your Acura RDX Wiper Blades (2019-2020)",
+     "url": "https://www.youtube.com/watch?v=K6obE6qFmG8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Goan with the Wind: 2019 RDX Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=qL9eau5SVfM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Bob Spurloc does stuff POV: How to 2021 Acura RDX install Front Rear Drilled Slotted Rotors ceramic brake pads R1 Concepts",
+     "url": "https://www.youtube.com/watch?v=juAmAVQP1cU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "BCars Garage: 2019-2024 ACURA RDX spark plug change. They wanted 530$ so I did it myself!",
+     "url": "https://www.youtube.com/watch?v=HiQI6NJvjHI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2019-2021 Acura RDX",
+     "url": "https://www.youtube.com/watch?v=yFVRjUkjA5U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rcbA1KbL5VI",
+      "title": "Breathe Easy! Replacing Your Acura RDX Engine Air Filter (2019-2020) - DIY & Save!",
+      "channel": "CarCareKiosk",
+      "views": 51014,
+      "duration_s": 134,
+      "upload": null,
+      "match": "title says 2019-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:14 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L turbo)",
+       "spec": "Acura 17220-5MS-H00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5MS-H00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xtsaRSAt5hE",
+      "title": "Breathe Easy! Replace Your Acura RDX Cabin Air Filter (2019-2020)",
+      "channel": "CarCareKiosk",
+      "views": 5829,
+      "duration_s": 80,
+      "upload": null,
+      "match": "title says 2019-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:20 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Acura 80291-T5R-A01 (2025 cars: 80291-TF3-E01)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80291-T5R-A01 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "K6obE6qFmG8",
+      "title": "Wipe Away Worries! Replacing Your Acura RDX Wiper Blades (2019-2020)",
+      "channel": "CarCareKiosk",
+      "views": 13301,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2019-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm), Acura 76620-TJB-A02",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm), Acura 76630-TJB-A01",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in, Acura 76730-TJB-A11",
+       "src": [
+        "S3",
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "qL9eau5SVfM",
+      "title": "2019 RDX Battery Replacement",
+      "channel": "Goan with the Wind",
+      "views": 17759,
+      "duration_s": 108,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (AGM)",
+       "spec": "Group H6 (48), Acura 31500-TZ7-AGM100M",
+       "src": [
+        "S4",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "juAmAVQP1cU",
+      "title": "How to 2021 Acura RDX install Front Rear Drilled Slotted Rotors ceramic brake pads R1 Concepts",
+      "channel": "Bob Spurloc does stuff POV",
+      "views": 11333,
+      "duration_s": 706,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Acura 45022-TJB-A01 (2025 cars: 45022-TJB-A04)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "HiQI6NJvjHI",
+      "title": "2019-2024 ACURA RDX spark plug change. They wanted 530$ so I did it myself!",
+      "channel": "BCars Garage",
+      "views": 13290,
+      "duration_s": 404,
+      "upload": null,
+      "match": "title says 2019-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:44 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs (2.0L turbo)",
+       "spec": "Acura 12290-6A0-A01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12290-6A0-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yFVRjUkjA5U",
+      "title": "How to Change Oil 2019-2021 Acura RDX",
+      "channel": "TRQ",
+      "views": 34519,
+      "duration_s": 536,
+      "upload": null,
+      "match": "title says 2019-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Acura 15400-PLM-A02",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found; LED assumed"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

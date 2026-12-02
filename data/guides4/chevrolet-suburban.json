@@ -1,0 +1,2078 @@
+{
+ "model": "chevrolet-suburban",
+ "diy": {
+  "g9": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2000 Suburban air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2000 Suburban cabin filter 52480251",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2000 Suburban wiper blade 12368668",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Suburban battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Suburban wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2000 Suburban spark plug 19299585",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2006 Suburban spark plug 12679800",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-suburban-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2000 Suburban headlight bulb 19257054",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2000 Suburban oil filter 12731172",
+     "url": "https://www.gmpartsgiant.com/oem-2000-chevrolet-suburban-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "GMPartsGiant: 2006 Suburban oil filter 12708762",
+     "url": "https://www.gmpartsgiant.com/oem-2006-chevrolet-suburban-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 00-06 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=MCSiY0zeR5Y",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Erich Skaggs: Cabin Air Filter Replacement - 1999- 2007 - Yukon - Suburban - Tahoe",
+     "url": "https://www.youtube.com/watch?v=-Ec-EPm0lCM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Wiper Blades 00-06 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=lzYj0gjh0Ho",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Battery 00-06 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=5JEC4yyN3E0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brake Pads 00-06 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=nPohZtD8zlA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Leekautorepair: How to Replace Spark Plugs | 2000-2006 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=t6T_xiFQMKk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlights 2000-2006 Chevy Suburban 1500",
+     "url": "https://www.youtube.com/watch?v=JhA1w_IFV4Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Change Oil 00-06 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=gIr3kddc8H4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "MCSiY0zeR5Y",
+      "title": "How To Replace Engine Air Filter 00-06 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 27113,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-Ec-EPm0lCM",
+      "title": "Cabin Air Filter Replacement - 1999- 2007 - Yukon - Suburban - Tahoe",
+      "channel": "Erich Skaggs",
+      "views": 379276,
+      "duration_s": 217,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:37 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 52480251",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "52480251 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "lzYj0gjh0Ho",
+      "title": "How To Replace Wiper Blades 00-06 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 106150,
+      "duration_s": 57,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:57 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in (GM 12494839)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "5JEC4yyN3E0",
+      "title": "How To Replace Battery 00-06 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 155911,
+      "duration_s": 168,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 78 (some 2000-2003 trucks list group 75)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 78 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nPohZtD8zlA",
+      "title": "How to Replace Front Brake Pads 00-06 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 497156,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "t6T_xiFQMKk",
+      "title": "How to Replace Spark Plugs | 2000-2006 Chevy Suburban",
+      "channel": "Leekautorepair",
+      "views": 38945,
+      "duration_s": 1458,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 24:18 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.0L)",
+       "spec": "GM 19299585",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (8.1L)",
+       "spec": "GM 12679800",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "19299585 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "JhA1w_IFV4Y",
+      "title": "How to Replace Headlights 2000-2006 Chevy Suburban 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 218002,
+      "duration_s": 137,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 19257054",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gIr3kddc8H4",
+      "title": "How To Change Oil 00-06 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 131796,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L and 6.0L)",
+       "spec": "GM 12731172",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Oil filter (8.1L)",
+       "spec": "GM 19542680",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "12731172 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type name",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g10": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2007 Suburban air filter 22845992",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2007 Suburban cabin filter 23101674",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2007 Suburban wiper blade 22793882",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Suburban battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Suburban wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2007 Suburban spark plug 19417055",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2007 Suburban headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2007 Suburban oil filter 19433934",
+     "url": "https://www.gmpartsgiant.com/oem-2007-chevrolet-suburban-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 07-14 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=dAQdn1debQk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "RB The Mechanic: How to change Cabin Filter on 2014 Chevrolet Suburban",
+     "url": "https://www.youtube.com/watch?v=Rcqv7F4j0Vs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Install Replace Windshield Wiper Blades 2009 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=VbdTv3-3QVE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Change Battery 07-14 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=_ugjDRgTFjE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "WorkingWithWimberley: Chevy Suburban Front Brake Pads 07-14 How To Change Replace Install Silverado Tahoe GMC Sierra Yukon",
+     "url": "https://www.youtube.com/watch?v=fTCF_kxDF3g",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs 00-14 Chevy Suburban 1500",
+     "url": "https://www.youtube.com/watch?v=9-45MWX-Yfo",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Roy's Garage 808: How to Change the Engine Oil & Oil Filter on a 2007 Chevy Suburban",
+     "url": "https://www.youtube.com/watch?v=3xOZu05-7Xw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "dAQdn1debQk",
+      "title": "How to Replace Engine Air Filter 07-14 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 42724,
+      "duration_s": 151,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "GM 22845992",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "22845992 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Rcqv7F4j0Vs",
+      "title": "How to change Cabin Filter on 2014 Chevrolet Suburban",
+      "channel": "RB The Mechanic",
+      "views": 27004,
+      "duration_s": 422,
+      "upload": null,
+      "match": "title says 2014"
+     },
+     "video_note": "Shown on a 2014. Some earlier trucks have no filter slot and need a retrofit kit.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 23101674",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "23101674 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "VbdTv3-3QVE",
+      "title": "How to Install Replace Windshield Wiper Blades 2009 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 33070,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (GM 25820122)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "_ugjDRgTFjE",
+      "title": "How to Replace Change Battery 07-14 Chevy Suburban",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 70676,
+      "duration_s": 271,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:31 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "fTCF_kxDF3g",
+      "title": "Chevy Suburban Front Brake Pads 07-14 How To Change Replace Install Silverado Tahoe GMC Sierra Yukon",
+      "channel": "WorkingWithWimberley",
+      "views": 73045,
+      "duration_s": 238,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:58 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "9-45MWX-Yfo",
+      "title": "How to Replace Spark Plugs 00-14 Chevy Suburban 1500",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 230334,
+      "duration_s": 307,
+      "upload": null,
+      "match": "title says 2007-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:07 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.0L)",
+       "spec": "GM 19417055",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "19417055 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 1999437",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "3xOZu05-7Xw",
+      "title": "How to Change the Engine Oil & Oil Filter on a 2007 Chevy Suburban",
+      "channel": "Roy's Garage 808",
+      "views": 13135,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter assembly (5.3L and 6.0L)",
+       "spec": "GM 19433934",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "19433934 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g11": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2020 Suburban air filter 23349854",
+     "url": "https://www.gmpartsgiant.com/oem-2020-chevrolet-suburban-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2015 Suburban cabin filter 84977005",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-suburban-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2015 Suburban wiper blade 84613732",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-suburban-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Suburban battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Suburban wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2015 Suburban spark plug 19459511",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-suburban-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2015 Suburban headlight bulb 13503417",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-suburban-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2015 Suburban oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2015-chevrolet-suburban-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "PYR Automotive : 2015 - 2020 Chevy Tahoe & Suburban Engine Air Filter - How to Change Remove Replace - Chevrolet 5.3",
+     "url": "https://www.youtube.com/watch?v=9K8RGZaFZh8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2015 - 2020 Chevy Suburban Cabin Air Filter - How To Change Replace Remove Location - Chevrolet",
+     "url": "https://www.youtube.com/watch?v=cMYjEmkktG4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Handy Ginger: Replace windshield wipers on 2018 Chevy suburban.",
+     "url": "https://www.youtube.com/watch?v=Xd3AoHU3iPs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Danny Johnson’s Garage: Yukon battery replacement 2015-2020 GMC CHEVY Tahoe, Escalade Sierra, Silverado, suburban",
+     "url": "https://www.youtube.com/watch?v=QIvi453fstI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "SteeveGMTECH: 2015 -2020 chevy tahoe,suburban,silverado,GMC sierra,yukon front brakes replacement",
+     "url": "https://www.youtube.com/watch?v=Lf9RNlnH1n0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "DMoney Garage: Spark Plug Replacement 2014-2019 Silverado Sierra Tahoe Suburban Yukon. How To Replace Spark Plugs.",
+     "url": "https://www.youtube.com/watch?v=MibSFvzozHY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Danny Johnson’s Garage: Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+     "url": "https://www.youtube.com/watch?v=KYVhW80OcOM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "August Pine Workshop: 2015-2020 Chevy Suburban Oil Change Tutorial (and the EXACT Oil + Filter to Use)",
+     "url": "https://www.youtube.com/watch?v=O8wTYy4_9Bs",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9K8RGZaFZh8",
+      "title": "2015 - 2020 Chevy Tahoe & Suburban Engine Air Filter - How to Change Remove Replace - Chevrolet 5.3",
+      "channel": "PYR Automotive ",
+      "views": 82439,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2020 listing)",
+       "spec": "GM 23349854",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "23349854 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cMYjEmkktG4",
+      "title": "2015 - 2020 Chevy Suburban Cabin Air Filter - How To Change Replace Remove Location - Chevrolet",
+      "channel": "PYR Automotive ",
+      "views": 162200,
+      "duration_s": 206,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:26 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 84977005",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "84977005 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Xd3AoHU3iPs",
+      "title": "Replace windshield wipers on 2018 Chevy suburban.",
+      "channel": "Handy Ginger",
+      "views": 30703,
+      "duration_s": 96,
+      "upload": null,
+      "match": "title says 2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:36 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "13 in (GM 22956295); 2015 uses 12 in",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QIvi453fstI",
+      "title": "Yukon battery replacement 2015-2020 GMC CHEVY Tahoe, Escalade Sierra, Silverado, suburban",
+      "channel": "Danny Johnson’s Garage",
+      "views": 197587,
+      "duration_s": 334,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:34 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R); 2020 also lists H6 (48) as an auxiliary",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Lf9RNlnH1n0",
+      "title": "2015 -2020 chevy tahoe,suburban,silverado,GMC sierra,yukon front brakes replacement",
+      "channel": "SteeveGMTECH",
+      "views": 36780,
+      "duration_s": 411,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "MibSFvzozHY",
+      "title": "Spark Plug Replacement 2014-2019 Silverado Sierra Tahoe Suburban Yukon. How To Replace Spark Plugs.",
+      "channel": "DMoney Garage",
+      "views": 147276,
+      "duration_s": 496,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:16 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.2L)",
+       "spec": "GM 19459511",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "19459511 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "KYVhW80OcOM",
+      "title": "Head light bulb change 2015-2020 Yukon, Tahoe, Suburban, Sierra, Silverado, Escalade GMC, Chevy",
+      "channel": "Danny Johnson’s Garage",
+      "views": 486822,
+      "duration_s": 292,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:52 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 13589425",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Trucks with HID headlights use a ballast and a different bulb, which is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "O8wTYy4_9Bs",
+      "title": "2015-2020 Chevy Suburban Oil Change Tutorial (and the EXACT Oil + Filter to Use)",
+      "channel": "August Pine Workshop",
+      "views": 13606,
+      "duration_s": 340,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L and 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "engine-air-filter",
+     "fact": "which number fits 2015-2018",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g12": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2021 Suburban air filter 84121217",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-suburban-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2021 Suburban cabin filter 13508023",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-suburban-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2021 Suburban wiper blade 84278338",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-suburban-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Chevrolet Suburban battery size",
+     "url": "https://www.autopadre.com/battery-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Chevrolet Suburban wiper size",
+     "url": "https://www.autopadre.com/wiper-size/chevrolet-suburban",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2021 Suburban spark plug 12622441",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-suburban-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2021 Suburban oil filter 12731742",
+     "url": "https://www.gmpartsgiant.com/oem-2021-chevrolet-suburban-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Myks Garage: 2021-2024 GMC Yukon Chevy Tahoe Suburban Engine Air Filter Change 3.0L Duramax",
+     "url": "https://www.youtube.com/watch?v=tvthAv2cMlY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "PYR Automotive : 2021 - 2023 Chevy Suburban Cabin Air Filter Location - How To Change Remove Replace - Chevrolet AC",
+     "url": "https://www.youtube.com/watch?v=9y0FAdMZOCg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Fondupot's Garage: [HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+     "url": "https://www.youtube.com/watch?v=wQEXHcB3XsI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Salman Bhatti: 2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=xrnibWwmyOA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "tvthAv2cMlY",
+      "title": "2021-2024 GMC Yukon Chevy Tahoe Suburban Engine Air Filter Change 3.0L Duramax",
+      "channel": "Myks Garage",
+      "views": 58030,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": "Shown on the 3.0L Duramax; the V8 uses a different filter.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (5.3L and 6.2L)",
+       "spec": "GM 84121217",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.0L diesel)",
+       "spec": "GM 84121219",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "84121217 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "9y0FAdMZOCg",
+      "title": "2021 - 2023 Chevy Suburban Cabin Air Filter Location - How To Change Remove Replace - Chevrolet AC",
+      "channel": "PYR Automotive ",
+      "views": 42637,
+      "duration_s": 121,
+      "upload": null,
+      "match": "title says 2021-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:01 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "GM 13508023",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "13508023 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (GM 84278338)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (GM 84278338)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in 2021 and 2024-2025, 13 in 2022-2023 (GM 84215609)",
+       "src": [
+        "S3",
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wQEXHcB3XsI",
+      "title": "[HOW TO] Replace the Battery in a 2021+ GMC Yukon/Tahoe/Suburban/Escalade (5.3, 6.2, 3.0)",
+      "channel": "Fondupot's Garage",
+      "views": 97749,
+      "duration_s": 526,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (94R); 3.0L diesel uses H8 (49)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "xrnibWwmyOA",
+      "title": "2021-2025 Cadlillac Escalade/Tahoe/Suburban/Yukon Front Brake Pad Replacement DIY",
+      "channel": "Salman Bhatti",
+      "views": 9393,
+      "duration_s": 183,
+      "upload": null,
+      "match": "title says 2021-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (5.3L and 6.2L)",
+       "spec": "GM 12622441",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12622441 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (5.3L and 6.2L)",
+       "spec": "GM 12731742",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter assembly (3.0L diesel)",
+       "spec": "GM 19433936",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12731742 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

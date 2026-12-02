@@ -1,0 +1,2006 @@
+{
+ "model": "nissan-murano",
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2003 Murano air filter 16546-V0100",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-murano-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2003 Murano cabin filter 27277-VP01A",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2007 Murano cabin filter 27277-VS20A",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Murano wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Murano battery group sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2003 Murano front brake pads 41060-CA093",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2003 Murano spark plug 22401-5M015",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-murano-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "CarBulbFinder: Nissan Murano bulb sizes",
+     "url": "https://www.carbulbfinder.com/nissan/murano",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2003 Murano oil filter 15208-65F00",
+     "url": "https://www.nissanpartsdeal.com/oem-2003-nissan-murano-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "megalodon1: 2004 Nissan Murano Air Filter Replacement DIY How To",
+     "url": "https://www.youtube.com/watch?v=V5duGRpzihg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Cabin Air Filter Nissan Murano 03-07",
+     "url": "https://www.youtube.com/watch?v=dxJogxKPUCQ",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Steve: Replace rear wiper Nissan Murano 2003-2007",
+     "url": "https://www.youtube.com/watch?v=IHeM9FuzOZg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Arlan Vlogs: Buhay Kanadyan:How  to change battery  on 2004 Nissan Murano I Arlan Vlogs",
+     "url": "https://www.youtube.com/watch?v=db_SS1vMz8g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Sell Those Flipping Cars: Nissan Murano Brake Pads and Rotors Replacement (2003-2007) | Front & Rear DIY Fix",
+     "url": "https://www.youtube.com/watch?v=nA-qMG7SaPo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": ": Nissan Murano Spark Plug & Coil Pack Replacement (2003-2007) | 3.5L V6 Intake Removal",
+     "url": "https://www.youtube.com/watch?v=vcxIyUGQ_G4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Headlight 03-07 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=8tglvV6SlGk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "NutzAboutBolts: 2003-2007 Nissan Murano Oil change with maintenance light reset",
+     "url": "https://www.youtube.com/watch?v=DRW_HXsy0sU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "V5duGRpzihg",
+      "title": "2004 Nissan Murano Air Filter Replacement DIY How To",
+      "channel": "megalodon1",
+      "views": 37896,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-V0100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "dxJogxKPUCQ",
+      "title": "How To Replace Cabin Air Filter Nissan Murano 03-07",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 76412,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2003-2006",
+       "spec": "Nissan 27277-VP01A",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2007",
+       "spec": "Nissan 27277-VS20A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VP01A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "IHeM9FuzOZg",
+      "title": "Replace rear wiper Nissan Murano 2003-2007",
+      "channel": "Steve",
+      "views": 100919,
+      "duration_s": 91,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": "Shows the rear blade only; the front blades are similar.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:31 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "db_SS1vMz8g",
+      "title": "Buhay Kanadyan:How  to change battery  on 2004 Nissan Murano I Arlan Vlogs",
+      "channel": "Arlan Vlogs",
+      "views": 1197,
+      "duration_s": 403,
+      "upload": null,
+      "match": "title says 2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:43 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2003-2006",
+       "spec": "Group 35",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2007",
+       "spec": "Group 24F",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "Group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nA-qMG7SaPo",
+      "title": "Nissan Murano Brake Pads and Rotors Replacement (2003-2007) | Front & Rear DIY Fix",
+      "channel": "Sell Those Flipping Cars",
+      "views": 3551,
+      "duration_s": 682,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:22 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan D1060-CA093",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "vcxIyUGQ_G4",
+      "title": "Nissan Murano Spark Plug & Coil Pack Replacement (2003-2007) | 3.5L V6 Intake Removal",
+      "channel": "",
+      "views": 0,
+      "duration_s": 415,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:55 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "Nissan 22401-5M015",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5M015 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "8tglvV6SlGk",
+      "title": "How To Replace Headlight 03-07 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 355398,
+      "duration_s": 657,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      30,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:57 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (xenon)",
+       "spec": "D2S",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "D2S headlight bulb",
+     "skip_if": "Skip this if you are not comfortable working near high-voltage xenon (HID) parts. Have a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "DRW_HXsy0sU",
+      "title": "2003-2007 Nissan Murano Oil change with maintenance light reset",
+      "channel": "NutzAboutBolts",
+      "views": 222077,
+      "duration_s": 290,
+      "upload": null,
+      "match": "title says 2003-2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:50 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L V6)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "which of 22401-5M014 / 5M015 / 5M016 fits which year",
+     "why": "dealer lists all three with no split"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2009,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2009 Murano air filter 16546-V0100",
+     "url": "https://www.nissanpartsdeal.com/oem-2009-nissan-murano-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2009 Murano cabin filter 27277-JA00C",
+     "url": "https://www.nissanpartsdeal.com/oem-2009-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Murano wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Murano battery group sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2009 Murano front brake pads D1060-CA093",
+     "url": "https://www.nissanpartsdeal.com/oem-2009-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2014 Murano front brake pads D1060-1NC1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2014-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2009 Murano spark plug 22401-EW61C",
+     "url": "https://www.nissanpartsdeal.com/oem-2009-nissan-murano-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "CarBulbFinder: Nissan Murano bulb sizes",
+     "url": "https://www.carbulbfinder.com/nissan/murano",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2009 Murano oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2009-nissan-murano-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=rOCCzz2qLIk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=C8KrOsRtnI8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Windshield Wiper Blades 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=CThcaxJm1cI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Shane Perche - Fix it Forward : 2009 Nissan Murano Battery Replacement",
+     "url": "https://www.youtube.com/watch?v=62qWmqyhGzU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=oSIkYttdtmI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "michael bragg: 2010 nissan murano spark plug change out",
+     "url": "https://www.youtube.com/watch?v=C_q5Uv1IY2g",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=gfG9I-Qg8qM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Perform Oil Change 09-14 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=kLC2pmIE4EE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rOCCzz2qLIk",
+      "title": "How to Replace Engine Air Filter 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 28359,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Nissan 16546-V0100",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-V0100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "C8KrOsRtnI8",
+      "title": "How to Replace Cabin Air Filter 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 136587,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-JA00C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-JA00C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "CThcaxJm1cI",
+      "title": "How to Replace Windshield Wiper Blades 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 52094,
+      "duration_s": 72,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:12 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "62qWmqyhGzU",
+      "title": "2009 Nissan Murano Battery Replacement",
+      "channel": "Shane Perche - Fix it Forward ",
+      "views": 16066,
+      "duration_s": 146,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:26 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "oSIkYttdtmI",
+      "title": "How to Replace Front Brakes 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 66255,
+      "duration_s": 984,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:24 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2009-2010",
+       "spec": "Nissan D1060-CA093",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2011-2014",
+       "spec": "Nissan D1060-1NC1B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "C_q5Uv1IY2g",
+      "title": "2010 nissan murano spark plug change out",
+      "channel": "michael bragg",
+      "views": 150471,
+      "duration_s": 662,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:02 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-EW61C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "gfG9I-Qg8qM",
+      "title": "How to Replace Headlight Bulbs 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 108109,
+      "duration_s": 286,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:46 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam, 2011-2014",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, low beam, 2009-2010 (xenon)",
+       "spec": "D2S",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kLC2pmIE4EE",
+      "title": "How to Perform Oil Change 09-14 Nissan Murano",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 78202,
+      "duration_s": 667,
+      "upload": null,
+      "match": "title says 2009-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:07 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L V6)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "Nissan battery part number",
+     "why": "dealer line is a generic number, group size used instead"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2015,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2015 Murano air filter 16546-0Z000",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2015 Murano cabin filter 27277-3JC1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2023 Murano cabin filter 27277-9NM0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2023-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2015 Murano wiper blade 28890-5AA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Murano wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoPadre: Nissan Murano battery group sizes",
+     "url": "https://www.autopadre.com/battery-size/nissan-murano",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2015 Murano front pads D1060-3JA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2023 Murano front pads D1060-9UH0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2023-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2015 Murano spark plug 22401-EW61C",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "CarBulbFinder: Nissan Murano bulb sizes",
+     "url": "https://www.carbulbfinder.com/nissan/murano",
+     "kind": "reference"
+    },
+    "S11": {
+     "title": "NissanPartsDeal: 2015 Murano oil filter 15208-65F0E",
+     "url": "https://www.nissanpartsdeal.com/oem-2015-nissan-murano-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Nissan Murano (2015-2024)",
+     "url": "https://www.youtube.com/watch?v=csK3Gy1tjzE",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Filter 2015-2024 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=mdwJVnog-iE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2015-2024 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=9yN2sig_7tE",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Nissan Murano (2015 - 2023) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=9TAlRVmPYt8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2015-2024 Nissan Murano",
+     "url": "https://www.youtube.com/watch?v=Q8J9z8AlN9o",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Paul79UF: Nissan Murano How To Change Spark Plugs 2015 To 2024 VQ35DE 3.5L V6 Engine With Part Numbers",
+     "url": "https://www.youtube.com/watch?v=FuCyvDg2VN0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: Nissan Murano Headlight bulb Replacement 2015-2022",
+     "url": "https://www.youtube.com/watch?v=D2dhPIKW1RA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "DIY WISE: NISSAN MURANO OIL CHANGE 2015-2024 THIRD GENERATION",
+     "url": "https://www.youtube.com/watch?v=iRQKO6YnbHA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "csK3Gy1tjzE",
+      "title": "How to Replace Engine Air Filter - Nissan Murano (2015-2024)",
+      "channel": "Virar Automotive",
+      "views": 19683,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.5L V6)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-0Z000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "mdwJVnog-iE",
+      "title": "How to Replace Cabin Filter 2015-2024 Nissan Murano",
+      "channel": "TRQ",
+      "views": 7896,
+      "duration_s": 314,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:14 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2015-2022",
+       "spec": "Nissan 27277-3JC1C",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2023",
+       "spec": "Nissan 27277-9NM0A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "27277-3JC1C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "9yN2sig_7tE",
+      "title": "How to Replace Front Wiper Blades 2015-2024 Nissan Murano",
+      "channel": "TRQ",
+      "views": 1633,
+      "duration_s": 145,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:25 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Rear wiper blade, 2017-2023",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "9TAlRVmPYt8",
+      "title": "Nissan Murano (2015 - 2023) - New Battery Install",
+      "channel": "",
+      "views": 0,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2015-2018",
+       "spec": "Group 35",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Battery, 2019-2023",
+       "spec": "Group H5 (47)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "Group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Q8J9z8AlN9o",
+      "title": "How to Replace Front Brakes 2015-2024 Nissan Murano",
+      "channel": "TRQ",
+      "views": 2838,
+      "duration_s": 1117,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:37 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2015-2022",
+       "spec": "Nissan D1060-3JA0A",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2023",
+       "spec": "Nissan D1060-9UH0A",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FuCyvDg2VN0",
+      "title": "Nissan Murano How To Change Spark Plugs 2015 To 2024 VQ35DE 3.5L V6 Engine With Part Numbers",
+      "channel": "Paul79UF",
+      "views": 17504,
+      "duration_s": 586,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (3.5L V6, 6 needed)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "22401-EW61C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "3.5L V6 only. The 2016-2017 hybrid uses a different engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "D2dhPIKW1RA",
+      "title": "Nissan Murano Headlight bulb Replacement 2015-2022",
+      "channel": "repairED",
+      "views": 63387,
+      "duration_s": 169,
+      "upload": null,
+      "match": "title says 2015-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:49 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "iRQKO6YnbHA",
+      "title": "NISSAN MURANO OIL CHANGE 2015-2024 THIRD GENERATION",
+      "channel": "DIY WISE",
+      "views": 3654,
+      "duration_s": 794,
+      "upload": null,
+      "match": "title says 2015-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.5L V6)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2025 Murano air filter 16546-6SY0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2025 Murano cabin filter H7277-6CA1J",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2025 Murano wiper blade 28890-7BA1A",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2025 Murano front pads 41060-6TA9A",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2025 Murano spark plug 22401-5NA1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2025 Murano oil filter 15208-65F1E",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-murano-oil_filter.html",
+     "kind": "parts_maker"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.0L turbo)",
+       "spec": "Nissan 16546-6SY0A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-6SY0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan H7277-6CA1J",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H7277-6CA1J cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front",
+       "spec": "Nissan 28890-7BA1A",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Nissan 28790-7BA0B",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Nissan 41060-6TA9A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.0L turbo)",
+       "spec": "Nissan 22401-5NA1C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5NA1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.0L turbo)",
+       "spec": "Nissan 15208-65F1E",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F1E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

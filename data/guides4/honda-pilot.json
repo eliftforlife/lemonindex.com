@@ -1,0 +1,2172 @@
+{
+ "model": "honda-pilot",
+ "diy": {
+  "g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2003 Pilot air filter",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2003 Pilot cabin air filter",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2003 Pilot wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2003 Pilot battery",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2003 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2003 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2008 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2003 Pilot headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2003-honda-pilot-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2008 Pilot headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-pilot-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "HondaPartsNow: 2008 Pilot oil filter",
+     "url": "https://www.hondapartsnow.com/oem-2008-honda-pilot-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 03-08 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=df9QI6yMin8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 03-08 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=tD-WPtdRBcg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front and Rear Windshield Wiper Blades 03-08 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=ktNbNpNWOnY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": honda pilot battery replacement 2006 2007 2008",
+     "url": "https://www.youtube.com/watch?v=AeKkBkHIQDo",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Install Front Brakes 03-08 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=1E06t36UfjI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2003-2008 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=_eW4KFGfKHc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Headlight Bulbs 03-08 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=ePwdYRVOtt4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil Change 2003-2008 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=zk5NcnoY58Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "df9QI6yMin8",
+      "title": "How to Replace Engine Air Filter 03-08 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 36992,
+      "duration_s": 187,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:07 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 3.5L V6",
+       "spec": "Honda 17220-RDJ-J00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RDJ-J00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "tD-WPtdRBcg",
+      "title": "How to Replace Cabin Air Filter 03-08 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 154494,
+      "duration_s": 353,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:53 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80290-S0X-A02",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80290-S0X-A02 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ktNbNpNWOnY",
+      "title": "How to Replace Front and Rear Windshield Wiper Blades 03-08 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 55581,
+      "duration_s": 116,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:56 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "600 mm (24 in), Honda 76620-S3V-A11",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "525 mm (21 in), Honda 76630-S3V-A11",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "350 mm (14 in), Honda 76730-S2X-003",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "AeKkBkHIQDo",
+      "title": "honda pilot battery replacement 2006 2007 2008",
+      "channel": "",
+      "views": 0,
+      "duration_s": 336,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:36 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F, 630 CCA (Honda 31500-TK8-A2100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1E06t36UfjI",
+      "title": "How to Replace Install Front Brakes 03-08 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 139464,
+      "duration_s": 1064,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-S9V-A02",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_eW4KFGfKHc",
+      "title": "How to Replace Spark Plugs 2003-2008 Honda Pilot",
+      "channel": "TRQ",
+      "views": 48232,
+      "duration_s": 188,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:08 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2003 model year (NGK PZFR5F-11)",
+       "spec": "Honda 98079-5514N",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2008 model year (NGK IZFR5K11)",
+       "spec": "Honda 9807B-5517W",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "98079-5514N spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ePwdYRVOtt4",
+      "title": "How to Change Headlight Bulbs 03-08 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 154244,
+      "duration_s": 388,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:28 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, 2003 model year (HB2)",
+       "spec": "Honda 33115-TY0-003",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Low beam bulb, 2008 model year (H11)",
+       "spec": "Honda 33165-SAA-003",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam bulb, 2008 model year (HB3)",
+       "spec": "Honda 33115-S84-A01",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zk5NcnoY58Y",
+      "title": "How to Change Oil Change 2003-2008 Honda Pilot",
+      "channel": "TRQ",
+      "views": 55331,
+      "duration_s": 249,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:09 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "hold-down layout",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 17,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2009,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2009 Pilot air filter",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2009 Pilot cabin air filter",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2009 Pilot wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2009 Pilot battery",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2009 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2015 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2009 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2015 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2015-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2009 Pilot headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "HondaPartsNow: 2009 Pilot oil filter",
+     "url": "https://www.hondapartsnow.com/oem-2009-honda-pilot-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 09-15 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=aeNnUGs4acs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2009-2015 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=gWv2l4INYqw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2009-2015 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=bPIB6tae_Nw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Jimthecarguy: How To Replace The Battery 2009-2015 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=S50oXrAfD_A",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 09-15 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=h9MbYds6lIM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Brian Balatbat: 2009 - 2015 Honda Pilot Spark Plugs and Ignition Coils Replacement",
+     "url": "https://www.youtube.com/watch?v=p6f0pbM0Mq4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Headlight Bulbs 09-15 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=bcQJD9GiqH4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2009-2015 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=fte97xWTOrE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "aeNnUGs4acs",
+      "title": "How to Replace Engine Air Filter 09-15 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 27006,
+      "duration_s": 178,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 3.5L V6",
+       "spec": "Honda 17220-RN0-A00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-RN0-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gWv2l4INYqw",
+      "title": "How to Replace Cabin Air Filter 2009-2015 Honda Pilot",
+      "channel": "TRQ",
+      "views": 5514,
+      "duration_s": 128,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:08 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "bPIB6tae_Nw",
+      "title": "How to Replace Wiper Blades 2009-2015 Honda Pilot",
+      "channel": "TRQ",
+      "views": 8367,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "565 mm (22 in), Honda 76620-SZA-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "525 mm (21 in), Honda 76630-SZA-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "356 mm (14 in), Honda 76730-SZA-A02",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "S50oXrAfD_A",
+      "title": "How To Replace The Battery 2009-2015 Honda Pilot",
+      "channel": "Jimthecarguy",
+      "views": 64507,
+      "duration_s": 483,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:03 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F, 630 CCA (Honda 31500-TK8-A2100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "h9MbYds6lIM",
+      "title": "How to Replace Front Brakes 09-15 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 96090,
+      "duration_s": 908,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:08 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2009 model year",
+       "spec": "Honda 45022-SZA-A01",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2015 model year",
+       "spec": "Honda 45022-SZA-406",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "p6f0pbM0Mq4",
+      "title": "2009 - 2015 Honda Pilot Spark Plugs and Ignition Coils Replacement",
+      "channel": "Brian Balatbat",
+      "views": 83068,
+      "duration_s": 405,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:45 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2009 model year (NGK ILZKR7B11)",
+       "spec": "Honda 12290-R70-A01",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2015 model year (NGK DILZKR7A11G)",
+       "spec": "Honda 12290-R71-L01",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R70-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "bcQJD9GiqH4",
+      "title": "How to Change Headlight Bulbs 09-15 Honda Pilot",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 178211,
+      "duration_s": 202,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:22 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (H11)",
+       "spec": "Honda 33165-SAA-003",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "High beam bulb (HB3)",
+       "spec": "Honda 33103-S3V-A01",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "fte97xWTOrE",
+      "title": "How to Change Oil 2009-2015 Honda Pilot",
+      "channel": "",
+      "views": 0,
+      "duration_s": 390,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 9,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2016 Pilot air filter",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2016 Pilot cabin air filter",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2016 Pilot wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2016 Pilot battery",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2016 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2022 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2022-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2016 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "HondaPartsNow: 2016 Pilot headlight bulbs",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "HondaPartsNow: 2016 Pilot oil filter",
+     "url": "https://www.hondapartsnow.com/oem-2016-honda-pilot-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Honda Pilot (2016-2022)",
+     "url": "https://www.youtube.com/watch?v=uejiv97W6jI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2016-2022 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=sjuYvBcf2fE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2016-2022 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=qtw0jGCjL5E",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "fiveohmxco: Honda Pilot Battery Replacement - 2019 (Same for 2016-2022)",
+     "url": "https://www.youtube.com/watch?v=HncAwTwPyIM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2016-2022 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=ZGgbSfvSmzU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plug 2016-2022 Honda Pilot (3.5L V6)",
+     "url": "https://www.youtube.com/watch?v=MWoUzdtc7GY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace Headlight bulbs in Honda Pilot 2016 - 2020",
+     "url": "https://www.youtube.com/watch?v=cNO8DWowpx8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Zero Planet: 2016-2022 Honda Pilot Full Synthetic Oil Change DIY",
+     "url": "https://www.youtube.com/watch?v=zsg_tXs_NtY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "uejiv97W6jI",
+      "title": "How to Replace Engine Air Filter - Honda Pilot (2016-2022)",
+      "channel": "Virar Automotive",
+      "views": 3180,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 3.5L V6",
+       "spec": "Honda 17220-5J6-A10",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-5J6-A10 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "sjuYvBcf2fE",
+      "title": "How to Replace Cabin Air Filter 2016-2022 Honda Pilot",
+      "channel": "TRQ",
+      "views": 2330,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-SDA-407",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-SDA-407 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "qtw0jGCjL5E",
+      "title": "How to Replace Front Wiper Blades 2016-2022 Honda Pilot",
+      "channel": "TRQ",
+      "views": 2810,
+      "duration_s": 77,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:17 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in), Honda 76620-TG7-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "600 mm (24 in), Honda 76630-TG7-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "350 mm (14 in), Honda 76730-TZ5-A01",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 24 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "HncAwTwPyIM",
+      "title": "Honda Pilot Battery Replacement - 2019 (Same for 2016-2022)",
+      "channel": "fiveohmxco",
+      "views": 147173,
+      "duration_s": 246,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:06 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 6-speed models (flooded)",
+       "spec": "Group H6 (Honda 31500-TZ3-100M)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 9-speed models (AGM)",
+       "spec": "Group H6 AGM (Honda 31500-TZ7-AGM100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "H6 AGM battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ZGgbSfvSmzU",
+      "title": "How to Replace Front Brakes 2016-2022 Honda Pilot",
+      "channel": "TRQ",
+      "views": 50146,
+      "duration_s": 775,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:55 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2016 model year",
+       "spec": "Honda 45022-TZ5-A02",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2022 model year",
+       "spec": "Honda 45022-TZ5-A10",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "MWoUzdtc7GY",
+      "title": "How to Replace Spark Plug 2016-2022 Honda Pilot (3.5L V6)",
+      "channel": "TRQ",
+      "views": 20873,
+      "duration_s": 280,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:40 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (DILZKR iridium)",
+       "spec": "Honda 12290-R9P-A01",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "12290-R9P-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "cNO8DWowpx8",
+      "title": "How to change replace Headlight bulbs in Honda Pilot 2016 - 2020",
+      "channel": "repairED",
+      "views": 108968,
+      "duration_s": 272,
+      "upload": null,
+      "match": "title says 2016-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:32 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (H11, halogen)",
+       "spec": "Honda 33165-SAA-003",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb (HB3, halogen)",
+       "spec": "Honda 33103-S3V-A01",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zsg_tXs_NtY",
+      "title": "2016-2022 Honda Pilot Full Synthetic Oil Change DIY",
+      "channel": "Zero Planet",
+      "views": 44784,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have LED headlights",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "HondaPartsNow: 2023 Pilot air filter",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HondaPartsNow: 2023 Pilot cabin air filter",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HondaPartsNow: 2023 Pilot wiper blades",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HondaPartsNow: 2023 Pilot battery",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "HondaPartsNow: 2023 Pilot brake pads",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "HondaPartsNow: 2023 Pilot spark plugs",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "HondaPartsNow: 2023 Pilot oil filter",
+     "url": "https://www.hondapartsnow.com/oem-2023-honda-pilot-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Random Stuff: How to Replace Your Engine Air Filter - Honda Pilot (2023 2024 2025)",
+     "url": "https://www.youtube.com/watch?v=SUs4jKw_e6E",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": How to Replace Your Cabin Filter - Honda Pilot (2023 2024 2025)",
+     "url": "https://www.youtube.com/watch?v=tIdgc-LMzc0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Random Stuff: How to Replace Your Honda Pilot Windshield Wipers - Front and Rear - 2023, 2024, 2025",
+     "url": "https://www.youtube.com/watch?v=oyAq8I-AR-I",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "DimasCarTech: HOW TO REMOVE BATTERY ON A 2023 - 2026 HONDA PILOT",
+     "url": "https://www.youtube.com/watch?v=eE3nWwUVod0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to do an oil change and oil filter change on a 2023-2026 Honda Pilot",
+     "url": "https://www.youtube.com/watch?v=73Mx0e2a9rg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "SUs4jKw_e6E",
+      "title": "How to Replace Your Engine Air Filter - Honda Pilot (2023 2024 2025)",
+      "channel": "Random Stuff",
+      "views": 27653,
+      "duration_s": 87,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:27 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Air filter, 3.5L V6",
+       "spec": "Honda 17220-61A-A00",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17220-61A-A00 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "tIdgc-LMzc0",
+      "title": "How to Replace Your Cabin Filter - Honda Pilot (2023 2024 2025)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Honda 80292-TYA-A41",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "80292-TYA-A41 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oyAq8I-AR-I",
+      "title": "How to Replace Your Honda Pilot Windshield Wipers - Front and Rear - 2023, 2024, 2025",
+      "channel": "Random Stuff",
+      "views": 10637,
+      "duration_s": 350,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:50 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in), Honda 76620-T90-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "550 mm (22 in), Honda 76630-T90-A01",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "350 mm (14 in), Honda 76730-T90-A01",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "eE3nWwUVod0",
+      "title": "HOW TO REMOVE BATTERY ON A 2023 - 2026 HONDA PILOT",
+      "channel": "DimasCarTech",
+      "views": 8240,
+      "duration_s": 233,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (AGM)",
+       "spec": "Group H6 AGM (Honda 31500-TZ7-AGM100M)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "H6 AGM battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Honda 45022-T90-A01",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (DILZKAR7H11H)",
+       "spec": "Honda 12290-6FB-A01",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12290-6FB-A01 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "73Mx0e2a9rg",
+      "title": "How to do an oil change and oil filter change on a 2023-2026 Honda Pilot",
+      "channel": "",
+      "views": 0,
+      "duration_s": 543,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:03 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L V6",
+       "spec": "Honda 15400-PLM-A02",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15400-PLM-A02 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "headlight type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

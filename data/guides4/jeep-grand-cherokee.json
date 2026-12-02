@@ -1,0 +1,2109 @@
+{
+ "model": "jeep-grand-cherokee",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2003 Jeep Grand Cherokee air filter 53007386",
+     "url": "https://www.moparpartsgiant.com/oem-2003-jeep-grand_cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2003 Jeep Grand Cherokee oil filter 5281090",
+     "url": "https://www.moparpartsgiant.com/oem-2003-jeep-grand_cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoFiles: Jeep Grand Cherokee battery size 1999-2022",
+     "url": "https://www.autofiles.com/battery-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2003 Jeep Grand Cherokee cabin air filter 5013595AB",
+     "url": "https://www.moparpartsgiant.com/oem-2003-jeep-grand_cherokee-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "The Fun Fix: 2001 Jeep Grand Cherokee Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=9-uwYbRWS1A",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 1999-2004 Jeep Grand Cherokee WJ Cabin Air Filter Install",
+     "url": "https://www.youtube.com/watch?v=gMiCB-Y1Tf8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 1999-2004 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=_AMfvvqWsg8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "American Made Classics: How to Properly Change your Battery --- 1999-2004 Jeep Grand Cherokee WJ",
+     "url": "https://www.youtube.com/watch?v=TaaK7r18MfQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 1999-2004 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=a4sqLOvY39E",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 1999-2004 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=1r4kJatkGJU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 1999-2004 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=HVMSqjF1dW8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 1999-2004 Jeep Grand Cherokee 4.7L V8",
+     "url": "https://www.youtube.com/watch?v=J_4U54BkCzk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "9-uwYbRWS1A",
+      "title": "2001 Jeep Grand Cherokee Air Filter Replacement",
+      "channel": "The Fun Fix",
+      "views": 4342,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.0L and 4.7L)",
+       "spec": "Mopar 53007386",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (4.7L alternate)",
+       "spec": "Mopar 5015610AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "53007386 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "gMiCB-Y1Tf8",
+      "title": "1999-2004 Jeep Grand Cherokee WJ Cabin Air Filter Install",
+      "channel": "",
+      "views": 0,
+      "duration_s": 332,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:32 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (4.0L and 4.7L, if fitted)",
+       "spec": "Mopar 5013595AB",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "5013595AB cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": "Not every 2000-2004 Grand Cherokee has a cabin filter housing. Check before you buy."
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "_AMfvvqWsg8",
+      "title": "How to Replace Front Wiper Blades 1999-2004 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 9825,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "TaaK7r18MfQ",
+      "title": "How to Properly Change your Battery --- 1999-2004 Jeep Grand Cherokee WJ",
+      "channel": "American Made Classics",
+      "views": 13575,
+      "duration_s": 2044,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 34:04 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (4.0L and 4.7L)",
+       "spec": "Group 65",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 65 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "a4sqLOvY39E",
+      "title": "How to Replace Front Brakes 1999-2004 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 41362,
+      "duration_s": 1251,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 20:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "1r4kJatkGJU",
+      "title": "How to Replace Spark Plugs 1999-2004 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 27626,
+      "duration_s": 476,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": "Plug and coil steps differ between the 4.0L and the 4.7L V8.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "HVMSqjF1dW8",
+      "title": "How to Replace Headlights 1999-2004 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 41608,
+      "duration_s": 533,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:53 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "J_4U54BkCzk",
+      "title": "How to Change Oil 1999-2004 Jeep Grand Cherokee 4.7L V8",
+      "channel": "TRQ",
+      "views": 26112,
+      "duration_s": 354,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": "Shown on the 4.7L V8; the 4.0L differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:54 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (all engines)",
+       "spec": "Mopar 5281090AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "5281090AB oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "reference lists no low beam bulb"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2008 Jeep Grand Cherokee air filter 5018777AB",
+     "url": "https://www.moparpartsgiant.com/oem-2008-jeep-grand_cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2008 Jeep Grand Cherokee oil filter 4781452BB",
+     "url": "https://www.moparpartsgiant.com/oem-2008-jeep-grand_cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoFiles: Jeep Grand Cherokee battery size 1999-2022",
+     "url": "https://www.autofiles.com/battery-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoFiles: Jeep Grand Cherokee bulb size 1999-2022",
+     "url": "https://www.autofiles.com/bulb-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Motor Mech: How To: Change Air Filter and Clean Air Intake Temp Sensor (2005 - 2010) Jeep Grand Cherokee WK",
+     "url": "https://www.youtube.com/watch?v=npkP1evMQL0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Zac's Autosports: How To: Cabin Air Filtre in Jeep Grand Cherokee WK 05-10",
+     "url": "https://www.youtube.com/watch?v=3SAzMQpG2fs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": ": How to replace Wiper Blades on 2006 Jeep Grand Cherokee WK",
+     "url": "https://www.youtube.com/watch?v=vuJM1zCo4XY",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Meeker Extreme: 2005 Jeep Grand Cherokee - Battery & Opps",
+     "url": "https://www.youtube.com/watch?v=o1WsLNZ1H64",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brake Pads and Rotor 2005-10 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=caLcDbKMRvk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How To Replace Spark Plug 2005-2010 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=c_nEvymBqZQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": HOW TO: Jeep Grand Cherokee Headlight Bulb Replacement (2005-2010 WK)",
+     "url": "https://www.youtube.com/watch?v=jAg6wnDQEJA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dungeon Motorsport: HOW TO: Jeep Grand Cherokee 3.7L V6 Oil Change (2005-2010 WK)",
+     "url": "https://www.youtube.com/watch?v=dtbqyIWYhwA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "npkP1evMQL0",
+      "title": "How To: Change Air Filter and Clean Air Intake Temp Sensor (2005 - 2010) Jeep Grand Cherokee WK",
+      "channel": "Motor Mech",
+      "views": 14559,
+      "duration_s": 247,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:07 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.7L, 4.7L, 5.7L, 6.1L, 3.0L diesel)",
+       "spec": "Mopar 68678265AA (was 5018777AB)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68678265AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "3SAzMQpG2fs",
+      "title": "How To: Cabin Air Filtre in Jeep Grand Cherokee WK 05-10",
+      "channel": "Zac's Autosports",
+      "views": 119696,
+      "duration_s": 300,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:00 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "vuJM1zCo4XY",
+      "title": "How to replace Wiper Blades on 2006 Jeep Grand Cherokee WK",
+      "channel": "",
+      "views": 0,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "o1WsLNZ1H64",
+      "title": "2005 Jeep Grand Cherokee - Battery & Opps",
+      "channel": "Meeker Extreme",
+      "views": 25136,
+      "duration_s": 670,
+      "upload": null,
+      "match": "title says 2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:10 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2005-2006)",
+       "spec": "Group 94R (H7)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Battery (2007-2010)",
+       "spec": "Group 49 (H8)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 94R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some 2007-2009 engines (4.7L, 5.7L) still use 94R. Match your old battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "caLcDbKMRvk",
+      "title": "How to Replace Front Brake Pads and Rotor 2005-10 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 54289,
+      "duration_s": 345,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:45 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "c_nEvymBqZQ",
+      "title": "How To Replace Spark Plug 2005-2010 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 30708,
+      "duration_s": 489,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": "Shown on the 3.7L V6; the V8s differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 5.7L and 6.1L Hemi take two plugs per cylinder."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "jAg6wnDQEJA",
+      "title": "HOW TO: Jeep Grand Cherokee Headlight Bulb Replacement (2005-2010 WK)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "9006",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some 2008-2010 trims have HID headlights (D1S) and are a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "dtbqyIWYhwA",
+      "title": "HOW TO: Jeep Grand Cherokee 3.7L V6 Oil Change (2005-2010 WK)",
+      "channel": "Dungeon Motorsport",
+      "views": 221624,
+      "duration_s": 248,
+      "upload": null,
+      "match": "title says 2005-2010"
+     },
+     "video_note": "Shown on the 3.7L V6; the V8s differ.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:08 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.7L V6)",
+       "spec": "Mopar 4781452BF (was 4781452BB)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter (4.7L, 5.7L, 6.1L V8)",
+       "spec": "Mopar 4884899AC (was 4884899AB)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L diesel)",
+       "spec": "Mopar 5175571AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "4781452BF oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2011,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2015 Jeep Grand Cherokee air filter 4861756AA",
+     "url": "https://www.moparpartsgiant.com/oem-2015-jeep-grand_cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2015 Jeep Grand Cherokee cabin air filter 68079487AA",
+     "url": "https://www.moparpartsgiant.com/oem-2015-jeep-grand_cherokee-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2015 Jeep Grand Cherokee oil filter 68191349AB",
+     "url": "https://www.moparpartsgiant.com/oem-2015-jeep-grand_cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoFiles: Jeep Grand Cherokee battery size 1999-2022",
+     "url": "https://www.autofiles.com/battery-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Jeep Grand Cherokee bulb size 1999-2022",
+     "url": "https://www.autofiles.com/bulb-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Friendly Mechanic: Jeep Grand Cherokee How To Replace Engine Air Filter 4th gen 2011 -2021",
+     "url": "https://www.youtube.com/watch?v=zd_Dm2hHsO4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2011-2021 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=fpfZzIz2OGM",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2011-2021 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=kzu0hh38PCI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "LJs Garage: Jeep Grand Cherokee Battery Replacement - 2011-2022",
+     "url": "https://www.youtube.com/watch?v=4lDouYunzkg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2011-2021 Jeep Grand Cherokee",
+     "url": "https://www.youtube.com/watch?v=KyLharQ9bPg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2011-2021 Jeep Grand Cherokee 3.6L V6",
+     "url": "https://www.youtube.com/watch?v=yVa8Gq7tnLE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "OutJeeping: Jeep Grand Cherokee WK2 Headlight Bulb Replacement | 2011-2021",
+     "url": "https://www.youtube.com/watch?v=2b92PgU-694",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "BSG Automotive: 2011-2015 Jeep Grand Cherokee 3.6L V6 Oil Change Procedure",
+     "url": "https://www.youtube.com/watch?v=bUFqKeJAN5k",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "zd_Dm2hHsO4",
+      "title": "Jeep Grand Cherokee How To Replace Engine Air Filter 4th gen 2011 -2021",
+      "channel": "Friendly Mechanic",
+      "views": 5353,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L, 5.7L, 6.4L)",
+       "spec": "Mopar 68646404AA (was 4861756AA)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.0L diesel)",
+       "spec": "Mopar 4861688AB",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68646404AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "fpfZzIz2OGM",
+      "title": "How to Replace Cabin Air Filter 2011-2021 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 35907,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (gas engines)",
+       "spec": "Mopar 68606182AA (was 68079487AA)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter (3.0L diesel)",
+       "spec": "Mopar 68260792AB",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68606182AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "kzu0hh38PCI",
+      "title": "How to Replace Front Wiper Blades 2011-2021 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 66361,
+      "duration_s": 123,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "4lDouYunzkg",
+      "title": "Jeep Grand Cherokee Battery Replacement - 2011-2022",
+      "channel": "LJs Garage",
+      "views": 648167,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2011-2015, most engines)",
+       "spec": "Group H8 AGM",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (2016-2021, 3.6L and 5.7L)",
+       "spec": "Group H7 AGM",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H8 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The 2016-2021 3.0L diesel and 6.4L take H8 AGM."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KyLharQ9bPg",
+      "title": "How to Replace Front Brakes 2011-2021 Jeep Grand Cherokee",
+      "channel": "TRQ",
+      "views": 73053,
+      "duration_s": 914,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yVa8Gq7tnLE",
+      "title": "How to Replace Spark Plugs 2011-2021 Jeep Grand Cherokee 3.6L V6",
+      "channel": "TRQ",
+      "views": 188062,
+      "duration_s": 1775,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": "Shown on the 3.6L V6; the Hemi V8s differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 29:35 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "2b92PgU-694",
+      "title": "Jeep Grand Cherokee WK2 Headlight Bulb Replacement | 2011-2021",
+      "channel": "OutJeeping",
+      "views": 124321,
+      "duration_s": 914,
+      "upload": null,
+      "match": "title says 2011-2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "H11",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Trims with HID headlights use D1S (2011-2013) or D3S (2014-2021) and are a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "bUFqKeJAN5k",
+      "title": "2011-2015 Jeep Grand Cherokee 3.6L V6 Oil Change Procedure",
+      "channel": "BSG Automotive",
+      "views": 541851,
+      "duration_s": 910,
+      "upload": null,
+      "match": "title says 2011-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:10 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L V6)",
+       "spec": "Mopar 68646398AA (was 68191349AB)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L V8)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L diesel)",
+       "spec": "Mopar 68492616AA",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68646398AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "blade lengths",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "MoparPartsGiant: 2023 Jeep Grand Cherokee air filter 68542769AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-grand_cherokee-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "MoparPartsGiant: 2023 Jeep Grand Cherokee cabin air filter 68608193AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-grand_cherokee-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "MoparPartsGiant: 2023 Jeep Grand Cherokee oil filter 68191349AC",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-grand_cherokee-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "MoparPartsGiant: 2023 Jeep Grand Cherokee wiper blade 68505533AA",
+     "url": "https://www.moparpartsgiant.com/oem-2023-jeep-grand_cherokee-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoFiles: Jeep Grand Cherokee battery size 1999-2022",
+     "url": "https://www.autofiles.com/battery-size/jeep/grand-cherokee/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Rich Ideates: How To Replace 2022-2025 Jeep Grand Cherokee Engine Air Filter.",
+     "url": "https://www.youtube.com/watch?v=sTbYgxcwxdo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Kurt of Trades: Jeep Grand Cherokee Cabin Air Filter Replacement 2021 - 2026",
+     "url": "https://www.youtube.com/watch?v=wEBb7TrlEmI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2021-2025 Jeep Grand Cherokee L",
+     "url": "https://www.youtube.com/watch?v=7-Ql22uKg-Y",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "MotorCity Mechanic: 2021-2025 WL Jeep Grand Cherokee main battery replacement",
+     "url": "https://www.youtube.com/watch?v=bFA2vI2Fiso",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2021-2026 Jeep Grand Cherokee L",
+     "url": "https://www.youtube.com/watch?v=97RoVI-A8NY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2021-2026 Jeep Grand Cherokee L 3.6L V6",
+     "url": "https://www.youtube.com/watch?v=iDkQtBU2hyw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Kurt of Trades: Jeep Grand Cherokee L Oil Change - WL - (2021, 2022+)",
+     "url": "https://www.youtube.com/watch?v=aaHEU5FZ9k0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sTbYgxcwxdo",
+      "title": "How To Replace 2022-2025 Jeep Grand Cherokee Engine Air Filter.",
+      "channel": "Rich Ideates",
+      "views": 8228,
+      "duration_s": 178,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (3.6L V6)",
+       "spec": "Mopar 68542769AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (5.7L V8)",
+       "spec": "Mopar 68376815AA",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (4xe plug-in hybrid)",
+       "spec": "Mopar 68357605AA",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "68542769AA engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "wEBb7TrlEmI",
+      "title": "Jeep Grand Cherokee Cabin Air Filter Replacement 2021 - 2026",
+      "channel": "Kurt of Trades",
+      "views": 74830,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Mopar 68608193AA",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "68608193AA cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7-Ql22uKg-Y",
+      "title": "How to Replace Wiper Blades 2021-2025 Jeep Grand Cherokee L",
+      "channel": "TRQ",
+      "views": 1670,
+      "duration_s": 76,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "Mopar 68505533AA",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "Mopar 68505532AA",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "Mopar 68505551AA",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "bFA2vI2Fiso",
+      "title": "2021-2025 WL Jeep Grand Cherokee main battery replacement",
+      "channel": "MotorCity Mechanic",
+      "views": 95955,
+      "duration_s": 724,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:04 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (3.6L, 5.7L, 4xe 2022)",
+       "spec": "Group H7 AGM",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "The 4xe also has a high-voltage battery. This card covers the 12-volt battery only."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "97RoVI-A8NY",
+      "title": "How to Replace Front Brakes 2021-2026 Jeep Grand Cherokee L",
+      "channel": "",
+      "views": 0,
+      "duration_s": 475,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:55 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "iDkQtBU2hyw",
+      "title": "How to Replace Spark Plugs 2021-2026 Jeep Grand Cherokee L 3.6L V6",
+      "channel": "TRQ",
+      "views": 5115,
+      "duration_s": 1354,
+      "upload": null,
+      "match": "title says 2022-2025"
+     },
+     "video_note": "Shown on the 3.6L V6.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:34 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "aaHEU5FZ9k0",
+      "title": "Jeep Grand Cherokee L Oil Change - WL - (2021, 2022+)",
+      "channel": "Kurt of Trades",
+      "views": 52391,
+      "duration_s": 444,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:24 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (3.6L V6)",
+       "spec": "Mopar 68646398AA (was 68191349AC)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Oil filter (5.7L V8, 4xe)",
+       "spec": "Mopar 4892339BE",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "68646398AA oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

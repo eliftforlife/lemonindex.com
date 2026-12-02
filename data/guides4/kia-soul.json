@@ -1,0 +1,1763 @@
+{
+ "model": "kia-soul",
+ "diy": {
+  "g1": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2010 Kia Soul air filter 281132K000",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-soul-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2013 Kia Soul air filter 281131R100",
+     "url": "https://www.kiapartsnow.com/oem-2013-kia-soul-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "KiaPartsNow: 2010 Kia Soul cabin air filter 971332K000",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-soul-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Soul wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/kia-soul",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Kia Soul battery sizes",
+     "url": "https://www.autopadre.com/battery-size/kia-soul",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2010 Kia Soul front brake pads 581012KA00",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-soul-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2013 Kia Soul front brake pads 581012KA51",
+     "url": "https://www.kiapartsnow.com/oem-2013-kia-soul-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2010 Kia Soul spark plug 1883911051",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-soul-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2013 Kia Soul spark plug 1884611070",
+     "url": "https://www.kiapartsnow.com/oem-2013-kia-soul-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2013 Kia Soul headlight bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2013-kia-soul-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "KiaPartsNow: 2010 Kia Soul oil filter 2630035503",
+     "url": "https://www.kiapartsnow.com/oem-2010-kia-soul-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Oddly Handy Services: 2013 Kia Soul 1.6L Air Filter Replacement (2010-2013)",
+     "url": "https://www.youtube.com/watch?v=vfY9j5lCxd0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2010-2013 Kia Soul 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=CmfLPpGN7kk",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2010-2013 Kia Soul",
+     "url": "https://www.youtube.com/watch?v=lDDrSOjDYdI",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2010-2013 Kia Soul",
+     "url": "https://www.youtube.com/watch?v=S8AA9qD8t8g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2013 Kia Soul",
+     "url": "https://www.youtube.com/watch?v=Ve_0H2T6dpY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-2013 Kia Soul 2.0L L4",
+     "url": "https://www.youtube.com/watch?v=I6OhbtOgKR8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2010-2013 Kia Soul",
+     "url": "https://www.youtube.com/watch?v=m7XTldXUHSg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Tech & Design: How to do a motor oil and oil filter change Kia Soul 2010- 2014",
+     "url": "https://www.youtube.com/watch?v=IkmMeXVmzTk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "vfY9j5lCxd0",
+      "title": "2013 Kia Soul 1.6L Air Filter Replacement (2010-2013)",
+      "channel": "Oddly Handy Services",
+      "views": 179,
+      "duration_s": 148,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:28 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2010-2012",
+       "spec": "Kia 281132K000",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2013",
+       "spec": "Kia 281131R100",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "281132K000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "CmfLPpGN7kk",
+      "title": "How to Replace Cabin Air Filter 2010-2013 Kia Soul 2.0L L4",
+      "channel": "TRQ",
+      "views": 23170,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": "Shown on the 2.0L; the 1.6L is the same job.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 971332K000 (now P87902K000A)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "971332K000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "lDDrSOjDYdI",
+      "title": "How to Replace Front Wiper Blades 2010-2013 Kia Soul",
+      "channel": "TRQ",
+      "views": 9330,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "S8AA9qD8t8g",
+      "title": "How to Replace Battery 2010-2013 Kia Soul",
+      "channel": "TRQ",
+      "views": 27652,
+      "duration_s": 289,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:49 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2010-2012 (check your old battery label)",
+       "spec": "BCI group 121R",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Battery, 2013 1.6L",
+       "spec": "BCI group H6 (48)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "Ve_0H2T6dpY",
+      "title": "How to Replace Front Brakes 2010-2013 Kia Soul",
+      "channel": "TRQ",
+      "views": 12077,
+      "duration_s": 1311,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 21:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2010-2012",
+       "spec": "Kia 581012KA00",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2013",
+       "spec": "Kia 581012KA51",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "I6OhbtOgKR8",
+      "title": "How to Replace Spark Plugs 2010-2013 Kia Soul 2.0L L4",
+      "channel": "TRQ",
+      "views": 11730,
+      "duration_s": 260,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": "Shown on the 2.0L; the 1.6L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:20 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2010-2011 iridium",
+       "spec": "Kia 1883911051",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug, 2012-2013",
+       "spec": "Kia 1884611070",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "1883911051 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Several plugs are listed for these years. Check your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "m7XTldXUHSg",
+      "title": "How to Replace Headlights 2010-2013 Kia Soul",
+      "channel": "TRQ",
+      "views": 9801,
+      "duration_s": 804,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:24 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, 2013",
+       "spec": "H7",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "IkmMeXVmzTk",
+      "title": "How to do a motor oil and oil filter change Kia Soul 2010- 2014",
+      "channel": "Tech & Design",
+      "views": 70229,
+      "duration_s": 724,
+      "upload": null,
+      "match": "title says 2010-2013"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505 (replaces 2630035503)",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "2010-2012 low beam bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug number per engine",
+     "why": "dealer does not map plugs to engines"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2014 Kia Soul air filter 28113B2000",
+     "url": "https://www.kiapartsnow.com/oem-2014-kia-soul-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2014 Kia Soul cabin air filter 97133B2000",
+     "url": "https://www.kiapartsnow.com/oem-2014-kia-soul-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Kia Soul wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/kia-soul",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Soul battery sizes",
+     "url": "https://www.autopadre.com/battery-size/kia-soul",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2014 Kia Soul front brake pads 58101B2A00",
+     "url": "https://www.kiapartsnow.com/oem-2014-kia-soul-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2019 Kia Soul front brake pads 58101B2A20",
+     "url": "https://www.kiapartsnow.com/oem-2019-kia-soul-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2014 Kia Soul spark plug 1884611070",
+     "url": "https://www.kiapartsnow.com/oem-2014-kia-soul-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "KiaPartsNow: 2014 Kia Soul headlight bulb 1864755007L",
+     "url": "https://www.kiapartsnow.com/oem-2014-kia-soul-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "KiaPartsNow: 2019 Kia Soul oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2019-kia-soul-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "KiaPartsNow: 2019 Kia Soul spark plug 1884908080",
+     "url": "https://www.kiapartsnow.com/oem-2019-kia-soul-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Kia Soul (2014-2019)",
+     "url": "https://www.youtube.com/watch?v=1VM7vnDzykI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Kia Soul (2014-2019)",
+     "url": "https://www.youtube.com/watch?v=R3B7CIWvTyY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2014-2019 Kia Soul - Front Wiper Blades Replacement",
+     "url": "https://www.youtube.com/watch?v=c7xsvxTdY18",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Kia Soul (2014-2019)",
+     "url": "https://www.youtube.com/watch?v=CnpdB55x5vI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2014-2019 Kia Soul - Front Brake Pads and Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=qoK3NvRLAvI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "JL's Auto Solution: 2014-2019 Kia Soul Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=ZkrDc6E_ulI",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2014 to 2019 kia soul headlight bulb replacement",
+     "url": "https://www.youtube.com/watch?v=6trSVznf_y4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "YOUCANIC: 2014-2019 Kia Soul - Oil Change and Oil Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=x1jiauDnlhM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "1VM7vnDzykI",
+      "title": "How to Replace Engine Air Filter - Kia Soul (2014-2019)",
+      "channel": "Virar Automotive",
+      "views": 26067,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 28113B2000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113B2000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Gas engines only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "R3B7CIWvTyY",
+      "title": "How to Replace Cabin Air Filter - Kia Soul (2014-2019)",
+      "channel": "Virar Automotive",
+      "views": 60878,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 97133B2000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "97133B2000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "c7xsvxTdY18",
+      "title": "2014-2019 Kia Soul - Front Wiper Blades Replacement",
+      "channel": "YOUCANIC",
+      "views": 41331,
+      "duration_s": 141,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in (300 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "CnpdB55x5vI",
+      "title": "How to [EASILY] Replace the Battery - Kia Soul (2014-2019)",
+      "channel": "Virar Automotive",
+      "views": 65930,
+      "duration_s": 300,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:00 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2014-2016 2.0L",
+       "spec": "BCI group 121R",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 2017-2019 standard (check your old battery label)",
+       "spec": "BCI group H6 (48), or H5 (47) on automatics",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 121R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Gas engines only. The Soul EV has a high-voltage pack plus a small 12V battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "qoK3NvRLAvI",
+      "title": "2014-2019 Kia Soul - Front Brake Pads and Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 33532,
+      "duration_s": 679,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:19 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2014-2018",
+       "spec": "Kia 58101B2A00",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2019",
+       "spec": "Kia 58101B2A20 or 58101B2A30",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "ZkrDc6E_ulI",
+      "title": "2014-2019 Kia Soul Spark Plug Replacement",
+      "channel": "JL's Auto Solution",
+      "views": 60556,
+      "duration_s": 627,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": "Shown on the 1.6L; the 2.0L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:27 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2014-2018",
+       "spec": "Kia 1884611070 or 1884610060",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug, 2019 (check your engine)",
+       "spec": "Kia 1884908080, 1884611070 or 1884610060",
+       "src": [
+        "S7",
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "1884611070 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Not on the Soul EV. Check your engine."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "6trSVznf_y4",
+      "title": "2014 to 2019 kia soul headlight bulb replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 305,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:05 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, halogen",
+       "spec": "H7",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight bulb, HID trim",
+       "spec": "D3S (Kia 1864735010)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "HID trims use a D3S bulb. That is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "x1jiauDnlhM",
+      "title": "2014-2019 Kia Soul - Oil Change and Oil Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 65038,
+      "duration_s": 424,
+      "upload": null,
+      "match": "title says 2014-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:04 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas engines only. The Soul EV has no engine oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size on 2017 and 2019 turbo",
+     "why": "source is inconsistent"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 16,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g3": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "KiaPartsNow: 2020 Kia Soul air filter 28113F2000",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-soul-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "KiaPartsNow: 2020 Kia Soul cabin air filter 97133D3200",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-soul-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Kia Soul wiper blade sizes",
+     "url": "https://www.autopadre.com/wiper-size/kia-soul",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Kia Soul battery sizes",
+     "url": "https://www.autopadre.com/battery-size/kia-soul",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "KiaPartsNow: 2020 Kia Soul front brake pads 58101K0A00",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-soul-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "KiaPartsNow: 2020 Kia Soul spark plug 1886709095",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-soul-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "KiaPartsNow: 2020 Kia Soul oil filter 2630035505",
+     "url": "https://www.kiapartsnow.com/oem-2020-kia-soul-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Zerko's garage: 2023 Kia soul air filter replacement. Also, fit's 2020 - 2024 Soul",
+     "url": "https://www.youtube.com/watch?v=eFKfyCz3xcs",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "The Suburban Home Nut: How To Install an Engine & Cabin Air Filter 2020 - 2025 Kia Soul",
+     "url": "https://www.youtube.com/watch?v=hhuEWHrK3UE",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Jrz Toolz & More: How to Change Wipers on a 2021 Kia Soul - Safe and Easy",
+     "url": "https://www.youtube.com/watch?v=ei7hgNM7x00",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Kia Soul (2020 – present) – New Battery Install",
+     "url": "https://www.youtube.com/watch?v=bBn4sp1_w5U",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Valley Mobile Automotive: 2020-2024 Kia Soul Front Brakes Pads and Rotors Replacement How To DIY",
+     "url": "https://www.youtube.com/watch?v=ZgvCGjCYimA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Red Beard Auto Hub : 2020-26 Kia Soul Spark Plug (DIY)",
+     "url": "https://www.youtube.com/watch?v=lanJPc3EC2E",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "koldkilla6969: Kia Soul 2020 - 2022 Driver's Side Headlight Bulb Replacement",
+     "url": "https://www.youtube.com/watch?v=AUw8SPV76Nw",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Pm Tips: 2020 KIA SOUL Oil Change...well, sorta...kinda...",
+     "url": "https://www.youtube.com/watch?v=9FtnnqV9Ap0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "eFKfyCz3xcs",
+      "title": "2023 Kia soul air filter replacement. Also, fit's 2020 - 2024 Soul",
+      "channel": "Zerko's garage",
+      "views": 3156,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Kia 28113F2000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "28113F2000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": "Gas engines only."
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hhuEWHrK3UE",
+      "title": "How To Install an Engine & Cabin Air Filter 2020 - 2025 Kia Soul",
+      "channel": "The Suburban Home Nut",
+      "views": 1083,
+      "duration_s": 268,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:28 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Kia 97133D3200",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "97133D3200 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ei7hgNM7x00",
+      "title": "How to Change Wipers on a 2021 Kia Soul - Safe and Easy",
+      "channel": "Jrz Toolz & More",
+      "views": 24661,
+      "duration_s": 294,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (610 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (510 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "bBn4sp1_w5U",
+      "title": "Kia Soul (2020 – present) – New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 34223,
+      "duration_s": 285,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:45 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.0L base",
+       "spec": "BCI group H5 (47)",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 1.6L turbo and 2.0L with start-stop",
+       "spec": "BCI group H6 (48)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Gas engines only. Check your old battery label."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ZgvCGjCYimA",
+      "title": "2020-2024 Kia Soul Front Brakes Pads and Rotors Replacement How To DIY",
+      "channel": "Valley Mobile Automotive",
+      "views": 8815,
+      "duration_s": 360,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Kia 58101K0A00 or 58101K0A10",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "lanJPc3EC2E",
+      "title": "2020-26 Kia Soul Spark Plug (DIY)",
+      "channel": "Red Beard Auto Hub ",
+      "views": 7170,
+      "duration_s": 366,
+      "upload": null,
+      "match": "title says 2020-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:06 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (check your engine)",
+       "spec": "Kia 1886709095 or 1884908080",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "1886709095 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. Not on the Soul EV."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "AUw8SPV76Nw",
+      "title": "Kia Soul 2020 - 2022 Driver's Side Headlight Bulb Replacement",
+      "channel": "koldkilla6969",
+      "views": 14116,
+      "duration_s": 770,
+      "upload": null,
+      "match": "title says 2020-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:50 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9FtnnqV9Ap0",
+      "title": "2020 KIA SOUL Oil Change...well, sorta...kinda...",
+      "channel": "Pm Tips",
+      "views": 43219,
+      "duration_s": 379,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:19 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Kia 2630035505",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "2630035505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "Gas engines only. The Soul EV has no engine oil."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "dealer lists both 9006 and 9005 without position"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "rear blade size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 2
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

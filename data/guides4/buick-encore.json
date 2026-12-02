@@ -1,0 +1,606 @@
+{
+ "model": "buick-encore",
+ "diy": {
+  "g1": {
+   "years": [
+    2013,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "GMPartsGiant: 2013 Buick Encore air filter 95021102",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "GMPartsGiant: 2013 Buick Encore cabin air filter 13271190",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "GMPartsGiant: 2022 Buick Encore cabin air filter 13503677",
+     "url": "https://www.gmpartsgiant.com/oem-2022-buick-encore-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "GMPartsGiant: 2013 Buick Encore wiper blades 42765836 42765840 95915137",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "GMPartsGiant: 2013 Buick Encore spark plug 12681656",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "GMPartsGiant: 2022 Buick Encore spark plug 12683541",
+     "url": "https://www.gmpartsgiant.com/oem-2022-buick-encore-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "GMPartsGiant: 2013 Buick Encore headlight bulbs 13503417 13589425",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "GMPartsGiant: 2013 Buick Encore oil filter 55594651",
+     "url": "https://www.gmpartsgiant.com/oem-2013-buick-encore-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "GMPartsGiant: 2022 Buick Encore oil filter 25206377",
+     "url": "https://www.gmpartsgiant.com/oem-2022-buick-encore-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "AutoPadre: Buick Encore battery size",
+     "url": "https://www.autopadre.com/battery-size/buick-encore",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Engine Air Filter 2013-2022 Buick Encore 1.4L L4",
+     "url": "https://www.youtube.com/watch?v=MYs1BOg8Hmo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2013-2022 Buick Encore 1.4L L4",
+     "url": "https://www.youtube.com/watch?v=mYEfLcfude8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2013-2022 Buick Encore",
+     "url": "https://www.youtube.com/watch?v=KJhTMn_N2Q0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2013-2022 Buick Encore",
+     "url": "https://www.youtube.com/watch?v=xpoqM03k0qA",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2013-2022 Buick Encore",
+     "url": "https://www.youtube.com/watch?v=yn6106_v4nk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2013-2022 Buick Encore",
+     "url": "https://www.youtube.com/watch?v=gc4FgtHXov0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2013-2022 Buick Encore 1.4L L4",
+     "url": "https://www.youtube.com/watch?v=ZHvJ6LDMkiE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": How to Change Oil 2013-2022 Buick Encore",
+     "url": "https://www.youtube.com/watch?v=2l0UEJ3Nbjk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "MYs1BOg8Hmo",
+      "title": "How to Replace Engine Air Filter 2013-2022 Buick Encore 1.4L L4",
+      "channel": "TRQ",
+      "views": 17045,
+      "duration_s": 132,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:12 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (1.4L)",
+       "spec": "GM 95021102",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "95021102 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "mYEfLcfude8",
+      "title": "How to Replace Cabin Air Filter 2013-2022 Buick Encore 1.4L L4",
+      "channel": "TRQ",
+      "views": 24907,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2013 (newer cars use the second number)",
+       "spec": "GM 13271190",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2019 and 2022 (replaces 13271190)",
+       "spec": "GM 13503677",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "13271190 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "KJhTMn_N2Q0",
+      "title": "How to Replace Wiper Blades 2013-2022 Buick Encore",
+      "channel": "TRQ",
+      "views": 23056,
+      "duration_s": 127,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:07 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, front (two part numbers: one per side)",
+       "spec": "GM 42765836 and 42765840",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "GM 95915137",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "xpoqM03k0qA",
+      "title": "How to Replace Battery 2013-2022 Buick Encore",
+      "channel": "TRQ",
+      "views": 19065,
+      "duration_s": 191,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:11 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, most years (1.4L)",
+       "spec": "Group H5 (47)",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Battery, 2016-2017 (1.4L)",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "H5 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "yn6106_v4nk",
+      "title": "How to Replace Front Brakes 2013-2022 Buick Encore",
+      "channel": "TRQ",
+      "views": 28031,
+      "duration_s": 467,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "gc4FgtHXov0",
+      "title": "How to Replace Spark Plugs 2013-2022 Buick Encore",
+      "channel": "TRQ",
+      "views": 28827,
+      "duration_s": 249,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2013 (1.4L)",
+       "spec": "GM 12681656",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Spark plug, 2019 and 2022 (1.4L)",
+       "spec": "GM 12683541",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "12681656 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZHvJ6LDMkiE",
+      "title": "How to Replace Headlights 2013-2022 Buick Encore 1.4L L4",
+      "channel": "TRQ",
+      "views": 21952,
+      "duration_s": 854,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:14 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "GM 13503417",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "GM 13589425",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Halogen shown. Cars with HID or LED headlights need a shop."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "2l0UEJ3Nbjk",
+      "title": "How to Change Oil 2013-2022 Buick Encore",
+      "channel": "",
+      "views": 0,
+      "duration_s": 356,
+      "upload": null,
+      "match": "title says 2013-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2013 (1.4L)",
+       "spec": "GM 55594651",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 2022",
+       "spec": "GM 25206377",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "55594651 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "exact group by year (source disagrees with itself)",
+     "why": "conflicting"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "front pad set number",
+     "why": "no clear source"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "lengths driver/passenger",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

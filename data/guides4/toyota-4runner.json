@@ -1,0 +1,2043 @@
+{
+ "model": "toyota-4runner",
+ "diy": {
+  "g3": {
+   "years": [
+    2000,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2000 4Runner air filter 17801-07020",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2000 4Runner wiper blades 85222-35091 85212-04012 85242-35010",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2000 4Runner brake pad 04465-35240",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "ToyotaPartsDeal: 2000 4Runner spark plug 90919-01192",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "ToyotaPartsDeal: 2000 4Runner headlight bulb 90084-98033",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2000 4Runner oil filter 90915-20003",
+     "url": "https://www.toyotapartsdeal.com/oem-2000-toyota-4runner-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoPadre: Toyota 4Runner wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "AutoPadre: Toyota 4Runner battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "V3": {
+     "title": "PhoRunner Channel (4Runner): Wiper Blade Replacement (Front & Back) - 3rd Gen Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=rPdUz21OjI4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Scott's Garage: How to Install Replace Change 4Runner Car Battery- 3rd Gen",
+     "url": "https://www.youtube.com/watch?v=dcAWhd4_pHU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Ray Nada: 3rd Gen Toyota 4Runner front brake pad replacement - QUICK OVERVIEW. How do we do dis?",
+     "url": "https://www.youtube.com/watch?v=kdTA9gQWWb8",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Jabo The Mechanic: 2000 toyota 4runner spark plugs replacement",
+     "url": "https://www.youtube.com/watch?v=4DpW2ctYRtA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 99-02 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=VTEgp57Wyo4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "BTW Garage: 3rd Gen Toyota 4Runner How to Change the Oil and Filter - No Filler Footage",
+     "url": "https://www.youtube.com/watch?v=XL_TpAfJirE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.7L and 3.4L)",
+       "spec": "Toyota 17801-07020",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-07020 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "rPdUz21OjI4",
+      "title": "Wiper Blade Replacement (Front & Back) - 3rd Gen Toyota 4Runner",
+      "channel": "PhoRunner Channel (4Runner)",
+      "views": 17393,
+      "duration_s": 347,
+      "upload": null,
+      "match": "title names the 3rd gen"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:47 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "17 in (430 mm), Toyota 85222-35091",
+       "src": [
+        "S2",
+        "S7"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (430 mm), Toyota 85212-04012",
+       "src": [
+        "S2",
+        "S7"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Toyota 85242-35010",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "dcAWhd4_pHU",
+      "title": "How to Install Replace Change 4Runner Car Battery- 3rd Gen",
+      "channel": "Scott's Garage",
+      "views": 16752,
+      "duration_s": 552,
+      "upload": null,
+      "match": "title names the 3rd gen"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (35, 75/86, 27F or 34R on some builds)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "kdTA9gQWWb8",
+      "title": "3rd Gen Toyota 4Runner front brake pad replacement - QUICK OVERVIEW. How do we do dis?",
+      "channel": "Ray Nada",
+      "views": 600,
+      "duration_s": 174,
+      "upload": null,
+      "match": "title names the 3rd gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:54 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-35240",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4DpW2ctYRtA",
+      "title": "2000 toyota 4runner spark plugs replacement",
+      "channel": "Jabo The Mechanic",
+      "views": 63064,
+      "duration_s": 611,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:11 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.7L and 3.4L)",
+       "spec": "Toyota 90919-01192",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01192 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "VTEgp57Wyo4",
+      "title": "How to Replace Headlight 99-02 Toyota 4Runner",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 177056,
+      "duration_s": 567,
+      "upload": null,
+      "match": "title says 2000-2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:27 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90084-98033",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XL_TpAfJirE",
+      "title": "3rd Gen Toyota 4Runner How to Change the Oil and Filter - No Filler Footage",
+      "channel": "BTW Garage",
+      "views": 40120,
+      "duration_s": 303,
+      "upload": null,
+      "match": "title names the 3rd gen"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:03 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.7L and 3.4L)",
+       "spec": "Toyota 90915-20003",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20003 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type code",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "T1": {
+     "title": "ToyotaPartsDeal: 2003 4Runner air filter 17801-50040",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "ToyotaPartsDeal: 2003 4Runner cabin air filter 87139-47010",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "ToyotaPartsDeal: 2003 4Runner wiper blades 85222-48040 85212-53061 85242-35021",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "T4": {
+     "title": "ToyotaPartsDeal: 2003 4Runner battery 28800-64132",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "T5": {
+     "title": "ToyotaPartsDeal: 2003 4Runner brake pad 04465-35290",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "ToyotaPartsDeal: 2003 4Runner spark plug 90919-01236",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "ToyotaPartsDeal: 2003 4Runner headlight bulb 90981-13047",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "T8": {
+     "title": "ToyotaPartsDeal: 2003 4Runner oil filter 90915-YZZD3",
+     "url": "https://www.toyotapartsdeal.com/oem-2003-toyota-4runner-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "T9": {
+     "title": "AutoPadre: Toyota 4Runner wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "T10": {
+     "title": "AutoPadre: Toyota 4Runner battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Trail Runner Customs: How to Replace the Engine Air Filter - Toyota 4Runner 2003-2009",
+     "url": "https://www.youtube.com/watch?v=ONaluXSGpuk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2003-2009 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=MZocbXDyu4I",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Chill Daily: 2003 Toyota 4Runner Front and Rear Windshield Wiper Replacement 👀",
+     "url": "https://www.youtube.com/watch?v=8kObHKv9owk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Toyota 4Runner (2003 - 2024) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=DUUvMjSWSos",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 03-09 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=jt3V6jXEACA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Spark Plugs 03-09 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=4OjmOc_TSsc",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": Replace 2003-2009 Toyota 4Runner Headlight / Bulb, How to Change Install 2004 2005 2006 2007 2008",
+     "url": "https://www.youtube.com/watch?v=cHEynAy18ks",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Trail Runner Customs: 4th Gen Toyota 4Runner Oil Change (2003-2009)",
+     "url": "https://www.youtube.com/watch?v=jnN8i0FTWbk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ONaluXSGpuk",
+      "title": "How to Replace the Engine Air Filter - Toyota 4Runner 2003-2009",
+      "channel": "Trail Runner Customs",
+      "views": 11057,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.0L V6 and 4.7L V8)",
+       "spec": "Toyota 17801-50040 (17801-31090, now 17801-0P010, also listed)",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-50040 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "MZocbXDyu4I",
+      "title": "How to Replace Cabin Air Filter 2003-2009 Toyota 4Runner",
+      "channel": "TRQ",
+      "views": 20804,
+      "duration_s": 114,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:54 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-47010",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-47010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "8kObHKv9owk",
+      "title": "2003 Toyota 4Runner Front and Rear Windshield Wiper Replacement 👀",
+      "channel": "Chill Daily",
+      "views": 1667,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm), Toyota 85222-48040",
+       "src": [
+        "T3",
+        "T9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm), Toyota 85212-53061",
+       "src": [
+        "T3",
+        "T9"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "Toyota 85242-35021",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "DUUvMjSWSos",
+      "title": "Toyota 4Runner (2003 - 2024) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 52718,
+      "duration_s": 238,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:58 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (Toyota 80D26L); 27F or 34R on some builds",
+       "src": [
+        "T4",
+        "T10"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "jt3V6jXEACA",
+      "title": "How to Replace Front Brakes 03-09 Toyota 4Runner",
+      "channel": "TRQ",
+      "views": 85155,
+      "duration_s": 585,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:45 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-35290",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4OjmOc_TSsc",
+      "title": "How To Replace Spark Plugs 03-09 Toyota 4Runner",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 84627,
+      "duration_s": 709,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:49 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4.0L V6 and 4.7L V8)",
+       "spec": "Toyota 90919-01236",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01236 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "cHEynAy18ks",
+      "title": "Replace 2003-2009 Toyota 4Runner Headlight / Bulb, How to Change Install 2004 2005 2006 2007 2008",
+      "channel": "",
+      "views": 0,
+      "duration_s": 321,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:21 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90981-13047",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "jnN8i0FTWbk",
+      "title": "4th Gen Toyota 4Runner Oil Change (2003-2009)",
+      "channel": "Trail Runner Customs",
+      "views": 50181,
+      "duration_s": 643,
+      "upload": null,
+      "match": "title says 2003-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:43 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (4.0L V6 and 4.7L V8)",
+       "spec": "Toyota 90915-YZZD3",
+       "src": [
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZD3 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam vs high beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2010,
+    2024
+   ],
+   "sources": {
+    "U1": {
+     "title": "ToyotaPartsDeal: 2024 4Runner air filter 17801-38051",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-4runner-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U2": {
+     "title": "ToyotaPartsDeal: 2024 4Runner cabin air filter 87139-50100",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-4runner-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U3": {
+     "title": "ToyotaPartsDeal: 2010 4Runner wiper blades 85222-52180 85212-53081 85242-35050",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "U4": {
+     "title": "ToyotaPartsDeal: 2010 4Runner battery 28800-54020",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "U5": {
+     "title": "ToyotaPartsDeal: 2010 4Runner brake pad 04465-60320",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "U6": {
+     "title": "ToyotaPartsDeal: 2010 4Runner spark plug 90919-01191",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U7": {
+     "title": "ToyotaPartsDeal: 2024 4Runner spark plug 90919-01233",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-4runner-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "U8": {
+     "title": "ToyotaPartsDeal: 2010 4Runner headlight bulb 90981-13075",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "U9": {
+     "title": "ToyotaPartsDeal: 2010 4Runner oil filter element kit 04152-YZZA5",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "U10": {
+     "title": "AutoPadre: Toyota 4Runner wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "U11": {
+     "title": "AutoPadre: Toyota 4Runner battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "U12": {
+     "title": "ToyotaPartsDeal: 2024 4Runner brake pad 04465-35330",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-4runner-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "U13": {
+     "title": "ToyotaPartsDeal: 2018 4Runner brake pad 04465-60320",
+     "url": "https://www.toyotapartsdeal.com/oem-2018-toyota-4runner-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "U14": {
+     "title": "ToyotaPartsDeal: 2010 4Runner air filter 17801-38050",
+     "url": "https://www.toyotapartsdeal.com/oem-2010-toyota-4runner-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "U15": {
+     "title": "ToyotaPartsDeal: 2018 4Runner headlight bulb 90981-13075",
+     "url": "https://www.toyotapartsdeal.com/oem-2018-toyota-4runner-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2022 Toyota 4Runner 4.OL V6 | AF4066, TA36122",
+     "url": "https://www.youtube.com/watch?v=D9UY2fSthpI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "5 Minute Fix it: How To Replace a Toyota 4Runner Cabin Air Filter 2010-2024.",
+     "url": "https://www.youtube.com/watch?v=-U8CogcSR1k",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blades 2010-2024 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=ToH7JsZaPF4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Paul79UF: 2010 To 2024 Toyota 4Runner How To Change 12V Car Battery - Quick & Easy Version",
+     "url": "https://www.youtube.com/watch?v=-34PPMbMKD0",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2023 Toyota 4Runner",
+     "url": "https://www.youtube.com/watch?v=kh0wyOrIEMA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-2024 Toyota 4Runner 4.0L",
+     "url": "https://www.youtube.com/watch?v=RlQ_Nx9ReWw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FIX STUFF MAKE STUFF: 💡 How to change a headlight bulb on Toyota 4Runner ( low beam 5th Gen 2010 to 2024 )",
+     "url": "https://www.youtube.com/watch?v=gJS9r8dM12E",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "5 Minute Fix it: 5th Gen Toyota 4Runner Oil Change (2010-2024)",
+     "url": "https://www.youtube.com/watch?v=9UtzAjag4hw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "D9UY2fSthpI",
+      "title": "How to Replace Engine Air Filter 2022 Toyota 4Runner 4.OL V6 | AF4066, TA36122",
+      "channel": "Filterheads",
+      "views": 15304,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (4.0L V6)",
+       "spec": "Toyota 17801-38051 (2024 listing; 2010 listing 17801-38050)",
+       "src": [
+        "U1",
+        "U14"
+       ]
+      }
+     ],
+     "ebay_q": "17801-38051 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-U8CogcSR1k",
+      "title": "How To Replace a Toyota 4Runner Cabin Air Filter 2010-2024.",
+      "channel": "5 Minute Fix it",
+      "views": 35925,
+      "duration_s": 135,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:15 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "U2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-50100 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ToH7JsZaPF4",
+      "title": "How to Replace Front Wiper Blades 2010-2024 Toyota 4Runner",
+      "channel": "TRQ",
+      "views": 11093,
+      "duration_s": 104,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:44 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm), Toyota 85222-52180",
+       "src": [
+        "U3",
+        "U10"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm), Toyota 85212-53081",
+       "src": [
+        "U3",
+        "U10"
+       ]
+      },
+      {
+       "p": "Rear wiper blade",
+       "spec": "12 in (300 mm), Toyota 85242-35050",
+       "src": [
+        "U3",
+        "U10"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "-34PPMbMKD0",
+      "title": "2010 To 2024 Toyota 4Runner How To Change 12V Car Battery - Quick & Easy Version",
+      "channel": "Paul79UF",
+      "views": 392,
+      "duration_s": 79,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:19 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F (34R on some years)",
+       "src": [
+        "U4",
+        "U11"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "kh0wyOrIEMA",
+      "title": "How to Replace Front Brakes 2010-2023 Toyota 4Runner",
+      "channel": "TRQ",
+      "views": 158972,
+      "duration_s": 1147,
+      "upload": null,
+      "match": "title says 2010-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:07 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-60320 (2010-2018); 04465-35330 on 2024",
+       "src": [
+        "U5",
+        "U13",
+        "U12"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "RlQ_Nx9ReWw",
+      "title": "How to Replace Spark Plugs 2010-2024 Toyota 4Runner 4.0L",
+      "channel": "TRQ",
+      "views": 8490,
+      "duration_s": 788,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:08 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2010 listing)",
+       "spec": "Toyota 90919-01191",
+       "src": [
+        "U6"
+       ]
+      },
+      {
+       "p": "Spark plug (2024 build)",
+       "spec": "Toyota 90919-01233",
+       "src": [
+        "U7"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01191 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "gJS9r8dM12E",
+      "title": "💡 How to change a headlight bulb on Toyota 4Runner ( low beam 5th Gen 2010 to 2024 )",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 25505,
+      "duration_s": 161,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:41 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb",
+       "spec": "Toyota 90981-13075 (2010-2018 listings); 90981-13046 also listed",
+       "src": [
+        "U8",
+        "U15"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9UtzAjag4hw",
+      "title": "5th Gen Toyota 4Runner Oil Change (2010-2024)",
+      "channel": "5 Minute Fix it",
+      "views": 558968,
+      "duration_s": 588,
+      "upload": null,
+      "match": "title says 2010-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:48 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter element kit (4.0L V6)",
+       "spec": "Toyota 04152-YZZA5",
+       "src": [
+        "U9"
+       ]
+      }
+     ],
+     "ebay_q": "04152-YZZA5 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": "This is an element kit for a cartridge-style filter, not a spin-on can."
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type code",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 5
+   }
+  },
+  "g6": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {
+    "V1": {
+     "title": "AutoPadre: Toyota 4Runner battery sizes",
+     "url": "https://www.autopadre.com/battery-size/toyota-4runner",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "828findadventure: 6th gen 4runner Cabin air filter replacement. #toyota #tacoma #tundra",
+     "url": "https://www.youtube.com/watch?v=xU4tZsAm1Jg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Steven Welch: Toyota 4runner 12 volt battery location 6th generation 2025 and newer",
+     "url": "https://www.youtube.com/watch?v=Qr8IIHVgtes",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Team Oil Drop: DIY Front Brakes - 4th Gen Tacoma 6th Gen 4Runner",
+     "url": "https://www.youtube.com/watch?v=WMtpnquEvao",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Team Oil Drop: DIY Spark Plugs - 4th Gen Tacoma 6th Gen 4Runner",
+     "url": "https://www.youtube.com/watch?v=bSSA-rEGEvs",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Automotive Anonymous : 2025+ Toyota 4Runner Oil Change | Easy DIY",
+     "url": "https://www.youtube.com/watch?v=727W4BjjbPo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "xU4tZsAm1Jg",
+      "title": "6th gen 4runner Cabin air filter replacement. #toyota #tacoma #tundra",
+      "channel": "828findadventure",
+      "views": 2423,
+      "duration_s": 565,
+      "upload": null,
+      "match": "title names the 6th gen"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:25 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Qr8IIHVgtes",
+      "title": "Toyota 4runner 12 volt battery location 6th generation 2025 and newer",
+      "channel": "Steven Welch",
+      "views": 5593,
+      "duration_s": 85,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:25 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (12 V)",
+       "spec": "Group 24F (34R on some builds)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "ebay_q": "24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "WMtpnquEvao",
+      "title": "DIY Front Brakes - 4th Gen Tacoma 6th Gen 4Runner",
+      "channel": "Team Oil Drop",
+      "views": 8648,
+      "duration_s": 316,
+      "upload": null,
+      "match": "title names the 6th gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:16 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "bSSA-rEGEvs",
+      "title": "DIY Spark Plugs - 4th Gen Tacoma 6th Gen 4Runner",
+      "channel": "Team Oil Drop",
+      "views": 8924,
+      "duration_s": 221,
+      "upload": null,
+      "match": "title names the 6th gen"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:41 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "727W4BjjbPo",
+      "title": "2025+ Toyota 4Runner Oil Change | Easy DIY",
+      "channel": "Automotive Anonymous ",
+      "views": 5232,
+      "duration_s": 792,
+      "upload": null,
+      "match": "title says 2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:12 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all parts except battery",
+     "fact": "2025 part numbers and sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 2,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

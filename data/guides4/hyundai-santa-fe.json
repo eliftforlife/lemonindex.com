@@ -1,0 +1,2375 @@
+{
+ "model": "hyundai-santa-fe",
+ "diy": {
+  "g1": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2003 Santa Fe oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2003-hyundai-santa_fe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2005 Santa Fe air filter 28113-26000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-santa_fe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2005 Santa Fe cabin air filter 97619-3D000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2005-hyundai-santa_fe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoFiles: Hyundai Santa Fe battery size by year",
+     "url": "https://autofiles.com/battery-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Hyundai Santa Fe bulb size by year",
+     "url": "https://autofiles.com/bulb-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Go-Parts: Replace 2001-2006 Hyundai Santa Fe Air Filter, How to Change Install 02 03 04 05 800018P CA9001018",
+     "url": "https://www.youtube.com/watch?v=Suy-iRDuAqQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Go-Parts: Replace 2001-2006 Hyundai Santa Fe Cabin Air Filter, How to Change Install 2002 2003 2004 2005",
+     "url": "https://www.youtube.com/watch?v=w4Yqxsw-i5k",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "HackaweekTV : How to replace 2003 Hyundai Santa Fe front brake pads",
+     "url": "https://www.youtube.com/watch?v=uopO3APiPqY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "fupabox: Hyundai 2.7 Delta V6 spark plug replacement 2003 Santa Fe",
+     "url": "https://www.youtube.com/watch?v=eItfZM_Rb3E",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Go-Parts: Replace 2001-2006 Hyundai Santa Fe Headlight / Bulb, How to Change Install 2002 2003 2004 HY2503134",
+     "url": "https://www.youtube.com/watch?v=564vKXu-_Hk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "EyeOnAiman: How To Change Oil Hyundai Santa Fe 2001-2006 2.7L 1st Gen | Drain Refill & Remove Replace Filter DIY",
+     "url": "https://www.youtube.com/watch?v=HwQB1k7NjbA",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Suy-iRDuAqQ",
+      "title": "Replace 2001-2006 Hyundai Santa Fe Air Filter, How to Change Install 02 03 04 05 800018P CA9001018",
+      "channel": "Go-Parts",
+      "views": 24041,
+      "duration_s": 174,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:54 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-26000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-26000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "w4Yqxsw-i5k",
+      "title": "Replace 2001-2006 Hyundai Santa Fe Cabin Air Filter, How to Change Install 2002 2003 2004 2005",
+      "channel": "Go-Parts",
+      "views": 212759,
+      "duration_s": 693,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 97619-3D000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "97619-3D000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 124R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 124R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "uopO3APiPqY",
+      "title": "How to replace 2003 Hyundai Santa Fe front brake pads",
+      "channel": "HackaweekTV ",
+      "views": 35704,
+      "duration_s": 1142,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "eItfZM_Rb3E",
+      "title": "Hyundai 2.7 Delta V6 spark plug replacement 2003 Santa Fe",
+      "channel": "fupabox",
+      "views": 285671,
+      "duration_s": 533,
+      "upload": null,
+      "match": "title says 2003"
+     },
+     "video_note": "Shown on the 2.7L V6. The 3.5L has rear plugs under the intake, see the other video.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "564vKXu-_Hk",
+      "title": "Replace 2001-2006 Hyundai Santa Fe Headlight / Bulb, How to Change Install 2002 2003 2004 HY2503134",
+      "channel": "Go-Parts",
+      "views": 127361,
+      "duration_s": 267,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:27 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low and high beam",
+       "spec": "9003 (H4)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9003 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "HwQB1k7NjbA",
+      "title": "How To Change Oil Hyundai Santa Fe 2001-2006 2.7L 1st Gen | Drain Refill & Remove Replace Filter DIY",
+      "channel": "EyeOnAiman",
+      "views": 31280,
+      "duration_s": 873,
+      "upload": null,
+      "match": "title says 2001-2006"
+     },
+     "video_note": "Shown on the 2.7L V6; the 2.4L and 3.5L differ a little.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2003 shown; check your engine)",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "wiper sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2008 Santa Fe oil filter 26300-35505",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-santa_fe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2008 Santa Fe air filter 28113-2B000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2008-hyundai-santa_fe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2010 Santa Fe cabin air filter 97133-1U000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2010-hyundai-santa_fe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoFiles: Hyundai Santa Fe battery size by year",
+     "url": "https://autofiles.com/battery-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Hyundai Santa Fe bulb size by year",
+     "url": "https://autofiles.com/bulb-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": Santa Fe Air Filter Replacement ('07-'12)",
+     "url": "https://www.youtube.com/watch?v=2VUHUXp7Q5o",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Santa Fe Cabin Air filter Replacement ('07-'12)",
+     "url": "https://www.youtube.com/watch?v=v4Ezzc79LF8",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Kaswell's Kappa: Santa Fe Window Wiper Blades Replacement (Hyundai 2007 - 2012)",
+     "url": "https://www.youtube.com/watch?v=PgOt3eAghw4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "World Mechanics: Battery Replacement on Hyundai Santa FE 2006 2007 2008 2009 2010 2011 2012  Dead Battery",
+     "url": "https://www.youtube.com/watch?v=Q-J_afvnu1Q",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "World Mechanics: Front Brake Pads Replacement on Hyundai Santa Fe 2006 2007 2008 2009 2010 2011 2012",
+     "url": "https://www.youtube.com/watch?v=8IMGHTU5NLo",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Hyundai Tech: 2007-2012 Hyundai Santa fe V6 spark plug replacement",
+     "url": "https://www.youtube.com/watch?v=uIDSJYNyd9k",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Headlights 2007-2013 Hyundai Santa Fe",
+     "url": "https://www.youtube.com/watch?v=WYv9XviaY50",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Kaswell's Kappa: Santa Fe Oil Change (Hyundai 2007-2012: For 2.4L, 2.7L, 3.3L & 3.5L V6 Engines)",
+     "url": "https://www.youtube.com/watch?v=gqGKLJlHsXY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "2VUHUXp7Q5o",
+      "title": "Santa Fe Air Filter Replacement ('07-'12)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.7L V6)",
+       "spec": "Hyundai 28113-2B000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2B000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "v4Ezzc79LF8",
+      "title": "Santa Fe Cabin Air filter Replacement ('07-'12)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 209,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:29 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2010-2012)",
+       "spec": "Hyundai 97133-1U000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "97133-1U000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "PgOt3eAghw4",
+      "title": "Santa Fe Window Wiper Blades Replacement (Hyundai 2007 - 2012)",
+      "channel": "Kaswell's Kappa",
+      "views": 7257,
+      "duration_s": 357,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:57 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Q-J_afvnu1Q",
+      "title": "Battery Replacement on Hyundai Santa FE 2006 2007 2008 2009 2010 2011 2012  Dead Battery",
+      "channel": "World Mechanics",
+      "views": 88586,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 124R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 124R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "8IMGHTU5NLo",
+      "title": "Front Brake Pads Replacement on Hyundai Santa Fe 2006 2007 2008 2009 2010 2011 2012",
+      "channel": "World Mechanics",
+      "views": 78991,
+      "duration_s": 231,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "uIDSJYNyd9k",
+      "title": "2007-2012 Hyundai Santa fe V6 spark plug replacement",
+      "channel": "Hyundai Tech",
+      "views": 50957,
+      "duration_s": 1157,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": "Shown on the V6. The 2.4L is much easier, see the other video.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "WYv9XviaY50",
+      "title": "How to Replace Headlights 2007-2013 Hyundai Santa Fe",
+      "channel": "TRQ",
+      "views": 66129,
+      "duration_s": 427,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2007-2008",
+       "spec": "H7",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Low beam bulb, 2010-2012",
+       "spec": "H11B",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "H11B headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "gqGKLJlHsXY",
+      "title": "Santa Fe Oil Change (Hyundai 2007-2012: For 2.4L, 2.7L, 3.3L & 3.5L V6 Engines)",
+      "channel": "Kaswell's Kappa",
+      "views": 4003,
+      "duration_s": 396,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:36 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2008 shown; check your engine)",
+       "spec": "Hyundai 26300-35505",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35505 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "wiper sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2015 Santa Fe Sport oil filter 26300-35504",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-santa_fe_sport-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2015 Santa Fe Sport air filter 28113-2W100",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-santa_fe_sport-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2015 Santa Fe Sport cabin air filter 97133-3SAA0",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-santa_fe_sport-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "HyundaiPartsDeal: 2015 Santa Fe Sport brake pad kit 58101-4ZA00",
+     "url": "https://www.hyundaipartsdeal.com/oem-2015-hyundai-santa_fe_sport-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoFiles: Hyundai Santa Fe battery size by year",
+     "url": "https://autofiles.com/battery-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "AutoFiles: Hyundai Santa Fe bulb size by year",
+     "url": "https://autofiles.com/bulb-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: How to Replace Engine Air Filter - Hyundai Santa Fe (2013-2018)",
+     "url": "https://www.youtube.com/watch?v=HI1h5-vMUXI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Virar Automotive: How to Replace Cabin Air Filter - Hyundai Santa Fe (2013-2018)",
+     "url": "https://www.youtube.com/watch?v=XRNfOLMMo7g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2013 2018 Hyundai Santa Fe",
+     "url": "https://www.youtube.com/watch?v=mOjZE33q2G0",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Hyundai Santa Fe (2013-2018)",
+     "url": "https://www.youtube.com/watch?v=bohu2M2cwkE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2013-2018 Hyundai Santa Fe",
+     "url": "https://www.youtube.com/watch?v=SIdayhNgNZE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Blue Collar Garage: 2013-2019 Kia Sorento & Hyundai Santa Fe 3.3L Spark Plug Replacement How-To",
+     "url": "https://www.youtube.com/watch?v=Br8AeGkAhc4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Hyundai Santa Fe (2013-2018)",
+     "url": "https://www.youtube.com/watch?v=s8VdqpcDy9Y",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Basic Detail: Hyundai Santa fe 2.0T 2013-18 Oil Change - step by step",
+     "url": "https://www.youtube.com/watch?v=cBx3z5BDSTE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "HI1h5-vMUXI",
+      "title": "How to Replace Engine Air Filter - Hyundai Santa Fe (2013-2018)",
+      "channel": "Virar Automotive",
+      "views": 48232,
+      "duration_s": 135,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:15 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L and 2.0T)",
+       "spec": "Hyundai 28113-2W100",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-2W100 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XRNfOLMMo7g",
+      "title": "How to Replace Cabin Air Filter - Hyundai Santa Fe (2013-2018)",
+      "channel": "Virar Automotive",
+      "views": 31616,
+      "duration_s": 186,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:06 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai 3SF79-AQ000 (was 97133-3SAA0)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "3SF79-AQ000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "mOjZE33q2G0",
+      "title": "How to Replace Wiper Blades 2013 2018 Hyundai Santa Fe",
+      "channel": "TRQ",
+      "views": 36323,
+      "duration_s": 93,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:33 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "bohu2M2cwkE",
+      "title": "How to [EASILY] Replace the Battery - Hyundai Santa Fe (2013-2018)",
+      "channel": "Virar Automotive",
+      "views": 114166,
+      "duration_s": 238,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:58 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 124R",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 124R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "SIdayhNgNZE",
+      "title": "How to Replace Front Brakes 2013-2018 Hyundai Santa Fe",
+      "channel": "TRQ",
+      "views": 65744,
+      "duration_s": 843,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:03 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2015 Santa Fe Sport)",
+       "spec": "Hyundai 58101-4ZA00",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Br8AeGkAhc4",
+      "title": "2013-2019 Kia Sorento & Hyundai Santa Fe 3.3L Spark Plug Replacement How-To",
+      "channel": "Blue Collar Garage",
+      "views": 35500,
+      "duration_s": 2469,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": "Shown on the 3.3L V6; the 4-cylinder engines differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 41:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "s8VdqpcDy9Y",
+      "title": "How to Replace Headlight Bulbs - Hyundai Santa Fe (2013-2018)",
+      "channel": "Virar Automotive",
+      "views": 363072,
+      "duration_s": 393,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:33 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen, varies by year)",
+       "spec": "H11 or H11B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Models with HID headlights use a D3S bulb and this is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "cBx3z5BDSTE",
+      "title": "Hyundai Santa fe 2.0T 2013-18 Oil Change - step by step",
+      "channel": "Basic Detail",
+      "views": 40582,
+      "duration_s": 737,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": "Shown on the 2.0T; the 3.3L differs.",
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:17 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L and 2.0T)",
+       "spec": "Hyundai 26300-35504",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26300-35504 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "wiper sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "3.3L filter number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g4": {
+   "years": [
+    2019,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2021 Santa Fe oil filter kit 26350-2S001",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-santa_fe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2021 Santa Fe air filter 28113-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-santa_fe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2021 Santa Fe cabin air filter 97133-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2021-hyundai-santa_fe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoFiles: Hyundai Santa Fe battery size by year",
+     "url": "https://autofiles.com/battery-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoFiles: Hyundai Santa Fe bulb size by year",
+     "url": "https://autofiles.com/bulb-size/hyundai/santa-fe/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: Hyundai Santa Fe 2023 (L4 2.5L) Engine Air Filter Replacement | TA39155, AF5245",
+     "url": "https://www.youtube.com/watch?v=sEvIWedduT4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2022 Hyundai Santa Fe | AQ1295",
+     "url": "https://www.youtube.com/watch?v=5N-ePdyjXqU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FIX STUFF MAKE STUFF: How to replace a front and rear wiper blades on Hyundai Santa Fe 2019 2020 2021 2022 & 2023 4th gen",
+     "url": "https://www.youtube.com/watch?v=e5gOEPoR6Wc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Hyundai How To: 2020 Hyundai Santa fe battery replacement",
+     "url": "https://www.youtube.com/watch?v=zmMbBPzdH8U",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Bold One Media: Hyundai Santa Fe Brake Replacement (2019-2023) | A DIY Tutorial",
+     "url": "https://www.youtube.com/watch?v=B0mSwpExQmc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "26 Filmz: How to replace Spark Plugs on a Hyundai Santa Fe 2019 - LESS THAN 4 MINUTES!!",
+     "url": "https://www.youtube.com/watch?v=W8DX_yrmoLg",
+     "kind": "video"
+    },
+    "V7": {
+     "title": " ᕈ Ⲛ ꓖ: 2020 Hyundai Santa Fe Headlight Bulb (Low Beam) Replacement 💡",
+     "url": "https://www.youtube.com/watch?v=ZRVF4pxD6Ao",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "scott d: 2022 hyundai santa fe first oil change",
+     "url": "https://www.youtube.com/watch?v=9R-uJZvhr90",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "sEvIWedduT4",
+      "title": "Hyundai Santa Fe 2023 (L4 2.5L) Engine Air Filter Replacement | TA39155, AF5245",
+      "channel": "Filterheads",
+      "views": 5370,
+      "duration_s": 57,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:57 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2021-2023)",
+       "spec": "Hyundai 28113-L1000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-L1000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "5N-ePdyjXqU",
+      "title": "How to Replace Cabin Air Filter 2022 Hyundai Santa Fe | AQ1295",
+      "channel": "Filterheads",
+      "views": 59205,
+      "duration_s": 77,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:17 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2021-2023)",
+       "spec": "Hyundai 97133-L1000",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "97133-L1000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "e5gOEPoR6Wc",
+      "title": "How to replace a front and rear wiper blades on Hyundai Santa Fe 2019 2020 2021 2022 & 2023 4th gen",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 8927,
+      "duration_s": 399,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:39 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "zmMbBPzdH8U",
+      "title": "2020 Hyundai Santa fe battery replacement",
+      "channel": "Hyundai How To",
+      "views": 31188,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H7 (AGM)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "B0mSwpExQmc",
+      "title": "Hyundai Santa Fe Brake Replacement (2019-2023) | A DIY Tutorial",
+      "channel": "Bold One Media",
+      "views": 4874,
+      "duration_s": 1538,
+      "upload": null,
+      "match": "title says 2019-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 25:38 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "W8DX_yrmoLg",
+      "title": "How to replace Spark Plugs on a Hyundai Santa Fe 2019 - LESS THAN 4 MINUTES!!",
+      "channel": "26 Filmz",
+      "views": 11442,
+      "duration_s": 172,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:52 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "ZRVF4pxD6Ao",
+      "title": "2020 Hyundai Santa Fe Headlight Bulb (Low Beam) Replacement 💡",
+      "channel": " ᕈ Ⲛ ꓖ",
+      "views": 55636,
+      "duration_s": 210,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:30 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, 2019-2020",
+       "spec": "9005",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "9R-uJZvhr90",
+      "title": "2022 hyundai santa fe first oil change",
+      "channel": "scott d",
+      "views": 24575,
+      "duration_s": 505,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:25 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (2021 gas engines)",
+       "spec": "Hyundai 26350-2S001",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26350-2S001 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "wiper-blades",
+     "fact": "wiper sizes",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "2021-2023 bulb",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 2
+   }
+  },
+  "g5": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "HyundaiPartsDeal: 2024 Santa Fe oil filter kit 26350-2S001",
+     "url": "https://www.hyundaipartsdeal.com/oem-2024-hyundai-santa_fe-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "HyundaiPartsDeal: 2025 Santa Fe air filter 28113-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2025-hyundai-santa_fe-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "HyundaiPartsDeal: 2025 Santa Fe cabin air filter 97133-L1000",
+     "url": "https://www.hyundaipartsdeal.com/oem-2025-hyundai-santa_fe-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Rich Ideates: How To Replace 2024-2026 Hyundai Santa Fe Engine Air Filter.",
+     "url": "https://www.youtube.com/watch?v=LGLwaUiNHcQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2024-2025 Hyundai Santa Fe How to Replace Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=D-l_TuvK6D0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Rich Ideates: 2024-2026 Hyundai Santa Fe Wiper Replacement.",
+     "url": "https://www.youtube.com/watch?v=f6ix4Prvyv0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "BWORX: How to change oil on 2024+ Hyundai Santa Fe (MX5)",
+     "url": "https://www.youtube.com/watch?v=kTGoX2FlcAQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "LGLwaUiNHcQ",
+      "title": "How To Replace 2024-2026 Hyundai Santa Fe Engine Air Filter.",
+      "channel": "Rich Ideates",
+      "views": 4822,
+      "duration_s": 51,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Hyundai 28113-L1000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "28113-L1000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "D-l_TuvK6D0",
+      "title": "2024-2025 Hyundai Santa Fe How to Replace Cabin Air Filter",
+      "channel": "Oil Light Reset ",
+      "views": 24229,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Hyundai KLC79-AC001 (was 97133-L1000)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "KLC79-AC001 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "f6ix4Prvyv0",
+      "title": "2024-2026 Hyundai Santa Fe Wiper Replacement.",
+      "channel": "Rich Ideates",
+      "views": 17336,
+      "duration_s": 167,
+      "upload": null,
+      "match": "title says 2024-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:47 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kTGoX2FlcAQ",
+      "title": "How to change oil on 2024+ Hyundai Santa Fe (MX5)",
+      "channel": "BWORX",
+      "views": 20212,
+      "duration_s": 177,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:57 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (check your engine)",
+       "spec": "Hyundai 26350-2S001",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "26350-2S001 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "wiper-blades",
+     "fact": "wiper sizes",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

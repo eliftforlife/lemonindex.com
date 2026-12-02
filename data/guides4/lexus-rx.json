@@ -1,0 +1,2757 @@
+{
+ "model": "lexus-rx",
+ "diy": {
+  "g1": {
+   "years": [
+    2000,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "LexusPartsNow: 2001 RX300 air filter 17801-03010",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-rx300-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2001 RX300 cabin air filter 87139-48020",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-rx300-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Lexus RX 300 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-300",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Lexus RX battery sizes",
+     "url": "https://www.autopadre.com/battery-size/lexus-rx",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2001 RX300 brake pad set 04465-48050",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-rx300-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2001 RX300 spark plug 90919-01210",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-rx300-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Lexus RX 300 bulb sizes",
+     "url": "https://autofiles.com/bulb-size/lexus/rx-300/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2001 RX300 oil filter 90915-20003",
+     "url": "https://www.lexuspartsnow.com/oem-2001-lexus-rx300-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "50 Shades of Car Pain: DIY / How To: Install new Engine Air Filter -  2000 Lexus RX300 - Mk I - 3.0 V6  - Bildilla Magasin",
+     "url": "https://www.youtube.com/watch?v=_QG8M9Czly8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2001 Lexus RX300 | AQ1062",
+     "url": "https://www.youtube.com/watch?v=-qnbPS-IHUs",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "How2Helen: How to: 2002 Lexus RX300 Wiper Blade Replace (w PIAA Silicone Wipers)",
+     "url": "https://www.youtube.com/watch?v=5_Zdgj-M860",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "How2Helen: How to: Battery Replace 2002 Lexus RX300 (Dedicated to Joan C-M)",
+     "url": "https://www.youtube.com/watch?v=PuVn_EyK3nI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Dan the Fix it Man: 1999 - 2003 Lexus RX300 - Replacing Front Brake Pads & Rotors - Complete Tutorial With Torque Specs!",
+     "url": "https://www.youtube.com/watch?v=CQmDx5Cq2yI",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Fixing cars and stuff: Spark plug removal Lexus RX300 1999 - 2003 3.0L 1MZ-FE V6 Tune up Install remove replace",
+     "url": "https://www.youtube.com/watch?v=Yo59Jp991uk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Multi Channel DIY: How To Replace Headlights Bulbs, Lexus RX300 98-04",
+     "url": "https://www.youtube.com/watch?v=w2ztdQqfGkc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2001 Lexus rx300 oil change ",
+     "url": "https://www.youtube.com/watch?v=pvr29nNgy54",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "_QG8M9Czly8",
+      "title": "DIY / How To: Install new Engine Air Filter -  2000 Lexus RX300 - Mk I - 3.0 V6  - Bildilla Magasin",
+      "channel": "50 Shades of Car Pain",
+      "views": 1446,
+      "duration_s": 337,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:37 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus 17801-03010",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-03010 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "-qnbPS-IHUs",
+      "title": "How to Replace Cabin Air Filter 2001 Lexus RX300 | AQ1062",
+      "channel": "Filterheads",
+      "views": 20694,
+      "duration_s": 81,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:21 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-48020 (88508-48020 also listed)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-48020 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "5_Zdgj-M860",
+      "title": "How to: 2002 Lexus RX300 Wiper Blade Replace (w PIAA Silicone Wipers)",
+      "channel": "How2Helen",
+      "views": 3378,
+      "duration_s": 672,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:12 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "PuVn_EyK3nI",
+      "title": "How to: Battery Replace 2002 Lexus RX300 (Dedicated to Joan C-M)",
+      "channel": "How2Helen",
+      "views": 7633,
+      "duration_s": 396,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:36 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F or 34R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "CQmDx5Cq2yI",
+      "title": "1999 - 2003 Lexus RX300 - Replacing Front Brake Pads & Rotors - Complete Tutorial With Torque Specs!",
+      "channel": "Dan the Fix it Man",
+      "views": 10303,
+      "duration_s": 1140,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 19:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Lexus 04465-48050",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "Yo59Jp991uk",
+      "title": "Spark plug removal Lexus RX300 1999 - 2003 3.0L 1MZ-FE V6 Tune up Install remove replace",
+      "channel": "Fixing cars and stuff",
+      "views": 74569,
+      "duration_s": 92,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:32 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.0L V6 (6 needed)",
+       "spec": "Lexus 90919-01210 (now 90080-91180)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01210 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "w2ztdQqfGkc",
+      "title": "How To Replace Headlights Bulbs, Lexus RX300 98-04",
+      "channel": "Multi Channel DIY",
+      "views": 17661,
+      "duration_s": 214,
+      "upload": null,
+      "match": "title says 2000-2003"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:34 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "9006 (D2R on HID headlights)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "9006 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "pvr29nNgy54",
+      "title": "2001 Lexus rx300 oil change ",
+      "channel": "",
+      "views": 0,
+      "duration_s": 566,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:26 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 90915-20003 (now 90915-YZZD1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-20003 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size by trim",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "LexusPartsNow: 2008 RX350 air filter 17801-YZZ01",
+     "url": "https://www.lexuspartsnow.com/oem-2008-lexus-rx350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2006 RX330 cabin air filter 87139-06030",
+     "url": "https://www.lexuspartsnow.com/oem-2006-lexus-rx330-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Lexus RX 330 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-330",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Lexus RX battery sizes",
+     "url": "https://www.autopadre.com/battery-size/lexus-rx",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2006 RX330 brake pad set 04465-48100",
+     "url": "https://www.lexuspartsnow.com/oem-2006-lexus-rx330-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2006 RX330 spark plug 90080-91180",
+     "url": "https://www.lexuspartsnow.com/oem-2006-lexus-rx330-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Lexus RX 330 bulb sizes",
+     "url": "https://autofiles.com/bulb-size/lexus/rx-330/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2006 RX330 oil filter 04152-31090",
+     "url": "https://www.lexuspartsnow.com/oem-2006-lexus-rx330-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoPadre: Lexus RX 350 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2009 Lexus RX350 V6 3.5L | TA35432, AF9010",
+     "url": "https://www.youtube.com/watch?v=FKKSvi0c_o4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2009 Lexus RX350 | AQ1048",
+     "url": "https://www.youtube.com/watch?v=z-TQA5yVk7E",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Acura Atlas: How to replace windshield wipers on a 2006 Lexus RX 330",
+     "url": "https://www.youtube.com/watch?v=LhhwxuGZw54",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Mod It Yourself: How to: 2004-2009 Lexus RX 350 and 400h 12V battery replacement",
+     "url": "https://www.youtube.com/watch?v=Za1GjiCOfzg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Jeff Carbuoy: How To Replace Brake Pads 2004-2009 Lexus RX 300, 330, 350 | Step by Step",
+     "url": "https://www.youtube.com/watch?v=YT5S_EAS-RA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Sloth King Garage: 2003-2009 Lexus RX300/330/350 Rear Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=jPbJsqvfF_Q",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FixAlex: Headlight and ballast removal on Lexus RX 330 350 450 2005 2006 2007 2008 2009 replacement how to",
+     "url": "https://www.youtube.com/watch?v=tEsfFKYHypA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The Dude Nurse (The Dude Nurse): How to Do An Oil Change 2007 Lexus RX 350",
+     "url": "https://www.youtube.com/watch?v=NtFRPEXlolE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FKKSvi0c_o4",
+      "title": "How to Replace Engine Air Filter 2009 Lexus RX350 V6 3.5L | TA35432, AF9010",
+      "channel": "Filterheads",
+      "views": 37093,
+      "duration_s": 200,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": "Shown on the 3.5L. The 3.3L uses the same filter number.",
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:20 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Lexus 17801-YZZ01 (replaces 17801-0H020, 17801-0H010, 17801-20040)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-YZZ01 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "z-TQA5yVk7E",
+      "title": "How to Replace Cabin Air Filter 2009 Lexus RX350 | AQ1048",
+      "channel": "Filterheads",
+      "views": 139882,
+      "duration_s": 95,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 3.3L and 3.5L",
+       "spec": "Lexus 87139-06030",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-06030 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "LhhwxuGZw54",
+      "title": "How to replace windshield wipers on a 2006 Lexus RX 330",
+      "channel": "Acura Atlas",
+      "views": 1945,
+      "duration_s": 261,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3",
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3",
+        "S9"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3",
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Za1GjiCOfzg",
+      "title": "How to: 2004-2009 Lexus RX 350 and 400h 12V battery replacement",
+      "channel": "Mod It Yourself",
+      "views": 3092,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2004-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 24F or 34R (51R on the RX 400h hybrid)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "YT5S_EAS-RA",
+      "title": "How To Replace Brake Pads 2004-2009 Lexus RX 300, 330, 350 | Step by Step",
+      "channel": "Jeff Carbuoy",
+      "views": 18002,
+      "duration_s": 936,
+      "upload": null,
+      "match": "title says 2004-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:36 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Lexus 04465-48100",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "jPbJsqvfF_Q",
+      "title": "2003-2009 Lexus RX300/330/350 Rear Spark Plug Replacement",
+      "channel": "Sloth King Garage",
+      "views": 34110,
+      "duration_s": 2513,
+      "upload": null,
+      "match": "title says 2004-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 41:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.3L V6 (6 needed)",
+       "spec": "Lexus 90080-91180",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 3.5L V6 (6 needed)",
+       "spec": "Lexus 90919-01247",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90080-91180 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "tEsfFKYHypA",
+      "title": "Headlight and ballast removal on Lexus RX 330 350 450 2005 2006 2007 2008 2009 replacement how to",
+      "channel": "FixAlex",
+      "views": 50751,
+      "duration_s": 77,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "D2S (HID) or H11 (halogen)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "D2S headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many have HID low beams (D2S). Check which yours has before buying."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "NtFRPEXlolE",
+      "title": "How to Do An Oil Change 2007 Lexus RX 350",
+      "channel": "The Dude Nurse (The Dude Nurse)",
+      "views": 55515,
+      "duration_s": 959,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:59 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 3.5L (cartridge element kit)",
+       "spec": "Lexus 04152-31090 (now 04152-YZZA1)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.3L (spin-on)",
+       "spec": "Lexus 90915-20003 (now 90915-YZZD1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "which trims have HID",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "LexusPartsNow: 2010 RX350 air filter 17801-0P051",
+     "url": "https://www.lexuspartsnow.com/oem-2010-lexus-rx350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2012 RX350 cabin air filter 87139-07010",
+     "url": "https://www.lexuspartsnow.com/oem-2012-lexus-rx350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Lexus RX 350 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Lexus RX 350 battery sizes",
+     "url": "https://www.autopadre.com/battery-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2012 RX350 brake pad set 04465-48150",
+     "url": "https://www.lexuspartsnow.com/oem-2012-lexus-rx350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2012 RX350 spark plug 90919-01247",
+     "url": "https://www.lexuspartsnow.com/oem-2012-lexus-rx350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "AutoFiles: Lexus RX 350 bulb sizes",
+     "url": "https://autofiles.com/bulb-size/lexus/rx-350/",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2012 RX350 oil filter 04152-31090",
+     "url": "https://www.lexuspartsnow.com/oem-2012-lexus-rx350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Engine Air Filter 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=rWZ6faBCmwg",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=whhD92owiSY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Carolina Cowboys: 2010 Lexus RX 350 Front Wiper Blades Replacement - how to change windshield wipers",
+     "url": "https://www.youtube.com/watch?v=Oxr5EOYkce4",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Viktor G Automotive: 2010-2015 Lexus RX350 Vehicle Battery Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=wZadc9Fbq3w",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=1gy5QcCxGCM",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=fiseH3nRlSE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Headlight Bulbs 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=MIWAMgDuscM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2010-2015 Lexus RX350",
+     "url": "https://www.youtube.com/watch?v=BwyKeHw0M84",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "rWZ6faBCmwg",
+      "title": "How to Replace Engine Air Filter 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 22660,
+      "duration_s": 103,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, RX 350",
+       "spec": "Lexus 17801-0P051 (replaces 17801-31130, 17801-0P050)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, RX 450h",
+       "spec": "Lexus 17801-31141",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "whhD92owiSY",
+      "title": "How to Replace Cabin Air Filter 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 31723,
+      "duration_s": 103,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:43 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-07010 (or 87139-07020)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Oxr5EOYkce4",
+      "title": "2010 Lexus RX 350 Front Wiper Blades Replacement - how to change windshield wipers",
+      "channel": "Carolina Cowboys",
+      "views": 62863,
+      "duration_s": 201,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "wZadc9Fbq3w",
+      "title": "2010-2015 Lexus RX350 Vehicle Battery Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 59738,
+      "duration_s": 447,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, RX 350",
+       "spec": "Group 24F (34R on some 2013 and 2015)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "1gy5QcCxGCM",
+      "title": "How to Replace Front Brakes 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 84461,
+      "duration_s": 1357,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:37 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Lexus 04465-48150 (or 04465-0E010)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "fiseH3nRlSE",
+      "title": "How to Replace Spark Plugs 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 67502,
+      "duration_s": 1865,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 31:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (6 needed)",
+       "spec": "Lexus 90919-01247",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01247 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "MIWAMgDuscM",
+      "title": "How to Replace Low Beam Headlight Bulbs 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 9571,
+      "duration_s": 177,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:57 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Headlight bulb, high beam",
+       "spec": "9005",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Halogen headlights only. HID headlights use a different bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "BwyKeHw0M84",
+      "title": "How to Change Oil 2010-2015 Lexus RX350",
+      "channel": "TRQ",
+      "views": 120618,
+      "duration_s": 559,
+      "upload": null,
+      "match": "title says 2010-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:19 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (cartridge element kit)",
+       "spec": "Lexus 04152-31090 (now 04152-YZZA1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "HID bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "RX 450h 12V battery group",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 9,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "LexusPartsNow: 2018 RX350 air filter 17801-0P051",
+     "url": "https://www.lexuspartsnow.com/oem-2018-lexus-rx350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2018 RX350 cabin air filter 87139-0E040",
+     "url": "https://www.lexuspartsnow.com/oem-2018-lexus-rx350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Lexus RX 350 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Lexus RX 350 battery sizes",
+     "url": "https://www.autopadre.com/battery-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2018 RX350 brake pad set 04465-0E040",
+     "url": "https://www.lexuspartsnow.com/oem-2018-lexus-rx350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2018 RX350 spark plug 90919-01263",
+     "url": "https://www.lexuspartsnow.com/oem-2018-lexus-rx350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2018 RX350 oil filter 04152-31090",
+     "url": "https://www.lexuspartsnow.com/oem-2018-lexus-rx350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 Engine Air Filter Inspection And Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=jKdAJq5_rro",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": Lexus RX350 Cabin Air Filter Replacement ( 2016 2017 2018 2019 2020 2021 2022 )",
+     "url": "https://www.youtube.com/watch?v=L6QSeUSie1M",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 RX450h Wiper Blade Refill Insert Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=smPBQQ-LDnk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 Vehicle Battery Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=2fwDbodWCjY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 RX450h Front Brake Pads And Rotors Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=ab_BIlJL4QA",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 Spark Plug Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=yIyfsKqneUg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Viktor G Automotive: 2016-2022 Lexus RX350 RX450h, 2019-2024 ES350 Engine Oil Change And Filter Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=Chayj_fuETw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "jKdAJq5_rro",
+      "title": "2016-2022 Lexus RX350 Engine Air Filter Inspection And Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 11155,
+      "duration_s": 171,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:51 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, RX 350",
+       "spec": "Lexus 17801-0P051",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, RX 450h",
+       "spec": "Lexus 17801-0P090",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-0P051 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "L6QSeUSie1M",
+      "title": "Lexus RX350 Cabin Air Filter Replacement ( 2016 2017 2018 2019 2020 2021 2022 )",
+      "channel": "",
+      "views": 0,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-0E040",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-0E040 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "smPBQQ-LDnk",
+      "title": "2016-2022 Lexus RX350 RX450h Wiper Blade Refill Insert Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 70663,
+      "duration_s": 321,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:21 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in (400 mm), 12 in on RX 350L",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "2fwDbodWCjY",
+      "title": "2016-2022 Lexus RX350 Vehicle Battery Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 58168,
+      "duration_s": 369,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:09 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, RX 350",
+       "spec": "Group 24F (34R on some 2016 and 2017)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "ab_BIlJL4QA",
+      "title": "2016-2022 Lexus RX350 RX450h Front Brake Pads And Rotors Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 56543,
+      "duration_s": 1326,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 22:06 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Lexus 04465-0E040 (or 04465-48210)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yIyfsKqneUg",
+      "title": "2016-2022 Lexus RX350 Spark Plug Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 85718,
+      "duration_s": 1839,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 30:39 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 3.5L V6 (6 needed)",
+       "spec": "Lexus 90919-01263",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01263 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Chayj_fuETw",
+      "title": "2016-2022 Lexus RX350 RX450h, 2019-2024 ES350 Engine Oil Change And Filter Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 52852,
+      "duration_s": 453,
+      "upload": null,
+      "match": "title says 2016-2022"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:33 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (cartridge element kit)",
+       "spec": "Lexus 04152-31090 (now 04152-YZZA1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "04152-31090 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "LexusPartsNow: 2023 RX350 air filter 17801-F0050",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-rx350-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "LexusPartsNow: 2023 RX350 cabin air filter 87139-0E040",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-rx350-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Lexus RX 350 wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Lexus RX 350 battery sizes",
+     "url": "https://www.autopadre.com/battery-size/lexus-rx-350",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "LexusPartsNow: 2023 RX350 brake pad set 04465-02530",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-rx350-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "LexusPartsNow: 2023 RX350 spark plug 90919-A1008",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-rx350-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "LexusPartsNow: 2023 RX350 oil filter 90915-10009",
+     "url": "https://www.lexuspartsnow.com/oem-2023-lexus-rx350-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Here4uRealty / Sholom Kass: “2023 Lexus RX350 Engine Air Filter Replacement – Easy DIY Guide”",
+     "url": "https://www.youtube.com/watch?v=qDYhp7ieLjc",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset : 2023-2025 Lexus RX350 Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=65012wPkFUY",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cool Rich: LEXUS RX500h 2023 wipers blade replacement. ",
+     "url": "https://www.youtube.com/watch?v=0hmbjTGq_R8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Eroad Car Battery Replacement: 2023-2026 Lexus RX 350 Battery Replacement Made EASY!",
+     "url": "https://www.youtube.com/watch?v=7gfdx9xradc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "8 Series Auto Services: How to Replace Front Brake Pads and Rotors on a 2023- 2026 Lexus Rx350 F-Sport 6 Piston Step by Step",
+     "url": "https://www.youtube.com/watch?v=mq71yuHhHFk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Viktor G Automotive: 2022-2024 Lexus NX350, 2023-2024 RX350, RX500h Spark Plug Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=A0--ik-jTgc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Viktor G Automotive: 2022-2024 Lexus NX350, 2023-2024 RX350 RX500h Engine Oil Change And Filter Replacement Instructions",
+     "url": "https://www.youtube.com/watch?v=5vEb7NAJmpk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "qDYhp7ieLjc",
+      "title": "“2023 Lexus RX350 Engine Air Filter Replacement – Easy DIY Guide”",
+      "channel": "Here4uRealty / Sholom Kass",
+      "views": 4584,
+      "duration_s": 206,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:26 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.4L turbo",
+       "spec": "Lexus 17801-F0050",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter, 2.5L hybrid",
+       "spec": "Lexus 17801-77050 (or 17801-F0020)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-F0050 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "65012wPkFUY",
+      "title": "2023-2025 Lexus RX350 Cabin Air Filter Replacement",
+      "channel": "Oil Light Reset ",
+      "views": 18768,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Lexus 87139-0E040",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-0E040 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "0hmbjTGq_R8",
+      "title": "LEXUS RX500h 2023 wipers blade replacement. ",
+      "channel": "Cool Rich",
+      "views": 5228,
+      "duration_s": 376,
+      "upload": null,
+      "match": "title says 2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:16 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "21 in (530 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 21 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "7gfdx9xradc",
+      "title": "2023-2026 Lexus RX 350 Battery Replacement Made EASY!",
+      "channel": "Eroad Car Battery Replacement",
+      "views": 4630,
+      "duration_s": 282,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:42 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group H6 (48)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group H6 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mq71yuHhHFk",
+      "title": "How to Replace Front Brake Pads and Rotors on a 2023- 2026 Lexus Rx350 F-Sport 6 Piston Step by Step",
+      "channel": "8 Series Auto Services",
+      "views": 1799,
+      "duration_s": 855,
+      "upload": null,
+      "match": "title says 2023-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Lexus 04465-02530 (04465-48250 also listed)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "A0--ik-jTgc",
+      "title": "2022-2024 Lexus NX350, 2023-2024 RX350, RX500h Spark Plug Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 12243,
+      "duration_s": 282,
+      "upload": null,
+      "match": "title says 2023-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.4L turbo",
+       "spec": "Lexus 90919-A1008",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug, 2.5L hybrid",
+       "spec": "Lexus 90919-01289",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-A1008 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "5vEb7NAJmpk",
+      "title": "2022-2024 Lexus NX350, 2023-2024 RX350 RX500h Engine Oil Change And Filter Replacement Instructions",
+      "channel": "Viktor G Automotive",
+      "views": 52029,
+      "duration_s": 320,
+      "upload": null,
+      "match": "title says 2023-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:20 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Lexus 90915-10009 (now 90915-YZZN1)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-10009 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

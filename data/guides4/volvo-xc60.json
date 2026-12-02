@@ -1,0 +1,1020 @@
+{
+ "model": "volvo-xc60",
+ "diy": {
+  "g1": {
+   "years": [
+    2010,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volvo XC60 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volvo-xc60",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volvo XC60 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volvo-xc60",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": 2010-2017 Volvo XC60 Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=QOrdU6RtQ44",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2009-2017 Volvo XC60",
+     "url": "https://www.youtube.com/watch?v=5KI1HgT33OI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Wiper Blade 09-17 Volvo XC60",
+     "url": "https://www.youtube.com/watch?v=7UDxpRfWQdo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2009-2017 Volvo XC60",
+     "url": "https://www.youtube.com/watch?v=ERsh4E4KWoY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Volvo XC60 Front Brake Pad & Rotor Replacement DIY (2010-2016 Volvo P3 XC60)",
+     "url": "https://www.youtube.com/watch?v=4BQHxARAoWE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Spark Plugs 09-17 Volvo XC60",
+     "url": "https://www.youtube.com/watch?v=jGqqHR2SdvE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Install Replace Headlight 09-17 Volvo XC60 SUV",
+     "url": "https://www.youtube.com/watch?v=udxHinz92eE",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2009-2017 Volvo XC60",
+     "url": "https://www.youtube.com/watch?v=Y71bRtJAZ6Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "QOrdU6RtQ44",
+      "title": "2010-2017 Volvo XC60 Engine Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 110,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:50 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "5KI1HgT33OI",
+      "title": "How to Replace Cabin Air Filter 2009-2017 Volvo XC60",
+      "channel": "TRQ",
+      "views": 43837,
+      "duration_s": 450,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7UDxpRfWQdo",
+      "title": "How To Replace Wiper Blade 09-17 Volvo XC60",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 46493,
+      "duration_s": 63,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:03 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2013 and 2017 listed)",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ERsh4E4KWoY",
+      "title": "How to Replace Battery 2009-2017 Volvo XC60",
+      "channel": "TRQ",
+      "views": 18985,
+      "duration_s": 646,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2010, 2011, 2013, 2014 and 2016",
+       "spec": "Group 92",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2012 and 2015",
+       "spec": "Group 48 (H6)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2017",
+       "spec": "Group H6 (48) or H7 (94R), plus a small 12V auxiliary battery",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group 92 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "4BQHxARAoWE",
+      "title": "Volvo XC60 Front Brake Pad & Rotor Replacement DIY (2010-2016 Volvo P3 XC60)",
+      "channel": "FCP Euro",
+      "views": 56659,
+      "duration_s": 884,
+      "upload": null,
+      "match": "title says 2010-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:44 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "jGqqHR2SdvE",
+      "title": "How To Replace Spark Plugs 09-17 Volvo XC60",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 21549,
+      "duration_s": 143,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:23 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "udxHinz92eE",
+      "title": "How To Install Replace Headlight 09-17 Volvo XC60 SUV",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 245867,
+      "duration_s": 177,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:57 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Y71bRtJAZ6Y",
+      "title": "How to Change Oil 2009-2017 Volvo XC60",
+      "channel": "TRQ",
+      "views": 12875,
+      "duration_s": 918,
+      "upload": null,
+      "match": "title says 2010-2017"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:18 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "sources disagree (H7, H11, D3S by trim)"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug kit number",
+     "why": "source did not list it"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 1,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2018,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Volvo XC60 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/volvo-xc60",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Volvo XC60 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/volvo-xc60",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "Auto Bouh: How to Change Volvo XC60 Air & Cabin Filters (2016-2025) | XC40 & XC90 Compatible | DIY Quick Guide",
+     "url": "https://www.youtube.com/watch?v=Fcrj_Qn6Ksg",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Winter Auto Repair: How to Replace Wiper Blades on a 2022 Volvo XC60 (Quick & Easy DIY Guide)",
+     "url": "https://www.youtube.com/watch?v=y-ZYxvE5vSk",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Kyle Pancis: How To Change the battery Volvo XC90/XC60/S60/S90 2020 New Platform + Jump-Start Volvo",
+     "url": "https://www.youtube.com/watch?v=73NTbDpI6DE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "j4y24: 2018-2026 Volvo XC60 front brake pads and rotors replacement ",
+     "url": "https://www.youtube.com/watch?v=sMpWn_xSS10",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Wayne Y: Changing the spark plugs on a 2022 Volvo XC60 T8 Extended Range",
+     "url": "https://www.youtube.com/watch?v=xsNisImIdsk",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Adamdrives: 2019 Volvo XC60 Headlight Replacement & HCM Programming (Step-by-Step DIY Guide)",
+     "url": "https://www.youtube.com/watch?v=KQAk4iDu21A",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Kyle Pancis: New Volvo 2.0 T5 T6 Complete Oil Change 2017-2024 S90 S60  XC40 XC60 XC90 V90 V60",
+     "url": "https://www.youtube.com/watch?v=kfG3NGUBuTg",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "Fcrj_Qn6Ksg",
+      "title": "How to Change Volvo XC60 Air & Cabin Filters (2016-2025) | XC40 & XC90 Compatible | DIY Quick Guide",
+      "channel": "Auto Bouh",
+      "views": 13819,
+      "duration_s": 227,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "y-ZYxvE5vSk",
+      "title": "How to Replace Wiper Blades on a 2022 Volvo XC60 (Quick & Easy DIY Guide)",
+      "channel": "Winter Auto Repair",
+      "views": 14793,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2018-2022)",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2018-2022)",
+       "spec": "19 in (480 mm)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (2018-2022)",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "73NTbDpI6DE",
+      "title": "How To Change the battery Volvo XC90/XC60/S60/S90 2020 New Platform + Jump-Start Volvo",
+      "channel": "Kyle Pancis",
+      "views": 163691,
+      "duration_s": 267,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:27 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2018 and 2020",
+       "spec": "Group H7 (94R)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2019",
+       "spec": "Group H8 (49)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 2021-2025",
+       "spec": "Group H7 (94R) or H8 (49), plus a small 12V auxiliary battery",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "group H7 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "sMpWn_xSS10",
+      "title": "2018-2026 Volvo XC60 front brake pads and rotors replacement ",
+      "channel": "j4y24",
+      "views": 1790,
+      "duration_s": 853,
+      "upload": null,
+      "match": "title says 2018-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:13 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "xsNisImIdsk",
+      "title": "Changing the spark plugs on a 2022 Volvo XC60 T8 Extended Range",
+      "channel": "Wayne Y",
+      "views": 466,
+      "duration_s": 385,
+      "upload": null,
+      "match": "title says 2022"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:25 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "KQAk4iDu21A",
+      "title": "2019 Volvo XC60 Headlight Replacement & HCM Programming (Step-by-Step DIY Guide)",
+      "channel": "Adamdrives",
+      "views": 14775,
+      "duration_s": 356,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:56 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "kfG3NGUBuTg",
+      "title": "New Volvo 2.0 T5 T6 Complete Oil Change 2017-2024 S90 S60  XC40 XC60 XC90 V90 V60",
+      "channel": "Kyle Pancis",
+      "views": 171061,
+      "duration_s": 236,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "part number and video",
+     "why": "no source found"
+    },
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "brake-pads",
+     "fact": "pad set number",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    },
+    {
+     "job": "oil-filter",
+     "fact": "part number",
+     "why": "no source found"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug kit number",
+     "why": "source blocked"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 6,
+    "removed": 1,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

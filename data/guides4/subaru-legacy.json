@@ -1,0 +1,2175 @@
+{
+ "model": "subaru-legacy",
+ "diy": {
+  "g4": {
+   "years": [
+    2007,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2007 Legacy engine air filter",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2007 Legacy cabin filter",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2007 Legacy wiper blades",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2007 Legacy battery",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2007 Legacy brake pads",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2007 Legacy spark plugs",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2007 Legacy oil filter",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-legacy-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Legacy bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/legacy/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "TRQ: How to Replace Air Filter 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=Dy9GAHlKZH0",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Valley Mobile Automotive: 2005-2009 Subaru Legacy Cabin Filter Replacement How To",
+     "url": "https://www.youtube.com/watch?v=H8N5IPX1Sm4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=7Nx7Kus813s",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "TRQ: How to Replace Battery 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=QC9Up966Q0o",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=mzVN6S8a7qY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2005-2009 Subaru Legacy 2.5L H4",
+     "url": "https://www.youtube.com/watch?v=P5LFu9p0_WQ",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "TRQ: How to Replace Low Beam Bulbs 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=INXHLwwi9rQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2005-2009 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=XUv2qsOllMU",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Dy9GAHlKZH0",
+      "title": "How to Replace Air Filter 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 1294,
+      "duration_s": 154,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:34 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "H8N5IPX1Sm4",
+      "title": "2005-2009 Subaru Legacy Cabin Filter Replacement How To",
+      "channel": "Valley Mobile Automotive",
+      "views": 8442,
+      "duration_s": 199,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:19 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Subaru 72880XA00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880XA00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "7Nx7Kus813s",
+      "title": "How to Replace Front Wiper Blade Set 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 1127,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "600 mm (24 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "450 mm (18 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear (wagon)",
+       "spec": "350 mm (14 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "QC9Up966Q0o",
+      "title": "How to Replace Battery 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 1389,
+      "duration_s": 308,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:08 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.5L and turbo (smaller size)",
+       "spec": "Group 55D23L, Subaru 82110XA01A",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, turbo and 3.0L (also fits 2.5L)",
+       "spec": "Group 75D23L, Subaru 82110XA00A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mzVN6S8a7qY",
+      "title": "How to Replace Front Brakes 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 2823,
+      "duration_s": 834,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:54 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2.5L",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, turbo and 3.0L",
+       "spec": "Subaru 26296AG051",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "P5LFu9p0_WQ",
+      "title": "How to Replace Spark Plugs 2005-2009 Subaru Legacy 2.5L H4",
+      "channel": "TRQ",
+      "views": 6669,
+      "duration_s": 419,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": "Shown on the 2.5L; the turbo and 3.0L differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:59 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L non-turbo",
+       "spec": "Subaru 22401AA65A (FR5AP-11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L turbo",
+       "spec": "Subaru 22401AA670 (NGK SILFR6A)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 3.0L",
+       "spec": "Subaru 22401AA630 (NGK ILFR6B)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA65A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "INXHLwwi9rQ",
+      "title": "How to Replace Low Beam Bulbs 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 4335,
+      "duration_s": 197,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight high beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XUv2qsOllMU",
+      "title": "How to Change Oil 2005-2009 Subaru Legacy",
+      "channel": "TRQ",
+      "views": 4249,
+      "duration_s": 383,
+      "upload": null,
+      "match": "title says 2007-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L and turbo",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.0L",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2010,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2010 Legacy engine air filter",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2010 Legacy cabin filter",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2010 Legacy wiper blades",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2010 Legacy battery",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2010 Legacy brake pads",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2010 Legacy spark plugs",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2010 Legacy oil filter",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-legacy-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Legacy bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/legacy/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": How to Replace Air Filter Change Subaru Legacy 2010-2014 Filter Replacement 2011 2012 2013 2014",
+     "url": "https://www.youtube.com/watch?v=F9WiqUTERK4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Haynes Manuals: How to  Replace the cabin filter on the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=CX6EMrx2zc4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Haynes Manuals: How to Replace the wiper blades on the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=ELQPvcCFIbs",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Haynes Manuals: How to Replace the battery on the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=HQenS-rKiO4",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Haynes Manuals: How to  Replace the front brake padson the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=zkq-GkfQQsU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Haynes Manuals: How to Replace the spark plugs on the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=IasIw5iAjCw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Haynes Manuals: How to Replace the headlight bulbs on the Subaru Legacy 2010 to 2016",
+     "url": "https://www.youtube.com/watch?v=Cqwp2_a2ckY",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: Oil Change & Filter Replacement Subaru Legacy 2009-2014",
+     "url": "https://www.youtube.com/watch?v=4H-xGLOKcB4",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "F9WiqUTERK4",
+      "title": "How to Replace Air Filter Change Subaru Legacy 2010-2014 Filter Replacement 2011 2012 2013 2014",
+      "channel": "",
+      "views": 0,
+      "duration_s": 56,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:56 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "CX6EMrx2zc4",
+      "title": "How to  Replace the cabin filter on the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 13245,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Subaru 72880AJ00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880AJ00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ELQPvcCFIbs",
+      "title": "How to Replace the wiper blades on the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 21318,
+      "duration_s": 83,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:23 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "475 mm (19 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "HQenS-rKiO4",
+      "title": "How to Replace the battery on the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 23488,
+      "duration_s": 149,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:29 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (all engines)",
+       "spec": "Group 75D23R, Subaru 82110AJ10A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "75D23R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zkq-GkfQQsU",
+      "title": "How to  Replace the front brake padson the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 37522,
+      "duration_s": 280,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:40 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2.5L SOHC (2010-2012; check your engine for 2013-2014)",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, turbo and 3.6L",
+       "spec": "Subaru 26296XA010 (2014: 26296AJ010)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "IasIw5iAjCw",
+      "title": "How to Replace the spark plugs on the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 53737,
+      "duration_s": 365,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": "Shown on the 2.5L; the 3.6L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:05 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L SOHC",
+       "spec": "Subaru 22401AA731 (SIFR6A11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L DOHC (2013-2014)",
+       "spec": "Subaru 22401AA781 (SILZKAR7B11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.5L turbo",
+       "spec": "Subaru 22401AA761 (SILFR6B8)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 3.6L",
+       "spec": "Subaru 22401AA751 (SILFR6C11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA731 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Cqwp2_a2ckY",
+      "title": "How to Replace the headlight bulbs on the Subaru Legacy 2010 to 2016",
+      "channel": "Haynes Manuals",
+      "views": 53956,
+      "duration_s": 181,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:01 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight high beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "9005 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "4H-xGLOKcB4",
+      "title": "Oil Change & Filter Replacement Subaru Legacy 2009-2014",
+      "channel": "2CarPros",
+      "views": 122473,
+      "duration_s": 291,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:51 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L (2010-2012) and turbo",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 2.5L (2013-2014)",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.6L",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 24,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g6": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2015 Legacy engine air filter",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2015 Legacy cabin filter",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2015 Legacy wiper blades",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2015 Legacy battery",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2015 Legacy brake pads",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2015 Legacy spark plugs",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2015 Legacy oil filter",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-legacy-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Legacy bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/legacy/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "bruceyyyyy: Quickly change your Air Filter with no Tools in a 2015-2019 Subaru Legacy and Outback",
+     "url": "https://www.youtube.com/watch?v=3sdOkuUO3mo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2016 Subaru Legacy | AQ1102",
+     "url": "https://www.youtube.com/watch?v=jkfomPGh6AU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "DIY Arch Auto & Construction: How to change your windshield wipers on 2015 Subaru legacy",
+     "url": "https://www.youtube.com/watch?v=zBHi9-mrCQ8",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Subaru Legacy (2010 - 2019) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=NEmSURn6ZVM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": 2015-2019 Subaru Legacy Front Brake Pad & Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=mTvGPMkJtlw",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "ThatAccordGuy: Changing Spark Plugs 2016 Subaru Legacy 2.5 (Easy DIY)",
+     "url": "https://www.youtube.com/watch?v=2GY4vVor6i8",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace Headlight bulbs in 2015 - 2019 Subaru Legacy",
+     "url": "https://www.youtube.com/watch?v=9Ya0gdfk-SQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Ultimate DIY Guy: 2015-2019 Subaru Legacy Oil Change & Oil Service Reset",
+     "url": "https://www.youtube.com/watch?v=Tab8P8x8pSY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "3sdOkuUO3mo",
+      "title": "Quickly change your Air Filter with no Tools in a 2015-2019 Subaru Legacy and Outback",
+      "channel": "bruceyyyyy",
+      "views": 17877,
+      "duration_s": 179,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:59 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (all engines)",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jkfomPGh6AU",
+      "title": "How to Replace Cabin Air Filter 2016 Subaru Legacy | AQ1102",
+      "channel": "Filterheads",
+      "views": 21374,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (all engines)",
+       "spec": "Subaru 72880AL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880AL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "zBHi9-mrCQ8",
+      "title": "How to change your windshield wipers on 2015 Subaru legacy",
+      "channel": "DIY Arch Auto & Construction",
+      "views": 820,
+      "duration_s": 73,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:13 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "425 mm (17 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "NEmSURn6ZVM",
+      "title": "Subaru Legacy (2010 - 2019) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 26131,
+      "duration_s": 400,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:40 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.5L",
+       "spec": "Group 55D23R, Subaru 82110AL10A",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery, 3.6L (also fits 2.5L)",
+       "spec": "Group 75D23R, Subaru 82110AJ10A",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "mTvGPMkJtlw",
+      "title": "2015-2019 Subaru Legacy Front Brake Pad & Rotor Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 862,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:22 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2015-2016",
+       "spec": "Subaru 26296VA000",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2019",
+       "spec": "Subaru 26296SG000",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "2GY4vVor6i8",
+      "title": "Changing Spark Plugs 2016 Subaru Legacy 2.5 (Easy DIY)",
+      "channel": "ThatAccordGuy",
+      "views": 11933,
+      "duration_s": 1494,
+      "upload": null,
+      "match": "title says 2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 24:54 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L",
+       "spec": "Subaru 22401AA781 (SILZKAR7B11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 3.6L",
+       "spec": "Subaru 22401AA751 (SILFR6C11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA781 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "9Ya0gdfk-SQ",
+      "title": "How to change replace Headlight bulbs in 2015 - 2019 Subaru Legacy",
+      "channel": "repairED",
+      "views": 53164,
+      "duration_s": 75,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:15 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight high beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Tab8P8x8pSY",
+      "title": "2015-2019 Subaru Legacy Oil Change & Oil Service Reset",
+      "channel": "Ultimate DIY Guy",
+      "views": 6812,
+      "duration_s": 556,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, 2.5L",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter, 3.6L",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g7": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2020 Legacy engine air filter",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2020 Legacy cabin filter",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2020 Legacy wiper blades",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2020 Legacy battery",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2020 Legacy brake pads",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2020 Legacy spark plugs",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2020 Legacy oil filter",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-legacy-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Legacy bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/legacy/",
+     "kind": "reference"
+    },
+    "V2": {
+     "title": "Mountaintopper: 2020-2023 Subaru Legacy & Outback Cabin Air Filter Replacement in 1 Minute DON'T PAY THE DEALER $100",
+     "url": "https://www.youtube.com/watch?v=GsojDbxsIQE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "The Bearded Garage: Subaru Legacy Brake Job (Pads & Rotors) | Step-by-Step Guide (2020-2024)",
+     "url": "https://www.youtube.com/watch?v=3NssK9GZYhI",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Hayworth Farm and adventures : 2020 Subaru Legacy Limited oil change",
+     "url": "https://www.youtube.com/watch?v=EvYz8utnv_E",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L and 2.4L turbo)",
+       "spec": "Subaru 16546AA16A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GsojDbxsIQE",
+      "title": "2020-2023 Subaru Legacy & Outback Cabin Air Filter Replacement in 1 Minute DON'T PAY THE DEALER $100",
+      "channel": "Mountaintopper",
+      "views": 11414,
+      "duration_s": 202,
+      "upload": null,
+      "match": "title says 2020-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:22 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "450 mm (18 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "3NssK9GZYhI",
+      "title": "Subaru Legacy Brake Job (Pads & Rotors) | Step-by-Step Guide (2020-2024)",
+      "channel": "The Bearded Garage",
+      "views": 5378,
+      "duration_s": 714,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:54 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Subaru 26296AN04A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plugs, 2.5L",
+       "spec": "Subaru 22401AA95A (DILKAR7Q8)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plugs, 2.4L turbo",
+       "spec": "Subaru 22401AA92A (SILKFR8A6)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA95A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Headlight high beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Bulb sizes are sourced for 2020-2022. Check your owner's manual for newer years."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "EvYz8utnv_E",
+      "title": "2020 Subaru Legacy Limited oil change",
+      "channel": "Hayworth Farm and adventures ",
+      "views": 7802,
+      "duration_s": 700,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:40 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 2.4L turbo)",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 15,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

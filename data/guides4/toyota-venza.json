@@ -1,0 +1,1041 @@
+{
+ "model": "toyota-venza",
+ "diy": {
+  "g1": {
+   "years": [
+    2009,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "ToyotaPartsDeal: 2009 Venza air filter 17801-YZZ02",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "ToyotaPartsDeal: 2009 Venza cabin air filter 87139-07010",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "ToyotaPartsDeal: 2015 Venza cabin air filter 87139-50100",
+     "url": "https://www.toyotapartsdeal.com/oem-2015-toyota-venza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Toyota Venza wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-venza",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Toyota Venza battery size",
+     "url": "https://www.autopadre.com/battery-size/toyota-venza",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "ToyotaPartsDeal: 2009 Venza brake pad 04465-0T010",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "ToyotaPartsDeal: 2009 Venza spark plug 90919-01247",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "ToyotaPartsDeal: 2009 Venza low beam bulb 90981-AD001",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "ToyotaPartsDeal: 2009 Venza oil filter 04152-YZZA1",
+     "url": "https://www.toyotapartsdeal.com/oem-2009-toyota-venza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "Toyota Venza owner's manual: light bulbs",
+     "url": "https://www.tovenza.com/light_bulbs-184.html",
+     "kind": "owners_manual"
+    },
+    "V1": {
+     "title": "Filterheads: How to Replace Engine Air Filter 2015 Toyota Venza V6 3.5L | TA45650, AF3996",
+     "url": "https://www.youtube.com/watch?v=RNe1g8Iv1EQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2010 Toyota Venza | AQ1102",
+     "url": "https://www.youtube.com/watch?v=0EbKqQSO1rA",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Front Wiper Blade Set 2009-2016 Toyota Venza",
+     "url": "https://www.youtube.com/watch?v=gMz4dU3g9ck",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Battery Shop: Toyota Venza L4 and V6 (2009 - 2016) - New Battery Install",
+     "url": "https://www.youtube.com/watch?v=GbdChv0-S48",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Techn' Moto: How to Replace Front Brake Pads & Rotors on a Toyota Venza 3.5L 2009-2015 | Techn' Moto",
+     "url": "https://www.youtube.com/watch?v=J-M3PQDRjoU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Al Young Cuda: 2012 Toyota Venza 3.5 V6 Spark Plug Change remove and replace",
+     "url": "https://www.youtube.com/watch?v=VHZ_0Zht4g0",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change replace Headlight bulbs in Toyota Venza 2009-2015",
+     "url": "https://www.youtube.com/watch?v=mSeNOFRSD48",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2009-2016 Toyota Venza 2.7L L4",
+     "url": "https://www.youtube.com/watch?v=wRFxRgK6yRE",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "RNe1g8Iv1EQ",
+      "title": "How to Replace Engine Air Filter 2015 Toyota Venza V6 3.5L | TA45650, AF3996",
+      "channel": "Filterheads",
+      "views": 18749,
+      "duration_s": 138,
+      "upload": null,
+      "match": "title says 2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:18 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.7L and 3.5L)",
+       "spec": "Toyota 17801-YZZ02",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-YZZ02 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "0EbKqQSO1rA",
+      "title": "How to Replace Cabin Air Filter 2010 Toyota Venza | AQ1102",
+      "channel": "Filterheads",
+      "views": 70689,
+      "duration_s": 112,
+      "upload": null,
+      "match": "title says 2010"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:52 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, 2009",
+       "spec": "Toyota 87139-07010",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter, 2015 (2010 to 2014: check your year)",
+       "spec": "Toyota 87139-50100",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "87139-07010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "gMz4dU3g9ck",
+      "title": "How to Replace Front Wiper Blade Set 2009-2016 Toyota Venza",
+      "channel": "TRQ",
+      "views": 1167,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "22 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "12 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 22 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "GbdChv0-S48",
+      "title": "Toyota Venza L4 and V6 (2009 - 2016) - New Battery Install",
+      "channel": "The Battery Shop",
+      "views": 14452,
+      "duration_s": 312,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:12 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2009 to 2010 may also fit group 34R)",
+       "spec": "Group 24F",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 34R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "J-M3PQDRjoU",
+      "title": "How to Replace Front Brake Pads & Rotors on a Toyota Venza 3.5L 2009-2015 | Techn' Moto",
+      "channel": "Techn' Moto",
+      "views": 4631,
+      "duration_s": 920,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-0T010",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "VHZ_0Zht4g0",
+      "title": "2012 Toyota Venza 3.5 V6 Spark Plug Change remove and replace",
+      "channel": "Al Young Cuda",
+      "views": 55689,
+      "duration_s": 762,
+      "upload": null,
+      "match": "title says 2012"
+     },
+     "video_note": "Shown on the 3.5L V6; the 2.7L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:42 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.7L and 3.5L)",
+       "spec": "Toyota 90919-01247 (Denso FK20HR11)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01247 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mSeNOFRSD48",
+      "title": "How to change replace Headlight bulbs in Toyota Venza 2009-2015",
+      "channel": "repairED",
+      "views": 79784,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (halogen)",
+       "spec": "Toyota 90981-AD001, 12V 55W",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "90981-AD001 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID headlights need a dealer to replace the bulbs."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "wRFxRgK6yRE",
+      "title": "How to Change Oil 2009-2016 Toyota Venza 2.7L L4",
+      "channel": "TRQ",
+      "views": 906,
+      "duration_s": 569,
+      "upload": null,
+      "match": "title says 2009-2015"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:29 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter kit (2.7L and 3.5L)",
+       "spec": "Toyota 04152-YZZA1",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "04152-YZZA1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "size per engine",
+     "why": "dealer sizes L and J not tied to an engine"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type letter",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 22,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g2": {
+   "years": [
+    2021,
+    2024
+   ],
+   "sources": {
+    "T1": {
+     "title": "ToyotaPartsDeal: 2021 Venza air filter 17801-77050",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-venza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T2": {
+     "title": "ToyotaPartsDeal: 2021 Venza cabin air filter 87139-58010",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-venza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "T3": {
+     "title": "AutoPadre: Toyota Venza wiper sizes",
+     "url": "https://www.autopadre.com/wiper-size/toyota-venza",
+     "kind": "reference"
+    },
+    "T4": {
+     "title": "ToyotaPartsDeal: 2024 Venza battery 28800-25031",
+     "url": "https://www.toyotapartsdeal.com/oem-2024-toyota-venza-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "T5": {
+     "title": "ToyotaPartsDeal: 2021 Venza brake pad 04465-33480",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-venza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "T6": {
+     "title": "ToyotaPartsDeal: 2021 Venza spark plug 90919-01289",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-venza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "T7": {
+     "title": "Toyota Venza owner's manual: light bulbs",
+     "url": "https://www.tovenza.com/light_bulbs-184.html",
+     "kind": "owners_manual"
+    },
+    "T8": {
+     "title": "ToyotaPartsDeal: 2021 Venza oil filter 90915-YZZN1",
+     "url": "https://www.toyotapartsdeal.com/oem-2021-toyota-venza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Rich Ideates: How To Remove / Replace 2021-2024 Toyota Venza Engine Air Filter. So Easy.",
+     "url": "https://www.youtube.com/watch?v=36p26eOZqPY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Oil Light Reset : How to replace 2021-2024 Toyota Venza Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=fjINPCIuJ_Y",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Rich Ideates: How To Replace 2021-2024 Toyota Venza Front And Rear Wipers. So Easy.",
+     "url": "https://www.youtube.com/watch?v=hW88hSWkF78",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Claudio Cruz: 2021 Toyota Venza Hybrid Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=mgD6l02SW1w",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Adrian Navarrette: Oil Change: 2021 Toyota Venza",
+     "url": "https://www.youtube.com/watch?v=XWWriJ6mVEI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "36p26eOZqPY",
+      "title": "How To Remove / Replace 2021-2024 Toyota Venza Engine Air Filter. So Easy.",
+      "channel": "Rich Ideates",
+      "views": 3181,
+      "duration_s": 58,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 0:58 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Toyota 17801-77050",
+       "src": [
+        "T1"
+       ]
+      }
+     ],
+     "ebay_q": "17801-77050 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "fjINPCIuJ_Y",
+      "title": "How to replace 2021-2024 Toyota Venza Cabin Air Filter",
+      "channel": "Oil Light Reset ",
+      "views": 8425,
+      "duration_s": 144,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:24 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Toyota 87139-58010",
+       "src": [
+        "T2"
+       ]
+      }
+     ],
+     "ebay_q": "87139-58010 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "hW88hSWkF78",
+      "title": "How To Replace 2021-2024 Toyota Venza Front And Rear Wipers. So Easy.",
+      "channel": "Rich Ideates",
+      "views": 5219,
+      "duration_s": 165,
+      "upload": null,
+      "match": "title says 2021-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:45 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "T3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in",
+       "src": [
+        "T3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "12-volt battery (not the hybrid drive battery)",
+       "spec": "Toyota 28800-25030 (2021) or 28800-25031 (2024), size LN2",
+       "src": [
+        "T4"
+       ]
+      }
+     ],
+     "ebay_q": "LN2 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Toyota 04465-33480",
+       "src": [
+        "T5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "mgD6l02SW1w",
+      "title": "2021 Toyota Venza Hybrid Spark Plug Replacement",
+      "channel": "Claudio Cruz",
+      "views": 213,
+      "duration_s": 476,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:56 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug",
+       "spec": "Toyota 90919-01289",
+       "src": [
+        "T6"
+       ]
+      }
+     ],
+     "ebay_q": "90919-01289 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 5,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight (sealed LED unit, no separate bulb)",
+       "spec": "Dealer or body shop job",
+       "src": [
+        "T7"
+       ]
+      }
+     ],
+     "ebay_q": "headlight bulb",
+     "skip_if": "Do not try this at home: LED headlights are replaced as a whole unit by a shop.",
+     "note": "The dealer lists no user-replaceable headlight bulb for this generation."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "XWWriJ6mVEI",
+      "title": "Oil Change: 2021 Toyota Venza",
+      "channel": "Adrian Navarrette",
+      "views": 26011,
+      "duration_s": 314,
+      "upload": null,
+      "match": "title says 2021"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:14 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Toyota 90915-YZZN1",
+       "src": [
+        "T8"
+       ]
+      }
+     ],
+     "ebay_q": "90915-YZZN1 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "battery location",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "LED unit part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 18,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

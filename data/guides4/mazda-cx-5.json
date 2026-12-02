@@ -1,0 +1,952 @@
+{
+ "model": "mazda-cx-5",
+ "diy": {
+  "g1": {
+   "years": [
+    2013,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Mazda CX-5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/mazda-cx-5",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Mazda CX-5 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/mazda-cx-5",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Virar Automotive: Engine Air Filter - Mazda CX-5 (2012-2016)",
+     "url": "https://www.youtube.com/watch?v=b6HzzxWuIYk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2013 Mazda CX-5 | AQ1231",
+     "url": "https://www.youtube.com/watch?v=5JClIxAgqO4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2013-2017 Mazda CX-5 - Front Wiper Blades Replacement",
+     "url": "https://www.youtube.com/watch?v=r4euiozUARU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Mazda CX-5 (2012-2016)",
+     "url": "https://www.youtube.com/watch?v=z-TW5Zmo-WU",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "YOUCANIC: 2013-2017 Mazda CX-5 - Front Brake Pads and Rotor Replacement",
+     "url": "https://www.youtube.com/watch?v=hI_MJmb97-I",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2013-2017 2.5L Mazda CX-5 - Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=4-0OVN-dBFA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Mazda CX-5 (2012-2016)",
+     "url": "https://www.youtube.com/watch?v=c3CiXBQ5lZk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2013-2017 Mazda CX-5 - Oil Change and Oil Filter Replacement  2.5L 4 Cylinder Skyactive Engine",
+     "url": "https://www.youtube.com/watch?v=FxrrXgIC_1o",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "b6HzzxWuIYk",
+      "title": "Engine Air Filter - Mazda CX-5 (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 75001,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "5JClIxAgqO4",
+      "title": "How to Replace Cabin Air Filter 2013 Mazda CX-5 | AQ1231",
+      "channel": "Filterheads",
+      "views": 300178,
+      "duration_s": 100,
+      "upload": null,
+      "match": "title says 2013"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:40 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "r4euiozUARU",
+      "title": "2013-2017 Mazda CX-5 - Front Wiper Blades Replacement",
+      "channel": "YOUCANIC",
+      "views": 31636,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "z-TW5Zmo-WU",
+      "title": "How to [EASILY] Replace the Battery - Mazda CX-5 (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 43784,
+      "duration_s": 284,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:44 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "hI_MJmb97-I",
+      "title": "2013-2017 Mazda CX-5 - Front Brake Pads and Rotor Replacement",
+      "channel": "YOUCANIC",
+      "views": 18493,
+      "duration_s": 445,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:25 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "4-0OVN-dBFA",
+      "title": "2013-2017 2.5L Mazda CX-5 - Spark Plugs Replacement",
+      "channel": "YOUCANIC",
+      "views": 25406,
+      "duration_s": 382,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": "Shown on the 2.5L; the 2.0L is similar.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:22 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "c3CiXBQ5lZk",
+      "title": "How to Replace Headlight Bulbs - Mazda CX-5 (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 132963,
+      "duration_s": 376,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:16 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "FxrrXgIC_1o",
+      "title": "2013-2017 Mazda CX-5 - Oil Change and Oil Filter Replacement  2.5L 4 Cylinder Skyactive Engine",
+      "channel": "",
+      "views": 0,
+      "duration_s": 357,
+      "upload": null,
+      "match": "title says 2013-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:57 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g2": {
+   "years": [
+    2017,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "AutoPadre: Mazda CX-5 wiper size by year",
+     "url": "https://www.autopadre.com/wiper-size/mazda-cx-5",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "AutoPadre: Mazda CX-5 battery size by year",
+     "url": "https://www.autopadre.com/battery-size/mazda-cx-5",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "2CarPros: How to Change Air Filter Mazda CX-5 2.5L 2017-2025 | EASY!",
+     "url": "https://www.youtube.com/watch?v=FvDufqLUHbk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Petrolectric: Mazda CX-5 Cabin Air Filter Change - Easy DIY | Save Money! All 2017-2025 Models",
+     "url": "https://www.youtube.com/watch?v=hBFGhPzVPD4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Cash Fixes Cars: Mazda CX5 : How To Replace Windshield Wipers (Front and Rear) |2017-2025 (2nd Generation)",
+     "url": "https://www.youtube.com/watch?v=4SZWOH8mWts",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Blu-TSX: Mazda CX-5 Battery Replacement (2018 - 2024)",
+     "url": "https://www.youtube.com/watch?v=KWTWZWl6Lgc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Car Fixology: Mazda CX-5 Front Brakes: Brake Pads & Rotors Replacement (2016–2025)",
+     "url": "https://www.youtube.com/watch?v=zoiBMxChPSE",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2017-2025 Mazda CX-5 2.5L L4",
+     "url": "https://www.youtube.com/watch?v=lfmtn3UZvkk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "2CarPros: How to Change Oil and Filter Mazda CX-5 2.5L 2017-2025 | With Sizes and Torque Specs!",
+     "url": "https://www.youtube.com/watch?v=VXWDeFxOyiY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "FvDufqLUHbk",
+      "title": "How to Change Air Filter Mazda CX-5 2.5L 2017-2025 | EASY!",
+      "channel": "2CarPros",
+      "views": 32789,
+      "duration_s": 157,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:37 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "hBFGhPzVPD4",
+      "title": "Mazda CX-5 Cabin Air Filter Change - Easy DIY | Save Money! All 2017-2025 Models",
+      "channel": "Petrolectric",
+      "views": 9773,
+      "duration_s": 170,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:50 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "4SZWOH8mWts",
+      "title": "Mazda CX5 : How To Replace Windshield Wipers (Front and Rear) |2017-2025 (2nd Generation)",
+      "channel": "Cash Fixes Cars",
+      "views": 23468,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "KWTWZWl6Lgc",
+      "title": "Mazda CX-5 Battery Replacement (2018 - 2024)",
+      "channel": "Blu-TSX",
+      "views": 177539,
+      "duration_s": 273,
+      "upload": null,
+      "match": "title says 2018-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:33 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2017-2024 gas models)",
+       "spec": "Group 35",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "zoiBMxChPSE",
+      "title": "Mazda CX-5 Front Brakes: Brake Pads & Rotors Replacement (2016–2025)",
+      "channel": "Car Fixology",
+      "views": 59488,
+      "duration_s": 630,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:30 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "lfmtn3UZvkk",
+      "title": "How to Replace Spark Plugs 2017-2025 Mazda CX-5 2.5L L4",
+      "channel": "TRQ",
+      "views": 766,
+      "duration_s": 293,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": "Shown on the 2.5L non-turbo; the turbo differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:53 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 2019 diesel has glow plugs, not spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 4,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Many trims have sealed LED headlights, so there is no bulb to swap. Have a shop check yours."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "VXWDeFxOyiY",
+      "title": "How to Change Oil and Filter Mazda CX-5 2.5L 2017-2025 | With Sizes and Torque Specs!",
+      "channel": "2CarPros",
+      "views": 92152,
+      "duration_s": 527,
+      "upload": null,
+      "match": "title says 2017-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 6,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}
