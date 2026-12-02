@@ -1,0 +1,1724 @@
+{
+ "model": "volkswagen-golf",
+ "diy": {
+  "g4": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: VW Golf battery size by year",
+     "url": "https://www.autofiles.com/battery-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "Pelican Parts: Volkswagen Golf GTI MK4 Air Filter Replacement (2000-2006)",
+     "url": "https://www.youtube.com/watch?v=Ltm6dWGEThY",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2002 Volkswagen Golf | AQ1008C",
+     "url": "https://www.youtube.com/watch?v=XEpADhDhZ0g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FCP Euro: Volkswagen Mk4 GTI Wiper Blades - Front And Rear DIY",
+     "url": "https://www.youtube.com/watch?v=w1kYydwszlU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FCP Euro: Mk4 Volkswagen Golf GTI Battery Replacement DIY (1999-2006 VW Golf, Jetta, Beetle - Group 47)",
+     "url": "https://www.youtube.com/watch?v=WdX8dmLNwOs",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Mk4 Volkswagen Golf GTI Front Brake Rotor & Pad Replacement DIY (2002-2005 Golf GTI, Jetta GLI)",
+     "url": "https://www.youtube.com/watch?v=JmsycXiszjY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "K&M BURNSS: JUST ANOTHER CAR VIDEO: MK4 GTI 1.8T REPLACING SPARK PLUGS",
+     "url": "https://www.youtube.com/watch?v=EMNvHBN5LAo",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": VW Golf Jetta Mk4 Headlight Bulb Replacement 1999-2005",
+     "url": "https://www.youtube.com/watch?v=9CWtsSGAReQ",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirty Dave's Garage: Volkswagen Golf MK4 Oil Change DIY",
+     "url": "https://www.youtube.com/watch?v=Bq5Vjc1Q5Fw",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Ltm6dWGEThY",
+      "title": "Volkswagen Golf GTI MK4 Air Filter Replacement (2000-2006)",
+      "channel": "Pelican Parts",
+      "views": 2266,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XEpADhDhZ0g",
+      "title": "How to Replace Cabin Air Filter 2002 Volkswagen Golf | AQ1008C",
+      "channel": "Filterheads",
+      "views": 284678,
+      "duration_s": 176,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:56 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "w1kYydwszlU",
+      "title": "Volkswagen Mk4 GTI Wiper Blades - Front And Rear DIY",
+      "channel": "FCP Euro",
+      "views": 5583,
+      "duration_s": 231,
+      "upload": null,
+      "match": "title names the mk4"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:51 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "WdX8dmLNwOs",
+      "title": "Mk4 Volkswagen Golf GTI Battery Replacement DIY (1999-2006 VW Golf, Jetta, Beetle - Group 47)",
+      "channel": "FCP Euro",
+      "views": 10612,
+      "duration_s": 328,
+      "upload": null,
+      "match": "title says 2000-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8T, 2.0L and 2.8L VR6 (2000-2005)",
+       "spec": "47H5 (H5 AGM also listed)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 1.9L TDI (2000, 2004-2005)",
+       "spec": "94RH7 (H7 AGM also listed)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "JmsycXiszjY",
+      "title": "Mk4 Volkswagen Golf GTI Front Brake Rotor & Pad Replacement DIY (2002-2005 Golf GTI, Jetta GLI)",
+      "channel": "FCP Euro",
+      "views": 21988,
+      "duration_s": 896,
+      "upload": null,
+      "match": "title says 2002-2005"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:56 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "EMNvHBN5LAo",
+      "title": "MK4 GTI 1.8T REPLACING SPARK PLUGS",
+      "channel": "K&M BURNSS: JUST ANOTHER CAR VIDEO",
+      "views": 374,
+      "duration_s": 453,
+      "upload": null,
+      "match": "title names the mk4"
+     },
+     "video_note": "Shown on the 1.8T; other engines differ.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:33 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 1.9L TDI has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "9CWtsSGAReQ",
+      "title": "VW Golf Jetta Mk4 Headlight Bulb Replacement 1999-2005",
+      "channel": "",
+      "views": 0,
+      "duration_s": 182,
+      "upload": null,
+      "match": "title says 2000-2005"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:02 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Bq5Vjc1Q5Fw",
+      "title": "Volkswagen Golf MK4 Oil Change DIY",
+      "channel": "Dirty Dave's Garage",
+      "views": 15637,
+      "duration_s": 443,
+      "upload": null,
+      "match": "title names the mk4"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:23 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, pad, plug and wiper part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "not listed for 2000-2005"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 4,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g5": {
+   "years": [
+    2006,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: VW Golf battery size by year",
+     "url": "https://www.autofiles.com/battery-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "603 Mechanic vids: Air filter replacement - MK5 2.5 Volkswagen jetta, golf, passat",
+     "url": "https://www.youtube.com/watch?v=WyxXCfL0tC8",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "GreaseMonkey: Mk5 Golf GTI Jetta R32 TDI VW etc cabin filter replacement aka pollen or AC filter",
+     "url": "https://www.youtube.com/watch?v=KFW9MxKnzzc",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "CarNutcase.com: How To Replace VW Golf MK5 Wiper Blades",
+     "url": "https://www.youtube.com/watch?v=Kma305xdqxc",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Battery Replacement 2006 - 2010 Volkswagen Jetta, Golf, Rabbit mk5",
+     "url": "https://www.youtube.com/watch?v=6N7ugQiZCR4",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "603 Mechanic vids: Low beam headlight bulb replacement 06 - 10 VW Jetta, Golf, Rabbit",
+     "url": "https://www.youtube.com/watch?v=l_Bh4k6KpwI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "WyxXCfL0tC8",
+      "title": "Air filter replacement - MK5 2.5 Volkswagen jetta, golf, passat",
+      "channel": "603 Mechanic vids",
+      "views": 55293,
+      "duration_s": 374,
+      "upload": null,
+      "match": "title names the mk5"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:14 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "KFW9MxKnzzc",
+      "title": "Mk5 Golf GTI Jetta R32 TDI VW etc cabin filter replacement aka pollen or AC filter",
+      "channel": "GreaseMonkey",
+      "views": 10631,
+      "duration_s": 107,
+      "upload": null,
+      "match": "title names the mk5"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:47 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Kma305xdqxc",
+      "title": "How To Replace VW Golf MK5 Wiper Blades",
+      "channel": "CarNutcase.com",
+      "views": 64414,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title names the mk5"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "6N7ugQiZCR4",
+      "title": "Battery Replacement 2006 - 2010 Volkswagen Jetta, Golf, Rabbit mk5",
+      "channel": "",
+      "views": 0,
+      "duration_s": 263,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:23 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.0L (2006)",
+       "spec": "47H5 (H5 AGM also listed)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 1.9L TDI (2006)",
+       "spec": "48H6 (H6 AGM also listed)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 1.9L TDI has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "l_Bh4k6KpwI",
+      "title": "Low beam headlight bulb replacement 06 - 10 VW Jetta, Golf, Rabbit",
+      "channel": "603 Mechanic vids",
+      "views": 28646,
+      "duration_s": 140,
+      "upload": null,
+      "match": "title says 2006-2008"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:20 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, pad, plug and wiper part numbers",
+     "why": "no source found"
+    },
+    {
+     "job": "battery",
+     "fact": "2007-2008 and 2.5L size",
+     "why": "not listed"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "only a 2006 xenon listing found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g6": {
+   "years": [
+    2010,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: VW Golf battery size by year",
+     "url": "https://www.autofiles.com/battery-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: VW Golf bulb size by year",
+     "url": "https://www.autofiles.com/bulb-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "MAC'S DIY: 2010-2014 VW Golf: Step-by-Step Air Filter Replacement!",
+     "url": "https://www.youtube.com/watch?v=CRyPxpc5ZNo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Change Cabin Air Filter 06-14 Volkswagen GTI",
+     "url": "https://www.youtube.com/watch?v=GWSk4scYphU",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Windshield Wipers 10-14 Volkswagen GTI",
+     "url": "https://www.youtube.com/watch?v=jRyLOakZtwo",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": Car Battery Replacement For MK6 VW Golf GTI/GLI and Similar | Also Battery Box Replacement",
+     "url": "https://www.youtube.com/watch?v=K7DRjelUDZ8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2014 Volkswagen GTI",
+     "url": "https://www.youtube.com/watch?v=NWp1HgsXgtU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plugs & Ignition Coils 06-14 Volkswagen GTI",
+     "url": "https://www.youtube.com/watch?v=tm9YuJqnyaE",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 10-14 Volkswagen GTI",
+     "url": "https://www.youtube.com/watch?v=mUq6l7N6zuk",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2010-2014 VW Golf: Oil Change + Service Reset How-To!",
+     "url": "https://www.youtube.com/watch?v=z_-8ifyOZfQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "CRyPxpc5ZNo",
+      "title": "2010-2014 VW Golf: Step-by-Step Air Filter Replacement!",
+      "channel": "MAC'S DIY",
+      "views": 12377,
+      "duration_s": 391,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:31 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "GWSk4scYphU",
+      "title": "How to Change Cabin Air Filter 06-14 Volkswagen GTI",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 11794,
+      "duration_s": 224,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:44 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "jRyLOakZtwo",
+      "title": "How to Replace Windshield Wipers 10-14 Volkswagen GTI",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 6601,
+      "duration_s": 90,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:30 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "K7DRjelUDZ8",
+      "title": "Car Battery Replacement For MK6 VW Golf GTI/GLI and Similar | Also Battery Box Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 255,
+      "upload": null,
+      "match": "title names the mk6"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:15 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 2.5L and 2.0L TDI (2010-2014)",
+       "spec": "H4, with H5 AGM or H6 AGM depending on year",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "NWp1HgsXgtU",
+      "title": "How to Replace Front Brakes 2010-2014 Volkswagen GTI",
+      "channel": "TRQ",
+      "views": 10406,
+      "duration_s": 731,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:11 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "tm9YuJqnyaE",
+      "title": "How to Replace Spark Plugs & Ignition Coils 06-14 Volkswagen GTI",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 16469,
+      "duration_s": 338,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": "Shown on the 2.0T GTI; the 2.5L differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:38 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 2.0L TDI has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "mUq6l7N6zuk",
+      "title": "How to Replace Headlight Bulbs 10-14 Volkswagen GTI",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 44995,
+      "duration_s": 323,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:23 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, xenon cars (2010-2013)",
+       "spec": "D1S",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "D1S headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Applies to cars with xenon (HID) headlights. The system carries high voltage."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "z_-8ifyOZfQ",
+      "title": "2010-2014 VW Golf: Oil Change + Service Reset How-To!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 1050,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 17:30 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, pad, plug and wiper part numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 3,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g7": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Autofiles: VW Golf battery size by year",
+     "url": "https://www.autofiles.com/battery-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "S2": {
+     "title": "Autofiles: VW Golf bulb size by year",
+     "url": "https://www.autofiles.com/bulb-size/volkswagen/golf/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "2CarPros: How to Replace Engine Air Filter Volkswagen Golf R 2015-2022 In 4 Minutes!",
+     "url": "https://www.youtube.com/watch?v=h5oH9XRzhBQ",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "2CarPros: How to Replace Air Cabin Filter Volkswagen Golf 2015-2022 | EASY!",
+     "url": "https://www.youtube.com/watch?v=mBbUiUS1E0Y",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "IAMASPANNER: VW Golf MK7 Wiper Blades How To Change DIY - Service Position - Bosch A864S 26\" & 18\"",
+     "url": "https://www.youtube.com/watch?v=yJXjj63s11g",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "FCP Euro: How To Replace The Battery On A Mk7 Volkswagen GTI - DIY - (MQB Platform - Jetta, Beetle, & More)",
+     "url": "https://www.youtube.com/watch?v=0T2LQNbjABM",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "FCP Euro: Volkswagen Mk7 Golf R Front Brake Pad and Rotor Replacement DIY",
+     "url": "https://www.youtube.com/watch?v=yTuFp9Horus",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Gibby's Garage: Mk7 Golf GTI Spark Plug Replacement Change 2015 - 2021 Volkswagen 1.8T 2.0T EA888",
+     "url": "https://www.youtube.com/watch?v=_5AaQZ0s37M",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Gibby's Garage: Mk7 Oil Change | Golf GTI 2015 to 2021",
+     "url": "https://www.youtube.com/watch?v=vSdLEONaFEM",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "h5oH9XRzhBQ",
+      "title": "How to Replace Engine Air Filter Volkswagen Golf R 2015-2022 In 4 Minutes!",
+      "channel": "2CarPros",
+      "views": 19287,
+      "duration_s": 240,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:00 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "mBbUiUS1E0Y",
+      "title": "How to Replace Air Cabin Filter Volkswagen Golf 2015-2022 | EASY!",
+      "channel": "2CarPros",
+      "views": 108753,
+      "duration_s": 254,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:14 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "yJXjj63s11g",
+      "title": "VW Golf MK7 Wiper Blades How To Change DIY - Service Position - Bosch A864S 26\" & 18\"",
+      "channel": "IAMASPANNER",
+      "views": 22774,
+      "duration_s": 176,
+      "upload": null,
+      "match": "title names the mk7"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:56 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "0T2LQNbjABM",
+      "title": "How To Replace The Battery On A Mk7 Volkswagen GTI - DIY - (MQB Platform - Jetta, Beetle, & More)",
+      "channel": "FCP Euro",
+      "views": 128877,
+      "duration_s": 568,
+      "upload": null,
+      "match": "title names the mk7"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:28 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, 1.8L TSI (2015-2018)",
+       "spec": "H4, with H5 AGM or H6 AGM depending on year (48H6 listed for 2018)",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Battery, 1.4L TSI (2019-2020)",
+       "spec": "47H5 (H5 AGM also listed)",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "yTuFp9Horus",
+      "title": "Volkswagen Mk7 Golf R Front Brake Pad and Rotor Replacement DIY",
+      "channel": "FCP Euro",
+      "views": 120448,
+      "duration_s": 1214,
+      "upload": null,
+      "match": "title names the mk7"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 20:14 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "_5AaQZ0s37M",
+      "title": "Mk7 Golf GTI Spark Plug Replacement Change 2015 - 2021 Volkswagen 1.8T 2.0T EA888",
+      "channel": "Gibby's Garage",
+      "views": 90211,
+      "duration_s": 294,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": "Shown on the 1.8T and 2.0T; the 1.4T differs.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:54 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "Gas engines only. The 2.0L TDI has no spark plugs."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb, xenon cars (2015-2017)",
+       "spec": "D3S",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Low beam bulb, halogen cars (2020)",
+       "spec": "H7",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H7 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Xenon cars use a D3S bulb. Some LED lamps are part of the assembly."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "vSdLEONaFEM",
+      "title": "Mk7 Oil Change | Golf GTI 2015 to 2021",
+      "channel": "Gibby's Garage",
+      "views": 70125,
+      "duration_s": 212,
+      "upload": null,
+      "match": "title says 2015-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:32 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "all",
+     "fact": "filter, pad, plug and wiper part numbers",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 5,
+    "removed": 0,
+    "fixed": 3
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

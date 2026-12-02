@@ -1,0 +1,2322 @@
+{
+ "model": "subaru-impreza",
+ "diy": {
+  "g2": {
+   "years": [
+    2007,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2007 Impreza air filter 16546AA020",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2007 Impreza cabin filter G3010FE200",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2007 Impreza wiper blade 86548AE000",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2007 Impreza battery 82110AA010",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2007 Impreza brake pad kit 26296FG010",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2007 Impreza spark plug 22401AA65A",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2007 Impreza oil filter 15208AA100",
+     "url": "https://www.subarupartsdeal.com/oem-2007-subaru-impreza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "Filterheads: How to Replace Cabin Air Filter 2007 Subaru Impreza | AQ1091C",
+     "url": "https://www.youtube.com/watch?v=JCnMPMuIVYg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Mazada420: How to change 2007 subaru impreza brake pad and rotors",
+     "url": "https://www.youtube.com/watch?v=OB8hXD4AzVs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "AutoInstruct: Changing Spark Plugs - Subaru Impreza GG EJ201 2007 - AutoInstruct",
+     "url": "https://www.youtube.com/watch?v=yJTlkND3OmA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Mazada420: 06-07 Impreza headlight bulb replacement",
+     "url": "https://www.youtube.com/watch?v=85qx1L3a1H4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Auto Resource: 2007 Subaru Impreza engine oil change",
+     "url": "https://www.youtube.com/watch?v=yAGjZgZ1p3Y",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA020",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA020 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "JCnMPMuIVYg",
+      "title": "How to Replace Cabin Air Filter 2007 Subaru Impreza | AQ1091C",
+      "channel": "Filterheads",
+      "views": 49799,
+      "duration_s": 234,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:54 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru G3010FE200",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "G3010FE200 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "550 mm (22 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "425 mm (17 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "JIS 55D23L (75D23L also listed)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "OB8hXD4AzVs",
+      "title": "How to change 2007 subaru impreza brake pad and rotors",
+      "channel": "Mazada420",
+      "views": 18715,
+      "duration_s": 231,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:51 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2.5i",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yJTlkND3OmA",
+      "title": "Changing Spark Plugs - Subaru Impreza GG EJ201 2007 - AutoInstruct",
+      "channel": "AutoInstruct",
+      "views": 28158,
+      "duration_s": 797,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": "Shown on the 2.0L; the 2.5L is not covered.",
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:17 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.5L (4 needed)",
+       "spec": "Subaru 22401AA65A (FR5AP-11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA65A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "85qx1L3a1H4",
+      "title": "06-07 Impreza headlight bulb replacement",
+      "channel": "Mazada420",
+      "views": 44016,
+      "duration_s": 218,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:38 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "yAGjZgZ1p3Y",
+      "title": "2007 Subaru Impreza engine oil change",
+      "channel": "Auto Resource",
+      "views": 8447,
+      "duration_s": 656,
+      "upload": null,
+      "match": "title says 2007"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:56 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "sources disagree (D2S or H7)"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2008,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2008 Impreza air filter 16546AA10A",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2008 Impreza cabin filter 72880FG000",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2008 Impreza wiper blade 86579FG000",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2008 Impreza battery 82110AA010",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2008 Impreza brake pad kit 26296FG010",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2011 Impreza brake pad kit 26296SC011",
+     "url": "https://www.subarupartsdeal.com/oem-2011-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2008 Impreza spark plug 22401AA65A",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "SubaruPartsDeal: 2008 Impreza oil filter 15208AA100",
+     "url": "https://www.subarupartsdeal.com/oem-2008-subaru-impreza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Nothing To It - But To Do It: Engine Air Filter Change 2008-2011 Subaru Impreza 2.5i",
+     "url": "https://www.youtube.com/watch?v=jA00E00_omI",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "Mach V Motorsports: How to change the cabin air filter in a 2008-2012 Subaru Impreza / WRX / STI",
+     "url": "https://www.youtube.com/watch?v=_SLeXxUAzv8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Backyard Chevy: How to Change Subaru Impreza Front Brake Pads and Rotors 2007-2014",
+     "url": "https://www.youtube.com/watch?v=fLj3V0UlH5w",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Tino's Automotive: How to change your spark plugs 2009 subaru impreza",
+     "url": "https://www.youtube.com/watch?v=e-wi39W7g04",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Backyard Chevy: Subaru Impreza Oil Change 2.5L 2007-2013",
+     "url": "https://www.youtube.com/watch?v=Tet-imZi96U",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "jA00E00_omI",
+      "title": "Engine Air Filter Change 2008-2011 Subaru Impreza 2.5i",
+      "channel": "Nothing To It - But To Do It",
+      "views": 1173,
+      "duration_s": 309,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:09 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, 2.5L",
+       "spec": "Subaru 16546AA10A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA10A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "_SLeXxUAzv8",
+      "title": "How to change the cabin air filter in a 2008-2012 Subaru Impreza / WRX / STI",
+      "channel": "Mach V Motorsports",
+      "views": 110476,
+      "duration_s": 304,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FG000",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FG000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "600 mm (24 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "400 mm (16 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "JIS 55D23L (75D23L also listed)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "fLj3V0UlH5w",
+      "title": "How to Change Subaru Impreza Front Brake Pads and Rotors 2007-2014",
+      "channel": "Backyard Chevy",
+      "views": 143916,
+      "duration_s": 626,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:26 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2008",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2011",
+       "spec": "Subaru 26296SC011",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "e-wi39W7g04",
+      "title": "How to change your spark plugs 2009 subaru impreza",
+      "channel": "Tino's Automotive",
+      "views": 64868,
+      "duration_s": 241,
+      "upload": null,
+      "match": "title says 2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:01 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.5L (4 needed)",
+       "spec": "Subaru 22401AA65A (FR5AP-11)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA65A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Tet-imZi96U",
+      "title": "Subaru Impreza Oil Change 2.5L 2007-2013",
+      "channel": "Backyard Chevy",
+      "views": 78829,
+      "duration_s": 516,
+      "upload": null,
+      "match": "title says 2008-2011"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:36 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "sources disagree (D2S or H11)"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 9,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2012,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2012 Impreza cabin filter 72880FG000",
+     "url": "https://www.subarupartsdeal.com/oem-2012-subaru-impreza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2012 Impreza wiper blade 86548FJ110",
+     "url": "https://www.subarupartsdeal.com/oem-2012-subaru-impreza-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2012 Impreza battery 82110AA011",
+     "url": "https://www.subarupartsdeal.com/oem-2012-subaru-impreza-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2012 Impreza brake pad kit 26296SC011",
+     "url": "https://www.subarupartsdeal.com/oem-2012-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2016 Impreza brake pad kit 26296FJ030",
+     "url": "https://www.subarupartsdeal.com/oem-2016-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2016 Impreza spark plug 22401AA781",
+     "url": "https://www.subarupartsdeal.com/oem-2016-subaru-impreza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2012 Impreza oil filter 15208AA21A",
+     "url": "https://www.subarupartsdeal.com/oem-2012-subaru-impreza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Impreza bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/impreza/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "YOUCANIC: 2012-2016 Subaru Impreza - Engine Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=bEY6naaFFoU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 11-16 Subaru Impreza",
+     "url": "https://www.youtube.com/watch?v=H4JlgpRZbN4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "YOUCANIC: 2012-2016 Subaru Impreza - Front Windshield Wiper Replacement",
+     "url": "https://www.youtube.com/watch?v=ew0o-qgI5zM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Subaru Impreza (2012-2016)",
+     "url": "https://www.youtube.com/watch?v=w4oLd6gLrP8",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 2012-2016 Subaru Impreza",
+     "url": "https://www.youtube.com/watch?v=TsLZFNgPuhY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "YOUCANIC: 2012-2016 2.0L Subaru Impreza - Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=nNfl5yCuT0c",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "Virar Automotive: How to Replace Headlight Bulbs - Subaru Impreza (2012-2016)",
+     "url": "https://www.youtube.com/watch?v=S5caxhsBCm8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "YOUCANIC: 2012-2016 2.0L Subaru Impreza - Engine Oil Change and Oil Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=5PzNbpiWq-0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "bEY6naaFFoU",
+      "title": "2012-2016 Subaru Impreza - Engine Air Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 5623,
+      "duration_s": 163,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:43 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "H4JlgpRZbN4",
+      "title": "How to Replace Cabin Air Filter 11-16 Subaru Impreza",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 32883,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FG000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "72880FG000 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "ew0o-qgI5zM",
+      "title": "2012-2016 Subaru Impreza - Front Windshield Wiper Replacement",
+      "channel": "YOUCANIC",
+      "views": 13405,
+      "duration_s": 161,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:41 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "400 mm (16 in)",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "w4oLd6gLrP8",
+      "title": "How to [EASILY] Replace the Battery - Subaru Impreza (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 21089,
+      "duration_s": 351,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:51 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "JIS 55D23L",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "TsLZFNgPuhY",
+      "title": "How to Replace Front Brakes 2012-2016 Subaru Impreza",
+      "channel": "",
+      "views": 0,
+      "duration_s": 587,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2012",
+       "spec": "Subaru 26296SC011",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2016",
+       "spec": "Subaru 26296FJ030",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "nNfl5yCuT0c",
+      "title": "2012-2016 2.0L Subaru Impreza - Spark Plugs Replacement",
+      "channel": "YOUCANIC",
+      "views": 69326,
+      "duration_s": 758,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:38 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L (4 needed)",
+       "spec": "Subaru 22401AA781 (SILZKAR7B11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA781 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "S5caxhsBCm8",
+      "title": "How to Replace Headlight Bulbs - Subaru Impreza (2012-2016)",
+      "channel": "Virar Automotive",
+      "views": 118481,
+      "duration_s": 424,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:04 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID headlights use a different bulb that is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "5PzNbpiWq-0",
+      "title": "2012-2016 2.0L Subaru Impreza - Engine Oil Change and Oil Filter Replacement",
+      "channel": "YOUCANIC",
+      "views": 14842,
+      "duration_s": 464,
+      "upload": null,
+      "match": "title says 2012-2016"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:44 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "engine-air-filter",
+     "fact": "2.0L part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2017 Impreza air filter 16546AA16A",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2017 Impreza cabin filter 72880FL00A",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2017 Impreza wiper blade 86579FL000",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2017 Impreza battery 82110FL01A",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2017 Impreza brake pad kit 26296FL05C",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2023 Impreza spark plug 22401AA880",
+     "url": "https://www.subarupartsdeal.com/oem-2023-subaru-impreza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2017 Impreza oil filter 15208AA21A",
+     "url": "https://www.subarupartsdeal.com/oem-2017-subaru-impreza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "Autofiles: Subaru Impreza bulb sizes",
+     "url": "http://autofiles.com/bulb-size/subaru/impreza/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": "FIX STUFF MAKE STUFF: Subaru Impreza engine air filter replacement for 2017 to 2021 - the same on Forrester and crosscheck",
+     "url": "https://www.youtube.com/watch?v=um_5yambeCk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "FIX STUFF MAKE STUFF: How to change a cabin air filter in a 2019 Subaru Impreza also works for 2017 2018 and 2020",
+     "url": "https://www.youtube.com/watch?v=OWtnJSkrXr0",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "FIX STUFF MAKE STUFF: Windshield wiper blade replacement Subaru Impreza 2017 to 2023 5th generation ( front and rear )",
+     "url": "https://www.youtube.com/watch?v=gPuHoja_m4g",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Deadpan Dave: 5th Gen Impreza (2017-2023) - Brake rotor size info + pad & rotor how-to",
+     "url": "https://www.youtube.com/watch?v=0To-RzBeuGU",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Ryan & Emilee: 2017-2023 Subaru Impreza / 2018-2023 Subaru Crosstrek Spark Plug Replacement",
+     "url": "https://www.youtube.com/watch?v=yQspGewD45A",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "FIX STUFF MAKE STUFF: How to Install a headlight bulbs on Subaru Impreza / Crosstrek 2019, 2017, 2018 and 2020.",
+     "url": "https://www.youtube.com/watch?v=oeEINYyZGYM",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "MattDIY: How To Change Oil 2012-2024 Subaru Impreza | Easy DIY Oil Change",
+     "url": "https://www.youtube.com/watch?v=_cwkDk8muBo",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "um_5yambeCk",
+      "title": "Subaru Impreza engine air filter replacement for 2017 to 2021 - the same on Forrester and crosscheck",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 15215,
+      "duration_s": 144,
+      "upload": null,
+      "match": "title says 2017-2021"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:24 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA16A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "OWtnJSkrXr0",
+      "title": "How to change a cabin air filter in a 2019 Subaru Impreza also works for 2017 2018 and 2020",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 31147,
+      "duration_s": 125,
+      "upload": null,
+      "match": "title says 2017-2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:05 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "gPuHoja_m4g",
+      "title": "Windshield wiper blade replacement Subaru Impreza 2017 to 2023 5th generation ( front and rear )",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 3420,
+      "duration_s": 408,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:48 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "400 mm (16 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "JIS 75D23L",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "75D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "0To-RzBeuGU",
+      "title": "5th Gen Impreza (2017-2023) - Brake rotor size info + pad & rotor how-to",
+      "channel": "Deadpan Dave",
+      "views": 24191,
+      "duration_s": 926,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:26 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Subaru 26296FL05C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yQspGewD45A",
+      "title": "2017-2023 Subaru Impreza / 2018-2023 Subaru Crosstrek Spark Plug Replacement",
+      "channel": "Ryan & Emilee",
+      "views": 6211,
+      "duration_s": 946,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:46 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug, 2.0L (4 needed)",
+       "spec": "Subaru 22401AA880",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA880 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "oeEINYyZGYM",
+      "title": "How to Install a headlight bulbs on Subaru Impreza / Crosstrek 2019, 2017, 2018 and 2020.",
+      "channel": "FIX STUFF MAKE STUFF",
+      "views": 38005,
+      "duration_s": 324,
+      "upload": null,
+      "match": "title says 2018-2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:24 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "High beam bulb",
+       "spec": "9005",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "LED headlight trims do not use a plain bulb. That is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "_cwkDk8muBo",
+      "title": "How To Change Oil 2012-2024 Subaru Impreza | Easy DIY Oil Change",
+      "channel": "MattDIY",
+      "views": 44836,
+      "duration_s": 605,
+      "upload": null,
+      "match": "title says 2017-2023"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:05 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g6": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2024 Impreza air filter 16546AA16A",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2024 Impreza cabin filter 72880FN00A",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2024 Impreza wiper blade 86579FL001",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2024 Impreza brake pad kit 26296FN060",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2024 Impreza spark plug 22401AA941",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2024 Impreza oil filter 15208AA21A",
+     "url": "https://www.subarupartsdeal.com/oem-2024-subaru-impreza-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "TDTVGarage: 2024 Subaru Impreza / Crosstrek 2.5: Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=BVMW_xvFyCc",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Pocono Joe: 2024 Subaru Impreza sport oil change 852 miles.",
+     "url": "https://www.youtube.com/watch?v=AA4PVMx9Hz0",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "BVMW_xvFyCc",
+      "title": "2024 Subaru Impreza / Crosstrek 2.5: Air Filter Replacement",
+      "channel": "TDTVGarage",
+      "views": 13332,
+      "duration_s": 102,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:42 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter",
+       "spec": "Subaru 16546AA16A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Subaru 72880FN00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FN00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "650 mm (26 in)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "400 mm (16 in)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Subaru 26296FN060",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (4 needed)",
+       "spec": "Subaru 22401AA941 (DILKAR7Q8)",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA941 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": "This part is listed for the 2024-2025 Impreza without an engine split; on the 2.5L (RS), match the old plug before buying."
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AA4PVMx9Hz0",
+      "title": "2024 Subaru Impreza sport oil change 852 miles.",
+      "channel": "Pocono Joe",
+      "views": 1723,
+      "duration_s": 373,
+      "upload": null,
+      "match": "title says 2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:13 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "battery size",
+     "why": "no source found"
+    },
+    {
+     "job": "headlight-bulbs",
+     "fact": "bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 7,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 1
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

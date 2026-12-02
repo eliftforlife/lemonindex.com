@@ -1,0 +1,2709 @@
+{
+ "model": "nissan-altima",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2001
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2000 Altima air 16546-0Z000",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-altima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "AutoPadre: Nissan Altima wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Altima battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "NissanPartsDeal: 2000 Altima pads 41060-9E025",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "AutoFiles: Nissan Altima bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/altima/",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2000 Altima oil 15208-9E000",
+     "url": "https://www.nissanpartsdeal.com/oem-2000-nissan-altima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V2": {
+     "title": "Toyota Rv: 2000 Nissan Altima Cabin Filter",
+     "url": "https://www.youtube.com/watch?v=2y4EO_lsEyc",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "Fixbook: How to Replace Front Brakes Nissan Altima 98-01",
+     "url": "https://www.youtube.com/watch?v=lNiH-uUG5QQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Roluardo: Spark Plug Installation on Nissan Altima 2001",
+     "url": "https://www.youtube.com/watch?v=LPWaNT9RrXs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 00-01 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=1FgyBlqZh9g",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Dirt Road Auto Repair: How to Change Oil Nissan Altima 98 99 00 01 1998 1999 2000 2001",
+     "url": "https://www.youtube.com/watch?v=Xs5aerAWdkY",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.4L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-0Z000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "2y4EO_lsEyc",
+      "title": "2000 Nissan Altima Cabin Filter",
+      "channel": "Toyota Rv",
+      "views": 105043,
+      "duration_s": 249,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:09 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver (2001)",
+       "spec": "21 in",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger (2001)",
+       "spec": "20 in",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "21 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.4L)",
+       "spec": "Group 24F",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "lNiH-uUG5QQ",
+      "title": "How to Replace Front Brakes Nissan Altima 98-01",
+      "channel": "Fixbook",
+      "views": 80219,
+      "duration_s": 722,
+      "upload": null,
+      "match": "title says 2000-2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:02 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Nissan DA06M-2Y991",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "LPWaNT9RrXs",
+      "title": "Spark Plug Installation on Nissan Altima 2001",
+      "channel": "Roluardo",
+      "views": 25384,
+      "duration_s": 213,
+      "upload": null,
+      "match": "title says 2001"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:33 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "1FgyBlqZh9g",
+      "title": "How to Replace Headlight 00-01 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 64179,
+      "duration_s": 578,
+      "upload": null,
+      "match": "title says 2000-2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:38 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, high and low beam",
+       "spec": "9007",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "9007 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "Xs5aerAWdkY",
+      "title": "How to Change Oil Nissan Altima 98 99 00 01 1998 1999 2000 2001",
+      "channel": "Dirt Road Auto Repair",
+      "views": 11979,
+      "duration_s": 297,
+      "upload": null,
+      "match": "title says 2000-2001"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:57 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.4L)",
+       "spec": "Nissan 15208-9E01A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "15208-9E01A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "part number",
+     "why": "dealer catalog lists no cabin filter for this generation"
+    },
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "catalog lists several heat ranges with no clear pick"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 7,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g3": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2002 Altima air 16546-0Z000",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-altima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2002 Altima cabin 27277-4M400",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-altima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Altima wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Altima battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2002 Altima pads 41060-8J090",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "AutoFiles: Nissan Altima bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/altima/",
+     "kind": "reference"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2002 Altima bulb 26297-89910",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-altima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2002 Altima oil 15208-65F01",
+     "url": "https://www.nissanpartsdeal.com/oem-2002-nissan-altima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Engine Air Filter 02-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=NxZVqZsIPHU",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 02-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=jeKlEd_EnJo",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Wiper Blades 02-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=Z3zbgatezIQ",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "The Mechanic OC: DIY Battery Replacement 2006 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=U6D8HFUWuHk",
+     "kind": "video"
+    },
+    "V5": {
+     "title": ": How to Replace Front Brakes 02-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=RYd_xLkARHg",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Spark Plug 02-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=yCF-EKSm_Iw",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How To Install Remove Change Headlights and Bulb 2002-06 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=Vx6XjvDSrt4",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Jonny DIY: Oil Change 2002-2018 Nissan Altima -Jonny DIY",
+     "url": "https://www.youtube.com/watch?v=OQodK3PdZk8",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "NxZVqZsIPHU",
+      "title": "How To Replace Engine Air Filter 02-06 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 31467,
+      "duration_s": 113,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:53 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L and 3.5L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-0Z000 engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "jeKlEd_EnJo",
+      "title": "How to Replace Cabin Air Filter 02-06 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 74820,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (2.5L and 3.5L)",
+       "spec": "Nissan 27277-VP01A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-VP01A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Z3zbgatezIQ",
+      "title": "How to Replace Wiper Blades 02-06 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 27488,
+      "duration_s": 114,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:54 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "U6D8HFUWuHk",
+      "title": "DIY Battery Replacement 2006 Nissan Altima",
+      "channel": "The Mechanic OC",
+      "views": 515,
+      "duration_s": 375,
+      "upload": null,
+      "match": "title says 2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:15 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 3.5L)",
+       "spec": "Group 24F",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 24F battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Some 2002-2006 listings show 34R as a second fit."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "RYd_xLkARHg",
+      "title": "How to Replace Front Brakes 02-06 Nissan Altima",
+      "channel": "",
+      "views": 0,
+      "duration_s": 402,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:42 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Nissan D1060-EM30C",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "yCF-EKSm_Iw",
+      "title": "How to Replace Spark Plug 02-06 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 315966,
+      "duration_s": 203,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:23 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Vx6XjvDSrt4",
+      "title": "How To Install Remove Change Headlights and Bulb 2002-06 Nissan Altima",
+      "channel": "",
+      "views": 0,
+      "duration_s": 377,
+      "upload": null,
+      "match": "title says 2002-2006"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H1",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "H1 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID (xenon) headlights use a different, sealed bulb. Replacing it is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OQodK3PdZk8",
+      "title": "Oil Change 2002-2018 Nissan Altima -Jonny DIY",
+      "channel": "Jonny DIY",
+      "views": 156067,
+      "duration_s": 196,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:16 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 3.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "spark-plugs",
+     "fact": "plug part number",
+     "why": "catalog lists three numbers with no engine split"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 8,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g4": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2007 Altima air 16546-JA00B",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2007 Altima cabin 27277-JA00A",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Altima wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Altima battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2007 Altima pads D1061-ZX60A",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2007 Altima plug 22401-JA01B",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "LightningLab: 2010 Altima headlight bulb size",
+     "url": "https://lightninglab.net/nissan/altima/2010",
+     "kind": "reference"
+    },
+    "S8": {
+     "title": "NissanPartsDeal: 2007 Altima bulb 26297-9F510",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2007 Altima oil 15208-65F0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2007-nissan-altima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 06-12 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=ysGxzJAvA14",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2007-2012 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=cOpWfYqJTIw",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2007-2012 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=Taw2AlABhBw",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": DIY 2007-2012 Nissan Altima Battery Replacement | How To Replace Nissan Altima Battery",
+     "url": "https://www.youtube.com/watch?v=3TO9ERfpXUQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 07-12 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=geHmFGyFZBc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2007-2012 Nissan Altima 2.5L",
+     "url": "https://www.youtube.com/watch?v=FTxv5PLU-OY",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2007 - 2012 Nissan Altima Headlight Bulb Replacement!",
+     "url": "https://www.youtube.com/watch?v=uLhuZhOonW0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2007-2012 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=OPklFjWC4YQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "ysGxzJAvA14",
+      "title": "How to Replace Engine Air Filter 06-12 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 34870,
+      "duration_s": 153,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:33 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-JA00B",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.5L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-JA00B engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cOpWfYqJTIw",
+      "title": "How to Replace Cabin Air Filter 2007-2012 Nissan Altima",
+      "channel": "TRQ",
+      "views": 65630,
+      "duration_s": 155,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-JA00C",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "27277-JA00C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "Taw2AlABhBw",
+      "title": "How to Replace Wiper Blades 2007-2012 Nissan Altima",
+      "channel": "TRQ",
+      "views": 39079,
+      "duration_s": 98,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:38 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "3TO9ERfpXUQ",
+      "title": "DIY 2007-2012 Nissan Altima Battery Replacement | How To Replace Nissan Altima Battery",
+      "channel": "",
+      "views": 0,
+      "duration_s": 331,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:31 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 3.5L)",
+       "spec": "Group 35",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": "Gas models. The hybrid has a separate battery."
+    },
+    "brake-pads": {
+     "video": {
+      "id": "geHmFGyFZBc",
+      "title": "How to Replace Front Brakes 07-12 Nissan Altima",
+      "channel": "TRQ",
+      "views": 15129,
+      "duration_s": 476,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:56 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Nissan D1061-ZX60A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "FTxv5PLU-OY",
+      "title": "How to Replace Spark Plugs 2007-2012 Nissan Altima 2.5L",
+      "channel": "TRQ",
+      "views": 59787,
+      "duration_s": 302,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:02 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Nissan 22401-JA01B",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.5L)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401-JA01B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "uLhuZhOonW0",
+      "title": "2007 - 2012 Nissan Altima Headlight Bulb Replacement!",
+      "channel": "",
+      "views": 0,
+      "duration_s": 350,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:50 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H11",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID (xenon) headlights use a different, sealed bulb. Replacing it is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "OPklFjWC4YQ",
+      "title": "How to Change Oil 2007-2012 Nissan Altima",
+      "channel": "TRQ",
+      "views": 69863,
+      "duration_s": 298,
+      "upload": null,
+      "match": "title says 2007-2012"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:58 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 3.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 11,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g5": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2013 Altima air 16546-3TA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2013 Altima cabin 27277-3JC1A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "NissanPartsDeal: 2018 Altima cabin 27277-9NM0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2018-nissan-altima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Altima wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "AutoPadre: Nissan Altima battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2013 Altima pads D1060-3TA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2013 Altima plug 22401-3TA1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "LightningLab: 2013 Altima headlight bulb size",
+     "url": "https://lightninglab.net/nissan/altima/2013",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2013 Altima bulb 26297-89900",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-headlight_bulb.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "NissanPartsDeal: 2013 Altima oil 15208-65F0C",
+     "url": "https://www.nissanpartsdeal.com/oem-2013-nissan-altima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Morozov Automotive: Nissan Altima (2013-2018): 2.5L Engine Air Filter Replacement.",
+     "url": "https://www.youtube.com/watch?v=Uju1E1wyXro",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": NO TOOLS NEEDED - 2013-18 Nissan #altima Cabin Air Filter Replacement",
+     "url": "https://www.youtube.com/watch?v=B5na-zX7n54",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Wiper Blades 2012-2018 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=oHS6HkJavqU",
+     "kind": "video"
+    },
+    "V4": {
+     "title": ": How to replace the Battery 2013-2018 Nissan Altima ⚡",
+     "url": "https://www.youtube.com/watch?v=Oh7cYjxjlfQ",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2012-2018 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=3HBx-BBVoBs",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2012-2018 Nissan Altima (2.5L)",
+     "url": "https://www.youtube.com/watch?v=asuTcdPNXHs",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2013-2018 Altima Headlight Bulb Replacement: Easy DIY Tutorial",
+     "url": "https://www.youtube.com/watch?v=22I6lP542yg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2012-2018 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=lymzDLckiCk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "Uju1E1wyXro",
+      "title": "Nissan Altima (2013-2018): 2.5L Engine Air Filter Replacement.",
+      "channel": "Morozov Automotive",
+      "views": 69394,
+      "duration_s": 71,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:11 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-3TA0J",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.5L)",
+       "spec": "Nissan 16546-0Z000",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-3TA0J engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "B5na-zX7n54",
+      "title": "NO TOOLS NEEDED - 2013-18 Nissan #altima Cabin Air Filter Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 184,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan 27277-3JC1C",
+       "src": [
+        "S2"
+       ]
+      },
+      {
+       "p": "Cabin air filter (2018 listing)",
+       "spec": "Nissan 27277-9NM0A",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "27277-3JC1C cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "oHS6HkJavqU",
+      "title": "How to Replace Wiper Blades 2012-2018 Nissan Altima",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 28868,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "28 in",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "16 in",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "28 inch 16 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "Oh7cYjxjlfQ",
+      "title": "How to replace the Battery 2013-2018 Nissan Altima ⚡",
+      "channel": "",
+      "views": 0,
+      "duration_s": 247,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:07 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 35",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "group 35 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "3HBx-BBVoBs",
+      "title": "How to Replace Front Brakes 2012-2018 Nissan Altima",
+      "channel": "TRQ",
+      "views": 101311,
+      "duration_s": 920,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 15:20 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit",
+       "spec": "Nissan D1060-3TA0A",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "asuTcdPNXHs",
+      "title": "How to Replace Spark Plugs 2012-2018 Nissan Altima (2.5L)",
+      "channel": "TRQ",
+      "views": 43848,
+      "duration_s": 338,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:38 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Nissan 22401-5YT1B",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (3.5L)",
+       "spec": "Nissan 22401-EW61C",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-5YT1B spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "22I6lP542yg",
+      "title": "2013-2018 Altima Headlight Bulb Replacement: Easy DIY Tutorial",
+      "channel": "",
+      "views": 0,
+      "duration_s": 187,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:07 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam (halogen)",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Cars with HID (xenon) headlights use a different, sealed bulb. Replacing it is a shop job."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "lymzDLckiCk",
+      "title": "How to Change Oil 2012-2018 Nissan Altima",
+      "channel": "TRQ",
+      "views": 23008,
+      "duration_s": 406,
+      "upload": null,
+      "match": "title says 2013-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 3.5L)",
+       "spec": "Nissan 15208-65F0E",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F0E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  },
+  "g6": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "NissanPartsDeal: 2019 Altima air 16546-6CA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-altima-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "NissanPartsDeal: 2025 Altima cabin H7277-6CA1J",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-altima-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "AutoPadre: Nissan Altima wiper size",
+     "url": "https://www.autopadre.com/wiper-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S4": {
+     "title": "AutoPadre: Nissan Altima battery size",
+     "url": "https://www.autopadre.com/battery-size/nissan-altima",
+     "kind": "reference"
+    },
+    "S5": {
+     "title": "NissanPartsDeal: 2019 Altima pads D1060-3TA0A",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "NissanPartsDeal: 2025 Altima pads D1060-9HE0B",
+     "url": "https://www.nissanpartsdeal.com/oem-2025-nissan-altima-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "NissanPartsDeal: 2019 Altima plug 22401-6CA1C",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-altima-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Nissan Altima bulb size",
+     "url": "https://autofiles.com/bulb-size/nissan/altima/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "NissanPartsDeal: 2019 Altima oil 15208-65F1B",
+     "url": "https://www.nissanpartsdeal.com/oem-2019-nissan-altima-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "QuiteAlright: Nissan Altima - ENGINE AIR FILTER REPLACEMENT / REMOVAL (2019 - 2025)",
+     "url": "https://www.youtube.com/watch?v=8yGHm8ird38",
+     "kind": "video"
+    },
+    "V2": {
+     "title": ": 2019 - 2025 NISSAN ALTIMA CABIN FILTER REPLACEMENT TUTORIAL 2019 2020 2021 2022 2023 2024 2025",
+     "url": "https://www.youtube.com/watch?v=XfcJRe1Yy1g",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Revit Auto: How to replace wiper blades on a 2020 Nissan Altima",
+     "url": "https://www.youtube.com/watch?v=nDYwgVaj3tM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Carnivauto: Nissan Altima 2019-2025: How to Replace the Battery",
+     "url": "https://www.youtube.com/watch?v=ALjY8J495wE",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "RB The Mechanic: How to replace Front Brake Pads on Nissan Altima 2019 and up",
+     "url": "https://www.youtube.com/watch?v=HjdEtKfkYz0",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Pro Tips Plus: 2019-2025 NISSAN ALTIMA SL 2.5L (PR25DD) Replace Spark Plugs and Coils",
+     "url": "https://www.youtube.com/watch?v=cwGVgNEThRU",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": How To Change Headlight bulbs in Nissan Altima 2019 and up",
+     "url": "https://www.youtube.com/watch?v=f7mBY33PCv0",
+     "kind": "video"
+    },
+    "V8": {
+     "title": ": 2019-2025 Nissan Altima Oil Change Step by Step. ",
+     "url": "https://www.youtube.com/watch?v=68fz-EtZqow",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "8yGHm8ird38",
+      "title": "Nissan Altima - ENGINE AIR FILTER REPLACEMENT / REMOVAL (2019 - 2025)",
+      "channel": "QuiteAlright",
+      "views": 5055,
+      "duration_s": 122,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:02 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Nissan 16546-6CA0A",
+       "src": [
+        "S1"
+       ]
+      },
+      {
+       "p": "Engine air filter (2.0L turbo)",
+       "spec": "Nissan 16546-6CB0A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546-6CA0A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XfcJRe1Yy1g",
+      "title": "2019 - 2025 NISSAN ALTIMA CABIN FILTER REPLACEMENT TUTORIAL 2019 2020 2021 2022 2023 2024 2025",
+      "channel": "",
+      "views": 0,
+      "duration_s": 270,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:30 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter",
+       "spec": "Nissan H7277-6CA1J",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "H7277-6CA1J cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nDYwgVaj3tM",
+      "title": "How to replace wiper blades on a 2020 Nissan Altima",
+      "channel": "Revit Auto",
+      "views": 55720,
+      "duration_s": 65,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:05 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ALjY8J495wE",
+      "title": "Nissan Altima 2019-2025: How to Replace the Battery",
+      "channel": "Carnivauto",
+      "views": 6054,
+      "duration_s": 586,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:46 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery",
+       "spec": "Group 47 (H5)",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "group 47 battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "HjdEtKfkYz0",
+      "title": "How to replace Front Brake Pads on Nissan Altima 2019 and up",
+      "channel": "RB The Mechanic",
+      "views": 50825,
+      "duration_s": 866,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:26 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad kit (2019 listing)",
+       "spec": "Nissan D1060-3TA0A",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad kit (2025 listing)",
+       "spec": "Nissan D1060-9HE0B",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "cwGVgNEThRU",
+      "title": "2019-2025 NISSAN ALTIMA SL 2.5L (PR25DD) Replace Spark Plugs and Coils",
+      "channel": "Pro Tips Plus",
+      "views": 11377,
+      "duration_s": 507,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 8:27 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Nissan 22401-6LD1C",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2.0L turbo)",
+       "spec": "Nissan 22401-5NA1C",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401-6LD1C spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "f7mBY33PCv0",
+      "title": "How To Change Headlight bulbs in Nissan Altima 2019 and up",
+      "channel": "",
+      "views": 0,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Headlight bulb, low beam",
+       "spec": "H11",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "68fz-EtZqow",
+      "title": "2019-2025 Nissan Altima Oil Change Step by Step. ",
+      "channel": "",
+      "views": 0,
+      "duration_s": 276,
+      "upload": null,
+      "match": "title says 2019-2025"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:36 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 2.0L turbo)",
+       "spec": "Nissan 15208-65F1E",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208-65F1E oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 12,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

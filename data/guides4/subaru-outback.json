@@ -1,0 +1,2864 @@
+{
+ "model": "subaru-outback",
+ "diy": {
+  "g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S2": {
+     "title": "SubaruPartsDeal: 2004 Outback cabin filter 72880AE080",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2000 Outback wiper 86548AE000",
+     "url": "https://www.subarupartsdeal.com/oem-2000-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2000 Outback battery 82110AA060",
+     "url": "https://www.subarupartsdeal.com/oem-2000-subaru-outback-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2004 Outback brake pads 26296AE160",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2004 Outback spark plug 22401AA65A",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2004 Outback oil filter 15208AA031",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "AutoFiles: Subaru Outback bulb size",
+     "url": "https://www.autofiles.com/bulb-size/subaru/outback/",
+     "kind": "reference"
+    },
+    "S9": {
+     "title": "SubaruPartsDeal: 2000 Outback brake pads 26296AE220",
+     "url": "https://www.subarupartsdeal.com/oem-2000-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "SubaruPartsDeal: 2000 Outback oil filter 15208AA100",
+     "url": "https://www.subarupartsdeal.com/oem-2000-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "SubaruPartsDeal: 2000 Outback air filter 16546AA07A",
+     "url": "https://www.subarupartsdeal.com/oem-2000-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "SubaruPartsDeal: 2004 Outback air filter 16546AA020",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S13": {
+     "title": "SubaruPartsDeal: 2004 Outback rear wiper 86542AE25A",
+     "url": "https://www.subarupartsdeal.com/oem-2004-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Air Filter 01-04 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=iwnRnTJCLW4",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "MrSubaru1387: 00-04 Subaru Outback Cabin Air Filter",
+     "url": "https://www.youtube.com/watch?v=BLMayqSYPm4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Garage science with rick and landon: how to change the windshield wipers on a 2000 subaru outback (front and back)",
+     "url": "https://www.youtube.com/watch?v=miZgUDEJNUI",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Front Brakes 02-05 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=tn9WHWxEuRY",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "RB The Mechanic: 2002 Subaru Outback Spark plugs Wire and Ignition coil Easy Simple Engine TuneUP",
+     "url": "https://www.youtube.com/watch?v=D6B8EMP2nbA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight 00-04 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=xu2Sae3BDPU",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Don Ewald: How to do an Oil Change YOURSELF (00-04 Subaru Outback)",
+     "url": "https://www.youtube.com/watch?v=dFjDynjx-dI",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "iwnRnTJCLW4",
+      "title": "How to Replace Air Filter 01-04 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 50804,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2001-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter (2.5L)",
+       "spec": "Subaru 16546AA07A",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Engine air filter (3.0L H6)",
+       "spec": "Subaru 16546AA020",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA07A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "BLMayqSYPm4",
+      "title": "00-04 Subaru Outback Cabin Air Filter",
+      "channel": "MrSubaru1387",
+      "views": 56990,
+      "duration_s": 573,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:33 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter (3.0L H6)",
+       "spec": "Subaru 72880AE080",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880AE080 cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "miZgUDEJNUI",
+      "title": "how to change the windshield wipers on a 2000 subaru outback (front and back)",
+      "channel": "Garage science with rick and landon",
+      "views": 484,
+      "duration_s": 263,
+      "upload": null,
+      "match": "title says 2000"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:23 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "22 in (550 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "20 in (500 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "15 in (375 mm)",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "ebay_q": "22 inch 20 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L)",
+       "spec": "Group 55D23L",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (3.0L H6 and larger option)",
+       "spec": "Group 75D23L",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "tn9WHWxEuRY",
+      "title": "How to Replace Front Brakes 02-05 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 116652,
+      "duration_s": 675,
+      "upload": null,
+      "match": "title says 2002-2004"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 11:15 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2000-2003",
+       "spec": "Subaru 26296AE220",
+       "src": [
+        "S9"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2004",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "D6B8EMP2nbA",
+      "title": "2002 Subaru Outback Spark plugs Wire and Ignition coil Easy Simple Engine TuneUP",
+      "channel": "RB The Mechanic",
+      "views": 15269,
+      "duration_s": 1849,
+      "upload": null,
+      "match": "title says 2002"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 30:49 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Subaru 22401AA65A (FR5AP-11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.0L H6)",
+       "spec": "Subaru 22401AA580 (NGK PLFR6A-11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA65A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "xu2Sae3BDPU",
+      "title": "How to Replace Headlight 00-04 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 280627,
+      "duration_s": 413,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:53 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H1",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "H1 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "dFjDynjx-dI",
+      "title": "How to do an Oil Change YOURSELF (00-04 Subaru Outback)",
+      "channel": "Don Ewald",
+      "views": 9355,
+      "duration_s": 745,
+      "upload": null,
+      "match": "title says 2000-2004"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:25 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0L H6)",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "cabin-air-filter",
+     "fact": "2.5L part number",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g3": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2009 Outback air filter 16546AA12A",
+     "url": "https://www.subarupartsdeal.com/oem-2009-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2009 Outback cabin filter 72880AG00A",
+     "url": "https://www.subarupartsdeal.com/oem-2009-subaru-outback-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2005 Outback wiper 86548AG02A",
+     "url": "https://www.subarupartsdeal.com/oem-2005-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2009 Outback battery 82110XA00A",
+     "url": "https://www.subarupartsdeal.com/oem-2009-subaru-outback-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2005 Outback brake pads 26296AE160",
+     "url": "https://www.subarupartsdeal.com/oem-2005-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2009 Outback brake pads 26296AG050",
+     "url": "https://www.subarupartsdeal.com/oem-2009-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2005 Outback spark plug 22401AA670",
+     "url": "https://www.subarupartsdeal.com/oem-2005-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "SubaruPartsDeal: 2005 Outback oil filter 15208AA100",
+     "url": "https://www.subarupartsdeal.com/oem-2005-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "SubaruPartsDeal: 2005 Outback oil filter 15208AA031",
+     "url": "https://www.subarupartsdeal.com/oem-2005-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "Aaron Payne: 2008 Subaru Outback air filter replacement video",
+     "url": "https://www.youtube.com/watch?v=pvpyv3e8PKA",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How To Replace Cabin Air Filter 04-09 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=cpWmETNDj5E",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Windshield Wipers 04-09 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=nW06-gPPOKw",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2005-2009 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=KDe1ZJ35gcQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2005-2009 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=3XXFTSGevBA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": ": 2005-2009 Subaru Outback Low Beam Headlight Replacement",
+     "url": "https://www.youtube.com/watch?v=OFd-WSbW_Y8",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Frosty Does It: How To OIL CHANGE Subaru Legacy Outback WAGON 4th Gen 2005-2009",
+     "url": "https://www.youtube.com/watch?v=AMkbgGiYS48",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "pvpyv3e8PKA",
+      "title": "2008 Subaru Outback air filter replacement video",
+      "channel": "Aaron Payne",
+      "views": 2955,
+      "duration_s": 226,
+      "upload": null,
+      "match": "title says 2008"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:46 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, all engines",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "cpWmETNDj5E",
+      "title": "How To Replace Cabin Air Filter 04-09 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 142234,
+      "duration_s": 455,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:35 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all engines",
+       "spec": "Subaru 72880XA00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880XA00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "nW06-gPPOKw",
+      "title": "How to Replace Windshield Wipers 04-09 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 21126,
+      "duration_s": 88,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "24 in (600 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "24 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L and 2.5XT, smaller option)",
+       "spec": "Group 55D23L",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (3.0R, or larger option on 2.5L and 2.5XT)",
+       "spec": "Group 75D23L",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23L battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "KDe1ZJ35gcQ",
+      "title": "How to Replace Front Brakes 2005-2009 Subaru Outback",
+      "channel": "TRQ",
+      "views": 17882,
+      "duration_s": 540,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:00 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2.5i)",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set (2.5XT and 3.0R)",
+       "spec": "Subaru 26296AG051",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "3XXFTSGevBA",
+      "title": "How to Replace Spark Plugs 2005-2009 Subaru Outback",
+      "channel": "TRQ",
+      "views": 65656,
+      "duration_s": 549,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:09 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5i)",
+       "spec": "Subaru 22401AA65A (FR5AP-11)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2.5XT turbo)",
+       "spec": "Subaru 22401AA670 (NGK SILFR6A)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (3.0R)",
+       "spec": "Subaru 22401AA630 (NGK ILFR6B)",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA65A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "OFd-WSbW_Y8",
+      "title": "2005-2009 Subaru Outback Low Beam Headlight Replacement",
+      "channel": "",
+      "views": 0,
+      "duration_s": 617,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 10:17 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "AMkbgGiYS48",
+      "title": "How To OIL CHANGE Subaru Legacy Outback WAGON 4th Gen 2005-2009",
+      "channel": "Frosty Does It",
+      "views": 15859,
+      "duration_s": 754,
+      "upload": null,
+      "match": "title says 2005-2009"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 12:34 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L and 2.5XT)",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Oil filter (3.0R)",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 14,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g4": {
+   "years": [
+    2010,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2010 Outback air filter 16546AA12A",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2010 Outback cabin filter 72880AJ00A",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2010 Outback wiper 86542AJ010",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2010 Outback battery 82110AJ10A",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2010 Outback brake pads 26296AE160",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2014 Outback brake pads 26296AJ010",
+     "url": "https://www.subarupartsdeal.com/oem-2014-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2010 Outback spark plug 22401AA750",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "SubaruPartsDeal: 2014 Outback spark plug 22401AA781",
+     "url": "https://www.subarupartsdeal.com/oem-2014-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S10": {
+     "title": "SubaruPartsDeal: 2010 Outback oil filter 15208AA031",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S11": {
+     "title": "SubaruPartsDeal: 2014 Outback oil filter 15208AA15A",
+     "url": "https://www.subarupartsdeal.com/oem-2014-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S12": {
+     "title": "SubaruPartsDeal: 2010 Outback wiper 86542XA09A",
+     "url": "https://www.subarupartsdeal.com/oem-2010-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 10-14 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=xrfpF3TeAeo",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Cabin Air Filter 10-14 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=zxFTss5_w20",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Matt's Garage & Misc. DIY: How to Replace Wiper Blades | 2010-2014 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=AplA2STKVBg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Subaru Outback (2009-2014)",
+     "url": "https://www.youtube.com/watch?v=VNFGdB4KqKY",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2010-2014 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=My3OaPhwIGQ",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2010-2014 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=vtiTVqzOC9A",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Headlight Bulbs 10-14 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=Ckpr7iKIAro",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "TRQ: How to Change Oil 2010-2014 Subaru Outback (2.5L H4)",
+     "url": "https://www.youtube.com/watch?v=zk5bW5NUY-c",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "xrfpF3TeAeo",
+      "title": "How to Replace Engine Air Filter 10-14 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 24832,
+      "duration_s": 173,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:53 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, all engines",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "zxFTss5_w20",
+      "title": "How to Replace Cabin Air Filter 10-14 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 17365,
+      "duration_s": 163,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:43 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all engines",
+       "spec": "Subaru 72880AJ00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880AJ00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "AplA2STKVBg",
+      "title": "How to Replace Wiper Blades | 2010-2014 Subaru Outback",
+      "channel": "Matt's Garage & Misc. DIY",
+      "views": 75994,
+      "duration_s": 208,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:28 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "19 in (475 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 19 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "VNFGdB4KqKY",
+      "title": "How to [EASILY] Replace the Battery - Subaru Outback (2009-2014)",
+      "channel": "Virar Automotive",
+      "views": 5635,
+      "duration_s": 258,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:18 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery, all engines",
+       "spec": "Group 75D23R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "75D23R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "My3OaPhwIGQ",
+      "title": "How to Replace Front Brakes 2010-2014 Subaru Outback",
+      "channel": "TRQ",
+      "views": 47631,
+      "duration_s": 587,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set (2.5L, 2010-2012)",
+       "spec": "Subaru 26296FG010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set (3.6R, 2010-2012)",
+       "spec": "Subaru 26296XA010",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set (2013-2014, all engines)",
+       "spec": "Subaru 26296AJ010",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "vtiTVqzOC9A",
+      "title": "How to Replace Spark Plugs 2010-2014 Subaru Outback",
+      "channel": "TRQ",
+      "views": 58341,
+      "duration_s": 204,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:24 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L, 2010-2012)",
+       "spec": "Subaru 22401AA731 (SIFR6A11)",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Spark plug (2.5L, 2013-2014)",
+       "spec": "Subaru 22401AA781 (SILZKAR7B11)",
+       "src": [
+        "S8"
+       ]
+      },
+      {
+       "p": "Spark plug (3.6L)",
+       "spec": "Subaru 22401AA751 (SILFR6C11)",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA731 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "Ckpr7iKIAro",
+      "title": "How to Replace Headlight Bulbs 10-14 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 47617,
+      "duration_s": 370,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 6:10 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "zk5bW5NUY-c",
+      "title": "How to Change Oil 2010-2014 Subaru Outback (2.5L H4)",
+      "channel": "TRQ",
+      "views": 32202,
+      "duration_s": 227,
+      "upload": null,
+      "match": "title says 2010-2014"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 3:47 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L, 2010-2012)",
+       "spec": "Subaru 15208AA100",
+       "src": [
+        "S10"
+       ]
+      },
+      {
+       "p": "Oil filter (2.5L, 2013-2014)",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S11"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA100 oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "headlight-bulbs",
+     "fact": "low beam bulb type",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 3
+   }
+  },
+  "g5": {
+   "years": [
+    2015,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2015 Outback air filter 16546AA12A",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2015 Outback cabin filter 72880AL00A",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2015 Outback wiper 86542AL03A",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S4": {
+     "title": "SubaruPartsDeal: 2015 Outback battery 82110AJ10A",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-car_batteries.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2015 Outback brake pads 26296VA000",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2015 Outback spark plug 22401AA781",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2015 Outback oil filter 15208AA15A",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S8": {
+     "title": "SubaruPartsDeal: 2015 Outback oil filter 15208AA031",
+     "url": "https://www.subarupartsdeal.com/oem-2015-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoFiles: Subaru Outback bulb size",
+     "url": "https://www.autofiles.com/bulb-size/subaru/outback/",
+     "kind": "reference"
+    },
+    "S10": {
+     "title": "SubaruPartsDeal: 2019 Outback brake pads 26296SG000",
+     "url": "https://www.subarupartsdeal.com/oem-2019-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "V1": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Engine Air Filter 15-19 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=VfB1HiULP94",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "TRQ: How to Replace Cabin Air Filter 2015-2019 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=N1wpLM3iGTI",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "TRQ: How to Replace Wiper Blades 2015-2019 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=obBsXLb2gHM",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "1A Auto: Repair Tips & Secrets Only Mechanics Know: How to Replace Battery 15-19 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=LumGGw42c6Y",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "TRQ: How to Replace Front Brakes 2015-2019 Subaru Outback",
+     "url": "https://www.youtube.com/watch?v=UHYyMDTodqk",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "TRQ: How to Replace Spark Plugs 2015-2019 Subaru Outback 2.5L H4",
+     "url": "https://www.youtube.com/watch?v=DMHkph8pXPA",
+     "kind": "video"
+    },
+    "V7": {
+     "title": "repairED: How to change headlight bulb in Subaru Outback 2015-2018",
+     "url": "https://www.youtube.com/watch?v=nmmnti7CknA",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "The DIY Guide: How To Change Oil in 2015 to 2019 Subaru Outback | The DIY Guide | Ep 164",
+     "url": "https://www.youtube.com/watch?v=NLWKrPzuaHk",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "VfB1HiULP94",
+      "title": "How to Replace Engine Air Filter 15-19 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 119370,
+      "duration_s": 119,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:59 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, all engines",
+       "spec": "Subaru 16546AA12A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA12A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "N1wpLM3iGTI",
+      "title": "How to Replace Cabin Air Filter 2015-2019 Subaru Outback",
+      "channel": "TRQ",
+      "views": 21802,
+      "duration_s": 277,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:37 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, all engines",
+       "spec": "Subaru 72880AL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880AL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "obBsXLb2gHM",
+      "title": "How to Replace Wiper Blades 2015-2019 Subaru Outback",
+      "channel": "TRQ",
+      "views": 20525,
+      "duration_s": 86,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:26 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "17 in (425 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "14 in (350 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 17 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "LumGGw42c6Y",
+      "title": "How to Replace Battery 15-19 Subaru Outback",
+      "channel": "1A Auto: Repair Tips & Secrets Only Mechanics Know",
+      "views": 135613,
+      "duration_s": 588,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 9:48 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Battery (2.5L base)",
+       "spec": "Group 55D23R",
+       "src": [
+        "S4"
+       ]
+      },
+      {
+       "p": "Battery (most trims and 3.6L)",
+       "spec": "Group 75D23R",
+       "src": [
+        "S4"
+       ]
+      }
+     ],
+     "ebay_q": "55D23R battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "UHYyMDTodqk",
+      "title": "How to Replace Front Brakes 2015-2019 Subaru Outback",
+      "channel": "TRQ",
+      "views": 46419,
+      "duration_s": 1005,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 16:45 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set, 2015",
+       "spec": "Subaru 26296VA000",
+       "src": [
+        "S5"
+       ]
+      },
+      {
+       "p": "Front brake pad set, 2019",
+       "spec": "Subaru 26296SG000",
+       "src": [
+        "S10"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "DMHkph8pXPA",
+      "title": "How to Replace Spark Plugs 2015-2019 Subaru Outback 2.5L H4",
+      "channel": "TRQ",
+      "views": 43167,
+      "duration_s": 809,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 13:29 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Subaru 22401AA781 (SILZKAR7B11)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (3.6L)",
+       "spec": "Subaru 22401AA751 (SILFR6C11)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA781 spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": {
+      "id": "nmmnti7CknA",
+      "title": "How to change headlight bulb in Subaru Outback 2015-2018",
+      "channel": "repairED",
+      "views": 87524,
+      "duration_s": 84,
+      "upload": null,
+      "match": "title says 2015-2018"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:24 video (V7)",
+     "risk": {
+      "level": "low",
+      "what": "Touching the glass of a new halogen bulb, or breaking a clip behind the light",
+      "how_bad": "Skin oil makes the bulb burn out early; a broken clip costs a few dollars",
+      "src": [
+       "V7"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V7"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb",
+       "spec": "H11",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": null
+    },
+    "oil-filter": {
+     "video": {
+      "id": "NLWKrPzuaHk",
+      "title": "How To Change Oil in 2015 to 2019 Subaru Outback | The DIY Guide | Ep 164",
+      "channel": "The DIY Guide",
+      "views": 41574,
+      "duration_s": 441,
+      "upload": null,
+      "match": "title says 2015-2019"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 7:21 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter (2.5L)",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      },
+      {
+       "p": "Oil filter (3.6L)",
+       "spec": "Subaru 15208AA031",
+       "src": [
+        "S8"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [],
+   "review": {
+    "score": 8,
+    "checked": 13,
+    "removed": 0,
+    "fixed": 1
+   }
+  },
+  "g6": {
+   "years": [
+    2020,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "SubaruPartsDeal: 2020 Outback air filter 16546AA16A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S2": {
+     "title": "SubaruPartsDeal: 2020 Outback cabin filter 72880FL00A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-cabin_air_filter.html",
+     "kind": "parts_maker"
+    },
+    "S3": {
+     "title": "SubaruPartsDeal: 2020 Outback wiper 86542AN03A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-wiper_blade.html",
+     "kind": "parts_maker"
+    },
+    "S5": {
+     "title": "SubaruPartsDeal: 2020 Outback brake pads 26296AN04A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-brake_pad_set.html",
+     "kind": "parts_maker"
+    },
+    "S6": {
+     "title": "SubaruPartsDeal: 2020 Outback spark plug 22401AA95A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-spark_plug.html",
+     "kind": "parts_maker"
+    },
+    "S7": {
+     "title": "SubaruPartsDeal: 2020 Outback oil filter 15208AA15A",
+     "url": "https://www.subarupartsdeal.com/oem-2020-subaru-outback-oil_filter.html",
+     "kind": "parts_maker"
+    },
+    "S9": {
+     "title": "AutoFiles: Subaru Outback bulb size",
+     "url": "https://www.autofiles.com/bulb-size/subaru/outback/",
+     "kind": "reference"
+    },
+    "V1": {
+     "title": ": How to Replace Engine Air Filter - Subaru Outback (2020-2025)",
+     "url": "https://www.youtube.com/watch?v=hKTtgba17Pk",
+     "kind": "video"
+    },
+    "V2": {
+     "title": "LouBar’s Garage : How to Change Cabin Air Filter on 2020-2024 Subaru Outback | Easy DIY Guide #SubaruOutback #CarTips",
+     "url": "https://www.youtube.com/watch?v=XEvu3dIYqn4",
+     "kind": "video"
+    },
+    "V3": {
+     "title": "Automotive Anonymous : How To Change Your 2020-2025 Subaru Outback’s Wiper Blades | and other Subaru’s.",
+     "url": "https://www.youtube.com/watch?v=dUTGEUGXgdg",
+     "kind": "video"
+    },
+    "V4": {
+     "title": "Virar Automotive: How to [EASILY] Replace the Battery - Subaru Outback (2020-2025)",
+     "url": "https://www.youtube.com/watch?v=ZCDfMKyUqsg",
+     "kind": "video"
+    },
+    "V5": {
+     "title": "SometimesBuilds: 🚗 2020 Subaru Outback Limited | Brake Refresh! Swapping Rotors & Refreshing the Brakes 🔧",
+     "url": "https://www.youtube.com/watch?v=nQ9uzosWPVc",
+     "kind": "video"
+    },
+    "V6": {
+     "title": "Fish by Shane: Subaru Outback 2020 Spark Plugs Replacement",
+     "url": "https://www.youtube.com/watch?v=7kfWmZ6R6sg",
+     "kind": "video"
+    },
+    "V8": {
+     "title": "Burnt OnBothEnds: 2020+ Subaru Outback Oil Change",
+     "url": "https://www.youtube.com/watch?v=ZuE0Y5Td2QQ",
+     "kind": "video"
+    }
+   },
+   "jobs": {
+    "engine-air-filter": {
+     "video": {
+      "id": "hKTtgba17Pk",
+      "title": "How to Replace Engine Air Filter - Subaru Outback (2020-2025)",
+      "channel": "",
+      "views": 0,
+      "duration_s": 152,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 2:32 video (V1)",
+     "risk": {
+      "level": "low",
+      "what": "Filter seated crooked or the airbox lid not clipped shut",
+      "how_bad": "Dirty air gets past the filter; reopen it and reseat the filter",
+      "src": [
+       "V1"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none: most airbox lids use clips (some need a screwdriver or socket)",
+       "src": [
+        "V1"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Engine air filter, both engines",
+       "spec": "Subaru 16546AA16A",
+       "src": [
+        "S1"
+       ]
+      }
+     ],
+     "ebay_q": "16546AA16A engine air filter",
+     "skip_if": "If an airbox clip or screw breaks, a shop can fix the box; the swap itself never needs one.",
+     "note": null
+    },
+    "cabin-air-filter": {
+     "video": {
+      "id": "XEvu3dIYqn4",
+      "title": "How to Change Cabin Air Filter on 2020-2024 Subaru Outback | Easy DIY Guide #SubaruOutback #CarTips",
+      "channel": "LouBar’s Garage ",
+      "views": 27699,
+      "duration_s": 304,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      15
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 5:04 video (V2)",
+     "risk": {
+      "level": "low",
+      "what": "Filter in with the airflow arrow the wrong way, or the glovebox forced past its stops",
+      "how_bad": "Weaker airflow or a broken glovebox stop; flip the filter and go easy on the stops",
+      "src": [
+       "V2"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Usually none (a screwdriver or trim tool on some cars)",
+       "src": [
+        "V2"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Cabin air filter, both engines",
+       "spec": "Subaru 72880FL00A",
+       "src": [
+        "S2"
+       ]
+      }
+     ],
+     "ebay_q": "72880FL00A cabin air filter",
+     "skip_if": "If the filter housing won't open without force, stop and rewatch the video; it never needs a shop.",
+     "note": null
+    },
+    "wiper-blades": {
+     "video": {
+      "id": "dUTGEUGXgdg",
+      "title": "How To Change Your 2020-2025 Subaru Outback’s Wiper Blades | and other Subaru’s.",
+      "channel": "Automotive Anonymous ",
+      "views": 71270,
+      "duration_s": 252,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 1,
+     "minutes": [
+      5,
+      10
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:12 video (V3)",
+     "risk": {
+      "level": "low",
+      "what": "Letting the bare wiper arm snap back onto the glass",
+      "how_bad": "It can crack the windshield; hold the arm or lay a towel on the glass",
+      "src": [
+       "V3"
+      ]
+     },
+     "tools": [
+      {
+       "t": "No tools",
+       "src": [
+        "V3"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Wiper blade, driver",
+       "spec": "26 in (650 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, passenger",
+       "spec": "18 in (450 mm)",
+       "src": [
+        "S3"
+       ]
+      },
+      {
+       "p": "Wiper blade, rear",
+       "spec": "16 in (400 mm)",
+       "src": [
+        "S3"
+       ]
+      }
+     ],
+     "ebay_q": "26 inch 18 inch wiper blades",
+     "skip_if": "Never needed: this is the easiest job on the car.",
+     "note": null
+    },
+    "battery": {
+     "video": {
+      "id": "ZCDfMKyUqsg",
+      "title": "How to [EASILY] Replace the Battery - Subaru Outback (2020-2025)",
+      "channel": "Virar Automotive",
+      "views": 7470,
+      "duration_s": 246,
+      "upload": null,
+      "match": "title says 2020-2024"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      15,
+      30
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 4:06 video (V4)",
+     "risk": {
+      "level": "medium",
+      "what": "A tool touching both terminals, or the cables on the wrong posts",
+      "how_bad": "Sparks, blown fuses or burnt cables; take the negative off first and put it back last",
+      "src": [
+       "V4"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Wrench or socket for the terminal clamps and hold-down",
+       "src": [
+        "V4"
+       ]
+      },
+      {
+       "t": "Gloves and safety glasses",
+       "src": [
+        "V4"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [],
+     "ebay_q": "battery",
+     "skip_if": "If the terminals are badly corroded, the battery sits under a seat or deep in the engine bay, or the car needs the new battery registered by a scan tool, let a shop do it.",
+     "note": null
+    },
+    "brake-pads": {
+     "video": {
+      "id": "nQ9uzosWPVc",
+      "title": "🚗 2020 Subaru Outback Limited | Brake Refresh! Swapping Rotors & Refreshing the Brakes 🔧",
+      "channel": "SometimesBuilds",
+      "views": 22671,
+      "duration_s": 1127,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      60,
+      120
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 18:47 video (V5)",
+     "risk": {
+      "level": "high",
+      "what": "A caliper bolt or wheel nut not tightened, or grease on the pad face",
+      "how_bad": "Brakes can fail or a wheel can come loose; torque every bolt and pump the pedal before you drive",
+      "src": [
+       "V5"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Floor jack, jack stands and wheel chocks",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Lug wrench and sockets for the caliper bolts",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Torque wrench",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Caliper piston tool or a large C-clamp",
+       "src": [
+        "V5"
+       ]
+      },
+      {
+       "t": "Brake cleaner and brake grease",
+       "src": [
+        "V5"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Front brake pad set",
+       "spec": "Subaru 26296AN04A",
+       "src": [
+        "S5"
+       ]
+      }
+     ],
+     "ebay_q": "front brake pads",
+     "skip_if": "If it's your first brake job, the rotors are grooved, or a bolt is seized, let a shop do it.",
+     "note": null
+    },
+    "spark-plugs": {
+     "video": {
+      "id": "7kfWmZ6R6sg",
+      "title": "Subaru Outback 2020 Spark Plugs Replacement",
+      "channel": "Fish by Shane",
+      "views": 34498,
+      "duration_s": 890,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 3,
+     "minutes": [
+      45,
+      90
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 14:50 video (V6)",
+     "risk": {
+      "level": "medium",
+      "what": "Cross-threading a plug or over-tightening it",
+      "how_bad": "A stripped thread in the cylinder head is a costly repair; start every plug by hand",
+      "src": [
+       "V6"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Spark plug socket and extensions",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Socket for the coil or plug-wire bolts",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Ratchet and torque wrench",
+       "src": [
+        "V6"
+       ]
+      },
+      {
+       "t": "Dielectric grease for the coil boots",
+       "src": [
+        "V6"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Spark plug (2.5L)",
+       "spec": "Subaru 22401AA95A (DILKAR7Q8)",
+       "src": [
+        "S6"
+       ]
+      },
+      {
+       "p": "Spark plug (2.4L turbo)",
+       "spec": "Subaru 22401AA92A (SILKFR8A6)",
+       "src": [
+        "S6"
+       ]
+      }
+     ],
+     "ebay_q": "22401AA95A spark plugs",
+     "skip_if": "If the plugs haven't been changed in 100K+ miles, a plug won't turn easily, or the back plugs sit under the intake (many V6s), let a shop do it.",
+     "note": null
+    },
+    "headlight-bulbs": {
+     "video": null,
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      10,
+      30
+     ],
+     "basis": "Our usual rating for this job on most cars; no matched video for this generation yet",
+     "risk": {},
+     "tools": [],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Low beam bulb (2020-2022, halogen trims)",
+       "spec": "H11",
+       "src": [
+        "S9"
+       ]
+      }
+     ],
+     "ebay_q": "H11 headlight bulb",
+     "skip_if": "If the car has HID or sealed LED headlights, or the bumper has to come off, let a shop do it.",
+     "note": "Some trims have sealed LED lights with no replaceable bulb."
+    },
+    "oil-filter": {
+     "video": {
+      "id": "ZuE0Y5Td2QQ",
+      "title": "2020+ Subaru Outback Oil Change",
+      "channel": "Burnt OnBothEnds",
+      "views": 127667,
+      "duration_s": 106,
+      "upload": null,
+      "match": "title says 2020"
+     },
+     "video_note": null,
+     "difficulty": 2,
+     "minutes": [
+      30,
+      60
+     ],
+     "basis": "Our usual rating for this job (the same job on 20 reviewed models), checked against the 1:46 video (V8)",
+     "risk": {
+      "level": "medium",
+      "what": "Wrong oil amount, a loose drain plug, or the old filter gasket stuck on (a double gasket)",
+      "how_bad": "An oil leak or engine damage; check the dipstick and look for drips after a short run",
+      "src": [
+       "V8"
+      ]
+     },
+     "tools": [
+      {
+       "t": "Socket or wrench for the drain plug",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Oil filter wrench",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Drain pan, funnel and gloves",
+       "src": [
+        "V8"
+       ]
+      },
+      {
+       "t": "Ramps, or a jack and jack stands, if you can't reach the plug",
+       "src": [
+        "V8"
+       ]
+      }
+     ],
+     "torque": [],
+     "parts": [
+      {
+       "p": "Oil filter, both engines",
+       "spec": "Subaru 15208AA21A",
+       "src": [
+        "S7"
+       ]
+      }
+     ],
+     "ebay_q": "15208AA21A oil filter",
+     "skip_if": "If the drain plug is stripped or won't turn, or you can't raise the car safely, a quick-lube shop is fine.",
+     "note": null
+    }
+   },
+   "dropped": [
+    {
+     "job": "battery",
+     "fact": "group size",
+     "why": "no source found"
+    }
+   ],
+   "review": {
+    "score": 8,
+    "checked": 10,
+    "removed": 0,
+    "fixed": 0
+   }
+  }
+ },
+ "made": "2026-12-02",
+ "diy_by": "diy-rollout-1202: code prep (videos, dealer parts, eBay words) + 1 Sonnet builder + 1 Sonnet reviewer per model"
+}

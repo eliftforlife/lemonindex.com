@@ -594,6 +594,9 @@ def _g4_insert(doc, gkey, html_, after=None):
 def _g4_model(fid, doc):
     if 'class="mr-who"' not in doc: return doc
     f = FY[fid]; car = SNM(f); short = car.split(' ', 1)[1] if ' ' in car else car
+    if not _g4_gens(fid):   # 12-02 DIY rollout: a guides4 file with only "diy" (no generation research) adds just the "Do it yourself" row
+        own = _g4_sec_diy_pick(fid, short, None)
+        return _g4_insert(doc, 'own', own, after='problems').replace('</head>', _G4_CSS + _G4_JS + '</head>', 1) if own else doc
     py = popular_year(f)
     if not _g4_pe(fid, py): py = max(y for y in _g4_yv(fid) if _g4_pe(fid, y))
     fo = _g4_at(fid, py)
@@ -935,5 +938,5 @@ def _g4_negotiate_page(fids=('honda-accord',)):
 def G4_PAGES():
     if not G4: return
     _g4_state_page()
-    _g4_negotiate_page(tuple(sorted(G4, key=lambda m: (m != 'honda-accord', m))))
-    print(f'groups4 ({len(G4)} model(s) with data; /guides/negotiate/ + /guides/state-fees/ (noindex)')
+    _g4_negotiate_page(tuple(sorted((m for m in G4 if _g4_gens(m)), key=lambda m: (m != 'honda-accord', m))))   # 12-02: DIY-only models (no generation research) stay off the guide
+    print(f'groups4 ({len(G4)} model(s) with data, {sum(1 for m in G4 if not _g4_gens(m))} DIY-only; /guides/negotiate/ + /guides/state-fees/ (noindex)')
