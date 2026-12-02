@@ -219,3 +219,56 @@ a.mr-r:hover { background: #fafafa; }
 /* ---- "What this means" (i) in the score sheet: a 44 px tap area around the 20 px dot (phones kept missing it) */
 .ls-ii > summary { position: relative; }
 .ls-ii > summary::after { content: ""; position: absolute; inset: -12px; }
+
+/* 12-01 (Elijah): the rows inside each "What brings you here?" group are big cards like "Everything about": title + one line on the left, a picture on the right */
+.mr-gp .mr-sc { min-height: 112px; padding: 0 0 0 20px; border-radius: 22px; gap: 10px; box-sizing: border-box; }
+.mr-gp .mr-sc > span { flex: 1; min-width: 0; padding: 16px 0; }
+.mr-gp .mr-sc > span > b { font-size: 21px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.mr-gp .mr-sc > span > small { margin-top: 5px; font-size: 13.5px; }
+.mr-gp .mr-sc > i { display: none; }
+.mr-gp .mr-sc::after { content: ""; flex: none; align-self: stretch; width: 0; }
+.mr-gp details.g4[open] > summary.mr-sc { border-radius: 22px 22px 0 0; }
+.mr-gp a.mr-sc[data-mr="buy:checklist"]::after, .mr-gp details[data-mr="buy:checklist"] > summary.mr-sc::after { background-image: url(/assets/icons/checklist.webp); }
+.mr-gp a.mr-sc[data-mr="buy:years"]::after, .mr-gp details[data-mr="buy:years"] > summary.mr-sc::after { background-image: url(/assets/icons/chart.webp); }
+.mr-gp a.mr-sc[data-mr="buy:afford"]::after, .mr-gp details[data-mr="buy:afford"] > summary.mr-sc::after { background-image: url(/assets/icons/wallet.webp); }
+.mr-gp a.mr-sc[data-mr="buy:cost"]::after, .mr-gp details[data-mr="buy:cost"] > summary.mr-sc::after { background-image: url(/assets/icons/cash.webp); }
+.mr-gp a.mr-sc[data-mr="buy:price"]::after, .mr-gp details[data-mr="buy:price"] > summary.mr-sc::after { background-image: url(/assets/icons/cartag.webp); }
+.mr-gp a.mr-sc[data-mr="buy:trims"]::after, .mr-gp details[data-mr="buy:trims"] > summary.mr-sc::after { background-image: url(/assets/icons/trims.webp); }
+.mr-gp a.mr-sc[data-mr="buy:fit"]::after, .mr-gp details[data-mr="buy:fit"] > summary.mr-sc::after { background-image: url(/assets/icons/fit.webp); }
+.mr-gp a.mr-sc[data-mr="buy:insurance"]::after, .mr-gp details[data-mr="buy:insurance"] > summary.mr-sc::after { background-image: url(/assets/icons/insurance.webp); }
+.mr-gp a.mr-sc[data-mr="buy:loans"]::after, .mr-gp details[data-mr="buy:loans"] > summary.mr-sc::after { background-image: url(/assets/icons/loans.webp); }
+.mr-gp a.mr-sc[data-mr="buy:budget"]::after, .mr-gp details[data-mr="buy:budget"] > summary.mr-sc::after { background-image: url(/assets/icons/budget.webp); }
+.mr-gp a.mr-sc[data-mr="buy:negotiate"]::after, .mr-gp details[data-mr="buy:negotiate"] > summary.mr-sc::after { background-image: url(/assets/icons/negotiate.webp); }
+.mr-gp a.mr-sc[data-mr="buy:state"]::after, .mr-gp details[data-mr="buy:state"] > summary.mr-sc::after { background-image: url(/assets/icons/state.webp); }
+.mr-gp a.mr-sc[data-mr="own:recalls"]::after, .mr-gp details[data-mr="own:recalls"] > summary.mr-sc::after { background-image: url(/assets/icons/warning.webp); }
+.mr-gp a.mr-sc[data-mr="own:alerts"]::after, .mr-gp details[data-mr="own:alerts"] > summary.mr-sc::after { background-image: url(/assets/icons/bell.webp); }
+.mr-gp a.mr-sc[data-mr="own:problems"]::after, .mr-gp details[data-mr="own:problems"] > summary.mr-sc::after { background-image: url(/assets/icons/wrench.webp); }
+.mr-gp a.mr-sc[data-mr="own:running"]::after, .mr-gp details[data-mr="own:running"] > summary.mr-sc::after { background-image: url(/assets/icons/fuel.webp); }
+.mr-gp a.mr-sc[data-mr="own:maint"]::after, .mr-gp details[data-mr="own:maint"] > summary.mr-sc::after { background-image: url(/assets/icons/calendar.webp); }
+.mr-gp a.mr-sc[data-mr="own:diy"]::after, .mr-gp details[data-mr="own:diy"] > summary.mr-sc::after { background-image: url(/assets/icons/diy.webp); }
+.mr-gp a.mr-sc[data-mr="own:keep"]::after, .mr-gp details[data-mr="own:keep"] > summary.mr-sc::after { background-image: url(/assets/icons/keep.webp); }
+.mr-gp a.mr-sc[data-mr="own:engines"]::after, .mr-gp details[data-mr="own:engines"] > summary.mr-sc::after { background-image: url(/assets/icons/engine.webp); }
+.mr-gp a.mr-sc[data-mr="own:cel"]::after, .mr-gp details[data-mr="own:cel"] > summary.mr-sc::after { background-image: url(/assets/icons/cel.webp); }
+.mr-gp a.mr-sc[data-mr="own:vin"]::after, .mr-gp details[data-mr="own:vin"] > summary.mr-sc::after { background-image: url(/assets/icons/search.webp); }
+.mr-gp a.mr-sc[data-mr="own:opinion"]::after, .mr-gp details[data-mr="own:opinion"] > summary.mr-sc::after { background-image: url(/assets/icons/opinion.webp); }
+.mr-gp a.mr-sc[data-mr="sell:value"]::after, .mr-gp details[data-mr="sell:value"] > summary.mr-sc::after { background-image: url(/assets/icons/tag.webp); }
+.mr-gp a.mr-sc[data-mr="sell:prices"]::after, .mr-gp details[data-mr="sell:prices"] > summary.mr-sc::after { background-image: url(/assets/icons/chart.webp); }
+.mr-gp a.mr-sc[data-mr="sell:recalls"]::after, .mr-gp details[data-mr="sell:recalls"] > summary.mr-sc::after { background-image: url(/assets/icons/warning.webp); }
+.mr-gp a.mr-sc[data-mr="sell:paperwork"]::after, .mr-gp details[data-mr="sell:paperwork"] > summary.mr-sc::after { background-image: url(/assets/icons/paperwork.webp); }
+.mr-gp a.mr-sc[data-mr="sell:points"]::after, .mr-gp details[data-mr="sell:points"] > summary.mr-sc::after { background-image: url(/assets/icons/points.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:compare"]::after, .mr-gp details[data-mr="cmp:compare"] > summary.mr-sc::after { background-image: url(/assets/icons/scale.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:years"]::after, .mr-gp details[data-mr="cmp:years"] > summary.mr-sc::after { background-image: url(/assets/icons/calendar.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:rankings"]::after, .mr-gp details[data-mr="cmp:rankings"] > summary.mr-sc::after { background-image: url(/assets/icons/rankings.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:youtube"]::after, .mr-gp details[data-mr="cmp:youtube"] > summary.mr-sc::after { background-image: url(/assets/icons/youtube.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:vote"]::after, .mr-gp details[data-mr="cmp:vote"] > summary.mr-sc::after { background-image: url(/assets/icons/vote.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:gens"]::after, .mr-gp details[data-mr="cmp:gens"] > summary.mr-sc::after { background-image: url(/assets/icons/gens.webp); }
+.mr-gp a.mr-sc[data-mr="cmp:rivals-value"]::after, .mr-gp details[data-mr="cmp:rivals-value"] > summary.mr-sc::after { background-image: url(/assets/icons/chart.webp); }
+.mr-gp a.mr-sc[data-mr="buy:checklist"]::after, .mr-gp details[data-mr="buy:checklist"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:years"]::after, .mr-gp details[data-mr="buy:years"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:afford"]::after, .mr-gp details[data-mr="buy:afford"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:cost"]::after, .mr-gp details[data-mr="buy:cost"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:price"]::after, .mr-gp details[data-mr="buy:price"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:trims"]::after, .mr-gp details[data-mr="buy:trims"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:fit"]::after, .mr-gp details[data-mr="buy:fit"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:insurance"]::after, .mr-gp details[data-mr="buy:insurance"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:loans"]::after, .mr-gp details[data-mr="buy:loans"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:budget"]::after, .mr-gp details[data-mr="buy:budget"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:negotiate"]::after, .mr-gp details[data-mr="buy:negotiate"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="buy:state"]::after, .mr-gp details[data-mr="buy:state"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:recalls"]::after, .mr-gp details[data-mr="own:recalls"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:alerts"]::after, .mr-gp details[data-mr="own:alerts"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:problems"]::after, .mr-gp details[data-mr="own:problems"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:running"]::after, .mr-gp details[data-mr="own:running"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:maint"]::after, .mr-gp details[data-mr="own:maint"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:diy"]::after, .mr-gp details[data-mr="own:diy"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:keep"]::after, .mr-gp details[data-mr="own:keep"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:engines"]::after, .mr-gp details[data-mr="own:engines"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:cel"]::after, .mr-gp details[data-mr="own:cel"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:vin"]::after, .mr-gp details[data-mr="own:vin"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="own:opinion"]::after, .mr-gp details[data-mr="own:opinion"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="sell:value"]::after, .mr-gp details[data-mr="sell:value"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="sell:prices"]::after, .mr-gp details[data-mr="sell:prices"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="sell:recalls"]::after, .mr-gp details[data-mr="sell:recalls"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="sell:paperwork"]::after, .mr-gp details[data-mr="sell:paperwork"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="sell:points"]::after, .mr-gp details[data-mr="sell:points"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:compare"]::after, .mr-gp details[data-mr="cmp:compare"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:years"]::after, .mr-gp details[data-mr="cmp:years"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:rankings"]::after, .mr-gp details[data-mr="cmp:rankings"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:youtube"]::after, .mr-gp details[data-mr="cmp:youtube"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:vote"]::after, .mr-gp details[data-mr="cmp:vote"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:gens"]::after, .mr-gp details[data-mr="cmp:gens"] > summary.mr-sc::after, .mr-gp a.mr-sc[data-mr="cmp:rivals-value"]::after, .mr-gp details[data-mr="cmp:rivals-value"] > summary.mr-sc::after { width: 38%; max-width: 150px; min-height: 112px; background-position: center; background-repeat: no-repeat; background-size: auto 96px; }
+@media (max-width: 380px) { .mr-gp .mr-sc > span > b { font-size: 19px; } }
+.mr-gp details[data-mr="sell:value"] > summary.mr-sc::after { background-image: url(/assets/icons/cash.webp); }
+@media (min-width: 760px) {
+  .mr-gp:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; align-items: start; }
+  .mr-gp > * { grid-column: 1 / -1; }
+  .mr-gp > .mr-back { justify-self: start; }
+  .mr-gp > a.mr-sc, .mr-gp > details.g4:not([open]) { grid-column: auto; }
+}
