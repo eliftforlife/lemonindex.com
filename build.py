@@ -1997,6 +1997,7 @@ def _ebp_info(fid, y):
     short = car[len(mk):].strip() if car.startswith(mk + ' ') else (car.split(' ', 1)[1] if ' ' in car else car)
     return car, short, extra(fid, y), ((TOPF.get(fid) or {}).get(str(y)) or {}).get('top') or []
 PARTS_HOOK = EBP.PARTS_HOOK_MAKE(_ebp_info, lambda fid: fid in FY)
+import moto_parts as MPT; PARTS_HOOK = MPT.wrap(PARTS_HOOK)   # 12-02 motorcycle quick parts: 'Parts for your <bike>' card on /motorcycles/<slug>/ (moto_parts.py, data/moto_parts.json)
 # car loan rates table (moved up 12-01 for groups4.py; the /car-loan-rates/ page below uses it). Experian State of the Automotive Finance Market, Q2 2026 (VantageScore 4.0).
 LOAN = {'as_of': 'Q2 2026', 'tiers': [
     {'name': 'Super prime', 'range': '781–850', 'new': 4.41, 'used': 6.29, 'pay_new': 741, 'pay_used': 534},
