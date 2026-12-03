@@ -104,6 +104,7 @@ MO = _load('data/moto.json') if os.path.exists('data/moto.json') else []
 # data/moto_avoid.json (data_moto_avoid.py): the "years to avoid" block for the 10 bikes in the first @lemonindexmotorcycles videos, with the videos' numbers.
 MB = _load('data/moto_bikes.json') if os.path.exists('data/moto_bikes.json') else []
 MAV = _load('data/moto_avoid.json') if os.path.exists('data/moto_avoid.json') else {}
+MYI = _load('data/moto_year_issues.json') if os.path.exists('data/moto_year_issues.json') else {}   # 12-02: per-model-year issues for a family page (data_moto_year_issues.py)
 exec(open('moto_recalls.py', encoding='utf-8').read())   # 11-20 QA: one row per recall, junk rows out, each recall only on the bike it names
 _MSALL = _load('data/moto_soon.json') if os.path.exists('data/moto_soon.json') else []
 _MSI = {s['slug']: s for s in _MSALL}
@@ -205,6 +206,27 @@ def mav_auto(b):
             f'<div class="mav-ys">{cards}</div>{after}{best}'
             '<p class="yc-cap">What each year&#39;s complaints describe comes from reading their text. These are counts, not rates: there are no sales figures per motorcycle model year. '
             'A complaint is not proof of a defect.</p></section>')
+def myi_block(slug):
+    """12-02 (a visitor on the R6 page: "tell us what the issues are for each year"): one card per model year that has a complaint or a recall, from
+    data/moto_year_issues.json. What the complaints describe is counted from their text; years with no data are left out."""
+    d = MYI.get(slug)
+    if not d: return ''
+    R = {r['id']: r for r in d['recalls']}; cards = ''; shown = {}
+    for y, v in sorted(d['years'].items()):
+        n = v['n']; lines = []
+        if v['themes']: lines.append('Owners describe ' + ', '.join(f'{t} ({k})' if n > 1 else t for t, k in v['themes'][:3]) + '.')
+        elif v['comps']: lines.append(f'Systems named: ' + ', '.join(f'{c} ({k})' for c, k in v['comps'][:3]) + '.')
+        ev = [x for x in ((f'{v["crash"]} a crash' if v['crash'] else ''), (f'{v["fire"]} a fire' if v['fire'] else '')) if x]
+        if ev: lines.append(ev[0].split(' ', 1)[0] + ' reported ' + ' and '.join([ev[0].split(' ', 1)[1]] + ev[1:]) + '.')
+        if not n: lines.append('No owner complaints on file for this model year.')
+        rc = ''.join((f'<li><b>Recall {E(i)}</b> ({E((R[i]["part"] or "recall").split(":")[0].lower())}): {E(MR_SENT(R[i]))}</li>' if i not in shown
+                      else f'<li><b>Recall {E(i)}</b> covers this year too (see {shown[i]}).</li>') + ('' if shown.setdefault(i, y) else '') for i in v['recalls'] if i in R)
+        cards += (f'<div class="mav-y"><header><b class="mav-yr">{y}</b><span class="mav-n">{n} complaint{"s" * (n != 1)}</span></header>'
+                  + ''.join(f'<p>{E(l)}</p>' for l in lines) + (f'<ul class="mav-r">{rc}</ul>' if rc else '') + '</div>')
+    return (f'<section class="yc yav mav" id="by-year">{MAV_CSS}<h2>Issues by model year. <span class="h2s">Every {E(d["name"])} year with a complaint or recall on file.</span></h2>'
+            f'<div class="mav-ys">{cards}</div><p class="yc-cap">From {d["n"]} owner complaints filed with NHTSA and the NHTSA recalls that list each model year. '
+            'What each year&#39;s complaints describe is counted from their text, so a small number of owners can make a year look worse than it is. Counts, not rates: there are no sales figures per motorcycle model year. '
+            'Years not shown have no complaint or recall on file. A complaint is not proof of a defect.</p></section>')
 NOWY = int(TODAY[:4])
 def mrecs(recalls, slug):
     ry = lambda d: (d or '')[:4] if re.match(r'\d{4}-', d or '') else ((d or '')[-4:] or (d or '')[:4])
@@ -235,7 +257,7 @@ if MO:
         body = f'''<div class="pg mp6"><section class="ph yph6"><div class="yh-t"><p class="ph-e"><a href="/motorcycles/">Motorcycles</a> · {E(m["brand"])} · {E(m["seg"])}</p><h1>{E(m["name"])}.</h1>
 <p class="ph-s">Owner complaints to the U.S. government, {m["years"][0]} to {m["years"][1]} models.</p><nav class="modes" aria-label="Page mode"><a href="/motorcycles/{slug}/" aria-current="page">Normal</a><a href="/motorcycles/{slug}/advanced/">Advanced</a></nav></div><div class="ph-v">{pimg(ph, valt(ph, m["name"])) if ph else ""}{vcredit(ph)}</div></section>
 <div class="yts">{stat(f'{m["n"]:,}', 'owner complaints')}{stat(f'{len(m["recalls"])}', 'recall' if len(m['recalls']) == 1 else 'recalls')}{stat(f'{m["serious"]}%', 'involved a crash, fire or injury', 'bad' if m['serious'] >= 25 else '')}{stat(f'{m["miles"]:,}' if m['miles'] else '—', 'typical miles at complaint')}</div>{ytfix('moto:' + slug)}{REST.x_block(f'/motorcycles/{slug}/')}
-{av}<section class="yc"><h2>What owners complain about. <span class="h2s">Share of complaints.</span></h2>{bars_pct(m["parts"])}</section>
+{av}{myi_block(slug)}<section class="yc"><h2>What owners complain about. <span class="h2s">Share of complaints.</span></h2>{bars_pct(m["parts"])}</section>
 {mrecs(m["recalls"], slug)}
 <section class="yc"><h2>Complaints by model year.</h2>{bars_n([(y, v) for y, v in mby.items()])}<p class="yc-cap">Popular years get more complaints just because more were sold. There are no free U.S. sales figures by motorcycle model, so these are counts, not rates.</p></section>
 <p class="yc-cap" style="text-align:center">Filed as: {E(", ".join(m["names"][:5]))}. Source: NHTSA owner complaints and recalls. <a href="/motorcycles/">Every motorcycle</a></p>{ownl}{mmore(slug, mcat(m)) if own or av else ""}{MFOLLOW if av or own else ""}</div>'''
