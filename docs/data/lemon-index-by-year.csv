@@ -1,4 +1,4 @@
-# The Lemon Index (lemonindex.com). License: CC BY 4.0, free to use with credit: "Source: The Lemon Index (lemonindex.com)". Updated 2026-12-02
+# The Lemon Index (lemonindex.com). License: CC BY 4.0, free to use with credit: "Source: The Lemon Index (lemonindex.com)". Updated 2026-12-03
 # Counts: nhtsa_complaints = owner complaints filed with NHTSA within 3 years of the model year (2023-2025: every complaint filed so far). Blank lemon_index = not scored (under 20,000 sold, no per-model sales figure, or too few complaints). Not a safety rating.
 family_id,model,model_year,lemon_index,nhtsa_complaints,top_problem_1,top_problem_1_complaints,top_problem_2,top_problem_2_complaints,top_problem_3,top_problem_3_complaints,early_read
 ford-f-series,Ford F-Series,2000,,299,airbags,16,engine,13,"service brakes, hydraulic",12,
@@ -2787,8 +2787,8 @@ lexus-is,Lexus IS,2012,16,5,speed control,80,brakes,60,airbags,20,
 lexus-is,Lexus IS,2013,,2,airbags,50,body structure,50,seats,50,
 lexus-is,Lexus IS,2014,48,27,electrical,26,airbags,19,engine,15,
 lexus-is,Lexus IS,2015,23,11,airbags,27,electrical,18,engine,9,
-lexus-is,Lexus IS,2016,,4,airbags,50,body structure,50,automatic emergency braking,25,
-lexus-is,Lexus IS,2017,,3,suspension,33,,,,,
+lexus-is,Lexus IS,2016,20,8,brakes,38,airbags,25,body structure,25,
+lexus-is,Lexus IS,2017,25,8,airbags,25,electrical,12,"fuel system, gasoline",12,
 lexus-is,Lexus IS,2018,,4,fuel system,50,body structure,25,engine,25,
 lexus-is,Lexus IS,2019,,7,tires,29,wheels,29,body structure,14,
 lexus-is,Lexus IS,2020,,3,airbags,33,suspension,33,transmission & drivetrain,33,
@@ -3651,6 +3651,21 @@ acura-rsx,Acura RSX,2003,66,13,transmission & drivetrain,46,airbags,15,engine,15
 acura-rsx,Acura RSX,2004,59,11,transmission & drivetrain,36,airbags,27,tires,27,
 acura-rsx,Acura RSX,2005,139,20,suspension,65,visibility,10,airbags,5,
 acura-rsx,Acura RSX,2006,,14,suspension,36,transmission & drivetrain,21,airbags,14,
+hyundai-venue,Hyundai Venue,2020,148,29,seat belts,24,electrical,14,lights,10,
+hyundai-venue,Hyundai Venue,2021,94,26,electrical,38,seat belts,15,backup camera,8,
+hyundai-venue,Hyundai Venue,2022,68,23,seat belts,39,electrical,22,steering,17,
+hyundai-venue,Hyundai Venue,2023,72,24,electrical,54,lights,12,automatic emergency braking,8,yes
+hyundai-venue,Hyundai Venue,2024,94,20,electrical,55,brakes,15,engine,15,yes
+mitsubishi-mirage,Mitsubishi Mirage,2014,,32,airbags,34,brakes,25,engine,22,
+mitsubishi-mirage,Mitsubishi Mirage,2015,142,30,brakes,33,airbags,20,speed control,13,
+mitsubishi-mirage,Mitsubishi Mirage,2017,44,21,airbags,57,engine,14,electrical,10,
+mitsubishi-mirage,Mitsubishi Mirage,2018,56,17,airbags,41,electrical,24,body structure,18,
+mitsubishi-mirage,Mitsubishi Mirage,2019,36,10,suspension,40,electrical,20,transmission & drivetrain,20,
+mitsubishi-mirage,Mitsubishi Mirage,2020,,4,engine,50,electrical,25,seat belts,25,
+mitsubishi-mirage,Mitsubishi Mirage,2021,,2,airbags,50,automatic emergency braking,50,electrical,50,
+mitsubishi-mirage,Mitsubishi Mirage,2022,,5,electrical,60,steering,40,brakes,20,
+mitsubishi-mirage,Mitsubishi Mirage,2023,,5,automatic emergency braking,40,body structure,20,brakes,20,yes
+mitsubishi-mirage,Mitsubishi Mirage,2024,26,10,brakes,30,steering,30,automatic emergency braking,20,yes
 tesla-model-s,Tesla Model S,2012,,2,suspension,100,,,,,
 tesla-model-s,Tesla Model S,2013,,68,suspension,40,electrical,29,steering,10,
 tesla-model-s,Tesla Model S,2014,,59,suspension,58,electrical,8,speed control,8,

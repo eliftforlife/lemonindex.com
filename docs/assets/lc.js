@@ -78,17 +78,73 @@
   var LINK = /\b(?:https?:\/\/|www\.)\S+|\b(?:facebook|fb|craigslist|autotrader|cars|cargurus|offerup|carvana|carmax)\.com\b/i;
   // our engine labels are long ("2.5L V6 4GR-FSE (IS 250, direct injection)"); the box gets the short name the Worker matches: "IS 250" or "2.5L V6 4GR-FSE"
   function shortEng(l) { var m = /\(([^,)]+)/.exec(l); return (m && /\d/.test(m[1]) && m[1].trim().length <= 14 ? m[1].trim() : String(l).split('(')[0].trim()).slice(0, 40); }
+  // 12-02 r9 (Elijah): two steps. Step 1 = two big buttons only, "Paste listing" and "Attach screenshot". Doing either (or both) opens
+  // step 2, "Verify car information": what was added (Edit goes back), the car's fields and the Check button.
+  var IC_PASTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1.2"/><path d="M16 4.5h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2h2"/><path d="M8.5 12h7M8.5 16h4.5"/></svg>';
+  var IC_IMG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m20.5 15.5-4.5-4.5-9.5 9"/></svg>';
+  var snip = function (t) { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > 140 ? t.slice(0, 140) + '…' : t; };
+  function addShots(files, msgEl, done) {   // up to 3 screenshots, each shrunk to ~1600 px (JPEG) before it leaves the phone
+    files = Array.prototype.slice.call(files || [], 0, IMG_N - S.imgs.length);
+    if (!files.length) return;
+    var say = function (h) { if (msgEl) msgEl.innerHTML = h; };
+    if (files.some(function (f) { return !/^image\/(jpeg|png|webp)$/.test(f.type); })) return say('<p class="err">Use JPG, PNG or WebP screenshots.</p>');
+    say('<p class="note"><span class="ld"></span>Getting the screenshots ready…</p>');
+    Promise.all(files.map(shrink)).then(function (ims) {
+      ims.forEach(function (im) { if (S.imgs.length < IMG_N) S.imgs.push({type: im.type, data: im.data, url: 'data:' + im.type + ';base64,' + im.data}); });
+      done();
+    }).catch(function () { say('<p class="err">One screenshot didn’t load. Try another.</p>'); });
+  }
   function form(note, err) {
+    if (S.step !== 'car' || !(S.text.trim().length >= 25 || S.imgs.length)) return stepIn(note, err);
+    return stepCar(note, err);
+  }
+  function toCar() { S.step = 'car'; form(); window.scrollTo(0, 0); }
+  function stepIn(note, err, openText) {
+    S.step = 'in';
+    var has = S.text.trim().length >= 25 || S.imgs.length;
+    body.innerHTML = (note || '') + '<div class="cd pk-w">' +
+      '<button type="button" class="pk" id="pastebox">' + IC_PASTE + '<span><b>' + (S.text ? 'Listing text' : 'Paste listing') + '</b><small>' + (S.text ? esc(snip(S.text)) : 'Copy the ad’s text, then tap here') + '</small></span></button>' +
+      '<div id="tawrap" hidden><textarea id="ad" class="lc-ta" maxlength="' + MAX + '" placeholder="Paste the ad’s text here: year, model, miles, price and the description">' + esc(S.text) + '</textarea>' +
+      '<p class="note hint" id="urlhint" hidden>We can’t open links. Paste the ad’s text or attach screenshots.</p></div>' +
+      '<label class="pk">' + IC_IMG + '<span><b>Attach screenshot</b><small>' + (S.imgs.length ? S.imgs.length + ' of 3 added' : 'Up to 3 of the same car') + '</small></span>' +
+      '<input type="file" id="img" accept="image/jpeg,image/png,image/webp" multiple hidden' + (S.imgs.length >= IMG_N ? ' disabled' : '') + '></label>' +
+      '<div class="shots" id="shots"></div><div id="shotmsg"></div>' +
+      '<button class="btn" id="next" type="button"' + (has ? '' : ' hidden') + '>Next: verify the car</button>' + (err ? '<p class="err">' + esc(err) + '</p>' : '') +
+      '<p class="note">' + leftLine(ME) + '</p></div>';
+    var ta = document.getElementById('ad'), wrap = document.getElementById('tawrap'), hint = document.getElementById('urlhint'), next = document.getElementById('next');
+    var shots = document.getElementById('shots');
+    var showShots = function () {
+      shots.innerHTML = S.imgs.map(function (im, i) { return '<span class="sh"><img src="' + esc(im.url) + '" alt="Screenshot ' + (i + 1) + '"><button type="button" class="x" data-rm="' + i + '" aria-label="Remove screenshot ' + (i + 1) + '">×</button></span>'; }).join('');
+      Array.prototype.forEach.call(shots.querySelectorAll('[data-rm]'), function (b) { b.onclick = function () { S.imgs.splice(+b.getAttribute('data-rm'), 1); stepIn(); }; });
+    };
+    showShots();
+    var openTA = function () { wrap.hidden = false; next.hidden = false; ta.focus(); };
+    ta.oninput = function () { S.text = ta.value; hint.hidden = !LINK.test(ta.value); S.filled = false; saveDraft(); };
+    // tap "Paste listing": read the clipboard (the phone asks first); nothing usable there, or text already in = the text box
+    document.getElementById('pastebox').onclick = function () {
+      if (S.text || !(navigator.clipboard && navigator.clipboard.readText)) return openTA();
+      navigator.clipboard.readText().then(function (t) {
+        t = String(t || '').slice(0, MAX);
+        if (t.trim().length < 25 || (LINK.test(t) && t.replace(LINK, '').trim().length < 25)) { ta.value = t; S.text = t; hint.hidden = !LINK.test(t); saveDraft(); return openTA(); }
+        S.text = t; S.filled = false; saveDraft(); toCar();
+      }).catch(openTA);
+    };
+    document.getElementById('img').onchange = function () { var f = this.files; this.value = ''; addShots(f, document.getElementById('shotmsg'), toCar); };
+    next.onclick = function () {
+      if (!(S.text.trim().length >= 25 || S.imgs.length)) { openTA(); return; }
+      toCar();
+    };
+    if (openText) openTA();
+  }
+  function stepCar(note, err) {
     var L = ME, none = !(L.free || L.credits) || L.paused === 'all', yNow = new Date().getFullYear() + 1, yo = '<option value="">Year</option>';
     for (var y = yNow; y >= 1990; y--) yo += '<option' + (String(y) === S.f.year ? ' selected' : '') + '>' + y + '</option>';
-    body.innerHTML = (note || '') + '<div class="cd">' +
-      '<label for="ad" class="lab">Paste the listing</label>' +
-      '<textarea id="ad" class="lc-ta" maxlength="' + MAX + '" placeholder="2016 Honda Accord EX, 98,000 miles, $13,500. One owner, runs great…">' + esc(S.text) + '</textarea>' +
-      '<p class="note hint" id="urlhint" hidden>We can’t open links. Paste the text or add screenshots.</p>' +
-      '<div class="shots" id="shots"></div>' +
-      '<label class="btn ghost addimg"><input type="file" id="img" accept="image/jpeg,image/png,image/webp" multiple hidden><span id="addimg">+ Add screenshots</span></label>' +
-      '<p class="note keep">Up to 3 screenshots of the same car.</p></div>' +
-      '<div class="cd"><p class="lab" style="margin:0 0 2px">The car</p><p class="note" style="margin:0 0 12px" id="filled">' + (S.filled ? 'Filled in from the listing. Check it’s right.' : 'Fill in what the listing says.') + '</p>' +
+    var got = '<div class="got">' + (S.imgs.length ? '<div class="gth">' + S.imgs.map(function (im, i) { return '<img src="' + esc(im.url) + '" alt="Screenshot ' + (i + 1) + '">'; }).join('') + '</div>' : '') +
+      (S.text.trim() ? '<p class="snip">' + esc(snip(S.text)) + '</p>' : '') +
+      '<div class="gta"><button type="button" class="lnk" id="edit">Edit</button>' + (S.imgs.length < IMG_N ? '<label class="lnk">+ Screenshot<input type="file" id="img2" accept="image/jpeg,image/png,image/webp" multiple hidden></label>' : '') +
+      (!S.text.trim() ? '<button type="button" class="lnk" id="addtxt">+ Paste the text</button>' : '') + '</div><div id="shotmsg"></div></div>';
+    body.innerHTML = (note || '') + '<div class="cd"><button type="button" class="back" id="back">‹ Back</button>' + got +
+      '<h2 class="dh" style="margin-top:18px">Verify car information</h2><p class="note" style="margin:-8px 0 14px" id="filled">' + (S.filled ? 'Filled in from the listing. Check it’s right.' : S.text.trim() ? '<span class="ld"></span>Reading the listing…' : 'Fill in what the screenshots show.') + '</p>' +
       '<div class="fg">' +
       '<label class="fl wide"><span>Make and model</span><select id="f-model" class="lc-in"><option value="">Loading…</option></select></label>' +
       '<label class="fl"><span>Year</span><select id="f-year" class="lc-in">' + yo + '</select></label>' +
@@ -98,35 +154,35 @@
       '</div>' +
       (none ? buyBox(L) : '<button class="btn" id="go" type="button">Check this listing</button><p class="note" id="need"></p>') + (err ? '<p class="err">' + esc(err) + '</p>' : '') +
       '<div class="lc-row"><span>' + leftLine(L) + '</span><span>Only used when we have data for the car</span></div></div>';
-    var ta = document.getElementById('ad'), go = document.getElementById('go'), need = document.getElementById('need'), hint = document.getElementById('urlhint');
+    var go = document.getElementById('go'), need = document.getElementById('need');
     var F = {year: document.getElementById('f-year'), model: document.getElementById('f-model'), trim: document.getElementById('f-trim'), miles: document.getElementById('f-miles'), price: document.getElementById('f-price')};
     var ready = function () {
       var miss = [];
       if (!S.f.model) miss.push('make and model'); if (!S.f.year) miss.push('year'); if (!digits(S.f.miles)) miss.push('miles');
-      if (ta.value.trim().length < 25 && !S.imgs.length) miss.push('the listing text or a screenshot');
+      if (S.text.trim().length < 25 && !S.imgs.length) miss.push('the listing text or a screenshot');
       // the same limits the server checks, named here so a check never comes back with a vague error
       var mi = +digits(S.f.miles), pr = digits(S.f.price) ? +digits(S.f.price) : null;
       var fix = mi > 600000 ? 'Check the miles: we read up to 600,000.' : pr != null && (pr < 500 || pr > 500000) ? 'Check the asking price: $500 to $500,000, or leave it empty.' : '';
       if (go) { go.disabled = !!(miss.length || fix); need.textContent = miss.length ? 'Add ' + miss.join(', ') + '.' : fix; }
       return !miss.length && !fix;
     };
-    var timer = null, lastRead = '';
+    // the listing text pre-fills the fields (POST /lc/read: no paid call); fields the shopper changed are never overwritten
     var readIt = function () {
-      var t = ta.value.trim(); if (t.length < 25 || t === lastRead) return; lastRead = t;
+      var t = S.text.trim(), el = document.getElementById('filled');
+      if (t.length < 25) { if (el) el.textContent = 'Fill in what the screenshots show.'; return; }
       api('POST', '/lc/read', {text: t}).then(function (j) {
-        if (j._s !== 200) return;
+        if (!document.getElementById('f-year')) return;                  // left the step meanwhile
+        if (j._s !== 200) { el.textContent = 'Fill in what the listing says.'; return; }
         var put = function (k, v) { if (v == null || v === '' || S.dirty[k]) return; S.f[k] = String(v); };
         put('year', j.year); put('model', j.model); put('miles', j.miles); put('price', j.price);
         if (j.engine && !S.dirty.trim) put('trim', shortEng(j.engine));
         S.filled = true; S.km = j.km && j.miles && S.f.miles === String(j.miles) ? j.km : null; saveDraft();
         F.year.value = S.f.year; F.miles.value = commas(S.f.miles); F.price.value = commas(S.f.price); F.trim.value = S.f.trim;
         if (F.model.options.length > 1) F.model.value = S.f.model;
-        document.getElementById('filled').textContent = 'Filled in from the listing. ' + (S.km ? 'It says ' + commas(String(S.km)) + ' km, so we put ' + commas(S.f.miles) + ' miles. ' : '') + 'Check it’s right.';
+        el.textContent = 'Filled in from the listing. ' + (S.km ? 'It says ' + commas(String(S.km)) + ' km, so we put ' + commas(S.f.miles) + ' miles. ' : '') + 'Check it’s right.';
         engines(); ready();
       });
     };
-    ta.oninput = function () { S.text = ta.value; hint.hidden = !LINK.test(ta.value); saveDraft(); clearTimeout(timer); timer = setTimeout(readIt, 600); ready(); };
-    hint.hidden = !LINK.test(ta.value);
     Object.keys(F).forEach(function (k) {
       F[k].addEventListener(k === 'year' || k === 'model' ? 'change' : 'input', function () {
         S.dirty[k] = true; S.f[k] = k === 'miles' || k === 'price' ? digits(F[k].value) : F[k].value;
@@ -153,28 +209,13 @@
         Object.keys(gs).forEach(function (g) { if (gs[g].y[0] <= y && y <= gs[g].y[1]) dl.innerHTML = Object.keys(gs[g].eng).map(function (k) { return '<option value="' + esc(shortEng(gs[g].eng[k])) + '">' + esc(gs[g].eng[k]) + '</option>'; }).join(''); });
       });
     }
-    // up to 3 screenshots, each shrunk to ~1600 px on the long side as a JPEG before it leaves the phone (smaller upload, fewer image tokens)
-    var shots = document.getElementById('shots'), pick = document.getElementById('img');
-    var showShots = function (msg) {
-      shots.innerHTML = S.imgs.map(function (im, i) { return '<span class="sh"><img src="' + esc(im.url) + '" alt="Screenshot ' + (i + 1) + '"><button type="button" class="x" data-rm="' + i + '" aria-label="Remove screenshot ' + (i + 1) + '">×</button></span>'; }).join('') + (msg || '');
-      document.getElementById('addimg').textContent = S.imgs.length >= IMG_N ? '3 of 3 screenshots' : S.imgs.length ? '+ Add another (' + S.imgs.length + ' of 3)' : '+ Add screenshots';
-      pick.disabled = S.imgs.length >= IMG_N; pick.parentNode.classList.toggle('off', S.imgs.length >= IMG_N);
-      Array.prototype.forEach.call(shots.querySelectorAll('[data-rm]'), function (b) { b.onclick = function () { S.imgs.splice(+b.getAttribute('data-rm'), 1); showShots(); ready(); }; });
-    };
-    showShots();
-    pick.onchange = function () {
-      var files = Array.prototype.slice.call(this.files || [], 0, IMG_N - S.imgs.length); this.value = '';
-      if (!files.length) return;
-      if (files.some(function (f) { return !/^image\/(jpeg|png|webp)$/.test(f.type); })) return showShots('<p class="err">Use JPG, PNG or WebP screenshots.</p>');
-      showShots('<p class="note"><span class="ld"></span>Getting the screenshots ready…</p>');
-      Promise.all(files.map(shrink)).then(function (ims) {
-        ims.forEach(function (im) { if (S.imgs.length < IMG_N) S.imgs.push({type: im.type, data: im.data, url: 'data:' + im.type + ';base64,' + im.data}); });
-        showShots(); ready();
-      }).catch(function () { showShots('<p class="err">One screenshot didn’t load. Try another.</p>'); ready(); });
-    };
+    var back = function () { stepIn(); window.scrollTo(0, 0); };
+    document.getElementById('back').onclick = back; document.getElementById('edit').onclick = back;
+    var at = document.getElementById('addtxt'); if (at) at.onclick = function () { stepIn(null, null, true); };
+    var i2 = document.getElementById('img2'); if (i2) i2.onchange = function () { var f = this.files; this.value = ''; addShots(f, document.getElementById('shotmsg'), function () { stepCar(); }); };
     if (go) go.onclick = function () { if (ready()) run(); };
     wireBuy(); ready();
-    if (S.text && !S.filled) readIt();
+    if (S.text.trim() && !S.filled) readIt();
   }
   function shrink(file) {
     return new Promise(function (ok, no) {
@@ -436,6 +477,18 @@
       result(j.shared, true);
     });
   }
+  function entry() {
+    var hand = null; try { hand = JSON.parse(sessionStorage.getItem('li-lc-shots') || 'null'); sessionStorage.removeItem('li-lc-shots'); } catch (e) {}
+    var goCar = false; try { goCar = sessionStorage.getItem('li-lc-go') === 'car'; sessionStorage.removeItem('li-lc-go'); } catch (e) {}
+    if (Array.isArray(hand) && hand.length) {
+      S.imgs = hand.slice(0, IMG_N).filter(function (im) { return im && im.type === 'image/jpeg' && typeof im.data === 'string' && /^[A-Za-z0-9+/=]+$/.test(im.data) && im.data.length * 3 / 4 <= IMG_MAX; })
+        .map(function (im) { return {type: im.type, data: im.data, url: 'data:image/jpeg;base64,' + im.data}; });
+      goCar = goCar || S.imgs.length > 0;
+    }
+    if (goCar && (S.text.trim().length >= 25 || S.imgs.length)) { S.step = 'car'; return form(); }
+    if (location.hash === '#paste') { history.replaceState(null, '', location.pathname); return stepIn(null, null, true); }
+    form();
+  }
   function start() {
     if (CFG.mode === 'shared') return sharedPage();
     if (!token()) { ME = null; setAcc(); return signedOut(); }
@@ -445,7 +498,7 @@
       ME = j; setAcc();
       var paid = /[?&]paid=1/.test(location.search);
       if (paid) { history.replaceState(null, '', location.pathname); return waitPaid(0, j.credits); }
-      form();
+      entry();
     });
   }
   function waitPaid(n, before) {
