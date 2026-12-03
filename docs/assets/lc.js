@@ -300,15 +300,17 @@
     return '<li class="tot"><div><b>' + label + '</b>' + (none ? '<small>+ ' + none + ' with no estimate</small>' : '') + '</div><span class="rc"><b class="num">' + rng(lo, hi) + '</b></span></li>';
   }
   function upkeepBlock(u, miles) {
-    if (!u || !((u.done || []).length || (u.soon || []).length)) return '';
+    if (!u || !((u.done || []).length || (u.soon || []).length || u.minder)) return '';
     var done = u.done || [], soon = u.soon || [], h = '';
+    // Honda/Acura oil-life minder: no fixed miles in the manual, so one plain row (never a made-up interval), then any fixed-mile jobs
+    if (u.minder) h += '<ul class="items mt"><li><div><b>Follows the car’s oil-life minder</b><small>Ask for the service records</small></div><span class="rc"></span></li></ul>';
     if (done.length) h += '<ul class="items mt">' + done.map(function (m) { return row(m.name, 'Due at ' + K(m.last), 'Need receipt', m.cost, m.diy); }).join('') + totalRow('If none of this was done', done) + '</ul>';
     if (soon.length) h += '<p class="grp">Coming up</p><ul class="items mt">' + soon.map(function (m) { return row(m.name, m.watch ? esc(m.why) : 'Due at ' + K(m.next), '', m.cost, m.diy); }).join('') + '</ul>';
     if (u.need_engine) h += '<p class="note">Add the trim or engine to see the engine’s jobs.</p>';
     var srcs = [], seen = {};
     done.concat(soon).forEach(function (m) { (m.src || []).forEach(function (s) { if (s && !seen[s.url]) { seen[s.url] = 1; srcs.push(s); } }); });
     var iv = done.concat(soon).filter(function (m) { return m.every; }).map(function (m) { return esc(m.name) + ' every ' + K(m.every); });
-    h += '<details class="info"><summary>Intervals and sources</summary><p>' + (iv.length ? iv.join(', ') + '. ' : '') + 'From the maker’s schedule' + (u.engine ? ' for the ' + esc(u.engine) : '') +
+    if (iv.length || srcs.length) h += '<details class="info"><summary>Intervals and sources</summary><p>' + (iv.length ? iv.join(', ') + '. ' : '') + 'From the maker’s schedule' + (u.engine ? ' for the ' + esc(u.engine) : '') +
       (u.from_year ? ' (the ' + esc(u.from_year) + ' schedule, same generation)' : '') + ': ' +
       srcs.map(function (s) { return /^https:\/\//.test(s.url) ? '<a href="' + esc(s.url) + '" rel="nofollow noopener" target="_blank">' + esc(s.title) + '</a>' : esc(s.title); }).join(', ') +
       '. Costs: AI estimate, not a quote (labor hours × $140/h + parts).</p></details>';
