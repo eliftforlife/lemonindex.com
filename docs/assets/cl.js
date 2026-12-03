@@ -335,6 +335,8 @@
     return sheet('<div class="co"><img src="' + esc(TEASE.img) + '" alt=""><h2>' + esc(price === '$19.99' ? 'All cars & trucks' : TEASE.short + ' checklist') + '</h2><div class="pp num">' + price + '</div>' +
       (err ? '<p class="note" style="color:var(--r)">' + esc(err) + '</p><button class="btn" data-go-h="paywall">Back</button>' : '<div class="btn"><span class="spin"></span> Opening secure checkout</div>') + '<div class="lk">' + ic('lock', 15) + ' Stripe handles your card.</div></div>');
   }
+  // 12-02 round 2: the Listing Checker entry card (same markup as lck_card.py; this page is signed in, so it opens the checker)
+  var LCK = '<aside class="lck" aria-label="Listing Checker" style="margin:14px 0 0;text-align:left"><div class="lck-t"><b>Listing Checker</b><span>Use AI to check a listing for free.</span></div><div class="lck-a"><a class="lck-b" href="/listing-check/">Check a listing</a></div></aside>';
   function intro(state) {
     var T = TEASE, Sx = S || {}, done = Object.keys(Sx.ans || {}).length;
     var inner = '<div class="un">' + (state === 'unlocked' ? '<div class="glow"></div>' : '') + '<div class="ahr" style="position:relative;padding:6px 12px"><span class="ib"></span><span class="ct"></span><a class="ib" href="/account/" aria-label="Close">' + ic('x', 22) + '</a></div>' +
@@ -342,7 +344,7 @@
       hk({name: T.title, small: state === 'wait' ? 'Unlocking…' : 'Checklist · ' + (ME && (ME.freeAll || ME.free === GEN) ? 'Free' : 'Paid'), img: T.img, cls: 'big', ok: state === 'unlocked'}) +
       '<div class="stats" style="justify-content:stretch;margin-top:4px"><div style="max-width:none"><b>' + T.checks + '</b><small>quick checks</small></div><div style="max-width:none"><b>' + T.mins + ' min</b><small>at the ' + (T.type === 'truck' ? 'truck' : 'car') + '</small></div></div>' +
       (state === 'wait' ? '<p class="note" style="margin-top:14px;text-align:center">Stripe is confirming your payment. This page unlocks by itself.</p>' : '') + '</div>' +
-      '<div class="ft2">' + (state === 'wait' ? '' : '<a class="btn y" style="height:60px;font-size:18px" href="#run/' + (done ? (Sx.i || 0) : 0) + '">' + (done ? 'Continue checklist' : 'Start checklist') + '</a>') + '</div></div>';
+      '<div class="ft2">' + (state === 'wait' ? '' : '<a class="btn y" style="height:60px;font-size:18px" href="#run/' + (done ? (Sx.i || 0) : 0) + '">' + (done ? 'Continue checklist' : 'Start checklist') + '</a>') + LCK + '</div></div>';
     return desk() ? siteNav() + '<div class="app"><div class="wrap" style="width:520px">' + inner + '</div></div>' : inner;
   }
 
