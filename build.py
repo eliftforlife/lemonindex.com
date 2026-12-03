@@ -1180,6 +1180,10 @@ def ystar(fid, y):
 # topics, top}}} from 3 Lemon Index/data/yt/yt_score.py. Models that have it get a second bar per year (higher = YouTube likes it more), plus rows
 # for older years that only YouTube covers (e.g. 1970s-90s Civics). Everything else is unchanged.
 YTS = json.load(open('data/yt_scores.json', encoding='utf-8')) if os.path.exists('data/yt_scores.json') else {}
+# 12-02 requested models: their YouTube studies come from the queue3 "newcar" group (data/newcar_yt.json, same format), not yt_scores.json
+_NCY = json.load(open('data/newcar_yt.json', encoding='utf-8')) if os.path.exists('data/newcar_yt.json') else {}
+for _m in json.load(open('data/new_models.json', encoding='utf-8')) if os.path.exists('data/new_models.json') else []:
+    if _m['slug'] not in YTS and 'newcar-' + _m['slug'] in _NCY: YTS[_m['slug']] = _NCY['newcar-' + _m['slug']]
 YT_OLD = 2022   # 11-26: newest model year an unscored year page may be YouTube-ranked
 YT_MIN = 10   # 11-10 (Elijah: "remove YT rank from cars that don't have enough data, it's making them auto first place"): a year needs 10+ videos to be ranked
 def yt_rankable(f, sc):
@@ -1765,7 +1769,23 @@ SNM = lambda f: SN.get(f['id'], (f['name'],))[0]
 # 11-13 navigation re-review (NQ, problem 9: "2016 wrx" opens an Impreza page that never mentions the WRX): where the NHTSA model names counted
 # in a year (data/extras_local.json 'names') include a version with its own page, the year page says how many of that year's complaints name it
 GROUPED = {'subaru-impreza': ('WRX', r'\b(WRX|STI)\b', 'the WRX or WRX STI', '/cars/subaru-wrx/')}
+# 12-02 (visitor: "which Lexus IS does the 2012 rating cover?"): models filed under several version names list every name the year's record
+# counts (data_covers.py -> data/covers.json), and their grid card says which versions are in it (COVERS_CARD)
+COVERS = _load('data/covers.json')
+COVERS_LABEL = {'lexus-is': {'IS 250': 'IS 250 sedan', 'IS 350': 'IS 350 sedan', 'IS 250C': 'IS 250C convertible', 'IS 350C': 'IS 350C convertible',
+                             'IS F': 'IS F', 'IS 300': 'IS 300', 'IS200T': 'IS 200t', 'IS': None}}
+COVERS_CARD = {'lexus-is': 'Every IS: sedan, convertible, IS F'}
+def COVERS_NOTE(f, y):
+    rows = (COVERS.get(f['id']) or {}).get(str(y)); lab = COVERS_LABEL.get(f['id'], {})
+    if not rows: return ''
+    named = [(lab.get(md) or md, n) for md, n in rows if lab.get(md, md)]; bare = sum(n for md, n in rows if md in lab and lab[md] is None)
+    if not named: return ''
+    AND = lambda xs: ', '.join(xs[:-1]) + (' and ' if len(xs) > 1 else '') + xs[-1]
+    parts = [f'{E(a)} ({n:,})' for a, n in named] + ([f'{bare:,} filed just as &quot;{E(f["name"].split(" ", 1)[1])}&quot;'] if bare else [])
+    return (f'<p class="yc-note yc-grp"><b>Which {E(f["name"])} this covers:</b> every {y} {E(f["name"])} version owners filed complaints about with NHTSA: '
+            f'{AND(parts)} (complaints on file). The U.S. sales figures we use count every {E(f["name"])} version together.</p>')
 def GROUP_NOTE(f, y):
+    if f['id'] in COVERS: return COVERS_NOTE(f, y)
     g = GROUPED.get(f['id']); nm = (((XL.get(f['id']) or {}).get(str(y))) or {}).get('names') or [] if g else []
     k = sum(n for _, md, n in nm if re.search(g[1], md, re.I)) if nm else 0
     if not k: return ''
@@ -1978,6 +1998,25 @@ def year_body(f, v, y, x, best, worst, prev, nxt, qs_list, qa=()):
 
 UXC = 'hooks'; exec(open('ux_c.py', encoding='utf-8').read())   # 11-12 UX test (part C): battery-recall banners, RAV4 Hybrid, sales sources, EV YouTube, data files
 HDX = 'hooks'; exec(open('hd_pages.py', encoding='utf-8').read())   # 11-12 round 2 (fix C): half-ton banner + honest Q&A on the F-Series/Ram/Silverado/Sierra pages
+# 12-02 (visitor on /vin/: "torque converter recall on 2012-2014 Camry that expired in 2020"): it was not a recall but a Toyota Warranty
+# Enhancement Program. Automaker warranty extensions (not safety recalls, so NHTSA's recall lookup never shows them) get the same one-line
+# tap-to-open note under the score as HD_ALERT, with the automaker's own document (filed with NHTSA) as the source. Nothing beyond what it says.
+WEP = {'toyota-camry': [dict(y0=2012, y1=2014, short='Torque converter warranty extension (ZE5), now ended',
+        body=('Not a recall: Toyota&#39;s Warranty Enhancement Program ZE5 covered a brief shudder during torque converter lock-up, at light throttle '
+              'around 25&ndash;50 mph, on about 984,000 certain 2012&ndash;2014 Camrys with the U760E 6-speed automatic. The fix was a new torque converter, '
+              'extra transmission pan magnets and updated engine software. Coverage ran with no mileage limit until April 30, 2016, then 8 years from the '
+              'car&#39;s first use or 150,000 miles, whichever came first, so it has ended for these model years. Toyota&#39;s repair instructions: T-SB-0034-14.'),
+        src='https://static.nhtsa.gov/odi/tsbs/2014/MC-10109476-9999.pdf', srcn='Toyota dealer letter for ZE5 (October 2014), on NHTSA')]}
+def WEP_NOTE(fid, y=None):
+    out = ''
+    for w in WEP.get(fid, []):
+        if y is not None and not w['y0'] <= y <= w['y1']: continue
+        sh = w['short'] if y is not None else f'{w["y0"]}&ndash;{w["y1"]}: {w["short"]}'
+        out += (f'<details class="pinb hda" role="note"><summary><span class="hda-i" aria-hidden="true">!</span><span class="hda-t">{sh}</span><span class="hda-m">Why</span></summary>'
+                f'<div class="hda-b"><p>{w["body"]}</p><p>Source: <a href="{w["src"]}" rel="noopener">{E(w["srcn"])}</a></p></div></details>')
+    return out
+_WEP_HD0 = globals().get('HD_ALERT')
+def HD_ALERT(fid, y=None): return (_WEP_HD0(fid, y) if _WEP_HD0 else '') + WEP_NOTE(fid, y)
 exec(open('n2_nav.py', encoding='utf-8').read())   # 11-13 navigation (N2): better years strip, year sort, model/year wayfinding
 VEX = 'hooks'; exec(open('vin_engine_pages.py', encoding='utf-8').read())   # 11-13 everyday engines matched by VIN: VE_USE for ENGINE_USES (before engine_uses.py)
 EMBX = 'hooks'; exec(open('embed_pages.py', encoding='utf-8').read())   # 11-14 growth plan 5b: "Embed this chart" on model + year pages (EMX_BTN)
@@ -2160,6 +2199,33 @@ def sent_case(t):
     t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*\*\w{1,3}$', '', t)
     if sum(c.isupper() for c in t) > len(t) * .5: t = '. '.join(x[:1].upper() + x[1:] for x in t.lower().split('. '))
     return re.sub(r'\bi\b', 'I', t)
+# 12-02 (visitor: "the Focus manual had nowhere near the automatic's problems, the page lumps them together"): automatic vs manual, by what the
+# owners' own complaint text says (data_trans_split.py -> data/trans_split.json), with the automatic's type and years from a cited source
+TRS = _load('data/trans_split.json')
+TRS_NOTE = {'ford-focus': dict(a=2012, b=2018, auto='6-speed PowerShift (DPS6) dual-clutch automatic',
+                               src='https://en.wikipedia.org/wiki/Ford_PowerShift_transmission', srcn='Wikipedia, Ford PowerShift transmission',
+                               more='Ford extended the U.S. transmission warranty to 7 years or 100,000 miles, depending on the model year, and a U.S. class action over it was settled in 2017.')}
+def trans_split(f):
+    d = TRS.get(f['id']); n_ = TRS_NOTE.get(f['id'])
+    if not d or not n_: return '', []
+    nm = SNM(f); a, b = n_['a'], n_['b']; rng = range(a, b + 1)
+    S = lambda k, ys: sum((d.get(str(y)) or {}).get(k, 0) for y in ys)
+    au, ma, un = S('auto', rng), S('manual', rng), S('unsaid', rng) + S('both', rng)
+    rows = ''.join(f'<tr><td data-label="Year"><a href="{CARU(f, y)}">{y}</a></td>'
+                   f'<td data-label="Says automatic">{v.get("auto", 0):,}</td><td data-label="Says manual">{v.get("manual", 0):,}</td>'
+                   f'<td data-label="Doesn&#39;t say">{v.get("unsaid", 0) + v.get("both", 0):,}</td></tr>'
+                   for y, v in ((int(k), v) for k, v in sorted(d.items(), key=lambda kv: -int(kv[0]))) if a <= y <= b)
+    html_ = (f'<h2>Automatic or manual?</h2><p class="tra">The problem years are the automatic: the {a}–{b} {E(nm)} automatic is Ford&#39;s {E(n_["auto"])} '
+             f'(<a href="{n_["src"]}" rel="noopener">{E(n_["srcn"])}</a>). Of the {a}–{b} transmission complaints where the owner says which gearbox, '
+             f'<b>{au:,}</b> name the automatic and <b>{ma:,}</b> the manual. {un:,} don&#39;t say.</p>'
+             f'<details class="trm"><summary>Complaints by gearbox, {a}–{b}. <span>How we count</span></summary><p>We read each transmission complaint&#39;s text: '
+             'it counts as the automatic when it says PowerShift, DPS6, automatic, dual clutch or TCM, and as the manual when it says manual transmission, '
+             '5- or 6-speed manual, clutch pedal or stick-shift car. &quot;Like driving a stick shift&quot; is how many owners describe the automatic&#39;s shudder, '
+             f'so it never counts as a manual. {E(n_["more"])} Complaints are owners&#39; reports, not confirmed defects.</p></details>'
+             f'<div class="tw"><table class="adv stk"><thead><tr><th>Year</th><th>Says automatic (PowerShift)</th><th>Says manual</th><th>Doesn&#39;t say</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    qa = [(f'Does the {nm} manual have transmission problems?', '', f'Far fewer complaints name it. Of the {a}–{b} {nm} transmission complaints that say which gearbox, '
+           f'{au:,} name the automatic ({n_["auto"]}) and {ma:,} name the manual; {un:,} don\'t say.')]
+    return html_, qa
 def trans_body(f):
     nm = E(SNM(f)); td = TR.get(f['id'], {}); ys = [v['y'] for v in f['years']]
     rows = [(y, td.get(str(y))) for y in ys]; rated = [(y, d) for y, d in rows if d and d.get('rate') is not None]
@@ -2173,7 +2239,8 @@ def trans_body(f):
     def tier(y, d): return 'bad' if d and d.get('rate') and d['rate'] > avg * 2 and d['n'] >= 20 else 'good' if y in bestset else ''
     def wid(d): return (d['rate'] / mx * 100) if d and d.get('rate') else 0
     def rate(d): return ('%.1f' % d['rate']).rstrip('0').rstrip('.') if d and d.get('rate') is not None else '–'
-    def tip(y, d): return f'{y}: {(d or {}).get("n", 0):,} transmission complaints' + (f', {rate(d)} per 100,000 sold' if d and d.get('rate') is not None else ', no sales data')
+    _pw = TRS_NOTE.get(f['id']) if f['id'] in TRS else None
+    def tip(y, d): return f'{y}{" (" + _pw["auto"].split(" (")[0] + ")" if _pw and _pw["a"] <= y <= _pw["b"] else ""}: {(d or {}).get("n", 0):,} transmission complaints' + (f', {rate(d)} per 100,000 sold' if d and d.get('rate') is not None else ', no sales data')
     tick = f'<em style="left:{avg / mx * 100:.1f}%"></em>'
     bars = ''.join(f'<a class="b {tier(y, d)}" href="{CARU(f, y)}" title="{E(tip(y, d))}"><span class="bn">{y}</span><span class="bt"><i style="width:{wid(d):.1f}%"></i>{tick}</span><b>{rate(d)}</b></a>' for y, d in rows)
     tot = {}
@@ -2203,10 +2270,13 @@ def trans_body(f):
           (f'What are common {SNM(f)} transmission problems?', '', 'Owners most often describe ' + ', '.join(k.lower() for k, _ in sorted(tot.items(), key=lambda kv: -kv[1])[:3]) + '.' if tot else 'Owners describe a range of shifting problems.')]
     if best: qa.append((f'Which {SNM(f)} years have the fewest transmission complaints?', '', f'Since 2010, the {SNM(f)} years with the fewest transmission complaints per car sold are {", ".join(str(y) for y, _ in best)}.'))
     share = E(f'{SNM(f)} transmission problems by year. Worst: {", ".join(str(y) for y, _ in worst)}. Free report:')
+    split, sqa = trans_split(f)
+    qa += sqa
     body = f'''
 {SB_CSS}<div class="pg trn5"><div class="sbp"><section class="sb-top"><a class="sb-back" href="{CARU(f)}">{_SB_BACK}<span>{nm}</span></a><h1>{nm} transmission problems by year</h1>{'<div class="sb-im">' + car_hero(f, f['years'][-1]['y']).replace(' loading="lazy"', '') + '</div>' if car_hero(f, f['years'][-1]['y']) else ''}</section></div>
 <article class="study tr2"><p class="tra">Worst years: <b>{AND(wys)}</b>.{f" Best since 2010: <b>{AND(bys)}</b>." if best else ""} <button type="button" class="shl" data-share="{share}">Share ↗</button></p>
 {chips}
+{split}
 <h2>Every year</h2>
 <details class="trm"><summary>Transmission complaints per 100,000 cars sold, from NHTSA owner reports. <span>How we count</span></summary><p>A complaint counts when it&#39;s filed under the transmission, or under the power train and the owner describes the transmission (shifting, slipping, gears, CVT). It&#39;s an owner&#39;s report, not a confirmed defect, and older years have had longer to collect complaints. The thin line on each bar marks a typical year for this model. Tap a year for its full report.</p></details>
 <div class="bars yb trb">{bars}</div>
@@ -2354,7 +2424,8 @@ SEG_EXN = {'chevrolet-trailblazer': 'suv', 'land-rover-range-rover': 'suv', 'mer
 def mcard(n, i):
     li = BYNAME[n]['li']; ph = YSL.model_img(i) or mphoto(i)   # 11-10 (Elijah): AI illustrations replace the Wikimedia photos on the grid
     im = (f'<img src="{ph["src"]}"{rset(ph["src"], "(max-width: 600px) 45vw, 170px")} alt="{E(n)}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy">' if ph else '')
-    w = f'<small class="mc-k">{YRS(BYNAME[n])} score</small>' if i in EVBY else ''   # 11-12: Bolt / Model Y also have an EV card with an EV-window score
+    w = f'<small class="mc-k">{YRS(BYNAME[n])} score</small>' if i in EVBY else ''
+    if i in COVERS_CARD: w += f'<small class="mc-k mc-cv">{E(COVERS_CARD[i])}</small>'   # 12-02: which versions the score covers   # 11-12: Bolt / Model Y also have an EV card with an EV-window score
     _ls = LS(i) if 'LS' in globals() else None   # 11-26: the corner shows the Lemon Score (0-100, higher = better); the Complaint Score where a model has none
     if _ls: return f'<a class="mc" data-t="r {SEGT.get(BYNAME[n]["seg"], "")}" href="/cars/{i}/" title="Lemon Score {_ls} out of 100 (higher is better)"><span class="mc-p">{im}</span><b>{E(n.split(" ", 1)[1] if " " in n else n)}</b>{w}<span class="ls-c {ls_band(_ls)[0]}">{_ls}</span></a>'
     return f'<a class="mc" data-t="r {SEGT.get(BYNAME[n]["seg"], "")}" href="/cars/{i}/" title="Complaint Score, model years {YRS(BYNAME[n])}"><span class="mc-p">{im}</span><b>{E(n.split(" ", 1)[1] if " " in n else n)}</b>{w}<span class="{"good" if li < 100 else "bad"}">{li}</span></a>'
@@ -2442,6 +2513,16 @@ if os.path.exists('data/perf/bmw-m3.json') and not any(c.get('slug') == 'bmw-m3'
 _ndn = {m['slug'] for ms in _nd.values() for m in ms}
 for _p in YTQ_LIVE:   # 11-25 viewer-requested cars with a YouTube-only page (the ones that aren't a "new model" card already)
     if _p['kind'] == 'car' and _p['slug'] not in _ndn: _xb.setdefault(_brandof(_p['make']), []).append((_p['name'], ytqcard(_p)))
+# 12-02 (visitor: "/sedans/ lists no Pontiac sedans"): the complaints-only pages in data/extra_models.json (every Pontiac, the VW Taos) had no
+# card on the grid, so /cars/, /sedans/, /suvs/ and /minivans/ never listed them. Same card as the other complaints-only models (ndcard).
+_XM_SEG = {'pontiac-aztek': 'suv', 'pontiac-torrent': 'suv', 'pontiac-montana': 'minivan', 'volkswagen-taos': 'suv'}   # the rest are cars
+def _xmcard(m):
+    i = m['id']; short = _short(m['name'], m['brand']); t = SEGT.get(_XM_SEG.get(i, 'car'), '')
+    img = f'<span class="mc-p"><img src="/assets/ai-models/{i}.webp?v=1" alt="{E(m["name"])}" width="1000" height="600" loading="lazy"></span>'
+    if i in YTS: return f'<a class="mc mc-co" data-t="r {t}" href="/cars/{i}/" title="No Lemon Index yet: YouTube owners + complaint counts">{img}<b>{E(short)}</b></a>'
+    return f'<a class="mc mc-co" data-t="r {t}" href="/cars/{i}/" title="Owner complaints, no sales figures yet">{img}<b>{E(short)}</b><span class="nd">Complaints only</span></a>'
+for _k, _m in _load('data/extra_models.json').items():
+    if _k not in _ndn and os.path.exists(f'assets/ai-models/{_k}.webp'): _xb.setdefault(_brandof(_m['brand']), []).append((_m['name'], _xmcard(_m)))
 # 11-10 (Elijah): brands with no scored model at all go last, under a small "Coming soon" heading (A-Z within each group)
 def _brand(b):
     _in = (''.join(mcard(n, i) for n, i, _ in pick.get(b, [])) + ''.join(h for _, h in sorted(_xb.get(b, [])))
@@ -2732,7 +2813,7 @@ page('/vin/', 'Free VIN Decoder and Recall Check: Look Up Any VIN | The Lemon In
 <form id="vnvf" class="vnv-f" autocomplete="off"><label><span>Make</span><select name="mk" aria-label="Make"></select></label><label><span>Model</span><select name="md" aria-label="Model"></select></label><label><span>Year</span><select name="y" aria-label="Year"></select></label><button class="btn" type="submit">Show recalls</button></form>
 <div id="vnvout" class="vin-recalls" aria-live="polite"></div></section>
 <p class="v5-line">Canada? See recalls at <a href="{TC_DB}" rel="noopener nofollow" target="_blank">Transport Canada</a></p>
-<script id="pick" type="application/json">{json.dumps(PICK, ensure_ascii=False).replace("</", "<\\/")}</script><script id="valias" type="application/json">{json.dumps(VALIAS, separators=(",", ":"))}</script><script id="vnames" type="application/json">{json.dumps(VNAMES, separators=(",", ":"))}</script><script id="vimg" type="application/json">{json.dumps(sorted(f[:-5] for f in os.listdir("assets/ai-models") if f.endswith(".webp")), separators=(",", ":"))}</script><script src="/assets/vin.js?v=1114svra" defer></script></section>{VR_BOXES}</div>''', ld=[faq_ld(VR_FAQ), {"@context": "https://schema.org", "@type": "WebApplication", "name": "Free VIN check and model-year report", "url": BASE + '/vin/', "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Decode a VIN with NHTSA vPIC, then see that model year's Lemon Index score, top complaint areas, NHTSA recalls and a test-drive checklist. Not a vehicle history report."}])
+<script id="pick" type="application/json">{json.dumps(PICK, ensure_ascii=False).replace("</", "<\\/")}</script><script id="valias" type="application/json">{json.dumps(VALIAS, separators=(",", ":"))}</script><script id="vnames" type="application/json">{json.dumps(VNAMES, separators=(",", ":"))}</script><script id="vimg" type="application/json">{json.dumps(sorted(f[:-5] for f in os.listdir("assets/ai-models") if f.endswith(".webp")), separators=(",", ":"))}</script><script src="/assets/vin.js?v=1202wep" defer></script></section>{VR_BOXES}</div>''', ld=[faq_ld(VR_FAQ), {"@context": "https://schema.org", "@type": "WebApplication", "name": "Free VIN check and model-year report", "url": BASE + '/vin/', "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Decode a VIN with NHTSA vPIC, then see that model year's Lemon Index score, top complaint areas, NHTSA recalls and a test-drive checklist. Not a vehicle history report."}])
 QM.copy_assets('assets', f'{OUT}/assets') if QM.ON else shutil.copytree('assets', f'{OUT}/assets', dirs_exist_ok=True); print('vin report model years:', vr_write(f'{OUT}/assets/vr')); shutil.copy('data/survey.json', f'{OUT}/assets/survey-q.json'); shutil.copy('data/votes.json', f'{OUT}/assets/votes.json')
 if 'ls_export' in globals(): ls_export(f'{OUT}/data')   # 11-26 docs/data/lemon-score.json + .csv
 exec(open('listing_data.py', encoding='utf-8').read())   # 12-02 Listing Check: /listing-check/ (noindex, unlinked) + its per-model facts docs/listing-check/d/ for the lemon-store Worker

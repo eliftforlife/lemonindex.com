@@ -137,6 +137,8 @@ ENG = {
     'duramax-lmm': dict(name='Duramax LMM', short='Duramax LMM', maker='GM', code='LMM', fuel='diesel', lay='6.6 L V8 turbo diesel', trucks=['chevrolet-silverado-hd', 'gmc-sierra-hd']),
     'duramax-lml': dict(name='Duramax LML', short='Duramax LML', maker='GM', code='LML', fuel='diesel', lay='6.6 L V8 turbo diesel', trucks=['chevrolet-silverado-hd', 'gmc-sierra-hd']),
     'duramax-l5p': dict(name='Duramax L5P', short='Duramax L5P', maker='GM', code='L5P', fuel='diesel', lay='6.6 L V8 turbo diesel', trucks=['chevrolet-silverado-hd', 'gmc-sierra-hd']),
+    # 12-02 request: GM's 6.6 gas V8 (RPO L8T), the gas engine in 2020+ Silverado / Sierra HD; matched only when vPIC names L8T
+    'gm-l8t': dict(name='GM 6.6 V8 gas (L8T)', short='6.6 gas V8 (L8T)', maker='GM', code='L8T', fuel='gas', lay='6.6 L V8 gas', trucks=['chevrolet-silverado-hd', 'gmc-sierra-hd']),
     # F-150 (Ryan): the three engines people cross-shop, by VIN
     'ford-ecoboost-27': dict(name='Ford 2.7 EcoBoost', short='2.7 EcoBoost', maker='Ford', code='Nano', fuel='gas', lay='2.7 L V6 twin-turbo', trucks=['ford-f-150']),
     'f150-ecoboost-35-g1': dict(name='Ford 3.5 EcoBoost, 1st gen (F-150)', short='3.5 EcoBoost gen 1', maker='Ford', code='3.5 EcoBoost gen 1', fuel='gas', lay='3.5 L V6 twin-turbo', trucks=['ford-f-150']),
@@ -145,7 +147,7 @@ ENG = {
 }
 PROD = {'powerstroke-73': (1999, 2003), 'powerstroke-60': (2003, 2007), 'powerstroke-64': (2008, 2010), 'powerstroke-67': (2011, 2026), 'cummins-59': (1999, 2007),
         'cummins-67': (2007, 2026), 'duramax-lb7': (2001, 2004), 'duramax-lly': (2004, 2006), 'duramax-lbz': (2006, 2007), 'duramax-lmm': (2007, 2010), 'duramax-lml': (2011, 2016),
-        'duramax-l5p': (2017, 2026), 'ford-ecoboost-27': (2015, 2026), 'f150-ecoboost-35-g1': (2011, 2016), 'f150-ecoboost-35-g2': (2017, 2026), 'f150-coyote': (2011, 2026)}
+        'duramax-l5p': (2017, 2026), 'gm-l8t': (2020, 2026), 'ford-ecoboost-27': (2015, 2026), 'f150-ecoboost-35-g1': (2011, 2016), 'f150-ecoboost-35-g2': (2017, 2026), 'f150-coyote': (2011, 2026)}
 GM_RPO = {'1': 'LB7', '2': 'LLY', 'D': 'LBZ', '6': 'LMM', '8': 'LML', 'Y': 'L5P'}   # GM HD VIN position 8, checked against vPIC's EngineModel below
 
 def classify(t, y, code, dec):
@@ -161,7 +163,7 @@ def classify(t, y, code, dec):
         rpo = m.group(1) if m else (GM_RPO.get(code) if fuel == 'diesel' or (disp == 6.6 and not fuel) else None)
         if rpo == 'LGH': rpo = 'LML'   # the LML's lower-output version (cab-chassis 3500s), same engine generation
         if rpo and (m or disp == 6.6): return f'duramax-{rpo.lower()}', f'6.6 Duramax {rpo} diesel', 'diesel'
-        if disp == 6.6 and 'L8T' in mdl: return None, '6.6 V8 gas (L8T)', 'gas'
+        if disp == 6.6 and 'L8T' in mdl: return 'gm-l8t', '6.6 V8 gas (L8T)', 'gas'
     if fuel == 'diesel' or (t == 'ford-super-duty' and disp in (7.3, 6.0, 6.4) and code in 'FPR' and not fuel) or (t == 'ram-heavy-duty' and disp in (5.9, 6.7) and not fuel and 'cummins' in (a['mfr'] or '').lower()):
         if t == 'ford-super-duty' and disp in (7.3, 6.0, 6.4, 6.7): return f'powerstroke-{str(disp).replace(".", "")}', f'{disp} Power Stroke diesel', 'diesel'
         if t == 'ram-heavy-duty' and disp in (5.9, 6.7): return f'cummins-{str(disp).replace(".", "")}', f'{disp} Cummins diesel', 'diesel'
@@ -221,6 +223,7 @@ ENG_RX = {   # a recall names this engine when its summary names its size (and d
     'duramax-lb7': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\blb7\b', 'duramax-lly': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\blly\b',
     'duramax-lbz': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\blbz\b', 'duramax-lmm': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\blmm\b',
     'duramax-lml': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\blml\b', 'duramax-l5p': r'6\.6\s?-?\s?(l\b|liter|litre)?[^.]{0,30}diesel|duramax|\bl5p\b',
+    'gm-l8t': r'\bl8t\b|6\.6\s?-?\s?(l\b|liter|litre)\s?(v-?8\s)?(gas|gasoline)\b',
     'ford-ecoboost-27': r'2\.7\s?-?\s?(l\b|liter|litre)', 'f150-ecoboost-35-g1': r'3\.5\s?-?\s?(l\b|liter|litre)[^.]{0,30}(ecoboost|gtdi|turbo)|3\.5l? ecoboost',
     'f150-ecoboost-35-g2': r'3\.5\s?-?\s?(l\b|liter|litre)[^.]{0,30}(ecoboost|gtdi|turbo)|3\.5l? ecoboost', 'f150-coyote': r'5\.0\s?-?\s?(l\b|liter|litre)',
 }

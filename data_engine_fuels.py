@@ -117,6 +117,7 @@ if '--review' in sys.argv:
 XA = {}
 for p in ('data/extras_api.json', 'data/extras_api_new.json', 'data/extras_api_low.json', 'data/extras_api_tesla.json'):
     for f, ys in (L(p) or {}).items(): XA.setdefault(f, {}).update(ys)
+MISS_FIX = {'ford-fusion'}
 fix = {}
 for fid, ys in XA.items():
     for y, x in ys.items():
@@ -131,6 +132,9 @@ for fid, ys in XA.items():
         comb = [c for c in (num(v.get('comb08')) for v in gas) if c]; cost = [c for c in (num(v.get('fuelCost08')) for v in gas) if c]
         have = m.get('engines') or []
         why = []
+        # 12-02 (report: the 2014 Fusion listed no 1.6): the fetched list comes from the first few EPA versions only, so it can miss an engine.
+        # Fixed for these models only; the same gap shows on ~90 other model years (e.g. Silverado 2.7 turbo), left for a reviewed pass.
+        if fid in MISS_FIX and not ev and have and set(engs) - set(have): why.append('EPA engine missing from the fetched data: ' + ', '.join(sorted(set(engs) - set(have))))
         if not ev and not have: why.append('no engines in the fetched data')
         elif not ev and set(have) - set(engs): why.append('engine EPA does not list for this model: ' + ', '.join(sorted(set(have) - set(engs))))
         if vin and not ev: why.append('NHTSA VIN decodes add (not EPA-rated): ' + ', '.join(vin))

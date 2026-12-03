@@ -40,8 +40,9 @@ def _ck_card(a, jdm=False, brand=''):
     nm = b.get_text(' ', strip=True) if b else ''
     if brand and re.fullmatch(r'[\d.]{1,3}', nm): nm = f'{brand} {nm}'   # "Polestar 2", not "2"
     if nm[:1].islower(): nm = nm[:1].upper() + nm[1:]   # 11-19: Ram 'pickup' -> 'Pickup'
+    cv = a.find(class_='mc-cv')   # 12-02: which versions a card's score covers (build.py COVERS_CARD, the Lexus IS)
     return (f'<a class="mc ck-c" href="{E(a["href"])}">{str(p) if p is not None else ""}'
-            + (f'<small class="ck-o">{E(own)}</small>' if own else '') + f'<b>{E(nm)}</b></a>')
+            + (f'<small class="ck-o">{E(own)}</small>' if own else '') + f'<b>{E(nm)}</b>' + (str(cv) if cv is not None else '') + '</a>')
 
 def _ck_grid(blocks, jdm=False):
     """[(brand, [<a> cards])] -> the brand blocks (the home grid's .mbs/.mb/.mg look)"""

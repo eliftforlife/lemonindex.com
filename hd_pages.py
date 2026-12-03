@@ -18,8 +18,10 @@ if HDX == 'hooks':
                'powerstroke-67': '/engines/ford-powerstroke-67/', 'cummins-59': '/engines/cummins-59/', 'cummins-67': '/engines/cummins-67/',
                'duramax-lb7': '/engines/duramax-lb7/', 'duramax-lly': '/engines/duramax-lly/', 'duramax-lbz': '/engines/duramax-lbz/', 'duramax-lmm': '/engines/duramax-lmm/',
                'duramax-lml': '/engines/duramax-lml/', 'duramax-l5p': '/engines/duramax-l5p/', 'ford-ecoboost-27': '/engines/ford-ecoboost-27/',
-               'f150-ecoboost-35-g1': '/engines/ford-ecoboost-35/', 'f150-ecoboost-35-g2': '/engines/ford-ecoboost-35/', 'f150-coyote': '/engines/ford-coyote/'}
-    HD_DIESEL = [e for e in HE_URLS if not e.startswith(('f150-', 'ford-ecoboost'))]
+               'f150-ecoboost-35-g1': '/engines/ford-ecoboost-35/', 'f150-ecoboost-35-g2': '/engines/ford-ecoboost-35/', 'f150-coyote': '/engines/ford-coyote/',
+               'gm-l8t': '/engines/gm-l8t/'}   # 12-02 request: the 6.6 gas V8 in 2020+ Silverado / Sierra HD
+    HD_DIESEL = [e for e in HE_URLS if not e.startswith(('f150-', 'ford-ecoboost')) and e != 'gm-l8t']
+    HD_GMGAS = ['gm-l8t', 'duramax-l5p']   # the L8T's peers: the other engine in the same 2020+ GM HD trucks
     HD_F150 = ['ford-ecoboost-27', 'f150-ecoboost-35-g1', 'f150-ecoboost-35-g2', 'f150-coyote']
     HD_F150_CMP = '/engines/ford-f150-engines/'
     HD_DIESEL_HUB = '/engines/diesel-trucks/'
@@ -158,7 +160,8 @@ if HDX == 'pages' and HDT:
         T = HDT[t]; nm = T['name']; sh = _HD_SHORT[t]; mk = _HD_TYPE[t]; Y = {int(y): v for y, v in T['years'].items()}
         ys = sorted(HD_PY[t])
         line = _HD_LINE[t]; lf = next((f for f in YEARS if f['id'] == line), None)
-        engs = [e for e, d in HDE.items() if t in d.get('trucks_years', {})]
+        engs = [e for e, d in HDE.items() if t in d.get('trucks_years', {}) and d.get('fuel') == 'diesel']
+        gas_e = [e for e, d in HDE.items() if t in d.get('trucks_years', {}) and d.get('fuel') != 'diesel' and e in HE_URLS]   # 12-02: the L8T gas V8
         # ---- model page
         de = sorted(engs, key=lambda e: HDE[e]['trucks_years'][t][0])
         er = []
@@ -170,7 +173,8 @@ if HDX == 'pages' and HDT:
                    f'{T["vin"]:,} of {T["n"]:,} complaints have a VIN we could decode.</p>'
                    + _hd_rows(['Diesel engine', 'Years', 'Complaints', 'Name the engine', 'Name the fuel system'], er)
                    + f'<p class="yc-cap">&ldquo;Name the engine&rdquo; = the share of that engine&#39;s complaints (all {E(mk)} trucks we count with it) that list the engine as a problem area. '
-                     'It compares what owners complain about, not how often trucks break. <a href="' + HD_DIESEL_HUB + '">Every diesel truck engine compared</a></p></section>') if er else ''
+                     'It compares what owners complain about, not how often trucks break. <a href="' + HD_DIESEL_HUB + '">Every diesel truck engine compared</a>'
+                   + ''.join(f' · Gas engine: <a href="{HE_URLS[g]}">{_hdE(HDE[g]["name"])}</a>' for g in gas_e) + '</p></section>') if er else ''
         mx = max([1] + [Y[y]['n'] for y in ys])
         def _top(v): return f'{_hdE(v["comps"][0][0]).capitalize()} ({v["comps"][0][1]}%)' if v['comps'] else '—'
         def _dz(v):
@@ -281,7 +285,7 @@ if HDX == 'pages' and HDT:
                 'f150-ecoboost-35-g1': [('intercooler', 'intercooler condensation (misfire or stumble under load)'), ('timing_chain', 'timing chain stretch'), ('misfire', 'misfires')],
                 'f150-ecoboost-35-g2': [('cam_phaser', 'cam phaser rattle at cold start'), ('timing_chain', 'the timing chain')],
                 'f150-coyote': [('oil_use', 'oil consumption'), ('misfire', 'misfires / ticking')]}
-    def _hd_group(e): return HD_F150 if e in HD_F150 else HD_DIESEL
+    def _hd_group(e): return HD_F150 if e in HD_F150 else HD_GMGAS if e == 'gm-l8t' else HD_DIESEL
     def _hd_w(e, k):
         a = (HDE[e]['words'].get(k) or [0, 0]); return a[0], a[1], (a[0] / a[1] * 100 if a[1] else 0)
     def _hd_med(e, k):
@@ -329,7 +333,7 @@ if HDX == 'pages' and HDT:
             R.append((p, [E(lab[:1].upper() + lab[1:]), f'{n:,}', f'{_hd_fmt(p)}%', f'{_hd_fmt(m)}%']))
         R.sort(key=lambda r: -r[0])
         if not R: return ''
-        peers = 'other F-150 engines' if e in HD_F150 else 'other diesel truck engines'
+        peers = 'other F-150 engines' if e in HD_F150 else 'the Duramax L5P, same trucks' if e == 'gm-l8t' else 'other diesel truck engines'
         return (f'<section class="yc" id="words"><h2>What owners write</h2>' + _hd_rows(['Complaints that', 'Count', 'Share', f'Median, {peers}'], [r for _, r in R[:10]])
                 + '<p class="yc-cap">Counted from the owner&#39;s own words in each complaint (all of the truck, not only the engine). A share, not a failure rate.</p></section>')
     def _hd_engine_page(e):
@@ -338,7 +342,7 @@ if HDX == 'pages' and HDT:
         tnames = ' and '.join(HDT[t]['name'] if t in HDT else 'Ford F-150' for t, _ in trucks)
         es, fs = _hd_comp_share(d['comps'], 'engine'), _hd_comp_share(d['comps'], 'fuel system')
         grp = _hd_group(e); rank = sorted([o for o in grp if o in HDE], key=lambda o: -_hd_comp_share(HDE[o]['comps'], 'engine')).index(e) + 1
-        ngrp = len([o for o in grp if o in HDE]); peers = 'F-150 engines' if f150 else 'diesel truck engine generations'
+        ngrp = len([o for o in grp if o in HDE]); peers = 'F-150 engines' if f150 else '2020+ Silverado / Sierra HD engines' if e == 'gm-l8t' else 'diesel truck engine generations'
         ans1 = (f'The {E(d["lay"])} in the {E(tnames).replace("Ford F-150", '<a href="/cars/ford-f-series/">Ford F-150</a>', 1) if f150 else E(tnames)}, model years {y0}–{y1}. Owners filed <b>{d["n"]:,} complaints</b> about trucks with it (matched by VIN); '
                 f'<b>{es}%</b> name the engine, #{rank} of the {ngrp} {peers} we track (1 = the most).')
         chips = (f'<div class="trc"><div><b>{y0}–{str(y1)[-2:]}</b><span>model years</span></div><div><b>{d["n"]:,}</b><span>owner complaints</span></div>'
@@ -385,11 +389,12 @@ if HDX == 'pages' and HDT:
         HD_URLS.append(path)
         al = {'cummins-59': 'cummins 5.9 24v 24 valve ram diesel', 'cummins-67': 'cummins 6.7 ram diesel', 'ford-ecoboost-27': '2.7 ecoboost 2.7l f150 f-150 nano',
               'powerstroke-73': 'powerstroke power stroke 7.3 f250 f350 diesel', 'powerstroke-60': 'powerstroke power stroke 6.0 f250 f350 diesel',
-              'powerstroke-64': 'powerstroke power stroke 6.4 f250 f350 diesel', 'powerstroke-67': 'powerstroke power stroke 6.7 f250 f350 diesel scorpion'}.get(e, f'duramax {d["code"].lower()} 6.6 silverado sierra 2500hd 3500hd diesel')
+              'powerstroke-64': 'powerstroke power stroke 6.4 f250 f350 diesel', 'powerstroke-67': 'powerstroke power stroke 6.7 f250 f350 diesel scorpion',
+              'gm-l8t': 'l8t 6.6 gas v8 gasoline silverado sierra 2500hd 3500hd chevy gmc'}.get(e, f'duramax {d["code"].lower()} 6.6 silverado sierra 2500hd 3500hd diesel')
         al += ' ' + d['lay'].split(' ')[0].replace('.', '')   # "6.0" is read as "60" by the site search
         HD_AE.append(dict(url=path, name=nm, code=d['code'], lay=d['lay'], yrs=f'{y0}–{str(y1)[-2:]}', img=None, yt=(None, 0, ''), used=[HDT[t]['name'] if t in HDT else 'Ford F-150' for t, _ in trucks],
                           t={'t'}, f=d['fuel'], mk={'GM': 'Chevrolet', 'Ram': 'Ram'}.get(d['maker'], d['maker']), o=(-1, 2, -es), alias=al))
-    for _e in HD_DIESEL + ['ford-ecoboost-27']:
+    for _e in HD_DIESEL + ['ford-ecoboost-27', 'gm-l8t']:
         if _e in HDE: _hd_engine_page(_e)
 
     # ------------------------------------------------------------------ diesel truck engines compared (the "Trucks & diesel" landing)

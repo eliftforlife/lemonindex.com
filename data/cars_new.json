@@ -1024,25 +1024,25 @@
 "brand": "Lexus",
 "segment": "car",
 "years": "2010-2022",
-"sold": 210680,
-"n": 74,
-"per100k": 35,
-"expected": 231.5839147415815,
-"li": 32,
-"serious": 27,
+"sold": 274451,
+"n": 90,
+"per100k": 33,
+"expected": 297.2787421326568,
+"li": 30,
+"serious": 24,
 "worst": "2014",
 "issues": [
 [
 "speed control",
-20
+19
 ],
 [
 "airbags",
-14
+16
 ],
 [
-"electrical",
-14
+"brakes",
+13
 ]
 ],
 "sales_url": "https://en.wikipedia.org/wiki/Lexus_IS",
@@ -3898,5 +3898,65 @@
 "sales_url": "https://en.wikipedia.org/wiki/Honda_Integra_(fourth_generation)",
 "sales_kind": "calendar",
 "id": "acura-rsx"
+},
+{
+"name": "Hyundai Venue",
+"brand": "Hyundai",
+"segment": "suv",
+"years": "2020-2022",
+"sold": 75949,
+"n": 78,
+"per100k": 103,
+"expected": 81.00400978855718,
+"li": 96,
+"serious": 9,
+"worst": "2020",
+"issues": [
+[
+"seat belts",
+26
+],
+[
+"electrical",
+24
+],
+[
+"steering",
+12
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Hyundai_Venue",
+"sales_kind": "calendar",
+"id": "hyundai-venue"
+},
+{
+"name": "Mitsubishi Mirage",
+"brand": "Mitsubishi",
+"segment": "car",
+"years": "2015-2019",
+"sold": 115661,
+"n": 78,
+"per100k": 67,
+"expected": 118.8335270037449,
+"li": 66,
+"serious": 55,
+"worst": "2015",
+"issues": [
+[
+"airbags",
+33
+],
+[
+"brakes",
+15
+],
+[
+"electrical",
+13
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Mitsubishi_Mirage",
+"sales_kind": "calendar",
+"id": "mitsubishi-mirage"
 }
 ]

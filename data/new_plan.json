@@ -490,10 +490,11 @@
   "brand": "Lexus",
   "seg": "car",
   "make": "LEXUS",
-  "rx": "(IS\\ 250|IS|IS\\ 350|IS\\ 300|IS\\ 250C|IS\\ 350C|IS\\ F)",
+  "rx": "(IS\\ 250|IS|IS\\ 350|IS\\ 300|IS\\ 250C|IS\\ 350C|IS\\ F|IS\\ ?200T)",
   "sales": {
    "wiki": "Lexus IS"
-  }
+  },
+  "note": "12-02: IS 200t (filed as IS200T, 2016-2017) added to the names counted"
  },
  "buick-lesabre": {
   "name": "Buick LeSabre",
@@ -3471,5 +3472,123 @@
   },
   "note": "site feedback requests 11-10 + 11-14 (2002-2006 RSX and RSX Type S)",
   "first": 2002
+ },
+ "hyundai-venue": {
+  "name": "Hyundai Venue",
+  "brand": "Hyundai",
+  "seg": "suv",
+  "make": "HYUNDAI",
+  "rx": "VENUE",
+  "sales": {
+   "wiki": "Hyundai Venue"
+  },
+  "note": "site feedback / coming-soon requests 12-02 (asked twice)",
+  "first": 2020
+ },
+ "genesis-g80": {
+  "name": "Genesis G80",
+  "brand": "Genesis",
+  "seg": "car",
+  "make": "GENESIS",
+  "rx": "G80( ELECTRIFIED)?",
+  "sales": {
+   "wiki": "Genesis G80"
+  },
+  "note": "site feedback / coming-soon requests 12-02; 2015-2016 sedan = hyundai-genesis",
+  "first": 2017
+ },
+ "genesis-gv70": {
+  "name": "Genesis GV70",
+  "brand": "Genesis",
+  "seg": "suv",
+  "make": "GENESIS",
+  "rx": "GV70( ELECTRIFIED)?",
+  "sales": {
+   "wiki": "Genesis GV70"
+  },
+  "note": "site feedback / coming-soon requests 12-02",
+  "first": 2022
+ },
+ "genesis-gv80": {
+  "name": "Genesis GV80",
+  "brand": "Genesis",
+  "seg": "suv",
+  "make": "GENESIS",
+  "rx": "GV80( COUPE)?",
+  "sales": {
+   "wiki": "Genesis GV80"
+  },
+  "note": "site feedback / coming-soon requests 12-02",
+  "first": 2021
+ },
+ "honda-clarity": {
+  "name": "Honda Clarity",
+  "brand": "Honda",
+  "seg": "car",
+  "make": "HONDA",
+  "rx": "CLARITY( ELECTRIC| FUEL CELL| PLUG-IN HYBRID)?",
+  "sales": {},
+  "note": "site feedback / coming-soon requests 12-02 (2017-2021 plug-in hybrid / EV / fuel cell); Wikipedia has no U.S. sales table",
+  "first": 2017
+ },
+ "toyota-bz4x": {
+  "name": "Toyota bZ4X",
+  "brand": "Toyota",
+  "seg": "suv",
+  "make": "TOYOTA",
+  "rx": "BZ4X",
+  "sales": {
+   "wiki": "Toyota bZ4X"
+  },
+  "note": "site feedback / coming-soon requests 12-02",
+  "first": 2023
+ },
+ "mitsubishi-mirage": {
+  "name": "Mitsubishi Mirage",
+  "brand": "Mitsubishi",
+  "seg": "car",
+  "make": "MITSUBISHI",
+  "rx": "MIRAGE( G4)?",
+  "sales": {
+   "wiki": "Mitsubishi Mirage"
+  },
+  "note": "site feedback / coming-soon requests 12-02 (incl. Mirage G4 sedan; the sales column counts sedan + hatchback); from the 2014 sixth generation",
+  "first": 2014
+ },
+ "dodge-hornet": {
+  "name": "Dodge Hornet",
+  "brand": "Dodge",
+  "seg": "suv",
+  "make": "DODGE",
+  "rx": "HORNET( PHEV)?",
+  "sales": {
+   "wiki": "Dodge Hornet"
+  },
+  "note": "site feedback / coming-soon requests 12-02",
+  "first": 2023
+ },
+ "alfa-romeo-giulia": {
+  "name": "Alfa Romeo Giulia",
+  "brand": "Alfa Romeo",
+  "seg": "car",
+  "make": "ALFA ROMEO",
+  "rx": "GIULIA",
+  "sales": {
+   "wiki": "Alfa Romeo Giulia (952)"
+  },
+  "note": "site feedback / coming-soon requests 12-02 (the regular car; Quadrifoglio = /cars/giulia-qv/)",
+  "first": 2017
+ },
+ "alfa-romeo-stelvio": {
+  "name": "Alfa Romeo Stelvio",
+  "brand": "Alfa Romeo",
+  "seg": "suv",
+  "make": "ALFA ROMEO",
+  "rx": "STELVIO",
+  "sales": {
+   "wiki": "Alfa Romeo Stelvio"
+  },
+  "note": "site feedback / coming-soon requests 12-02 (the regular SUV; Quadrifoglio = /cars/stelvio-qv/)",
+  "first": 2018
  }
 }

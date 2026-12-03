@@ -92,19 +92,25 @@ if ENGU == 'hooks':
     _EU_SRC = {'epa': 'EPA version lists', 'vin': 'NHTSA VIN decoding of owner complaints', 'tsb': 'the automaker&#39;s repair notes to dealers (NHTSA)', 'list': 'EPA and the engine makers&#39; specs'}
     def _eu_vers(u, y=None): return [v for v, ys in u['vers'].items() if v and (y is None or y in ys)]
     # 11-17 visitor report: engines EPA lists for a model year that have no page of their own (data_engine_epa_other.py), named as plain chips
-    EU_EPA = (_load('data/engine_epa_other.json') if _euos.path.exists('data/engine_epa_other.json') else {}).get('models', {})
+    _EU_EPAJ = _load('data/engine_epa_other.json') if _euos.path.exists('data/engine_epa_other.json') else {}
+    EU_EPA = _EU_EPAJ.get('models', {}); EU_EPA_PG = _EU_EPAJ.get('pages', {})
+    def _eu_epa_y(fid, yy):
+        """12-02: entries are a label, or [label, signature]; a signature whose engine page is already in that year's row is dropped"""
+        pg = EU_EPA_PG.get(fid) or {}
+        have = {sg for url, sg in pg.items() if int(yy) in ((CAR_ENG.get(fid) or {}).get(url) or {}).get('years', ())}
+        return [e if isinstance(e, str) else e[0] for e in (EU_EPA.get(fid) or {}).get(str(yy), []) if isinstance(e, str) or e[1] not in have]
     def _eu_other(fid, y):
         d = EU_EPA.get(fid) or {}
-        if y is not None: return [(e, None) for e in d.get(str(y), [])]
+        if y is not None: return [(e, None) for e in _eu_epa_y(fid, y)]
         by = {}
-        for yy, es in d.items():
-            for e in es: by.setdefault(e, set()).add(int(yy))
+        for yy in d:
+            for e in _eu_epa_y(fid, yy): by.setdefault(e, set()).add(int(yy))
         return sorted(by.items())
     def EU_ROW(fid, y=None):
         """'Engines in this car': every engine with a page that this model (this model year) was sold with, newest first"""
         es = CAR_ENG.get(fid) or {}
         rows = [(url, u) for url, u in es.items() if y is None or y in u['years']]
-        if not rows: return ''
+        if not rows and not (fid in EU_EPA_PG and fid in EU_MODELS and _eu_other(fid, y)): return ''   # 12-02: a year with EPA engines only (2006-09 Fusion)
         mnm = EU_MODELS[fid]['name']; mk = mnm.split(' ')[0]
         rows.sort(key=lambda r: (-max(r[1]['years']), EU_NAME[r[0]]))
         more = len(rows) - 8 if y is None and len(rows) > 9 else 0
@@ -119,7 +125,7 @@ if ENGU == 'hooks':
         js = '<script src="/assets/n3nav.js?v=2" defer></script>' if any('#eng-' in url for url, _ in rows) else ''
         return (f'<nav class="n3-row" aria-label="Engines in this car">{EU_CSS}{js}<p class="n3-h">{f"Engines in the {y} {E((SN[fid][0] if fid in FS_IDS else mnm).split(' ', 1)[-1])}" if y else "Engines in this car"}</p><div class="n3-cs">'
                 + ''.join(chip(url, u) for url, u in rows) + ''.join(f'<span class="n3-c"><b>{E(e)}</b><small>{E(_eu_span(ys)) if ys else "no engine page yet"}</small></span>' for e, ys in _eu_other(fid, y)) + (f'<a class="n3-c n3-more" href="/engines/"><b>+{more} more</b><small>every engine</small></a>' if more else '') + '</div>'
-                + f'<p class="n3-n">Engines with a page of their own, in the versions named, from {" and ".join(_EU_SRC[s] for s in srcs)}. {"Engines without a link: EPA version lists." if _eu_other(fid, y) else "Other versions can have other engines."}</p></nav>')
+                + (f'<p class="n3-n">Engines with a page of their own, in the versions named, from {" and ".join(_EU_SRC[s] for s in srcs)}. {"Engines without a link: EPA version lists." if _eu_other(fid, y) else "Other versions can have other engines."}</p></nav>' if srcs else '<p class="n3-n">Engines from EPA version lists (fueleconomy.gov).</p></nav>'))
     # ---- report problem 4: performance, supercar and electric pages <-> their regular model (two-way chips)
     EU_KIDS = {}   # /cars/ model id -> [(label, url, years or None, kind)]
     for _s, _D in EU_PERF.items():
@@ -135,11 +141,26 @@ if ENGU == 'hooks':
         _fid = _EUPP.parent_of(_D)
         if _fid in _EU_XN and _fid not in EU_MODELS and _D.get('page') and _D['page'] != f'/cars/{_fid}/':
             EU_XKIDS.setdefault(_fid, []).append((_D['name'].split(' ', 1)[-1], _D['page'], 'JDM' if _D.get('jdm') else 'Performance'))
+    # 12-02 requests: related pages that aren't a performance / supercar / EV version of the model (a rename, a sibling, a version page
+    # another builder makes): fid -> [(label, url, small)]. Pages are linked by slug.
+    EU_REL = {'alfa-romeo-giulia': [('Giulia Quadrifoglio', '/cars/giulia-qv/', 'Performance version')],
+              'alfa-romeo-stelvio': [('Stelvio Quadrifoglio', '/cars/stelvio-qv/', 'Performance version'), ('Giulia', '/cars/alfa-romeo-giulia/', 'the sedan, same platform'), ('4C', '/cars/alfa-4c/', 'Alfa Romeo sports car')],
+              'genesis-g80': [('Hyundai Genesis sedan', '/cars/hyundai-genesis/', 'the same car before 2017'), ('G70 3.3T', '/cars/genesis-g70-33t/', 'Performance, smaller sedan'),
+                              ('GV80', '/cars/genesis-gv80/', 'SUV'), ('GV70', '/cars/genesis-gv70/', 'SUV')],
+              'genesis-gv70': [('G70 3.3T', '/cars/genesis-g70-33t/', 'Performance sedan'), ('GV80', '/cars/genesis-gv80/', 'larger SUV'), ('G80', '/cars/genesis-g80/', 'sedan')],
+              'genesis-gv80': [('GV70', '/cars/genesis-gv70/', 'smaller SUV'), ('G80', '/cars/genesis-g80/', 'sedan'), ('G70 3.3T', '/cars/genesis-g70-33t/', 'Performance sedan')],
+              'hyundai-genesis': [('Genesis G80', '/cars/genesis-g80/', 'the same car from 2017')]}
+    EU_REL['alfa-romeo-giulia'].append(('Stelvio', '/cars/alfa-romeo-stelvio/', 'the SUV, same platform'))
+    def EU_REL_ROW(fid):
+        rs = EU_REL.get(fid) or []
+        if not rs: return ''
+        return (f'<nav class="n3-row n3-kids" aria-label="Related pages">{EU_CSS}<p class="n3-h">Related pages</p><div class="n3-cs">'
+                + ''.join(f'<a class="n3-c" href="{E(u)}"><b>{E(lab)}</b><small>{E(sm)}</small></a>' for lab, u, sm in rs) + '</div></nav>')
     def EU_XKIDS_ROW(fid, here=''):
         ks = [k for k in EU_XKIDS.get(fid) or [] if k[1] != here]
-        if not ks: return ''
+        if not ks: return EU_REL_ROW(fid)
         return (f'<nav class="n3-row n3-kids" aria-label="Other versions of this car">{EU_CSS}<p class="n3-h">Other versions</p><div class="n3-cs">'
-                + ''.join(f'<a class="n3-c" href="{E(u)}"><b>{E(lab)}</b><small>{kd}</small></a>' for lab, u, kd in ks) + '</div></nav>')
+                + ''.join(f'<a class="n3-c" href="{E(u)}"><b>{E(lab)}</b><small>{kd}</small></a>' for lab, u, kd in ks) + '</div></nav>' + EU_REL_ROW(fid))
     EU_SC_PARENT = {}
     for _c in SCX:
         _fid = EU_PARENT(_slg(_c['name']), _c['name'])
@@ -182,7 +203,7 @@ if ENGU == 'hooks':
     _EU_PIN0 = PIN_HTML
     def PIN_HTML(fid, y=None):
         out = _EU_PIN0(fid, y)
-        if fid in EU_MODELS: return out + EU_ROW(fid, y) + EU_KIDS_ROW(fid, y)
+        if fid in EU_MODELS: return out + EU_ROW(fid, y) + EU_KIDS_ROW(fid, y) + EU_REL_ROW(fid)
         if fid in EU_EV_PARENT:   # an electric page whose gas twin has its own model page
             c = next((c for c in EVX if c['slug'] == fid), None)
             return out + EU_PARENT_ROW(EU_EV_PARENT[fid], f'/electric/{fid}/', _evyears(c) if c else ())

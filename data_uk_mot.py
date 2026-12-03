@@ -26,6 +26,9 @@ MIN_TESTS = 1000                   # tests a make + model + year needs before it
 HUB_MIN = 10000                    # tests (in scored years) before a model is listed on the hub
 PAGES = 100                        # pages for the top models by tests ...
 PAGES_ALSO = [('TOYOTA', 'Avensis')]   # ... plus these (a viewer asked about the Avensis)
+# 12-02 requests (REQUESTS BUILD 12-02): Toyota Hilux, the Alfa Romeo Giulietta, Dacia and Citroen models with enough MOT tests for a page
+PAGES_ALSO += [('TOYOTA', 'Hilux'), ('ALFA ROMEO', 'Giulietta'), ('DACIA', 'Logan'), ('CITROEN', 'C3 Aircross'), ('CITROEN', 'Xsara'), ('CITROEN', 'C4 Cactus'),
+               ('CITROEN', 'Grand C4 Picasso'), ('CITROEN', 'C5'), ('CITROEN', 'Nemo'), ('CITROEN', 'C2'), ('CITROEN', 'DS4')]
 
 # ---------------------------------------------------------------- makes
 MAKE_FIX = {'MERCEDES': 'MERCEDES-BENZ', 'MERCEDES BENZ': 'MERCEDES-BENZ', 'VW': 'VOLKSWAGEN', 'LANDROVER': 'LAND ROVER',

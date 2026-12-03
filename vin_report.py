@@ -63,6 +63,9 @@ def vr_write(out_dir):
                               pln=PLN(v), n=v.get('n'), all=(x.get('sev') or {}).get('total'), parts=parts, rc=len(x['recalls']) if 'recalls' in x else None,
                               yt=[rk[y], len(rk)] if y in rk else None, eng=eng, td=_vr_td(v.get('parts') or [], x.get('comps')),
                               nm=_ra_names(f['id'], y) if '_ra_names' in globals() else None)   # 11-15 4d: NHTSA make/model names for the /saved/ recall-alert signup (same as the year page's box)
+            _wp = [dict(t=w['short'], b=_vrre.sub(r'<[^>]+>', '', w['body']).replace('&#39;', "'").replace('&ndash;', '–'), u=w['src'], n=w['srcn'])
+                   for w in (globals().get('WEP') or {}).get(f['id'], []) if w['y0'] <= y <= w['y1']]
+            if _wp: ys[str(y)]['wep'] = _wp   # 12-02: automaker warranty extensions (not recalls) for this model year (build.py WEP)
             tot += 1
         d = dict(id=f['id'], name=f['name'], url=CARU(f), ytn=len(rk), years=ys)
         with open(_vros.path.join(out_dir, f['id'].replace('/', '_') + '.json'), 'w', encoding='utf-8') as fh: _vrj.dump(d, fh, ensure_ascii=False, separators=(',', ':'))

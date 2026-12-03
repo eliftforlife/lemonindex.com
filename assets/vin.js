@@ -179,7 +179,8 @@
     out.innerHTML = warn + card(label, sub, Y, D, y, short)
       + `<section class="vr-sec"><h2>The car</h2><div class="vin-card"><dl>${dl}</dl>${hit && !D ? `<a class="btn" href="/cars/${hit.id}/">See every ${esc(hit.n)} year →</a>` : hit ? '' : '<p class="note">We don&#39;t cover this model yet, so there&#39;s no model-year score. Its recalls are below.</p>'}</div></section>`
       + `<section class="vr-sec vr-td"><h2>What to check on a test drive</h2>${Y && Y.td.length ? `<p class="note">One check for each of the ${y} ${esc(short)}&#39;s top complaint areas in NHTSA owner complaints, biggest first. A mechanic&#39;s inspection still matters most.</p>` : ''}${td}</section>`
-      + `<section class="vin-recalls" id="vinrc" aria-live="polite"><p>Looking up recalls…</p></section>`;
+      + `<section class="vin-recalls" id="vinrc" aria-live="polite"><p>Looking up recalls…</p></section>`
+      + (Y && Y.wep ? `<section class="vr-sec vr-wep"><h2>Warranty extensions (not recalls)</h2>${Y.wep.map(w => `<p><b>${esc(w.t)}.</b> ${esc(w.b)} <small>Source: <a href="${esc(w.u)}" rel="noopener" target="_blank">${esc(w.n)}</a></small></p>`).join('')}<p class="note">An automaker&#39;s warranty extension isn&#39;t a safety recall, so NHTSA&#39;s recall list doesn&#39;t show it.</p></section>` : '');   // 12-02
     requestAnimationFrame(() => requestAnimationFrame(() => out.querySelectorAll('[data-vrg]').forEach(g => g.classList.add('in'))));
     if (window.LSAVE) LSAVE.sync(out);   // 11-14 growth 4d: the Save button (saved.js) shows whether this model year is already saved
     const sb = out.querySelector('.vr-share');
