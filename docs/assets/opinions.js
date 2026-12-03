@@ -19,7 +19,7 @@
   const G0 = +box.dataset.g0 || 0, G1 = +box.dataset.g1 || 0, inG = o => o.year >= G0 && o.year <= G1;
   const renderGen = ops => {
     const mine = ops.filter(inG), oth = ops.filter(o => !inG(o));
-    list.replaceChildren(...(mine.length ? mine.map(item) : [el('p', 'rd-none', box.dataset.none || '')]));
+    list.replaceChildren(...(mine.length ? mine.map(item) : box.dataset.none ? [el('p', 'rd-none', box.dataset.none)] : []));   // 12-03: no empty-state line
     if (oth.length) { const d = el('details', 'rd2-oth'); d.append(el('summary', '', `Other ${box.dataset.short || ''} years (${oth.length})`), ...oth.map(item)); list.append(d); }
     head.hidden = false;
   };
