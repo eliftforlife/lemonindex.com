@@ -1099,6 +1099,35 @@ await test('feed: cached 60 s, then Stripe again; Stripe down -> the last good f
     assert.equal(V2L.checkImages(null), null); assert.equal(V2L.checkImages([]), null); assert.equal(V2L.checkImages([ok, ok, ok]).length, 3);
     for (const bad of [[ok, ok, ok, ok], [ok, { type: 'image/gif', data: png }], ok, [ok, null]]) assert.throws(() => V2L.checkImages(bad), /image/);
   });
+  await test('12-02 r6: Spanish and mixed ads; the trim never blocks a check; a bad field is named', async () => {
+    const ES = 'Vendo 2016 Honda Accord EX, mi carro de diario. Título limpio. 98.500 millas. Precio $13.500 a tratar. Necesita frenos.';
+    const MIX = '2016 Honda Accord EX\n$13,500\nClean title / título limpio\n98,500 millas\nNavegación, cámara de reversa, llave de presencia\nNecesita bomba de agua pronto\nPrecio a tratar';
+    assert.deepEqual(V2L.readNumbers(ES), { miles: 98500, price: 13500, seller: 'private' });
+    assert.deepEqual(V2L.readNumbers(MIX), { miles: 98500, price: 13500, seller: null });
+    assert.deepEqual(V2L.readNumbers('Kilometraje: 140,000. Precio: 2,999'), { miles: 140000, price: 2999, seller: null });     // a US ad's "kilometraje" = its miles
+    assert.deepEqual(V2L.readNumbers('225.000 km, precio 9.800 dólares'), { miles: 139808, price: 9800, seller: null, km: 225000 });
+    assert.deepEqual(V2L.readNumbers('Odómetro 180 mil millas, pido 4500 efectivo'), { miles: 180000, price: 4500, seller: null });
+    assert.equal(V2L.readNumbers('Vendo 2012 mi carro, 140,000 millas').miles, 140000);                  // "2012 mi carro" is "my car", not 2,012 miles
+    assert.equal(V2L.readNumbers('2016 Accord, 186,000 miles, $3,500').miles, 186000);
+    let r = V2L.readCar(ES, IDX); assert.equal(r.car.id, 'honda-accord'); assert.equal(r.year, 2016);
+    r = V2L.readCar('Año 2016, Honda Accord, 4 cilindros', IDX); assert.equal(r.car.id, 'honda-accord'); assert.equal(r.year, 2016);
+    const tt = V2L.readTitle('Título de salvamento, estuvo inundado'); assert.ok(tt.salvage && tt.flood && !tt.rebuilt);
+    assert.ok(V2L.readTitle('título reconstruido').rebuilt);
+    // the trim: cleaned, accents fine, anything else dropped (never a refused check)
+    for (const [t, want] of [['i6 3.0t', 'i6 3.0t'], ['A6\u00a03.0T', 'A6 3.0T'], ['\u200eA6 3.0T\u200f', 'A6 3.0T'], ['Premium Edición', 'Premium Edición'],
+      ['2.0L I4 two-motor e:HEV Hybrid', '2.0L I4 two-motor e:HEV Hybrid'], ['<script>', ''], ['call evil.com', ''], ['x'.repeat(61), ''], [null, ''], [42, '42']])
+      assert.equal(V2L.cleanTrim(t), want, JSON.stringify(t));
+    const car = { year: 2016, model: 'honda-accord', miles: 98500, price: 13500 };
+    for (const trim of ['i6 3.0t', 'A6 3.0t', 'A6\u00a03.0T', '\u200eEX-L\u200f', 'EX “Sport”', '<b>EX</b>', 'é'.repeat(80)])
+      assert.ok(V2L.readFields({ ...car, trim }, IDX, ES).read.car, trim);
+    for (const [c, f] of [[{ ...car, model: 'audi-a9' }, 'model'], [{ ...car, year: '' }, 'year'], [{ ...car, year: 2016.5 }, 'year'], [{ ...car, miles: 700000 }, 'miles'],
+      [{ ...car, miles: '' }, 'miles'], [{ ...car, price: 300 }, 'price'], [{ ...car, price: 600000 }, 'price']])
+      assert.throws(() => V2L.readFields(c, IDX, ''), e => e.code === 'fields:' + f, f);
+    // a Spanish quote can be shown as written; a lookalike link with an accent is still caught
+    assert.ok(!V2L.hasContact('Necesita bomba de agua pronto') && !V2L.hasContact('Navegación, cámara de reversa') && !V2L.hasContact('¿Título limpio? Sí'));
+    assert.ok(!V2L.hasContact('98.500 millas, $13.500', [], new Set([98500, 13500])));
+    assert.ok(V2L.hasContact('PAGÁ.COM') && V2L.hasContact('págame en evíl.shop') && V2L.hasContact('llama al seis cero dos cinco cinco cinco uno dos tres') && V2L.hasContact('Ⅾ€ρ'));
+  });
   await test('listing v2 routes: /lc/read pre-fills; /lc/check takes the confirmed car + a screenshot; bad input never uses a check', async () => {
     const U = await signin('v2@example.com');
     const rd = await call('POST', '/lc/read', { token: U.token, body: { text: '2016 Honda Accord EX-L V6, 186,000 miles, $3,500 OBO' } });
@@ -1110,8 +1139,8 @@ await test('feed: cached 60 s, then Stripe again; Stripe down -> the last good f
     const n0 = await left();
     for (const [b, err] of [[{ image: { type: 'image/png', data: png } }, 'fields'], [{ car, image: { type: 'image/jpeg', data: png } }, 'image'],
       [{ car, images: Array(4).fill({ type: 'image/png', data: png }) }, 'image'], [{ car, images: [{ type: 'image/png', data: png }, { type: 'image/png', data: 'x' }] }, 'image'],
-      [{ car: { ...car, model: 'nope' }, image: { type: 'image/png', data: png } }, 'fields'], [{ car: { ...car, miles: null }, text: '2016 Honda Accord, runs fine, cold AC' }, 'fields'],
-      [{ car: { ...car, trim: '<script>' }, image: { type: 'image/png', data: png } }, 'fields']]) {
+      [{ car: { ...car, model: 'nope' }, image: { type: 'image/png', data: png } }, 'fields:model'], [{ car: { ...car, miles: null }, text: '2016 Honda Accord, runs fine, cold AC' }, 'fields:miles'],
+      [{ car: { ...car, year: 1970 }, image: { type: 'image/png', data: png } }, 'fields:year'], [{ car: { ...car, price: 12 }, image: { type: 'image/png', data: png } }, 'fields:price']]) {
       const r = await call('POST', '/lc/check', { token: U.token, body: b }); assert.equal(r.s, 400, JSON.stringify(r.j)); assert.equal(r.j.error, err);
     }
     assert.equal(await left(), n0);
@@ -1192,7 +1221,7 @@ await test('feed: cached 60 s, then Stripe again; Stripe down -> the last good f
       'six oh two five five five twelve thirty four', '555 then 123 then 4567', 'Call 555 and ask for 1234', 'twenty twenty twenty one', 'Text five five five, then one two, then three four',
       // characters outside the safe ASCII set
       'evil' + cp(0x3002) + 'com', 'evil' + cp(0x2024) + 'com', 'evil' + cp(0xB7) + 'com', 'evil' + cp(0xFF61) + 'com', 'evil' + cp(0x2027) + 'com', fw('evil.com'),
-      'e' + cp(0x200B) + 'vil.com', 'evil' + cp(0x200B) + 'cars', 'e' + cp(0x301) + 'vil', 'car' + cp(0xFE0F), cp(0x1F697) + ' deal', 'evil' + cp(0xE0063) + 'x', 'evil' + cp(0x0441) + 'om',
+      'e' + cp(0x200B) + 'vil.com', 'evil' + cp(0x200B) + 'cars', 'e' + cp(0x301) + 'vil.com', 'e' + cp(0x304) + 'vil', 'evil' + cp(0x301) + '.com', 'pag' + cp(0xE1) + '.Com', 'car' + cp(0xFE0F), cp(0x1F697) + ' deal', 'evil' + cp(0xE0063) + 'x', 'evil' + cp(0x0441) + 'om',
       'a@b.co', 'DM @evil', 'see #evil', 'evil[.]com', 'evil{.}com', 'evil_dot_com', 'see ' + cp(0x0665).repeat(3) + '1234',
       // dots spelled or faked in ASCII
       'evil . com', 'evil. com', 'e.g. the 2.4L EX', 'i.e. U.S. models', 'evil (dot) com', 'evil dot com', 'evil dot cars', 'evildotcom', 'evil-dot-shop', 'evil(dot)com', 'evil(.)com', 'evil,com', 'evil/com',

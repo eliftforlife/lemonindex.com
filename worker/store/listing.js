@@ -49,30 +49,41 @@ function prepIndex(idx) {
 }
 
 const NUM = s => Number(String(s).replace(/,/g, ''));
+// "140,000", "140.000" (Spanish thousands), "98.5" -> a number; a dot followed by exactly 3-digit groups is a thousands separator
+const NUMX = s => /^\d{1,3}(?:\.\d{3})+$/.test(String(s)) ? Number(String(s).replace(/\./g, '')) : NUM(s);
+const NRE = String.raw`\d{1,3}(?:[,.]\d{3})+|\d+(?:\.\d+)?`;
+const KM_MI = 0.621371;
+// 12-02 r6: Spanish and mixed ads too (millas, kilometraje / km -> miles with `km` kept so the page can say so, precio, a tratar = OBO)
 export function readNumbers(text) {
-  const t = text.replace(/ /g, ' ');
-  let miles = null, price = null;
-  const mi = [/(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(k|K)?\s*(?:miles|mi\b|mile\b|mls\b)/, /(?:mileage|odometer|miles)\s*[:\-–]?\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(k|K)?/i];
-  for (const re of mi) {
-    const m = re.exec(t); if (!m) continue;
-    let v = NUM(m[1]) * (m[2] ? 1000 : 1);
-    if (!m[2] && v < 1000 && /\.\d/.test(m[1])) v *= 1000;          // "98.5 miles" is never meant
-    if (v >= 50 && v <= 600000) { miles = Math.round(v); break; }
+  const t = text.replace(/[\u00a0\u2007\u202f]/g, ' ').replace(/[\u200b-\u200f\u2060\ufeff]/g, '');
+  let miles = null, price = null, km = null;
+  const MI_U = String.raw`miles|mi\b|mile\b|mls\b|millas|milla\b|kil[oó]metros|kms?\b|kil[oó]metraje`;
+  const mi = [new RegExp(String.raw`(${NRE})\s*(k|K|mil\b)?\s*(${MI_U})`, 'gi'),
+    new RegExp(String.raw`(mileage|odometer|miles|millas|millaje|kilometraje|kil[oó]metros|od[oó]metro|km)\s*[:\-\u2013]?\s*(${NRE})\s*(k|K|mil\b)?`, 'gi')];
+  // every match, first that fits; a bare year before "mi" is Spanish "my" ("2012 mi carro"), never miles
+  outer: for (const [i, re] of mi.entries()) for (const m of t.matchAll(re)) {
+    const num = i ? m[2] : m[1], kk = i ? m[3] : m[2], unit = (i ? m[1] : m[3]).toLowerCase();
+    if (!i && !kk && unit === 'mi' && /^(19[89]\d|20[0-3]\d)$/.test(num)) continue;
+    let v = NUMX(num) * (kk ? 1000 : 1);
+    if (!kk && v < 1000 && /\.\d/.test(num)) v *= 1000;          // "98.5 miles" is never meant
+    const isKm = /^(km|kms|kil[oó]metros)$/.test(unit);          // kilometraje / millaje are just 'mileage' (US ads in Spanish): miles
+    if (isKm) v *= KM_MI;
+    if (v >= 50 && v <= 600000) { miles = Math.round(v); km = isKm ? Math.round(v / KM_MI) : null; break outer; }
   }
   const cands = [];
-  const pr = /(\$\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(\s*[kK]\b)?)|(?:asking|price|obo|firm|cash)\s*[:\-–]?\s*\$?\s*(\d{1,3}(?:,\d{3})+|\d{4,6})/gi;
+  const pr = new RegExp(String.raw`(\$\s*(${NRE})(\s*[kK]\b)?)|(?:asking|price|precio|obo|firm|cash|efectivo|pido)\s*[:\-\u2013]?\s*\$?\s*(\d{1,3}(?:[,.]\d{3})+|\d{4,6})`, 'gi');
   for (let m; (m = pr.exec(t));) {
-    const raw = m[2] || m[4], v = NUM(raw) * (m[3] ? 1000 : 1);
+    const raw = m[2] || m[4], v = NUMX(raw) * (m[3] ? 1000 : 1);
     if (!(v >= 500 && v <= 500000)) continue;
     const near = t.slice(Math.max(0, m.index - 30), m.index + m[0].length + 30).toLowerCase();
-    const strong = /asking|price|obo|firm|cash|negotiable|o\.b\.o|listed at/.test(near) || !m[2];
-    const weak = /repair|spent|replaced|new |worth|receipts|invested|paid|book|kbb|msrp/.test(near);
+    const strong = /asking|price|precio|obo|firm|cash|efectivo|negotiable|negociable|a tratar|o\.b\.o|listed at|pido/.test(near) || !m[2];
+    const weak = /repair|spent|replaced|new |worth|receipts|invested|paid|book|kbb|msrp|reparaci|gast[eé]|invert|pagu[eé]|nuev[oa]/.test(near);
     cands.push({ v: Math.round(v), at: m.index, s: (strong ? 2 : 0) - (weak ? 3 : 0) });
   }
   if (cands.length) price = cands.sort((a, b) => b.s - a.s || a.at - b.at)[0].v;
-  const dealer = /\bdealer(ship)?\b|\bwe finance\b|financing available|stock\s*#|\bdoc(ument)? fee\b|\bcertified pre-owned\b/i.test(t);
-  const privat = /\bprivate (seller|party|sale)\b|\bby owner\b|\bmy (car|truck)\b|\bi('ve| have) (owned|had)\b/i.test(t);
-  return { miles, price, seller: dealer && !privat ? 'dealer' : privat && !dealer ? 'private' : null };
+  const dealer = /\bdealer(ship)?\b|\bwe finance\b|financing available|stock\s*#|\bdoc(ument)? fee\b|\bcertified pre-owned\b|\bconcesionari[oa]\b|\bfinanciamos\b|financiamiento disponible|\bagencia\b/i.test(t);
+  const privat = /\bprivate (seller|party|sale)\b|\bby owner\b|\bmy (car|truck)\b|\bi('ve| have) (owned|had)\b|\bpor due[nñ]o\b|\b(vendedor|venta) particular\b|\bmi (carro|coche|auto|troca|camioneta)\b/i.test(t);
+  return { miles, price, seller: dealer && !privat ? 'dealer' : privat && !dealer ? 'private' : null, ...(km ? { km } : {}) };
 }
 
 export function readCar(text, idx) {
@@ -190,6 +201,10 @@ const codePrice = pc => pc.private_party && pc.dealer ? `Our estimate for ${pc.m
 //    words included (one = 1, twelve / twenty / hundred = 2, thousand = 3, million = 6); a single number (no neighbours) that exactly matches
 //    our facts, our exact recall ids and model years 1980-2030 are not counted. 7 or more digits = it could be a phone number = fail.
 const SAFE = /^[A-Za-z0-9 .,;:'"!?()\-\/$%&+]*$/;
+// 12-02 r6: Spanish ads. Only these precomposed letters and the inverted marks pass rule 1, and they're folded to plain ASCII
+// before rules 2-6, so "PAGÁ.COM" is checked exactly like "PAGA.COM".
+const ES_CH = /[áéíóúüñÁÉÍÓÚÜÑ¿¡]/g;
+const foldEs = s => s.replace(ES_CH, c => c === '¿' ? '?' : c === '¡' ? '!' : c.normalize('NFD').charAt(0));
 export const toAscii = s => String(s == null ? '' : s).normalize('NFKC')
   .replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, '-').replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'").replace(/[\u201C-\u201F\u2033]/g, '"').replace(/[\t\n\r]/g, ' ');
 // our hosts: nothing glued before (no label, '-', '.', '@' or '_'), and nothing after but the end of the host (no '-', label or ".more")
@@ -200,7 +215,9 @@ const SLASH_OK = new Set(['and/or', 'a/c', 'n/a', 'km/h', 'mi/h', 'w/o', 'w/out'
 const VIN_RE = /\b(?=[A-HJ-NPR-Z0-9]*\d)(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NPR-Z0-9]{17}\b/i;
 const WORD_DIGITS = { zero: 1, oh: 1, one: 1, two: 1, three: 1, four: 1, five: 1, six: 1, seven: 1, eight: 1, nine: 1, ten: 2, eleven: 2, twelve: 2, thirteen: 2, fourteen: 2,
   fifteen: 2, sixteen: 2, seventeen: 2, eighteen: 2, nineteen: 2, twenty: 2, thirty: 2, forty: 2, fourty: 2, fifty: 2, sixty: 2, seventy: 2, eighty: 2, ninety: 2,
-  hundred: 2, thousand: 3, million: 6 };
+  hundred: 2, thousand: 3, million: 6,
+  cero: 1, uno: 1, una: 1, dos: 1, tres: 1, cuatro: 1, cinco: 1, seis: 1, siete: 1, ocho: 1, nueve: 1, diez: 2, once: 2, doce: 2, trece: 2, catorce: 2, quince: 2,
+  veinte: 2, treinta: 2, cuarenta: 2, cincuenta: 2, sesenta: 2, setenta: 2, ochenta: 2, noventa: 2, cien: 2, ciento: 2, mil: 3, millon: 6 };
 export function digitsLeft(o, ids = [], nums = null) {
   let s = o;
   const idl = ids.filter(x => /^[A-Za-z0-9]+$/.test(String(x || '')));
@@ -209,8 +226,8 @@ export function digitsLeft(o, ids = [], nums = null) {
   s = s.replace(/\d+(?:[\s\-.()\/,+$]{1,3}\d+)*(?:\s?[kK](?![A-Za-z0-9]))?/g, (m, off, str) => {
     const k = /[kK]$/.test(m), run = k ? m.replace(/\s?[kK]$/, '') : m;
     if ((run.match(/\d/g) || []).length >= 7) return m;                       // never excused
-    if (!/^(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)$/.test(run) || /[A-Za-z0-9]/.test(str[off - 1] || '') || /[A-Za-z0-9]/.test(str[off + m.length] || '')) return m;
-    const v = Math.round(NUM(run) * (k ? 1000 : 1));
+    if (!/^(?:\d{1,3}(?:[,.]\d{3})+|\d+(?:\.\d+)?)$/.test(run) || /[A-Za-z0-9]/.test(str[off - 1] || '') || /[A-Za-z0-9]/.test(str[off + m.length] || '')) return m;
+    const v = Math.round(NUMX(run) * (k ? 1000 : 1));
     if (nums && nums.has(v)) return ' ';
     if (!k && /^\d{4}$/.test(run) && v >= 1980 && v <= 2030) return ' ';
     return m;
@@ -221,8 +238,9 @@ export function digitsLeft(o, ids = [], nums = null) {
 }
 // raw = one quote; ids = our recall ids for this car; nums = Set of the numbers in our facts. true = don't show it.
 export function hasContact(raw, ids = [], nums = null) {
-  const o = toAscii(raw);
-  if (!SAFE.test(o)) return true;                                                   // 1
+  const o0 = toAscii(raw);
+  if (!SAFE.test(o0.replace(ES_CH, 'a'))) return true;                             // 1
+  const o = foldEs(o0);
   const h = o.replace(HOST_OK, 'site');
   if (/\b(?:https?|hxxps?|ftp)\b|:\/\/|\bwww\b/i.test(h) || VIN_RE.test(o)) return true;
   if (/\.[a-z]/.test(h.replace(DOT_RUN, '.'))) return true;                         // 2
@@ -378,10 +396,10 @@ const hit = (t, re) => { for (let m, r = new RegExp(re.source, 'gi'); (m = r.exe
 export function readTitle(text) {
   const t = String(text || '');
   return {
-    salvage: hit(t, /\bsalvaged?\b(?!\s*(yard|parts?)\b)/),
-    rebuilt: hit(t, /\b(rebuilt|reconstructed|rebuildable)\s+(title|status)\b|\btitle\s*(status)?\s*[:-]?\s*(is\s+)?(rebuilt|reconstructed)\b|\b(rebuilt|r)\s*-\s*title\b/),
+    salvage: hit(t, /\bsalvaged?\b(?!\s*(yard|parts?)\b)|t[ií]tulo\s+(de\s+)?(salvamento|rescate|rescatado)\b/),
+    rebuilt: hit(t, /\b(rebuilt|reconstructed|rebuildable)\s+(title|status)\b|\btitle\s*(status)?\s*[:-]?\s*(is\s+)?(rebuilt|reconstructed)\b|\b(rebuilt|r)\s*-\s*title\b|t[ií]tulo\s+(reconstruido|rebuilt)\b/),
     buyback: hit(t, /\blemon\s*(law)?\s*(buy\s*-?\s*back|title)\b|\b(manufacturer|factory)\s+buy\s*-?\s*back\b|\bbuyback\s+title\b/),
-    flood: hit(t, /\bflood(ed)?\s*(title|damaged?|car|vehicle|truck)\b|\btitle\s*[:-]?\s*flood\b|\bwater\s+damaged?\b|\bwas\s+flooded\b/),
+    flood: hit(t, /\bflood(ed)?\s*(title|damaged?|car|vehicle|truck)\b|\btitle\s*[:-]?\s*flood\b|\bwater\s+damaged?\b|\bwas\s+flooded\b|\binundad[oa]\b|\binundaci[oó]n\b|\bda[nñ]os?\s+por\s+agua\b/),
   };
 }
 // the row's fields (store_lib.js adds the keyed hash). null = nothing worth keeping (a bad number in the ad).
@@ -458,15 +476,25 @@ export function checkImages(list) {
   if (out.length !== list.length) throw new LcError('image', 400);
   return out.length ? out : null;
 }
-const TRIM_OK = /^[A-Za-z0-9 .,\-/+&()]{0,40}$/;
+// 12-02 r6: the trim is optional and never blocks a check. Cleaned (invisible marks, no-break spaces), letters with accents allowed,
+// up to 60; anything else (or anything that looks like a link or contact) is dropped, not refused.
+const TRIM_OK = /^[\p{L}\p{N} .,\-/+&()':]{0,60}$/u;
+export function cleanTrim(v) {
+  const t = String(v == null ? '' : v).normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff]/g, '')
+    .replace(/[\s\u00a0]+/g, ' ').trim();
+  return t && TRIM_OK.test(t) && !hasContact(t) ? t : '';
+}
 const int = v => (typeof v === 'number' && Number.isInteger(v)) ? v : (typeof v === 'string' && /^\d{1,7}$/.test(v.replace(/,/g, '')) ? Number(v.replace(/,/g, '')) : NaN);
-// the shopper-confirmed fields -> {read, nums, trim}; throws LcError('fields') on anything off (the page checks the same before sending)
+// the shopper-confirmed fields -> {read, nums, trim}; throws LcError('fields:<field>') naming the first field that's off (the page checks the same first)
 export function readFields(car, idx, text) {
   if (!car || typeof car !== 'object' || Array.isArray(car)) throw new LcError('fields', 400);
   const m = prepIndex(idx).byId.get(typeof car.model === 'string' ? car.model : '');
   const year = int(car.year), miles = int(car.miles), price = car.price == null || car.price === '' ? null : int(car.price);
-  const trim = car.trim == null ? '' : String(car.trim).trim();
-  if (!m || !(year >= MIN_YEAR && year <= MAX_YEAR) || !(miles >= 0 && miles <= 600000) || (price != null && !(price >= 500 && price <= 500000)) || !TRIM_OK.test(trim)) throw new LcError('fields', 400);
+  const bad = !m ? 'model' : !(year >= MIN_YEAR && year <= MAX_YEAR) ? 'year' : !(miles >= 0 && miles <= 600000) ? 'miles'
+    : price != null && !(price >= 500 && price <= 500000) ? 'price' : null;
+  if (bad) { console.log('lc: fields', bad); throw new LcError('fields:' + bad, 400); }
+  const trim = cleanTrim(car.trim);
+  if (!trim && car.trim != null && String(car.trim).trim()) console.log('lc: trim dropped');
   const seller = text ? readNumbers(text).seller : null;
   return { read: { year, car: m }, nums: { miles, price, seller }, trim };
 }
@@ -592,7 +620,7 @@ export async function readAd(env, text) {
     const M = await siteJson(env, `/listing-check/d/${lcFile(read.car.id)}.json`), G = M && read.year ? genFor(M.v2, read.year) : null;
     if (G) { const k = engineFor(text, G.eng); engine = k ? G.eng[k] : null; }
   }
-  return { year: read.year, model: read.car ? read.car.id : null, name: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller, engine };
+  return { year: read.year, model: read.car ? read.car.id : null, name: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller, engine, km: nums.km || null };
 }
 
 export class LcError extends Error { constructor(code, status) { super(code); this.code = code; this.status = status; } }
