@@ -78,6 +78,7 @@
       const j = await r.json().catch(() => ({}));
       if (j.error) say(ERR[j.error] || 'Something went wrong. Try again in a minute.');
       else if (j.status === 'approved') { setOpen(false); say('Thanks! Your opinion is up.', true); head.hidden = false; if (j.op) list.prepend(item(j.op)); }
+      else if (j.held) { setOpen(false); say('Thanks! It’s being reviewed right now. We’ll put it on the site as long as it has no heavy swearing, personal info or spam.', true); }
       else if (j.status === 'pending') { setOpen(false); say('Thanks! It’s waiting for its check and will show within the hour if it passes.', true); }
       else say(`It wasn’t posted: ${j.reason || 'it didn’t pass review.'} You can edit it and try again.`);
     } catch (err) { say('Couldn’t reach the server. Check your connection and try again.'); }

@@ -10,13 +10,20 @@
 # into "Check a listing · X left". Home, checklists and guides keep the compact card.
 import re as _lckre
 
-LCK_V = '2'
+LCK_V = '3'
 LCK_HTML = ('<aside class="lck" data-lck aria-label="Listing Checker"><div class="lck-t"><b>Listing Checker</b><span>Use AI to check a listing for free.</span></div>'
             '<div class="lck-a"><a class="lck-b" href="/listing-check/" data-lck-b>Get 5 free listing checks</a><small class="lck-n" data-lck-n hidden></small></div></aside>'
             f'<script src="/assets/lck.js?v={LCK_V}" defer></script>')
-LCK_YEAR_HTML = ('<section class="mhb-i lcy-w" data-lck aria-label="Listing Checker"><link rel="stylesheet" href="/assets/lck.css?v=1">'
+LCK_YEAR_HTML = ('<section class="mhb-i lcy-w" data-lck aria-label="Listing Checker"><link rel="stylesheet" href="/assets/lck.css?v=2">'
                  '<a class="lcy" href="/listing-check/"><span class="lcy-t"><b>Listing Checker</b><small data-lck-line>Get 5 free listing checks</small></span>'
                  '<span class="lcy-p"><img src="/assets/icons/checklist.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span></a></section>'
+                 f'<script src="/assets/lck.js?v={LCK_V}" defer></script>')
+# r9 (Elijah 12-02): the home card is just "Check a listing" over two pressable buttons, Paste listing and Add screenshot (assets/lck.js)
+LCK_HOME_HTML = ('<section class="lch" data-lck aria-label="Listing Checker"><link rel="stylesheet" href="/assets/lck.css?v=2"><h2 class="lch-h">Check a listing</h2><div class="lch-2">'
+                 '<a class="lch-b" href="/listing-check/#paste" data-lch-paste><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1.2"/><path d="M16 4.5h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2h2"/><path d="M8.5 12h7M8.5 16h4.5"/></svg><span>Paste listing</span></a>'
+                 '<label class="lch-b"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m20.5 15.5-4.5-4.5-9.5 9"/></svg><span data-lch-shot-l>Add screenshot</span>'
+                 '<input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-lch-shot></label></div>'
+                 '<small class="lch-n" data-lck-n hidden></small></section>'
                  f'<script src="/assets/lck.js?v={LCK_V}" defer></script>')
 _LCK_YEAR = _lckre.compile(r'^/cars/[^/]+/\d{4}/$')
 _LCK_PAIR = _lckre.compile(r'^/compare/[^/]+-vs-[^/]+/$')
@@ -37,7 +44,7 @@ def LCK_HOOK(path, doc):
             j = doc.find('</section>', i) if i >= 0 else -1
             if j >= 0: out = doc[:j + 10] + LCK_YEAR_HTML.replace('mhb-i lcy-w', 'lcy-w') + doc[j + 10:]
     elif path == '/':
-        out = _lck_before(doc, '<nav class="hk" id="kinds"')
+        out = _lck_before(doc, '<nav class="hk" id="kinds"', LCK_HOME_HTML)
     elif path == '/guides/negotiate/':
         out = _lck_before(doc, '<h2 class="g4-h2">8 steps</h2>')
     elif path == '/budget/':
