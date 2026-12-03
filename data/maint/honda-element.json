@@ -1,0 +1,58 @@
+{
+ "model": "honda-element",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-element-g1": {
+   "years": [
+    2003,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Element owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AEL0505OM/enu/EL0505OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2006 Element owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AEL0606OM/enu/EL0606OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "Automatic. Honda says first at 120,000 mi or 6 years, then every 90,000 mi or 5 years",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "missing": "2005-2006 only: spark plug and differential mileage are in a chart graphic. 2003-2004 and 2007-2011 not sourced (2007 on may use the Maintenance Minder)."
+  }
+ }
+}

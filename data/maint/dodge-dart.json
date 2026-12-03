@@ -1,0 +1,85 @@
+{
+ "model": "dodge-dart",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "dodge-dart-g1": {
+   "years": [
+    2013,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Dodge Dart User's Guide (includes the maintenance schedule)",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Dart/200.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Mileage only, no yearly limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0",
+      "2.4"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Mileage only, no yearly limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

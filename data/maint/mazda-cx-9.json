@@ -1,0 +1,125 @@
+{
+ "model": "mazda-cx-9",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-cx-9-g1": {
+   "years": [
+    2007,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2008/cx-9/2008-cx-9-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2010/cx-9/2010-cx-9-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2013 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2013/cx-9/2013-cx-9-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2015 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2015/cx-9/2015-cx-9-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal schedule, every 100,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Other coolant types are shorter.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda-cx-9-g2": {
+   "years": [
+    2016,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2016/cx-9/2016-cx-9-scheduled-maintainance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2020 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2020/cx-9/2020-cx9-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2022 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2022/cx-9/2022-cx-9-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2023 CX-9 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-9/2023-cx-9-schedule-maintenace.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": "Normal schedule, every 40,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Other coolant types are shorter.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

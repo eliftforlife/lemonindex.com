@@ -1,0 +1,108 @@
+{
+ "model": "hummer-h2",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hummer-h2-g1": {
+   "years": [
+    2003,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Hummer H2 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2003/hummer/h2/2003_hummer_h2_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2005 Hummer H2 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/hummer/h2/2005_hummer_h2_owners.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2007 Hummer H2 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2007/hummer/h2/2007_hummer_h2_owners.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2009 Hummer H2 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2009/hummer/h2/2009_hummer_h2_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2003,
+      2007
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S4"
+     ]
+    }
+   ]
+  }
+ }
+}

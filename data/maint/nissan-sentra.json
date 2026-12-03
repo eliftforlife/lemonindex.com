@@ -1,0 +1,342 @@
+{
+ "model": "nissan-sentra",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-sentra-g5": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2002 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2002/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2006 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2006/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2002 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2002/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2006 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2006/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2006
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2002,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ]
+  },
+  "nissan-sentra-g6": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2007 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2007/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2012 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2007 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2007/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2010 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2010/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2012 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2012 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2012
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7"
+     ]
+    }
+   ]
+  },
+  "nissan-sentra-g7": {
+   "years": [
+    2013,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2013 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2019 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2013 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2019 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2013 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2014 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2019 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2019
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S6",
+      "S7"
+     ]
+    }
+   ]
+  },
+  "nissan-sentra-g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2020 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2025 Sentra maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/sentra/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2020 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2025 Sentra maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/sentra/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2020 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2025 Sentra maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/sentra/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ]
+  }
+ }
+}

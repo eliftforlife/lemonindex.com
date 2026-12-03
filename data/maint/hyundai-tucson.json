@@ -1,0 +1,249 @@
+{
+ "model": "hyundai-tucson",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-tucson-g1": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "the 2008 Tucson manual has no maintenance chart (it is in a separate booklet we could not find)"
+  },
+  "hyundai-tucson-g2": {
+   "years": [
+    2010,
+    2015
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "hyundai-tucson-g3": {
+   "years": [
+    2016,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Hyundai Tucson owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2016/tucson/2016_Hyundai_Tucson_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2018 Hyundai Tucson owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2018/tucson/2018%20Tucson%20OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0",
+      "2.4"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 42000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0",
+      "2.4",
+      "1.6t"
+     ],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-tucson-g4": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2022 Hyundai Tucson owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2022/tucson/2022-Tucson-Owners-Manual1.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2023 Hyundai Tucson Hybrid / Plug-in owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/tucson-hev/2023-Tucson-HEV-OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 96000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Checked every year, replaced every 48,000 miles or 4 years",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb",
+      "phev"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb",
+      "phev"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 24000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb",
+      "phev"
+     ],
+     "years": [
+      2023,
+      2023
+     ],
+     "every_mi": 48000,
+     "first_mi": null,
+     "note": "Checked every year, replaced every 48,000 miles or 4 years",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

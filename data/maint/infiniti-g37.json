@@ -1,0 +1,83 @@
+{
+ "model": "infiniti-g37",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "infiniti-g37-g1": {
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Infiniti 2008 G37 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2008/g37/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Infiniti 2013 G37 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2013/g37/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Infiniti 2009 G37 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2009/g37/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Infiniti 2013 G37 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2013/g37/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Infiniti 2013 G37 maintenance schedule: Brake fluid (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2013/g37/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2009,
+      2013
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "model": "toyota-yaris",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-yaris-g1": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Toyota Yaris Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Yaris/pdf/T-MMS-08Yaris.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2011 Toyota Yaris Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Yaris/pdf/T-MMS-11Yaris.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2008,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2008,
+      2011
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "toyota-yaris-g2": {
+   "years": [
+    2012,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Toyota Yaris Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Yaris/pdf/2013_Toyota_Yaris_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2017 Toyota Yaris Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17Yaris/pdf/T-MMS-17Yaris.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2018 Toyota Yaris Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Yaris/pdf/T-MMS-18Yaris.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2019 Toyota Yaris Liftback Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19Yaris/pdf/T-MMS-19Yaris.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2013,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2013,
+      2018
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5sky"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5sky"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S4"
+     ]
+    }
+   ]
+  }
+ }
+}

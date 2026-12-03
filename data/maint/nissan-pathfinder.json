@@ -1,0 +1,288 @@
+{
+ "model": "nissan-pathfinder",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-pathfinder-g3": {
+   "years": [
+    2005,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2005 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2005/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2012 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2005 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2005/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2010 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2010/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2012 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2012 Pathfinder maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/pathfinder/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2012
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7"
+     ]
+    }
+   ]
+  },
+  "nissan-pathfinder-g4": {
+   "years": [
+    2013,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2013 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2020 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2013 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2020 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2013 Pathfinder maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/pathfinder/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2020 Pathfinder maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/pathfinder/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ]
+  },
+  "nissan-pathfinder-g5": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2022 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2025 Pathfinder maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/pathfinder/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2022 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2025 Pathfinder maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/pathfinder/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2022 Pathfinder maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/pathfinder/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2025 Pathfinder maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/pathfinder/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2022 Pathfinder maintenance schedule: Automatic transmission fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2022/pathfinder/components/automatic-transmission-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2025 Pathfinder maintenance schedule: Automatic transmission fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/pathfinder/components/automatic-transmission-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 126 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Automatic/CVT models",
+     "src": [
+      "S7",
+      "S8"
+     ]
+    }
+   ]
+  }
+ }
+}

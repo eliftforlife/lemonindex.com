@@ -1,0 +1,438 @@
+{
+ "model": "subaru-impreza",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "subaru-impreza-g2": {
+   "years": [
+    2002,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2002_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2003 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2003_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2004 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2004_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2005 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2005_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2006 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2006_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S6": {
+     "title": "2007 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2007_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Non-turbo 4-cylinder: every 30,000 mi (table row \"All Others\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t",
+      "2.5t"
+     ],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Turbo and 6-cylinder engines: every 60,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "2.5",
+      "2.0t",
+      "2.5t"
+     ],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Camshaft drive belt, replace at 105,000 mi. Not on the 6-cylinder.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Table marks \"replace engine coolant and inspect cooling system\" as performed every 30,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-impreza-g3": {
+   "years": [
+    2008,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2008_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2010 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2010_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2011 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2011_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Non-turbo 2.5L: every 30,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Camshaft drive belt, replace at 105,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Table marks \"replace engine coolant and inspect cooling system\" as performed every 30,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2010,
+      2011
+     ],
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "Subaru Super Coolant: first at 137,500 mi or 11 years, then every 75,000 mi or 6 years.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-impreza-g4": {
+   "years": [
+    2012,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2012_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2013 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2013_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2014 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2014_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2015 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2015_war_and_maint.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2016 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2016_war_and_maint_101915.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Replace every 60,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "2.5t"
+     ],
+     "years": [
+      2012,
+      2014
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Camshaft drive belt (WRX / STI), replace at 105,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "Subaru Super Coolant: first at 137,500 mi or 11 years, then every 75,000 mi or 6 years.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-impreza-g5": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2018_war_and_maint_120717.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2019 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2019_war_and_maint_032019_S209_wHybridSup-2.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2021 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2021_war_and_maint__081120.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Replace every 60,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "Subaru Super Coolant: first at 137,500 mi or 11 years, then every 75,000 mi or 6 years.",
+     "src": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "subaru-impreza-g6": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2025 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2025_war-_and_maint_112823b.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2025,
+      2025
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Replace every 60,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2025,
+      2025
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

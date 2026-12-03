@@ -1,0 +1,68 @@
+{
+ "model": "volkswagen-golf",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "volkswagen-golf-g4": {
+   "years": [
+    1999,
+    2006
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Only the 2018 model year was read; other years not sourced"
+  },
+  "volkswagen-golf-g5": {
+   "years": [
+    2006,
+    2009
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Only the 2018 model year was read; other years not sourced"
+  },
+  "volkswagen-golf-g6": {
+   "years": [
+    2010,
+    2014
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Only the 2018 model year was read; other years not sourced"
+  },
+  "volkswagen-golf-g7": {
+   "years": [
+    2015,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 VW Maintenance Schedule - All Models except e-Golf (Volkswagen of America, filed with NHTSA)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127897-9999.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8t",
+      "2.0t",
+      "1.4t"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 40000,
+     "first_mi": null,
+     "note": "Or every 4 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

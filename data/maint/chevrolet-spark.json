@@ -1,0 +1,132 @@
+{
+ "model": "chevrolet-spark",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-spark-g3": {
+   "years": [
+    2013,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Chevrolet Spark Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2013/chevrolet/spark/2013_chevrolet_spark_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 Chevrolet Spark Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2014/chevrolet/spark/2014_chevrolet_spark_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.2"
+     ],
+     "years": [
+      2013,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.2"
+     ],
+     "years": [
+      2013,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "1.2"
+     ],
+     "years": [
+      2013,
+      2014
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or every 2 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-spark-g4": {
+   "years": [
+    2016,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Chevrolet Spark Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2020/chevrolet/spark/2020-chevrolet-spark-owners-manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2022 Chevrolet Spark Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2022/chevrolet/spark/2022-chevrolet-spark-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4"
+     ],
+     "years": [
+      2020,
+      2022
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.4"
+     ],
+     "years": [
+      2020,
+      2022
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

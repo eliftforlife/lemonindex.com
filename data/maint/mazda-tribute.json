@@ -1,0 +1,299 @@
+{
+ "model": "mazda-tribute",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-tribute-g1": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Tribute scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2001/tribute/2001-tribute-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2003 Tribute scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2003/tribute/2003-tribute-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2005 Tribute scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2005/tribute/2005-tribute-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2001,
+      2003
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "2.0L engine only: replace every 90,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2001,
+      2003
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal schedule, every 100,000 mi (platinum plugs).",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.3",
+      "3.0"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2001,
+      2003
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "4WD models only: rear differential oil every 100,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [
+      "2.3",
+      "3.0"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "4WD models only: rear differential fluid every 150,000 mi.",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.3",
+      "3.0"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Automatic transaxle fluid every 150,000 mi.",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [
+      "2.3",
+      "3.0"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "4WD models only: transfer case fluid every 150,000 mi.",
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.3",
+      "3.0"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Yellow coolant: first at 100,000 mi or 60 months, then every 50,000 mi or 36 months.",
+     "src": [
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda-tribute-g2": {
+   "years": [
+    2008,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Tribute scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2008/tribute/2008-tribute-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 Tribute scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2010/tribute/2010-tribute-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.3",
+      "2.5"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "3.0L V6: every 90,000 mi.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.3",
+      "2.5",
+      "3.0"
+     ],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "Yellow coolant: first at 100,000 mi or 72 months, then every 50,000 mi or 36 months.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.3",
+      "2.5",
+      "3.0"
+     ],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Automatic transmission fluid every 150,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [
+      "2.3",
+      "2.5",
+      "3.0"
+     ],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "4WD models only: rear differential fluid every 150,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [
+      "2.3",
+      "2.5",
+      "3.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "4WD models only: transfer case fluid every 150,000 mi.",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

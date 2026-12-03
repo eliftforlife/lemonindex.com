@@ -1,0 +1,168 @@
+{
+ "model": "infiniti-fx35",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "infiniti-fx35-g1": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "Infiniti 2003 Fx35 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2003/fx35/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Infiniti 2008 Fx35 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2008/fx35/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Infiniti 2003 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2003/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Infiniti 2006 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2006/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ]
+  },
+  "infiniti-fx35-g2": {
+   "years": [
+    2009,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "Infiniti 2009 Fx35 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2009/fx35/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Infiniti 2012 Fx35 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2012/fx35/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Infiniti 2009 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2009/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Infiniti 2010 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2010/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Infiniti 2011 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2011/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Infiniti 2012 Fx35 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2012/fx35/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Infiniti 2012 Fx35 maintenance schedule: Brake fluid (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2012/fx35/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2009,
+      2012
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2009,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2012
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7"
+     ]
+    }
+   ]
+  }
+ }
+}

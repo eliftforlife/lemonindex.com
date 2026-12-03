@@ -1,0 +1,277 @@
+{
+ "model": "toyota-sienna",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-sienna-g1": {
+   "years": [
+    1998,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Toyota Scheduled Maintenance Guide (all models)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY01_MS0003/pdf/MSTOY01_MS0003.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replaced every 90,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "toyota-sienna-g2": {
+   "years": [
+    2004,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Toyota Scheduled Maintenance Guide (cars, SUVs and trucks)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0001/pdf/51r1smt.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2008 Toyota Sienna Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Sienna/pdf/T-MMS-08Sienna.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.3"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replaced every 90,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.3"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.3"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  "toyota-sienna-g3": {
+   "years": [
+    2011,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota Sienna Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Sienna/pdf/T-MMS-11Sienna.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2017 Toyota Sienna Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-17Sienna/pdf/T-MMS-17Sienna.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2018 Toyota Sienna Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Sienna/pdf/T-MMS-18Sienna.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2019 Toyota Sienna Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19Sienna/pdf/T-MMS-19Sienna.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2020 Toyota Sienna Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20Sienna/pdf/T-MMS-20Sienna.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.7",
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.7",
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5fks"
+     ],
+     "years": [
+      2017,
+      2020
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5fks"
+     ],
+     "years": [
+      2017,
+      2020
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    }
+   ]
+  }
+ }
+}

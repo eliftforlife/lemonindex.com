@@ -1,0 +1,243 @@
+{
+ "model": "cadillac-escalade",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "cadillac-escalade-g2": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2004 Cadillac Escalade Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2004_cadillac_escalade_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "cadillac-escalade-g3": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Cadillac Escalade Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2008_cadillac_escalade_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2012 Cadillac Escalade Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2012_cadillac_escalade_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "cadillac-escalade-g4": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Cadillac Escalade Owner's Manual",
+     "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16escalade2ndPrint.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Cadillac Escalade Owner's Manual",
+     "url": "https://www.cadillac.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/Cadillac/escalade/2019-cadillac-escalade-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "cadillac-escalade-g5": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 Cadillac Escalade Owner's Manual",
+     "url": "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/ownership/technology/supercruise/pdfs/2021-cadillac-escalade-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "6.2",
+      "6.2s"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

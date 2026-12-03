@@ -1,0 +1,157 @@
+{
+ "model": "mitsubishi-outlander",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mitsubishi-outlander-g1": {
+   "years": [
+    2003,
+    2006
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mitsubishi maintenance manual found for these years"
+  },
+  "mitsubishi-outlander-g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mitsubishi maintenance manual found for these years"
+  },
+  "mitsubishi-outlander-g3": {
+   "years": [
+    2014,
+    2021
+   ],
+   "sources": {
+    "S15": {
+     "title": "2015 Mitsubishi Warranty & Maintenance Manual (Mirage, Lancer, Outlander, Outlander Sport), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2015%20Warranty%20Non-Turbos%20Complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S18": {
+     "title": "2018 Mitsubishi Warranty & Maintenance Manual (Mirage, Outlander, Outlander Sport, Eclipse Cross), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2018MY%20Waranty%20Manual%20Complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S20": {
+     "title": "2020 Mitsubishi Warranty & Maintenance Manual (Outlander 2.4L, Outlander Sport and others), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/20WM_GAS_Complete.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4",
+      "2.0",
+      "3.0"
+     ],
+     "years": [
+      2015,
+      2020
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S15",
+      "S18",
+      "S20"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4",
+      "2.0",
+      "3.0"
+     ],
+     "years": [
+      2015,
+      2020
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "First change at 120,000 miles or 96 months, then every 90,000 miles or 72 months",
+     "src": [
+      "S15",
+      "S18",
+      "S20"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2015,
+      2020
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Belt engines only",
+     "src": [
+      "S15",
+      "S18",
+      "S20"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "2.4",
+      "2.0",
+      "3.0"
+     ],
+     "years": [
+      2015,
+      2020
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S15",
+      "S18",
+      "S20"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [
+      "2.4",
+      "2.0",
+      "3.0"
+     ],
+     "years": [
+      2015,
+      2020
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "All-wheel-drive models",
+     "src": [
+      "S15",
+      "S18",
+      "S20"
+     ]
+    }
+   ]
+  },
+  "mitsubishi-outlander-g4": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mitsubishi maintenance manual found for the 2022-2025 Outlander"
+  }
+ }
+}

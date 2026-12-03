@@ -1,0 +1,50 @@
+{
+ "model": "kia-niro",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "kia-niro-g1": {
+   "years": [
+    2017,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Kia Niro (hybrid and plug-in) owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2018/niro/2018%20Niro%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb",
+      "phev"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-niro-g2": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

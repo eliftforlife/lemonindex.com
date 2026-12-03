@@ -1,0 +1,88 @@
+{
+ "model": "dodge-avenger",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "dodge-avenger-g2": {
+   "years": [
+    2008,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Dodge Avenger Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Avenger/260.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Mileage only. Cars with the PZEV 2.4L: 100,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Mileage only, no yearly limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4",
+      "3.6"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.4",
+      "3.6"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Automatic transmission fluid and filter.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

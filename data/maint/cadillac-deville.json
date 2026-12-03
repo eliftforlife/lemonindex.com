@@ -1,0 +1,57 @@
+{
+ "model": "cadillac-deville",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "cadillac-deville-g8": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Cadillac DeVille Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2003/cadillac/deville/2003_cadillac_deville_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2005 Cadillac DeVille Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/cadillac/deville/2005_cadillac_deville_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

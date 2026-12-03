@@ -1,0 +1,82 @@
+{
+ "model": "hyundai-kona",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-kona-g1": {
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Hyundai Kona owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2020/kona/2020%20Kona%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 42000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0",
+      "1.6t"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-kona-g2": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

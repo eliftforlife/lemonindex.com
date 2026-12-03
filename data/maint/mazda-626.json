@@ -1,0 +1,75 @@
+{
+ "model": "mazda-626",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-626-g5": {
+   "years": [
+    1998,
+    2002
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 626 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2001/626/2001-626-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2002 626 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/626/2002-626-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2001,
+      2002
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Replace every 105,000 mi (inspect at 60,000 mi).",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2001,
+      2002
+     ],
+     "every_mi": 30000,
+     "first_mi": 105000,
+     "note": "First at 105,000 mi or 60 months, then every 30,000 mi or 24 months.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2001,
+      2002
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "2.5L V6 (platinum plugs): every 60,000 mi.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

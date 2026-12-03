@@ -1,0 +1,146 @@
+{
+ "model": "gmc-yukon-xl",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-yukon-xl-g2": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 GMC Yukon XL Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2003/gmc/yukon_xl/2003_gmc_yukon_xl_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2006 GMC Yukon XL Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2006/gmc/yukon_xl/2006_gmc_yukon_xl_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2003,
+      2006
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2006
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2006
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "gmc-yukon-xl-g3": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 GMC Yukon XL Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2007/gmc/yukon_xl/2007_gmc_yukon_xl_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 GMC Yukon XL Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2010/gmc/yukon_xl/2010_gmc_yukon_xl_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2010
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2007,
+      2010
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2010
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "gmc-yukon-xl-g4": {
+   "years": [
+    2015,
+    2017
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "GM's owner site had no 2015-2017 Yukon XL manual under the address pattern used, so no intervals are listed."
+  }
+ }
+}

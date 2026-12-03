@@ -1,0 +1,268 @@
+{
+ "model": "cadillac-cts",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "cadillac-cts-g1": {
+   "years": [
+    2003,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Cadillac CTS Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2005_cadillac_cts_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "cadillac-cts-g2": {
+   "years": [
+    2008,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Cadillac CTS Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2010_cadillac_cts_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2013 Cadillac CTS Owner's Manual",
+     "url": "https://assets.gm.com/manuals/cadillac/2013_cadillac_cts_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "All-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6",
+      "3.0"
+     ],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "6.2sc"
+     ],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2010,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "cadillac-cts-g3": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Cadillac CTS Owner's Manual",
+     "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16cts-v2ndPrint.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t",
+      "3.6tt"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6",
+      "6.2sc"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [
+      "3.6tt",
+      "6.2sc"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 45000,
+     "first_mi": 45000,
+     "note": "Rear axle fluid, cars with the electronic limited-slip differential",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

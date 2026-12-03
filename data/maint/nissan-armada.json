@@ -1,0 +1,215 @@
+{
+ "model": "nissan-armada",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-armada-g1": {
+   "years": [
+    2004,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2005 Armada maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2005/armada/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2015 Armada maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2015/armada/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2005 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2005/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2010 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2010/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2015 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2015/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2015 Armada maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2015/armada/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2005,
+      2015
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2015
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7"
+     ]
+    }
+   ]
+  },
+  "nissan-armada-g2": {
+   "years": [
+    2017,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2017 Armada maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/armada/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2024 Armada maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2024/armada/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2017 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2024 Armada maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2024/armada/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2017 Armada maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/armada/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2019 Armada maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/armada/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2020 Armada maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/armada/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2024 Armada maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2024/armada/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2020,
+      2024
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7",
+      "S8"
+     ]
+    }
+   ]
+  }
+ }
+}

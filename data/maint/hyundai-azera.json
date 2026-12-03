@@ -1,0 +1,95 @@
+{
+ "model": "hyundai-azera",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-azera-g1": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Hyundai Azera owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2008/azera/2008_Hyundai_Azera_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Automatic; replaced once at 105,000 miles, inspected at other services",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-azera-g2": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Hyundai Azera owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2016/azera/2016_Hyundai_Azera_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

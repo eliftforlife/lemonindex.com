@@ -1,0 +1,79 @@
+{
+ "model": "hyundai-veloster",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-veloster-g1": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Hyundai Veloster owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2014/veloster/2014-Veloster-Owner's-Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-veloster-g2": {
+   "years": [
+    2019,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

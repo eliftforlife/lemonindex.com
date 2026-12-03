@@ -1,0 +1,97 @@
+{
+ "model": "mini-cooper",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mini-cooper-g1": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "Only the 2013 and 2021 booklets were read; other years not sourced"
+  },
+  "mini-cooper-g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 MINI Service & Warranty Information",
+     "url": "https://www.miniusa.com/content/dam/mini/PDF/warranties/2013_All_Models.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6"
+     ],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Every 6th engine oil service, about 60,000 mi",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Cooper S: every 6th engine oil service, about 60,000 mi. John Cooper Works: every 3rd, about 30,000 mi",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mini-cooper-g3": {
+   "years": [
+    2014,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 MINI Maintenance",
+     "url": "https://www.miniusa.com/content/dam/mini/PDF/warranties/2021_MINI_Maintenance.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5t",
+      "2.0t"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Every 6th engine oil service, about 60,000 mi",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

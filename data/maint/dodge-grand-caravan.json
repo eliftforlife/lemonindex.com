@@ -1,0 +1,79 @@
+{
+ "model": "dodge-grand-caravan",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "dodge-grand-caravan-g4": {
+   "years": [
+    2001,
+    2007
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mopar owner's manual schedule for these years was read for this generation, so no intervals are listed."
+  },
+  "dodge-grand-caravan-g5": {
+   "years": [
+    2008,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Dodge Grand Caravan Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Grand_Caravan/10455.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Fluid and filter, listed once at 120,000 miles.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "model": "chevrolet-suburban",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-suburban-g10": {
+   "years": [
+    2007,
+    2014
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Chevrolet Suburban Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2008_chevrolet_suburban_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2012 Chevrolet Suburban Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2012_chevrolet_suburban_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-suburban-g11": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Chevrolet Tahoe and Suburban Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/2018-chevrolet-tahoe-and-suburban-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-suburban-g12": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 Chevrolet Tahoe and Suburban Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/tahoe-suburban/2021-chevrolet-tahoe-suburban-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "5.3",
+      "6.2"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-suburban-g9": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2003 Chevrolet Suburban Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2003_chevrolet_suburban_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2003,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

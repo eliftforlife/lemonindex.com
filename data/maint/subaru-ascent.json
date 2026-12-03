@@ -1,0 +1,73 @@
+{
+ "model": "subaru-ascent",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "subaru-ascent-g1": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2019_war_and_maint_032019_S209_wHybridSup-2.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2021 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2021_war_and_maint__081120.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2025 Subaru Warranty & Maintenance Booklet",
+     "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2025_war-_and_maint_112823b.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Replace every 60,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Replace every 30,000 mi (table row \"Brake fluid / clutch fluid\").",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 75000,
+     "first_mi": 137500,
+     "note": "Subaru Super Coolant: first at 137,500 mi or 11 years, then every 75,000 mi or 6 years.",
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "model": "hummer-h3",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hummer-h3-g1": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Hummer H3 Owner's Manual",
+     "url": "https://assets.gm.com/manuals/hummer/2007_hummer_h3_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2009 Hummer H3 Owner's Manual",
+     "url": "https://assets.gm.com/manuals/hummer/2009_hummer_h3_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Automatic transmission",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

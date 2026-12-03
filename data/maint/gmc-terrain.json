@@ -1,0 +1,186 @@
+{
+ "model": "gmc-terrain",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-terrain-g1": {
+   "years": [
+    2010,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 GMC Terrain Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2011_gmc_terrain_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 GMC Terrain Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2014_gmc_terrain_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "All-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  "gmc-terrain-g2": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 GMC Terrain Owner's Manual",
+     "url": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/terrain/2019-gmc-terrain-denali-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5t",
+      "2.0t"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

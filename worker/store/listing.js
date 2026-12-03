@@ -495,9 +495,9 @@ export function costFor(G, slug, ek) {
   return { lo, hi, mid: r10((lo + hi) / 2), own: o ? { n: o[3], lo: o[4], hi: o[5] } : undefined };
 }
 const MJOB = { 'spark-plugs': ['Spark plugs', 'spark-plugs', 'spark-plugs'], 'timing-belt': ['Timing belt', 'timing-belt', null], 'water-pump': ['Water pump', 'water-pump', null],
-  coolant: ['Coolant change', null, null], 'transmission-fluid': ['Transmission fluid', null, null], 'brake-fluid': ['Brake fluid', null, null],
-  'differential-fluid': ['Differential fluid', null, null], 'transfer-case-fluid': ['Transfer case fluid', null, null], 'valve-clearance': ['Valve clearance check', null, null],
-  'drive-belt': ['Drive belt', null, null] };   // job -> [name, repair estimate slug, DIY card key]
+  coolant: ['Coolant change', 'coolant-flush', null], 'transmission-fluid': ['Transmission fluid', 'transmission-fluid', null], 'brake-fluid': ['Brake fluid', 'brake-fluid', null],
+  'differential-fluid': ['Differential fluid', 'differential-fluid', null], 'transfer-case-fluid': ['Transfer case fluid', 'transfer-case-fluid', null], 'valve-clearance': ['Valve clearance check', null, null],
+  'drive-belt': ['Drive belt', null, null] };   // job -> [name, cost slug (repair estimates; fluids from data/fluid_est.json via listing_v2.py), DIY card key]
 const FIX_DIY = { brakes: 'brake-pads', battery: 'battery', 'spark-plugs': 'spark-plugs' };
 export const SOON_MI = 15000;
 const diyLink = (yp, G, key) => yp && key && G && (G.diy || []).includes(key) ? `${yp}#diy-${key}` : null;
@@ -543,9 +543,11 @@ export function maintAt(G, year, ek, miles, yearPage) {
     const [name, slug, dk] = MJOB[w.job];
     soon.push({ job: w.job, name, watch: true, why: w.why, src: src(w.src), cost: slug ? costFor(G, slug, ek) : null, diy: diyLink(yearPage, G, dk) });
   }
-  if (!done.length && !soon.length && !needEngine) return null;
+  // Honda/Acura oil-life minder generations: the manual gives no fixed miles, so we never invent them; the page says to ask for the records
+  const minder = Mt.minder === true || undefined;
+  if (!done.length && !soon.length && !needEngine && !minder) return null;
   done.sort((a, b) => b.last - a.last); soon.sort((a, b) => (a.next || 1e9) - (b.next || 1e9));
-  return { miles, engine: ek ? G.eng[ek] : null, done, soon, need_engine: needEngine || undefined, from_year: fromYear };
+  return { miles, engine: ek ? G.eng[ek] : null, done, soon, need_engine: needEngine || undefined, from_year: fromYear, minder };
 }
 // the repairs the ad says the car needs (the AI picks each from our fixed list of jobs; the cost is ours)
 export function fixesFrom(list, G, V, ek, yearPage) {
@@ -628,7 +630,8 @@ export async function prepCheck(env, text, car = null, images = null) {
 }
 // the maintenance lines Claude may mention (a short list from the code above; every number in it is ours)
 const upkeepFacts = u => u ? { engine: u.engine || 'not given', should_already_be_done: u.done.map(m => `${m.name} (due at ${m.last.toLocaleString('en-US')} miles)`),
-  coming_up: u.soon.filter(m => !m.watch).map(m => `${m.name} (due at ${m.next.toLocaleString('en-US')} miles)`), known_weak_spots: u.soon.filter(m => m.watch).map(m => `${m.name}: ${m.why}`) } : null;
+  coming_up: u.soon.filter(m => !m.watch).map(m => `${m.name} (due at ${m.next.toLocaleString('en-US')} miles)`), known_weak_spots: u.soon.filter(m => m.watch).map(m => `${m.name}: ${m.why}`),
+  ...(u.minder ? { schedule: 'follows the car\'s oil-life minder (no fixed miles in the manual); ask for the service records' } : {}) } : null;
 // finishCheck: the Claude call (through the LC_AI binding) and the page text from the bank (buildResult). Returns {kind: 'ok', ...}; throws LcError (with .billed / .cost).
 export async function finishCheck(env, prep, text) {
   const { read, nums, M, yd, G, ek, shown, images } = prep;

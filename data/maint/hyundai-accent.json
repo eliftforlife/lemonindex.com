@@ -1,0 +1,129 @@
+{
+ "model": "hyundai-accent",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-accent-g2": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "hyundai-accent-g3": {
+   "years": [
+    2006,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Hyundai Accent owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2008/accent/2008_Hyundai_Accent_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "Replaced at 60,000 and 120,000 miles on the chart",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 105000,
+     "note": "Automatic only; replaced once at 105,000 miles, inspected at other services",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-accent-g4": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Hyundai Accent owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2016/accent/2016_Hyundai_Accent_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "hyundai-accent-g5": {
+   "years": [
+    2018,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

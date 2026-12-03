@@ -1,0 +1,140 @@
+{
+ "model": "saturn-vue",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "saturn-vue-g1": {
+   "years": [
+    2002,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Saturn Vue Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/saturn/vue/2005_saturn_vue_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "V6, normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.2",
+      "3.5"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.2",
+      "3.5"
+     ],
+     "years": [
+      2005,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "saturn-vue-g2": {
+   "years": [
+    2008,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Saturn Vue Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2008/saturn/vue/2008_saturn_vue_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 Saturn Vue Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2010/saturn/vue/2010_saturn_vue_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4",
+      "3.5",
+      "3.6"
+     ],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "2.4",
+      "3.5",
+      "3.6"
+     ],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Automatic, normal service.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4",
+      "3.5",
+      "3.6"
+     ],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

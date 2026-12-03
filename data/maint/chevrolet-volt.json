@@ -1,0 +1,59 @@
+{
+ "model": "chevrolet-volt",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-volt-g1": {
+   "years": [
+    2011,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Chevrolet Volt Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2012/chevrolet/volt/2012_chevrolet_volt_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-volt-g2": {
+   "years": [
+    2016,
+    2019
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "GM's owner site had no 2016-2019 Volt manual under the address pattern used, so no intervals are listed."
+  }
+ }
+}

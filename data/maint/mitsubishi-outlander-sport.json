@@ -1,0 +1,96 @@
+{
+ "model": "mitsubishi-outlander-sport",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mitsubishi-outlander-sport-g1": {
+   "years": [
+    2011,
+    2025
+   ],
+   "sources": {
+    "S15": {
+     "title": "2015 Mitsubishi Warranty & Maintenance Manual (Mirage, Lancer, Outlander, Outlander Sport), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2015%20Warranty%20Non-Turbos%20Complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S18": {
+     "title": "2018 Mitsubishi Warranty & Maintenance Manual (Mirage, Outlander, Outlander Sport, Eclipse Cross), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2018MY%20Waranty%20Manual%20Complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S20": {
+     "title": "2020 Mitsubishi Warranty & Maintenance Manual (Outlander 2.4L, Outlander Sport and others), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/20WM_GAS_Complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S22": {
+     "title": "2022 Mitsubishi Warranty & Maintenance Manual (Eclipse Cross, Outlander Sport, Mirage), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/22WM_GAS_Eclipse%20Cross,%20Outlander%20Sport,%20Mirage,%20Mirage%20G4.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S23": {
+     "title": "2023 Mitsubishi Warranty & Maintenance Manual (Eclipse Cross, Outlander Sport, Mirage), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2023%20Outlander%20Sport_Eclipse%20Cross_Mirage_Mirage%20G4.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2015,
+      2023
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S15",
+      "S18",
+      "S20",
+      "S22",
+      "S23"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2015,
+      2023
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "First change at 120,000 miles or 96 months, then every 90,000 miles or 72 months",
+     "src": [
+      "S15",
+      "S18",
+      "S20",
+      "S22",
+      "S23"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2015,
+      2023
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "All-wheel-drive models",
+     "src": [
+      "S15",
+      "S18",
+      "S20",
+      "S22",
+      "S23"
+     ]
+    }
+   ]
+  }
+ }
+}

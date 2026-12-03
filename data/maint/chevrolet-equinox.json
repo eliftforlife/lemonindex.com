@@ -1,0 +1,282 @@
+{
+ "model": "chevrolet-equinox",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-equinox-g1": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Chevrolet Equinox Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2007_chevrolet_equinox_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2009 Chevrolet Equinox Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2009_chevrolet_equinox_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2007,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Automatic transaxle",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-equinox-g2": {
+   "years": [
+    2010,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Chevrolet Equinox Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2011_chevrolet_equinox_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 Chevrolet Equinox Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2014_chevrolet_equinox_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "All-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-equinox-g3": {
+   "years": [
+    2018,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 Chevrolet Equinox Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5t",
+      "2.0t"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [
+      "1.5t",
+      "2.0t",
+      "1.6d"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Rear axle fluid, all-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5t",
+      "2.0t",
+      "1.6d"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-equinox-g4": {
+   "years": [
+    2025,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2025 Equinox owner manual could be opened, so no intervals are listed."
+  }
+ }
+}

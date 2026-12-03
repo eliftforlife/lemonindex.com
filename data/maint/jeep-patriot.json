@@ -1,0 +1,167 @@
+{
+ "model": "jeep-patriot",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "jeep-patriot-g1": {
+   "years": [
+    2007,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Jeep Patriot Owner's Guide (owner's manual)",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2012/Patriot/338.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2017 Jeep Patriot Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Patriot/1993.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 32000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 104000,
+     "first_mi": null,
+     "note": "Or every 60 months, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Automatic transmission fluid and filter.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 64000,
+     "first_mi": null,
+     "note": "Rear drive assembly fluid.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 64000,
+     "first_mi": null,
+     "note": "Power transfer unit fluid.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Mileage only, no yearly limit.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 10 years, whichever comes first.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "CVT fluid and filter.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Rear drive assembly fluid.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 60000,
+     "first_mi": null,
+     "note": "Power transfer unit fluid.",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

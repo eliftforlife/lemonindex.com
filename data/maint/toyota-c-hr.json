@@ -1,0 +1,68 @@
+{
+ "model": "toyota-c-hr",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-c-hr-g1": {
+   "years": [
+    2018,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Toyota C-HR Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19CHR/pdf/T-MMS-19CHR.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2020 Toyota C-HR Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-20CHR/pdf/T-MMS-20CHR.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2021 Toyota C-HR Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-21CHR/pdf/T-MMS-21CHR.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2019,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2019,
+      2021
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ]
+  }
+ }
+}

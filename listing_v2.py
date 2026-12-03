@@ -4,6 +4,9 @@
 #     AI estimates, plus owners' bills where they lead), from data/repair_est.json (repair_est.py)
 #   - manufacturer maintenance intervals with their sources (data/maint/<model>.json, data_maint.py): nothing invented, no file = no section
 #   - which DIY job cards the year pages have (data/guides4, groups4.py: <year page>#diy-<job>)
+#   - fluid-service costs (brake fluid, coolant, transmission, differential, transfer case) from data/fluid_est.json (fluid_est.py), under
+#     the same "cost" map so the maintenance rows get a cost like the other jobs; "na" jobs are left out
+#   - minder: true for generations that follow Honda/Acura's oil-life minder (data/maint "missing" starts with "MINDER:"; no miles invented)
 # listing_data.py puts V2(fid) under "v2" in docs/listing-check/d/<model>.json. Standalone too: `py -X utf8 listing_v2.py patch <model>...`
 # adds it to an existing local build's files (for testing without a full build).
 import json, os, sys
@@ -13,6 +16,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MAINT_JOBS = {'spark-plugs': 'spark-plugs', 'timing-belt': 'timing-belt', 'water-pump': 'water-pump'}   # job -> repair_est slug (cost)
 DIY_FOR = {'spark-plugs': 'spark-plugs', 'brakes': 'brake-pads', 'battery': 'battery'}                     # job/repair -> DIY card key
 _G4 = {}
+_FL = None
+
+
+def _fluids():
+    global _FL
+    if _FL is None:
+        p = os.path.join(HERE, 'data', 'fluid_est.json')
+        _FL = json.load(open(p, encoding='utf-8'))['gens'] if os.path.exists(p) else {}
+    return _FL
 
 
 def _g4(fid):
@@ -42,12 +54,16 @@ def V2(fid):
             # [engine key | null, low $, high $, owners n, owners low, owners high] (owners only where their bills lead, like the year pages)
             cost[slug] = [[r[0], int(round(r[1] * rate + r[3], -1)), int(round(r[2] * rate + r[4], -1))] + ([r[8], r[10], r[11]] if r[7] == 'o' and r[8] else []) for r in ok]
             used.add(slug)
+        for slug, (hl, hh, pl, ph) in (_fluids().get(gid) or {}).items():      # fluid services: one row for every engine (engine key null)
+            if slug not in cost: cost[slug] = [[None, int(round(hl * rate + pl, -1)), int(round(hh * rate + ph, -1))]]
         e = {'y': g['y'], 'eng': g['e'], 'cost': cost}
         mg = (M.get('gens') or {}).get(gid)
-        if mg and (mg.get('items') or mg.get('watch')):
+        minder = bool(mg and str(mg.get('missing') or '').startswith('MINDER:'))
+        if mg and (mg.get('items') or mg.get('watch') or minder):
             src = {k: {'title': s['title'], 'url': s['url']} for k, s in (mg.get('sources') or {}).items()}
             e['maint'] = {'items': [{k: it.get(k) for k in ('job', 'engines', 'years', 'every_mi', 'first_mi', 'note', 'src')} for it in mg.get('items') or []],
                           'watch': [{k: it.get(k) for k in ('job', 'engines', 'why', 'src')} for it in mg.get('watch') or []], 'src': src}
+            if minder: e['maint']['minder'] = True
         diy = set()
         for d in (g4.get('diy') or {}).values():
             if d['years'][0] <= g['y'][1] and d['years'][1] >= g['y'][0]:

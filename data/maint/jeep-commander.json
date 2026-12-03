@@ -1,0 +1,144 @@
+{
+ "model": "jeep-commander",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "jeep-commander-g1": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2009 Jeep Commander Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2009/Commander/1021.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2006 Jeep Commander Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2006/Commander/865.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.7",
+      "5.7"
+     ],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.7"
+     ],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Top set only. The side set is 102,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": 102000,
+     "first_mi": null,
+     "note": "Or every 60 months, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Automatic transmission fluid and filter.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "drive-belt",
+     "engines": [],
+     "years": [
+      2009,
+      2009
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Accessory drive belt(s).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Normal schedule (Schedule A).",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Drain and refill. Normal schedule (Schedule A).",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

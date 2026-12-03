@@ -1,0 +1,95 @@
+{
+ "model": "infiniti-q50",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "infiniti-q50-g1": {
+   "years": [
+    2014,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "Infiniti 2014 Q50 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2014/q50/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Infiniti 2024 Q50 maintenance schedule: Spark plugs (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2024/q50/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Infiniti 2014 Q50 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2014/q50/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Infiniti 2024 Q50 maintenance schedule: Engine coolant (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2024/q50/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Infiniti 2014 Q50 maintenance schedule: Brake fluid (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2014/q50/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Infiniti 2024 Q50 maintenance schedule: Brake fluid (Infiniti USA)",
+     "url": "https://maintenance-schedules.infinitiusa.com/maintenance-schedules/2024/q50/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.7",
+      "2.0t",
+      "3.0t"
+     ],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 126 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.7",
+      "2.0t",
+      "3.0t"
+     ],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.7",
+      "2.0t",
+      "3.0t"
+     ],
+     "years": null,
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    }
+   ]
+  }
+ }
+}

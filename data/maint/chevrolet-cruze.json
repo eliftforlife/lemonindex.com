@@ -1,0 +1,203 @@
+{
+ "model": "chevrolet-cruze",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-cruze-g1": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Chevrolet Cruze Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2012_chevrolet_cruze_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 Chevrolet Cruze Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2014_chevrolet_cruze_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8"
+     ],
+     "years": [
+      2012,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "1.8",
+      "1.4t"
+     ],
+     "years": [
+      2012,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "1.8"
+     ],
+     "years": [
+      2012,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Belt, idler pulley and tensioner",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "2.0d"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Belt, tensioner and idler pulley, with the water pump",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "water-pump",
+     "engines": [
+      "2.0d"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Replaced together with the timing belt",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2012,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-cruze-g2": {
+   "years": [
+    2017,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Chevrolet Cruze Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Cruze/2k17cruze1stPrint.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

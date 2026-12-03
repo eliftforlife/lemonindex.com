@@ -1,0 +1,111 @@
+{
+ "model": "mazda-mazda5",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-mazda5-g1": {
+   "years": [
+    2006,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2006/mazda5/2006-mazda5-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2008/mazda5/2008-mazda5-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2010 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2010/mazda5/2010-mazda5-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Other coolant types are shorter.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "mazda-mazda5-g2": {
+   "years": [
+    2012,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2012/mazda5/2012-mazda5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2014/mazda5/2014-mazda5-scheduled-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2015 Mazda5 scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2015/mazda5/2015-mazda5-scheduled-maintainance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": null,
+     "note": "Normal schedule, every 75,000 mi.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Other coolant types are shorter.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "model": "chevrolet-colorado",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-colorado-g1": {
+   "years": [
+    2004,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Chevrolet Colorado Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2006_chevrolet_colorado_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 Chevrolet Colorado Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2010_chevrolet_colorado_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-colorado-g2": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Chevrolet Colorado Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Colorado/Owner's%20Manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Chevrolet Colorado Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/Chevrolet/colorado/19_CHEV_Colorado_OM_en_US_U_84137461A_2018SEP20.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5",
+      "3.6"
+     ],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Four- or all-wheel drive only",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-colorado-g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2023 and later Colorado owner manual with the schedule could be opened, so no intervals are listed."
+  }
+ }
+}

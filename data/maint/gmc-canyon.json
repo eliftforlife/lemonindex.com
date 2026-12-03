@@ -1,0 +1,90 @@
+{
+ "model": "gmc-canyon",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-canyon-g1": {
+   "years": [
+    2004,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 GMC Canyon Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2006_gmc_canyon_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2010 GMC Canyon Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2010_gmc_canyon_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "gmc-canyon-g2": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Canyon owner manual for 2015-2022 could be opened, so no intervals are listed."
+  },
+  "gmc-canyon-g3": {
+   "years": [
+    2023,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2023 or newer Canyon owner manual with the schedule could be opened, so no intervals are listed."
+  }
+ }
+}

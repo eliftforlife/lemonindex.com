@@ -1,0 +1,165 @@
+{
+ "model": "nissan-quest",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-quest-g3": {
+   "years": [
+    2004,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2004 Quest maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2004/quest/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2009 Quest maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2009/quest/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2004 Quest maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2004/quest/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2009 Quest maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2009/quest/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ]
+  },
+  "nissan-quest-g4": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2011 Quest maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/quest/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2017 Quest maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/quest/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2011 Quest maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/quest/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2017 Quest maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/quest/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Quest maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/quest/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2013 Quest maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/quest/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2014 Quest maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/quest/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2017 Quest maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2017/quest/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2017
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7",
+      "S8"
+     ]
+    }
+   ]
+  }
+ }
+}

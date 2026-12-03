@@ -1,0 +1,77 @@
+{
+ "model": "kia-soul",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "kia-soul-g1": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "kia-soul-g2": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2015 Kia Soul owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2015/soul/2015%20Soul%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6",
+      "2.0"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.6",
+      "2.0"
+     ],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-soul-g3": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "the 2020 Soul manual on the maker site has no readable text"
+  }
+ }
+}

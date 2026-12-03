@@ -1,0 +1,135 @@
+{
+ "model": "jeep-liberty",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "jeep-liberty-g1": {
+   "years": [
+    2002,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Jeep Liberty Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Liberty/1019.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Normal schedule (Schedule A).",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "4x4 only. Normal schedule (Schedule A).",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "jeep-liberty-g2": {
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Jeep Liberty Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2010/Liberty/739.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": 102000,
+     "first_mi": null,
+     "note": "Or every 60 months, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Automatic transmission fluid and filter.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "4x4 only.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "drive-belt",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Accessory drive belt(s).",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

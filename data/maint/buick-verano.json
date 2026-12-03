@@ -1,0 +1,126 @@
+{
+ "model": "buick-verano",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "buick-verano-g1": {
+   "years": [
+    2012,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Buick Verano Maintenance Schedule",
+     "url": "https://www.buick.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2013/buick/verano/2013%20Buick%20Verano.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2014 Buick Verano Maintenance Schedule",
+     "url": "https://www.buick.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2014/buick/verano/2014%20Buick%20Verano.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2015 Buick Verano Maintenance Schedule",
+     "url": "https://www.buick.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2015/buick/verano/2015%20Buick%20Verano.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Listed once, at 97,500 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Listed once, at 97,500 miles, in the guide's schedule.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2013,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Drain and refill at 150,000 miles or 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2013,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "At 150,000 miles or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Every 45,000 miles or 3 years, whichever comes first.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "missing": "Only the 2013 to 2015 model years could be opened; other years are not listed."
+  }
+ }
+}

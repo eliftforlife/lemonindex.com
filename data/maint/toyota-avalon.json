@@ -1,0 +1,359 @@
+{
+ "model": "toyota-avalon",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-avalon-g2": {
+   "years": [
+    2000,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Toyota Scheduled Maintenance Guide (all models)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/MSTOY01_MS0003/pdf/MSTOY01_MS0003.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replaced every 90,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.0"
+     ],
+     "years": [
+      2001,
+      2001
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "toyota-avalon-g3": {
+   "years": [
+    2005,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Toyota Avalon Scheduled Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-08Avalon/pdf/T-MMS-08Avalon.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2011 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Avalon/pdf/T-MMS-11Avalon.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2008,
+      2011
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "toyota-avalon-g4": {
+   "years": [
+    2013,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2013 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Avalon/pdf/2013_Toyota_Avalon_WMG.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2014 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-14Avalon/pdf/2014_Toyota_Avalon_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2016 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-16Avalon/pdf/T-MMS-16Avalon.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2018 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18Avalon/pdf/T-MMS-18Avalon.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S5": {
+     "title": "2018 Toyota Avalon Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18AvalonHV/pdf/T-MMS-18AvalonHV.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2013,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2013,
+      2018
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S5"
+     ]
+    }
+   ]
+  },
+  "toyota-avalon-g5": {
+   "years": [
+    2019,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19Avalon/pdf/T-MMS-19Avalon.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2022 Toyota Avalon Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22Avalon/pdf/T-MMS-22Avalon.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2019 Toyota Avalon Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-19AvalonHV/pdf/T-MMS-19AvalonHV.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2022 Toyota Avalon Hybrid Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-22AvalonHV/pdf/T-MMS-22AvalonHV.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2019,
+      2022
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2019,
+      2022
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2022
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2019,
+      2022
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2022,
+      2022
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

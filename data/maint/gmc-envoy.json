@@ -1,0 +1,84 @@
+{
+ "model": "gmc-envoy",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-envoy-g2": {
+   "years": [
+    2002,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 GMC Envoy Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2002/gmc/envoy/2002_gmc_envoy_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 GMC Envoy Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2008/gmc/envoy/2008_gmc_envoy_owners.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2009 GMC Envoy Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2009/gmc/envoy/2009_gmc_envoy_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Automatic transfer case only.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ]
+  }
+ }
+}

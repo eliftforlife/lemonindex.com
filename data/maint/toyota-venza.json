@@ -1,0 +1,117 @@
+{
+ "model": "toyota-venza",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "toyota-venza-g1": {
+   "years": [
+    2009,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Toyota Venza Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-11Venza/pdf/T-MMS-11Venza.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2013 Toyota Venza Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-13Venza/pdf/2013_Toyota_Venza_WMG.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.7",
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.7",
+      "3.5"
+     ],
+     "years": [
+      2011,
+      2013
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "toyota-venza-g2": {
+   "years": [
+    2021,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2023 Toyota Venza Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-23Venza/pdf/T-MMS-23Venza.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2024 Toyota Venza Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24Venza/pdf/T-MMS-24Venza.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2023,
+      2024
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

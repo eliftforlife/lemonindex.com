@@ -1,0 +1,76 @@
+{
+ "model": "jeep-cherokee",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "jeep-cherokee-g5": {
+   "years": [
+    2014,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Jeep Cherokee Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Jeep Cherokee Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4",
+      "3.2"
+     ],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "Listed at 60,000 and 120,000 miles; mileage only.",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "model": "jeep-compass",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "jeep-compass-g1": {
+   "years": [
+    2007,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Jeep Compass Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2016/Compass/49.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": "Listed every 30,000 miles through 150,000; mileage only.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "All-wheel-drive models: rear drive assembly fluid.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "All-wheel-drive models: power transfer unit fluid.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Fluid and filter, CVT only; listed once at 120,000 miles.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "jeep-compass-g2": {
+   "years": [
+    2017,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 Jeep Compass Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Compass/P123885_19_MP_OM_EN_USC_t_DIGITAL.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

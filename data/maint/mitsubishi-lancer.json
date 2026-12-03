@@ -1,0 +1,72 @@
+{
+ "model": "mitsubishi-lancer",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mitsubishi-lancer-g7": {
+   "years": [
+    2002,
+    2007
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mitsubishi maintenance manual found for these years"
+  },
+  "mitsubishi-lancer-g8": {
+   "years": [
+    2008,
+    2017
+   ],
+   "sources": {
+    "S14": {
+     "title": "2014 Mitsubishi Warranty & Maintenance Manual (Lancer, Lancer Sportback, Mirage, Outlander, Outlander Sport), Regular Maintenance Schedule",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2014_pass_car_and_suv_booklet_complete.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S15": {
+     "title": "2015 Mitsubishi Warranty & Maintenance Manual (Mirage, Lancer, Outlander, Outlander Sport), Schedule 2",
+     "url": "https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/pdf/what-drives-us/warranty/2015%20Warranty%20Non-Turbos%20Complete.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0",
+      "2.4"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S14",
+      "S15"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.0",
+      "2.4"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 90000,
+     "first_mi": 120000,
+     "note": "First change at 120,000 miles or 96 months, then every 90,000 miles or 72 months",
+     "src": [
+      "S14",
+      "S15"
+     ]
+    }
+   ]
+  }
+ }
+}

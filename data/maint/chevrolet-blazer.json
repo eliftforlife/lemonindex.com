@@ -1,0 +1,172 @@
+{
+ "model": "chevrolet-blazer",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-blazer-g2": {
+   "years": [
+    1995,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 Chevrolet Blazer Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2002/chevrolet/blazer/2002_chevrolet_blazer_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2004 Chevrolet Blazer Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2004/chevrolet/blazer/2004_chevrolet_blazer_owners.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2005 Chevrolet Blazer Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/chevrolet/blazer/2005_chevrolet_blazer_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Automatic transmission service, normal conditions.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Automatic transfer case only.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ]
+  },
+  "chevrolet-blazer-g3": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Chevrolet Blazer Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2020/chevrolet/blazer/2020-chevrolet-blazer-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5",
+      "3.6"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Rear axle fluid, AWD models only.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "model": "chrysler-pacifica",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chrysler-pacifica-g1": {
+   "years": [
+    2017,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Chrysler Pacifica Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2018/Pacifica/9212.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Mileage only, no yearly limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or every 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

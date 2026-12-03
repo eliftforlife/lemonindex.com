@@ -1,0 +1,114 @@
+{
+ "model": "honda-odyssey",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "honda-odyssey-g2": {
+   "years": [
+    1999,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "2004 Odyssey owner's manual: Maintenance Schedule (Honda techinfo)",
+     "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AOD0404OM/enu/OD0404OM.PDF",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Honda says every 105,000 mi or 7 years; the water pump is inspected at the same time",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Honda says first at 120,000 mi or 10 years, then every 60,000 mi or 5 years",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Honda says every 30,000 mi or 2 years",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "valve-clearance",
+     "engines": [
+      "3.5"
+     ],
+     "years": [
+      2004,
+      2004
+     ],
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Honda says inspect every 105,000 mi, adjust only if noisy",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "missing": "1999-2003 not sourced (chart graphic or manual not found); 2004 spark plug mileage is in a chart graphic."
+  },
+  "honda-odyssey-g3": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "MINDER: Follows the car's Maintenance Minder; the owner's manual gives no fixed mileage for these jobs. (2005 and later Odyssey manuals use it; belt engine, so the timing belt is due by its own schedule but the manual gives no fixed normal miles)."
+  },
+  "honda-odyssey-g4": {
+   "years": [
+    2011,
+    2017
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "MINDER: Follows the car's Maintenance Minder; the owner's manual gives no fixed mileage for these jobs."
+  },
+  "honda-odyssey-g5": {
+   "years": [
+    2018,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "MINDER: Follows the car's Maintenance Minder; the owner's manual gives no fixed mileage for these jobs."
+  }
+ }
+}

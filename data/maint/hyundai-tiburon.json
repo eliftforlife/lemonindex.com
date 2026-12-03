@@ -1,0 +1,67 @@
+{
+ "model": "hyundai-tiburon",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "hyundai-tiburon-g1": {
+   "years": [
+    1997,
+    2001
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "hyundai-tiburon-g2": {
+   "years": [
+    2003,
+    2008
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Hyundai Tiburon owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2006/tiburon/2006_Hyundai_Tiburon_OM.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Hyundai Tiburon owner's manual: normal maintenance schedule",
+     "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2008/tiburon/2008_Hyundai_Tiburon_OM.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [],
+     "years": [
+      2006,
+      2008
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "Replaced at 60,000 and 120,000 miles on the chart",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "model": "chrysler-300",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chrysler-300-g1": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mopar owner's manual schedule for these years was read for this generation, so no intervals are listed."
+  },
+  "chrysler-300-g2": {
+   "years": [
+    2011,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Chrysler 300 Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/300/9.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

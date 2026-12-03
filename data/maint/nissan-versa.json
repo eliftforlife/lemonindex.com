@@ -1,0 +1,313 @@
+{
+ "model": "nissan-versa",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "nissan-versa-g1": {
+   "years": [
+    2007,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2007 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2007/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2012 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2007 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2007/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2010 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2010/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2011 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2011/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2012 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2012 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2010
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": "First at 60,000 miles or 48 months, then every 30,000 miles or 24 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2012
+     ],
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7"
+     ]
+    }
+   ]
+  },
+  "nissan-versa-g2": {
+   "years": [
+    2012,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2012 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2019 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2012 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2019 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2012 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2012/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2013 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2013/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2014 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2014/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2019 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2019/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Or 84 months, whichever first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2013
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2019
+     ],
+     "every_mi": 20000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S7",
+      "S8"
+     ]
+    }
+   ]
+  },
+  "nissan-versa-g3": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "Nissan 2020 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S2": {
+     "title": "Nissan 2025 Versa maintenance schedule: Spark plugs (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/versa/components/spark-plugs/",
+     "kind": "manufacturer_schedule"
+    },
+    "S3": {
+     "title": "Nissan 2020 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S4": {
+     "title": "Nissan 2025 Versa maintenance schedule: Engine coolant (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/versa/components/engine-coolant/",
+     "kind": "manufacturer_schedule"
+    },
+    "S5": {
+     "title": "Nissan 2020 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2020/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S6": {
+     "title": "Nissan 2025 Versa maintenance schedule: Brake fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/versa/components/brake-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S7": {
+     "title": "Nissan 2024 Versa maintenance schedule: CVT transmission fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2024/versa/components/cvt-transmission-fluid/",
+     "kind": "manufacturer_schedule"
+    },
+    "S8": {
+     "title": "Nissan 2025 Versa maintenance schedule: CVT transmission fluid (Nissan USA)",
+     "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2025/versa/components/cvt-transmission-fluid/",
+     "kind": "manufacturer_schedule"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 75000,
+     "first_mi": 105000,
+     "note": "First at 105,000 miles or 84 months, then every 75,000 miles or 60 months",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Or 24 months, whichever first",
+     "src": [
+      "S5",
+      "S6"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2024,
+      2025
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": "Automatic/CVT models",
+     "src": [
+      "S7",
+      "S8"
+     ]
+    }
+   ]
+  }
+ }
+}

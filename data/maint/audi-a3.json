@@ -1,0 +1,71 @@
+{
+ "model": "audi-a3",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "audi-a3-g3": {
+   "years": [
+    2015,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Audi Maintenance Schedule - All Models, USA (Audi of America, filed with NHTSA)",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10119791-9999.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 40000,
+     "first_mi": 40000,
+     "note": "Or every 6 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "phev"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 40000,
+     "first_mi": 40000,
+     "note": "Or every 6 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "phev"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 130000,
+     "first_mi": null,
+     "note": "A3 e-tron only",
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

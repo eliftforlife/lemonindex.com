@@ -1,0 +1,83 @@
+{
+ "model": "chevrolet-trax",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-trax-g1": {
+   "years": [
+    2015,
+    2022
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Chevrolet Trax Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Trax/2018-chevrolet-trax-owners-manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Chevrolet Trax Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/Chevrolet/trax/2019-chevrolet-trax-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2018,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-trax-g2": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2024 or newer Trax owner manual could be opened, so no intervals are listed."
+  }
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "model": "gmc-acadia",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-acadia-g1": {
+   "years": [
+    2007,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 GMC Acadia Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2008_gmc_acadia_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2012 GMC Acadia Owner's Manual",
+     "url": "https://assets.gm.com/manuals/gmc/2012_gmc_acadia_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "gmc-acadia-g2": {
+   "years": [
+    2017,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2019 GMC Acadia Owner's Manual",
+     "url": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/acadia/2019-gmc-acadia-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2019,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "gmc-acadia-g3": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2024 or newer Acadia owner manual could be opened, so no intervals are listed."
+  }
+ }
+}

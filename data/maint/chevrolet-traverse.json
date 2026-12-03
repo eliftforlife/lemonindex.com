@@ -1,0 +1,221 @@
+{
+ "model": "chevrolet-traverse",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-traverse-g1": {
+   "years": [
+    2009,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2011 Chevrolet Traverse Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2011_chevrolet_traverse_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2014 Chevrolet Traverse Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2014_chevrolet_traverse_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2011,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-traverse-g2": {
+   "years": [
+    2018,
+    2023
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Chevrolet Traverse Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Traverse/2018-chevrolet-traverse-owners-manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2020 Chevrolet Traverse Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2020/chevrolet/traverse/2020-chevrolet-traverse-owners-manual.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2022 Chevrolet Traverse Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2022/chevrolet/traverse/2022-chevrolet-traverse-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2020,
+      2022
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Rear axle fluid, all-wheel drive only",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ]
+  },
+  "chevrolet-traverse-g3": {
+   "years": [
+    2024,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No 2024 or newer Traverse owner manual could be opened, so no intervals are listed."
+  }
+ }
+}

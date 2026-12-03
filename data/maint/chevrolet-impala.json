@@ -1,0 +1,198 @@
+{
+ "model": "chevrolet-impala",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-impala-g10": {
+   "years": [
+    2014,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2015 Chevrolet Impala Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2015_chevrolet_impala_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2015,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-impala-g8": {
+   "years": [
+    2000,
+    2005
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 Chevrolet Impala Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2002_chevrolet_impala_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2002
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2002,
+      2002
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-impala-g9": {
+   "years": [
+    2006,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Chevrolet Impala Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2008_chevrolet_impala_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2012 Chevrolet Impala Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2012_chevrolet_impala_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

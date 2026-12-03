@@ -1,0 +1,95 @@
+{
+ "model": "cadillac-sts",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "cadillac-sts-g1": {
+   "years": [
+    2005,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Cadillac STS Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/cadillac/sts/2005_cadillac_sts_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Cadillac STS Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2008/cadillac/sts/2008_cadillac_sts_owners.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2011 Cadillac STS Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2011/cadillac/sts/2011_cadillac_sts_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6",
+      "3.6di",
+      "4.6"
+     ],
+     "years": null,
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2011
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service.",
+     "src": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6",
+      "3.6di",
+      "4.6"
+     ],
+     "years": null,
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "AWD only, normal service.",
+     "src": [
+      "S3"
+     ]
+    }
+   ]
+  }
+ }
+}

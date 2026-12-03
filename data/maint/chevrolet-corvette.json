@@ -1,0 +1,300 @@
+{
+ "model": "chevrolet-corvette",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-corvette-g5": {
+   "years": [
+    1997,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "2000 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2000_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2003 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2003_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2000,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2000,
+      2003
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-corvette-g6": {
+   "years": [
+    2005,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2006_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2008 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2008_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2010 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2010_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2012 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2012_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Automatic transmission only",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Automatic transmission only",
+     "src": [
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    }
+   ]
+  },
+  "chevrolet-corvette-g7": {
+   "years": [
+    2014,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Chevrolet Corvette Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2014_chevrolet_corvette_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2017 Chevrolet Corvette Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Corvette/Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "lt1"
+     ],
+     "years": [
+      2014,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "lt4"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2017
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "differential-fluid",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 45000,
+     "first_mi": 45000,
+     "note": "Rear axle fluid",
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-corvette-g8": {
+   "years": [
+    2020,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2021 Chevrolet Corvette Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/corvette/2021-chevrolet-corvette-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

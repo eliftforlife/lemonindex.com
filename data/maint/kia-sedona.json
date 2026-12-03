@@ -1,0 +1,82 @@
+{
+ "model": "kia-sedona",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "kia-sedona-g1": {
+   "years": [
+    2002,
+    2005
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "kia-sedona-g2": {
+   "years": [
+    2006,
+    2014
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "kia-sedona-g3": {
+   "years": [
+    2015,
+    2021
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Kia Sedona owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2017/sedona/2017%20Sedona%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Kia Sedona owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2019/sedona/2019%20Sedona%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-sedona-g4": {
+   "years": [
+    2022,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "model": "scion-xb",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "scion-xb-g1": {
+   "years": [
+    2004,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Scion xA, xB, tC Scheduled Maintenance Guide (covers 2005 and 2006)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0015/pdf/5142smt.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": 30000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "1.5"
+     ],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "scion-xb-g2": {
+   "years": [
+    2008,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Scion xB Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/S-MMS-10xB/pdf/2010_Scion_xB_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

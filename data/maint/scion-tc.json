@@ -1,0 +1,115 @@
+{
+ "model": "scion-tc",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "scion-tc-g1": {
+   "years": [
+    2005,
+    2010
+   ],
+   "sources": {
+    "S1": {
+     "title": "2006 Scion xA, xB, tC Scheduled Maintenance Guide (covers 2005 and 2006)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05ToyAllMS_MS0015/pdf/5142smt.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2010 Scion tC Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/S-MMS-10tC/pdf/2010_Scion_tC_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.4"
+     ],
+     "years": [
+      2006,
+      2010
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "scion-tc-g2": {
+   "years": [
+    2011,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Scion tC Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/S-MMS-14tC/pdf/2014_Scion_tC_WMG_lr.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2016 Scion tC Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/S-MMS-16tC/pdf/S-MMS-16tC.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "2.5"
+     ],
+     "years": [
+      2014,
+      2016
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "model": "buick-lacrosse",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "buick-lacrosse-g1": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Buick LaCrosse Owner's Manual",
+     "url": "https://assets.gm.com/manuals/buick/2007_buick_lacrosse_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Automatic transaxle, fluid and filter",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "buick-lacrosse-g2": {
+   "years": [
+    2010,
+    2016
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Buick LaCrosse Owner's Manual",
+     "url": "https://assets.gm.com/manuals/buick/2012_buick_lacrosse_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2015 Buick LaCrosse Owner's Manual",
+     "url": "https://assets.gm.com/manuals/buick/2015_buick_lacrosse_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "All-wheel drive only",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2012,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "buick-lacrosse-g3": {
+   "years": [
+    2017,
+    2019
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Buick LaCrosse Owner's Manual",
+     "url": "https://www.buick.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Buick/LaCrosse/Owner's%20Manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Buick LaCrosse Owner's Manual",
+     "url": "https://www.buick.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/Buick/lacrosse/2019-buick-lacrosse-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

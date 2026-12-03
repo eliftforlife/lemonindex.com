@@ -1,0 +1,72 @@
+{
+ "model": "chevrolet-uplander",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-uplander-g1": {
+   "years": [
+    2005,
+    2009
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Chevrolet Uplander Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/chevrolet/uplander/2005_chevrolet_uplander_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2007 Chevrolet Uplander Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2007/chevrolet/uplander/2007_chevrolet_uplander_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2005,
+      2007
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2005,
+      2007
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2007
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

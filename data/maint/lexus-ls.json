@@ -1,0 +1,298 @@
+{
+ "model": "lexus-ls",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "lexus-ls-g2": {
+   "years": [
+    1995,
+    2000
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Lexus maintenance guide for these years could be opened, so no intervals are listed."
+  },
+  "lexus-ls-g3": {
+   "years": [
+    2001,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Lexus Scheduled Maintenance Guide (all models)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/05LEXALLMS_MS0003/pdf/51x2smt.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2006 Lexus ES, GS, IS, LS, SC Scheduled Maintenance (Owner's Manual Supplement)",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/06LexSCHU_MS0002/pdf/06LexSCHU_MS0002f.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "timing-belt",
+     "engines": [
+      "4.3"
+     ],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 90000,
+     "first_mi": null,
+     "note": "Replaced every 90,000 miles or 108 months, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "4.3"
+     ],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.3"
+     ],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Listed once, at 120,000 miles, in the guide's schedule.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "4.3"
+     ],
+     "years": [
+      2006,
+      2006
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  "lexus-ls-g4": {
+   "years": [
+    2007,
+    2017
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Lexus ES, GS, IS, LS, SC Warranty and Services Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-08LS460/pdf/L-MMS-08LS460.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2015 Lexus LS 460 Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-15LS460/pdf/L-MMS-15LS460.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "4.6"
+     ],
+     "years": [
+      2008,
+      2015
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.6"
+     ],
+     "years": [
+      2008,
+      2015
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "4.6"
+     ],
+     "years": [
+      2008,
+      2015
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "lexus-ls-g5": {
+   "years": [
+    2018,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Lexus LS 500 Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-18LS500/pdf/L-MMS-18LS500.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2021 Lexus LS 500 Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21LS500/pdf/L-MMS-21LS500.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2021 Lexus LS 500h Warranty & Maintenance Guide",
+     "url": "https://assets.sia.toyota.com/publications/en/omms-s/L-MMS-21LS500h/pdf/L-MMS-21LS500h.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "3.4t"
+     ],
+     "years": [
+      2018,
+      2021
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.4t"
+     ],
+     "years": [
+      2018,
+      2021
+     ],
+     "every_mi": 40000,
+     "first_mi": 40000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.4t"
+     ],
+     "years": [
+      2018,
+      2021
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2021,
+      2021
+     ],
+     "every_mi": 50000,
+     "first_mi": 100000,
+     "note": "The inverter coolant is replaced at 150,000 miles.",
+     "src": [
+      "S3"
+     ]
+    }
+   ]
+  }
+ }
+}

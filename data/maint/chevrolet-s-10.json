@@ -1,0 +1,72 @@
+{
+ "model": "chevrolet-s-10",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-s-10-g2": {
+   "years": [
+    1994,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 Chevrolet S-10 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2001/chevrolet/s10/2001_chevrolet_s10_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2004 Chevrolet S-10 Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2004/chevrolet/s10/2004_chevrolet_s10_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Automatic transmission service, normal conditions.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

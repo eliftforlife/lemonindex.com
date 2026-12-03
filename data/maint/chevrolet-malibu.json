@@ -1,0 +1,377 @@
+{
+ "model": "chevrolet-malibu",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-malibu-g5": {
+   "years": [
+    1997,
+    2003
+   ],
+   "sources": {
+    "S1": {
+     "title": "2000 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2000_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2002 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2002_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2000,
+      2002
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2000,
+      2002
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-malibu-g6": {
+   "years": [
+    2004,
+    2007
+   ],
+   "sources": {
+    "S1": {
+     "title": "2005 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2005_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2007 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2007_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-malibu-g7": {
+   "years": [
+    2008,
+    2012
+   ],
+   "sources": {
+    "S1": {
+     "title": "2010 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2010_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2012 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2012_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2010,
+      2010
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2010,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-malibu-g8": {
+   "years": [
+    2013,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Chevrolet Malibu Owner's Manual",
+     "url": "https://assets.gm.com/manuals/chevrolet/2014_chevrolet_malibu_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.5",
+      "2.4h"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 10 years, whichever comes first",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "chevrolet-malibu-g9": {
+   "years": [
+    2016,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Chevrolet Malibu Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Malibu/Owner's%20Manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2019 Chevrolet Malibu Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/Chevrolet/malibu/2019-chevrolet-malibu-owners-manual.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2021 Chevrolet Malibu Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/malibu/2021-chevrolet-malibu-owners-manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.5t",
+      "2.0t",
+      "2.5"
+     ],
+     "years": [
+      2017,
+      2021
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "hyb"
+     ],
+     "years": [
+      2017,
+      2019
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2021
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "or every 5 years, whichever comes first",
+     "src": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ]
+  }
+ }
+}

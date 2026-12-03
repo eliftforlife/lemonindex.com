@@ -1,0 +1,165 @@
+{
+ "model": "chevrolet-avalanche",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-avalanche-g1": {
+   "years": [
+    2002,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 Chevrolet Avalanche Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2002/chevrolet/avalanche/2002_chevrolet_avalanche_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2005 Chevrolet Avalanche Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2005/chevrolet/avalanche/2005_chevrolet_avalanche_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2002,
+      2005
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  },
+  "chevrolet-avalanche-g2": {
+   "years": [
+    2007,
+    2013
+   ],
+   "sources": {
+    "S1": {
+     "title": "2007 Chevrolet Avalanche Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2007/chevrolet/avalanche/2007_chevrolet_avalanche_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2011 Chevrolet Avalanche Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2011/chevrolet/avalanche/2011_chevrolet_avalanche_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2011
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2007,
+      2011
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2007,
+      2011
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2007,
+      2007
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "4WD only.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [],
+     "years": [
+      2011,
+      2011
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "4WD only, normal service. Every 50,000 mi under severe use.",
+     "src": [
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "model": "chevrolet-sonic",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "chevrolet-sonic-g1": {
+   "years": [
+    2012,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2012 Chevrolet Sonic Maintenance Schedule",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2012/chevrolet/sonic/2012%20Chevrolet%20Sonic.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S2": {
+     "title": "2013 Chevrolet Sonic Maintenance Schedule",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2013/chevrolet/sonic/2013%20Chevrolet%20Sonic.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S3": {
+     "title": "2014 Chevrolet Sonic Maintenance Schedule",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2014/chevrolet/sonic/2014%20Chevrolet%20Sonic.pdf",
+     "kind": "maintenance_guide"
+    },
+    "S4": {
+     "title": "2015 Chevrolet Sonic Maintenance Schedule",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2015/chevrolet/sonic/2015%20Chevrolet%20Sonic.pdf",
+     "kind": "maintenance_guide"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2012,
+      2012
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Listed once, at 97,500 miles, in the guide's schedule.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.4t"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8"
+     ],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Listed once, at 97,500 miles, in the guide's schedule.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "1.8"
+     ],
+     "years": [
+      2013,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 97500,
+     "note": "Guide lists the belt at 97,500 miles (or ten years in the 2013 guide).",
+     "src": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2012,
+      2015
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Drain and refill at 150,000 miles or 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "job": "brake-fluid",
+     "engines": [],
+     "years": [
+      2014,
+      2015
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Every 45,000 miles or 3 years, whichever comes first.",
+     "src": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "missing": "Only the 2012 to 2015 model years could be opened; later years are not listed."
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "model": "gmc-sonoma",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "gmc-sonoma-g2": {
+   "years": [
+    1994,
+    2004
+   ],
+   "sources": {
+    "S1": {
+     "title": "2001 GMC Sonoma Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2001/gmc/sonoma/2001_gmc_sonoma_owners.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2004 GMC Sonoma Owner's Manual",
+     "url": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2004/gmc/sonoma/2004_gmc_sonoma_owners.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 50000,
+     "first_mi": null,
+     "note": "Automatic transmission service, normal conditions.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2001,
+      2004
+     ],
+     "every_mi": 150000,
+     "first_mi": null,
+     "note": "Or every 5 years, whichever comes first.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ]
+  }
+ }
+}

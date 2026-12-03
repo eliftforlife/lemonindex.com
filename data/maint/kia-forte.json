@@ -1,0 +1,141 @@
+{
+ "model": "kia-forte",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "kia-forte-g1": {
+   "years": [
+    2010,
+    2013
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "kia-forte-g2": {
+   "years": [
+    2014,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Kia Forte owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2014/forte/2014%20Forte%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2016 Kia Forte owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2016/forte/2016%20Forte%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.8",
+      "2.0"
+     ],
+     "years": null,
+     "every_mi": 105000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": null,
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": null,
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-forte-g3": {
+   "years": [
+    2019,
+    2024
+   ],
+   "sources": {
+    "S1": {
+     "title": "2020 Kia Forte owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/forte/2020%20Forte%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "1.6t"
+     ],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Listed for the GDI (turbo GT) engine",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2020,
+      2020
+     ],
+     "every_mi": 30000,
+     "first_mi": 120000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

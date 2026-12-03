@@ -1,0 +1,91 @@
+{
+ "model": "mazda-mpv",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "mazda-mpv-g2": {
+   "years": [
+    2000,
+    2006
+   ],
+   "sources": {
+    "S1": {
+     "title": "2002 MPV scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2002/mpv/2002-mpv-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S2": {
+     "title": "2003 MPV scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2003/mpv/2003-mpv-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S3": {
+     "title": "2004 MPV scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2004/mpv/2004-mpv-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S4": {
+     "title": "2005 MPV scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2005/mpv/2005-mpv-schedule-maintenance.pdf",
+     "kind": "manual"
+    },
+    "S5": {
+     "title": "2006 MPV scheduled maintenance (owner manual)",
+     "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2006/mpv/2006-mpv-schedule-maintenance.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [],
+     "years": [
+      2002,
+      2006
+     ],
+     "every_mi": 100000,
+     "first_mi": null,
+     "note": "Normal schedule, every 100,000 mi (platinum plugs).",
+     "src": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2002,
+      2003
+     ],
+     "every_mi": 30000,
+     "first_mi": 45000,
+     "note": "First at 45,000 mi or 36 months, then every 30,000 mi or 24 months.",
+     "src": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2005,
+      2006
+     ],
+     "every_mi": 60000,
+     "first_mi": 120000,
+     "note": "Mazda FL-22 coolant: first at 120,000 mi or 10 years, then every 60,000 mi or 5 years. Other coolant types are shorter.",
+     "src": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "watch": []
+  }
+ }
+}

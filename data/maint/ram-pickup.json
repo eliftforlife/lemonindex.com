@@ -1,0 +1,117 @@
+{
+ "model": "ram-pickup",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "ram-pickup-g2": {
+   "years": [
+    1994,
+    2001
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mopar owner's manual schedule for these years was read for this generation, so no intervals are listed."
+  },
+  "ram-pickup-g3": {
+   "years": [
+    2002,
+    2008
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mopar owner's manual schedule for these years was read for this generation, so no intervals are listed."
+  },
+  "ram-pickup-g4": {
+   "years": [
+    2009,
+    2018
+   ],
+   "sources": {
+    "S1": {
+     "title": "2016 Ram 1500/2500/3500 Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2016/1500/P127415_16_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Fluid and filter, six-speed automatic only; listed once at 120,000 miles.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transfer-case-fluid",
+     "engines": [
+      "3.6",
+      "5.7"
+     ],
+     "years": [
+      2016,
+      2016
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Four-wheel-drive models; listed once at 120,000 miles.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  "ram-pickup-g5": {
+   "years": [
+    2019,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "missing": "No Mopar owner's manual schedule for these years was read for this generation, so no intervals are listed."
+  }
+ }
+}

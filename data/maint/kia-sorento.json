@@ -1,0 +1,120 @@
+{
+ "model": "kia-sorento",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "kia-sorento-g1": {
+   "years": [
+    2003,
+    2009
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  },
+  "kia-sorento-g2": {
+   "years": [
+    2011,
+    2015
+   ],
+   "sources": {
+    "S1": {
+     "title": "2014 Kia Sorento owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2014/sorento/2014%20Sorento%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2014,
+      2014
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-sorento-g3": {
+   "years": [
+    2016,
+    2020
+   ],
+   "sources": {
+    "S1": {
+     "title": "2017 Kia Sorento owner's manual: normal maintenance schedule",
+     "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2017/sorento/2017%20Sorento%20Owner's%20Manual.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.0t"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 45000,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "2.4",
+      "3.3"
+     ],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 97500,
+     "first_mi": null,
+     "note": "Iridium plugs",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2017,
+      2017
+     ],
+     "every_mi": 30000,
+     "first_mi": 60000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    }
+   ],
+   "watch": []
+  },
+  "kia-sorento-g4": {
+   "years": [
+    2021,
+    2025
+   ],
+   "sources": {},
+   "items": [],
+   "watch": [],
+   "missing": "no matching owner's manual with a maintenance chart found on the maker's site"
+  }
+ }
+}

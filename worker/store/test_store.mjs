@@ -622,6 +622,18 @@ await test('feed: cached 60 s, then Stripe again; Stripe down -> the last good f
     assert.deepEqual(readNumbers('Mileage: 142,300\nPrice 9500 firm. Private seller'), { miles: 142300, price: 9500, seller: 'private' });
     assert.equal(readNumbers('$21,995 + doc fee. Dealership. 41,200 mi').seller, 'dealer');
   });
+  await test('listing: fluid services get our cost and count in the offer; oil-life-minder generations get no invented miles', async () => {
+    const { maintAt, offerFor } = await import('./listing.js');
+    const G = { y: [2016, 2021], eng: { '2.0': '2.0L I4' }, cost: { 'brake-fluid': [[null, 100, 210]], 'coolant-flush': [[null, 140, 290]] },
+      maint: { items: [{ job: 'brake-fluid', every_mi: 30000 }, { job: 'coolant', first_mi: 100000, every_mi: 50000 }], watch: [], src: {} } };
+    const u = maintAt(G, 2017, '2.0', 120000, null);
+    assert.deepEqual(u.done.map(m => [m.job, m.last, m.cost && m.cost.mid]), [['brake-fluid', 120000, 160], ['coolant', 100000, 220]]);
+    const o = offerFor({ private_party: [9000, 11000], miles_band: '100–150K miles' }, 10000, [], u);
+    assert.equal(o.off_maint, 380); assert.deepEqual(o.asis, [8600, 10600]);
+    const m = maintAt({ ...G, maint: { items: [], watch: [], src: {}, minder: true } }, 2017, '2.0', 120000, null);
+    assert.equal(m.minder, true); assert.deepEqual([m.done, m.soon], [[], []]);                       // one plain row on the page, no miles
+    assert.equal(maintAt({ ...G, maint: { items: [], watch: [], src: {} } }, 2017, '2.0', 120000, null), null);
+  });
   await test('listing: the price check is code (bands, far below, high, rare band, no price)', async () => {
     assert.equal(priceCheck(15000, 98000, PRICE).verdict, 'fair-private');
     assert.equal(priceCheck(17500, 98000, PRICE).verdict, 'fair-dealer');

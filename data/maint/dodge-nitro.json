@@ -1,0 +1,115 @@
+{
+ "model": "dodge-nitro",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "dodge-nitro-g1": {
+   "years": [
+    2007,
+    2011
+   ],
+   "sources": {
+    "S1": {
+     "title": "2008 Dodge Nitro Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Nitro/796.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.7"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": 30000,
+     "first_mi": null,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "4.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 102000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "timing-belt",
+     "engines": [
+      "4.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 102000,
+     "note": null,
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 102000,
+     "note": "Or at 60 months, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Automatic transmission fluid and filter.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "drive-belt",
+     "engines": [
+      "3.7",
+      "4.0"
+     ],
+     "years": [
+      2008,
+      2008
+     ],
+     "every_mi": null,
+     "first_mi": 120000,
+     "note": "Accessory drive belt(s).",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}

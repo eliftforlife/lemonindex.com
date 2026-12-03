@@ -1,0 +1,70 @@
+{
+ "model": "ram-promaster",
+ "made": "2026-12-02",
+ "by": "Claude (Sonnet subagent), manufacturer documents, curl UA lemon-check/1.0",
+ "gens": {
+  "ram-promaster-g1": {
+   "years": [
+    2014,
+    2025
+   ],
+   "sources": {
+    "S1": {
+     "title": "2018 Ram ProMaster Owner's Manual",
+     "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/ProMaster/104371_18_VF_OM_EN_USC_DIGITAL_E4_V1.pdf",
+     "kind": "manual"
+    }
+   },
+   "items": [
+    {
+     "job": "spark-plugs",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 100000,
+     "note": "Listed once, at 100,000 miles; mileage only, no time limit.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "coolant",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": null,
+     "first_mi": 150000,
+     "note": "Or 10 years, whichever comes first.",
+     "src": [
+      "S1"
+     ]
+    },
+    {
+     "job": "transmission-fluid",
+     "engines": [
+      "3.6"
+     ],
+     "years": [
+      2018,
+      2018
+     ],
+     "every_mi": 60000,
+     "first_mi": 60000,
+     "note": "Fluid and filter, listed at 60,000 and 120,000 miles.",
+     "src": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ }
+}
