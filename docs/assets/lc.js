@@ -70,7 +70,7 @@
   var S;
   function fresh() { return {imgs: [], text: '', f: {year: '', model: '', trim: '', miles: '', price: ''}, dirty: {}, filled: false}; }
   S = fresh();
-  try { var d0 = JSON.parse(ls.get(DRAFT) || 'null'); if (d0 && typeof d0 === 'object') { S.text = String(d0.text || '').slice(0, MAX); if (d0.f) for (var k0 in S.f) if (d0.f[k0] != null) S.f[k0] = String(d0.f[k0]).slice(0, 40); } } catch (e) {}
+  try { var d0 = JSON.parse(ls.get(DRAFT) || 'null'); if (d0 && typeof d0 === 'object') { S.text = String(d0.text || '').slice(0, MAX); if (d0.f) for (var k0 in S.f) if (d0.f[k0] != null) S.f[k0] = String(d0.f[k0]).slice(0, 60); } } catch (e) {}
   function saveDraft() { ls.set(DRAFT, JSON.stringify({text: S.text, f: S.f})); }
   var digits = function (v) { return String(v || '').replace(/[^0-9]/g, '').slice(0, 7); };
   var commas = function (v) { var d = digits(v); return d ? Number(d).toLocaleString('en-US') : ''; };
@@ -92,7 +92,7 @@
       '<div class="fg">' +
       '<label class="fl wide"><span>Make and model</span><select id="f-model" class="lc-in"><option value="">Loading…</option></select></label>' +
       '<label class="fl"><span>Year</span><select id="f-year" class="lc-in">' + yo + '</select></label>' +
-      '<label class="fl"><span>Trim or engine <em>optional</em></span><input id="f-trim" class="lc-in" maxlength="40" list="engs" placeholder="e.g. IS 250, 2.4L" value="' + esc(S.f.trim) + '" autocomplete="off"><datalist id="engs"></datalist></label>' +
+      '<label class="fl"><span>Trim or engine <em>optional</em></span><input id="f-trim" class="lc-in" maxlength="60" list="engs" placeholder="e.g. IS 250, 2.4L" value="' + esc(S.f.trim) + '" autocomplete="off"><datalist id="engs"></datalist></label>' +
       '<label class="fl"><span>Miles</span><input id="f-miles" class="lc-in num" inputmode="numeric" maxlength="9" placeholder="186,000" value="' + esc(commas(S.f.miles)) + '" required></label>' +
       '<label class="fl"><span>Asking price</span><span class="pre"><i>$</i><input id="f-price" class="lc-in num" inputmode="numeric" maxlength="9" placeholder="3,500" value="' + esc(commas(S.f.price)) + '"></span></label>' +
       '</div>' +
@@ -104,8 +104,11 @@
       var miss = [];
       if (!S.f.model) miss.push('make and model'); if (!S.f.year) miss.push('year'); if (!digits(S.f.miles)) miss.push('miles');
       if (ta.value.trim().length < 25 && !S.imgs.length) miss.push('the listing text or a screenshot');
-      if (go) { go.disabled = !!miss.length; need.textContent = miss.length ? 'Add ' + miss.join(', ') + '.' : ''; }
-      return !miss.length;
+      // the same limits the server checks, named here so a check never comes back with a vague error
+      var mi = +digits(S.f.miles), pr = digits(S.f.price) ? +digits(S.f.price) : null;
+      var fix = mi > 600000 ? 'Check the miles: we read up to 600,000.' : pr != null && (pr < 500 || pr > 500000) ? 'Check the asking price: $500 to $500,000, or leave it empty.' : '';
+      if (go) { go.disabled = !!(miss.length || fix); need.textContent = miss.length ? 'Add ' + miss.join(', ') + '.' : fix; }
+      return !miss.length && !fix;
     };
     var timer = null, lastRead = '';
     var readIt = function () {
@@ -115,10 +118,10 @@
         var put = function (k, v) { if (v == null || v === '' || S.dirty[k]) return; S.f[k] = String(v); };
         put('year', j.year); put('model', j.model); put('miles', j.miles); put('price', j.price);
         if (j.engine && !S.dirty.trim) put('trim', shortEng(j.engine));
-        S.filled = true; saveDraft();
+        S.filled = true; S.km = j.km && j.miles && S.f.miles === String(j.miles) ? j.km : null; saveDraft();
         F.year.value = S.f.year; F.miles.value = commas(S.f.miles); F.price.value = commas(S.f.price); F.trim.value = S.f.trim;
         if (F.model.options.length > 1) F.model.value = S.f.model;
-        document.getElementById('filled').textContent = 'Filled in from the listing. Check it’s right.';
+        document.getElementById('filled').textContent = 'Filled in from the listing. ' + (S.km ? 'It says ' + commas(String(S.km)) + ' km, so we put ' + commas(S.f.miles) + ' miles. ' : '') + 'Check it’s right.';
         engines(); ready();
       });
     };
@@ -207,13 +210,15 @@
     };
   }
 
-  var ERR = {short: 'Paste more of the listing, or add a screenshot.', long: 'That’s too long. Paste just the listing (up to 4,000 characters).',
+  var ERR = {short: 'Paste more of the listing, or add a screenshot.',
+    'fields:model': 'Pick the make and model from the list.', 'fields:year': 'Pick the year from the list.', 'fields:miles': 'Check the miles: we read up to 600,000.',
+    'fields:price': 'Check the asking price: $500 to $500,000, or leave it empty.', long: 'That’s too long. Paste just the listing (up to 4,000 characters).',
     fields: 'Check the year, model and miles.', image: 'A screenshot didn’t work. Use up to 3 JPG or PNG screenshots under 2 MB each.',
     busy: 'Too many checks at once. Wait a few minutes.', 'free-limit': 'Free checks are limited for now. Try again tomorrow, or get a pack of 20 for $5.', timeout: 'That took too long. Try again in a minute.', upstream: 'Something went wrong on our side. Try again in a minute.',
     format: 'Something went wrong on our side.', cut: 'Something went wrong on our side.', refused: 'We couldn’t check this listing.',
     offline: 'You seem to be offline.', 'not-configured': 'The Listing Checker is being set up. Try again later.', data: 'Our data didn’t load. Try again in a minute.'};
   function run() {
-    var text = String(S.text || '').trim(), car = {year: +S.f.year, model: S.f.model, trim: S.f.trim.trim(), miles: +digits(S.f.miles), price: digits(S.f.price) ? +digits(S.f.price) : null};
+    var text = String(S.text || '').trim(), car = {year: +S.f.year, model: S.f.model, trim: S.f.trim.replace(/[\u200b-\u200f\u202a-\u202e\u2060\ufeff]/g, '').replace(/[\s\u00a0]+/g, ' ').trim().slice(0, 60), miles: +digits(S.f.miles), price: digits(S.f.price) ? +digits(S.f.price) : null};
     body.innerHTML = '<div class="cd"><span class="ld"></span>Checking the listing against our data… about 15 seconds.</div>';
     window.scrollTo(0, 0);
     var req = {text: text, car: car}; if (S.imgs.length) req.images = S.imgs.map(function (im) { return {type: im.type, data: im.data}; });
