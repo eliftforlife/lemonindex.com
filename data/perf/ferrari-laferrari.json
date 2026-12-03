@@ -1,0 +1,167 @@
+{
+ "slug": "ferrari-laferrari",
+ "name": "Ferrari LaFerrari",
+ "short": "LaFerrari",
+ "make": "Ferrari",
+ "page": "/cars/ferrari-laferrari/",
+ "focus": "laferrari",
+ "star": "laferrari",
+ "h1": "Ferrari LaFerrari: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "FERRARI",
+  "models": [
+   "LAFERRARI"
+  ],
+  "note": "NHTSA has no owner complaints on file for the LaFerrari; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "laferrari",
+   "code": "LaFerrari",
+   "years": "2013–2018",
+   "y0": 2013,
+   "y1": 2018,
+   "engine": "f140",
+   "body": "Coupe / Spider",
+   "tag": "V12 plus an electric motor: 950 hp combined. 499 coupes plus 210 open-top Aperta cars.",
+   "variants": [
+    {
+     "id": "laferrari",
+     "name": "LaFerrari coupe",
+     "years": "2013–2016",
+     "star": true,
+     "hp": {
+      "v": 950,
+      "src": [
+       "wp"
+      ],
+      "note": "combined: 789 hp V12 at 9,000 rpm plus a 161 hp electric motor (HY-KERS)"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft combined (900 Nm); the V12 alone makes 516 lb-ft at 6,750 rpm"
+     },
+     "top": {
+      "v": "220 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "Ferrari claim: in excess of 350 km/h"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch, rear-drive",
+      "src": [
+       "wp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,495 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,585 kg curb weight; Ferrari claims about 1,255 kg dry"
+     },
+     "price": {
+      "v": "Over €1,000,000",
+      "src": [
+       "wp"
+      ],
+      "note": "each car cost more than 1 million euros; Wikipedia gives no exact list price"
+     },
+     "what": "Ferrari's hybrid flagship. Ferrari claims 0-100 km/h in 2.6 seconds, and 499 coupes were built.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "laferrari-aperta",
+     "name": "LaFerrari Aperta",
+     "years": "2016–2018",
+     "hp": {
+      "v": 950,
+      "src": [
+       "wp"
+      ],
+      "note": "same combined output as the coupe"
+     },
+     "what": "Open-top version: 200 sold at first, nine more reserved for Ferrari's 70th anniversary and one sold later at auction.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "f140": {
+   "name": "Ferrari F140 6.3L V12 with HY-KERS hybrid",
+   "what": "6.3-liter V-12, naturally aspirated, plus an electric motor",
+   "facts": [
+    [
+     "Output",
+     "789 hp at 9,000 rpm from the V12, 161 hp from the motor, 950 hp combined",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "516 lb-ft at 6,750 rpm from the V12; 664 lb-ft combined",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Displacement",
+     "6,262 cc",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Fuel-tank paint recall",
+     "kind": "Maker statement",
+     "rx": "",
+     "x": "A recall offered replacement fuel tanks on coupes because the paint could pose a fire risk, per Wikipedia's recall summary.",
+     "fix": "Tank replacement.",
+     "src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-enzo",
+   "name": "Ferrari Enzo"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "porsche-carrera-gt",
+   "name": "Porsche Carrera GT"
+  },
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: LaFerrari",
+   "u": "https://en.wikipedia.org/wiki/LaFerrari",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-ferrari-laferrari",
+ "img": "/assets/ai-perf/ferrari-laferrari.webp?v=1"
+}

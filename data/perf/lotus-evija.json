@@ -1,0 +1,140 @@
+{
+ "slug": "lotus-evija",
+ "name": "Lotus Evija",
+ "short": "Evija",
+ "make": "Lotus",
+ "page": "/cars/lotus-evija/",
+ "h1": "Lotus Evija: performance, engine and what owners say",
+ "yt_study": "car-lotus-evija",
+ "img": "/assets/ai-perf/lotus-evija.webp?v=1",
+ "focus": "evija",
+ "star": "evija",
+ "nhtsa": {
+  "make": "LOTUS",
+  "models": [
+   "EVIJA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Evija; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "evija",
+   "code": "Evija",
+   "years": "2023–2026",
+   "y0": 2023,
+   "y1": 2026,
+   "engine": "ev4",
+   "body": "Coupe",
+   "tag": "All-electric hypercar, 2,011 hp, limited to 130 cars.",
+   "variants": [
+    {
+     "id": "evija",
+     "name": "Evija",
+     "star": true,
+     "hp": {
+      "v": 2011,
+      "src": [
+       "wp"
+      ],
+      "note": "1,500 kW combined; four motors of 503 hp each"
+     },
+     "tq": {
+      "v": 1257,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (1,704 Nm)"
+     },
+     "top": {
+      "v": "217 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "limited to 349 km/h"
+     },
+     "trans": {
+      "v": "Single-speed at each motor, all-wheel-drive",
+      "src": [
+       "wp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,160 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,887 kg curb weight"
+     },
+     "price": {
+      "v": "US$2.3 million",
+      "src": [
+       "wp"
+      ],
+      "note": "before options and taxes"
+     },
+     "what": "Lotus claims 0-100 km/h in under 3 seconds and 0-300 km/h in 9.1 seconds. First delivery was August 2023.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2023–2026"
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "ev4": {
+   "name": "Lotus Evija four-motor electric drive",
+   "what": "four electric motors, one at each wheel",
+   "facts": [
+    [
+     "Output",
+     "1,500 kW (2,011 hp) combined",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "93 kWh lithium-ion (the original pack was 70 kWh)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Range",
+     "346 km (215 mi) electric",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "rimac-nevera",
+   "name": "Rimac Nevera"
+  },
+  {
+   "slug": "pininfarina-battista",
+   "name": "Automobili Pininfarina Battista"
+  },
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Lotus Evija",
+   "u": "https://en.wikipedia.org/wiki/Lotus_Evija",
+   "k": "Wikipedia"
+  }
+ }
+}

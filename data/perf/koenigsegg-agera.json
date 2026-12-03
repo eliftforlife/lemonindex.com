@@ -1,0 +1,186 @@
+{
+ "slug": "koenigsegg-agera",
+ "name": "Koenigsegg Agera (R, RS)",
+ "short": "Agera",
+ "make": "Koenigsegg",
+ "page": "/cars/koenigsegg-agera/",
+ "focus": "agera",
+ "star": "agera-rs",
+ "h1": "Koenigsegg Agera (R, RS): performance, engine and what owners say",
+ "nhtsa": {
+  "make": "KOENIGSEGG",
+  "models": [
+   "AGERA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Agera; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "agera",
+   "code": "Agera",
+   "years": "2011–2018",
+   "y0": 2011,
+   "y1": 2018,
+   "engine": "agera",
+   "body": "Coupe",
+   "tag": "5.0-liter twin-turbo V8, up to 1,341 hp. 65 built in total.",
+   "variants": [
+    {
+     "id": "agera-r",
+     "name": "Agera R",
+     "years": "2011–2014",
+     "hp": {
+      "v": 947,
+      "src": [
+       "wp"
+      ],
+      "note": "on 93 octane; 1,124 hp on E85"
+     },
+     "tq": {
+      "v": 885,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,100 rpm, on E85"
+     },
+     "weight": {
+      "v": "3,164 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,435 kg curb weight, shared with Agera and Agera S"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch with paddle shifters",
+      "src": [
+       "wp"
+      ],
+      "note": "Koenigsegg's own gearbox, 81 kg"
+     },
+     "what": "The core Agera. Koenigsegg claims 0-100 km/h in 2.8 seconds and a 249 mph top speed for the production model.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "one1",
+     "name": "One:1",
+     "years": "2014–2015",
+     "hp": {
+      "v": 1341,
+      "src": [
+       "wp"
+      ],
+      "note": "at 7,500 rpm (1,360 PS)"
+     },
+     "tq": {
+      "v": 1011,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 6,000 rpm"
+     },
+     "weight": {
+      "v": "2,998 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,360 kg curb weight"
+     },
+     "what": "One horsepower per kilogram of curb weight, per the numbers on Wikipedia's page.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "agera-rs",
+     "name": "Agera RS",
+     "years": "2015–2018",
+     "star": true,
+     "hp": {
+      "v": 1160,
+      "src": [
+       "wp"
+      ],
+      "note": "1,176 PS; 1,341 hp with the 1 MW option"
+     },
+     "top": {
+      "v": "277.9 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "two-way average record run (447.2 km/h); Guinness confirmation was still pending on the page"
+     },
+     "weight": {
+      "v": "3,075 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,395 kg curb weight; 1,295 kg dry"
+     },
+     "what": "The record-setting car. 27 Agera RS were built, per Wikipedia.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "agera": {
+   "name": "Koenigsegg 5.0L twin-turbo V8",
+   "what": "5.0-liter V-8, twin-turbocharged",
+   "facts": [
+    [
+     "Output",
+     "947 hp (Agera), 1,160 hp (RS), 1,341 hp with the 1 MW option",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Engine weight",
+     "197 kg (434 lb)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Gearbox",
+     "7-speed dual-clutch with paddle shifters",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  },
+  {
+   "slug": "koenigsegg-jesko",
+   "name": "Koenigsegg Jesko (Attack, Absolut)"
+  },
+  {
+   "slug": "bugatti-divo",
+   "name": "Bugatti Divo"
+  },
+  {
+   "slug": "hennessey-venom-gt",
+   "name": "Hennessey Venom GT"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Koenigsegg Agera",
+   "u": "https://en.wikipedia.org/wiki/Koenigsegg_Agera",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-koenigsegg-agera",
+ "img": "/assets/ai-perf/koenigsegg-agera.webp?v=1"
+}

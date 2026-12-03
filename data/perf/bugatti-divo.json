@@ -1,0 +1,125 @@
+{
+ "slug": "bugatti-divo",
+ "name": "Bugatti Divo",
+ "short": "Divo",
+ "make": "Bugatti",
+ "page": "/cars/bugatti-divo/",
+ "focus": "divo",
+ "star": "divo",
+ "h1": "Bugatti Divo: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "BUGATTI",
+  "models": [
+   "DIVO"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Divo; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "divo",
+   "code": "Divo",
+   "years": "2019–2021",
+   "y0": 2019,
+   "y1": 2021,
+   "engine": "w16",
+   "body": "Coupe",
+   "tag": "Track-focused Chiron: 1,479 hp, 40 built.",
+   "variants": [
+    {
+     "id": "divo",
+     "name": "Divo",
+     "star": true,
+     "hp": {
+      "v": 1479,
+      "src": [
+       "wp"
+      ],
+      "note": "1,500 PS"
+     },
+     "tq": {
+      "v": 1180,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft from 2,000 to 6,000 rpm (1,600 Nm)"
+     },
+     "top": {
+      "v": "236 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "380 km/h"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,323 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,961 kg, estimated"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 2.4 seconds; 40 cars were built.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2019–2021"
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "w16": {
+   "name": "Bugatti 8.0L quad-turbo W16",
+   "what": "8.0-liter W-16, quad-turbocharged",
+   "facts": [
+    [
+     "Output",
+     "1,479 hp (1,500 PS)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "1,180 lb-ft from 2,000 to 6,000 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "bugatti-mistral",
+   "name": "Bugatti W16 Mistral"
+  },
+  {
+   "slug": "bugatti-tourbillon",
+   "name": "Bugatti Tourbillon"
+  },
+  {
+   "slug": "koenigsegg-agera",
+   "name": "Koenigsegg Agera"
+  },
+  {
+   "slug": "pagani-huayra",
+   "name": "Pagani Huayra"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Bugatti Divo",
+   "u": "https://en.wikipedia.org/wiki/Bugatti_Divo",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-bugatti-divo",
+ "img": "/assets/ai-perf/bugatti-divo.webp?v=1"
+}

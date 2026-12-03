@@ -1,0 +1,169 @@
+{
+ "slug": "koenigsegg-gemera",
+ "name": "Koenigsegg Gemera",
+ "short": "Gemera",
+ "make": "Koenigsegg",
+ "page": "/cars/koenigsegg-gemera/",
+ "focus": "gemera",
+ "star": "gemera-i3",
+ "h1": "Koenigsegg Gemera: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "KOENIGSEGG",
+  "models": [
+   "GEMERA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Gemera; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "gemera",
+   "code": "Gemera",
+   "years": "2026–present",
+   "y0": 2026,
+   "y1": 2026,
+   "engine": "tfg",
+   "body": "Coupe (4-seat)",
+   "tag": "Four-seat hybrid with three electric motors. Production is limited to 300 cars.",
+   "variants": [
+    {
+     "id": "gemera-i3",
+     "name": "Gemera (TFG inline-3)",
+     "years": "2026–present",
+     "star": true,
+     "hp": {
+      "v": 1400,
+      "src": [
+       "wp"
+      ],
+      "note": "combined"
+     },
+     "top": {
+      "v": "249 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "Koenigsegg claim, 400 km/h; 186 mph in electric mode"
+     },
+     "trans": {
+      "v": "9-speed Koenigsegg multi-clutch (LSTT)",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,502 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,042 kg, 2023 production model"
+     },
+     "what": "Wikipedia lists a claimed 0-100 km/h in 1.9 seconds for this version, with a 2.0-liter twin-turbo three-cylinder.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "gemera-hv8",
+     "name": "Gemera HV8",
+     "years": "2026–present",
+     "hp": {
+      "v": 2300,
+      "src": [
+       "wp"
+      ],
+      "note": "combined"
+     },
+     "tq": {
+      "v": 2028,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft combined on E85 (2,750 N-m)"
+     },
+     "what": "Version with the 5.0-liter twin-turbo V8 and the same three electric motors.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "tfg": {
+   "name": "Koenigsegg TFG 2.0L twin-turbo 3-cylinder",
+   "what": "2.0-liter inline-3, twin-turbocharged, plus electric motors",
+   "facts": [
+    [
+     "Output",
+     "608 PS (600 bhp) at 7,500 rpm, 443 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric motors",
+     "Two rear (500 hp each) and one front (800 hp)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Combined output",
+     "1,400 hp",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "hv8": {
+   "name": "Koenigsegg 5.0L twin-turbo V8 hybrid",
+   "what": "5.0-liter V-8, twin-turbocharged, plus electric motors",
+   "facts": [
+    [
+     "Combined output",
+     "2,300 hp and 2,028 lb-ft on E85",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric motors",
+     "Three, as in the three-cylinder car",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  },
+  {
+   "slug": "koenigsegg-jesko",
+   "name": "Koenigsegg Jesko (Attack, Absolut)"
+  },
+  {
+   "slug": "ferrari-purosangue",
+   "name": "Ferrari Purosangue"
+  },
+  {
+   "slug": "rimac-nevera",
+   "name": "Rimac Nevera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Koenigsegg Gemera",
+   "u": "https://en.wikipedia.org/wiki/Koenigsegg_Gemera",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-koenigsegg-gemera",
+ "img": "/assets/ai-perf/koenigsegg-gemera.webp?v=1"
+}

@@ -1,0 +1,180 @@
+{
+ "slug": "rolls-spectre",
+ "name": "Rolls-Royce Spectre",
+ "short": "Spectre",
+ "make": "Rolls-Royce",
+ "page": "/cars/rolls-spectre/",
+ "focus": "spectre",
+ "star": "spectre",
+ "h1": "Rolls-Royce Spectre: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ROLLS-ROYCE",
+  "models": [
+   "SPECTRE"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Spectre; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "spectre",
+   "code": "Spectre",
+   "years": "2024–2026",
+   "y0": 2024,
+   "y1": 2026,
+   "engine": "bmw-edrive",
+   "body": "Coupe",
+   "tag": "Rolls-Royce's first electric car: two motors, 577 hp, 264-291 miles EPA range.",
+   "variants": [
+    {
+     "id": "spectre",
+     "name": "Spectre",
+     "star": true,
+     "hp": {
+      "v": 577,
+      "src": [
+       "wp"
+      ],
+      "note": "430 kW"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (900 Nm)"
+     },
+     "weight": {
+      "v": "6,400–6,559 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,903–2,975 kg kerb weight, range across the model"
+     },
+     "what": "EPA range is 264–291 miles; WLTP range is 321 miles.",
+     "what_src": [
+      "wp"
+     ],
+     "years": ""
+    },
+    {
+     "id": "spectre-bb",
+     "name": "Spectre Black Badge",
+     "hp": {
+      "v": 650,
+      "src": [
+       "wp"
+      ],
+      "note": "485 kW"
+     },
+     "tq": {
+      "v": 793,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (1,075 Nm)"
+     },
+     "years": ""
+    },
+    {
+     "id": "spectre-s2",
+     "name": "Spectre Series II",
+     "hp": {
+      "v": 593,
+      "src": [
+       "wp"
+      ],
+      "note": "442 kW"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (900 Nm)"
+     },
+     "what": "Series II WLTP range is 391 miles.",
+     "what_src": [
+      "wp"
+     ],
+     "years": ""
+    },
+    {
+     "id": "spectre-s2-bb",
+     "name": "Spectre Series II Black Badge",
+     "hp": {
+      "v": 671,
+      "src": [
+       "wp"
+      ],
+      "note": "500 kW"
+     },
+     "tq": {
+      "v": 811,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (1,100 Nm)"
+     },
+     "years": ""
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "bmw-edrive": {
+   "name": "BMW eDrive dual-motor system",
+   "what": "Two electric motors (separately excited synchronous)",
+   "facts": [
+    [
+     "Output",
+     "577 hp and 664 lb-ft; Black Badge 650 hp and 793 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Series II",
+     "593 hp, or 671 hp in the Black Badge",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Range",
+     "264–291 miles EPA; 391 miles WLTP for Series II",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "rolls-wraith",
+   "name": "Rolls-Royce Wraith"
+  },
+  {
+   "slug": "rolls-dawn",
+   "name": "Rolls-Royce Dawn"
+  },
+  {
+   "slug": "lucid-air-sapphire",
+   "name": "Lucid Air Sapphire"
+  },
+  {
+   "slug": "model-s-plaid",
+   "name": "Tesla Model S Plaid"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Rolls-Royce Spectre",
+   "u": "https://en.wikipedia.org/wiki/Rolls-Royce_Spectre",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-rolls-spectre",
+ "img": "/assets/ai-perf/rolls-spectre.webp?v=1"
+}

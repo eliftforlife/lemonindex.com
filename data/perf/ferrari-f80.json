@@ -1,0 +1,126 @@
+{
+ "slug": "ferrari-f80",
+ "name": "Ferrari F80",
+ "short": "F80",
+ "make": "Ferrari",
+ "page": "/cars/ferrari-f80/",
+ "focus": "f80",
+ "star": "f80",
+ "h1": "Ferrari F80: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "FERRARI",
+  "models": [
+   "F80"
+  ],
+  "note": "NHTSA has no owner complaints on file for the F80; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "f80",
+   "code": "F80",
+   "years": "2025–2026",
+   "y0": 2025,
+   "y1": 2026,
+   "engine": "f163cf",
+   "body": "Coupe",
+   "tag": "V6 hybrid with 1,184 hp combined. Only 799 planned.",
+   "variants": [
+    {
+     "id": "f80",
+     "name": "F80",
+     "years": "2025–2026",
+     "star": true,
+     "hp": {
+      "v": 1184,
+      "src": [
+       "wp"
+      ],
+      "note": "combined: 888 hp V6 (900 PS) plus a 296 hp electric motor (300 PS)"
+     },
+     "top": {
+      "v": "217 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "350 km/h"
+     },
+     "trans": {
+      "v": "8-speed dual-clutch, all-wheel drive",
+      "src": [
+       "wp"
+      ],
+      "note": "Magna 8DCL900"
+     },
+     "weight": {
+      "v": "3,362 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,525 kg, listed as dry"
+     },
+     "what": "Ferrari's hybrid halo car, revealed 17 October 2024. Wikipedia lists 0-100 km/h in 2.15 seconds and a 1:15.30 Fiorano lap, the fastest for a road-legal Ferrari there.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "f163cf": {
+   "name": "Ferrari F163 CF 3.0L V6 hybrid",
+   "what": "3.0-liter 120-degree twin-turbo V-6, plus an electric motor",
+   "facts": [
+    [
+     "Output",
+     "888 hp from the V6, 296 hp from the motor, 1,184 hp combined",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Specific output",
+     "296 hp per liter at 3.7 bar of boost",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "2.28 kWh, 800-volt lithium-ion",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "ferrari-daytona-sp3",
+   "name": "Ferrari Daytona SP3"
+  },
+  {
+   "slug": "mclaren-w1",
+   "name": "McLaren W1"
+  },
+  {
+   "slug": "lamborghini-temerario",
+   "name": "Lamborghini Temerario"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Ferrari F80",
+   "u": "https://en.wikipedia.org/wiki/Ferrari_F80",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-ferrari-f80",
+ "img": "/assets/ai-perf/ferrari-f80.webp?v=1"
+}

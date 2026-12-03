@@ -1,0 +1,168 @@
+{
+ "slug": "saleen-s7",
+ "name": "Saleen S7",
+ "short": "S7",
+ "make": "Saleen",
+ "page": "/cars/saleen-s7/",
+ "h1": "Saleen S7: performance, engine and what owners say",
+ "yt_study": "car-saleen-s7",
+ "img": "/assets/ai-perf/saleen-s7.webp?v=1",
+ "focus": "s7",
+ "star": "s7",
+ "nhtsa": {
+  "make": "SALEEN",
+  "models": [
+   "S7"
+  ],
+  "note": "NHTSA has no owner complaints on file for the S7; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "s7",
+   "code": "S7",
+   "years": "2000–2009",
+   "y0": 2000,
+   "y1": 2009,
+   "engine": "v8",
+   "body": "Coupe",
+   "tag": "American mid-engine supercar: 550 hp V8, later a 750 hp twin-turbo.",
+   "variants": [
+    {
+     "id": "s7",
+     "name": "S7",
+     "star": true,
+     "hp": {
+      "v": 550,
+      "src": [
+       "wp"
+      ],
+      "note": "at 6,400 rpm"
+     },
+     "z60": {
+      "claim": 3.3,
+      "csrc": [
+       "wp"
+      ]
+     },
+     "top": {
+      "v": "220 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "claimed, never confirmed in testing"
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,865 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,300 kg curb weight"
+     },
+     "what": "The original naturally aspirated car. Its 0-60 time is an estimate.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2000–2009"
+    },
+    {
+     "id": "s7tt",
+     "name": "S7 Twin Turbo",
+     "hp": {
+      "v": 750,
+      "src": [
+       "wp"
+      ],
+      "note": "at 6,300 rpm"
+     },
+     "tq": {
+      "v": 700,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,800 rpm"
+     },
+     "z60": {
+      "claim": 2.7,
+      "csrc": [
+       "wp"
+      ]
+     },
+     "top": {
+      "v": "248 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "manufacturer estimate"
+     },
+     "what": "Twin-turbo version of the 7.0-liter V8. A 2006 Competition package is listed at about 1,000 hp.",
+     "what_src": [
+      "wp"
+     ],
+     "years": ""
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v8": {
+   "name": "Ford Windsor-based 7.0L V8",
+   "what": "7.0-liter V-8 (427 cu in), naturally aspirated or twin-turbo",
+   "facts": [
+    [
+     "Output",
+     "550 hp at 6,400 rpm naturally aspirated; 750 hp at 6,300 rpm twin-turbo",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "700 lb-ft at 4,800 rpm in the twin-turbo",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Displacement",
+     "427 cu in (7.0 L)",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-enzo",
+   "name": "Ferrari Enzo"
+  },
+  {
+   "slug": "porsche-carrera-gt",
+   "name": "Porsche Carrera GT"
+  },
+  {
+   "slug": "koenigsegg-ccx",
+   "name": "Koenigsegg CCX"
+  },
+  {
+   "slug": "mercedes-slr",
+   "name": "Mercedes-Benz SLR McLaren"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Saleen S7",
+   "u": "https://en.wikipedia.org/wiki/Saleen_S7",
+   "k": "Wikipedia"
+  }
+ }
+}

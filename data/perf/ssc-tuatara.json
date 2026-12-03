@@ -1,0 +1,161 @@
+{
+ "slug": "ssc-tuatara",
+ "name": "SSC Tuatara",
+ "short": "Tuatara",
+ "make": "SSC",
+ "page": "/cars/ssc-tuatara/",
+ "focus": "tuatara",
+ "star": "tuatara",
+ "h1": "SSC Tuatara: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "SSC",
+  "models": [
+   "TUATARA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Tuatara; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "tuatara",
+   "code": "Tuatara",
+   "years": "2020–2026",
+   "y0": 2020,
+   "y1": 2026,
+   "engine": "v8",
+   "body": "Coupe",
+   "tag": "5.9-liter twin-turbo V8 making 1,350 hp on pump gas and 1,750 hp on E85. 100 planned.",
+   "variants": [
+    {
+     "id": "tuatara",
+     "name": "Tuatara",
+     "years": "2020–2026",
+     "star": true,
+     "hp": {
+      "v": 1350,
+      "src": [
+       "wp"
+      ],
+      "note": "on 91 octane; 1,750 hp on E85"
+     },
+     "tq": {
+      "v": 984,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft on 91 octane; 1,322 lb-ft on E85"
+     },
+     "z60": {
+      "claim": 2.5,
+      "csrc": [
+       "wp"
+      ]
+     },
+     "top": {
+      "v": "295 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "one-way 2.3-mile run, May 2022; the two-way average in January 2021 was 282.9 mph"
+     },
+     "trans": {
+      "v": "7-speed automated manual (CIMA), rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "2,750 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "dry, 1,247 kg"
+     },
+     "what": "SSC's October 2020 claim of 316 mph was disputed, and SSC later said the run did not exceed 300 mph.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "aggressor",
+     "name": "Tuatara Aggressor",
+     "years": "2020–2026",
+     "hp": {
+      "v": 2200,
+      "src": [
+       "wp"
+      ],
+      "note": "with the non-street-legal methanol upgrade"
+     },
+     "tq": {
+      "v": 1604,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft with the upgrade"
+     },
+     "what": "Same body as the Striker, with non-road-legal options such as racing seats and the 2,200 hp upgrade.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v8": {
+   "name": "SSC 5.9L twin-turbo V8",
+   "what": "5.9-liter V-8, twin-turbocharged, flat-plane crank",
+   "facts": [
+    [
+     "Displacement",
+     "5.9 L; originally 6.9 L, cut to allow an 8,800 rpm redline",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "1,350 hp on 91 octane, 1,750 hp on E85",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Bore x stroke",
+     "4.125 x 3.375 in",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-jesko",
+   "name": "Koenigsegg Jesko"
+  },
+  {
+   "slug": "bugatti-divo",
+   "name": "Bugatti Divo"
+  },
+  {
+   "slug": "hennessey-venom-f5",
+   "name": "Hennessey Venom F5"
+  },
+  {
+   "slug": "koenigsegg-agera",
+   "name": "Koenigsegg Agera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: SSC Tuatara",
+   "u": "https://en.wikipedia.org/wiki/SSC_Tuatara",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-ssc-tuatara",
+ "img": "/assets/ai-perf/ssc-tuatara.webp?v=1"
+}

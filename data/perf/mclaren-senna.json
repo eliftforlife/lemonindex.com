@@ -1,0 +1,170 @@
+{
+ "slug": "mclaren-senna",
+ "name": "McLaren Senna",
+ "short": "Senna",
+ "make": "McLaren",
+ "page": "/cars/mclaren-senna/",
+ "focus": "senna",
+ "star": "senna",
+ "h1": "McLaren Senna: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "MCLAREN",
+  "models": [
+   "SENNA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Senna; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "senna",
+   "code": "Senna",
+   "years": "2019–2020",
+   "y0": 2019,
+   "y1": 2020,
+   "engine": "m840tr",
+   "body": "Coupe",
+   "tag": "789 hp track-first 4.0-liter twin-turbo V8 in a 3,029 lb car. 500 built.",
+   "variants": [
+    {
+     "id": "senna",
+     "name": "Senna",
+     "years": "2019–2020",
+     "star": true,
+     "hp": {
+      "v": 789,
+      "src": [
+       "wp"
+      ],
+      "note": "at 7,250 rpm"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,500 rpm"
+     },
+     "top": {
+      "v": "208 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "335 km/h"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,029 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "kerb, 1,374 kg; claimed dry 1,198 kg"
+     },
+     "price": {
+      "v": "£750,000",
+      "src": [
+       "wp"
+      ],
+      "note": "listed; the final car sold at auction for £1,916,793"
+     },
+     "what": "McLaren claims 0-100 km/h in 2.8 seconds and a 9.9-second quarter mile. 500 were built.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "gtr",
+     "name": "Senna GTR",
+     "years": "2019–2020",
+     "hp": {
+      "v": 814,
+      "src": [
+       "wp"
+      ],
+      "note": "estimated minimum"
+     },
+     "what": "Track version, limited to 75 cars.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "lm",
+     "name": "Senna LM",
+     "years": "2019–2020",
+     "hp": {
+      "v": 814,
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "35 units built, with 825 PS.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "m840tr": {
+   "name": "McLaren M840TR V8",
+   "what": "4.0-liter V-8, twin-turbocharged",
+   "facts": [
+    [
+     "Output",
+     "789 hp at 7,250 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "590 lb-ft at 5,500 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Displacement",
+     "3,994 cc, built by Ricardo",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "mclaren-speedtail",
+   "name": "McLaren Speedtail"
+  },
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "aston-valkyrie",
+   "name": "Aston Martin Valkyrie"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: McLaren Senna",
+   "u": "https://en.wikipedia.org/wiki/McLaren_Senna",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-mclaren-senna",
+ "img": "/assets/ai-perf/mclaren-senna.webp?v=1"
+}

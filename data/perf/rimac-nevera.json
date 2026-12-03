@@ -1,0 +1,169 @@
+{
+ "slug": "rimac-nevera",
+ "name": "Rimac Nevera",
+ "short": "Nevera",
+ "make": "Rimac",
+ "page": "/cars/rimac-nevera/",
+ "focus": "nevera",
+ "star": "nevera",
+ "h1": "Rimac Nevera: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "RIMAC",
+  "models": [
+   "NEVERA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Nevera; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "nevera",
+   "code": "Nevera",
+   "years": "2022–2026",
+   "y0": 2022,
+   "y1": 2026,
+   "engine": "nevera",
+   "body": "Coupe",
+   "tag": "Four-motor EV with 1,888 hp. 71 built; held 0-60 mph and quarter-mile records.",
+   "variants": [
+    {
+     "id": "nevera",
+     "name": "Nevera",
+     "years": "2022–2026",
+     "star": true,
+     "hp": {
+      "v": 1888,
+      "src": [
+       "wp"
+      ],
+      "note": "1,914 PS, 1,407.7 kW"
+     },
+     "tq": {
+      "v": 1741,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (2,360 N-m)"
+     },
+     "top": {
+      "v": "256 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "412 km/h, November 2022 test"
+     },
+     "z60": {
+      "claim": 1.74,
+      "csrc": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,100 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,300 kg curb"
+     },
+     "what": "Record runs on Wikipedia: 0-100 km/h in 1.82 s and a quarter mile in 8.25 s (May 2023); Nurburgring lap of 7:05.298 for an EV (August 2023).",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "nevera-r",
+     "name": "Nevera R",
+     "years": "2022–2026",
+     "hp": {
+      "v": 2078,
+      "src": [
+       "wp"
+      ],
+      "note": "2,107 PS, 1,550 kW"
+     },
+     "tq": {
+      "v": 1741,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft"
+     },
+     "top": {
+      "v": "268.2 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "431.6 km/h"
+     },
+     "weight": {
+      "v": "4,993 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "about 2,265 kg"
+     },
+     "what": "Wikipedia lists 0-400-0 km/h in 25.79 s (July 2025 record).",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "nevera": {
+   "name": "Rimac four-motor electric drivetrain",
+   "what": "Four electric motors, one per wheel, 120 kWh battery",
+   "facts": [
+    [
+     "Motors",
+     "4 liquid-cooled permanent-magnet synchronous motors",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "120 kWh lithium manganese nickel",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Range",
+     "300 miles WLTP (490 km)",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-gemera",
+   "name": "Koenigsegg Gemera"
+  },
+  {
+   "slug": "lucid-air-sapphire",
+   "name": "Lucid Air Sapphire"
+  },
+  {
+   "slug": "model-s-plaid",
+   "name": "Tesla Model S Plaid"
+  },
+  {
+   "slug": "pininfarina-battista",
+   "name": "Automobili Pininfarina Battista"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Rimac Nevera",
+   "u": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-rimac-nevera",
+ "img": "/assets/ai-perf/rimac-nevera.webp?v=1"
+}

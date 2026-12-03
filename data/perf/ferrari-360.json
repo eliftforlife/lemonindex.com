@@ -1,0 +1,201 @@
+{
+ "slug": "ferrari-360",
+ "name": "Ferrari 360 Modena / Spider / Challenge Stradale",
+ "short": "360",
+ "make": "Ferrari",
+ "page": "/cars/ferrari-360/",
+ "focus": "f360",
+ "star": "modena",
+ "h1": "Ferrari 360 Modena / Spider / Challenge Stradale: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "FERRARI",
+  "models": [
+   "360",
+   "360 MODENA"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "f360",
+   "code": "F131",
+   "years": "2000–2005",
+   "y0": 2000,
+   "y1": 2005,
+   "engine": "f131",
+   "body": "Coupe / Spider",
+   "tag": "Ferrari's aluminum V8 coupe and Spider, with a stripped Challenge Stradale.",
+   "variants": [
+    {
+     "id": "modena",
+     "name": "360 Modena",
+     "years": "2000–2005",
+     "star": true,
+     "hp": {
+      "v": 395,
+      "src": [
+       "wp"
+      ],
+      "note": "400 PS at 8,500 rpm"
+     },
+     "tq": {
+      "v": 275,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,750 rpm (373 Nm)"
+     },
+     "top": {
+      "v": "183 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "Ferrari claim, 295 km/h; the page also gives 175 mph as redline-limited"
+     },
+     "trans": {
+      "v": "6-speed manual or 6-speed F1 automated manual, rear-drive",
+      "src": [
+       "wp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,291 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,493 kg curb weight"
+     },
+     "what": "Base coupe. About 8,800 Modenas were built, and the page gives 0-100 km/h as 4.98 seconds.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "spider",
+     "name": "360 Spider",
+     "years": "2000–2005",
+     "hp": {
+      "v": 395,
+      "src": [
+       "wp"
+      ],
+      "note": "same engine as the Modena"
+     },
+     "weight": {
+      "v": "3,424 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,553 kg curb weight"
+     },
+     "what": "Convertible version; about 7,565 were built worldwide, 2,389 of them for the US.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "cs",
+     "name": "Challenge Stradale",
+     "years": "2000–2005",
+     "hp": {
+      "v": 419,
+      "src": [
+       "wp"
+      ],
+      "note": "425 PS at 8,500 rpm"
+     },
+     "tq": {
+      "v": 275,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft, same as the Modena"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "wp"
+      ]
+     },
+     "top": {
+      "v": "176 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "redline-limited, 283 km/h"
+     },
+     "weight": {
+      "v": "3,152 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,430 kg curb; about 1,180 kg dry"
+     },
+     "what": "Lightened road-legal track special; 1,288 were built.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "f131": {
+   "name": "Ferrari F131 3.6L V8",
+   "what": "3.6-liter V-8, naturally aspirated",
+   "facts": [
+    [
+     "Displacement",
+     "3,586 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "395 hp (400 PS) at 8,500 rpm in the Modena and Spider; 419 hp in the Challenge Stradale",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "275 lb-ft at 4,750 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-f430",
+   "name": "Ferrari F430"
+  },
+  {
+   "slug": "ferrari-575m",
+   "name": "Ferrari 550 / 575M Maranello"
+  },
+  {
+   "slug": "lamborghini-murcielago",
+   "name": "Lamborghini Murciélago"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Ferrari 360",
+   "u": "https://en.wikipedia.org/wiki/Ferrari_360",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-ferrari-360",
+ "img": "/assets/ai-perf/ferrari-360.webp?v=1"
+}

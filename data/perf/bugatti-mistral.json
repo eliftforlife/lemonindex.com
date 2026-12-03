@@ -1,0 +1,133 @@
+{
+ "slug": "bugatti-mistral",
+ "name": "Bugatti W16 Mistral",
+ "short": "W16 Mistral",
+ "make": "Bugatti",
+ "page": "/cars/bugatti-mistral/",
+ "focus": "mistral",
+ "star": "mistral",
+ "h1": "Bugatti W16 Mistral: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "BUGATTI",
+  "models": [
+   "MISTRAL",
+   "W16 MISTRAL"
+  ],
+  "note": "NHTSA has no owner complaints on file for the W16 Mistral; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "mistral",
+   "code": "Mistral",
+   "years": "2024–2025",
+   "y0": 2024,
+   "y1": 2025,
+   "engine": "w16",
+   "body": "Roadster",
+   "tag": "Last W16 car: 99 roadsters at EUR 5 million, 1,578 hp, 282 mph record run.",
+   "variants": [
+    {
+     "id": "mistral",
+     "name": "W16 Mistral",
+     "star": true,
+     "hp": {
+      "v": 1578,
+      "src": [
+       "wp"
+      ],
+      "note": "1,600 PS at 6,700 rpm"
+     },
+     "top": {
+      "v": "282 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "record run in Nov 2024 (453.91 km/h), called the fastest roadster; Wikipedia's spec table lists 420 km/h"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,359 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,977 kg infobox kerb weight; the spec table says 1,960 kg"
+     },
+     "price": {
+      "v": "€5 million",
+      "src": [
+       "wp"
+      ],
+      "note": "all 99 cars pre-sold"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 2.4 seconds.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2024–2025"
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "w16": {
+   "name": "Bugatti 8.0L quad-turbo W16",
+   "what": "8.0-liter W-16, quad-turbocharged",
+   "facts": [
+    [
+     "Displacement",
+     "7,993 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "1,578 hp (1,600 PS) at 6,700 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "1,600 Nm from 2,000 to 6,000 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "bugatti-divo",
+   "name": "Bugatti Divo"
+  },
+  {
+   "slug": "bugatti-tourbillon",
+   "name": "Bugatti Tourbillon"
+  },
+  {
+   "slug": "koenigsegg-jesko",
+   "name": "Koenigsegg Jesko"
+  },
+  {
+   "slug": "hennessey-venom-f5",
+   "name": "Hennessey Venom F5"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Bugatti W16 Mistral",
+   "u": "https://en.wikipedia.org/wiki/Bugatti_W16_Mistral",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-bugatti-mistral",
+ "img": "/assets/ai-perf/bugatti-mistral.webp?v=1"
+}

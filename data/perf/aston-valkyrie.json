@@ -1,0 +1,157 @@
+{
+ "slug": "aston-valkyrie",
+ "name": "Aston Martin Valkyrie",
+ "short": "Valkyrie",
+ "make": "Aston Martin",
+ "page": "/cars/aston-valkyrie/",
+ "focus": "valkyrie",
+ "star": "valkyrie-coupe",
+ "h1": "Aston Martin Valkyrie: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ASTON MARTIN",
+  "models": [
+   "VALKYRIE"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Valkyrie; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "valkyrie",
+   "code": "Valkyrie",
+   "years": "2021–2024",
+   "y0": 2021,
+   "y1": 2024,
+   "engine": "cosworth",
+   "body": "Coupe / Spider",
+   "tag": "Cosworth V12 plus a hybrid motor: 1,160 hp. 275 cars built from 2021 to 2024.",
+   "variants": [
+    {
+     "id": "valkyrie-coupe",
+     "name": "Valkyrie coupe",
+     "years": "2021–2024",
+     "star": true,
+     "hp": {
+      "v": 1160,
+      "src": [
+       "wp"
+      ],
+      "note": "combined: V12 of about 1,000 hp plus a 160 hp electric motor"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 6,000 rpm (900 Nm) peak, as stated by Wikipedia"
+     },
+     "trans": {
+      "v": "7-speed single-clutch automated manual, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Road car, 150 built. Wikipedia gives 0-100 km/h in 2.6 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "valkyrie-spider",
+     "name": "Valkyrie Spider",
+     "years": "2021–2024",
+     "what": "Open-top version: 85 planned, and Wikipedia says it was twice oversubscribed.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "valkyrie-amrpro",
+     "name": "Valkyrie AMR Pro",
+     "years": "2021–2024",
+     "hp": {
+      "v": 1100,
+      "src": [
+       "wp"
+      ],
+      "note": "up to 820 kW, no hybrid system"
+     },
+     "top": {
+      "v": "250 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "intended top speed, 402 km/h"
+     },
+     "what": "Track-only car; Aston raised the build run from 25 to 40.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "cosworth": {
+   "name": "Aston Martin-Cosworth 6.5L V12 with hybrid motor",
+   "what": "6.5-liter V-12, naturally aspirated, plus an electric motor",
+   "facts": [
+    [
+     "V12 output",
+     "about 1,000 hp (1,014 PS) at 10,500 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric motor",
+     "160 hp, with a 1.3 kWh Rimac battery",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Combined",
+     "1,160 hp",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Peak torque",
+     "664 lb-ft at 6,000 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "amg-one",
+   "name": "Mercedes-AMG ONE"
+  },
+  {
+   "slug": "aston-valhalla",
+   "name": "Aston Martin Valhalla"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Aston Martin Valkyrie",
+   "u": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-aston-valkyrie",
+ "img": "/assets/ai-perf/aston-valkyrie.webp?v=1"
+}

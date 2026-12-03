@@ -1,0 +1,180 @@
+{
+ "slug": "hennessey-venom-gt",
+ "name": "Hennessey Venom GT",
+ "short": "Venom GT",
+ "make": "Hennessey",
+ "page": "/cars/hennessey-venom-gt/",
+ "focus": "vgt",
+ "star": "coupe",
+ "h1": "Hennessey Venom GT: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "HENNESSEY",
+  "models": [
+   "VENOM GT"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Venom GT; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "vgt",
+   "code": "Venom GT",
+   "years": "2010–2017",
+   "y0": 2010,
+   "y1": 2017,
+   "engine": "ls7",
+   "body": "Coupe / Spyder",
+   "tag": "Lotus-based, 7.0-liter twin-turbo V8 with 1,244 hp. Only a handful were built.",
+   "variants": [
+    {
+     "id": "coupe",
+     "name": "Venom GT coupe",
+     "years": "2010–2014",
+     "star": true,
+     "hp": {
+      "v": 1244,
+      "src": [
+       "wp"
+      ],
+      "note": "at 6,600 rpm"
+     },
+     "tq": {
+      "v": 1155,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,400 rpm"
+     },
+     "top": {
+      "v": "265.7 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "April 2013 at NAS Lemoore; 270.49 mph one-way run at Kennedy Space Center in 2014"
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "2,743 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,244 kg curb"
+     },
+     "what": "Hennessey set a Guinness record of 0-186 mph in 13.63 seconds. Wikipedia lists 8 cars total, 4 coupes and 4 Spyders.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "spyder",
+     "name": "Venom GT Spyder",
+     "years": "2013–2017",
+     "hp": {
+      "v": 1451,
+      "src": [
+       "wp"
+      ],
+      "note": "2016 model year, up 207 hp"
+     },
+     "tq": {
+      "v": 1287,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft, 2016 model year"
+     },
+     "weight": {
+      "v": "2,773 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,258 kg curb"
+     },
+     "price": {
+      "v": "$800,000",
+      "src": [
+       "wp"
+      ],
+      "note": "Steven Tyler's Spyder sold at auction, January 2017"
+     },
+     "what": "Open-top version; only four Spyders were completed.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "ls7": {
+   "name": "GM LS7-based twin-turbo V8",
+   "what": "7.0-liter V-8, twin-turbocharged",
+   "facts": [
+    [
+     "Displacement",
+     "427 cu in (7.0 L)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "1,244 hp at 6,600 rpm, adjustable to 800, 1,000 or 1,200 hp",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Redline",
+     "7,200 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Fuel pump trouble on record run",
+     "kind": "Owner-reported",
+     "rx": "fuel pump",
+     "x": "During a May 2016 record run, the Spyder was about 300 hp down because of a fuel pump issue, per Wikipedia.",
+     "fix": "",
+     "src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-ccx",
+   "name": "Koenigsegg CCX"
+  },
+  {
+   "slug": "ssc-ultimate-aero",
+   "name": "SSC Ultimate Aero"
+  },
+  {
+   "slug": "pagani-zonda",
+   "name": "Pagani Zonda"
+  },
+  {
+   "slug": "hennessey-venom-f5",
+   "name": "Hennessey Venom F5"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Hennessey Venom GT",
+   "u": "https://en.wikipedia.org/wiki/Hennessey_Venom_GT",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-hennessey-venom-gt",
+ "img": "/assets/ai-perf/hennessey-venom-gt.webp?v=1"
+}

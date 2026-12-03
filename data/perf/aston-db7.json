@@ -1,0 +1,197 @@
+{
+ "slug": "aston-db7",
+ "name": "Aston Martin DB7 V12 Vantage / GT",
+ "short": "DB7 V12",
+ "make": "Aston Martin",
+ "page": "/cars/aston-db7/",
+ "focus": "db7",
+ "star": "db7-vantage",
+ "h1": "Aston Martin DB7 V12 Vantage / GT: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ASTON MARTIN",
+  "models": [
+   "DB7"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "db7",
+   "code": "DB7 V12",
+   "years": "1999–2003",
+   "y0": 1999,
+   "y1": 2003,
+   "engine": "v12",
+   "body": "Coupe / Volante",
+   "tag": "The first V12 Aston: about 420 hp, with a rare Zagato run of 99 cars.",
+   "variants": [
+    {
+     "id": "db7-vantage",
+     "name": "V12 Vantage",
+     "years": "1999–2003",
+     "star": true,
+     "hp": {
+      "v": 420,
+      "src": [
+       "wp"
+      ],
+      "note": "426 PS at 6,000 rpm"
+     },
+     "tq": {
+      "v": 400,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm (542 Nm)"
+     },
+     "top": {
+      "v": "184 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "manual; the automatic is limited to 165 mph"
+     },
+     "trans": {
+      "v": "6-speed manual or 5-speed automatic, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,968 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,800 kg"
+     },
+     "what": "The standard V12 DB7. Wikipedia lists 0-100 km/h in 5.0 s (manual) or 5.1 s (automatic).",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "db7-gt",
+     "name": "V12 GT",
+     "years": "2002–2003",
+     "hp": {
+      "v": 429,
+      "src": [
+       "wp"
+      ],
+      "note": "435 PS at 6,000 rpm per the spec table; Wikipedia's text says 441 PS (435 hp)"
+     },
+     "tq": {
+      "v": 410,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm (556 Nm)"
+     },
+     "top": {
+      "v": "184 mph",
+      "src": [
+       "wp"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Uprated manual-only car: 190 were built worldwide, 64 of them shipped to the US. Automatic version was the GTA (112 built).",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "db7-zagato",
+     "name": "DB7 Zagato",
+     "years": "2003",
+     "hp": {
+      "v": 435,
+      "src": [
+       "wp"
+      ],
+      "note": "441 PS at 6,000 rpm"
+     },
+     "tq": {
+      "v": 410,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm"
+     },
+     "top": {
+      "v": "186 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "299 km/h"
+     },
+     "what": "Zagato-bodied run: 99 for sale plus one kept for Aston Martin's museum, about 130 lb lighter than a standard DB7.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v12": {
+   "name": "Aston Martin 5.9L V12 (DB7)",
+   "what": "5.9-liter V-12 (5,935 cc)",
+   "facts": [
+    [
+     "Displacement",
+     "5,935 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "420 hp (426 PS) in the Vantage; 429-435 hp in the GT and Zagato",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "400 lb-ft at 5,000 rpm; 410 lb-ft in the GT and Zagato",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "aston-db9",
+   "name": "Aston Martin DB9"
+  },
+  {
+   "slug": "ferrari-360",
+   "name": "Ferrari 360 Modena / Spider / Challenge Stradale"
+  },
+  {
+   "slug": "jaguar-xkr",
+   "name": "Jaguar XKR / XKR-S"
+  },
+  {
+   "slug": "ferrari-575m",
+   "name": "Ferrari 550 / 575M Maranello"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Aston Martin DB7",
+   "u": "https://en.wikipedia.org/wiki/Aston_Martin_DB7",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-aston-db7",
+ "img": "/assets/ai-perf/aston-db7.webp?v=1"
+}

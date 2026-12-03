@@ -1,0 +1,157 @@
+{
+ "slug": "rolls-wraith",
+ "name": "Rolls-Royce Wraith",
+ "short": "Wraith",
+ "make": "Rolls-Royce",
+ "page": "/cars/rolls-wraith/",
+ "focus": "wraith",
+ "star": "wraith",
+ "h1": "Rolls-Royce Wraith: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ROLLS-ROYCE",
+  "models": [
+   "WRAITH"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "wraith",
+   "code": "Wraith",
+   "years": "2014–2023",
+   "y0": 2014,
+   "y1": 2023,
+   "engine": "n74b66",
+   "body": "Coupe",
+   "tag": "Twin-turbo V12 with 623 hp in a 5,379 lb two-door. Black Badge added more torque.",
+   "variants": [
+    {
+     "id": "wraith",
+     "name": "Wraith",
+     "years": "2014–2023",
+     "star": true,
+     "hp": {
+      "v": 623,
+      "src": [
+       "wp"
+      ],
+      "note": "632 PS at 5,600 rpm"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 1,500–5,500 rpm (800 Nm)"
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "electronically limited (250 km/h)"
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF 8HP90), rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,379 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,440 kg kerb weight"
+     }
+    },
+    {
+     "id": "wraith-bb",
+     "name": "Wraith Black Badge",
+     "years": "2016–2023",
+     "hp": {
+      "v": 623,
+      "src": [
+       "wp"
+      ],
+      "note": "same 632 PS at 5,600 rpm"
+     },
+     "tq": {
+      "v": 642,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 1,700–4,500 rpm (870 Nm)"
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF 8HP95), rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Same peak power as the standard car, but 52 lb-ft more torque and a stronger gearbox.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "n74b66": {
+   "name": "BMW N74B66",
+   "what": "6.6-liter V-12, twin-turbocharged",
+   "facts": [
+    [
+     "Displacement",
+     "6,592 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "623 hp at 5,600 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "590 lb-ft from 1,500 to 5,500 rpm; 642 lb-ft in the Black Badge",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "rolls-dawn",
+   "name": "Rolls-Royce Dawn"
+  },
+  {
+   "slug": "rolls-spectre",
+   "name": "Rolls-Royce Spectre"
+  },
+  {
+   "slug": "bentley-flying-spur",
+   "name": "Bentley Flying Spur"
+  },
+  {
+   "slug": "aston-rapide",
+   "name": "Aston Martin Rapide"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Rolls-Royce Wraith (2013)",
+   "u": "https://en.wikipedia.org/wiki/Rolls-Royce_Wraith_(2013)",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-rolls-wraith",
+ "img": "/assets/ai-perf/rolls-wraith.webp?v=1"
+}

@@ -1,0 +1,136 @@
+{
+ "slug": "amg-one",
+ "name": "Mercedes-AMG ONE",
+ "short": "AMG ONE",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-one/",
+ "focus": "one",
+ "star": "one",
+ "h1": "Mercedes-AMG ONE: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "AMG ONE"
+  ],
+  "note": "NHTSA has no owner complaints on file for the AMG ONE; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "one",
+   "code": "ONE",
+   "years": "2023–2026",
+   "y0": 2023,
+   "y1": 2026,
+   "engine": "m271",
+   "body": "Coupe",
+   "tag": "F1-derived hybrid V6, 1,049 hp combined. 275 planned, orders over four times that.",
+   "variants": [
+    {
+     "id": "one",
+     "name": "AMG ONE",
+     "star": true,
+     "years": "2023–2026",
+     "hp": {
+      "v": 1049,
+      "src": [
+       "wp"
+      ],
+      "note": "1,063 PS combined: 566 hp from the V6 plus electric motors"
+     },
+     "top": {
+      "v": "219 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "limited, 352 km/h"
+     },
+     "trans": {
+      "v": "7-speed single-clutch automated manual",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,737 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,695 kg final kerb weight; infobox range 1,695–1,745 kg"
+     },
+     "price": {
+      "v": "US$2.72 million",
+      "src": [
+       "wp"
+      ],
+      "note": "per unit"
+     },
+     "what": "Mercedes claims 0-100 km/h in 2.9 seconds. Nordschleife: 6:35.183 in 2022, 6:29.09 in 2024.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "m271": {
+   "name": "Mercedes-AMG F1-derived 1.6L V6 hybrid",
+   "what": "1.6-liter V-6, turbocharged, plus four electric motors",
+   "facts": [
+    [
+     "Engine output",
+     "566 hp from the 1.6 L 90-degree V6",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Combined",
+     "1,049 hp with MGU-K (161 hp), MGU-H (121 hp) and two front motors (322 hp)",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Engine refurbishment interval",
+     "kind": "Maker statement",
+     "rx": "",
+     "x": "Wikipedia says the engine lasts only about 31,000 miles (50,000 km), after which owners return the car for an engine refurbishment.",
+     "fix": "Factory engine refurbishment.",
+     "src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "aston-valkyrie",
+   "name": "Aston Martin Valkyrie"
+  },
+  {
+   "slug": "porsche-carrera-gt",
+   "name": "Porsche Carrera GT"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Mercedes-AMG One",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-AMG_One",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-amg-one",
+ "img": "/assets/ai-perf/amg-one.webp?v=1"
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "pininfarina-battista",
+ "name": "Automobili Pininfarina Battista",
+ "short": "Battista",
+ "make": "Automobili Pininfarina",
+ "page": "/cars/pininfarina-battista/",
+ "h1": "Automobili Pininfarina Battista: performance, engine and what owners say",
+ "yt_study": "car-pininfarina-battista",
+ "img": "/assets/ai-perf/pininfarina-battista.webp?v=1",
+ "focus": "battista",
+ "star": "battista",
+ "nhtsa": {
+  "make": "PININFARINA",
+  "models": [
+   "BATTISTA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Battista; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "battista",
+   "code": "Battista",
+   "years": "2022–2025",
+   "y0": 2022,
+   "y1": 2025,
+   "engine": "ev4",
+   "body": "Coupe",
+   "tag": "All-electric hypercar, 1,900 hp, limited to 150 cars.",
+   "variants": [
+    {
+     "id": "battista",
+     "name": "Battista",
+     "star": true,
+     "hp": {
+      "v": 1900,
+      "src": [
+       "wp"
+      ],
+      "note": "1,417 kW (1,927 PS) per Wikipedia's infobox"
+     },
+     "top": {
+      "v": "222 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "358.03 km/h"
+     },
+     "weight": {
+      "v": "5,075 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,302 kg curb weight"
+     },
+     "what": "Claimed 0-100 km/h in 1.89 seconds and 0-300 km/h in 10.49 seconds. Torque is 2,300 Nm. Production was limited to 150, split across four regions.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2022–2025"
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "ev4": {
+   "name": "Battista four-motor electric drive",
+   "what": "four permanent-magnet electric motors, one at each wheel",
+   "facts": [
+    [
+     "Output",
+     "1,417 kW (1,900 hp) per the infobox",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "2,300 Nm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "120 kWh, supplied by Rimac",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Range",
+     "Wikipedia gives both 500 km and 450 km",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "rimac-nevera",
+   "name": "Rimac Nevera"
+  },
+  {
+   "slug": "lotus-evija",
+   "name": "Lotus Evija"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Pininfarina Battista",
+   "u": "https://en.wikipedia.org/wiki/Pininfarina_Battista",
+   "k": "Wikipedia"
+  }
+ }
+}

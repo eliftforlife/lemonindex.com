@@ -1,0 +1,212 @@
+{
+ "slug": "aston-rapide",
+ "name": "Aston Martin Rapide",
+ "short": "Rapide",
+ "make": "Aston Martin",
+ "page": "/cars/aston-rapide/",
+ "focus": "rapide",
+ "star": "rapide-amr",
+ "h1": "Aston Martin Rapide: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ASTON MARTIN",
+  "models": [
+   "RAPIDE"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "rapide",
+   "code": "Rapide",
+   "years": "2010–2020",
+   "y0": 2010,
+   "y1": 2020,
+   "engine": "am11",
+   "body": "4-door sedan",
+   "tag": "The four-door Aston: V12 power from 470 hp in 2010 to 580 hp in the 210-car AMR.",
+   "variants": [
+    {
+     "id": "rapide-base",
+     "name": "Rapide",
+     "years": "2010–2013",
+     "hp": {
+      "v": 470,
+      "src": [
+       "wp"
+      ],
+      "note": "350 kW at 6,000 rpm"
+     },
+     "tq": {
+      "v": 443,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm (600 Nm)"
+     },
+     "top": {
+      "v": "188 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "303 km/h"
+     },
+     "trans": {
+      "v": "6-speed ZF automatic, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,299 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "Wikipedia's 1,950-1,990 kg (4,299-4,387 lb) range covers the whole model line"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 5.1 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "rapide-s",
+     "name": "Rapide S",
+     "years": "2013–2020",
+     "hp": {
+      "v": 550,
+      "src": [
+       "wp"
+      ],
+      "note": "AM11 V12; the later AM29 V12 makes 552 hp"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (620 Nm); 465 lb-ft with the AM29"
+     },
+     "top": {
+      "v": "190 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "306 km/h; 203 mph with the AM29"
+     },
+     "trans": {
+      "v": "6-speed automatic; 8-speed ZF Touchtronic III from the August 2014 revision",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Wikipedia gives 0-100 km/h in 4.9 s (AM11) or 4.2 s (AM29 with the 8-speed).",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "rapide-amr",
+     "name": "Rapide AMR",
+     "years": "2018",
+     "star": true,
+     "hp": {
+      "v": 580,
+      "src": [
+       "wp"
+      ],
+      "note": "433 kW"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (630 Nm)"
+     },
+     "top": {
+      "v": "205 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "330 km/h"
+     },
+     "what": "June 2018 special edition: 210 built. Wikipedia gives 0-100 km/h in 4.2 s.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "am11": {
+   "name": "Aston Martin AM11 5.9L V12",
+   "what": "5.9-liter V-12",
+   "facts": [
+    [
+     "Rapide",
+     "470 hp at 6,000 rpm, 443 lb-ft at 5,000 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Rapide S (AM11)",
+     "550 hp, 457 lb-ft",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "am29": {
+   "name": "Aston Martin AM29 V12",
+   "what": "V-12 used in later Rapide S and AMR cars",
+   "facts": [
+    [
+     "Rapide S (AM29)",
+     "552 hp, 465 lb-ft, with an 8-speed ZF automatic",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Rapide AMR",
+     "580 hp, 465 lb-ft",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "aston-db9",
+   "name": "Aston Martin DB9"
+  },
+  {
+   "slug": "bentley-flying-spur",
+   "name": "Bentley Flying Spur"
+  },
+  {
+   "slug": "maserati-granturismo",
+   "name": "Maserati GranTurismo"
+  },
+  {
+   "slug": "ferrari-612",
+   "name": "Ferrari 612 Scaglietti"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Aston Martin Rapide",
+   "u": "https://en.wikipedia.org/wiki/Aston_Martin_Rapide",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-aston-rapide",
+ "img": "/assets/ai-perf/aston-rapide.webp?v=1"
+}

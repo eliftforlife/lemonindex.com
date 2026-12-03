@@ -1,0 +1,192 @@
+{
+ "slug": "aston-db9",
+ "name": "Aston Martin DB9",
+ "short": "DB9",
+ "make": "Aston Martin",
+ "page": "/cars/aston-db9/",
+ "focus": "db9",
+ "star": "db9-gt",
+ "h1": "Aston Martin DB9: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ASTON MARTIN",
+  "models": [
+   "DB9"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "db9",
+   "code": "DB9",
+   "years": "2004–2016",
+   "y0": 2004,
+   "y1": 2016,
+   "engine": "v12",
+   "body": "Coupe / Volante",
+   "tag": "Aston's V12 grand tourer, built at Gaydon: about 16,500 cars from 2004 to 2016.",
+   "variants": [
+    {
+     "id": "db9-orig",
+     "name": "DB9 (original)",
+     "years": "2004–2008",
+     "hp": {
+      "v": 450,
+      "src": [
+       "wp"
+      ],
+      "note": "456 PS at 6,000 rpm"
+     },
+     "tq": {
+      "v": 420,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm (570 Nm)"
+     },
+     "top": {
+      "v": "186 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "299 km/h"
+     },
+     "trans": {
+      "v": "6-speed manual or 6-speed ZF automatic, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,770 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "coupe curb weight range 3,770-3,935 lb (1,710-1,785 kg)"
+     },
+     "what": "The launch car. Wikipedia lists 0-60 mph in 4.7 s (manual) and 4.9 s (automatic).",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "db9-2012",
+     "name": "DB9 (2012 update)",
+     "years": "2012–2013",
+     "hp": {
+      "v": 510,
+      "src": [
+       "wp"
+      ],
+      "note": "517 PS"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (620 Nm)"
+     },
+     "top": {
+      "v": "183 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "295 km/h"
+     },
+     "what": "Updated coupe and Volante with more power. Wikipedia lists 0-60 mph in 4.5 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "db9-gt",
+     "name": "DB9 GT",
+     "years": "2015–2016",
+     "star": true,
+     "hp": {
+      "v": 540,
+      "src": [
+       "wp"
+      ],
+      "note": "547 PS at 6,750 rpm"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,500 rpm (620 Nm)"
+     },
+     "top": {
+      "v": "183 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "295 km/h"
+     },
+     "what": "Final, most powerful DB9. Wikipedia lists 0-60 mph in 4.4 s, 0-100 mph in 10.2 s and a 12.8-second quarter mile.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v12": {
+   "name": "Aston Martin V12 (DB9)",
+   "what": "V-12 engine, rising from 450 to 540 hp over the car's life",
+   "facts": [
+    [
+     "Original output",
+     "450 hp at 6,000 rpm, 420 lb-ft at 5,000 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "2012 update",
+     "510 hp, 457 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "DB9 GT",
+     "540 hp at 6,750 rpm, 457 lb-ft at 5,500 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "aston-db7",
+   "name": "Aston Martin DB7 V12 Vantage / GT"
+  },
+  {
+   "slug": "aston-vanquish",
+   "name": "Aston Martin Vanquish"
+  },
+  {
+   "slug": "jaguar-xkr",
+   "name": "Jaguar XKR / XKR-S"
+  },
+  {
+   "slug": "maserati-granturismo",
+   "name": "Maserati GranTurismo"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Aston Martin DB9",
+   "u": "https://en.wikipedia.org/wiki/Aston_Martin_DB9",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-aston-db9",
+ "img": "/assets/ai-perf/aston-db9.webp?v=1"
+}

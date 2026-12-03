@@ -1,0 +1,362 @@
+{
+ "slug": "bentley-flying-spur",
+ "name": "Bentley Flying Spur",
+ "short": "Flying Spur",
+ "make": "Bentley",
+ "page": "/cars/bentley-flying-spur/",
+ "focus": "fs3",
+ "star": "fs3-w12",
+ "h1": "Bentley Flying Spur: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "BENTLEY",
+  "models": [
+   "FLYING SPUR",
+   "CONTINENTAL FLYING SPUR"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "fs1",
+   "code": "Continental Flying Spur",
+   "years": "2005–2013",
+   "y0": 2005,
+   "y1": 2013,
+   "engine": "w12",
+   "body": "4-door sedan",
+   "tag": "First four-door Continental: W12 with 552 hp, or 602 hp as the Speed.",
+   "variants": [
+    {
+     "id": "fs1-base",
+     "name": "Flying Spur",
+     "years": "2005–2013",
+     "hp": {
+      "v": 552,
+      "src": [
+       "wp"
+      ],
+      "note": "560 PS"
+     },
+     "tq": {
+      "v": 479,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (650 Nm)"
+     },
+     "top": {
+      "v": "195 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "314 km/h"
+     },
+     "trans": {
+      "v": "6-speed ZF automatic, all-wheel drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,456 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,475 kg kerb"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 4.9 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fs1-speed",
+     "name": "Flying Spur Speed",
+     "years": "2008–2013",
+     "hp": {
+      "v": 602,
+      "src": [
+       "wp"
+      ],
+      "note": "610 PS"
+     },
+     "tq": {
+      "v": 553,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (750 Nm)"
+     },
+     "top": {
+      "v": "200 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "322 km/h"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 4.5 s; 1,155 Speeds were built in model years 2009 and 2010.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fs2",
+   "code": "Flying Spur (2nd gen)",
+   "years": "2013–2019",
+   "y0": 2013,
+   "y1": 2019,
+   "engine": "w12",
+   "body": "4-door sedan",
+   "tag": "W12 or the new 4.0L V8, now with an 8-speed automatic: up to 626 hp.",
+   "variants": [
+    {
+     "id": "fs2-w12",
+     "name": "Flying Spur W12",
+     "years": "2013–2019",
+     "hp": {
+      "v": 616,
+      "src": [
+       "wp"
+      ],
+      "note": "625 PS"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (800 Nm)"
+     },
+     "trans": {
+      "v": "8-speed ZF automatic",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,456 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,475 kg kerb"
+     },
+     "what": "Wikipedia also lists a W12 S (2016-2019) at 626 hp and 605 lb-ft.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fs2-v8",
+     "name": "Flying Spur V8",
+     "years": "2014–2019",
+     "hp": {
+      "v": 500,
+      "src": [
+       "wp"
+      ],
+      "note": "507 PS"
+     },
+     "tq": {
+      "v": 487,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (660 Nm)"
+     },
+     "trans": {
+      "v": "8-speed ZF automatic",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "The first V8 Flying Spur; the V8 S (2016-2019) makes 521 hp and 502 lb-ft.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fs3",
+   "code": "Flying Spur (3rd gen)",
+   "years": "2019–2026",
+   "y0": 2019,
+   "y1": 2026,
+   "engine": "w12",
+   "body": "4-door sedan",
+   "tag": "Third generation: W12, V8 or plug-in V6 hybrid, all with a Porsche-built 8-speed dual-clutch.",
+   "variants": [
+    {
+     "id": "fs3-w12",
+     "name": "Flying Spur W12",
+     "years": "2019–2026",
+     "star": true,
+     "hp": {
+      "v": 626,
+      "src": [
+       "wp"
+      ],
+      "note": "467 kW"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (900 Nm)"
+     },
+     "top": {
+      "v": "211 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "340 km/h in Wikipedia's text; its table says 207 mph"
+     },
+     "trans": {
+      "v": "8-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,373 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,437 kg"
+     },
+     "what": "Wikipedia lists 0-60 mph in 3.7 s. W12 is offered in Mulliner and Speed trims only.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fs3-v8",
+     "name": "Flying Spur V8",
+     "years": "2019–2026",
+     "hp": {
+      "v": 549,
+      "src": [
+       "wp"
+      ],
+      "note": "409 kW"
+     },
+     "tq": {
+      "v": 568,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (770 Nm)"
+     },
+     "top": {
+      "v": "198 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "319 km/h"
+     },
+     "weight": {
+      "v": "5,137 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,330 kg"
+     },
+     "what": "Wikipedia lists 0-60 mph in 4.1 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fs3-hybrid",
+     "name": "Flying Spur Hybrid",
+     "years": "2019–2026",
+     "hp": {
+      "v": 536,
+      "src": [
+       "wp"
+      ],
+      "note": "400 kW"
+     },
+     "tq": {
+      "v": 553,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (750 Nm)"
+     },
+     "top": {
+      "v": "177 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "285 km/h"
+     },
+     "what": "2.9L twin-turbo V6 plus electric motor, about 25 miles of electric range. Wikipedia lists 0-60 mph in 4.1 s.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "w12": {
+   "name": "Bentley 6.0L twin-turbo W12",
+   "what": "6.0-liter W-12, twin-turbocharged",
+   "facts": [
+    [
+     "First generation",
+     "552 hp, 479 lb-ft; Speed 602 hp, 553 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Second generation",
+     "616 hp, 590 lb-ft; W12 S 626 hp, 605 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Third generation",
+     "626 hp, 664 lb-ft",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "aston-rapide",
+   "name": "Aston Martin Rapide"
+  },
+  {
+   "slug": "bentley-mulsanne",
+   "name": "Bentley Arnage / Mulsanne"
+  },
+  {
+   "slug": "rolls-wraith",
+   "name": "Rolls-Royce Wraith"
+  },
+  {
+   "slug": "amg-s63",
+   "name": "Mercedes-AMG S63 / S65"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Bentley Flying Spur (2005)",
+   "u": "https://en.wikipedia.org/wiki/Bentley_Flying_Spur_(2005)",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-bentley-flying-spur",
+ "img": "/assets/ai-perf/bentley-flying-spur.webp?v=1"
+}

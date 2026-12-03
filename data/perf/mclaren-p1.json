@@ -1,0 +1,221 @@
+{
+ "slug": "mclaren-p1",
+ "name": "McLaren P1",
+ "short": "P1",
+ "make": "McLaren",
+ "page": "/cars/mclaren-p1/",
+ "focus": "p1",
+ "star": "p1",
+ "h1": "McLaren P1: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "MCLAREN",
+  "models": [
+   "P1"
+  ],
+  "note": "NHTSA has no owner complaints on file for the P1; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "p1",
+   "code": "P1",
+   "years": "2013–2015",
+   "y0": 2013,
+   "y1": 2015,
+   "engine": "m838tq",
+   "body": "Coupe",
+   "tag": "903 hp hybrid with a 3.8-liter twin-turbo V8 and an electric motor. 375 built.",
+   "variants": [
+    {
+     "id": "p1",
+     "name": "P1",
+     "years": "2013–2015",
+     "star": true,
+     "hp": {
+      "v": 903,
+      "src": [
+       "wp"
+      ],
+      "note": "combined: 727 hp V8 plus 177 hp electric motor"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft combined (900 Nm)"
+     },
+     "z60": {
+      "v": 2.8,
+      "who": "Autocar",
+      "src": [
+       "wp"
+      ],
+      "claim": 2.8,
+      "csrc": [
+       "wp"
+      ]
+     },
+     "top": {
+      "v": "217 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "electronically limited, 350 km/h"
+     },
+     "trans": {
+      "v": "7-speed dual-clutch, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,075 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "dry, 1,395 kg"
+     },
+     "what": "375 standard cars were built between October 2013 and December 2015. 0-60 mph in 2.8 s is attributed to Autocar.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "gtr",
+     "name": "P1 GTR",
+     "years": "2015–2016",
+     "hp": {
+      "v": 986,
+      "src": [
+       "wp"
+      ],
+      "note": "1,000 PS"
+     },
+     "top": {
+      "v": "217 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "limited, 349 km/h"
+     },
+     "weight": {
+      "v": "3,175 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "kerb, 1,440 kg"
+     },
+     "what": "Track car, 58 built. Road-legal Lanzante conversions claim 225 mph.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "lm",
+     "name": "P1 LM",
+     "years": "2016–2017",
+     "hp": {
+      "v": 986,
+      "src": [
+       "wp"
+      ],
+      "note": "1,000 PS"
+     },
+     "tq": {
+      "v": 774,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (1,050 Nm)"
+     },
+     "top": {
+      "v": "214 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "345 km/h"
+     },
+     "what": "Six built, five sold, with a 4.0-liter V8 redlined at 8,500 rpm.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "m838tq": {
+   "name": "McLaren M838TQ V8 hybrid",
+   "what": "3.8-liter V-8, twin-turbocharged, plus an electric motor",
+   "facts": [
+    [
+     "V8 output",
+     "727 hp at 7,500 rpm, 531 lb-ft at 4,000 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric motor",
+     "177 hp and 192 lb-ft",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "4.7 kWh lithium-ion, full charge in two hours",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Displacement",
+     "3,799 cc",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Secondary bonnet latch recall",
+     "kind": "Maker statement",
+     "rx": "hood|bonnet|latch",
+     "x": "In January 2016 NHTSA announced a recall of 122 US-market 2014-2015 P1s for a faulty secondary bonnet latch.",
+     "fix": "Free repair.",
+     "src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "porsche-carrera-gt",
+   "name": "Porsche Carrera GT"
+  },
+  {
+   "slug": "mclaren-senna",
+   "name": "McLaren Senna"
+  },
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: McLaren P1",
+   "u": "https://en.wikipedia.org/wiki/McLaren_P1",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-mclaren-p1",
+ "img": "/assets/ai-perf/mclaren-p1.webp?v=1"
+}

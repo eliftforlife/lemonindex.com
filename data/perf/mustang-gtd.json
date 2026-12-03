@@ -1,0 +1,127 @@
+{
+ "slug": "mustang-gtd",
+ "name": "Ford Mustang GTD",
+ "short": "Mustang GTD",
+ "make": "Ford",
+ "page": "/cars/mustang-gtd/",
+ "focus": "gtd",
+ "star": "gtd",
+ "h1": "Ford Mustang GTD: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "MUSTANG GTD"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Mustang GTD; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "gtd",
+   "code": "S650 GTD",
+   "years": "2025–2026",
+   "y0": 2025,
+   "y1": 2026,
+   "engine": "v8sc",
+   "body": "Coupe",
+   "tag": "815 hp supercharged V8 with a rear transaxle. Ring lap 6:52.072 in 2025.",
+   "variants": [
+    {
+     "id": "gtd",
+     "name": "Mustang GTD",
+     "star": true,
+     "hp": {
+      "v": 815,
+      "src": [
+       "wp"
+      ],
+      "note": "at 7,400 rpm"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,800 rpm"
+     },
+     "top": {
+      "v": "202 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "325 km/h"
+     },
+     "trans": {
+      "v": "8-speed dual-clutch (Tremec)",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Nürburgring Nordschleife: 6:57.685 in Dec 2024, 6:52.072 in May 2025.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2025–2026"
+    },
+    {
+     "id": "gtd-comp",
+     "name": "GTD Competition",
+     "years": "2026",
+     "what": "Ford reported a 6:40.835 Nordschleife lap in April 2026.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v8sc": {
+   "name": "Ford 5.2L supercharged V8",
+   "what": "5.2-liter V-8, supercharged",
+   "facts": [
+    [
+     "Output",
+     "815 hp at 7,400 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "664 lb-ft at 4,800 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  },
+  {
+   "slug": "mustang-dark-horse",
+   "name": "Ford Mustang Dark Horse"
+  },
+  {
+   "slug": "camaro-zl1",
+   "name": "Chevrolet Camaro ZL1"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Ford Mustang (seventh generation)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_GTD",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-mustang-gtd",
+ "img": "/assets/ai-perf/mustang-gtd.webp?v=1"
+}

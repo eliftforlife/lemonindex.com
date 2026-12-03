@@ -1,0 +1,135 @@
+{
+ "slug": "maserati-mc20",
+ "name": "Maserati MC20",
+ "short": "MC20",
+ "make": "Maserati",
+ "page": "/cars/maserati-mc20/",
+ "focus": "mc20",
+ "star": "mc20",
+ "h1": "Maserati MC20: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "MASERATI",
+  "models": [
+   "MC20"
+  ],
+  "note": "NHTSA has no owner complaints on file for the MC20; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "mc20",
+   "code": "MC20",
+   "years": "2020–present",
+   "y0": 2020,
+   "y1": 2026,
+   "engine": "nettuno",
+   "body": "Coupe / Cielo",
+   "tag": "Mid-engine 621-hp twin-turbo V6; Cielo open-top added 2022.",
+   "variants": [
+    {
+     "id": "mc20",
+     "name": "MC20 coupe",
+     "years": "2020–present",
+     "star": true,
+     "hp": {
+      "v": 621,
+      "src": [
+       "wp"
+      ],
+      "note": "630 PS at 7,500 rpm"
+     },
+     "tq": {
+      "v": 538,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (730 Nm) from 3,000 to 5,500 rpm"
+     },
+     "trans": {
+      "v": "8-speed Tremec dual-clutch, rear-drive",
+      "src": [
+       "wp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,252 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,475 kg low end of the 1,475-1,540 kg kerb range"
+     },
+     "what": "Mid-engine halo car; rebranded MCPura in 2025.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "cielo",
+     "name": "MC20 Cielo",
+     "years": "2022–present",
+     "hp": {
+      "v": 621,
+      "src": [
+       "wp"
+      ],
+      "note": "same engine"
+     },
+     "what": "Open-top version; the roof system adds 65 kg (143 lb).",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "nettuno": {
+   "name": "Maserati Nettuno 3.0L V6",
+   "what": "3.0-liter V-6, twin-turbo, 90-degree",
+   "facts": [
+    [
+     "Output",
+     "621 hp (630 PS) at 7,500 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "538 lb-ft from 3,000 to 5,500 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "maserati-granturismo",
+   "name": "Maserati GranTurismo"
+  },
+  {
+   "slug": "ferrari-f430",
+   "name": "Ferrari F430"
+  },
+  {
+   "slug": "mclaren-w1",
+   "name": "McLaren W1"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Maserati MC20",
+   "u": "https://en.wikipedia.org/wiki/Maserati_MC20",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-maserati-mc20",
+ "img": "/assets/ai-perf/maserati-mc20.webp?v=1"
+}

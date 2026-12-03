@@ -1,0 +1,151 @@
+{
+ "slug": "rolls-dawn",
+ "name": "Rolls-Royce Dawn",
+ "short": "Dawn",
+ "make": "Rolls-Royce",
+ "page": "/cars/rolls-dawn/",
+ "focus": "dawn",
+ "star": "dawn",
+ "h1": "Rolls-Royce Dawn: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ROLLS-ROYCE",
+  "models": [
+   "DAWN"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Dawn; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "dawn",
+   "code": "Dawn",
+   "years": "2016–2023",
+   "y0": 2016,
+   "y1": 2023,
+   "engine": "n74",
+   "body": "Convertible",
+   "tag": "Four-seat V12 convertible: 563 hp, or 593 hp as the Black Badge.",
+   "variants": [
+    {
+     "id": "dawn",
+     "name": "Dawn",
+     "years": "2016–2023",
+     "star": true,
+     "hp": {
+      "v": 563,
+      "src": [
+       "wp"
+      ],
+      "note": "571 PS at 5,250 rpm"
+     },
+     "tq": {
+      "v": 605,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 1,500 rpm (820 Nm)"
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "electronically limited (250 km/h)"
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF 8HP), rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "5,644 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "2,560 kg"
+     },
+     "what": "Wikipedia lists 0-100 km/h in 4.9 seconds for the standard car.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "dawn-bb",
+     "name": "Dawn Black Badge",
+     "years": "2016–2023",
+     "hp": {
+      "v": 593,
+      "src": [
+       "wp"
+      ],
+      "note": "601 PS at 5,250 rpm"
+     },
+     "tq": {
+      "v": 620,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 1,500 rpm (841 Nm)"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "n74": {
+   "name": "BMW N74",
+   "what": "6.6-liter V-12, twin-turbocharged, direct injection",
+   "facts": [
+    [
+     "Displacement",
+     "6,592 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "563 hp at 5,250 rpm; 593 hp in the Black Badge",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "605 lb-ft at 1,500 rpm; 620 lb-ft in the Black Badge",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "rolls-wraith",
+   "name": "Rolls-Royce Wraith"
+  },
+  {
+   "slug": "bentley-mulsanne",
+   "name": "Bentley Mulsanne"
+  },
+  {
+   "slug": "aston-db9",
+   "name": "Aston Martin DB9"
+  },
+  {
+   "slug": "maserati-granturismo",
+   "name": "Maserati GranTurismo"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Rolls-Royce Dawn (2015)",
+   "u": "https://en.wikipedia.org/wiki/Rolls-Royce_Dawn_(2015)",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-rolls-dawn",
+ "img": "/assets/ai-perf/rolls-dawn.webp?v=1"
+}

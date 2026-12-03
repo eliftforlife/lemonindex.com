@@ -1,0 +1,343 @@
+{
+ "slug": "aston-vanquish",
+ "name": "Aston Martin Vanquish",
+ "short": "Vanquish",
+ "make": "Aston Martin",
+ "page": "/cars/aston-vanquish/",
+ "focus": "vq3",
+ "star": "vq3-coupe",
+ "h1": "Aston Martin Vanquish: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "ASTON MARTIN",
+  "models": [
+   "VANQUISH"
+  ],
+  "note": ""
+ },
+ "gens": [
+  {
+   "id": "vq1",
+   "code": "Vanquish (1st gen)",
+   "years": "2001–2007",
+   "y0": 2001,
+   "y1": 2007,
+   "engine": "v12a",
+   "body": "Coupe",
+   "tag": "Aston's first big V12 flagship: 460 hp, or 520 hp in the S. 2,578 built in all.",
+   "variants": [
+    {
+     "id": "vq1-base",
+     "name": "V12 Vanquish",
+     "years": "2001–2005",
+     "hp": {
+      "v": 460,
+      "src": [
+       "wp"
+      ],
+      "note": "466 PS at 6,500 rpm"
+     },
+     "tq": {
+      "v": 400,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm"
+     },
+     "top": {
+      "v": "190 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "306 km/h"
+     },
+     "trans": {
+      "v": "6-speed automated manual, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,045 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,835 kg kerb"
+     },
+     "what": "Wikipedia lists 0-60 mph in 4.5 s; 1,492 Vanquishes were built in total.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "vq1-s",
+     "name": "Vanquish S",
+     "years": "2004–2007",
+     "hp": {
+      "v": 520,
+      "src": [
+       "wp"
+      ],
+      "note": "527 PS at 7,000 rpm"
+     },
+     "tq": {
+      "v": 426,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,000 rpm"
+     },
+     "top": {
+      "v": "200 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "322 km/h"
+     },
+     "trans": {
+      "v": "6-speed automated manual, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,134 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,875 kg kerb"
+     },
+     "what": "Faster update. Wikipedia lists 0-60 mph in 4.2 s; 1,086 Vanquish S cars were built.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vq2",
+   "code": "Vanquish (2nd gen)",
+   "years": "2012–2018",
+   "y0": 2012,
+   "y1": 2018,
+   "engine": "v12b",
+   "body": "Coupe",
+   "tag": "Carbon-fiber V12 coupe: 565 hp at launch, 595 hp in the Vanquish S.",
+   "variants": [
+    {
+     "id": "vq2-base",
+     "name": "Vanquish",
+     "years": "2012–2018",
+     "hp": {
+      "v": 565,
+      "src": [
+       "wp"
+      ],
+      "note": "573 PS at 6,750 rpm"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,500 rpm (620 Nm)"
+     },
+     "top": {
+      "v": "183 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "295 km/h"
+     },
+     "trans": {
+      "v": "6-speed automatic (2012-14), 8-speed ZF automatic from the 2015 model year",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,834 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,739 kg kerb; 51/49 front/rear"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 4.1 s.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "vq2-s",
+     "name": "Vanquish S",
+     "years": "2012–2018",
+     "hp": {
+      "v": 595,
+      "src": [
+       "wp"
+      ],
+      "note": "603 PS"
+     },
+     "top": {
+      "v": "201 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "324 km/h"
+     },
+     "what": "Wikipedia gives 0-100 km/h in 3.5 s.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vq3",
+   "code": "Vanquish (3rd gen)",
+   "years": "2024–2026",
+   "y0": 2024,
+   "y1": 2026,
+   "engine": "ae31",
+   "body": "Coupe / Volante",
+   "tag": "Twin-turbo V12 with 824 hp and 738 lb-ft, limited to under 1,000 cars a year.",
+   "variants": [
+    {
+     "id": "vq3-coupe",
+     "name": "Vanquish coupe",
+     "years": "2024–2026",
+     "star": true,
+     "hp": {
+      "v": 824,
+      "src": [
+       "wp"
+      ],
+      "note": "835 PS"
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (1,001 Nm)"
+     },
+     "top": {
+      "v": "214 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "344 km/h"
+     },
+     "trans": {
+      "v": "8-speed ZF automatic, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,911 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,774 kg kerb"
+     },
+     "what": "Wikipedia gives 0-100 km/h (0-62 mph) in 3.2 s; the Volante does it in 3.4 s and weighs 4,120 lb.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v12a": {
+   "name": "Aston Martin AM03 / AM06 5.9L V12",
+   "what": "5.9-liter V-12",
+   "facts": [
+    [
+     "Vanquish",
+     "460 hp at 6,500 rpm, 400 lb-ft at 5,000 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Vanquish S",
+     "520 hp at 7,000 rpm, 426 lb-ft at 5,000 rpm",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "v12b": {
+   "name": "Aston Martin 5.9L V12 (second generation)",
+   "what": "5.9-liter V-12",
+   "facts": [
+    [
+     "Vanquish",
+     "565 hp at 6,750 rpm, 457 lb-ft at 5,500 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Vanquish S",
+     "595 hp",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "ae31": {
+   "name": "Aston Martin AE31 5.2L twin-turbo V12",
+   "what": "5.2-liter V-12, twin-turbocharged",
+   "facts": [
+    [
+     "Output",
+     "824 hp (835 PS)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "738 lb-ft (1,001 Nm)",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "aston-db9",
+   "name": "Aston Martin DB9"
+  },
+  {
+   "slug": "ferrari-599",
+   "name": "Ferrari 599 GTB Fiorano"
+  },
+  {
+   "slug": "lamborghini-murcielago",
+   "name": "Lamborghini Murciélago"
+  },
+  {
+   "slug": "ferrari-612",
+   "name": "Ferrari 612 Scaglietti"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Aston Martin Vanquish",
+   "u": "https://en.wikipedia.org/wiki/Aston_Martin_Vanquish",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-aston-vanquish",
+ "img": "/assets/ai-perf/aston-vanquish.webp?v=1"
+}

@@ -1,0 +1,204 @@
+{
+ "slug": "ferrari-enzo",
+ "name": "Ferrari Enzo",
+ "short": "Enzo",
+ "make": "Ferrari",
+ "page": "/cars/ferrari-enzo/",
+ "focus": "enzo",
+ "star": "enzo",
+ "h1": "Ferrari Enzo: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "FERRARI",
+  "models": [
+   "ENZO"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Enzo; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "enzo",
+   "code": "Enzo",
+   "years": "2002–2004",
+   "y0": 2002,
+   "y1": 2004,
+   "engine": "f140b",
+   "body": "Coupe",
+   "tag": "651-hp 6.0-liter V12, F1 gearbox. 399 announced; 498 built per Wikipedia.",
+   "variants": [
+    {
+     "id": "enzo",
+     "name": "Enzo Ferrari",
+     "years": "2002–2004",
+     "star": true,
+     "hp": {
+      "v": 651,
+      "src": [
+       "wp"
+      ],
+      "note": "660 PS at 7,800 rpm"
+     },
+     "tq": {
+      "v": 485,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft (657 Nm) at 5,500 rpm"
+     },
+     "top": {
+      "v": "221 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "recorded as high as 355 km/h; Wikipedia does not name the tester"
+     },
+     "trans": {
+      "v": "6-speed F1 automated manual, rear-drive",
+      "src": [
+       "wp"
+      ],
+      "note": "150 ms shift time"
+     },
+     "weight": {
+      "v": "3,263 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,480 kg curb; about 1,255 kg (2,767 lb) dry"
+     },
+     "what": "Ferrari's Paris 2002 flagship. Wikipedia cites a Motor Trend data page for 0-60 mph in 3.14 s and Motor Trend's road test for 3.3 s. The 400th car went to the Vatican and later sold for US$1.1 million.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fxx",
+     "name": "FXX (track only)",
+     "years": "2005–2009",
+     "hp": {
+      "v": 789,
+      "src": [
+       "wp"
+      ],
+      "note": "about 800 PS, 6.3-liter V12"
+     },
+     "price": {
+      "v": "€1.3 million",
+      "src": [
+       "wp"
+      ],
+      "note": "initial price"
+     },
+     "what": "Track-only car loosely based on the Enzo, sold to selected clients. Wikipedia gives 0-97 km/h in 2.8 seconds.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "fxx-evo",
+     "name": "FXX Evoluzione",
+     "years": "2007–2009",
+     "hp": {
+      "v": 848,
+      "src": [
+       "wp"
+      ],
+      "note": "860 PS at 9,500 rpm"
+     },
+     "top": {
+      "v": "227 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "365 km/h"
+     },
+     "trans": {
+      "v": "6-speed F1 automated manual",
+      "src": [
+       "wp"
+      ],
+      "note": "shift time cut to 60 ms"
+     },
+     "what": "Upgraded FXX with 0-100 km/h in 2.5 seconds, per Wikipedia.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "f140b": {
+   "name": "Ferrari F140B 6.0L V12",
+   "what": "6.0-liter V-12, naturally aspirated, 65-degree",
+   "facts": [
+    [
+     "Output",
+     "651 hp (660 PS) at 7,800 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "485 lb-ft (657 Nm) at 5,500 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Redline",
+     "8,200 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,998.8 cc",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Abrupt F1 gearbox shifts",
+     "kind": "Owner-reported",
+     "rx": "(gearbox|transmission|shift)",
+     "x": "Wikipedia notes complaints about the first-generation clutchless F1 gearbox shifting abruptly.",
+     "fix": "",
+     "src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  },
+  {
+   "slug": "porsche-carrera-gt",
+   "name": "Porsche Carrera GT"
+  },
+  {
+   "slug": "mercedes-slr",
+   "name": "Mercedes-Benz SLR McLaren"
+  },
+  {
+   "slug": "saleen-s7",
+   "name": "Saleen S7"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Ferrari Enzo",
+   "u": "https://en.wikipedia.org/wiki/Ferrari_Enzo",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-ferrari-enzo",
+ "img": "/assets/ai-perf/ferrari-enzo.webp?v=1"
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "pagani-zonda",
+ "name": "Pagani Zonda",
+ "short": "Zonda",
+ "make": "Pagani",
+ "page": "/cars/pagani-zonda/",
+ "focus": "zonda",
+ "star": "zonda-f",
+ "h1": "Pagani Zonda: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "PAGANI",
+  "models": [
+   "ZONDA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Zonda; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "zonda",
+   "code": "Zonda",
+   "years": "1999–2019",
+   "y0": 1999,
+   "y1": 2019,
+   "engine": "m120",
+   "body": "Coupe / Roadster",
+   "tag": "Mercedes-AMG V12 from 450 to 789 hp. 140 built, including development mules.",
+   "variants": [
+    {
+     "id": "c12",
+     "name": "C12",
+     "years": "1999",
+     "hp": {
+      "v": 444,
+      "src": [
+       "wp"
+      ],
+      "note": "450 PS at 5,200 rpm; 590 N-m"
+     },
+     "top": {
+      "v": "185 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "298 km/h"
+     },
+     "weight": {
+      "v": "2,756 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,250 kg dry"
+     },
+     "trans": {
+      "v": "5-speed manual",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "First Zonda, with a 6.0-liter V12. Wikipedia lists 0-100 km/h in 4.2 seconds.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "s73",
+     "name": "S 7.3",
+     "years": "2002",
+     "hp": {
+      "v": 547,
+      "src": [
+       "wp"
+      ],
+      "note": "555 PS at 5,900 rpm; 750 N-m"
+     },
+     "top": {
+      "v": "208 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "335 km/h"
+     },
+     "weight": {
+      "v": "2,822 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,280 kg dry"
+     },
+     "what": "7.3-liter V12. Wikipedia lists 0-100 km/h in 3.7 seconds.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "zonda-f",
+     "name": "Zonda F",
+     "years": "2005",
+     "star": true,
+     "hp": {
+      "v": 594,
+      "src": [
+       "wp"
+      ],
+      "note": "602 PS at 6,150 rpm; 760 N-m"
+     },
+     "top": {
+      "v": "214 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "345 km/h"
+     },
+     "weight": {
+      "v": "2,712 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,230 kg dry"
+     },
+     "what": "Uses the M297 V12. Wikipedia lists 0-100 km/h in 3.6 seconds. The Roadster F added 650 PS.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "cinque",
+     "name": "Cinque",
+     "years": "2009",
+     "hp": {
+      "v": 669,
+      "src": [
+       "wp"
+      ],
+      "note": "678 PS at 6,200 rpm; 780 N-m"
+     },
+     "top": {
+      "v": "217 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "350 km/h"
+     },
+     "weight": {
+      "v": "2,668 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,210 kg dry"
+     },
+     "trans": {
+      "v": "6-speed automated manual",
+      "src": [
+       "wp"
+      ]
+     },
+     "what": "Wikipedia lists 0-100 km/h in 3.4 seconds.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "m120": {
+   "name": "Mercedes-AMG M120 / M297 V12",
+   "what": "7.3-liter V-12, naturally aspirated (6.0 L in the first C12)",
+   "facts": [
+    [
+     "Engines",
+     "M120 V12 (6.0 and 7.3 L), M297 V12 (7.3 L) from the Zonda F",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output range",
+     "444 hp (C12) to 669 hp (Cinque); 789 hp in the 2017 HP Barchetta",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "7.3 L displacement",
+     "7,291 cc",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-ccx",
+   "name": "Koenigsegg CCX"
+  },
+  {
+   "slug": "pagani-huayra",
+   "name": "Pagani Huayra"
+  },
+  {
+   "slug": "ferrari-enzo",
+   "name": "Ferrari Enzo"
+  },
+  {
+   "slug": "mercedes-slr",
+   "name": "Mercedes-Benz SLR McLaren"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Pagani Zonda",
+   "u": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-pagani-zonda",
+ "img": "/assets/ai-perf/pagani-zonda.webp?v=1"
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "bugatti-tourbillon",
+ "name": "Bugatti Tourbillon",
+ "short": "Tourbillon",
+ "make": "Bugatti",
+ "page": "/cars/bugatti-tourbillon/",
+ "focus": "tourbillon",
+ "star": "tourbillon",
+ "h1": "Bugatti Tourbillon: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "BUGATTI",
+  "models": [
+   "TOURBILLON"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Tourbillon; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "tourbillon",
+   "code": "Tourbillon",
+   "years": "2026",
+   "y0": 2026,
+   "y1": 2026,
+   "engine": "v16",
+   "body": "Coupe",
+   "tag": "V16 plus three electric motors: 1,775 hp. Limited to 250 cars.",
+   "variants": [
+    {
+     "id": "tourbillon",
+     "name": "Tourbillon",
+     "star": true,
+     "hp": {
+      "v": 1775,
+      "src": [
+       "wp"
+      ],
+      "note": "1,800 PS combined: 986 hp V16 plus 789 hp from three electric motors"
+     },
+     "top": {
+      "v": "236 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "limited to 380 km/h; 445 km/h (277 mph) with a speed key"
+     },
+     "trans": {
+      "v": "8-speed dual-clutch",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "4,398 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,995 kg kerb weight"
+     },
+     "price": {
+      "v": "€3.8 million",
+      "src": [
+       "wp"
+      ],
+      "note": "US$4.1 million per Wikipedia"
+     },
+     "what": "Bugatti expects 0-100 km/h in under 2.0 seconds. Limited to 250 units.",
+     "what_src": [
+      "wp"
+     ],
+     "years": "2026"
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v16": {
+   "name": "Cosworth 8.3L V16 hybrid",
+   "what": "8.3-liter V-16, naturally aspirated, plus three electric motors",
+   "facts": [
+    [
+     "V16 output",
+     "986 hp (1,000 PS) at 9,000 rpm, 900 Nm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric",
+     "three motors, 789 hp (800 PS) and 1,400 Nm combined",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Combined",
+     "1,775 hp (1,800 PS) and 2,300 Nm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric range",
+     "37 miles (60 km) WLTP",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "bugatti-mistral",
+   "name": "Bugatti W16 Mistral"
+  },
+  {
+   "slug": "bugatti-divo",
+   "name": "Bugatti Divo"
+  },
+  {
+   "slug": "koenigsegg-regera",
+   "name": "Koenigsegg Regera"
+  },
+  {
+   "slug": "rimac-nevera",
+   "name": "Rimac Nevera"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Bugatti Tourbillon",
+   "u": "https://en.wikipedia.org/wiki/Bugatti_Tourbillon",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-bugatti-tourbillon",
+ "img": "/assets/ai-perf/bugatti-tourbillon.webp?v=1"
+}

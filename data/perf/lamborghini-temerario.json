@@ -1,0 +1,133 @@
+{
+ "slug": "lamborghini-temerario",
+ "name": "Lamborghini Temerario",
+ "short": "Temerario",
+ "make": "Lamborghini",
+ "page": "/cars/lamborghini-temerario/",
+ "focus": "tem",
+ "star": "tem",
+ "h1": "Lamborghini Temerario: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "LAMBORGHINI",
+  "models": [
+   "TEMERARIO"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Temerario; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "tem",
+   "code": "Temerario",
+   "years": "2024–2026",
+   "y0": 2024,
+   "y1": 2026,
+   "engine": "l411",
+   "body": "Coupe",
+   "tag": "Twin-turbo V8 plug-in hybrid, 907 hp combined. 627 delivered in 2024-25.",
+   "variants": [
+    {
+     "id": "tem",
+     "name": "Temerario",
+     "years": "2024–2026",
+     "star": true,
+     "hp": {
+      "v": 907,
+      "src": [
+       "wp"
+      ],
+      "note": "combined: 789 hp V8 (800 PS) plus three electric motors"
+     },
+     "tq": {
+      "v": 538,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft from the V8, 4,000-7,000 rpm"
+     },
+     "top": {
+      "v": "213 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "Lamborghini claim: 343 km/h"
+     },
+     "trans": {
+      "v": "8-speed dual-clutch",
+      "src": [
+       "wp"
+      ],
+      "note": "adapted from the Revuelto"
+     },
+     "weight": {
+      "v": "3,726 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,690 kg, listed as dry"
+     },
+     "what": "Huracan successor. Lamborghini claims 0-100 km/h in 2.7 seconds. Wikipedia cites Audi's report for 81 deliveries in 2024 and 546 in 2025.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "l411": {
+   "name": "Lamborghini L411 4.0L twin-turbo V8 hybrid",
+   "what": "4.0-liter V-8, twin-turbocharged, plus three electric motors",
+   "facts": [
+    [
+     "Output",
+     "789 hp (800 PS), combined 907 hp",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Redline",
+     "10,250 rpm",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "3.8 kWh lithium-ion, shared with the Revuelto",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "ferrari-f80",
+   "name": "Ferrari F80"
+  },
+  {
+   "slug": "ferrari-12cilindri",
+   "name": "Ferrari 12Cilindri"
+  },
+  {
+   "slug": "maserati-mc20",
+   "name": "Maserati MC20"
+  },
+  {
+   "slug": "mclaren-w1",
+   "name": "McLaren W1"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Lamborghini Temerario",
+   "u": "https://en.wikipedia.org/wiki/Lamborghini_Temerario",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-lamborghini-temerario",
+ "img": "/assets/ai-perf/lamborghini-temerario.webp?v=1"
+}

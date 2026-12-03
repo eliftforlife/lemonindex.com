@@ -1,0 +1,126 @@
+{
+ "slug": "koenigsegg-regera",
+ "name": "Koenigsegg Regera",
+ "short": "Regera",
+ "make": "Koenigsegg",
+ "page": "/cars/koenigsegg-regera/",
+ "focus": "regera",
+ "star": "regera",
+ "h1": "Koenigsegg Regera: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "KOENIGSEGG",
+  "models": [
+   "REGERA"
+  ],
+  "note": "NHTSA has no owner complaints on file for the Regera; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "regera",
+   "code": "Regera",
+   "years": "2016–2022",
+   "y0": 2016,
+   "y1": 2022,
+   "engine": "regera",
+   "body": "Coupe",
+   "tag": "Hybrid with a single-speed direct drive. 1,500 hp rated; 80 to 85 built.",
+   "variants": [
+    {
+     "id": "regera",
+     "name": "Regera",
+     "years": "2016–2022",
+     "star": true,
+     "hp": {
+      "v": 1500,
+      "src": [
+       "wp"
+      ],
+      "note": "combined per the infobox; the powertrain text cites 1,797 hp, and 1,757 hp with the Environmental Power Upgrade"
+     },
+     "tq": {
+      "v": 1475,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft combined; the V8 alone is rated at 944 lb-ft"
+     },
+     "trans": {
+      "v": "Single-speed direct drive, 2.73:1",
+      "src": [
+       "wp"
+      ],
+      "note": "Koenigsegg Direct Drive (KDD)"
+     },
+     "weight": {
+      "v": "3,510 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,590 kg kerb; 3,240 lb dry"
+     },
+     "what": "Koenigsegg claims 0-100 km/h in 2.8 seconds. The infobox says 80 built and the text says 85.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "regera": {
+   "name": "Koenigsegg 5.0L twin-turbo V8 hybrid",
+   "what": "5.0-liter V-8, twin-turbocharged, plus electric motors",
+   "facts": [
+    [
+     "Combined output",
+     "1,500 hp and 1,475 lb-ft (infobox figures)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "4.5 kWh lithium-ion, 800 V, developed by Rimac",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Drive",
+     "Fixed-gear direct drive, no multi-speed gearbox",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-agera",
+   "name": "Koenigsegg Agera (R, RS)"
+  },
+  {
+   "slug": "koenigsegg-jesko",
+   "name": "Koenigsegg Jesko (Attack, Absolut)"
+  },
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "ferrari-laferrari",
+   "name": "Ferrari LaFerrari"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Koenigsegg Regera",
+   "u": "https://en.wikipedia.org/wiki/Koenigsegg_Regera",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-koenigsegg-regera",
+ "img": "/assets/ai-perf/koenigsegg-regera.webp?v=1"
+}

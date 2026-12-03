@@ -1,0 +1,132 @@
+{
+ "slug": "mclaren-w1",
+ "name": "McLaren W1",
+ "short": "W1",
+ "make": "McLaren",
+ "page": "/cars/mclaren-w1/",
+ "focus": "w1",
+ "star": "w1",
+ "h1": "McLaren W1: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "MCLAREN",
+  "models": [
+   "W1"
+  ],
+  "note": "NHTSA has no owner complaints on file for the W1; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "w1",
+   "code": "W1",
+   "years": "2025–2026",
+   "y0": 2025,
+   "y1": 2026,
+   "engine": "mhp8",
+   "body": "Coupe",
+   "tag": "1,258 hp hybrid, 3,084 lb dry, limited to 399 cars. Unveiled October 2024.",
+   "variants": [
+    {
+     "id": "w1",
+     "name": "W1",
+     "years": "2025–2026",
+     "star": true,
+     "hp": {
+      "v": 1258,
+      "src": [
+       "wp"
+      ],
+      "note": "combined; 1,275 PS"
+     },
+     "tq": {
+      "v": 988,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 4,500 rpm (1,340 Nm)"
+     },
+     "top": {
+      "v": "220 mph",
+      "src": [
+       "wp"
+      ],
+      "note": "estimated, 350 km/h"
+     },
+     "trans": {
+      "v": "8-speed dual-clutch, rear-drive",
+      "src": [
+       "wp"
+      ]
+     },
+     "weight": {
+      "v": "3,084 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "dry, 1,399 kg"
+     },
+     "what": "McLaren claims 0-100 km/h in 2.7 seconds. Production is limited to 399 units.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "mhp8": {
+   "name": "McLaren MHP-8 V8 hybrid",
+   "what": "4.0-liter V-8, twin-turbocharged, flat-plane crank, plus an electric motor",
+   "facts": [
+    [
+     "Displacement",
+     "3,988 cc",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Electric module",
+     "up to 347 PS",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Battery",
+     "1.384 kWh, 80% charge in 22 minutes",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "mclaren-p1",
+   "name": "McLaren P1"
+  },
+  {
+   "slug": "mclaren-speedtail",
+   "name": "McLaren Speedtail"
+  },
+  {
+   "slug": "ferrari-f80",
+   "name": "Ferrari F80"
+  },
+  {
+   "slug": "aston-valkyrie",
+   "name": "Aston Martin Valkyrie"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: McLaren W1",
+   "u": "https://en.wikipedia.org/wiki/McLaren_W1",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-mclaren-w1",
+ "img": "/assets/ai-perf/mclaren-w1.webp?v=1"
+}

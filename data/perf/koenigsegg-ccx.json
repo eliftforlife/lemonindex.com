@@ -1,0 +1,179 @@
+{
+ "slug": "koenigsegg-ccx",
+ "name": "Koenigsegg CCX",
+ "short": "CCX",
+ "make": "Koenigsegg",
+ "page": "/cars/koenigsegg-ccx/",
+ "focus": "ccx",
+ "star": "ccx",
+ "h1": "Koenigsegg CCX: performance, engine and what owners say",
+ "nhtsa": {
+  "make": "KOENIGSEGG",
+  "models": [
+   "CCX"
+  ],
+  "note": "NHTSA has no owner complaints on file for the CCX; the recalls below come from NHTSA's recall records."
+ },
+ "gens": [
+  {
+   "id": "ccx",
+   "code": "CCX",
+   "years": "2006–2010",
+   "y0": 2006,
+   "y1": 2010,
+   "engine": "ccx",
+   "body": "Coupe",
+   "tag": "Twin-supercharged V8 from 795 hp; the CCXR hit 1,004 hp on biofuel.",
+   "variants": [
+    {
+     "id": "ccx",
+     "name": "CCX",
+     "years": "2006–2010",
+     "star": true,
+     "hp": {
+      "v": 795,
+      "src": [
+       "wp"
+      ],
+      "note": "at 6,900 rpm per Wikipedia's spec table (the text says 7,000)"
+     },
+     "tq": {
+      "v": 679,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,700 rpm"
+     },
+     "trans": {
+      "v": "6-speed manual or 6-speed sequential",
+      "src": [
+       "wp"
+      ],
+      "note": "The page lists both gearboxes"
+     },
+     "weight": {
+      "v": "3,210 lb",
+      "src": [
+       "wp"
+      ],
+      "note": "1,456 kg curb weight"
+     },
+     "what": "The base car with a 4.7-liter twin-supercharged V8. Wikipedia's infobox says 29 were made, while its text says 49 cars in total.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "ccxr",
+     "name": "CCXR",
+     "years": "2008–2010",
+     "hp": {
+      "v": 1004,
+      "src": [
+       "wp"
+      ],
+      "note": "at 7,000 rpm"
+     },
+     "tq": {
+      "v": 782,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,600 rpm"
+     },
+     "what": "The biofuel-capable version, with 1,004 hp, on Wikipedia's trim table.",
+     "what_src": [
+      "wp"
+     ]
+    },
+    {
+     "id": "ccxr-trevita",
+     "name": "CCXR Trevita",
+     "years": "2010",
+     "hp": {
+      "v": 1004,
+      "src": [
+       "wp"
+      ],
+      "note": "at 7,000 rpm"
+     },
+     "tq": {
+      "v": 797,
+      "src": [
+       "wp"
+      ],
+      "note": "lb-ft at 5,600 rpm, 4.8-liter Edition engine"
+     },
+     "price": {
+      "v": "US$4.8 million",
+      "src": [
+       "wp"
+      ],
+      "note": "as stated on Wikipedia"
+     },
+     "what": "Special edition listed by Wikipedia at US$4.8 million.",
+     "what_src": [
+      "wp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "ccx": {
+   "name": "Koenigsegg 4.7L twin-supercharged V8",
+   "what": "4.7-liter V-8, twin-supercharged",
+   "facts": [
+    [
+     "Displacement",
+     "4.7 L (4.8 L in the Edition models)",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Output",
+     "795 hp in the CCX, 1,004 hp in the CCXR",
+     [
+      "wp"
+     ]
+    ],
+    [
+     "Torque",
+     "679 lb-ft in the CCX, up to 797 lb-ft in the CCXR Trevita",
+     [
+      "wp"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "koenigsegg-agera",
+   "name": "Koenigsegg Agera (R, RS)"
+  },
+  {
+   "slug": "pagani-zonda",
+   "name": "Pagani Zonda"
+  },
+  {
+   "slug": "mercedes-slr",
+   "name": "Mercedes-Benz SLR McLaren"
+  },
+  {
+   "slug": "ssc-ultimate-aero",
+   "name": "SSC Ultimate Aero"
+  }
+ ],
+ "sources": {
+  "wp": {
+   "t": "Wikipedia: Koenigsegg CCX",
+   "u": "https://en.wikipedia.org/wiki/Koenigsegg_CCX",
+   "k": "Wikipedia"
+  }
+ },
+ "yt_study": "car-koenigsegg-ccx",
+ "img": "/assets/ai-perf/koenigsegg-ccx.webp?v=1"
+}
