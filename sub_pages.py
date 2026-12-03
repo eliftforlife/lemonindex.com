@@ -323,6 +323,10 @@ def _sub_hook(path, body, cfg):
         for key, rx, *_ in cfg['pages']:
             if re.match(rx, t): got.setdefault(key, []).append(d); break
     assets = body[:body.find('<div class="advp')] if '<div class="advp' in body else ''.join(str(t) for t in soup.find_all(['link', 'style']) + soup.find_all('script', src=True))
+    if 'class="pf-' in body and 'perf.css' not in assets:   # 12-03 audit: a site model's performance block (/cars/bmw-m3/specs/) came without its stylesheet: raw tables, a JS-only "Showing the years only ()" note
+        try: from perf_page import V as _PV
+        except Exception: _PV = '7'
+        assets = f'<link rel="stylesheet" href="/assets/perf.css?v={_PV}">' + assets
     # engines (11-19 r5): each engine card links to that engine's own page; one engine card without a page gets a subpage
     eng = got.pop('engine', [])
     for d in eng:

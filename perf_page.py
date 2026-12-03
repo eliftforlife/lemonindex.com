@@ -25,7 +25,7 @@ from bs4 import BeautifulSoup
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = 'https://lemonindex.com'
 E = lambda s: html.escape(str(s), quote=True)
-V = '6'   # 11-24: one-sided praise/complain block (.pf-pc1). 11-23: .pf-stage overflow fix; perf.css / perf.js version (11-12: generation filter; 11-14: #g-<id> opens that generation)
+V = '7'   # 12-03: 2/1-tile stat rows. 11-24: one-sided praise/complain block (.pf-pc1). 11-23: .pf-stage overflow fix; perf.css / perf.js version (11-12: generation filter; 11-14: #g-<id> opens that generation)
 ASSET = f'<link rel="stylesheet" href="/assets/perf.css?v={V}"><script src="/assets/perf.js?v={V}" defer></script>'
 def _load(p, d=None):
     p = os.path.join(HERE, p)
@@ -312,7 +312,7 @@ def build(slug, out='docs'):
         v = lead(g); zv, zl, zt = z_fallback(g, v); top = ((v.get('top') or {}).get('v') or '')
         s = [(str(_hp(v) if _hp(v) is not None else '–'), 'horsepower'), (zv.replace(' s', '') if zv else '–', '0–60 mph, sec' + (f' ({zt})' if zt else '')), (top.replace(' mph', '') or '–', 'mph top speed')]
         if s[2][0] == '–' and s[1][0] != '–': s = s[:2]   # 11-12 round 2: no empty "top speed" tile when we have no figure
-        if D.get('jdm') or all(x[0] == '–' for x in s[1:]): s = [x for x in s if x[0] != '–'] or s   # 11-13 JDM: no dash tiles (no stock 0-60 test exists for the R34); 11-17: nor when both 0-60 and top speed are unknown (the Jesko: no test, no maker figure)
+        s = [x for x in s if x[0] != '–'] or s   # 12-03 audit: never a giant dash tile (26 pages showed '–' for 0-60); was JDM / both-unknown only   # 11-13 JDM: no dash tiles (no stock 0-60 test exists for the R34); 11-17: nor when both 0-60 and top speed are unknown (the Jesko: no test, no maker figure)
         return (f'<div class="pf-stats{" on" if g is G[focus] else ""}" data-g="{g["id"]}"><p class="pf-sl">{E(v["name"])} <span>{E(g["code"])} · {E(v["years"])}</span></p>'
                 + ''.join(f'<div class="pf-st"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in s) + (f'<p class="pf-tag">{E(g["tag"])}</p>' if g.get('tag') else '') + '</div>')
     info = ('<button class="ii" type="button" aria-label="Image info" aria-expanded="false" aria-controls="pf-ii">i</button><div class="ii-pop" id="pf-ii" role="note" hidden>'
@@ -372,7 +372,7 @@ def build(slug, out='docs'):
             return ''.join(f'<div class="pf-b {cls}"><span>{E(k)}</span><i style="--w:{round(100 * p / mx)}%"></i><b>{p}%</b></div>' for k, p in rows)
         vids = ''.join(f'<a class="pf-vid" href="https://www.youtube.com/watch?v={E(v["id"])}" rel="noopener nofollow" target="_blank">'
                        f'<img src="https://i.ytimg.com/vi/{E(v["id"])}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">'
-                       f'<span>{E(v["title"])}</span><small>{E(v["ch"])} · {_views(v["views"])}</small></a>' for v in [v for v in (st.get('top') or []) if video_in_gen(v.get('title'), g, _gy1(G, g))][:3])
+                       f'<span>{E(v["title"])}</span><small>{E(v["ch"])} · {_views(v["views"])}</small></a>' for v in [v for v in (st.get('top') or []) if video_in_gen(v.get('title'), g, _gy1(G, g)) and (not D.get('yt_must') or any(w in (v.get('title') or '').lower() for w in D['yt_must']))][:3])   # 12-03 audit: yt_must = a rare car whose code matches other things (T50: a revolver, a robot vacuum)
         comp_line = ''
         if g.get('comp_study'):
             cl = E(g.get('comp_label') or 'Competition')

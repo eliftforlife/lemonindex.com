@@ -17,6 +17,9 @@
 .pf-range { display: none; }
 .pf-stats { display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: min(100%, 720px); margin: 26px auto 4px; text-align: center; }
 .pf-stats.on { display: grid; }
+/* 12-03 audit: missing figures drop their tile, so 2 or 1 tiles fill the row instead of leaving an empty third */
+.pf-stats:not(:has(div.pf-st:nth-of-type(3))) { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 480px); }
+.pf-stats:not(:has(div.pf-st:nth-of-type(2))) { grid-template-columns: minmax(0, 1fr); width: min(100%, 240px); }
 .pf-sl { grid-column: 1 / -1; margin: 0 0 4px; font-weight: 700; font-size: 15px; }
 .pf-sl span { color: var(--mute); font-weight: 500; margin-left: 4px; }
 .pf-st b { display: block; font: 800 clamp(40px, 7vw, 72px)/1 Archivo, Inter, system-ui, sans-serif; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
