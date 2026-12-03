@@ -78,3 +78,9 @@ header.gh.ghc .lxs-d #ghd::placeholder { color: rgba(255, 255, 255, .6); }
 header.gh.ghc .lxs-d #ghd:focus { background: #fff; color: #1d1d1f; }
 header.gh.ghc .lxs-d .lxs-di { color: rgba(255, 255, 255, .65); }
 @media (min-width: 1024px) { header.gh.ghc .gh-links { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12); } }
+
+/* 12-03 (Elijah: "hide top header when you scroll down ... comes back if you scroll up"): gh.js tucks the header (data-tuck="all"),
+   and the sticky rows under it slide up to the top with it, so no empty band is left where the header was. */
+header.gh ~ main .tb-bar, header.gh ~ main .tb-row, header.gh ~ main .exbar, header.gh ~ main .cb .cb-jump { transition: top .3s cubic-bezier(.4, 0, .2, 1); }
+header.gh.tuck ~ main .tb-bar, header.gh.tuck ~ main .tb-row, header.gh.tuck ~ main .exbar, header.gh.tuck ~ main .cb .cb-jump { top: 0; }
+@media (prefers-reduced-motion: reduce) { header.gh ~ main .tb-bar, header.gh ~ main .tb-row, header.gh ~ main .exbar, header.gh ~ main .cb .cb-jump { transition: none; } }

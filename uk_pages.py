@@ -8,7 +8,7 @@
 UKD = _load('data/uk_mot.json') if os.path.exists('data/uk_mot.json') else None
 UK_URLS = []
 SEGN['uk'] = 'UK MOT pass rates'
-UK_ASSET = '<link rel="stylesheet" href="/assets/ukx.css?v=1">'
+UK_ASSET = '<link rel="stylesheet" href="/assets/ukx.css?v=2">'
 UK_OGL = 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
 UK_CREDIT = (f'<p class="ukx-cap">Contains public sector information licensed under the <a href="{UK_OGL}" rel="noopener license" target="_blank">Open Government Licence v3.0</a>. '
              'Source: DVSA anonymised MOT tests and results.</p>')
@@ -158,13 +158,19 @@ def _uk_model(m, byid):
     lede = (f'{noun} first registered {_ukyrs(ys)} passed {_ukp(m["pass"])} of their MOTs first time in {UKD["meta"]["test_year"]}: '
             f'{_ukpts(m["diff"])} {grp} the same age.')
     # years to look for / be careful with
-    li = lambda r: (f'<li><b>First registered in {r["y"]}</b>: {_ukp(r["pass"])} passed first time, {_ukpts(r["diff"])} {grp} that age '
-                    f'({r["n"]:,} tests)</li>')
-    pick = ('<div class="ukx-pick">'
-            + f'<div class="ukx-pg"><h3>Years to look for</h3>' + (f'<ul>{"".join(li(r) for r in good)}</ul>' if good else f'<p>No year of the {nm} beats {grp} its age by a clear margin (2+ points).</p>') + '</div>'
-            + f'<div class="ukx-pb"><h3>Years to be careful with</h3>' + (f'<ul>{"".join(li(r) for r in bad)}</ul>' if bad else f'<p>No year of the {nm} trails {grp} its age by a clear margin (2+ points).</p>') + '</div>'
-            + '</div><p class="ukx-cap">Built only from the 2024 MOT results: a year is listed when its first-time pass rate is at least 2 points (and twice its margin of error) away '
-            f'from every {"car" if m["kind"] == "car" else "van"} first registered that year. It&#39;s that year&#39;s record, not the history of any one car: check the MOT history of the exact car too.</p>')
+    # 12-03 audit step 2: the year lists were a ~300-word wall of near-identical sentences; now a small table per box + one takeaway line.
+    row = lambda r: (f'<tr><th scope="row">{r["y"]}</th><td>{_ukp(r["pass"])}</td><td class="{_ukcls(r["diff"])}">{_uksg(r["diff"])}</td></tr>')   # 3 columns: 4+ get stacked into cards on phones (stack_tables)
+    tbl = lambda rs: ('<table class="ukx-yt"><thead><tr><th scope="col">Year</th><th scope="col">Passed</th><th scope="col">vs same age</th></tr></thead><tbody>' + ''.join(row(r) for r in rs) + '</tbody></table>')
+    if good and bad: take = (f'Best bet: first registered in {good[0]["y"]} ({_uksg(good[0]["diff"])} points against {grp} that age). '
+                             f'Most careful: {bad[0]["y"]} ({_uksg(bad[0]["diff"])} points).')
+    elif good: take = f'Best bet: first registered in {good[0]["y"]} ({_uksg(good[0]["diff"])} points against {grp} that age). No year is clearly worse than {grp} its age.'
+    elif bad: take = f'Most careful: first registered in {bad[0]["y"]} ({_uksg(bad[0]["diff"])} points against {grp} that age). No year clearly beats {grp} its age.'
+    else: take = f'No year of the {nm} is clearly better or worse than {grp} its age.'
+    pick = (f'<p class="ukx-take">{take}</p>' + '<div class="ukx-pick">'
+            + '<div class="ukx-pg"><h3>Years to look for</h3>' + (tbl(good) if good else f'<p>No year clearly beats {grp} its age.</p>') + '</div>'
+            + '<div class="ukx-pb"><h3>Years to be careful with</h3>' + (tbl(bad) if bad else f'<p>No year clearly trails {grp} its age.</p>') + '</div>'
+            + f'</div><p class="ukx-cap">Year = year first registered. &ldquo;vs same age&rdquo; = points above or below every {"car" if m["kind"] == "car" else "van"} first registered that year '
+            '(listed at 2+ points and twice the margin of error). Check the MOT history of the exact car too.</p>')
     years_tab = (f'<section class="yc" id="ukx-pick"><h2>Which {nm} years to look for. <span class="h2s">Against {grp} the same age.</span></h2>{pick}</section>'
                  f'<section class="yc" id="ukx-years"><h2>MOT pass rate by year of first registration. <span class="h2s">{len(ys)} years with {UKD["meta"]["min_tests"]:,}+ tests each.</span></h2>'
                  f'{_uk_year_bars(m)}<p class="ukx-cap">Older cars fail more often, whatever the make, so the gray line moves from year to year. What matters is how far the bar sits '
