@@ -33,7 +33,8 @@
      "hp": {
       "v": 1250,
       "src": [
-       "wp"
+       "wp",
+       "rr"
       ],
       "note": "combined; the V8 alone makes 950 hp"
      },
@@ -47,7 +48,8 @@
      "trans": {
       "v": "7-speed sequential, Xtrac",
       "src": [
-       "wp"
+       "wp",
+       "rr"
       ],
       "note": "hydraulically actuated multi-plate clutch"
      },
@@ -61,7 +63,15 @@
      "what": "Hybrid hypercar with two seats in tandem. Wikipedia lists laps of 1:25.44 at Laguna Seca (2021), 1:24.75 (Aug 2024) and 48.82 s at the Goodwood hillclimb (2024).",
      "what_src": [
       "wp"
-     ]
+     ],
+     "top": {
+      "v": "281 mph",
+      "src": [
+       "gw",
+       "rr"
+      ],
+      "note": "maker claim in the optional low-drag configuration; Czinger did not say it was tested"
+     }
     },
     {
      "id": "21c-blackbird",
@@ -70,14 +80,22 @@
      "hp": {
       "v": 1350,
       "src": [
-       "wp"
+       "wp",
+       "m1bb"
       ],
       "note": "tuned for 101 octane fuel"
      },
      "what": "Limited to four cars, per Wikipedia.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$2.8 million",
+      "src": [
+       "m1bs"
+      ],
+      "note": "base price, about £2.2 million in the UK; all four cars sold out"
+     }
     }
    ]
   }
@@ -135,6 +153,26 @@
    "t": "Wikipedia: Czinger 21C",
    "u": "https://en.wikipedia.org/wiki/Czinger_21C",
    "k": "Wikipedia"
+  },
+  "gw": {
+   "t": "Goodwood: Czinger reveals full production spec 21C (Jun 2021)",
+   "u": "https://www.goodwood.com/grr/road/news/czinger-reveals-full-production-spec-21c",
+   "k": "outlet"
+  },
+  "rr": {
+   "t": "Robb Report: Czinger 21C production specs (Jun 2021, via Yahoo)",
+   "u": "https://www.yahoo.com/lifestyle/czinger-3-d-printed-1250-220000361.html",
+   "k": "outlet"
+  },
+  "m1bs": {
+   "t": "Motor1: Czinger 21C Blackbird sold out",
+   "u": "https://www.motor1.com/news/683504/czinger-21c-blackbird-production-sold-out/",
+   "k": "outlet"
+  },
+  "m1bb": {
+   "t": "Motor1: Czinger 21C Blackbird Edition",
+   "u": "https://www.motor1.com/news/682580/czinger-21c-blackbird-edition/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-czinger-21c",

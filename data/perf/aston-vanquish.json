@@ -66,7 +66,14 @@
      "what": "Wikipedia lists 0-60 mph in 4.5 s; 1,492 Vanquishes were built in total.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 4.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "vq1-s",
@@ -164,7 +171,15 @@
      "what": "Wikipedia gives 0-100 km/h in 4.1 s.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "note": "2015 coupe run"
+     }
     },
     {
      "id": "vq2-s",
@@ -209,28 +224,32 @@
      "hp": {
       "v": 824,
       "src": [
-       "wp"
+       "wp",
+       "m1vq"
       ],
       "note": "835 PS"
      },
      "tq": {
       "v": 738,
       "src": [
-       "wp"
+       "wp",
+       "m1vq"
       ],
       "note": "lb-ft (1,001 Nm)"
      },
      "top": {
       "v": "214 mph",
       "src": [
-       "wp"
+       "wp",
+       "m1vq"
       ],
       "note": "344 km/h"
      },
      "trans": {
       "v": "8-speed ZF automatic, rear-drive",
       "src": [
-       "wp"
+       "wp",
+       "m1vq"
       ]
      },
      "weight": {
@@ -243,7 +262,18 @@
      "what": "Wikipedia gives 0-100 km/h (0-62 mph) in 3.2 s; the Volante does it in 3.4 s and weighs 4,120 lb.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.3,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.2,
+      "csrc": [
+       "m1vq"
+      ]
+     }
     }
    ]
   }
@@ -268,7 +298,41 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Automated gearbox sensors and clutch wear",
+     "kind": "Outlet report",
+     "rx": "clutch|gearbox|transmission|gear (position )?sensor",
+     "x": "The paddle-shift manual gearbox is the car's weak point. Early cars had analogue gear-position sensors that wear, and the clutch can last as little as 15,000 miles, or about 40,000 with gentle driving. A whistle on pull-away can mean a worn spigot bearing.",
+     "fix": "Later magnetic sensors can be retrofitted; a new clutch starts around 4,000 pounds.",
+     "src": [
+      "evovq",
+      "phvq"
+     ]
+    },
+    {
+     "t": "Ignition coil failures",
+     "kind": "Outlet report",
+     "rx": "coil|misfir",
+     "x": "The coil packs suffer from heat and sometimes water getting in, which causes misfires. Replacing a bank at once saves repeat labour.",
+     "fix": "Replace the coils, one bank at a time.",
+     "src": [
+      "evovq",
+      "phvq"
+     ]
+    },
+    {
+     "t": "Breather valves and oil level",
+     "kind": "Outlet report",
+     "rx": "oil (level|consum|starv)",
+     "x": "Reed valves in the breather can stick open so the engine burns its own oil vapour, and low oil could starve the big-end bearings. Overfilling can blow crankcase seals.",
+     "fix": "Check the oil level often; PistonHeads suggests 0W-40 over the original 0W-30.",
+     "src": [
+      "evovq",
+      "phvq"
+     ]
+    }
+   ]
   },
   "v12b": {
    "name": "Aston Martin 5.9L V12 (second generation)",
@@ -289,7 +353,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Transmission control module software",
+     "kind": "Recall",
+     "rx": "park|roll|transmission|gearbox",
+     "x": "A 2017 recall (NHTSA 17V796000) covered 2014 Vanquish cars with the 6-speed Touchtronic II, where an engine and transmission module communication error could cause the car to roll while parked.",
+     "fix": "Recall software update.",
+     "src": [
+      "nhvq"
+     ]
+    }
+   ]
   },
   "ae31": {
    "name": "Aston Martin AE31 5.2L twin-turbo V12",
@@ -336,6 +411,31 @@
    "t": "Wikipedia: Aston Martin Vanquish",
    "u": "https://en.wikipedia.org/wiki/Aston_Martin_Vanquish",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Aston Martin Vanquish 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/aston-martin/vanquish-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "m1vq": {
+   "t": "Motor1: 2025 Aston Martin Vanquish: This Is It",
+   "u": "https://www.motor1.com/news/731831/2025-aston-martin-vanquish/",
+   "k": "outlet"
+  },
+  "phvq": {
+   "t": "PistonHeads: Aston Martin V12 Vanquish buying guide, powertrain",
+   "u": "https://www.pistonheads.com/news/ph-buying-guide-contents/aston-v12-vanquish-buying-guide-powertrain/33493",
+   "k": "enthusiast outlet"
+  },
+  "evovq": {
+   "t": "evo: Aston Martin V12 Vanquish (2001-2007) buying guide",
+   "u": "https://evo.co.uk/aston-martin/vanquish/203382/aston-martin-v12-vanquish-2001-2007-buying-guide",
+   "k": "outlet"
+  },
+  "nhvq": {
+   "t": "NHTSA recall 17V796000: Touchtronic II transmission control module (2014 Vanquish)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ASTON%20MARTIN&model=VANQUISH&modelYear=2014",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-aston-vanquish",

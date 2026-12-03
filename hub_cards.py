@@ -93,7 +93,9 @@ def _hb_epa(fid):
     if _HB_EF is None:
         _HB_EF = json.load(open('data/engine_fuels.json', encoding='utf-8')) if os.path.exists('data/engine_fuels.json') else {}
     by = {}
+    _sy = {v['y'] for v in FY[fid]['years']} if 'FY' in globals() and fid in FY else None   # 12-03: only years from the site's first page on (the Mirage's EPA list also holds 1995-2002)
     for y, es in (_HB_EF.get(fid) or {}).items():
+        if _sy and int(y) < min(_sy): continue
         for e, fu, mo in es:
             if fu == 'electric':
                 kw = _hbre.findall(r'(\d+)\s*kW', mo or ''); lab = f'Electric motor ({"+".join(kw)} kW)' if kw else 'Electric motor'

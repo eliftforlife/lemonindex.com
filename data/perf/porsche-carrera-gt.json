@@ -50,13 +50,14 @@
       "v": 3.5,
       "who": "Car and Driver",
       "src": [
-       "wp"
+       "z60"
       ]
      },
      "top": {
       "v": "205 mph",
       "src": [
-       "wp"
+       "wp",
+       "ph"
       ],
       "note": "official 330 km/h; Auto Motor und Sport measured 208 mph"
      },
@@ -109,7 +110,28 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Ceramic clutch damage from hard launches",
+     "kind": "Outlet report",
+     "rx": "clutch",
+     "x": "The ceramic clutch lasts if treated gently but is expensive to replace, about £10,000 before VAT and labor per PistonHeads. Cars from 2005 on got a revised clutch that pulls away more smoothly.",
+     "fix": "Replacement clutch; later revised part.",
+     "src": [
+      "ph"
+     ]
+    },
+    {
+     "t": "Pitted camshaft lobes on low-mileage cars",
+     "kind": "Outlet report",
+     "rx": "cam(shaft)?s?\\b",
+     "x": "Lightly used cars are prone to pitted cam lobes. PistonHeads quotes about £5,000 per cam, four needed, and notes an engine-out service every four years or 30,000 miles.",
+     "fix": "Replace the cams.",
+     "src": [
+      "ph"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -135,6 +157,16 @@
    "t": "Wikipedia: Porsche Carrera GT",
    "u": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
    "k": "Wikipedia"
+  },
+  "ph": {
+   "t": "PistonHeads: Porsche Carrera GT used buying guide (May 2023)",
+   "u": "https://www.pistonheads.com/news/ph-buying-guides/porsche-carrera-gt-ph-used-buying-guide/47260",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: Porsche Carrera GT 0-60 runs by magazine (Car and Driver, Motor Trend, Road & Track)",
+   "u": "https://www.0-60specs.com/porsche/carrera-gt-0-60-times",
+   "k": "magazine tests, aggregated"
   }
  }
 }

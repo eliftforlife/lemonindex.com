@@ -34,7 +34,9 @@
      "hp": {
       "v": 1900,
       "src": [
-       "wp"
+       "wp",
+       "mah",
+       "m1b"
       ],
       "note": "1,417 kW (1,927 PS) per Wikipedia's infobox"
      },
@@ -56,7 +58,30 @@
      "what_src": [
       "wp"
      ],
-     "years": "2022–2025"
+     "years": "2022–2025",
+     "tq": {
+      "v": 1696,
+      "src": [
+       "mah",
+       "drb"
+      ],
+      "note": "lb-ft; maker figure is 2,300 Nm, and outlets convert it to 1,726 to 1,741 lb-ft"
+     },
+     "trans": {
+      "v": "Single-speed, four electric motors (one per wheel), all-wheel drive",
+      "src": [
+       "mah",
+       "drb"
+      ],
+      "note": "120 kWh battery"
+     },
+     "price": {
+      "v": "$2 million",
+      "src": [
+       "m1b"
+      ],
+      "note": "base price in Motor1's first-drive spec table"
+     }
     }
    ]
   }
@@ -121,6 +146,21 @@
    "t": "Wikipedia: Pininfarina Battista",
    "u": "https://en.wikipedia.org/wiki/Pininfarina_Battista",
    "k": "Wikipedia"
+  },
+  "mah": {
+   "t": "Mahindra: Pininfarina Battista revealed (Mar 2019 press release)",
+   "u": "https://www.mahindra.com/news-room/press-release/en/pininifarina-battista-the-worlds-first-pure-electric-luxury-hyper-gt-revealed",
+   "k": "Pininfarina"
+  },
+  "m1b": {
+   "t": "Motor1: 2022 Pininfarina Battista first drive",
+   "u": "https://www.motor1.com/reviews/529560/2022-pininfarina-battista-first-drive/",
+   "k": "outlet"
+  },
+  "drb": {
+   "t": "The Drive: 2023 Pininfarina Battista first drive",
+   "u": "https://www.thedrive.com/new-cars/2023-pininfarina-battista-ev-first-drive-review-features-price-options",
+   "k": "outlet"
   }
  }
 }

@@ -45,20 +45,17 @@
       "note": "lb-ft combined (900 Nm)"
      },
      "z60": {
-      "v": 2.8,
-      "who": "Autocar",
+      "v": 2.6,
+      "who": "MotorTrend",
       "src": [
-       "wp"
-      ],
-      "claim": 2.8,
-      "csrc": [
-       "wp"
+       "z60"
       ]
      },
      "top": {
       "v": "217 mph",
       "src": [
-       "wp"
+       "wp",
+       "ph"
       ],
       "note": "electronically limited, 350 km/h"
      },
@@ -75,7 +72,7 @@
       ],
       "note": "dry, 1,395 kg"
      },
-     "what": "375 standard cars were built between October 2013 and December 2015. 0-60 mph in 2.8 s is attributed to Autocar.",
+     "what": "375 standard cars were built between October 2013 and December 2015.",
      "what_src": [
       "wp"
      ]
@@ -180,12 +177,23 @@
    "issues": [
     {
      "t": "Secondary bonnet latch recall",
-     "kind": "Maker statement",
+     "kind": "Recall",
      "rx": "hood|bonnet|latch",
-     "x": "In January 2016 NHTSA announced a recall of 122 US-market 2014-2015 P1s for a faulty secondary bonnet latch.",
-     "fix": "Free repair.",
+     "x": "NHTSA campaign 15V836000 (2014-2015 US P1s): the secondary hood latch may fail to re-engage, so the hood could open if the primary latch lets go.",
+     "fix": "Dealer fits a redesigned latch free.",
      "src": [
-      "wp"
+      "nhtsa",
+      "ph"
+     ]
+    },
+    {
+     "t": "Hybrid battery failure risk",
+     "kind": "Outlet report",
+     "rx": "",
+     "x": "PistonHeads says rumours point to the hybrid battery failing around year two or three, and a repair outside warranty is estimated at over £100,000. The hybrid charger has also been known to flatten the 12V battery.",
+     "fix": "",
+     "src": [
+      "ph"
      ]
     }
    ]
@@ -214,6 +222,21 @@
    "t": "Wikipedia: McLaren P1",
    "u": "https://en.wikipedia.org/wiki/McLaren_P1",
    "k": "Wikipedia"
+  },
+  "ph": {
+   "t": "PistonHeads: McLaren P1 used buying guide (May 2021)",
+   "u": "https://www.pistonheads.com/news/ph-buying-guides/mclaren-p1--ph-used-buying-guide/44104",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: McLaren P1 0-60 runs (Motor Trend, Autocar)",
+   "u": "https://www.0-60specs.com/mclaren/p1-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "nhtsa": {
+   "t": "NHTSA recall records: McLaren P1, campaigns 15V836000 and 19V141000",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mclaren&model=p1&modelYear=2015",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-mclaren-p1",

@@ -57,7 +57,8 @@
   "brand": "Mini",
   "seg": "car",
   "make": "MINI",
-  "rx": "(COOPER|COOPER S|COOPER CONVERTIBLE|COOPER S CONVERTIBLE)",
+  "rx": "(COOPER( S)?( CONVERTIBLE| US| CLUBMAN( S)?| COUPE| ROADSTER)?|COOPER WORKS|JCW( CLUBMAN)?)",
+  "rx_note": "12-03 (viewer claim check): the GoodCarBadCar Cooper sales figure is every Mini but the Countryman (2008: 54,077 = the whole brand, 12,281 of them Clubmans, BMW Group USA December 2008 sales release), so the Cooper US, JCW, Coupe, Roadster and 2008-2014 Cooper Clubman complaints count too. The 2016+ Clubman (NHTSA: CLUBMAN) stays out.",
   "sales": {
    "gcbc": "mini-cooper"
   }
@@ -3590,5 +3591,109 @@
   },
   "note": "site feedback / coming-soon requests 12-02 (the regular SUV; Quadrifoglio = /cars/stelvio-qv/)",
   "first": 2018
+ },
+ "lexus-gx": {
+  "name": "Lexus GX",
+  "brand": "Lexus",
+  "seg": "suv",
+  "make": "LEXUS",
+  "rx": "(GX|GX\\ ?470|GX\\ ?460|GX\\ ?550)",
+  "sales": {
+   "wiki": "Lexus GX"
+  },
+  "note": "YouTube viewer requests 12-03 (GX 460 / GX 550 2024+); was a YouTube-only page",
+  "first": 2003
+ },
+ "lexus-gs": {
+  "name": "Lexus GS",
+  "brand": "Lexus",
+  "seg": "car",
+  "make": "LEXUS",
+  "rx": "(GS|GS\\ ?[0-9]{3}[A-Z]*|GS HYBRID)",
+  "sales": {
+   "manual": {
+    "2000": 26705,
+    "2001": 24461,
+    "2002": 17246,
+    "2003": 13306,
+    "2004": 8262,
+    "2005": 33457,
+    "2006": 27390,
+    "2007": 23381,
+    "2008": 15759,
+    "2009": 7430,
+    "2010": 7059,
+    "2011": 3746,
+    "2012": 22160,
+    "2013": 19742,
+    "2014": 22198,
+    "2015": 23117,
+    "2016": 14878,
+    "2017": 7773,
+    "2018": 6604,
+    "2019": 3378,
+    "2020": 2560,
+    "2021": 76
+   },
+   "url": "https://en.wikipedia.org/wiki/Lexus_GS",
+   "kind": "calendar",
+   "note": "Wikipedia U.S. sales table (col=Sales U.S.), each row citing Lexus/Toyota releases; 2017 (missing there) from GoodCarBadCar annual U.S. sales (goodcarbadcar.net/lexus-gs-sales-figures/). GS F is a separate performance page."
+  },
+  "note": "YouTube viewer requests 12-03 (all GS generations); was a YouTube-only page"
+ },
+ "lexus-nx": {
+  "name": "Lexus NX",
+  "brand": "Lexus",
+  "seg": "suv",
+  "make": "LEXUS",
+  "rx": "(NX|NX\\ ?HYBRID|NX\\ ?[0-9]{3}[A-Z]*\\+?)",
+  "sales": {
+   "wiki": "Lexus NX"
+  },
+  "note": "YouTube viewer requests 12-03",
+  "first": 2015
+ },
+ "lexus-lx": {
+  "name": "Lexus LX",
+  "brand": "Lexus",
+  "seg": "suv",
+  "make": "LEXUS",
+  "rx": "(LX|LX\\ ?[0-9]{3}[A-Z]*)",
+  "sales": {
+   "wiki": "Lexus LX"
+  },
+  "note": "YouTube viewer requests 12-03"
+ },
+ "toyota-land-cruiser": {
+  "name": "Toyota Land Cruiser",
+  "brand": "Toyota",
+  "seg": "suv",
+  "make": "TOYOTA",
+  "rx": "LAND CRUISER( HYBRID)?",
+  "sales": {
+   "wiki": "Toyota Land Cruiser"
+  },
+  "note": "YouTube viewer requests 12-03 (US years since 2000 incl. the 2024+ 250 series; none sold 2022-2023)"
+ },
+ "mazda-cx-30": {
+  "name": "Mazda CX-30",
+  "brand": "Mazda",
+  "seg": "suv",
+  "make": "MAZDA",
+  "rx": "CX-30",
+  "sales": {
+   "wiki": "Mazda CX-30"
+  },
+  "note": "YouTube viewer requests 12-03; was a YouTube-only page",
+  "first": 2020
+ },
+ "honda-prelude": {
+  "name": "Honda Prelude",
+  "brand": "Honda",
+  "seg": "car",
+  "make": "HONDA",
+  "rx": "PRELUDE",
+  "sales": {},
+  "note": "YouTube viewer requests 12-03; no per-model-year U.S. sales cited anywhere public (Wikipedia gives only the 1997-2001 generation total 58,118), so complaints-only"
  }
 }

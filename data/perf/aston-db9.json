@@ -66,7 +66,13 @@
      "what": "The launch car. Wikipedia lists 0-60 mph in 4.7 s (manual) and 4.9 s (automatic).",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "claim": 4.7,
+      "csrc": [
+       "c05"
+      ]
+     }
     },
     {
      "id": "db9-2012",
@@ -96,7 +102,14 @@
      "what": "Updated coupe and Volante with more power. Wikipedia lists 0-60 mph in 4.5 s.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$183,300",
+      "src": [
+       "c13"
+      ],
+      "note": "2013 coupe starting price as listed by Cars.com; the Volante started at $198,300"
+     }
     },
     {
      "id": "db9-gt",
@@ -159,7 +172,29 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Sensor and coil-pack faults",
+     "kind": "Outlet report",
+     "rx": "",
+     "x": "Failed sensors are the most common fault and are usually cheap to fix. Carwow also flags problem coil packs that are costly to replace.",
+     "fix": "Replace the failed sensor or coil pack.",
+     "src": [
+      "ph9",
+      "cw9"
+     ]
+    },
+    {
+     "t": "Oil use",
+     "kind": "Outlet report",
+     "rx": "oil (consum|use|burn|level|low)",
+     "x": "PistonHeads says to expect about 250 ml of oil per 1,000 miles and to check the level and its cleanliness. A leak is rarer and points to hard use.",
+     "fix": "",
+     "src": [
+      "ph9"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -185,6 +220,26 @@
    "t": "Wikipedia: Aston Martin DB9",
    "u": "https://en.wikipedia.org/wiki/Aston_Martin_DB9",
    "k": "Wikipedia"
+  },
+  "c05": {
+   "t": "Cars.com: 2005 Aston Martin DB9 review",
+   "u": "https://www.cars.com/research/aston_martin-db9-2005/",
+   "k": "outlet"
+  },
+  "c13": {
+   "t": "Cars.com: 2013 Aston Martin DB9 research page",
+   "u": "https://www.cars.com/research/aston_martin-db9-2013",
+   "k": "outlet"
+  },
+  "ph9": {
+   "t": "PistonHeads: Aston Martin DB9 buying guide (Dec 2020)",
+   "u": "https://www.pistonheads.com/news/general/aston-martin-db9-ph-buying-guide/34139",
+   "k": "enthusiast outlet"
+  },
+  "cw9": {
+   "t": "Carwow: Aston Martin DB9 buying guide (May 2025)",
+   "u": "https://www.carwow.co.uk/editorial/classic-cars/buying-guides/aston-martin-db9-buying-guide",
+   "k": "outlet"
   }
  },
  "yt_study": "car-aston-db9",

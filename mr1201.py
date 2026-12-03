@@ -285,7 +285,7 @@ def _mr_opinions(fid, doc, short):
             '<span class="ls-iit">Opinions from Lemon Index readers about this car. Each one is checked automatically before it shows (no links, personal details or swearing). They are not part of the Lemon Score or the Complaint Score.</span></details></div>'
             '<p class="mr-osub">From Lemon Index readers. Not part of the score.</p>'
             + (f'<p class="mr-ob"><span><b class="{"good" if yes * 2 >= yes + no else "bad"}">{yes}</b> of {yes + no}</span><em>would buy it again</em></p>' if yes + no else '<p class="mr-ob" hidden></p>')
-            + f'<p class="mr-oe"{" hidden" if n else ""}>No reader opinions yet. Be the first.</p>')
+            )   # 12-03 AdSense fix 2: the "No reader opinions yet. Be the first." line is gone (mr.js skips a missing .mr-oe)
     s = re.sub(r'<h2 class="opn-h"[^>]*>.*?</h2>', lambda m: head, s, count=1, flags=re.S)
     s = re.sub(r'<b>Share your opinion about the [^<]*</b>', '<b>Share your take</b>', s, count=1)
     return doc[:i] + s + doc[e:]

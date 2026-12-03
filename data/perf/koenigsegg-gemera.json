@@ -69,6 +69,8 @@
      "hp": {
       "v": 2300,
       "src": [
+       "ksG",
+       "ksGm",
        "wp"
       ],
       "note": "combined"
@@ -76,14 +78,31 @@
      "tq": {
       "v": 2028,
       "src": [
-       "wp"
+       "wp",
+       "ksG",
+       "ksGm"
       ],
       "note": "lb-ft combined on E85 (2,750 N-m)"
      },
      "what": "Version with the 5.0-liter twin-turbo V8 and the same three electric motors.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "trans": {
+      "v": "9-speed Light Speed Tourbillon Transmission (LSTT), all-wheel drive",
+      "src": [
+       "ksG",
+       "ksGm"
+      ],
+      "note": "multi-clutch"
+     },
+     "weight": {
+      "v": "4,458 lb",
+      "src": [
+       "ksG"
+      ],
+      "note": "Koenigsegg curb weight, 2,022 kg with 90 L of fuel and all other fluids"
+     }
     }
    ]
   }
@@ -162,6 +181,16 @@
    "t": "Wikipedia: Koenigsegg Gemera",
    "u": "https://en.wikipedia.org/wiki/Koenigsegg_Gemera",
    "k": "Wikipedia"
+  },
+  "ksG": {
+   "t": "Koenigsegg: Gemera technical specifications (2023)",
+   "u": "https://www.koenigsegg.com/technical-specifications-gemera-2023",
+   "k": "Koenigsegg"
+  },
+  "ksGm": {
+   "t": "Koenigsegg: Gemera model page",
+   "u": "https://www.koenigsegg.com/model/gemera",
+   "k": "Koenigsegg"
   }
  },
  "yt_study": "car-koenigsegg-gemera",

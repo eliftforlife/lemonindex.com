@@ -19,7 +19,12 @@ FIND_ALIAS = {'/cars/bmw-m3/': 'competition comp cs', 'ford-shelby-gt500': 'shel
               '/cars/chevrolet-silverado/': '1500', '/cars/gmc-sierra/': '1500',
               # 11-12 round 2 (Devin): trim names people type -> the model page that covers them (the M340i/340i have their own page)
               '/cars/bmw-3-series/': '330i 330e 328i 328d 335i 320i 325i 330xi 3er',
-              '/cars/bmw-2-series/': 'm240i 240i m240 230i 228i m235i 2er'}
+              '/cars/bmw-2-series/': 'm240i 240i m240 230i 228i m235i 2er',
+              # 12-03 (visitor requests): the GLE is the M-Class's 2016+ rename (one page, 2001+); people type the engine/trim names
+              '/cars/mercedes-benz-m/gle/': 'ml ml320 ml350 ml430 ml500 ml550 ml63 m-class m class mclass gle gle350 gle450 gle53 gle580 gle63 gle-class w163 w164 w166 w167',
+              '/cars/toyota-land-cruiser/': 'landcruiser lc land cruiser lc100 lc200 lc250 100 series 200 series 250 series j100 j200 j250 fj',
+              '/cars/lexus-lx/': 'lx470 lx570 lx600 lx 470 lx 570 lx 600', '/cars/lexus-gx/': 'gx470 gx460 gx550 gx 470 gx 460 gx 550',
+              '/cars/lexus-nx/': 'nx200t nx300 nx350 nx350h nx450h nx 200t nx 300 nx 350', '/cars/lexus-gs/': 'gs300 gs350 gs400 gs430 gs450h gs460 gs 300 gs 350 gs 430'}
 # 11-12 round 2 (Mitch: "cummins", "duramax", "lml", "2500hd" offered a RAV4; "f250" went to the half-ton F-150 page): heavy-duty truck and
 # diesel words belong to the heavy-duty pages, not the half-ton ones (their 2500/3500 aliases are gone above). Matched on the NAME, so they
 # move to the real HD pages when those are built (fix C); until then the coming-soon cards take them, and search opens their vote sheet.
@@ -45,7 +50,7 @@ for pf in _glob.glob('data/perf/*.json'):
 # 2. complaints-only models (new ones, Pontiac, Taos...) and the BMW-only model pages
 _XM = _load('data/extra_models.json'); _XM.update(_load('data/extra_models_new.json'))   # the same lists extra_pages.py builds from
 for m in _XM.values():
-    if os.path.exists(f'{OUT}/cars/{m["id"]}/index.html'): _fadd(m['name'], m.get('brand') or _brand_of(m['name']), f'/cars/{m["id"]}/', 'co', range(int(m['a']), int(m['b']) + 1) if m.get('a') else ())
+    if os.path.exists(f'{OUT}/cars/{m["id"]}/index.html'): _fadd(m['name'], m.get('brand') or _brand_of(m['name']), f'/cars/{m["id"]}/', 'co', range(int(m['a']), int(m['b']) + 1) if m.get('a') else (), FIND_ALIAS.get(f'/cars/{m["id"]}/', ''))
 for fid, m in (_load('data/bmw_specs.json').get('new_models') or {}).items():   # bmw_pages.py's BNEW
     if os.path.exists(f'{OUT}/cars/{fid}/index.html'): _fadd(m['name'], 'BMW', f'/cars/{fid}/', 'co', range(int(m['a']), int(m['b']) + 1) if m.get('a') else (), FIND_ALIAS.get(f'/cars/{fid}/', ''))
 # 4. duplicates: the card's own name opens the model it's counted with (Dodge Caravan -> Grand Caravan)

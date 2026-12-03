@@ -49,9 +49,10 @@
       "v": 470,
       "src": [
        "wpjl",
-       "m1"
+       "m1",
+       "dr"
       ],
-      "note": "lb-ft"
+      "note": "lb-ft, peak at 4,300 rpm per The Drive"
      },
      "z60": {
       "v": 4.0,
@@ -83,7 +84,14 @@
       "m1",
       "td",
       "z60"
-     ]
+     ],
+     "weight": {
+      "v": "5,103 lb",
+      "src": [
+       "dr"
+      ],
+      "note": "curb weight as stated in The Drive's review"
+     }
     },
     {
      "id": "jl-fe",
@@ -92,7 +100,8 @@
      "hp": {
       "v": 470,
       "src": [
-       "ma25"
+       "ma25",
+       "pr24"
       ],
       "note": "6.4 V8"
      },
@@ -106,17 +115,31 @@
       "csrc": []
      },
      "price": {
-      "v": "$101,890",
+      "v": "$99,995",
       "src": [
-       "ma25"
+       "pr24"
       ],
-      "note": "the 2024 model's price as reported; Jeep had not announced a 2025 price"
+      "note": "2024 U.S. MSRP; plus $1,895 destination ($101,890 total). Jeep had not announced a 2025 price"
      },
      "what": "2024 run was 3,700 trucks, with a half-inch lift, Warn winch, rock sliders and 35-inch tires. Jeep said the V8 would end after 2024, then brought it back for 2025. Car and Driver ran 4.0 s in a 2024 and 4.2 s in a 2025 Unlimited Rubicon 392.",
      "what_src": [
       "ma25",
       "z60"
-     ]
+     ],
+     "tq": {
+      "v": 470,
+      "src": [
+       "pr24"
+      ],
+      "note": "lb-ft"
+     },
+     "trans": {
+      "v": "TorqueFlite 8HP75 eight-speed automatic, four-wheel drive",
+      "src": [
+       "pr24"
+      ],
+      "note": ""
+     }
     }
    ]
   }
@@ -222,6 +245,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "dr": {
+   "t": "The Drive: 2021 Jeep Wrangler Rubicon 392 review",
+   "u": "https://www.thedrive.com/new-cars/40163/2021-jeep-wrangler-rubicon-392-review-the-v8-wrangler-is-just-as-rowdy-as-you-think",
+   "k": "outlet"
+  },
+  "pr24": {
+   "t": "Jeep (Stellantis) press release via PR Newswire: 2024 Wrangler Rubicon 392 Final Edition (Mar 2024)",
+   "u": "https://www.prnewswire.com/news-releases/goodbye-to-the-grrr-eight-one-jeep-brand-announces-2024-wrangler-rubicon-392-final-edition-302092499.html",
+   "k": "Jeep"
   }
  },
  "yt_study": "car-wrangler-392",

@@ -46,21 +46,37 @@
      "weight": {
       "v": "3,164 lb",
       "src": [
-       "wp"
+       "wp",
+       "ksAg"
       ],
       "note": "1,435 kg curb weight, shared with Agera and Agera S"
      },
      "trans": {
       "v": "7-speed dual-clutch with paddle shifters",
       "src": [
-       "wp"
+       "wp",
+       "ksAg"
       ],
       "note": "Koenigsegg's own gearbox, 81 kg"
      },
      "what": "The core Agera. Koenigsegg claims 0-100 km/h in 2.8 seconds and a 249 mph top speed for the production model.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "top": {
+      "v": "260 mph",
+      "src": [
+       "evoAR"
+      ],
+      "note": "evo lists a claim of 260 mph or more; never verified"
+     },
+     "price": {
+      "v": "£875,000",
+      "src": [
+       "evoAR"
+      ],
+      "note": "approximate new price in the UK, per evo"
+     }
     },
     {
      "id": "one1",
@@ -100,28 +116,52 @@
      "hp": {
       "v": 1160,
       "src": [
-       "wp"
+       "wp",
+       "ksRS"
       ],
       "note": "1,176 PS; 1,341 hp with the 1 MW option"
      },
      "top": {
       "v": "277.9 mph",
       "src": [
+       "ksRSm",
        "wp"
       ],
-      "note": "two-way average record run (447.2 km/h); Guinness confirmation was still pending on the page"
+      "note": "two-way average of 446.97 km/h, set 4 Nov 2017 on a public road in Nevada by a customer-owned car"
      },
      "weight": {
       "v": "3,075 lb",
       "src": [
-       "wp"
+       "wp",
+       "ksRS"
       ],
       "note": "1,395 kg curb weight; 1,295 kg dry"
      },
      "what": "The record-setting car. 27 Agera RS were built, per Wikipedia.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "tq": {
+      "v": 944,
+      "src": [
+       "ksRS"
+      ],
+      "note": "lb-ft, 1,280 Nm at 4,100 rpm on gasoline"
+     },
+     "trans": {
+      "v": "7-speed paddle-shift gearbox",
+      "src": [
+       "ksRS"
+      ],
+      "note": "with an auto shift mode"
+     },
+     "price": {
+      "v": "$2.5 million",
+      "src": [
+       "jalRS"
+      ],
+      "note": "price Jalopnik gave for the car it drove; Koenigsegg publishes no US price"
+     }
     }
    ]
   }
@@ -179,6 +219,31 @@
    "t": "Wikipedia: Koenigsegg Agera",
    "u": "https://en.wikipedia.org/wiki/Koenigsegg_Agera",
    "k": "Wikipedia"
+  },
+  "ksAg": {
+   "t": "Koenigsegg: Agera technical specifications",
+   "u": "https://www.koenigsegg.com/technical-specifications-agera",
+   "k": "Koenigsegg"
+  },
+  "ksRS": {
+   "t": "Koenigsegg: Agera RS technical specifications",
+   "u": "https://www.koenigsegg.com/technical-specifications-agera-rs",
+   "k": "Koenigsegg"
+  },
+  "ksRSm": {
+   "t": "Koenigsegg: Agera RS model page (speed record)",
+   "u": "https://www.koenigsegg.com/model/agera-rs",
+   "k": "Koenigsegg"
+  },
+  "evoAR": {
+   "t": "evo: A-Z supercars, Koenigsegg Agera R (2011-2014)",
+   "u": "https://www.evo.co.uk/koenigsegg/agera-r/13429/a-z-supercars-koenigsegg-agera-r-2011-2014",
+   "k": "outlet"
+  },
+  "jalRS": {
+   "t": "Jalopnik: Driving a $2.5 million Koenigsegg Agera RS",
+   "u": "https://jalopnik.com/when-you-drive-a-2-5-million-koenigsegg-agera-rs-you-1829672835",
+   "k": "outlet"
   }
  },
  "yt_study": "car-koenigsegg-agera",

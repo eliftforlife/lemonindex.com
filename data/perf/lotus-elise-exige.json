@@ -215,9 +215,9 @@
       "v": null,
       "who": null,
       "src": [],
-      "claim": 4.0,
+      "claim": 4.1,
       "csrc": [
-       "wex"
+       "c09x"
       ]
      },
      "trans": {
@@ -237,7 +237,14 @@
      "what": "Replaced the Exige S.",
      "what_src": [
       "wex"
-     ]
+     ],
+     "tq": {
+      "v": 170,
+      "src": [
+       "c09x"
+      ],
+      "note": "lb-ft"
+     }
     },
     {
      "id": "ex260",
@@ -258,7 +265,8 @@
       ],
       "claim": 4.0,
       "csrc": [
-       "wex"
+       "wex",
+       "c09x"
       ]
      },
      "trans": {
@@ -278,7 +286,14 @@
      "what": "Car and Driver's time is from a 2010 car; Road & Track got 4.1 s with a 2009 car.",
      "what_src": [
       "zx"
-     ]
+     ],
+     "tq": {
+      "v": 174,
+      "src": [
+       "c09x"
+      ],
+      "note": "lb-ft; Cars.com calls the car the S 260 and lists 257 hp"
+     }
     }
    ]
   }
@@ -332,6 +347,16 @@
      "fix": "Dealer repair under the recall; check your VIN.",
      "src": [
       "r05"
+     ]
+    },
+    {
+     "t": "No known engine pattern",
+     "kind": "Outlet report",
+     "rx": "",
+     "x": "PistonHeads found no major faults with the 2ZZ-GE or the supercharger. It advises servicing every 9,000 miles or 12 months.",
+     "fix": "",
+     "src": [
+      "phx"
      ]
     }
    ]
@@ -415,6 +440,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "c09x": {
+   "t": "Cars.com: 2009 Lotus Exige S (S 240 and S 260 figures)",
+   "u": "https://www.cars.com/articles/2009-lotus-exige-s-whats-new-1420685563701",
+   "k": "outlet"
+  },
+  "phx": {
+   "t": "PistonHeads: Lotus Exige S2 buying guide, powertrain (Oct 2016)",
+   "u": "https://pistonheads.com/news/ph-buying-guide-contents/lotus-exige-s2-buying-guide-powertrain/35199",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-lotus-elise-exige",

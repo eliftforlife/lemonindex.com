@@ -67,7 +67,14 @@
      "what": "The standard V12 DB7. Wikipedia lists 0-100 km/h in 5.0 s (manual) or 5.1 s (automatic).",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 5.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "db7-gt",
@@ -164,7 +171,28 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Engine starting on six cylinders",
+     "kind": "Recall",
+     "rx": "(six|6) cylinders?|lack of (engine )?power|misfir",
+     "x": "A 2000 recall (NHTSA 00V300000) covered DB7s where one of the two engine control modules was out of spec, so the V12 could start on only six cylinders. It shows as a loss of power.",
+     "fix": "Recall repair of the control module.",
+     "src": [
+      "nhdb7"
+     ]
+    },
+    {
+     "t": "Wrong coolant can sludge the engine",
+     "kind": "Enthusiast outlet",
+     "rx": "coolant|radiator",
+     "x": "The aluminium V12 wants OAT coolant only. Mixing in cheaper coolant can sludge it up or split the radiator.",
+     "fix": "Keep the correct coolant at the right level.",
+     "src": [
+      "phdb7"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -190,6 +218,21 @@
    "t": "Wikipedia: Aston Martin DB7",
    "u": "https://en.wikipedia.org/wiki/Aston_Martin_DB7",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Aston Martin DB7 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/aston-martin/db7-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "phdb7": {
+   "t": "PistonHeads: Aston Martin DB7 buying guide, powertrain",
+   "u": "https://www.pistonheads.com/news/ph-buying-guide-contents/aston-db7-buying-guide-powertrain/24491",
+   "k": "enthusiast outlet"
+  },
+  "nhdb7": {
+   "t": "NHTSA recall 00V300000: DB7 engine control module",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ASTON%20MARTIN&model=DB7&modelYear=2000",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-aston-db7",

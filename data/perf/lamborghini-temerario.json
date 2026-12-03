@@ -54,7 +54,8 @@
      "trans": {
       "v": "8-speed dual-clutch",
       "src": [
-       "wp"
+       "wp",
+       "m1tem"
       ],
       "note": "adapted from the Revuelto"
      },
@@ -68,7 +69,15 @@
      "what": "Huracan successor. Lamborghini claims 0-100 km/h in 2.7 seconds. Wikipedia cites Audi's report for 81 deliveries in 2024 and 546 in 2025.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 2.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "note": "2026 PHEV coupe with Alleggerita Pack, as listed by 0-60specs.com (Motor Trend 2.23 s)"
+     }
     }
    ]
   }
@@ -126,6 +135,16 @@
    "t": "Wikipedia: Lamborghini Temerario",
    "u": "https://en.wikipedia.org/wiki/Lamborghini_Temerario",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Lamborghini Temerario 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/lamborghini/temerario-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "m1tem": {
+   "t": "Motor1: Lamborghini Temerario track review",
+   "u": "https://www.motor1.com/news/767048/lamborghini-temerario-track-review/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-lamborghini-temerario",

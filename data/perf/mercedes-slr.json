@@ -49,12 +49,17 @@
       "who": "Car and Driver",
       "src": [
        "wp"
+      ],
+      "claim": 3.8,
+      "csrc": [
+       "c05s"
       ]
      },
      "top": {
       "v": "207 mph",
       "src": [
-       "wp"
+       "wp",
+       "c05s"
       ],
       "note": "333 km/h"
      },
@@ -196,7 +201,28 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Oil consumption",
+     "kind": "Outlet report",
+     "rx": "oil (consum|use|burn|level|low)",
+     "x": "PistonHeads says the supercharged V8 can use roughly a litre of oil every 1,000 miles.",
+     "fix": "",
+     "src": [
+      "phs"
+     ]
+    },
+    {
+     "t": "Fuel-system warning and fuel smell",
+     "kind": "Outlet report",
+     "rx": "fuel (smell|system)|a\\/c|air.?con",
+     "x": "The guide reports fuel-system warnings and a fuel smell, and ties them to the air-con compressor, which also cools the fuel. It found no supercharger faults.",
+     "fix": "A reflash or reset fixes many SLR faults, and is fairly cheap.",
+     "src": [
+      "phs"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -222,6 +248,16 @@
    "t": "Wikipedia: Mercedes-Benz SLR McLaren",
    "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren",
    "k": "Wikipedia"
+  },
+  "c05s": {
+   "t": "Cars.com: 2005 Mercedes-Benz SLR McLaren",
+   "u": "https://www.cars.com/articles/2005-mercedes-benz-slr-mclaren-whats-new-1420687142446",
+   "k": "outlet"
+  },
+  "phs": {
+   "t": "PistonHeads: Mercedes SLR McLaren buying guide (Nov 2021)",
+   "u": "https://www.pistonheads.com/news/ph-buying-guides/mercedes-slr-mclaren-ph-used-buying-guide/44951",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-mercedes-slr",

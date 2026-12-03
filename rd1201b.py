@@ -120,7 +120,8 @@ def rd2_owners(fid, y, doc):
         m = _rd2re.search(r'<span class="opn-m">[^<]*?\b((?:19|20)\d\d)\b', a); return int(m.group(1)) if m else None
     mine = [a for a in arts if yr(a) is not None and g[0] <= yr(a) <= g[1]]; oth = [a for a in arts if a not in mine]
     none = f'No reader opinion about a {gl} {sh} yet.'
-    body = ''.join(mine) if mine else f'<p class="rd-none">{none}</p>'
+    body = ''.join(mine)   # 12-03 AdSense fix 2: no "No reader opinion ... yet" line; an empty list shows just the Share your take row
+    none = ''
     if oth: body += f'<details class="rd2-oth"><summary>Other {sh} years ({len(oth)})</summary>{"".join(oth)}</details>'
     seg = seg.replace('<h2 class="opn-h" hidden="">', '<h2 class="opn-h">', 1).replace('<h2 class="opn-h" hidden>', '<h2 class="opn-h">', 1)
     l = _rd2re.search(r'<div class="opn-l">(?:(?!<div).)*?</div>', seg, _rd2re.S)
@@ -129,7 +130,7 @@ def rd2_owners(fid, y, doc):
                   f'<h2 class="opn-h">Reader opinions <span class="h2s">{gl} {sh} first. Checked before they show; not part of the score.</span></h2>', seg, count=1)
     seg = seg.replace(' id="opinions"', f' id="opinions" data-g0="{g[0]}" data-g1="{g[1]}" data-short="{sh}" data-none="{_rd2e(none)}"', 1)   # opinions.js keeps the same grouping
     doc = doc[:k] + RD2_CSS + seg + doc[e:]
-    doc = _rd2re.sub(r'(<h2 class="mhc-h">What owners say</h2><small>[^<]*?)\d+ reader opinions?', lambda m: m.group(1) + (f'{len(mine)} reader opinion{"" if len(mine) == 1 else "s"} on the {gl}' if mine else f'no reader opinion on the {gl} yet'), doc, count=1)
+    doc = _rd2re.sub(r'(<h2 class="mhc-h">What owners say</h2><small>[^<]*?)\d+ reader opinions?', lambda m: (m.group(1) + f'{len(mine)} reader opinion{"" if len(mine) == 1 else "s"} on the {gl}') if mine else _rd2re.sub(r'\s*(?:·|&middot;|&#183;)\s*$', '', m.group(1)), doc, count=1)   # 12-03: no "no reader opinion ... yet" 
     return _rd2re.sub(r'<p class="mhb-cap">Owners on YouTube rank the (\d{4}) #(\d+) of the (\d+) (.*?) years we could rank \(#1 = best-liked\)\.</p>',
                    lambda m: (f'<div class="rd-tiles rd-t1"><div class="rd-tile"><b class="{"good" if int(m.group(2)) <= int(m.group(3)) // 4 else "bad" if int(m.group(2)) > int(m.group(3)) * 3 // 4 else ""}">#{m.group(2)} <small style="display:inline;font-size:16px">of {m.group(3)}</small></b>'
                               f'<small>{m.group(1)} on YouTube, among {m.group(4)} years · #1 = best-liked</small></div></div>'), doc, count=1)

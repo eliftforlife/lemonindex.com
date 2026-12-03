@@ -70,7 +70,28 @@
      "what": "Motor Trend ran 5.4 s in a 2003 and 5.1 s in a 2005.",
      "what_src": [
       "z60"
-     ]
+     ],
+     "top": {
+      "v": "165 mph",
+      "src": [
+       "evoc"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,192 lb",
+      "src": [
+       "cc03c"
+      ],
+      "note": "base curb weight"
+     },
+     "price": {
+      "v": "$88,900",
+      "src": [
+       "cc03c"
+      ],
+      "note": "2003 starting MSRP"
+     }
     },
     {
      "id": "ts955",
@@ -589,7 +610,21 @@
      "what": "Motor Trend ran 2.9 s in a 2024 Turbo GT.",
      "what_src": [
       "z60"
-     ]
+     ],
+     "tq": {
+      "v": 626,
+      "src": [
+       "cc24c"
+      ],
+      "note": "lb-ft at 2,300 rpm"
+     },
+     "weight": {
+      "v": "5,055 lb",
+      "src": [
+       "cc24c"
+      ],
+      "note": "base curb weight"
+     }
     }
    ]
   }
@@ -804,6 +839,21 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "cc03c": {
+   "t": "Cars.com: 2003 Porsche Cayenne Turbo specs",
+   "u": "https://www.cars.com/research/porsche-cayenne-2003/specs/108924/",
+   "k": "outlet"
+  },
+  "evoc": {
+   "t": "evo: Porsche Cayenne Turbo (955)",
+   "u": "https://www.evo.co.uk/porsche/cayenne/10675/porsche-cayenne-turbo",
+   "k": "outlet"
+  },
+  "cc24c": {
+   "t": "Cars.com: 2024 Porsche Cayenne Turbo GT specs",
+   "u": "https://www.cars.com/research/porsche-cayenne-2024/specs/444250",
+   "k": "outlet"
   }
  },
  "yt_study": "car-cayenne-turbo",

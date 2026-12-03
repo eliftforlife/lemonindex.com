@@ -40,9 +40,11 @@
      "tq": {
       "v": 679,
       "src": [
-       "wp"
+       "wp",
+       "ksC",
+       "evoCCX"
       ],
-      "note": "lb-ft at 5,700 rpm"
+      "note": "lb-ft at 5,700 rpm (920 Nm per Koenigsegg)"
      },
      "trans": {
       "v": "6-speed manual or 6-speed sequential",
@@ -61,7 +63,21 @@
      "what": "The base car with a 4.7-liter twin-supercharged V8. Wikipedia's infobox says 29 were made, while its text says 49 cars in total.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "top": {
+      "v": "245 mph",
+      "src": [
+       "ksC"
+      ],
+      "note": "maker claim, 395+ km/h (245+ mph)"
+     },
+     "price": {
+      "v": "£500,000",
+      "src": [
+       "evoCCX"
+      ],
+      "note": "approximate new price in the UK, per evo"
+     }
     },
     {
      "id": "ccxr",
@@ -77,14 +93,22 @@
      "tq": {
       "v": 782,
       "src": [
-       "wp"
+       "wp",
+       "ksCR"
       ],
       "note": "lb-ft at 5,600 rpm"
      },
      "what": "The biofuel-capable version, with 1,004 hp, on Wikipedia's trim table.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "top": {
+      "v": "249 mph",
+      "src": [
+       "ksCR"
+      ],
+      "note": "maker estimate, 400 km/h"
+     }
     },
     {
      "id": "ccxr-trevita",
@@ -172,6 +196,21 @@
    "t": "Wikipedia: Koenigsegg CCX",
    "u": "https://en.wikipedia.org/wiki/Koenigsegg_CCX",
    "k": "Wikipedia"
+  },
+  "ksC": {
+   "t": "Koenigsegg: CCX technical specifications",
+   "u": "https://koenigsegg.com/technical-specifications-ccx",
+   "k": "Koenigsegg"
+  },
+  "ksCR": {
+   "t": "Koenigsegg: CCXR model page",
+   "u": "https://www.koenigsegg.com/model/ccxr",
+   "k": "Koenigsegg"
+  },
+  "evoCCX": {
+   "t": "evo: A-Z supercars, Koenigsegg CC8S, CCX, CCXR",
+   "u": "https://www.evo.co.uk/jaguar/xk/13425/a-z-supercars-koenigsegg-cc8ccxcxr",
+   "k": "outlet"
   }
  },
  "yt_study": "car-koenigsegg-ccx",

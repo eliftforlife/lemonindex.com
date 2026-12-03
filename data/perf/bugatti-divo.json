@@ -32,21 +32,25 @@
      "hp": {
       "v": 1479,
       "src": [
-       "wp"
+       "wp",
+       "bpd"
       ],
       "note": "1,500 PS"
      },
      "tq": {
       "v": 1180,
       "src": [
-       "wp"
+       "wp",
+       "bpd"
       ],
       "note": "lb-ft from 2,000 to 6,000 rpm (1,600 Nm)"
      },
      "top": {
       "v": "236 mph",
       "src": [
-       "wp"
+       "wp",
+       "bpd",
+       "td18"
       ],
       "note": "380 km/h"
      },
@@ -67,7 +71,15 @@
      "what_src": [
       "wp"
      ],
-     "years": "2019–2021"
+     "years": "2019–2021",
+     "price": {
+      "v": "$5.8 million",
+      "src": [
+       "td18",
+       "bpd"
+      ],
+      "note": "The Drive's figure at the 2018 reveal; Bugatti states 5 million euros net of tax"
+     }
     }
    ]
   }
@@ -92,7 +104,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Rear driveshaft recall (2020)",
+     "kind": "Recall",
+     "rx": "",
+     "x": "Bugatti recalled certain 2020 Divo and Chiron cars because the rear left driveshaft could break, which could let parts come off the car (NHTSA campaign 20V731000).",
+     "fix": "Dealers replaced the rear left driveshaft free of charge.",
+     "src": [
+      "nhv"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -118,6 +141,21 @@
    "t": "Wikipedia: Bugatti Divo",
    "u": "https://en.wikipedia.org/wiki/Bugatti_Divo",
    "k": "Wikipedia"
+  },
+  "bpd": {
+   "t": "Bugatti newsroom: Divo in the starting blocks (Apr 2020)",
+   "u": "https://newsroom.bugatti.com/press-releases/bugatti-divo-in-the-starting-blocks",
+   "k": "Bugatti"
+  },
+  "td18": {
+   "t": "The Drive: The 1,478-horsepower Bugatti Divo costs $5.8 million (Aug 2018)",
+   "u": "https://www.thedrive.com/news/23123/the-1478-horsepower-bugatti-divo-costs-5-8-million",
+   "k": "outlet"
+  },
+  "nhv": {
+   "t": "NHTSA recall 20V731000: Bugatti Divo and Chiron rear driveshaft",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=bugatti&model=divo&modelYear=2020",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-bugatti-divo",

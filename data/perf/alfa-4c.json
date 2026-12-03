@@ -81,7 +81,14 @@
       "w4c",
       "mi19",
       "z60"
-     ]
+     ],
+     "price": {
+      "v": "$55,195",
+      "src": [
+       "c15"
+      ],
+      "note": "2015 base coupe launch price, destination included"
+     }
     },
     {
      "id": "4c-spider",
@@ -130,7 +137,21 @@
      "what_src": [
       "mi19",
       "z60"
-     ]
+     ],
+     "price": {
+      "v": "$68,495",
+      "src": [
+       "kbb19"
+      ],
+      "note": "2019 starting MSRP per Kelley Blue Book; it does not say whether destination is included"
+     },
+     "weight": {
+      "v": "2,487 lb",
+      "src": [
+       "kbb19s"
+      ],
+      "note": "curb weight per Kelley Blue Book spec page"
+     }
     }
    ]
   }
@@ -222,6 +243,21 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "c15": {
+   "t": "Cars.com: 2015 Alfa Romeo 4C starts at $55,195",
+   "u": "https://www.cars.com/articles/2015-alfa-romeo-4c-starts-at-55195-1420663012792",
+   "k": "outlet"
+  },
+  "kbb19": {
+   "t": "Kelley Blue Book: 2019 Alfa Romeo 4C Spider (original MSRP and specs)",
+   "u": "https://www.kbb.com/alfa-romeo/4c-spider/2019",
+   "k": "price guide"
+  },
+  "kbb19s": {
+   "t": "Kelley Blue Book: 2019 Alfa Romeo 4C Spider specs",
+   "u": "https://www.kbb.com/alfa-romeo/4c-spider/2019/specs/",
+   "k": "price guide"
   }
  },
  "yt_study": "car-alfa-4c",

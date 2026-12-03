@@ -24,7 +24,17 @@ PRAISE = {
 Y = lambda a, b: list(range(a, b + 1))
 BUYER = r'review|buy|problem|reliab|worth|owner|high.?mileage|long.?term|\d+k miles|years? later|should you|avoid|watch this|things to know|issues|honest'
 
-def study(sid):
+# 12-03: for the 'newcar-<slug>-g<n>' pulls used as aliases (see gens()): the title regex also caught the same name sold in other markets (India's Venue
+# is a different car: turbo / diesel / N Line / lakh prices; the Mirage ran as a Philippine / Mexican G4 too), so keep only videos whose title names a
+# model year the site has a page for and that are not clearly another market's car.
+NEWCAR_MARKET = re.compile(
+    r'india|telugu|hindi|tamil|malayalam|kannada|marathi|on-?road|ex-?showroom|\brs\.?\s?\d|\blakhs?\b|₹|n[ -]?line|sx\s?\(?o\)?|sxo|diesel|turbo|crdi|'
+    r'bangla|pakistan|philippin|\bph\b|\.ph\b|zigwheels|philkotse|autodeal|indonesia|thai|malaysia|australia|\buk\b|vietnam|mexic|south africa|\bnz\b|'
+    r'dubai|uae|saudi|kuwait|oman|qatar|gcc|sabse|\bvariants?\b|walkaround|mileage|kmpl|price list|\bhx\d|\bs\+|\bs plus\b|\bsx\b|\be\+|carwale|'
+    r'autocar india|carguide|price (&|and) features|quick look|first look|bs6|xuv|brezza|nexon|sonet|drive\.com\.au|carsguide|chasing cars|overdrive|'
+    r'\b(elite|active)\b|space ?star|autocosmos|soloautos|adn automotriz|bcar|giá|triệu', re.I)
+
+def study(sid, a=None, b=None):
     """data_perf.yt_study, tuned for a buyer: topics named by 3%+ of the videos (up to 4 each), and the 3 most-watched videos that are
     reviews, owner reports or problem / buyer guides (not builds, dynos or drag runs: a 500 hp turbo sleeper is no guide to a used Civic)."""
     import collections, glob
@@ -33,6 +43,9 @@ def study(sid):
     g = DP._words(); PR, TR, NP = g['PRAISE'], g['TROUBLE'], g['NOTPROB']
     trouble = {k: v for k, v in g['CAR'].items() if k not in g['NOT_PROBLEMS']}
     vids = [v for v in json.load(open(p, encoding='utf-8')) if not re.search(DP.EXC, v['title'], re.I) and not g['tuned'](v['title'], 400)]
+    if sid.startswith('newcar-') and a:
+        vids = [v for v in vids if not NEWCAR_MARKET.search(v['title'] + ' ' + (v.get('channel') or ''))
+                and any(str(y) in v['title'] or f"'{y % 100:02d}" in v['title'] for y in range(a, b + 1))]
     pc, tc, n = collections.Counter(), collections.Counter(), 0
     for v in vids:
         blob = v['title'] + ' . ' + DP._transcript(sid, v['id']); n += 1
@@ -73,6 +86,23 @@ def gens():
     os.chdir(SRC); from f150_gens import YEARS as F150; os.chdir(cwd)
     for sid, ys in F150.items():
         if os.path.exists(os.path.join(SRC, sid, 'videos.json')): out.setdefault('ford-f-series', []).append((sid, int(ys[0]), int(ys[-1])))
+    # 12-03: models added by viewer requests (Mirage, Venue ...) were pulled as 'newcar-<slug>-g<n>' (queue3/newcar.json via gens_extra3.py): the SAME
+    # study (200 videos by title regex + the generation's years, captions read) as '<slug>-g<n>', only named differently. Use those when the model has
+    # no '<slug>-g<n>' pull, and only for the generations that overlap the years the site has pages for.
+    try:
+        import gens_extra3 as G3
+        yrs = {}
+        for fn in ('years.json', 'years_new.json'):
+            fp = os.path.join(HERE, 'data', fn)
+            if os.path.exists(fp):
+                for f in json.load(open(fp, encoding='utf-8')): yrs.setdefault(f['id'], set()).update(v['y'] for v in f['years'])
+        for fid in have:
+            if fid in out or fid in AG.T or ('newcar-' + fid) not in G3.ITEMS: continue
+            for n, a, b, nick in G3.ITEMS['newcar-' + fid][2]:
+                sid = f'newcar-{fid}-g{n}'
+                if os.path.exists(os.path.join(SRC, sid, 'videos.json')) and any(a <= y <= b for y in yrs.get(fid, ())):
+                    out.setdefault(fid, []).append((sid, max(a, min(yrs[fid])), min(b, max(yrs[fid]))))
+    except Exception as e: print('newcar alias studies skipped:', repr(e))
     return {k: sorted(set(v), key=lambda t: (t[1], t[2])) for k, v in out.items()}
 
 def main(only=()):
@@ -83,7 +113,7 @@ def main(only=()):
         if only and fid not in only: continue
         rows = []
         for sid, a, b in gs:
-            s = study(sid)
+            s = study(sid, a, b)
             if not s or not s['videos']: continue
             rows.append(dict(sid=sid, y0=a, y1=b, label=f'{a}–{b}' if a != b else str(a), **s))
         if rows: res[fid] = rows; print(fid, len(rows), 'generations', sum(r['videos'] for r in rows), 'videos', flush=True)

@@ -203,7 +203,8 @@
      "tq": {
       "v": 664,
       "src": [
-       "wp"
+       "wp",
+       "m1fs"
       ],
       "note": "lb-ft (900 Nm)"
      },
@@ -230,7 +231,14 @@
      "what": "Wikipedia lists 0-60 mph in 3.7 s. W12 is offered in Mulliner and Speed trims only.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$214,600",
+      "src": [
+       "m1fs"
+      ],
+      "note": "2020 W12 base price in Motor1's spec table; its article text says $216,400"
+     }
     },
     {
      "id": "fs3-v8",
@@ -329,7 +337,38 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Coil packs",
+     "kind": "Outlet report",
+     "rx": "coil|misfire|idle",
+     "x": "Faulty coil packs cause poor idling and misfires on the second-generation W12.",
+     "fix": "",
+     "src": [
+      "phfs2"
+     ]
+    },
+    {
+     "t": "Vacuum line leaks",
+     "kind": "Outlet report",
+     "rx": "vacuum",
+     "x": "The W12 can leak vacuum lines. Some dealers say the engine must come out, but specialists can replace them in the car.",
+     "fix": "Replace the lines with the engine in place.",
+     "src": [
+      "phfs2"
+     ]
+    },
+    {
+     "t": "Cooling and head gaskets",
+     "kind": "Outlet report",
+     "rx": "head gasket|overheat|coolant",
+     "x": "PistonHeads calls cooling critical on the W12 and says head-gasket failure is possible, so look for coolant residue.",
+     "fix": "",
+     "src": [
+      "phfs2"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -355,6 +394,21 @@
    "t": "Wikipedia: Bentley Flying Spur (2005)",
    "u": "https://en.wikipedia.org/wiki/Bentley_Flying_Spur_(2005)",
    "k": "Wikipedia"
+  },
+  "m1fs": {
+   "t": "Motor1: 2020 Bentley Flying Spur First Drive (Oct 2019)",
+   "u": "https://www.motor1.com/reviews/376572/bentley-flying-spur-first-drive-review/",
+   "k": "outlet"
+  },
+  "phfs2": {
+   "t": "PistonHeads: Bentley Flying Spur (2013-2019) buying guide",
+   "u": "https://pistonheads.com/news/ph-britishcars/bentley-flying-spur--ph-used-buying-guide/43236",
+   "k": "enthusiast outlet"
+  },
+  "phfs3": {
+   "t": "PistonHeads: Bentley Flying Spur (2019 on) buying guide",
+   "u": "https://www.pistonheads.com/news/ph-buying-guides/bentley-flying-spur-ph-used-buying-guide/48491",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-bentley-flying-spur",

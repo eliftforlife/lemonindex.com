@@ -47,7 +47,8 @@
      "top": {
       "v": "208 mph",
       "src": [
-       "wp"
+       "wp",
+       "ph"
       ],
       "note": "335 km/h"
      },
@@ -67,14 +68,22 @@
      "price": {
       "v": "£750,000",
       "src": [
-       "wp"
+       "wp",
+       "ph"
       ],
       "note": "listed; the final car sold at auction for £1,916,793"
      },
      "what": "McLaren claims 0-100 km/h in 2.8 seconds and a 9.9-second quarter mile. 500 were built.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 2.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "gtr",
@@ -137,7 +146,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Engine harness chafing recall",
+     "kind": "Recall",
+     "rx": "harness|wiring|stall",
+     "x": "NHTSA campaign 19V613000 covers 2018-2019 Sennas: the engine wiring harness can rub on a metal heat shield, and damaged wires could cut power or stall the engine.",
+     "fix": "Dealer reroutes the harness free.",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -163,6 +183,21 @@
    "t": "Wikipedia: McLaren Senna",
    "u": "https://en.wikipedia.org/wiki/McLaren_Senna",
    "k": "Wikipedia"
+  },
+  "ph": {
+   "t": "PistonHeads: McLaren Senna used buying guide (Feb 2023)",
+   "u": "https://www.pistonheads.com/news/ph-buying-guides/mclaren-senna--ph-used-buying-guide/46886",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: McLaren Senna 0-60 runs by magazine (Car and Driver, Road & Track, MotorTrend)",
+   "u": "https://www.0-60specs.com/mclaren/senna-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "nhtsa": {
+   "t": "NHTSA recall records: McLaren Senna, campaigns 19V613000 and 20V231000",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mclaren&model=senna&modelYear=2019",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-mclaren-senna",

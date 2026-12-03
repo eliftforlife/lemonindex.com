@@ -46,7 +46,7 @@ def _op_box(fid, y=None):
             f'<div class="opn-row"><label><input type="checkbox" name="anon" checked> Post as Anonymous</label><span class="opn-name" hidden><input type="text" name="name" maxlength="30" autocomplete="nickname" placeholder="Your name (shown)" aria-label="Your name"></span></div>'
             f'<input class="opn-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
             f'<div class="opn-ts"></div><p class="opn-rules">One opinion per car, up to 10 a day. Each one is checked automatically before it shows: no links, phone numbers, personal details or swearing.</p>'
-            f'<button class="btn" type="submit">Post opinion</button></form><p class="opn-msg" hidden aria-live="polite"></p></div></section><script src="/assets/opinions.js?v=1202h" defer></script>')
+            f'<button class="btn" type="submit">Post opinion</button></form><p class="opn-msg" hidden aria-live="polite"></p></div></section><script src="/assets/opinions.js?v=1203a" defer></script>')
 def OP_HOOK(path, body):
     m = re.fullmatch(r'/cars/(.+?)/(?:(\d{4})/)?', path)
     if not m or m.group(1) not in FY: return body

@@ -144,7 +144,14 @@
      "what": "Launch of the 6.4. Maker claims a mid-13-second quarter mile and a 5,000 lb tow rating.",
      "what_src": [
       "s12"
-     ]
+     ],
+     "weight": {
+      "v": "5,150 lb",
+      "src": [
+       "kb12"
+      ],
+      "note": ""
+     }
     },
     {
      "id": "wk2-srt",
@@ -184,7 +191,21 @@
      "what_src": [
       "wpwk2",
       "z60"
-     ]
+     ],
+     "weight": {
+      "v": "5,150 lb",
+      "src": [
+       "cc14j"
+      ],
+      "note": "base curb weight"
+     },
+     "price": {
+      "v": "$64,380",
+      "src": [
+       "cc14j"
+      ],
+      "note": "2014 starting MSRP"
+     }
     }
    ]
   }
@@ -327,6 +348,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "kb12": {
+   "t": "Kelley Blue Book: 2012 Jeep Grand Cherokee specs",
+   "u": "https://www.kbb.com/jeep/grand-cherokee/2012/specs",
+   "k": "outlet"
+  },
+  "cc14j": {
+   "t": "Cars.com: 2014 Jeep Grand Cherokee SRT8 specs",
+   "u": "https://www.cars.com/research/jeep-grand_cherokee-2014/specs/357395/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-grand-cherokee-srt",

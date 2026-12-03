@@ -54,20 +54,36 @@
      "z60": {
       "claim": 1.74,
       "csrc": [
-       "wp"
+       "rim"
       ]
      },
      "weight": {
       "v": "5,100 lb",
       "src": [
-       "wp"
+       "wp",
+       "rim"
       ],
       "note": "2,300 kg curb"
      },
      "what": "Record runs on Wikipedia: 0-100 km/h in 1.82 s and a quarter mile in 8.25 s (May 2023); Nurburgring lap of 7:05.298 for an EV (August 2023).",
      "what_src": [
       "wp"
-     ]
+     ],
+     "trans": {
+      "v": "Single-speed, four motors, all-wheel drive",
+      "src": [
+       "m1",
+       "rim"
+      ],
+      "note": "each motor has its own inverter and gearbox"
+     },
+     "price": {
+      "v": "$2,400,000",
+      "src": [
+       "m1"
+      ],
+      "note": "base price in Motor1's 2023 spec table; Rimac's own page lists no price"
+     }
     },
     {
      "id": "nevera-r",
@@ -136,7 +152,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Low-voltage cable recall",
+     "kind": "Recall",
+     "rx": "",
+     "x": "NHTSA campaign 24V783000 covers 2023-2024 Neveras: the C19 low-voltage cable may not be fastened properly, which could short and overheat. Owners were told not to drive until it was inspected.",
+     "fix": "Dealer inspects and repairs the cable free.",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -162,6 +189,21 @@
    "t": "Wikipedia: Rimac Nevera",
    "u": "https://en.wikipedia.org/wiki/Rimac_Nevera",
    "k": "Wikipedia"
+  },
+  "rim": {
+   "t": "Rimac Automobili: Nevera specifications",
+   "u": "https://www.rimac-automobili.com/nevera/",
+   "k": "Rimac"
+  },
+  "m1": {
+   "t": "Motor1: 2023 Rimac Nevera first drive",
+   "u": "https://www.motor1.com/reviews/607072/2023-rimac-nevera-first-drive/",
+   "k": "outlet"
+  },
+  "nhtsa": {
+   "t": "NHTSA recall records: Rimac Nevera, campaign 24V783000 (Oct 2024)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=rimac&model=nevera&modelYear=2023",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-rimac-nevera",

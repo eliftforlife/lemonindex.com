@@ -37,6 +37,26 @@ HOW = ('<p>Labor hours and parts prices are AI estimates (written by Claude for 
        'Where this generation&#39;s owner bills are strong (or far from the estimate), what owners paid is the main number: those are mostly dealer bills '
        'that owners named in complaints to NHTSA, so they often run higher than an independent shop. Not a quote: prices vary by shop, region, parts and miles.</p>')
 
+_UNPRICED = re.compile(r'<li class="rst-x">.*?</li>', re.S)
+_MORE = re.compile(r'(<ul class="rst-list[^"]*">((?:(?!</ul>).)*)</ul>)?(\s*)<details class="rst-more"><summary>All (\d+) repairs</summary><ul class="rst-list">((?:(?!</ul>).)*)</ul></details>', re.S)
+def strip_unpriced(doc):
+    """12-03 (AdSense re-review, fix 2): the finished page shows no "Not enough data yet — tell us what you paid" rows. Rows without a number
+    are dropped (rd1201.py has already turned the ones with owner bills into real rows), the "All N repairs" fold counts what is left, and an
+    empty fold or list goes. The collapsed "What did you pay?" box (price_box) stays as the one way to send a price. Run by page() last."""
+    if 'class="rst-x"' not in doc: return doc
+    doc = _UNPRICED.sub('', doc)
+    def more(m):
+        top = (m.group(2) or '').count('<li'); rest = m.group(5).count('<li')
+        fold = f'<details class="rst-more"><summary>All {top + rest} repairs</summary><ul class="rst-list">{m.group(5)}</ul></details>' if rest else ''
+        return (m.group(1) or '') + m.group(3) + fold
+    doc = _MORE.sub(more, doc)
+    doc = re.sub(r'<ul class="rst-list[^"]*">\s*</ul>', '', doc)
+    k = doc.find('id="estimates"')   # the year page's "Repairs & costs" card says how many estimates it holds: count the rows left
+    if k >= 0:
+        n = sum(u.count('<li') for u in re.findall(r'<ul class="rst-list[^"]*">(.*?)</ul>', doc[k:doc.find('</section>', k)], re.S))
+        doc = re.sub(r'(id="p-repairs".{0,800}?<small>[^<]*?)\d+ estimates</small>', lambda m: m.group(1) + f'{n} estimates</small>', doc, count=1, flags=re.S)
+    return doc
+
 def money(v):
     v = max(0, v); v = round(v / 10) * 10 if v < 1000 else round(v / 50) * 50
     return f'${v:,.0f}'

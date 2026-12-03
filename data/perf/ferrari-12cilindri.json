@@ -33,14 +33,16 @@
      "hp": {
       "v": 819,
       "src": [
-       "wp"
+       "wp",
+       "m1rev"
       ],
       "note": "830 PS at 9,250 rpm"
      },
      "tq": {
       "v": 500,
       "src": [
-       "wp"
+       "wp",
+       "m1rev"
       ],
       "note": "lb-ft (678 Nm) at 7,250 rpm"
      },
@@ -54,7 +56,8 @@
      "trans": {
       "v": "8-speed dual-clutch",
       "src": [
-       "wp"
+       "wp",
+       "m1rev"
       ],
       "note": "Magna 8DCL900"
      },
@@ -68,7 +71,14 @@
      "what": "Ferrari's front-engine V12 coupe, unveiled in May 2024. Ferrari claims 0-100 km/h in 2.9 seconds. A limited Manuale run of 1,499 cars adds a simulated six-speed manual mode.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$472,000",
+      "src": [
+       "kbb12"
+      ],
+      "note": "2025 coupe starting MSRP per KBB"
+     }
     }
    ]
   }
@@ -126,6 +136,16 @@
    "t": "Wikipedia: Ferrari 12Cilindri",
    "u": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
    "k": "Wikipedia"
+  },
+  "kbb12": {
+   "t": "Kelley Blue Book: 2025 Ferrari 12Cilindri",
+   "u": "https://www.kbb.com/ferrari/12cilindri/",
+   "k": "outlet"
+  },
+  "m1rev": {
+   "t": "Motor1: Ferrari 12Cilindri revealed (May 2024)",
+   "u": "https://www.motor1.com/news/718268/ferrari-12cilindri/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-ferrari-12cilindri",

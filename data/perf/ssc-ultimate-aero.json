@@ -45,7 +45,8 @@
      "top": {
       "v": "256 mph",
       "src": [
-       "wp"
+       "wp",
+       "ssc"
       ],
       "note": "412.28 km/h, Guinness-recognized record run, September 2007"
      },
@@ -190,7 +191,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Rough build quality and hard controls (one tested car)",
+     "kind": "Outlet report",
+     "rx": "",
+     "x": "PistonHeads' road test of a TT found uneven panel gaps, very heavy brake pedal pressure, a clutch that either launches hard or stalls, and no real steering assistance. This is one car, not a fleet pattern.",
+     "fix": "",
+     "src": [
+      "ph"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -216,6 +228,16 @@
    "t": "Wikipedia: SSC Ultimate Aero",
    "u": "https://en.wikipedia.org/wiki/SSC_Ultimate_Aero",
    "k": "Wikipedia"
+  },
+  "ph": {
+   "t": "PistonHeads: SSC Ultimate Aero TT road test",
+   "u": "https://www.pistonheads.com/news/road-tests/ssc-ultimate-aero-tt/16487",
+   "k": "outlet"
+  },
+  "ssc": {
+   "t": "SSC North America: company history (256.14 mph record, Sep 2007)",
+   "u": "https://www.sscnorthamerica.com/",
+   "k": "SSC"
   }
  },
  "yt_study": "car-ssc-ultimate-aero",

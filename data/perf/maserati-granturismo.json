@@ -60,7 +60,21 @@
      "what": "Original 4.2-liter car; the page gives 0-100 km/h as 5.2 seconds.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 4.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     },
+     "hp": {
+      "v": 405,
+      "src": [
+       "c09"
+      ],
+      "note": "US rating, 4.2-liter V8"
+     }
     },
     {
      "id": "gts",
@@ -90,7 +104,21 @@
      "what": "4.7-liter V8; 0-100 km/h in 4.9 seconds per the page.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 4.5,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     },
+     "hp": {
+      "v": 433,
+      "src": [
+       "c09"
+      ],
+      "note": "US rating, 4.7-liter V8"
+     }
     },
     {
      "id": "mcs",
@@ -121,7 +149,20 @@
      "what": "Lighter track-leaning version, 110 kg lighter than the GranTurismo; 0-100 km/h in 4.5 seconds per the page.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "claim": 4.6,
+      "csrc": [
+       "ma12"
+      ]
+     },
+     "hp": {
+      "v": 444,
+      "src": [
+       "ma12"
+      ],
+      "note": "US-spec GranTurismo MC figure, which the article says the MC Stradale shares"
+     }
     }
    ]
   },
@@ -170,7 +211,14 @@
      "what": "Base Nettuno V6; 0-100 km/h in 3.9 seconds per the page.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$174,000",
+      "src": [
+       "m123"
+      ],
+      "note": "2024 launch price, destination not stated"
+     }
     },
     {
      "id": "trofeo",
@@ -207,7 +255,21 @@
      "what": "Top V6; 0-100 km/h in 3.5 seconds per the page.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     },
+     "price": {
+      "v": "$205,000",
+      "src": [
+       "m123"
+      ],
+      "note": "2024 launch price, destination not stated"
+     }
     },
     {
      "id": "folgore",
@@ -237,7 +299,14 @@
      "what": "Electric version with a 92.5 kWh battery; 0-100 km/h in 2.7 seconds per the page.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "hp": {
+      "v": 750,
+      "src": [
+       "m123"
+      ],
+      "note": "three electric motors"
+     }
     }
    ]
   }
@@ -269,7 +338,41 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Valve-cover and front-cover oil leaks",
+     "kind": "Outlet report",
+     "rx": "oil leak|leaking oil|valve cover",
+     "x": "Evo says oil seepage is common on these V8s, usually from aged valve-cover gaskets, and that the front covers can also fail with age. PistonHeads says it is milder than on the older 4200 but worth checking around the front covers.",
+     "fix": "Replace the gaskets; PistonHeads quotes about half a day of labour.",
+     "src": [
+      "evo",
+      "ph"
+     ]
+    },
+    {
+     "t": "Faulty cam variators on early cars",
+     "kind": "Outlet report",
+     "rx": "variator|camshaft",
+     "x": "Some early cars shipped with faulty camshaft variators. Evo advises checking that all recalls were done.",
+     "fix": "Maserati revised the part; PistonHeads quotes about 300 pounds per variator.",
+     "src": [
+      "evo",
+      "ph"
+     ]
+    },
+    {
+     "t": "Early clutch wear on the MC Shift gearbox",
+     "kind": "Outlet report",
+     "rx": "clutch|MC shift|cambiocorsa",
+     "x": "The robotised manual wears its clutch faster than a normal manual, especially in slow traffic. The ZF automatic is called very robust by Evo.",
+     "fix": "Clutch replacement; PistonHeads puts the part near 1,100 pounds plus fitting.",
+     "src": [
+      "evo",
+      "ph"
+     ]
+    }
+   ]
   },
   "nettuno": {
    "name": "Maserati Nettuno 3.0L V6",
@@ -323,6 +426,36 @@
    "t": "Wikipedia: Maserati GranTurismo",
    "u": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Maserati GranTurismo 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/maserati/granturismo-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "ma12": {
+   "t": "Motor Authority: 2012 Maserati GranTurismo MC priced from $143,400",
+   "u": "https://www.motorauthority.com/news/1063892_2012-maserati-granturismo-mc-priced-from-143400",
+   "k": "outlet"
+  },
+  "m123": {
+   "t": "Motor1: 2024 Maserati GranTurismo US pricing revealed, starts at $174K (Feb 2023)",
+   "u": "https://www.motor1.com/news/652085/2024-maserati-granturismo-pricing-revealed/",
+   "k": "outlet"
+  },
+  "c09": {
+   "t": "Cars.com: 2009 Maserati GranTurismo, what is new",
+   "u": "https://www.cars.com/articles/2009-maserati-granturismo-whats-new-1420685563548",
+   "k": "outlet"
+  },
+  "evo": {
+   "t": "evo: Maserati GranTurismo buying guide",
+   "u": "https://evo.co.uk/maserati/granturismo/6233/maserati-granturismo-buying-guide",
+   "k": "outlet"
+  },
+  "ph": {
+   "t": "PistonHeads: Maserati GranTurismo buying guide, powertrain",
+   "u": "https://pistonheads.com/news/ph-buying-guide-contents/maserati-granturismo-buying-guide-powertrain/34661",
+   "k": "outlet"
   }
  },
  "yt_study": "car-maserati-granturismo",

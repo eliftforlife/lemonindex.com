@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "nhtsa": {
   "by_year": {
    "2000": 2,
@@ -10,7 +10,26 @@
   "gens": {
    "f360": {
     "n": 5,
-    "issues": {},
+    "issues": {
+     "Cracked exhaust manifolds": {
+      "n": 0,
+      "ex": []
+     },
+     "Camshaft variators on early cars": {
+      "n": 0,
+      "ex": []
+     },
+     "F1 actuators and clutch life": {
+      "n": 1,
+      "ex": [
+       "10482648"
+      ]
+     },
+     "Starter ring gear screws": {
+      "n": 0,
+      "ex": []
+     }
+    },
     "parts": [
      [
       "Engine",
@@ -25,11 +44,11 @@
       1
      ],
      [
-      "Structure",
+      "Fuel/propulsion system",
       1
      ],
      [
-      "Fuel/propulsion system",
+      "Structure",
       1
      ]
     ]
@@ -49,11 +68,11 @@
     1
    ],
    [
-    "Structure",
+    "Fuel/propulsion system",
     1
    ],
    [
-    "Fuel/propulsion system",
+    "Structure",
     1
    ]
   ]

@@ -124,7 +124,7 @@ for b, (rk, li) in brank.items():
 <div class="ph-v bn5-v">{_bimg}</div>
 <div class="mh-score">{_mh_gauge(li, cls if cls != 'mid' else '', f'{b} Lemon Index {li}; 100 is the average car')}</div>
 <p class="bn5-vd {cls}"><b>{word}.</b> {E(b)} models in our 2010–2022 study{"" if plain(li).lower() in word.lower() else ": " + E(plain(li))}.<br>
-<span class="ybw">Best <a class="good" href="{car_href(best["id"]) or "/brands/"}">{E(best["name"])}</a>{f' · Worst <a class="bad" href="{car_href(worst["id"]) or "/brands/"}">{E(worst["name"])}</a>' if worst is not best else ''}</span></p></section>
+<span class="ybw">Best <a class="good" href="{car_href(best["id"]) or "/brands/"}">{E(best["name"])}</a>{f' · Worst <a class="bad" href="{car_href(worst["id"]) or "/brands/"}">{E(worst["name"])}</a>' if worst is not best else ''}</span></p>{CLAIM_BRAND(b) if 'CLAIM_BRAND' in globals() else ''}</section>
 {warranty_html(b)}
 {_brand_lists(b, ms, co, soon, live, later, moto, _STUDY)}
 {_best_tiles(b, ms)}
@@ -180,7 +180,7 @@ _morehtml = (f'<section class="bn4-more"><h2>Every other brand. <span class="h2s
 page('/brands/', 'Most Reliable Car Brands, Ranked by Owner Complaints | The Lemon Index',
      f'All {len(cards)} car brands ranked by NHTSA owner complaints per car sold, best to worst, plus what Ford, GM and Tesla report spending on warranty repairs per vehicle.',
      f'''<div class="pg">{phero('Brands', 'Every brand, ranked.', 'Owner complaints per car sold, best to worst. 100 is the average car.')}
-<section><div class="mbs"><div class="mb"><div class="mg">{"".join(cards)}</div></div></div><p class="yc-cap" style="text-align:center">Car images: AI-generated illustrations{ai_note("cars on this page")}</p></section>
+<section><div class="mbs"><div class="mb"><div class="mg">{"".join(cards)}</div></div></div>{CLAIM_BRAND('Tesla') if 'CLAIM_BRAND' in globals() else ''}<p class="yc-cap" style="text-align:center">Car images: AI-generated illustrations{ai_note("cars on this page")}</p></section>
 {_morehtml}
 <section class="bwar"><p class="te">What automakers tell investors</p><h2>Warranty costs are rising. <span class="h2s">Warranty and recall costs booked per vehicle sold, from each company&#39;s 10-K.</span></h2><div class="wts">{wtile}</div>
 <p class="yc-cap">Ford&#39;s rose from $1,675 a vehicle in 2023 to $2,042 in 2025. GM&#39;s from $1,259 to $2,190. Open a brand for the details.</p></section>

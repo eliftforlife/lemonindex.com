@@ -33,21 +33,24 @@
      "hp": {
       "v": 623,
       "src": [
-       "wp"
+       "wp",
+       "evo14"
       ],
       "note": "632 PS at 5,600 rpm"
      },
      "tq": {
       "v": 590,
       "src": [
-       "wp"
+       "wp",
+       "evo14"
       ],
       "note": "lb-ft at 1,500–5,500 rpm (800 Nm)"
      },
      "top": {
       "v": "155 mph",
       "src": [
-       "wp"
+       "wp",
+       "evo14"
       ],
       "note": "electronically limited (250 km/h)"
      },
@@ -60,9 +63,17 @@
      "weight": {
       "v": "5,379 lb",
       "src": [
-       "wp"
+       "wp",
+       "c14"
       ],
       "note": "2,440 kg kerb weight"
+     },
+     "price": {
+      "v": "$288,600",
+      "src": [
+       "c14"
+      ],
+      "note": "2014 base price as stated by Cars.com, including destination and gas-guzzler tax"
      }
     },
     {
@@ -150,6 +161,16 @@
    "t": "Wikipedia: Rolls-Royce Wraith (2013)",
    "u": "https://en.wikipedia.org/wiki/Rolls-Royce_Wraith_(2013)",
    "k": "Wikipedia"
+  },
+  "c14": {
+   "t": "Cars.com: 2014 Rolls-Royce Wraith first drive",
+   "u": "https://www.cars.com/articles/2014-rolls-royce-wraith-first-drive-1420663045414/",
+   "k": "outlet"
+  },
+  "evo14": {
+   "t": "evo: Rolls-Royce Wraith review and specs",
+   "u": "https://www.evo.co.uk/rolls-royce/wraith/15102/rolls-royce-wraith-review-price-and-specs",
+   "k": "outlet"
   }
  },
  "yt_study": "car-rolls-wraith",

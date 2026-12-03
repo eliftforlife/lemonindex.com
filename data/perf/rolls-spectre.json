@@ -54,7 +54,25 @@
      "what_src": [
       "wp"
      ],
-     "years": ""
+     "years": "",
+     "z60": {
+      "v": 3.7,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.4,
+      "csrc": [
+       "ag24"
+      ]
+     },
+     "price": {
+      "v": "$420,000",
+      "src": [
+       "ag24"
+      ],
+      "note": "2024 starting price listed by AutoGuide, before delivery and options"
+     }
     },
     {
      "id": "spectre-bb",
@@ -73,7 +91,14 @@
       ],
       "note": "lb-ft (1,075 Nm)"
      },
-     "years": ""
+     "years": "",
+     "z60": {
+      "v": 3.6,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "spectre-s2",
@@ -147,7 +172,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Front motor ground cable",
+     "kind": "Recall",
+     "rx": "",
+     "x": "A 2024 recall (NHTSA 24V039000) covered the ground cable between the front electric motor and the chassis, which could carry adhesive residue and raise electrical resistance.",
+     "fix": "Dealer fixes the cable connection.",
+     "src": [
+      "nhsp"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -173,6 +209,21 @@
    "t": "Wikipedia: Rolls-Royce Spectre",
    "u": "https://en.wikipedia.org/wiki/Rolls-Royce_Spectre",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Rolls-Royce Spectre 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/rolls-royce/spectre-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "ag24": {
+   "t": "AutoGuide: 2024 Rolls-Royce Spectre first drive review",
+   "u": "https://AutoGuide.com/auto/manufacturers/rolls-royce/2024-rolls-royce-spectre-review-first-drive-44607808",
+   "k": "outlet"
+  },
+  "nhsp": {
+   "t": "NHTSA recall 24V039000: 2024 Spectre ground connection cable",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ROLLS-ROYCE&model=SPECTRE&modelYear=2024",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-rolls-spectre",

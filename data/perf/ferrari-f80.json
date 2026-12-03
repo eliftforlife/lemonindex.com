@@ -40,28 +40,49 @@
      "top": {
       "v": "217 mph",
       "src": [
-       "wp"
+       "wp",
+       "cx",
+       "m1es"
       ],
-      "note": "350 km/h"
+      "note": "350 km/h, limited; Ferrari quotes 0-200 km/h in 5.75 seconds"
      },
      "trans": {
       "v": "8-speed dual-clutch, all-wheel drive",
       "src": [
-       "wp"
+       "wp",
+       "cx",
+       "m1es"
       ],
       "note": "Magna 8DCL900"
      },
      "weight": {
       "v": "3,362 lb",
       "src": [
-       "wp"
+       "wp",
+       "cx",
+       "m1es"
       ],
-      "note": "1,525 kg, listed as dry"
+      "note": "1,525 kg, listed as dry (Ferrari figure as reported by CarExpert)"
      },
      "what": "Ferrari's hybrid halo car, revealed 17 October 2024. Wikipedia lists 0-100 km/h in 2.15 seconds and a 1:15.30 Fiorano lap, the fastest for a road-legal Ferrari there.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "tq": {
+      "v": 626,
+      "src": [
+       "wd",
+       "cx"
+      ],
+      "note": "lb-ft (849 Nm) from the V6 alone at 5,550 rpm; CarExpert lists the combined system at 1,100 Nm or more"
+     },
+     "price": {
+      "v": "$3.9 million",
+      "src": [
+       "wd"
+      ],
+      "note": "Wards Auto's figure, not a Ferrari statement; Motor1 reports a 3.6 million euro Italian price including taxes"
+     }
     }
    ]
   }
@@ -119,6 +140,21 @@
    "t": "Wikipedia: Ferrari F80",
    "u": "https://en.wikipedia.org/wiki/Ferrari_F80",
    "k": "Wikipedia"
+  },
+  "cx": {
+   "t": "CarExpert: Ferrari F80, 1200hp V6 hybrid technical details explained (Oct 2024)",
+   "u": "https://www.carexpert.com.au/car-news/ferrari-f80-1200hp-v6-hybrid-technical-details-explained",
+   "k": "outlet"
+  },
+  "m1es": {
+   "t": "Motor1 Spain: Ferrari F80, 1,200 hp and 3.6 million euros (Oct 2024)",
+   "u": "https://es.motor1.com/news/737732/ferrari-f80-1200cv-phev-precio/",
+   "k": "outlet"
+  },
+  "wd": {
+   "t": "Wards Auto: Ferrari's latest flagship hypercar yours for $3.9M (Oct 2024)",
+   "u": "https://wardsauto.com/test-drives-new-vehicles/ferrari-s-latest-flagship-hypercar-yours-for-3-9m",
+   "k": "outlet"
   }
  },
  "yt_study": "car-ferrari-f80",

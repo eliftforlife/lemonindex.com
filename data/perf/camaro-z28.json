@@ -9,7 +9,9 @@
  "h1": "Chevrolet Camaro Z/28: performance, engines and what owners say",
  "nhtsa": {
   "make": "CHEVROLET",
-  "models": ["CAMARO"],
+  "models": [
+   "CAMARO"
+  ],
   "note": "NHTSA files the Camaro Z28 and Z/28 under Camaro, so these counts are every Camaro of these years (the 2000-2002 cars include SS and V6 models; the 2014-2015 cars include every 1LE, SS and ZL1)."
  },
  "topics_extra": {
@@ -34,14 +36,55 @@
      "id": "z28-02",
      "name": "Z28 (2001–2002 spec)",
      "years": "2001–2002",
-     "hp": {"v": 310, "src": ["c02"], "note": "at 5,200 rpm; 2001 added the LS6 intake manifold"},
-     "tq": {"v": 340, "src": ["c02"], "note": "lb-ft at 4,000 rpm"},
-     "z60": {"v": 5.2, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": [], "note": "2001 Z28 convertible"},
-     "trans": {"v": "6-speed manual or 4-speed automatic, rear-drive", "src": ["c02"], "note": ""},
-     "weight": {"v": "3,524 lb", "src": ["c02"], "note": "2002 Z28 coupe"},
-     "price": {"v": "$22,830", "src": ["c02"], "note": "2002 Z28 coupe, base MSRP"},
+     "hp": {
+      "v": 310,
+      "src": [
+       "c02"
+      ],
+      "note": "at 5,200 rpm; 2001 added the LS6 intake manifold"
+     },
+     "tq": {
+      "v": 340,
+      "src": [
+       "c02"
+      ],
+      "note": "lb-ft at 4,000 rpm"
+     },
+     "z60": {
+      "v": 5.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": [],
+      "note": "2001 Z28 convertible"
+     },
+     "trans": {
+      "v": "6-speed manual or 4-speed automatic, rear-drive",
+      "src": [
+       "c02"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,524 lb",
+      "src": [
+       "c02"
+      ],
+      "note": "2002 Z28 coupe"
+     },
+     "price": {
+      "v": "$22,830",
+      "src": [
+       "c02"
+      ],
+      "note": "2002 Z28 coupe, base MSRP"
+     },
      "what": "2001 gave the Z28 the LS6 intake manifold (310 hp) and an LS6 clutch on manual cars. 2002 was the last year; the final fourth-generation car was built on August 27, 2002.",
-     "what_src": ["w4g"]
+     "what_src": [
+      "w4g"
+     ]
     }
    ]
   },
@@ -60,13 +103,55 @@
      "name": "Z/28",
      "years": "2014–2015",
      "star": true,
-     "hp": {"v": 505, "src": ["cg14"], "note": "SAE-certified"},
-     "tq": {"v": 481, "src": ["cg14"], "note": "lb-ft, SAE-certified"},
-     "z60": {"v": 4.0, "who": "Motor Trend", "src": ["z60"], "claim": null, "csrc": [], "note": "Car and Driver recorded 4.4 s"},
-     "trans": {"v": "6-speed close-ratio manual, rear-drive", "src": ["cg14"], "note": "Torsen limited-slip differential; no automatic offered"},
-     "price": {"v": "$75,000", "src": ["cg14"], "note": "2014, includes $995 destination"},
+     "hp": {
+      "v": 505,
+      "src": [
+       "cg14"
+      ],
+      "note": "SAE-certified"
+     },
+     "tq": {
+      "v": 481,
+      "src": [
+       "cg14"
+      ],
+      "note": "lb-ft, SAE-certified"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": [],
+      "note": "Car and Driver recorded 4.4 s"
+     },
+     "trans": {
+      "v": "6-speed close-ratio manual, rear-drive",
+      "src": [
+       "cg14"
+      ],
+      "note": "Torsen limited-slip differential; no automatic offered"
+     },
+     "price": {
+      "v": "$75,000",
+      "src": [
+       "cg14"
+      ],
+      "note": "2014, includes $995 destination"
+     },
      "what": "Brembo carbon-ceramic rotors, 19-inch forged wheels with 305/30 Pirelli Trofeo R fronts, four-way adjustable dampers, Recaro seats, and weight cuts such as no standard A/C and a lighter rear seat.",
-     "what_src": ["cg14"]
+     "what_src": [
+      "cg14"
+     ],
+     "weight": {
+      "v": "3,820 lb",
+      "src": [
+       "cc14"
+      ],
+      "note": "base curb weight"
+     }
     }
    ]
   }
@@ -77,11 +162,32 @@
    "what": "5.7-liter V-8, naturally aspirated, pushrod",
    "study": "gm-ls-gen3",
    "page": "/engines/gm-ls-gen3/",
-   "yt": ["scy", "gm-ls-gen3"],
+   "yt": [
+    "scy",
+    "gm-ls-gen3"
+   ],
    "facts": [
-    ["Output", "310 hp / 340 lb-ft in the 2002 Z28", ["c02"]],
-    ["Displacement", "5.7 L (346 cu in)", ["c02"]],
-    ["2001 change", "LS6 intake manifold raised Z28 output to 310 hp", ["w4g"]]
+    [
+     "Output",
+     "310 hp / 340 lb-ft in the 2002 Z28",
+     [
+      "c02"
+     ]
+    ],
+    [
+     "Displacement",
+     "5.7 L (346 cu in)",
+     [
+      "c02"
+     ]
+    ],
+    [
+     "2001 change",
+     "LS6 intake manifold raised Z28 output to 310 hp",
+     [
+      "w4g"
+     ]
+    ]
    ],
    "issues": []
   },
@@ -90,11 +196,32 @@
    "what": "7.0-liter V-8, naturally aspirated, pushrod, dry-sump",
    "study": "gm-ls7",
    "page": "/engines/gm-ls7/",
-   "yt": ["scy", "gm-ls7"],
+   "yt": [
+    "scy",
+    "gm-ls7"
+   ],
    "facts": [
-    ["Output", "505 hp / 481 lb-ft in the Z/28", ["cg14"]],
-    ["Build", "Dry-sump oiling; hand-built at GM's Bowling Green Performance Build Center", ["cg14"]],
-    ["Brakes", "394 mm front and 390 mm rear carbon-ceramic Brembo rotors", ["cg14"]]
+    [
+     "Output",
+     "505 hp / 481 lb-ft in the Z/28",
+     [
+      "cg14"
+     ]
+    ],
+    [
+     "Build",
+     "Dry-sump oiling; hand-built at GM's Bowling Green Performance Build Center",
+     [
+      "cg14"
+     ]
+    ],
+    [
+     "Brakes",
+     "394 mm front and 390 mm rear carbon-ceramic Brembo rotors",
+     [
+      "cg14"
+     ]
+    ]
    ],
    "issues": [
     {
@@ -103,7 +230,9 @@
      "rx": "ignition (key|switch)|key (turn|shut|slip)|knee|(engine|car) (shut|turn)s? off",
      "x": "NHTSA recall 14V-346 covers 2010-2014 Camaros built from December 2008 to May 23, 2014: a driver's knee can knock the flip key out of the run position, shutting the engine off and cutting power steering and brake assist. A follow-up recall, 19E-064, covers replacement keys sold for 2010-2015 cars.",
      "fix": "Dealer swaps the key for a flat-blade design and gives new key rings for free (NHTSA 14V-346). Check your VIN at nhtsa.gov/recalls; NHTSA does not list the Z/28 separately.",
-     "src": ["r14"]
+     "src": [
+      "r14"
+     ]
     },
     {
      "t": "Steering fastener recall (2014)",
@@ -111,24 +240,67 @@
      "rx": "steering (separat|fasten|loose|column|rack)|loss of steering",
      "x": "NHTSA recall 14V-409 covers model year 2014 Camaros (and Impala, Regal, XTS): improperly torqued steering fasteners could let components separate and cause a loss of steering.",
      "fix": "Dealer checks and corrects the torque for free (NHTSA 14V-409). Check your VIN.",
-     "src": ["r14"]
+     "src": [
+      "r14"
+     ]
     }
    ]
   }
  },
  "compare": [
-  {"slug": "camaro-zl1", "name": "Chevrolet Camaro ZL1"},
-  {"slug": "camaro-ss", "name": "Chevrolet Camaro SS"},
-  {"slug": "shelby-gt350", "name": "Shelby GT350"},
-  {"slug": "mustang-gt", "name": "Ford Mustang GT"}
+  {
+   "slug": "camaro-zl1",
+   "name": "Chevrolet Camaro ZL1"
+  },
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  },
+  {
+   "slug": "shelby-gt350",
+   "name": "Shelby GT350"
+  },
+  {
+   "slug": "mustang-gt",
+   "name": "Ford Mustang GT"
+  }
  ],
  "sources": {
-  "cg14": {"t": "Consumer Guide: 2014 Chevrolet Camaro Z28 priced at $75,000 (GM release reprint: 505 hp, 481 lb-ft, brakes, tires)", "u": "https://blog.consumerguide.com/2014-chevrolet-camaro-z28-priced-75000/", "k": "outlet (GM release reprint)"},
-  "c02": {"t": "Cars.com: 2002 Chevrolet Camaro Z28 specs", "u": "https://www.cars.com/research/chevrolet-camaro-2002/specs/3605", "k": "outlet"},
-  "w4g": {"t": "Wikipedia: Chevrolet Camaro (fourth generation)", "u": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation)", "k": "Wikipedia (fallback)"},
-  "z60": {"t": "0-60specs.com: Camaro Z/28 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)", "u": "https://www.0-60specs.com/index.php/chevrolet/camaro-0-60-times", "k": "magazine tests, aggregated"},
-  "r14": {"t": "NHTSA recalls by vehicle: Chevrolet Camaro, 2014 (14V-346, 14V-409, 19E-064)", "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=camaro&modelYear=2014", "k": "NHTSA"},
-  "nhtsa": {"t": "NHTSA owner complaints and recalls", "u": "https://www.nhtsa.gov/recalls", "k": "NHTSA"}
+  "cg14": {
+   "t": "Consumer Guide: 2014 Chevrolet Camaro Z28 priced at $75,000 (GM release reprint: 505 hp, 481 lb-ft, brakes, tires)",
+   "u": "https://blog.consumerguide.com/2014-chevrolet-camaro-z28-priced-75000/",
+   "k": "outlet (GM release reprint)"
+  },
+  "c02": {
+   "t": "Cars.com: 2002 Chevrolet Camaro Z28 specs",
+   "u": "https://www.cars.com/research/chevrolet-camaro-2002/specs/3605",
+   "k": "outlet"
+  },
+  "w4g": {
+   "t": "Wikipedia: Chevrolet Camaro (fourth generation)",
+   "u": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Camaro Z/28 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/index.php/chevrolet/camaro-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r14": {
+   "t": "NHTSA recalls by vehicle: Chevrolet Camaro, 2014 (14V-346, 14V-409, 19E-064)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=camaro&modelYear=2014",
+   "k": "NHTSA"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  },
+  "cc14": {
+   "t": "Cars.com: 2014 Chevrolet Camaro specs",
+   "u": "https://www.cars.com/research/chevrolet-camaro-2014/specs/366047",
+   "k": "outlet"
+  }
  },
  "yt_study": "car-camaro-z28",
  "img": "/assets/ai-perf/camaro-z28.webp?v=1"

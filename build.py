@@ -185,6 +185,7 @@ WORST = [(star(c), c['li'], ', '.join(f'{p} {k}%' for p, k in c['issues'][:2])) 
 BRANDS = [(r['brand'] + ('*' if r['brand'] in ('Porsche', 'Tesla') else ''), int(r['lemon_index'])) for r in sorted(csv.DictReader(open('data/brand_rates.csv', encoding='utf-8')), key=lambda r: int(r['lemon_index']))]
 SEGMENTS = [(SEGN[k] + 's', ' · '.join(f"{c['name']} {c['li']}" for c in [c for c in CARS if c['seg'] == k][:3]), ' · '.join(f"{c['name']} {c['li']}" for c in [c for c in CARS if c['seg'] == k][::-1][:3])) for k in ('car', 'suv', 'truck', 'minivan')]
 TOP, BR = CARS[0], dict((b.rstrip('*'), v) for b, v in BRANDS)
+exec(open('claims_notes.py', encoding='utf-8').read())   # 12-03 viewer claims: one-line tap-to-open notes (Tesla, airbag-recall years, cracked windshields, FJ, Forester oil)
 # 11-12 dead links: brands_pages.py builds a page only for the scored brands with a ranked model; others (Buick, Volvo, Mini...) stay plain text
 _BRAND_PG = {b for b, m in PICK_ALL.items() if any(len(x) < 5 or x[4] != 'moto' for x in m)} - {'Pontiac'}   # 11-13 (nav #5): every make has a brand page now
 BRAND_A = lambda b: f'<a href="/brands/{b.lower().replace(" ", "-")}/">{E(b)}</a>' if b in _BRAND_PG else E(b)
@@ -382,7 +383,7 @@ def gh_header(path):
            ('best', 'Best & rankings', [('/best/', 'Best cars'), ('/rankings/', 'Every car ranked'), ('/compare/', 'Compare'), ('/best-gas-mileage/', 'Gas mileage'), ('/budget/', 'Cars for your budget')]),
            ('money', 'Money', [('/car-value/', "What's this car worth"), ('/car-loan-rates/', 'Loan rates'), ('/insurance/', 'Car insurance'), ('/budget/', 'Cars for your budget')]),   # 11-25 insurance
            ('research', 'Research', [('/studies/', 'Studies'), ('/stats/car-complaints/', 'Statistics'), ('/data/', 'Free data'), ('/method/', 'How it works')])]
-    mfoot = [('/vote/', 'Vote on what’s next'), ('/coming-soon/', 'Coming soon'), ('/support/', 'Support')]
+    mfoot = [('/vote/', 'Vote on what’s next'), ('/support/', 'Support')]   # 12-03 AdSense fix 2: no 'Coming soon' link in the menu (/coming-soon/ is noindex, linked from /support/)
     assert not set(lab) - {u for _, _, ls in grp for u, _ in ls} - {u for u, _ in mfoot}, 'gh menu groups miss a link'
     mchev = '<svg class="mn-cv" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>'
     mic = {   # flat Lucide icons, one per category (car, bike, shield-check, trophy, wallet, book-open)
@@ -399,10 +400,14 @@ def gh_header(path):
              + ''.join(f'<div class="mn-p" id="mn-{k}" data-c="{k}"><button type="button" class="mn-bk"><span aria-hidden="true">‹</span> Menu</button><p class="mn-h">{E(t)}</p>'
                        + ''.join(f'<a href="{GH_HREF.get(u, u)}"{mcur(u)}><span>{E(l)}</span>{mchev}</a>' for u, l in ls) + '</div>' for k, t, ls in grp)
              + '</div><div class="mn-f"><button type="button" class="supl mn-don"><span aria-hidden="true">♡</span> Donate</button>' + ''.join(f'<a href="{u}"{cur(u)}>{E(l)}</a>' for u, l in mfoot) + '</div>')
-    return (f'<header class="gh wide"><div class="gh-in"><a class="gh-brand" href="/"><img src="/assets/icon-64.png" alt="" width="24" height="24">The Lemon Index</a>'
-            f'<nav class="gh-links" aria-label="Main">{top}<button class="gh-more" type="button" aria-expanded="false" aria-controls="gh-sheet"{_mc}>More{_ml}{GH_DOWN}</button></nav>'
-            f'<div class="gh-r">{GH_SD}{GH_SB}{GH_ACC}'   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
-            f'<button class="gh-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gh-sheet"><i></i><i></i></button></div></div>'
+    # 12-03 (Elijah approved mockup A, then: menu + search on the left, account alone on the right, a bigger logo): "The Lemon Index" +
+    # tagline centered; from 1024 px the link row sits under that row (styles: assets/ghc.css). Same buttons, ids and sheet as before,
+    # so gh.js / lookup.js / saved.js are unchanged.
+    return (f'<header class="gh wide ghc"><div class="gh-in">'
+            f'<div class="gh-l"><button class="gh-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gh-sheet"><i></i><i></i></button>{GH_SD}{GH_SB}</div>'
+            f'<a class="gh-brand" href="/"><img src="/assets/icon-64.png" alt="" width="24" height="24"><span class="gh-bn">The Lemon Index</span><span class="gh-tag">The unbiased guide to cars</span></a>'
+            f'<div class="gh-r">{GH_ACC}</div>'   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
+            f'<nav class="gh-links" aria-label="Main">{top}<button class="gh-more" type="button" aria-expanded="false" aria-controls="gh-sheet"{_mc}>More{_ml}{GH_DOWN}</button></nav></div>'
             f'<div class="gh-dim" aria-hidden="true"></div><nav class="gh-sheet" id="gh-sheet" aria-label="All pages"><div class="gh-sheet-in"><p>More from the Lemon Index</p>{GH_SEARCH}{sheet}</div></nav></header>')
 # 11-12 (Jess: "no search in the menu"): one search box at the top of the menu on every page; the same search as the home finder
 # (assets/lookup.js: cars, years, engine codes, problem words and questions). Without JS it opens the home finder with ?q=.
@@ -420,6 +425,7 @@ GH_SD = (f'<form class="lxs-d" role="search" action="/" method="get"><div class=
          '<input id="ghd" name="q" type="search" autocomplete="off" placeholder="Search cars, codes, lists" aria-label="Search cars, engine codes and lists" enterkeyhint="search">'
          '<div id="ghds" class="fsug" role="listbox" hidden></div></div></form>')
 LXS_V = '1126nm'   # lxs.css + lookup.js version (N1 navigation fixes; 11-15 4c: header fit + symptom search)
+GHC_V = '1203d'   # 12-03 centered header: assets/ghc.css (bump on every change)
 GH_IC.setdefault('/rankings/', '<path d="M4 6h16M4 12h11M4 18h6"/>')   # 11-13 (N1, problem 12): "Every car ranked" in the menu, best to worst bars
 def navlinks(path):
     on = lambda u: path.startswith(u) or (u == '/cars/' and path.startswith('/cars'))
@@ -435,7 +441,7 @@ _NW_WORD = re.compile(r'(?<![\w&#;-])([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)(?![\w-])')
 # 11-23 (old-pages audit #7, Elijah approved): the gray label over a page's headline ("Brands", "Compare", "How it works", "Updated <date>") goes.
 # Breadcrumb labels (with a link) stay. A label with a date or year in it moves under the headline as one plain line.
 _KICK = re.compile(r'<p class="(?:ph-e|v5-e|rx5-e)[^"]*">((?:(?!<a\b|</p>).)*?)</p>(\s*<h1\b.*?</h1>)', re.S)
-_KICK2 = re.compile(r'(<h1[^>]*>)<span class="ph-e">[^<]*</span>')
+_KICK2 = re.compile(r'(<h1\b[^>]*>)<span class="ph-e">[^<]*</span>')
 def drop_kicker(body):
     def f(m):
         t = m.group(1).strip()
@@ -594,12 +600,18 @@ def _ii_stable(s, pre='ii'):
     m = {}
     return _IIRE.sub(lambda x: f'{x.group(1)}="{pre}{m.setdefault(x.group(2), len(m) + 1)}"', s)
 _ICONV = re.compile(r'(/assets/icons/[\w-]+\.webp)(?=")')
+# 12-03 (24 viewers on the Subaru videos: "avoid a car for wipers complaints?"): NHTSA's VISIBILITY/WIPER area was shown as "wipers & visibility",
+# but 41% of those complaints describe a cracked or chipped windshield and 15% the wipers (Subaru: 90% windshields, 6% wipers; MY2010-2022,
+# first 3 years). The label is baked into many data files, so it is renamed here, on every page, in one place.
+_WS_RE = re.compile(r'\b([Ww])ipers (&amp;|&|and) visibility\b')
+def WS_LABEL(s): return _WS_RE.sub(lambda m: ('W' if m.group(1) == 'W' else 'w') + 'indshield ' + m.group(2) + ' wipers', s) if s and 'ipers' in s else s
 def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, vis='', canon=None):
     if QM.ON and not QM.want(path): LG.setdefault(path, ()); return   # 11-17 quick mode: a page outside --only keeps its file and page_dates.json entry; LG still lists it ("built this build" checks)
     if TOV.get(path, {}).get('title'): title = TOV[path]['title']   # 11-12: search-title test from 0 HQ/Tools/gsc_titles.py (data/title_overrides.json)
     title, desc = fit_title(title), fit_desc(desc)
     if 'SL_PRE' in globals(): SL_PRE(path, title)   # 11-23 SEO batch: page titles for sub-page breadcrumbs (seo_ld.py)
     body, desc = fix_moji(body), fix_moji(desc)
+    body, title, desc = WS_LABEL(body), WS_LABEL(title), WS_LABEL(desc)   # 12-03: NHTSA's VISIBILITY/WIPER is mostly windshields, not wipers
     _tm = re.match(r'^/cars/(.+?)/(?:(\d{4})/)?$', path)   # lazy, so slash ids ('mercedes-benz-glk/glc') match too
     if _tm and (_tm.group(1) in TAB.ON or _tm.group(1) in globals().get('FY', {})) and 'tab_body' in globals(): body = tab_body(_tm.group(1), int(_tm.group(2)) if _tm.group(2) else None, body)
     if 'class="advp"' in body and path.startswith(('/cars/', '/motorcycles/', '/planes/')) and 'adv_body' in globals(): body = adv_body(path, body)   # 11-10: the other template
@@ -646,7 +658,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     _inf = [] if '<!--cpl-info-end-->' in body else None   # 11-19 (Elijah: fewer cards): car pages fold "Use this data free" + feedback into the Info box
     _eb = end_block(path, _upd, _shl, '' if path == '/vote/' else ask_fb(path), _inf)
     if _inf is not None: body = body.replace('<!--cpl-info-end-->', ''.join(f'<div class="cpl">{x}</div>' for x in _inf), 1)
-    _top = HOME_ASK if path == '/' and 'HOME_ASK' in globals() else ''   # 11-27 donations v2: the Blender-style ask (donate_v2.py); 11-27 r2 (Elijah): a full-width black band ABOVE the site header, like Blender's
+    _top = ''   # 12-03 (Elijah): the home-page donation band is OFF on desktop + phone; HOME_ASK stays in donate_v2.py to switch back on. Was: HOME_ASK if path == '/' ...  # 11-27 donations v2: the Blender-style ask (donate_v2.py); 11-27 r2 (Elijah): a full-width black band ABOVE the site header, like Blender's
     url = BASE + (canon or path); ld = list(ld or []) + [crumbs(path, title)]
     if 'SL_LD' in globals(): ld = SL_LD(path, title, body, ld)   # 11-23 SEO batch: Car nodes, sub-page breadcrumbs, compare FAQ, recalls WebPage (seo_ld.py)
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or [])).replace('%%PD_ISO%%', _d)
@@ -662,13 +674,13 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com{_CSP_YT} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/lxs.css?v={LXS_V}">
-<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><script src="/assets/gh.js?v=2" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
+<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghc.css?v={GHC_V}"><script src="/assets/gh.js?v=2" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
 <body>{_top}{gh_header(path)}
 <main>{body}{_eb}{_rel}{'' if path == '/vote/' else ask_html(path)}</main>
 <footer class="foot f2 f3"><div class="f3-top"><a class="f3-name" href="/"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>Lemon Index</span></a><p class="f3-tag">Check here before you buy.</p><div class="f3-soc">{F3_SOC}</div></div><div class="f2-in">
 <nav class="f2-col" aria-label="Explore"><p class="f2-h">Explore</p><a href="/compare/">Compare cars</a><a href="/best/">Best cars</a><a href="/rankings/">Every car ranked</a><a href="/brands/">Brands</a><a href="/engines/">Every engine</a><a href="/electric/">Electric cars</a><a href="/stats/car-complaints/">Statistics</a><a href="/car-loan-rates/">Car loan rates</a><a href="/insurance/">Car insurance</a></nav>
 <nav class="f2-col" aria-label="Tools and data"><p class="f2-h">Tools and data</p><a href="/vin/">VIN check</a><a href="/recalls/">Recall check</a><a href="/check-engine-light/">Engine codes</a><a href="/symptoms/">Car symptoms</a><a href="/uk/">UK MOT pass rates</a><a href="/method/">How the index works</a><a href="/data/">Free data</a><a href="/images/">Free images</a><a href="/vote/">Vote</a></nav>
-<nav class="f2-col" aria-label="Support"><p class="f2-h">Support</p><button class="supl" type="button">Support Lemon Index</button><a href="/support/">Where your money goes</a><a href="/coming-soon/">What&#39;s coming</a><a href="/about/">About</a><a href="/press/">Press</a><a href="/contact/">Contact</a><a href="{YT}?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a></nav></div>
+<nav class="f2-col" aria-label="Support"><p class="f2-h">Support</p><button class="supl" type="button">Support Lemon Index</button><a href="/support/">Where your money goes</a><a href="/about/">About</a><a href="/press/">Press</a><a href="/contact/">Contact</a><a href="{YT}?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a></nav></div>
 <div class="f2-bot"><span>© {TODAY[:4]} The Lemon Index</span><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refunds/">Refunds</a><a href="/disclosure/">Affiliate disclosure</a><span class="f2-dis">Built from public NHTSA complaint data and published U.S. sales figures. Not affiliated with any automaker. Not a repair-cost or safety rating.</span></div></footer><script src="/assets/explorer.js?v=1112d" defer></script><script src="/assets/support.js?v=1127v3" defer></script><script src="/assets/imginfo.js?v=2" defer></script><script src="/assets/lookup.js?v={LXS_V}" defer></script>{beacon}</body></html>'''
     doc = _ii_stable(doc)
     doc = _ICONV.sub(r'\1?v=2', doc)   # 11-18: the box icons were redrawn (GPT image), same names
@@ -688,6 +700,8 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'G4_HOOK' in globals(): doc = G4_HOOK(path, doc)   # 12-01 Accord pilot (groups4.py): the 4 groups' new sub-sections + year-page DIY job cards; only models with data/guides4/<id>.json
     if 'DIYT_HOOK' in globals(): doc = DIYT_HOOK(path, doc)   # 12-02 DIY owner tips: "Done this on your <car>? Share a tip" + approved tips inside each DIY job card (diy_tips.py), after G4_HOOK
     if 'LCK_HOOK' in globals(): doc = LCK_HOOK(path, doc)   # 12-02 round 2 (Elijah): the Listing Checker entry card on year pages, home, negotiate, budget, best, compare (lck_card.py), after the date hash
+    if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
+    doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -910,13 +924,14 @@ page(STUDY, 'The Most Reliable Cars, According to 1.6 Million Owner Complaints',
 <p class="note">What it means for you: a long-running model with a low index is the surest bet. Most of this list has been on sale, mostly unchanged, for a decade. Sold = U.S. sales across 2010-2022.</p></div>
 <div><h2>Least reliable: the bottom 10</h2><div class="tw"><table><thead><tr><th>Model</th><th>Index</th><th>Compared with average</th><th>Top complaint (share of its complaints)</th></tr></thead><tbody>{worst_rows}</tbody></table></div>
 <p class="note">What it means for you: one part can sink a car. Check the top complaint for the exact model year before you buy. * Tesla uses published sales estimates. Each score covers that model&#39;s own model years (shown in the table) with complaints from each car&#39;s first 3 years. The <a href="/electric/">EV ranking</a> scores model years {EV_WIN} with a shorter window, so an EV can show two numbers{(lambda m, e: f' (Tesla Model S: {m} here, {e} there)' if m and e else '')(MAINBY.get('tesla-model-s', {}).get('li'), EVBY.get('tesla-model-s', {}).get('li'))}.</p></div></div>
-<h2>Brands, best to worst</h2>{bars(BRANDS, 330, "two")}<p class="note"><a href="/">Look up any of the {len(CARS)} models by year →</a></p>
+<h2>Brands, best to worst</h2>{bars(BRANDS, 330, "two")}{CLAIM_BRAND("Tesla")}{CLAIM_BRANDS_NOTE()}<p class="note"><a href="/">Look up any of the {len(CARS)} models by year →</a></p>
 <h2>Best and worst by type</h2><div class="tw"><table><thead><tr><th>Type</th><th>Best</th><th>Worst</th></tr></thead><tbody>{seg_rows}</tbody></table></div>
 <h2>Three patterns in the data</h2>
 <ol class="beats"><li><b>New designs are a gamble, but year one is only a little worse.</b> Several of the worst models are recent all-new designs (Telluride, Palisade, Pacifica, the 2014-on Cherokee). Across 31 new models, the first model year drew about 20% more complaints than the next three, so waiting a year helps a little. It isn't a rule.</li>
 <li><b>The Germans beat their reputation, early on.</b> In the first three years of ownership, BMW (52) and Mercedes-Benz (54) drew fewer complaints per car than Honda (87) or Ford (144). This measures early safety complaints, not out-of-warranty repair bills.</li>
-<li><b>Tesla's problem is mostly one system.</b> About 80% of Model 3 and Model Y complaints are about forward collision avoidance, the car braking hard for nothing.</li></ol>
+<li><b>Tesla's problem is mostly one system.</b> More than half of Model 3 and Model Y complaints ({dict(ISS['Tesla Model 3']).get('automatic emergency braking')}% and {dict(ISS['Tesla Model Y']).get('automatic emergency braking')}%) are about forward collision avoidance, the car braking hard for nothing.</li></ol>
 <p class="note"><b>Correction (10-24):</b> an earlier version (and our video) said first model years drew about 70% more complaints. After we fixed a sales-timing error (a new model's first cars often sell the calendar year before its model year), it's about 20%. A few scores moved by 1 to 5 points; the rankings didn't change, except that the Dodge Dart joined the bottom 10.</p>
+<p class="note"><b>Correction (12-03):</b> this page said about 80% of Model 3 and Model Y complaints were about forward collision avoidance. Our count named a complaint twice when the owner listed two parts of that system. Counted once each, it&#39;s more than half. No score changed.</p>
 <h2>How we measured it</h2><p>A complaint counts only if NHTSA received it within three years of the model year, so old and new cars get the same window. Each model year is divided by that year's U.S. sales, then compared with the average car of the same years. <a href="/method/">Full method and caveats →</a></p>
 {share_line("The most reliable cars, ranked by 1.6 million owner complaints. The 4Runner drew a quarter of the average car's:")}</article>''', kind='article', vis=pimg(mphoto('toyota-4runner'), 'Toyota 4Runner') + pcredit(who(mphoto('toyota-4runner'))),
      ld=[{"@context": "https://schema.org", "@type": "Dataset", "name": "Lemon Index: U.S. car reliability by NHTSA complaints per 100,000 sold", "description": f"{len(CARS)} models and 22 brands, model years 2010-2022, ranked by safety complaints filed with NHTSA within 3 years of the model year per 100,000 U.S. sales, indexed to the average car (100).",
@@ -1184,6 +1199,11 @@ YTS = json.load(open('data/yt_scores.json', encoding='utf-8')) if os.path.exists
 _NCY = json.load(open('data/newcar_yt.json', encoding='utf-8')) if os.path.exists('data/newcar_yt.json') else {}
 for _m in json.load(open('data/new_models.json', encoding='utf-8')) if os.path.exists('data/new_models.json') else []:
     if _m['slug'] not in YTS and 'newcar-' + _m['slug'] in _NCY: YTS[_m['slug']] = _NCY['newcar-' + _m['slug']]
+# 12-03 Land Cruiser: its U.S. generations are already studied in the offroad queue (x4-toyota-land-cruiser-100/200/250, data/x4_yt.json), so the page reuses them
+if os.path.exists('data/x4_yt.json') and 'toyota-land-cruiser' not in YTS:
+    _X4 = json.load(open('data/x4_yt.json', encoding='utf-8')); _lc = {}
+    for _g in ('100', '200', '250'): _lc.update(_X4.get('x4-toyota-land-cruiser-' + _g) or {})
+    if _lc: YTS['toyota-land-cruiser'] = _lc
 YT_OLD = 2022   # 11-26: newest model year an unscored year page may be YouTube-ranked
 YT_MIN = 10   # 11-10 (Elijah: "remove YT rank from cars that don't have enough data, it's making them auto first place"): a year needs 10+ videos to be ranked
 def yt_rankable(f, sc):
@@ -1309,7 +1329,7 @@ def yt_note(f):
     if not okr: return ''
     best = max(okr, key=lambda y: (sc[str(y)]['score'], sc[str(y)]['videos'], y))   # 11-08: same tie-break as the bars' #1; 11-10: only rankable years
     return (f'<p class="yc-cap"><b>YouTube rank:</b> we read {n:,} YouTube videos about the {f["name"]}, {yrs[0]} to {yrs[-1]}, and ranked every year by how much they praise it '
-            f'vs. how much they talk about problems. YouTube&#39;s favorite: <b>{best}</b>. Old cars rank lower partly because most of their videos are repair and restoration videos. A gray dot means not enough data yet: under 10 videos, or a new year with no owner complaints to compare.</p>')
+            f'vs. how much they talk about problems. YouTube&#39;s favorite: <b>{best}</b>. Old cars rank lower partly because most of their videos are repair and restoration videos. A gray dot means too few to rank: under 10 videos, or a new year with no owner complaints to compare.</p>')
 # 11-08 (Elijah: "make the top of every car model page answer '<car> reliability' from the YouTube stuff, maybe a different ranking"):
 # people search "Mercedes C-Class reliability", so the model page opens with that question, a plain answer and a 3-tile scorecard.
 # YouTube scores climb with newer model years for every car (old cars = repair videos), so each year is compared with the median
@@ -2016,7 +2036,7 @@ def WEP_NOTE(fid, y=None):
                 f'<div class="hda-b"><p>{w["body"]}</p><p>Source: <a href="{w["src"]}" rel="noopener">{E(w["srcn"])}</a></p></div></details>')
     return out
 _WEP_HD0 = globals().get('HD_ALERT')
-def HD_ALERT(fid, y=None): return (_WEP_HD0(fid, y) if _WEP_HD0 else '') + WEP_NOTE(fid, y)
+def HD_ALERT(fid, y=None): return (_WEP_HD0(fid, y) if _WEP_HD0 else '') + WEP_NOTE(fid, y) + CLAIM_ALERT(fid, y)   # 12-03: + viewer-claim notes (claims_notes.py)
 exec(open('n2_nav.py', encoding='utf-8').read())   # 11-13 navigation (N2): better years strip, year sort, model/year wayfinding
 VEX = 'hooks'; exec(open('vin_engine_pages.py', encoding='utf-8').read())   # 11-13 everyday engines matched by VIN: VE_USE for ENGINE_USES (before engine_uses.py)
 EMBX = 'hooks'; exec(open('embed_pages.py', encoding='utf-8').read())   # 11-14 growth plan 5b: "Embed this chart" on model + year pages (EMX_BTN)
@@ -2128,10 +2148,10 @@ for f in YEARS:
                f'By owner complaints to the government per car sold alone, it draws {plain(li) if li < 90 or li > 110 else "about as many complaints as the average car"} ({c["years"]}: Complaint Score {li}; 100 is average). ')
             + 'Some years are much better than others: '
             f'{best["y"]} drew the fewest complaints{_since}' + (f' and {worst["y"]} the most.' if worst and worst['y'] != best['y'] else '.')),
-           (f'What are the best {snm} years to buy?', (f'By owner complaints per car sold{_since}: ' + ', '.join(str(v["y"]) for v in good3) + f'. {good3[0]["y"]} drew the fewest.') if good3 else
+           (f'What are the best {snm} years to buy?', (f'By owner complaints per car sold{_since if all(v["y"] >= 2010 for v in good3) else ""}: ' + ', '.join(str(v["y"]) for v in good3) + f'. {good3[0]["y"]} drew the fewest.') if good3 else
             f'Only {len(sc)} {snm} years have enough data to score, so we don&#39;t list best years. {best["y"]} drew the fewest complaints ({plain(best["li"])}).' if not lists else
             f'No {snm} year beat the average car. {best["y"]} drew the fewest complaints ({plain(best["li"])}).'),
-           (f'What {snm} years should you stay away from?', _avoid_ans(f, bad3, _since) if bad3 else
+           (f'What {snm} years should you stay away from?', _avoid_ans(f, bad3, _since if all(v['y'] >= 2010 for v in bad3) else '') if bad3 else
             f'Only {len(sc)} {snm} years have enough data to score, too few to single out years to avoid.' if not lists else f'No {snm} year drew much more than an average car&#39;s complaints.')]
     # 11-05 keyword map: "recalls on <car>" and "<car> problems" are big searches; answer them from our own numbers
     _rc = [(v['y'], len(extra(f['id'], v['y']).get('recalls') or [])) for v in ys if 'recalls' in extra(f['id'], v['y'])]
@@ -2596,7 +2616,7 @@ def _hkcard(i, k, name, full, img, alt, n, unit):
 # /coming-soon/. No data-type, so ctabs.js leaves it a plain link.
 _HKSOON = (f'<a class="hk-c{" hk-r" if len(_HK) % 2 else ""} hk-soon" href="/coming-soon/"><span class="hk-t"><b>Coming soon</b><small>Dirt bikes &amp; more</small></span>'
            '<span class="hk-p"><img src="/assets/support/home-soon.webp" alt="A dirt bike and a compact SUV, AI illustration" width="1000" height="600" loading="lazy" decoding="async"></span></a>')
-HKCARDS = ('<nav class="hk" id="kinds" aria-label="Kinds of car">' + ''.join(_hkcard(i, *r) for i, r in enumerate(_HK)) + _HKSOON + '</nav>'
+HKCARDS = ('<nav class="hk" id="kinds" aria-label="Kinds of car">' + ''.join(_hkcard(i, *r) for i, r in enumerate(_HK)) + '</nav>'   # 12-03 AdSense fix 2: no 'Coming soon' card (_HKSOON kept, unused)
            '<style>.hk-soon .hk-t b{white-space:nowrap}.hk-soon .hk-p{flex-basis:44%}</style>'
            '<style>.hk{display:grid;grid-template-columns:1fr;gap:10px;max-width:1120px;margin:22px auto 0;scroll-margin-top:72px;text-align:left}'
            '.hk-c{display:flex;align-items:center;gap:8px;height:116px;padding:0 6px 0 20px;border-radius:22px;background:#f5f5f7;color:#1d1d1f;text-decoration:none;overflow:hidden;transition:background .2s ease}'

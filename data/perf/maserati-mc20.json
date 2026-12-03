@@ -33,21 +33,24 @@
      "hp": {
       "v": 621,
       "src": [
-       "wp"
+       "wp",
+       "m1mc"
       ],
       "note": "630 PS at 7,500 rpm"
      },
      "tq": {
       "v": 538,
       "src": [
-       "wp"
+       "wp",
+       "m1mc"
       ],
       "note": "lb-ft (730 Nm) from 3,000 to 5,500 rpm"
      },
      "trans": {
       "v": "8-speed Tremec dual-clutch, rear-drive",
       "src": [
-       "wp"
+       "wp",
+       "m1mc"
       ],
       "note": ""
      },
@@ -61,7 +64,28 @@
      "what": "Mid-engine halo car; rebranded MCPura in 2025.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     },
+     "top": {
+      "v": "201 mph",
+      "src": [
+       "m1mc"
+      ],
+      "note": "Maserati figure as reported by Motor1, 323 km/h"
+     },
+     "price": {
+      "v": "$210,000",
+      "src": [
+       "m1mc"
+      ],
+      "note": "US starting price at launch, as Motor1 reported it"
+     }
     },
     {
      "id": "cielo",
@@ -77,7 +101,14 @@
      "what": "Open-top version; the roof system adds 65 kg (143 lb).",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.5,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     }
     }
    ]
   }
@@ -102,7 +133,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Fuel line sensor housing could crack",
+     "kind": "Recall",
+     "rx": "",
+     "x": "A 2022 recall covered MC20s whose fuel line sensor housing could crack and let fuel leak (NHTSA 21V872000). It sits alongside the engine's fuel feed.",
+     "fix": "Replace the sensor housing.",
+     "src": [
+      "nhmc"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -128,6 +170,26 @@
    "t": "Wikipedia: Maserati MC20",
    "u": "https://en.wikipedia.org/wiki/Maserati_MC20",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Maserati MC20 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/maserati/mc20-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "m1mc": {
+   "t": "Motor1: Maserati MC20 sports car revealed (2020)",
+   "u": "https://www.motor1.com/news/443069/maserati-mc20-sports-car/",
+   "k": "outlet"
+  },
+  "aemc": {
+   "t": "Auto Express: Maserati MC20 reliability",
+   "u": "https://www.autoexpress.co.uk/maserati/mc20/reliability",
+   "k": "outlet"
+  },
+  "nhmc": {
+   "t": "NHTSA recall 21V872000: MC20 fuel line sensor housing",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=MASERATI&model=MC20&modelYear=2022",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-maserati-mc20",

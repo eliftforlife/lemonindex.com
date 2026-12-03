@@ -1,0 +1,525 @@
+{
+ "recall_airbag": {
+  "acura-rdx": {
+   "2013": {
+    "n": 48,
+    "airbag": 30,
+    "recall": 30,
+    "li": 43,
+    "li_without": 16
+   },
+   "2014": {
+    "n": 56,
+    "airbag": 39,
+    "recall": 37,
+    "li": 83,
+    "li_without": 28
+   },
+   "2015": {
+    "n": 41,
+    "airbag": 26,
+    "recall": 25,
+    "li": 83,
+    "li_without": 32
+   }
+  },
+  "bmw-x1": {
+   "2013": {
+    "n": 25,
+    "airbag": 13,
+    "recall": 11,
+    "li": 57,
+    "li_without": 32
+   },
+   "2014": {
+    "n": 49,
+    "airbag": 36,
+    "recall": 34,
+    "li": 162,
+    "li_without": 50
+   }
+  },
+  "bmw-x5": {
+   "2013": {
+    "n": 30,
+    "airbag": 16,
+    "recall": 15,
+    "li": 58,
+    "li_without": 29
+   }
+  },
+  "chrysler-200": {
+   "2014": {
+    "n": 110,
+    "airbag": 49,
+    "recall": 37,
+    "li": 83,
+    "li_without": 55
+   }
+  },
+  "dodge-charger": {
+   "2021": {
+    "n": 20,
+    "airbag": 8,
+    "recall": 6,
+    "li": 26,
+    "li_without": 18
+   }
+  },
+  "ford-mustang": {
+   "2013": {
+    "n": 158,
+    "airbag": 106,
+    "recall": 98,
+    "li": 161,
+    "li_without": 61
+   },
+   "2014": {
+    "n": 272,
+    "airbag": 212,
+    "recall": 191,
+    "li": 301,
+    "li_without": 90
+   }
+  },
+  "honda-fit": {
+   "2013": {
+    "n": 115,
+    "airbag": 77,
+    "recall": 70,
+    "li": 177,
+    "li_without": 69
+   }
+  },
+  "honda-ridgeline": {
+   "2013": {
+    "n": 32,
+    "airbag": 29,
+    "recall": 29,
+    "li": 81,
+    "li_without": 8
+   }
+  },
+  "jeep-compass": {
+   "2014": {
+    "n": 132,
+    "airbag": 66,
+    "recall": 55,
+    "li": 197,
+    "li_without": 115
+   }
+  },
+  "jeep-patriot": {
+   "2014": {
+    "n": 267,
+    "airbag": 118,
+    "recall": 99,
+    "li": 261,
+    "li_without": 164
+   }
+  },
+  "lexus-es": {
+   "2021": {
+    "n": 20,
+    "airbag": 11,
+    "recall": 10,
+    "li": 46,
+    "li_without": 23
+   }
+  },
+  "lexus-rx": {
+   "2021": {
+    "n": 40,
+    "airbag": 21,
+    "recall": 19,
+    "li": 36,
+    "li_without": 19
+   }
+  },
+  "mercedes-benz-c-class": {
+   "2014": {
+    "n": 39,
+    "airbag": 17,
+    "recall": 13,
+    "li": 44,
+    "li_without": 29
+   }
+  },
+  "mercedes-benz-e-class": {
+   "2016": {
+    "n": 29,
+    "airbag": 14,
+    "recall": 12,
+    "li": 55,
+    "li_without": 32
+   }
+  },
+  "volkswagen-passat": {
+   "2013": {
+    "n": 312,
+    "airbag": 138,
+    "recall": 119,
+    "li": 209,
+    "li_without": 129
+   },
+   "2014": {
+    "n": 327,
+    "airbag": 225,
+    "recall": 210,
+    "li": 291,
+    "li_without": 104
+   }
+  }
+ },
+ "windshield": {
+  "acura-rdx": {
+   "years": {
+    "2022": {
+     "n": 27,
+     "vis": 11,
+     "crack": 7,
+     "wiper": 0
+    }
+   }
+  },
+  "hyundai-palisade": {
+   "years": {
+    "2020": {
+     "n": 269,
+     "vis": 122,
+     "crack": 95,
+     "wiper": 22
+    }
+   },
+   "model": {
+    "n": 727,
+    "vis": 227,
+    "crack": 151,
+    "wiper": 51
+   }
+  },
+  "kia-telluride": {
+   "years": {
+    "2020": {
+     "n": 397,
+     "vis": 135,
+     "crack": 115,
+     "wiper": 1
+    },
+    "2021": {
+     "n": 212,
+     "vis": 75,
+     "crack": 55,
+     "wiper": 4
+    },
+    "2022": {
+     "n": 267,
+     "vis": 85,
+     "crack": 71,
+     "wiper": 3
+    }
+   },
+   "model": {
+    "n": 876,
+    "vis": 295,
+    "crack": 241,
+    "wiper": 8
+   }
+  },
+  "mazda-cx-5": {
+   "years": {
+    "2014": {
+     "n": 171,
+     "vis": 71,
+     "crack": 65,
+     "wiper": 5
+    }
+   }
+  },
+  "subaru-crosstrek": {
+   "years": {
+    "2017": {
+     "n": 66,
+     "vis": 19,
+     "crack": 16,
+     "wiper": 1
+    },
+    "2018": {
+     "n": 132,
+     "vis": 62,
+     "crack": 52,
+     "wiper": 8
+    },
+    "2019": {
+     "n": 229,
+     "vis": 118,
+     "crack": 111,
+     "wiper": 9
+    },
+    "2020": {
+     "n": 52,
+     "vis": 33,
+     "crack": 30,
+     "wiper": 2
+    },
+    "2021": {
+     "n": 87,
+     "vis": 32,
+     "crack": 26,
+     "wiper": 0
+    }
+   },
+   "model": {
+    "n": 737,
+    "vis": 280,
+    "crack": 242,
+    "wiper": 21
+   }
+  },
+  "subaru-forester": {
+   "years": {
+    "2017": {
+     "n": 296,
+     "vis": 74,
+     "crack": 71,
+     "wiper": 1
+    },
+    "2018": {
+     "n": 291,
+     "vis": 127,
+     "crack": 117,
+     "wiper": 8
+    },
+    "2019": {
+     "n": 641,
+     "vis": 378,
+     "crack": 361,
+     "wiper": 25
+    },
+    "2020": {
+     "n": 492,
+     "vis": 288,
+     "crack": 266,
+     "wiper": 8
+    },
+    "2021": {
+     "n": 157,
+     "vis": 89,
+     "crack": 83,
+     "wiper": 8
+    },
+    "2022": {
+     "n": 83,
+     "vis": 22,
+     "crack": 21,
+     "wiper": 0
+    }
+   },
+   "model": {
+    "n": 2588,
+    "vis": 1021,
+    "crack": 937,
+    "wiper": 54
+   }
+  },
+  "subaru-impreza": {
+   "years": {
+    "2018": {
+     "n": 77,
+     "vis": 30,
+     "crack": 28,
+     "wiper": 3
+    },
+    "2019": {
+     "n": 113,
+     "vis": 54,
+     "crack": 49,
+     "wiper": 2
+    },
+    "2020": {
+     "n": 83,
+     "vis": 55,
+     "crack": 50,
+     "wiper": 0
+    }
+   },
+   "model": {
+    "n": 749,
+    "vis": 186,
+    "crack": 156,
+    "wiper": 6
+   }
+  },
+  "subaru-legacy": {
+   "years": {
+    "2015": {
+     "n": 90,
+     "vis": 30,
+     "crack": 26,
+     "wiper": 3
+    },
+    "2017": {
+     "n": 44,
+     "vis": 17,
+     "crack": 13,
+     "wiper": 2
+    },
+    "2018": {
+     "n": 62,
+     "vis": 27,
+     "crack": 23,
+     "wiper": 1
+    },
+    "2019": {
+     "n": 69,
+     "vis": 46,
+     "crack": 41,
+     "wiper": 1
+    },
+    "2020": {
+     "n": 107,
+     "vis": 64,
+     "crack": 57,
+     "wiper": 3
+    },
+    "2021": {
+     "n": 24,
+     "vis": 6,
+     "crack": 6,
+     "wiper": 0
+    },
+    "2022": {
+     "n": 29,
+     "vis": 16,
+     "crack": 15,
+     "wiper": 0
+    }
+   },
+   "model": {
+    "n": 625,
+    "vis": 220,
+    "crack": 190,
+    "wiper": 11
+   }
+  },
+  "subaru-outback": {
+   "years": {
+    "2015": {
+     "n": 253,
+     "vis": 104,
+     "crack": 90,
+     "wiper": 17
+    },
+    "2017": {
+     "n": 406,
+     "vis": 152,
+     "crack": 135,
+     "wiper": 11
+    },
+    "2018": {
+     "n": 580,
+     "vis": 234,
+     "crack": 210,
+     "wiper": 11
+    },
+    "2019": {
+     "n": 723,
+     "vis": 337,
+     "crack": 310,
+     "wiper": 31
+    },
+    "2020": {
+     "n": 794,
+     "vis": 363,
+     "crack": 337,
+     "wiper": 21
+    },
+    "2021": {
+     "n": 262,
+     "vis": 107,
+     "crack": 98,
+     "wiper": 4
+    },
+    "2022": {
+     "n": 432,
+     "vis": 277,
+     "crack": 260,
+     "wiper": 10
+    }
+   },
+   "model": {
+    "n": 4178,
+    "vis": 1636,
+    "crack": 1484,
+    "wiper": 114
+   }
+  },
+  "toyota-prius": {
+   "years": {
+    "2016": {
+     "n": 115,
+     "vis": 37,
+     "crack": 34,
+     "wiper": 1
+    }
+   }
+  },
+  "subaru-ascent": {
+   "years": {},
+   "model": {
+    "n": 745,
+    "vis": 155,
+    "crack": 140,
+    "wiper": 3
+   }
+  }
+ },
+ "oil": {
+  "2011": {
+   "all": 147,
+   "oil": 33,
+   "win": 37,
+   "oil_win": 6
+  },
+  "2012": {
+   "all": 107,
+   "oil": 19,
+   "win": 35,
+   "oil_win": 4
+  },
+  "2013": {
+   "all": 78,
+   "oil": 11,
+   "win": 24,
+   "oil_win": 3
+  },
+  "2014": {
+   "all": 403,
+   "oil": 32,
+   "win": 109,
+   "oil_win": 14
+  },
+  "2015": {
+   "all": 618,
+   "oil": 35,
+   "win": 194,
+   "oil_win": 18
+  }
+ },
+ "fj": {
+  "n": 295,
+  "body": 96,
+  "engine": 8,
+  "brakes": 63,
+  "vis": 79,
+  "windshield": 61
+ },
+ "tesla": {
+  "n": 3866,
+  "voq": 3858,
+  "aeb": 1416,
+  "aeb_2022": 959,
+  "li": 322,
+  "li_without_aeb": 218
+ }
+}

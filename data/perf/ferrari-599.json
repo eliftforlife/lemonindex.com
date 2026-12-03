@@ -47,9 +47,9 @@
      },
      "z60": {
       "v": 3.2,
-      "who": "Motor Trend",
+      "who": "MotorTrend",
       "src": [
-       "wp"
+       "z60"
       ]
      },
      "top": {
@@ -161,7 +161,18 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Clutch wear on F1 cars",
+     "kind": "Enthusiast outlet",
+     "rx": "",
+     "x": "Judder when pulling away from a stop points to a worn clutch in the F1 gearbox. PistonHeads puts a new fitted clutch at about 5,000 pounds.",
+     "fix": "Fit a new clutch; change gearbox oil every two years or 37,000 miles.",
+     "src": [
+      "ph599"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -187,6 +198,16 @@
    "t": "Wikipedia: Ferrari 599 GTB Fiorano",
    "u": "https://en.wikipedia.org/wiki/Ferrari_599_GTB_Fiorano",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ferrari 599 GTB Fiorano 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/ferrari/599-gtb-fiorano-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "ph599": {
+   "t": "PistonHeads: Ferrari 599 GTB buying guide, powertrain",
+   "u": "https://www.pistonheads.com/news/ph-buying-guide-contents/ferrari-599-gtb-buying-guide-powertrain/33002",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-ferrari-599",

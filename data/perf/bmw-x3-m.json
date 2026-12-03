@@ -136,7 +136,14 @@
      "what_src": [
       "bx3",
       "z60"
-     ]
+     ],
+     "price": {
+      "v": "$76,900",
+      "src": [
+       "cg20"
+      ],
+      "note": "2020 base price, plus $995 destination"
+     }
     }
    ]
   },
@@ -187,7 +194,14 @@
      "what": "15 lb-ft more torque than the 2020–2021 car and a quicker maker figure (3.9 s, down from 4.1).",
      "what_src": [
       "bx22"
-     ]
+     ],
+     "trans": {
+      "v": "8-speed M Steptronic automatic, all-wheel drive",
+      "src": [
+       "bx22"
+      ],
+      "note": ""
+     }
     },
     {
      "id": "f97b-comp",
@@ -223,7 +237,28 @@
      "what_src": [
       "bx22",
       "z60"
-     ]
+     ],
+     "trans": {
+      "v": "8-speed M Steptronic automatic, all-wheel drive",
+      "src": [
+       "bx22"
+      ],
+      "note": ""
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "bx22"
+      ],
+      "note": "limited; 177 with the M Driver's Package"
+     },
+     "weight": {
+      "v": "4,610 lb",
+      "src": [
+       "bx22"
+      ],
+      "note": "curb weight listed on the X3 M Competition release"
+     }
     }
    ]
   }
@@ -346,6 +381,11 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "cg20": {
+   "t": "Consumer Guide: 2020 BMW X3 M Competition test drive (Mar 2020)",
+   "u": "https://blog.consumerguide.com/2020-bmw-x3-m-competition/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-bmw-x3-m",

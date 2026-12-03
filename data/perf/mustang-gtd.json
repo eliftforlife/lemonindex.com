@@ -32,35 +32,54 @@
      "hp": {
       "v": 815,
       "src": [
-       "wp"
+       "wp",
+       "td24"
       ],
       "note": "at 7,400 rpm"
      },
      "tq": {
       "v": 664,
       "src": [
-       "wp"
+       "wp",
+       "td24"
       ],
       "note": "lb-ft at 4,800 rpm"
      },
      "top": {
       "v": "202 mph",
       "src": [
-       "wp"
+       "wp",
+       "td24"
       ],
       "note": "325 km/h"
      },
      "trans": {
       "v": "8-speed dual-clutch (Tremec)",
       "src": [
-       "wp"
+       "wp",
+       "m1gtd"
       ]
      },
      "what": "Nürburgring Nordschleife: 6:57.685 in Dec 2024, 6:52.072 in May 2025.",
      "what_src": [
       "wp"
      ],
-     "years": "2025–2026"
+     "years": "2025–2026",
+     "z60": {
+      "v": 2.7,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     },
+     "price": {
+      "v": "$325,000",
+      "src": [
+       "td24",
+       "m1gtd"
+      ],
+      "note": "Ford's approximate starting price at the 2024 reveal; the later window sticker showed a $318,760 base before $5,500 destination and a $3,700 gas guzzler tax"
+     }
     },
     {
      "id": "gtd-comp",
@@ -120,6 +139,21 @@
    "t": "Wikipedia: Ford Mustang (seventh generation)",
    "u": "https://en.wikipedia.org/wiki/Ford_Mustang_GTD",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ford Mustang (2025 GTD) 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/ford/mustang-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "td24": {
+   "t": "The Drive: Ford Mustang GTD will have 815 HP and a 202-MPH top speed (Sep 2024)",
+   "u": "https://www.thedrive.com/news/ford-mustang-gtd-will-have-815-hp-and-a-202-mph-top-speed",
+   "k": "outlet"
+  },
+  "m1gtd": {
+   "t": "Motor1: The Ford Mustang GTD Is Even More Expensive Than We Thought",
+   "u": "https://www.motor1.com/news/762588/ford-mustang-gtd-price-window-sticker/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-mustang-gtd",

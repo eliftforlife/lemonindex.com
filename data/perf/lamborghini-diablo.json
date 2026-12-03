@@ -67,7 +67,14 @@
      "what": "5.7-liter original. Auto Motor und Sport measured 0-100 km/h in 4.5 seconds, per Wikipedia.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 4.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "gt",
@@ -121,7 +128,14 @@
      "what": "Last Diablo, built under Audi ownership with the 6.0-liter V12 and all-wheel drive.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.4,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     }
     }
    ]
   }
@@ -167,7 +181,38 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Cam chain tensioner on pre-1994 cars",
+     "kind": "Enthusiast outlet",
+     "rx": "cam(shaft)? chain|timing chain|tensioner",
+     "x": "Early cars used a hydraulic chain tensioner that keeps tightening until the chain can snap. A manual adjuster arrived in 1994.",
+     "fix": "Fit the later manual adjuster and treat it as a service item.",
+     "src": [
+      "phdi"
+     ]
+    },
+    {
+     "t": "Oil level sensitivity and pump failure",
+     "kind": "Enthusiast outlet",
+     "rx": "oil pump|oil (level|pressure)",
+     "x": "The engine is touchy about oil level, and running low can kill the oil pump.",
+     "fix": "Keep oil at the correct mark and change it regularly.",
+     "src": [
+      "phdi"
+     ]
+    },
+    {
+     "t": "Failed catalytic converters on early cars",
+     "kind": "Enthusiast outlet",
+     "rx": "cat(alytic)? ?(converter)?s?.*(break|broke|fail|collaps)",
+     "x": "The catalytic converters on early cars can break up inside. Many owners swap in a sports exhaust instead.",
+     "fix": "Aftermarket exhaust, which is louder.",
+     "src": [
+      "phdi"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -193,6 +238,16 @@
    "t": "Wikipedia: Lamborghini Diablo",
    "u": "https://en.wikipedia.org/wiki/Lamborghini_Diablo",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Lamborghini Diablo 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/lamborghini/diablo-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "phdi": {
+   "t": "PistonHeads: Lamborghini Diablo buying guide, powertrain",
+   "u": "https://www.pistonheads.com/news/general-pistonheads/lamborghini-diablo--powertrain/22869",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-lamborghini-diablo",

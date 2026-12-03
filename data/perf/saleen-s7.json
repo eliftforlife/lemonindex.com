@@ -34,7 +34,8 @@
      "hp": {
       "v": 550,
       "src": [
-       "wp"
+       "wp",
+       "hg"
       ],
       "note": "at 6,400 rpm"
      },
@@ -42,12 +43,18 @@
       "claim": 3.3,
       "csrc": [
        "wp"
+      ],
+      "v": 3.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
       ]
      },
      "top": {
       "v": "220 mph",
       "src": [
-       "wp"
+       "wp",
+       "hg"
       ],
       "note": "claimed, never confirmed in testing"
      },
@@ -69,7 +76,14 @@
      "what_src": [
       "wp"
      ],
-     "years": "2000–2009"
+     "years": "2000–2009",
+     "tq": {
+      "v": 525,
+      "src": [
+       "hg"
+      ],
+      "note": "lb-ft, naturally aspirated 7.0-liter V8"
+     }
     },
     {
      "id": "s7tt",
@@ -77,14 +91,18 @@
      "hp": {
       "v": 750,
       "src": [
-       "wp"
+       "wp",
+       "hg",
+       "sn7"
       ],
       "note": "at 6,300 rpm"
      },
      "tq": {
       "v": 700,
       "src": [
-       "wp"
+       "wp",
+       "hg",
+       "sn7"
       ],
       "note": "lb-ft at 4,800 rpm"
      },
@@ -92,12 +110,19 @@
       "claim": 2.7,
       "csrc": [
        "wp"
+      ],
+      "v": 3.3,
+      "who": "Road & Track",
+      "src": [
+       "z60"
       ]
      },
      "top": {
       "v": "248 mph",
       "src": [
-       "wp"
+       "wp",
+       "hg",
+       "sn7"
       ],
       "note": "manufacturer estimate"
      },
@@ -105,7 +130,14 @@
      "what_src": [
       "wp"
      ],
-     "years": ""
+     "years": "",
+     "price": {
+      "v": "$555,000",
+      "src": [
+       "sn7"
+      ],
+      "note": "MSRP as listed by Supercars.net"
+     }
     }
    ]
   }
@@ -163,6 +195,21 @@
    "t": "Wikipedia: Saleen S7",
    "u": "https://en.wikipedia.org/wiki/Saleen_S7",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Saleen S7 0-60 times (magazine tests, aggregated)",
+   "u": "https://www.0-60specs.com/saleen/s7-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "hg": {
+   "t": "Hagerty UK: Cars that time forgot, Saleen S7",
+   "u": "https://hagerty.co.uk/articles/cars-that-time-forgot-saleen-s7",
+   "k": "outlet"
+  },
+  "sn7": {
+   "t": "Supercars.net: 2005 Saleen S7 Twin Turbo",
+   "u": "https://www.supercars.net/blog/2005-saleen-s7-twin-turbo/",
+   "k": "enthusiast outlet"
   }
  }
 }

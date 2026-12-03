@@ -74,6 +74,13 @@
        "z60"
       ],
       "note": "2019, as tested by Car and Driver"
+     },
+     "price": {
+      "v": "$79,990",
+      "src": [
+       "tfl18"
+      ],
+      "note": "2019 US starting price announced in 2018, before destination"
      }
     }
    ]
@@ -179,7 +186,22 @@
      "what": "Output rose from 542 hp (550 PS) to 567 hp (575 PS); market dates are Wikipedia's.",
      "what_src": [
       "wfp"
-     ]
+     ],
+     "price": {
+      "v": "$92,400",
+      "src": [
+       "cc25j"
+      ],
+      "note": "2025 SVR 575 Edition starting MSRP per Cars.com; the 2024 SVR (542 hp) listed at $91,900"
+     },
+     "weight": {
+      "v": "4,535 lb",
+      "src": [
+       "cc24j",
+       "cc25j"
+      ],
+      "note": "base curb weight"
+     }
     }
    ]
   }
@@ -275,6 +297,21 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "tfl18": {
+   "t": "TFLcar: Jaguar F-Pace SVR gets 30% more horsepower (Mar 2018)",
+   "u": "https://tflcar.com/2018/03/jaguar-f-pace-svr-news/",
+   "k": "outlet"
+  },
+  "cc24j": {
+   "t": "Cars.com: 2024 Jaguar F-Pace SVR specs",
+   "u": "https://www.cars.com/research/jaguar-f_pace-2024/specs/440068",
+   "k": "outlet"
+  },
+  "cc25j": {
+   "t": "Cars.com: 2025 Jaguar F-Pace SVR 575 Edition specs",
+   "u": "https://www.cars.com/research/jaguar-f_pace-2025/specs/452212/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-f-pace-svr",

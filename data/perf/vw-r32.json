@@ -63,6 +63,20 @@
        "c04"
       ],
       "note": ""
+     },
+     "weight": {
+      "v": "3,409 lb",
+      "src": [
+       "cr04"
+      ],
+      "note": "base curb weight"
+     },
+     "price": {
+      "v": "$29,100",
+      "src": [
+       "cr04"
+      ],
+      "note": "2004 MSRP, 6-speed manual, before delivery"
      }
     }
    ]
@@ -126,7 +140,14 @@
      "what": "Dual-clutch gearbox only. MotorWeek says the car weighs 138 lb more than the 2004 R32.",
      "what_src": [
       "mw08"
-     ]
+     ],
+     "weight": {
+      "v": "3,547 lb",
+      "src": [
+       "cr08"
+      ],
+      "note": "base curb weight"
+     }
     }
    ]
   }
@@ -237,6 +258,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "cr04": {
+   "t": "Cars.com: 2004 Volkswagen R32 specs ($29,100, 3,409 lb)",
+   "u": "https://www.cars.com/research/volkswagen-r32-2004/specs",
+   "k": "outlet"
+  },
+  "cr08": {
+   "t": "Cars.com: 2008 Volkswagen R32 research page (3,547 lb)",
+   "u": "https://www.cars.com/research/volkswagen-r32-2008/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-vw-r32",

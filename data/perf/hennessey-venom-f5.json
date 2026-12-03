@@ -33,21 +33,27 @@
      "hp": {
       "v": 1817,
       "src": [
-       "wp"
+       "wp",
+       "evo17",
+       "m1c"
       ],
-      "note": "1,542 hp on 91 octane"
+      "note": "1,817 hp at 8,000 rpm on E85; 1,542 hp on 91 octane"
      },
      "tq": {
       "v": 1193,
       "src": [
-       "wp"
+       "wp",
+       "evo17",
+       "m1c"
       ],
-      "note": "lb-ft"
+      "note": "lb-ft at 5,500 rpm (1,617 Nm)"
      },
      "trans": {
       "v": "7-speed single-clutch automated manual (CIMA), rear-drive",
       "src": [
-       "wp"
+       "wp",
+       "evo17",
+       "dr"
       ]
      },
      "weight": {
@@ -60,14 +66,24 @@
      "price": {
       "v": "$1.6 million",
       "src": [
-       "wp"
+       "wp",
+       "dr",
+       "m1c"
       ],
-      "note": "initial price; later $2.1 million for the remaining 12 units"
+      "note": "2017 reveal price; Motor1 later reported about $2.1 million for production cars"
      },
      "what": "Hennessey targets over 311 mph; Wikipedia says the top speed is not confirmed. The first run was limited to 24 cars.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "top": {
+      "v": "311 mph",
+      "src": [
+       "evo17",
+       "m1c"
+      ],
+      "note": "maker target, not a verified run; evo notes a 271.6 mph validation test, not a top-speed attempt"
+     }
     },
     {
      "id": "rev",
@@ -170,6 +186,21 @@
    "t": "Wikipedia: Hennessey Venom F5",
    "u": "https://en.wikipedia.org/wiki/Hennessey_Venom_F5",
    "k": "Wikipedia"
+  },
+  "dr": {
+   "t": "The Drive: Hennessey Venom F5 is America's homegrown 301 mph hypercar (2017)",
+   "u": "https://www.thedrive.com/new-cars/15660/the-hennessey-venom-f5-is-americas-homegrown-301-mph-hypercar",
+   "k": "outlet"
+  },
+  "evo17": {
+   "t": "evo: Hennessey Venom F5 engine specs surface, 1817bhp, 1193lb ft, sub 1360kg",
+   "u": "https://www.evo.co.uk/news/13936/hennessey-venom-f5-engine-specs-surface-1817bhp-1193lb-ft-and-sub-1360kg",
+   "k": "outlet"
+  },
+  "m1c": {
+   "t": "Motor1: Hennessey Venom F5 customer car",
+   "u": "https://www.motor1.com/news/520882/hennessey-venom-f5-customer-car/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-hennessey-venom-f5",

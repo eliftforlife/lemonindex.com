@@ -33,14 +33,16 @@
      "hp": {
       "v": 715,
       "src": [
-       "wp"
+       "wp",
+       "m1rv"
       ],
       "note": "725 PS at 7,750 rpm"
      },
      "tq": {
       "v": 528,
       "src": [
-       "wp"
+       "wp",
+       "m1rv"
       ],
       "note": "lb-ft at 6,250 rpm (716 Nm)"
      },
@@ -61,14 +63,22 @@
      "weight": {
       "v": "4,784 lb",
       "src": [
-       "wp"
+       "wp",
+       "m1rv"
       ],
       "note": "2,170 kg kerb"
      },
      "what": "Ferrari claims 0-100 km/h in 3.3 seconds.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$398,350",
+      "src": [
+       "m1fd"
+      ],
+      "note": "2023 US starting price, before options"
+     }
     }
    ]
   }
@@ -126,6 +136,16 @@
    "t": "Wikipedia: Ferrari Purosangue",
    "u": "https://en.wikipedia.org/wiki/Ferrari_Purosangue",
    "k": "Wikipedia"
+  },
+  "m1fd": {
+   "t": "Motor1: 2023 Ferrari Purosangue First Drive",
+   "u": "https://www.motor1.com/reviews/655963/2023-ferrari-purosangue-first-drive/",
+   "k": "outlet"
+  },
+  "m1rv": {
+   "t": "Motor1: 2025 Ferrari Purosangue Review",
+   "u": "https://www.motor1.com/reviews/725148/2025-ferrari-purosangue-review/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-ferrari-purosangue",

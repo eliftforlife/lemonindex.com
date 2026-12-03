@@ -33,21 +33,24 @@
      "hp": {
       "v": 1258,
       "src": [
-       "wp"
+       "wp",
+       "m1w1"
       ],
       "note": "combined; 1,275 PS"
      },
      "tq": {
       "v": 988,
       "src": [
-       "wp"
+       "wp",
+       "m1w1"
       ],
       "note": "lb-ft at 4,500 rpm (1,340 Nm)"
      },
      "top": {
       "v": "220 mph",
       "src": [
-       "wp"
+       "wp",
+       "m1w1"
       ],
       "note": "estimated, 350 km/h"
      },
@@ -60,14 +63,22 @@
      "weight": {
       "v": "3,084 lb",
       "src": [
-       "wp"
+       "wp",
+       "m1w1"
       ],
       "note": "dry, 1,399 kg"
      },
      "what": "McLaren claims 0-100 km/h in 2.7 seconds. Production is limited to 399 units.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$2.1 million",
+      "src": [
+       "m1w1"
+      ],
+      "note": "Motor1's reported figure, not stated by McLaren; UK coverage puts it near 2 million pounds"
+     }
     }
    ]
   }
@@ -125,6 +136,11 @@
    "t": "Wikipedia: McLaren W1",
    "u": "https://en.wikipedia.org/wiki/McLaren_W1",
    "k": "Wikipedia"
+  },
+  "m1w1": {
+   "t": "Motor1: McLaren W1 hypercar horsepower, price, details (Oct 2024)",
+   "u": "https://www.motor1.com/news/736200/mclaren-w1-hypercar-horsepower-price-details/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-mclaren-w1",

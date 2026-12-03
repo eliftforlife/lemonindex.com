@@ -99,7 +99,21 @@
      "what_src": [
       "fhub",
       "wf"
-     ]
+     ],
+     "weight": {
+      "v": "4,670 lb",
+      "src": [
+       "c00"
+      ],
+      "note": "curb weight, 2000"
+     },
+     "price": {
+      "v": "$30,710",
+      "src": [
+       "c00"
+      ],
+      "note": "2000 starting MSRP as listed by Cars.com"
+     }
     },
     {
      "id": "lt01",
@@ -149,7 +163,21 @@
      "what_src": [
       "fhub",
       "wf"
-     ]
+     ],
+     "weight": {
+      "v": "4,670 lb",
+      "src": [
+       "c01"
+      ],
+      "note": "curb weight, 2001"
+     },
+     "price": {
+      "v": "$31,745",
+      "src": [
+       "c01"
+      ],
+      "note": "2001 starting MSRP as listed by Cars.com"
+     }
     }
    ]
   }
@@ -229,6 +257,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "c00": {
+   "t": "Cars.com: 2000 Ford F-150 Lightning specs and trims",
+   "u": "https://www.cars.com/research/ford-f_150-2000/specs/11178/",
+   "k": "outlet"
+  },
+  "c01": {
+   "t": "Cars.com: 2001 Ford F-150 Lightning specs",
+   "u": "https://www.cars.com/research/ford-f_150-2001/specs/12354/",
+   "k": "outlet"
   }
  }
 }

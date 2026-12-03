@@ -125,24 +125,24 @@
 "segment": "car",
 "years": "2010-2022",
 "sold": 389409,
-"n": 183,
-"per100k": 47,
+"n": 198,
+"per100k": 51,
 "expected": 425.33844072158934,
-"li": 43,
-"serious": 26,
-"worst": "2014",
+"li": 47,
+"serious": 27,
+"worst": "2010",
 "issues": [
 [
 "engine",
-30
+31
 ],
 [
 "electrical",
-16
+18
 ],
 [
 "transmission & drivetrain",
-16
+17
 ]
 ],
 "sales_url": "https://www.goodcarbadcar.net/mini-cooper-sales-figures/",
@@ -3958,5 +3958,125 @@
 "sales_url": "https://en.wikipedia.org/wiki/Mitsubishi_Mirage",
 "sales_kind": "calendar",
 "id": "mitsubishi-mirage"
+},
+{
+"name": "Lexus GX",
+"brand": "Lexus",
+"segment": "suv",
+"years": "2014-2019",
+"sold": 127756,
+"n": 37,
+"per100k": 29,
+"expected": 132.09427987540272,
+"li": 28,
+"serious": 32,
+"worst": "2014",
+"issues": [
+[
+"suspension",
+35
+],
+[
+"brakes",
+14
+],
+[
+"seats",
+8
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Lexus_GX",
+"sales_kind": "calendar",
+"id": "lexus-gx"
+},
+{
+"name": "Lexus GS",
+"brand": "Lexus",
+"segment": "car",
+"years": "2000-2014",
+"sold": 221062,
+"n": 109,
+"per100k": 49,
+"expected": 207.98569629690044,
+"li": 52,
+"serious": 23,
+"worst": "2007",
+"issues": [
+[
+"speed control",
+19
+],
+[
+"service brakes, hydraulic",
+13
+],
+[
+"engine",
+12
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Lexus_GS",
+"sales_kind": "calendar",
+"id": "lexus-gs"
+},
+{
+"name": "Lexus NX",
+"brand": "Lexus",
+"segment": "suv",
+"years": "2015-2022",
+"sold": 445010,
+"n": 143,
+"per100k": 32,
+"expected": 458.2080850477919,
+"li": 31,
+"serious": 31,
+"worst": "2019",
+"issues": [
+[
+"brakes",
+14
+],
+[
+"body structure",
+10
+],
+[
+"airbags",
+8
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Lexus_NX",
+"sales_kind": "calendar",
+"id": "lexus-nx"
+},
+{
+"name": "Mazda CX-30",
+"brand": "Mazda",
+"segment": "suv",
+"years": "2020-2022",
+"sold": 151956,
+"n": 128,
+"per100k": 84,
+"expected": 161.6875489489032,
+"li": 79,
+"serious": 13,
+"worst": "2021",
+"issues": [
+[
+"engine",
+45
+],
+[
+"electrical",
+13
+],
+[
+"automatic emergency braking",
+12
+]
+],
+"sales_url": "https://en.wikipedia.org/wiki/Mazda_CX-30",
+"sales_kind": "calendar",
+"id": "mazda-cx-30"
 }
 ]

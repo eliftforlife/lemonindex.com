@@ -122,6 +122,12 @@
        "mb14m"
       ],
       "note": ""
+     },
+     "z60": {
+      "claim": 4.7,
+      "csrc": [
+       "mb14m"
+      ]
      }
     },
     {
@@ -148,8 +154,10 @@
       "src": [
        "z60ml"
       ],
-      "claim": null,
-      "csrc": []
+      "claim": 4.6,
+      "csrc": [
+       "mb14m"
+      ]
      },
      "weight": {
       "v": "5,238 lb",
@@ -157,6 +165,20 @@
        "z60ml"
       ],
       "note": "listed with the test"
+     },
+     "top": {
+      "v": "174 mph",
+      "src": [
+       "mb14m"
+      ],
+      "note": "maker claim for the AMG Performance Package, from the 2014 brochure"
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT automatic, all-wheel drive",
+      "src": [
+       "mb14m"
+      ],
+      "note": ""
      }
     },
     {
@@ -223,8 +245,10 @@
       "src": [
        "z60gle"
       ],
-      "claim": null,
-      "csrc": []
+      "claim": 4.2,
+      "csrc": [
+       "c16p"
+      ]
      },
      "weight": {
       "v": "5,245 lb",
@@ -232,6 +256,13 @@
        "z60gle"
       ],
       "note": "listed with the 2016 test"
+     },
+     "trans": {
+      "v": "AMG SPEEDSHIFT PLUS 7G-TRONIC 7-speed automatic, all-wheel drive",
+      "src": [
+       "c16p"
+      ],
+      "note": ""
      }
     }
    ]
@@ -279,6 +310,13 @@
        "z60gle"
       ],
       "note": "listed with the 2021 test"
+     },
+     "price": {
+      "v": "$113,950",
+      "src": [
+       "c21"
+      ],
+      "note": "2021 starting MSRP as listed by Cars.com"
      }
     },
     {
@@ -305,8 +343,10 @@
       "src": [
        "z60gle"
       ],
-      "claim": null,
-      "csrc": []
+      "claim": 3.7,
+      "csrc": [
+       "m121c"
+      ]
      },
      "weight": {
       "v": "5,379 lb",
@@ -314,6 +354,20 @@
        "z60gle"
       ],
       "note": "listed with the 2021 coupe test"
+     },
+     "price": {
+      "v": "$116,000",
+      "src": [
+       "m121c"
+      ],
+      "note": "2021 starting price, plus $1,050 destination"
+     },
+     "top": {
+      "v": "174 mph",
+      "src": [
+       "m121c"
+      ],
+      "note": "electronically limited"
      }
     }
    ]
@@ -610,6 +664,21 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "c16p": {
+   "t": "Mercedes-Benz USA press release: Mercedes-AMG GLE 63 S Coupe 4MATIC (2015)",
+   "u": "https://www.mbusa.com/vcm/MB/DigitalAssets/AboutUs/PressReleases/Mercedes-AMG_GLE_63_4MATIC_Coupe-FINAL.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "m121c": {
+   "t": "Motor1: 2021 Mercedes-AMG GLE 63 S Coupe starts at $116,000",
+   "u": "https://www.motor1.com/news/440766/2021-mercedes-gle63-coupe-pricing/",
+   "k": "outlet"
+  },
+  "c21": {
+   "t": "Cars.com: 2021 Mercedes-AMG GLE 63 specs",
+   "u": "https://www.cars.com/research/mercedes_benz-amg_gle_63-2021/specs",
+   "k": "outlet"
   }
  }
 }

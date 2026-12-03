@@ -166,7 +166,14 @@
      "what": "Launch year: GT350 intake manifold, oil cooler, subframes and manual gearbox; GT500 rear cooling, toe link and diffuser.",
      "what_src": [
       "w6"
-     ]
+     ],
+     "top": {
+      "v": "166 mph",
+      "src": [
+       "m1au"
+      ],
+      "note": "Ford's figure, as reported by Motor1; the test car had the manual"
+     }
     },
     {
      "id": "m1-22",
@@ -196,7 +203,23 @@
      "what": "Ford cut the 5.0 by 10 hp and 10 lb-ft to meet emissions rules (the GT dropped too).",
      "what_src": [
       "d22"
-     ]
+     ],
+     "weight": {
+      "v": "3,868 lb",
+      "src": [
+       "ms22",
+       "td22"
+      ],
+      "note": "manual; MustangSpecs lists 3,913 lb with the automatic"
+     },
+     "price": {
+      "v": "$56,270",
+      "src": [
+       "ms22",
+       "td22"
+      ],
+      "note": "2022 base Mach 1 per MustangSpecs, before delivery; The Drive lists $56,665"
+     }
     }
    ]
   }
@@ -376,6 +399,21 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "m1au": {
+   "t": "Motor1: Ford Mustang Mach 1 autobahn run",
+   "u": "https://www.motor1.com/news/668579/ford-mustang-mach-1-autobahn-run/",
+   "k": "outlet"
+  },
+  "ms22": {
+   "t": "MustangSpecs: 2022 Ford Mustang Mach 1 overview",
+   "u": "https://www.mustangspecs.com/?p=53775",
+   "k": "enthusiast outlet"
+  },
+  "td22": {
+   "t": "The Drive: 2022 Ford Mustang Mach 1 review",
+   "u": "https://www.thedrive.com/car-reviews/2022-ford-mustang-mach-1-review-specs-price-options-impressions",
+   "k": "outlet"
   }
  }
 }

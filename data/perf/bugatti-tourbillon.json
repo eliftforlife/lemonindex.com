@@ -39,14 +39,16 @@
      "top": {
       "v": "236 mph",
       "src": [
-       "wp"
+       "wp",
+       "m1tb"
       ],
       "note": "limited to 380 km/h; 445 km/h (277 mph) with a speed key"
      },
      "trans": {
       "v": "8-speed dual-clutch",
       "src": [
-       "wp"
+       "wp",
+       "bpt"
       ]
      },
      "weight": {
@@ -59,15 +61,23 @@
      "price": {
       "v": "€3.8 million",
       "src": [
-       "wp"
+       "wp",
+       "bpt"
       ],
-      "note": "US$4.1 million per Wikipedia"
+      "note": "3.8 million euros net of tax, per Bugatti; US$4.1 million per Wikipedia"
      },
      "what": "Bugatti expects 0-100 km/h in under 2.0 seconds. Limited to 250 units.",
      "what_src": [
       "wp"
      ],
-     "years": "2026"
+     "years": "2026",
+     "tq": {
+      "v": 664,
+      "src": [
+       "m1tb"
+      ],
+      "note": "lb-ft from the V16 alone; no combined figure published"
+     }
     }
    ]
   }
@@ -132,6 +142,16 @@
    "t": "Wikipedia: Bugatti Tourbillon",
    "u": "https://en.wikipedia.org/wiki/Bugatti_Tourbillon",
    "k": "Wikipedia"
+  },
+  "bpt": {
+   "t": "Bugatti newsroom: The Bugatti Tourbillon, an automotive icon (Jun 2024)",
+   "u": "https://newsroom.bugatti.com/en/press-releases/the-bugatti-tourbillon-an-automotive-icon-pour-leternite",
+   "k": "Bugatti"
+  },
+  "m1tb": {
+   "t": "Motor1: 2026 Bugatti Tourbillon debut and specs (Jun 2024)",
+   "u": "https://www.motor1.com/news/723757/2026-bugatti-tourbillion-debut-specs/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-bugatti-tourbillon",

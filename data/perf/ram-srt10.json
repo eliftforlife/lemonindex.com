@@ -77,7 +77,14 @@
      "what": "2004 had two-piston front calipers and a 4.10 final drive. 2005-06 moved to four-piston calipers and a 4.56 final drive. 3,057 trucks in 2004.",
      "what_src": [
       "wpr"
-     ]
+     ],
+     "price": {
+      "v": "$45,850",
+      "src": [
+       "isc4"
+      ],
+      "note": "2004 regular cab base price; destination not stated in the listing"
+     }
     },
     {
      "id": "srt10-quad",
@@ -130,7 +137,14 @@
      "what": "Quad Cab arrived for 2005 with the automatic only. The 2006 model year was a smaller run (1,973 trucks).",
      "what_src": [
       "wpr"
-     ]
+     ],
+     "price": {
+      "v": "$51,710",
+      "src": [
+       "isc5"
+      ],
+      "note": "2005 Quad Cab base price; destination not stated in the listing"
+     }
     }
    ]
   }
@@ -221,6 +235,16 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "isc4": {
+   "t": "iSeeCars: 2004 Dodge Ram SRT-10 base price",
+   "u": "https://www.iseecars.com/car/2004-dodge-ram_srt__10-price",
+   "k": "price database"
+  },
+  "isc5": {
+   "t": "iSeeCars: 2005 Dodge Ram SRT-10 base price (regular and Quad Cab)",
+   "u": "https://www.iseecars.com/car/2005-dodge-ram_srt__10-price",
+   "k": "price database"
   }
  },
  "yt_study": "car-ram-srt10",

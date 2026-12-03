@@ -340,7 +340,7 @@ def build(slug, out='docs'):
             eimg += f'<p class="pf-cap">Photo: {E(eph.get("author", ""))} / <a href="{E(eph["page"])}" rel="noopener nofollow">Wikimedia Commons</a> ({E(eph.get("license", ""))})</p>'
         facts = ''.join(f'<div class="pf-f"><span>{E(k)}</span><b>{E(v)}</b></div>' for k, v, s in eng['facts'] if R(*s) == '')
         ytl = (f'<p class="pf-eyt">{ic("play", 16)}<span>Engine&#39;s YouTube owner tone <b>{sc}</b>/100' + (f' · #{rk} of {len(eranked)} {E(short)} engines' if rk and len(eranked) > 1 else '') + f' <small>(videos about the {E(eng["name"])} in every car that uses it, so it differs from this car&#39;s own tone below)</small></span></p>'
-               if sc is not None else (f'<p class="pf-eyt na">{ic("play", 16)}<span>YouTube owner tone for the {E(eng["name"])}: its study is queued; the score shows here when it lands.</span></p>' if eng.get('study') else ''))
+               if sc is not None else '')   # 12-03 AdSense fix 2: no "study is queued ... when it lands" line; the tone shows once it is scored
         iss = []; gy1 = _gy1(G, g); gis = [i for i in eng['issues'] if issue_in_gen(i, g, gy1)]
         for i in gis:
             R(*i.get('src', []))
@@ -376,19 +376,17 @@ def build(slug, out='docs'):
         comp_line = ''
         if g.get('comp_study'):
             cl = E(g.get('comp_label') or 'Competition')
-            comp_line = (f'<div class="pf-yb"><b>{comp_sc}</b><span>{cl} videos only</span></div>' if comp_sc is not None else
-                         f'<div class="pf-yb na"><b>…</b><span>{cl} study scoring now</span></div>')
+            comp_line = f'<div class="pf-yb"><b>{comp_sc}</b><span>{cl} videos only</span></div>' if comp_sc is not None else ''   # 12-03: no "study scoring now" tile
         who = (g['code'] + ' ' + short) if pills else short
         if gs is None and not st:
-            ytsec = (f'<section class="pf-sec"><h2>{ic("play")} What owners say on YouTube</h2><p class="pf-none">The {E(short)} YouTube study is queued: the 200 most-watched '
-                     f'videos, their tone and what owners praise and complain about show here when it lands.</p></section>')
+            ytsec = ''   # 12-03 AdSense fix 2: the section stays hidden until the YouTube study has a score (was "The <car> YouTube study is queued ... when it lands")
         else:
             ytsec = (f'<section class="pf-sec"><h2>{ic("play")} What owners say on YouTube</h2><div class="pf-ys">'
-                     + (f'<div class="pf-yb big"><b>{gs}</b><span>This car&#39;s YouTube owner tone, out of 100' + (f' · #{grk} of {len(granked)} generations' if grk and len(granked) > 1 else '') + ' · videos about this generation only (the engine&#39;s tone above covers every car with that engine)</span></div>' if gs is not None else '<div class="pf-yb na"><b>–</b><span>Not enough videos for a score</span></div>')
+                     + (f'<div class="pf-yb big"><b>{gs}</b><span>This car&#39;s YouTube owner tone, out of 100' + (f' · #{grk} of {len(granked)} generations' if grk and len(granked) > 1 else '') + ' · videos about this generation only (the engine&#39;s tone above covers every car with that engine)</span></div>' if gs is not None else '')   # 12-03: no "Not enough videos for a score" tile
                      + comp_line + '</div>'
                      + (f'<div class="pf-pc"><div><h3>Owners praise</h3>{bars(st.get("praise"), "pf-gd")}</div><div><h3>Owners complain about</h3>{bars(st.get("trouble"), "pf-bd")}</div></div>'
                         f'<p class="pf-cap">Share of the {st.get("videos", 0)} most-watched {E(who)} videos that praise or criticize each topic (a praise or trouble word near it in the title or transcript).</p>' if st else '')
-                     + (f'<h3 class="pf-h3">Most-watched videos</h3><div class="pf-vids">{vids}</div>' if vids else '') + '</section>')
+                     + (f'<h3 class="pf-h3">Most-watched videos</h3><div class="pf-vids">{vids}</div>' if vids else '') + '</section>').replace('<div class="pf-ys"></div>', '')   # 12-03: no empty score row
         # should you buy one
         R.open()
         yrs = range(g['y0'], g['y1'] + 1); by = {int(y): n for y, n in (nh.get('by_year') or {}).items() if int(y) in yrs}

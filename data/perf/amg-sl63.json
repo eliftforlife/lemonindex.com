@@ -89,6 +89,20 @@
        "r230"
       ],
       "note": "720 N·m torque (about 531 lb-ft)"
+     },
+     "tq": {
+      "v": 531,
+      "src": [
+       "r230"
+      ],
+      "note": "lb-ft (720 Nm)"
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "r230"
+      ],
+      "note": "electronically limited; optional limiter raise to 186 mph"
      }
     }
    ]
@@ -136,7 +150,7 @@
       "src": [
        "r230"
       ],
-      "note": "limited"
+      "note": "electronically limited"
      },
      "trans": {
       "v": "7-speed AMG SPEEDSHIFT MCT",
@@ -237,6 +251,20 @@
        "z60sl65"
       ],
       "note": "listed with the 2010 test"
+     },
+     "trans": {
+      "v": "AMG Speedshift Plus 5-speed automatic, rear-drive",
+      "src": [
+       "r230"
+      ],
+      "note": ""
+     },
+     "top": {
+      "v": "200 mph",
+      "src": [
+       "r230"
+      ],
+      "note": "limited, about 322 km/h"
      }
     }
    ]
@@ -276,13 +304,16 @@
       "src": [
        "z60sl63a"
       ],
-      "claim": null,
-      "csrc": []
+      "claim": 4.2,
+      "csrc": [
+       "mb14sl"
+      ]
      },
      "trans": {
       "v": "7-speed AMG SPEEDSHIFT MCT, rear-drive",
       "src": [
-       "mb14sl"
+       "mb14sl",
+       "r231"
       ],
       "note": ""
      },
@@ -311,6 +342,21 @@
        "mb14sl"
       ],
       "note": "lb-ft"
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT, rear-drive",
+      "src": [
+       "mb14sl",
+       "r231"
+      ],
+      "note": ""
+     },
+     "top": {
+      "v": "186 mph",
+      "src": [
+       "r231"
+      ],
+      "note": "300 km/h with the AMG Performance Package"
      }
     },
     {
@@ -347,6 +393,13 @@
        "z60sl63a"
       ],
       "note": "listed with the 2015 test"
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT, rear-drive",
+      "src": [
+       "r231"
+      ],
+      "note": ""
      }
     }
    ]
@@ -386,13 +439,16 @@
       "src": [
        "z60sl65"
       ],
-      "claim": null,
-      "csrc": []
+      "claim": 3.9,
+      "csrc": [
+       "mb14sl"
+      ]
      },
      "trans": {
-      "v": "7-speed AMG SPEEDSHIFT PLUS",
+      "v": "7-speed AMG SPEEDSHIFT PLUS automatic, rear-drive",
       "src": [
-       "mb14sl"
+       "mb14sl",
+       "r231"
       ],
       "note": ""
      },
@@ -450,7 +506,7 @@
       "src": [
        "r232"
       ],
-      "note": ""
+      "note": "315 km/h"
      },
      "weight": {
       "v": "4,343 lb",
@@ -458,6 +514,21 @@
        "z60sl63b"
       ],
       "note": "listed with the 2022 test"
+     },
+     "trans": {
+      "v": "9-speed AMG SPEEDSHIFT MCT, all-wheel drive",
+      "src": [
+       "r232",
+       "w3"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$179,150",
+      "src": [
+       "w3"
+      ],
+      "note": "2023 launch starting price including $1,050 destination"
      }
     }
    ]
@@ -876,6 +947,11 @@
    "t": "NHTSA owner complaints and recalls",
    "u": "https://www.nhtsa.gov/recalls",
    "k": "NHTSA"
+  },
+  "w3": {
+   "t": "Motorweek: 2022 Mercedes-AMG SL pricing announced",
+   "u": "https://motorweek.org/this_just_in/2022-mercedes-amg-sl-is-coming-back-pricing-announced/",
+   "k": "outlet"
   }
  }
 }

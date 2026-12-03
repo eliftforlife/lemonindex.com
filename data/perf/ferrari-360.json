@@ -69,7 +69,14 @@
      "what": "Base coupe. About 8,800 Modenas were built, and the page gives 0-100 km/h as 4.98 seconds.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 3.92,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "spider",
@@ -92,7 +99,14 @@
      "what": "Convertible version; about 7,565 were built worldwide, 2,389 of them for the US.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "v": 4.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ]
+     }
     },
     {
      "id": "cs",
@@ -116,7 +130,7 @@
       "v": 4.0,
       "who": "Car and Driver",
       "src": [
-       "wp"
+       "z60"
       ]
      },
      "top": {
@@ -168,7 +182,48 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Cracked exhaust manifolds",
+     "kind": "Outlet report",
+     "rx": "manifold",
+     "x": "Hagerty calls cracking manifolds the one major engine-bay worry. Many owners fit aftermarket manifolds.",
+     "fix": "Replace the manifolds (aftermarket or uprated).",
+     "src": [
+      "hag360"
+     ]
+    },
+    {
+     "t": "Camshaft variators on early cars",
+     "kind": "Outlet report",
+     "rx": "variator|camshaft",
+     "x": "Cars built up to 2001 had variator failures; check the history shows they were replaced.",
+     "fix": "",
+     "src": [
+      "hag360"
+     ]
+    },
+    {
+     "t": "F1 actuators and clutch life",
+     "kind": "Outlet report",
+     "rx": "f1|clutch|actuator",
+     "x": "The electro-hydraulic F1 actuators can fail with age, and rough use shortens the clutch, which can still reach around 30,000 miles.",
+     "fix": "",
+     "src": [
+      "hag360"
+     ]
+    },
+    {
+     "t": "Starter ring gear screws",
+     "kind": "Recall",
+     "rx": "starter ring|clutch",
+     "x": "A 2000 recall (NHTSA 00V340000) covered the starter ring gear on the clutch assembly, held by three screws that could come loose.",
+     "fix": "Recall repair.",
+     "src": [
+      "nh360"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -194,6 +249,21 @@
    "t": "Wikipedia: Ferrari 360",
    "u": "https://en.wikipedia.org/wiki/Ferrari_360",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ferrari 360 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/ferrari/360-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "hag360": {
+   "t": "Hagerty UK: Ferrari 360 buying guide",
+   "u": "https://www.hagerty.co.uk/articles/buying-guides/buying-guide-ferrari-360-1999-2004/",
+   "k": "outlet"
+  },
+  "nh360": {
+   "t": "NHTSA recall 00V340000: 360 starter ring gear on clutch assembly",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=FERRARI&model=360%20MODENA&modelYear=2000",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-ferrari-360",

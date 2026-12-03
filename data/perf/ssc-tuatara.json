@@ -33,7 +33,9 @@
      "hp": {
       "v": 1350,
       "src": [
-       "wp"
+       "wp",
+       "m1tn",
+       "m1tr"
       ],
       "note": "on 91 octane; 1,750 hp on E85"
      },
@@ -47,7 +49,8 @@
      "z60": {
       "claim": 2.5,
       "csrc": [
-       "wp"
+       "wp",
+       "m1tr"
       ]
      },
      "top": {
@@ -60,20 +63,29 @@
      "trans": {
       "v": "7-speed automated manual (CIMA), rear-drive",
       "src": [
-       "wp"
+       "wp",
+       "m1tn"
       ]
      },
      "weight": {
       "v": "2,750 lb",
       "src": [
-       "wp"
+       "wp",
+       "m1tn"
       ],
       "note": "dry, 1,247 kg"
      },
      "what": "SSC's October 2020 claim of 316 mph was disputed, and SSC later said the run did not exceed 300 mph.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "price": {
+      "v": "$1.9 million",
+      "src": [
+       "m1tr"
+      ],
+      "note": "base price as reported by Motor1 in 2025"
+     }
     },
     {
      "id": "aggressor",
@@ -154,6 +166,16 @@
    "t": "Wikipedia: SSC Tuatara",
    "u": "https://en.wikipedia.org/wiki/SSC_Tuatara",
    "k": "Wikipedia"
+  },
+  "m1tr": {
+   "t": "Motor1: SSC Tuatara hypercar first drive review (Mar 2025)",
+   "u": "https://www.motor1.com/reviews/753802/ssc-tuatara-hypercar-first-drive-review/",
+   "k": "outlet"
+  },
+  "m1tn": {
+   "t": "Motor1: 2019 SSC Tuatara revealed (Aug 2018)",
+   "u": "https://www.motor1.com/news/263587/2019-ssc-tuatara-revealed/",
+   "k": "outlet"
   }
  },
  "yt_study": "car-ssc-tuatara",

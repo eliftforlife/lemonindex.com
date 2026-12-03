@@ -112,7 +112,20 @@
      "what": "Facelift with a 6.5-liter V12. A Versace edition had 20 built.",
      "what_src": [
       "wp"
-     ]
+     ],
+     "z60": {
+      "claim": 3.4,
+      "csrc": [
+       "c07m"
+      ]
+     },
+     "price": {
+      "v": "$311,100",
+      "src": [
+       "cg07m"
+      ],
+      "note": "2007 coupe original MSRP; the roadster was $345,000"
+     }
     },
     {
      "id": "sv",
@@ -181,7 +194,48 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Oil use",
+     "kind": "Outlet report",
+     "rx": "oil (consum|use|burn|level|low)",
+     "x": "PistonHeads says to expect about a litre of oil per 1,000 miles in normal use.",
+     "fix": "",
+     "src": [
+      "phm"
+     ]
+    },
+    {
+     "t": "Throttle bodies out of tune",
+     "kind": "Outlet report",
+     "rx": "throttle|idle",
+     "x": "The throttle bodies can drift out of tune, giving lumpy running and an uneven idle.",
+     "fix": "A software update plus cleaning the throttle bodies.",
+     "src": [
+      "phm"
+     ]
+    },
+    {
+     "t": "e-gear clutch wear",
+     "kind": "Outlet report",
+     "rx": "e.?gear|clutch",
+     "x": "The e-gear automated manual wears its clutch faster than a manual, especially in town driving or when the throttle holds the car on a hill.",
+     "fix": "Lift off between shifts. Software updated in 2009 addressed the main weaknesses.",
+     "src": [
+      "phm"
+     ]
+    },
+    {
+     "t": "Spark plug sealing boot (cars to 2004)",
+     "kind": "Outlet report",
+     "rx": "spark plug|misfire",
+     "x": "On cars built up to 2004, water getting into the plugs can cause rough running. Check the history for the sealing-boot fix.",
+     "fix": "Fitted sealing boots.",
+     "src": [
+      "phm"
+     ]
+    }
+   ]
   },
   "v12-65": {
    "name": "Lamborghini 6.5L V12",
@@ -219,6 +273,36 @@
      "src": [
       "wp"
      ]
+    },
+    {
+     "t": "Oil use",
+     "kind": "Outlet report",
+     "rx": "oil (consum|use|burn|level|low)",
+     "x": "PistonHeads says to expect about a litre of oil per 1,000 miles in normal use.",
+     "fix": "",
+     "src": [
+      "phm"
+     ]
+    },
+    {
+     "t": "Throttle bodies out of tune",
+     "kind": "Outlet report",
+     "rx": "throttle|idle",
+     "x": "The throttle bodies can drift out of tune, giving lumpy running and an uneven idle.",
+     "fix": "A software update plus cleaning the throttle bodies.",
+     "src": [
+      "phm"
+     ]
+    },
+    {
+     "t": "e-gear clutch wear",
+     "kind": "Outlet report",
+     "rx": "e.?gear|clutch",
+     "x": "The e-gear automated manual wears its clutch faster than a manual, especially in town driving or when the throttle holds the car on a hill.",
+     "fix": "Lift off between shifts. Software updated in 2009 addressed the main weaknesses.",
+     "src": [
+      "phm"
+     ]
     }
    ]
   }
@@ -246,6 +330,21 @@
    "t": "Wikipedia: Lamborghini Murciélago",
    "u": "https://en.wikipedia.org/wiki/Lamborghini_Murciélago",
    "k": "Wikipedia"
+  },
+  "c07m": {
+   "t": "Cars.com: 2007 Lamborghini Murcielago",
+   "u": "https://www.cars.com/articles/2007-lamborghini-murcielago-whats-new-1420685448050",
+   "k": "outlet"
+  },
+  "cg07m": {
+   "t": "CarGurus: 2007 Lamborghini Murcielago trims and original MSRP",
+   "u": "https://www.cargurus.com/Cars/2007-Lamborghini-Murcielago-Trims-c8013",
+   "k": "outlet"
+  },
+  "phm": {
+   "t": "PistonHeads: Lamborghini Murcielago buying guide, powertrain (Dec 2016)",
+   "u": "https://www.pistonheads.com/news/ph-buying-guide-contents/lamborghini-murcielago-buying-guide-powertrain/35375",
+   "k": "enthusiast outlet"
   }
  },
  "yt_study": "car-lamborghini-murcielago",

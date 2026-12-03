@@ -67,6 +67,11 @@
       "note": "1,517 kg"
      },
      "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
       "claim": 3.6,
       "csrc": [
        "wp"
@@ -96,6 +101,11 @@
       "note": "lb-ft at 5,250 rpm"
      },
      "z60": {
+      "v": 3.1,
+      "who": "MotorTrend",
+      "src": [
+       "z60s"
+      ],
       "claim": 3.1,
       "csrc": [
        "wp"
@@ -146,6 +156,11 @@
       "note": "315 km/h"
      },
      "z60": {
+      "v": 3.8,
+      "who": "MotorTrend",
+      "src": [
+       "z60s"
+      ],
       "claim": 3.4,
       "csrc": [
        "wp"
@@ -186,7 +201,38 @@
      ]
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "t": "Cracked exhaust manifolds",
+     "kind": "Enthusiast outlet",
+     "rx": "manifold",
+     "x": "PistonHeads calls this common on early cars. In the worst case the pre-cat breaks up and debris is pulled into the engine. Ferrari replaced many under warranty with a later-style manifold.",
+     "fix": "Later-type or aftermarket manifold; exhaust brackets can also crack.",
+     "src": [
+      "phf430"
+     ]
+    },
+    {
+     "t": "F1 gearbox air ingress and actuator",
+     "kind": "Enthusiast outlet",
+     "rx": "f1|gearbox|actuator|shift",
+     "x": "Air getting into the F1 system causes poor gear selection. A new F1 pump is the usual cure, and a failed actuator is a larger bill.",
+     "fix": "New F1 pump or actuator; change the gearbox fluid every three years.",
+     "src": [
+      "phf430"
+     ]
+    },
+    {
+     "t": "Clutch pump union",
+     "kind": "Recall",
+     "rx": "clutch|fluid",
+     "x": "A 2006 recall (NHTSA 06V478000) covered manual-gearbox cars with a nonconforming union on the clutch pump that could crack from heat and leak fluid.",
+     "fix": "Recall repair.",
+     "src": [
+      "nhf430"
+     ]
+    }
+   ]
   }
  },
  "compare": [
@@ -212,6 +258,26 @@
    "t": "Wikipedia: Ferrari F430",
    "u": "https://en.wikipedia.org/wiki/Ferrari_F430",
    "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ferrari F430 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/ferrari/f430-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60s": {
+   "t": "0-60specs.com: Ferrari 430 Scuderia 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)",
+   "u": "https://www.0-60specs.com/ferrari/430-scuderia-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "phf430": {
+   "t": "PistonHeads: Ferrari F430 buying guide, powertrain",
+   "u": "https://www.pistonheads.com/news/ph-buying-guide-contents/ferrari-f430-buying-guide-powertrain/36468",
+   "k": "enthusiast outlet"
+  },
+  "nhf430": {
+   "t": "NHTSA recall 06V478000: F430 manual transmission clutch pump",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=FERRARI&model=F430&modelYear=2005",
+   "k": "NHTSA"
   }
  },
  "yt_study": "car-ferrari-f430",

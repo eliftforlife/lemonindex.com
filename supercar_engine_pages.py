@@ -120,7 +120,7 @@ def _sce_page(e):
     elif _eux: ans1 += ' Also in the ' + ', '.join(f'<a href="/cars/{fid}/">{"Ford F-150" if fid == "ford-f-series" else E(nm_)}</a>' for fid, nm_ in _eux[:4]) + (' and more' if len(_eux) > 4 else '') + ' (below).'
     chips = (f'<div class="trc"><div><b>{_ylo}' + (f'–{str(_yhi)[-2:]}' if _yhi != _ylo else '') + '</b><span>model years</span></div>'
              + f'<div><b>{_sce_hp(d)}</b><span>hp (factory{_hpw})</span></div>'
-             + (f'<div><b>#{rk}</b><span>YouTube rank of {SCE_NRANK[g]} {GW[g]}</span></div>' if rk else '<div><b>–</b><span>YouTube rank coming</span></div>') + '</div>')
+             + (f'<div><b>#{rk}</b><span>YouTube rank of {SCE_NRANK[g]} {GW[g]}</span></div>' if rk else '') + '</div>')   # 12-03: no "YouTube rank coming" chip
     # 11-12 round 2 (UX test, Devin): a one-line verdict from our own numbers, the performance pages' known issues for this engine, and why
     # the car pages show more complaints and recalls than this page
     _x = _PPX.engine_ext(path); _iss = list((_x or {}).get('issues', {}).values())
@@ -155,7 +155,7 @@ def _sce_page(e):
                 + '<span>YouTube tone <em>0-100, higher = better</em></span></div>')
         chart = f'<div class="egc{"" if d["chart"] else " sce1"}">' + head + ''.join(row(y) for y in ys) + '</div>'
     else:
-        chart = '<p class="sce-soon"><b>YouTube rank coming.</b> We&#39;re pulling every YouTube video about this engine and its cars now; the score per model year shows here when it&#39;s done.</p>'
+        chart = ''   # 12-03 AdSense fix 2: no "YouTube rank coming ... shows here when it's done" placeholder
     yline = ''
     if len(yts) >= 2 and yb:
         yw = min(yts, key=yts.get); yline = f'YouTube videos are most positive about the <b>{yb}</b> ({yts[yb]}) and least about the <b>{yw}</b> ({yts[yw]}); neighboring years share many of the same videos, so small gaps mean little.'
@@ -163,7 +163,7 @@ def _sce_page(e):
     for y in ys:
         sc = yts.get(int(y)); vd = ((SCY.get(e) or {}).get('years') or {}).get(y) or {}
         rc = sum(1 for r in d['recalls'] if int(y) in r['years'])
-        rows.append([y, carsof_h(y), f'{yrs[y]["n"]:,}', (f'<b>{sc}</b> <small>({vd.get("videos", 0)} videos)</small>' if sc is not None else '<small>not enough videos yet</small>'), str(rc)])
+        rows.append([y, carsof_h(y), f'{yrs[y]["n"]:,}', (f'<b>{sc}</b> <small>({vd.get("videos", 0)} videos)</small>' if sc is not None else '<small>too few videos</small>'), str(rc)])
     _tbl = lambda head, R: '<div class="tw"><table class="adv"><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in R) + '</tbody></table></div>'
     sec.append('<h2>Reliability by year</h2>' + nc + _gap + chart + (f'<p class="note">{yline}</p>' if yline else '')
                + '<details class="trm"><summary>How we count: owner complaints only where the car&#39;s name and year leave no doubt; YouTube tone from videos that name this engine or its cars. <span>How we count</span></summary>'
@@ -253,7 +253,7 @@ def _sce_hub(g):   # a function, so the hub's locals (order, best, cards ...) do
             img = (f'<div class="ehc-im"><img src="{E(src)}" width="{w}" height="{h}" alt="{E(d["name"])} {E(d["size"])} {E(d["layout"])} engine" '
                    + ('fetchpriority="high" decoding="async">' if eager else 'loading="lazy" decoding="async">') + f'{YSL.info(_SCE_AI)}</div>')
         main = (f'<p class="ehc-n"><b>{s["yt"]}</b><span>YouTube tone, 0-100<br>{s["nyt"]} scored years</span></p>' if s['yt'] is not None
-                else '<p class="ehc-n none"><b>–</b><span>YouTube score coming<br>videos being pulled now</span></p>')
+                else '')   # 12-03: no "YouTube score coming / videos being pulled now" 
         sub = f'{s["rec"]} recall{"" if s["rec"] == 1 else "s"} · {s["tsb"]} repair note{"" if s["tsb"] == 1 else "s"} to dealers'
         cars = [_sce_label(d, c['slug']).replace(d['make'] + ' ', '') for c in d['cars']]
         chips = ''.join(f'<li>{E(c)}</li>' for c in cars[:5]) + (f'<li class="more">+{len(cars) - 5} more</li>' if len(cars) > 5 else '')
@@ -262,7 +262,7 @@ def _sce_hub(g):   # a function, so the hub's locals (order, best, cards ...) do
                 f'data-turbo="{1 if tur else 0}" data-hy="{1 if hyb else 0}" data-mk="{E(d["make"])}" data-rec="{s["rec"]}">'
                 + img + f'<span class="ehc-rk sce-mk" title="Maker">{E(d["make"])}</span>'
                 + (f'<span class="ytbadge ehc-yr" title="YouTube rank by tone, of {NR} {GW[g]}">{_SCYTI}YT #{rk}</span>' if rk
-                   else '<span class="ytbadge ehc-yr na" title="YouTube rank coming">' + _SCYTI + 'YT –</span>')
+                   else '')   # 12-03: no "YouTube rank coming" badge
                 + f'<h2><a class="ehc-a" href="{SCE_URL(e)}">{E(d["name"])}</a></h2><p class="ehc-t">{E(d["size"])} {E(d["layout"])} {E(d["asp"])} · {yrs}</p>'
                 + main + f'<p class="ehc-yt">{sub}</p><ul class="ehc-cars" aria-label="Cars with the {E(d["name"])}">{chips}</ul></li>')
     order = sorted(_ST, key=lambda s: (SCE_YTRANK.get(s['e'], 999), SCENG['engines'][s['e']]['make'], s['y0']))

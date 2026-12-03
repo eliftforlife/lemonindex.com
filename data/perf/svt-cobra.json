@@ -9,7 +9,9 @@
  "h1": "Ford Mustang SVT Cobra: performance, engines and what owners say",
  "nhtsa": {
   "make": "FORD",
-  "models": ["MUSTANG"],
+  "models": [
+   "MUSTANG"
+  ],
   "note": "NHTSA files the 2001-2004 SVT Cobra under Mustang (its separate MUSTANG COBRA name only covers 1997-1999), so these counts are every Mustang of these years.",
   "from": 2001
  },
@@ -35,14 +37,62 @@
      "id": "cobra01",
      "name": "SVT Cobra coupe",
      "years": "2001",
-     "hp": {"v": 320, "src": ["sc01"], "note": "at 6,000 rpm"},
-     "tq": {"v": 317, "src": ["sc01"], "note": "lb-ft at 4,750 rpm"},
-     "z60": {"v": 4.8, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
-     "top": {"v": "150 mph", "src": ["wcb"], "note": "electronically limited"},
-     "trans": {"v": "5-speed manual (Tremec TR-3650), rear-drive", "src": ["sc01", "wcb"], "note": "3.27:1 final drive"},
-     "price": {"v": "$28,605", "src": ["wcb"], "note": "2001, base MSRP before options"},
+     "hp": {
+      "v": 320,
+      "src": [
+       "sc01"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 317,
+      "src": [
+       "sc01"
+      ],
+      "note": "lb-ft at 4,750 rpm"
+     },
+     "z60": {
+      "v": 4.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "150 mph",
+      "src": [
+       "wcb"
+      ],
+      "note": "electronically limited"
+     },
+     "trans": {
+      "v": "5-speed manual (Tremec TR-3650), rear-drive",
+      "src": [
+       "sc01",
+       "wcb"
+      ],
+      "note": "3.27:1 final drive"
+     },
+     "price": {
+      "v": "$28,605",
+      "src": [
+       "wcb"
+      ],
+      "note": "2001, base MSRP before options"
+     },
      "what": "Returned after skipping 2000. Revised cylinder heads (better cooling around cylinders 6 to 8) and the Tremec TR-3650 replaced the older T-45 gearbox.",
-     "what_src": ["wcb"]
+     "what_src": [
+      "wcb"
+     ],
+     "weight": {
+      "v": "3,379 lb",
+      "src": [
+       "cc01"
+      ],
+      "note": "base curb weight"
+     }
     }
    ]
   },
@@ -61,15 +111,64 @@
      "name": "SVT Cobra coupe",
      "years": "2003–2004",
      "star": true,
-     "hp": {"v": 390, "src": ["sc03", "wcb"], "note": "at 6,000 rpm"},
-     "tq": {"v": 390, "src": ["sc03", "wcb"], "note": "lb-ft at 3,500 rpm"},
-     "z60": {"v": 4.5, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
-     "top": {"v": "153 mph", "src": ["wcb"], "note": "electronically governed"},
-     "trans": {"v": "6-speed manual (T-56), rear-drive", "src": ["sc03", "wcb"], "note": "independent rear suspension"},
-     "weight": {"v": "3,665 lb", "src": ["wcb"], "note": "coupe"},
-     "price": {"v": "$33,460", "src": ["wcb"], "note": "2003 coupe MSRP; 2004 coupe $34,575"},
+     "hp": {
+      "v": 390,
+      "src": [
+       "sc03",
+       "wcb"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 390,
+      "src": [
+       "sc03",
+       "wcb"
+      ],
+      "note": "lb-ft at 3,500 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "153 mph",
+      "src": [
+       "wcb"
+      ],
+      "note": "electronically governed"
+     },
+     "trans": {
+      "v": "6-speed manual (T-56), rear-drive",
+      "src": [
+       "sc03",
+       "wcb"
+      ],
+      "note": "independent rear suspension"
+     },
+     "weight": {
+      "v": "3,665 lb",
+      "src": [
+       "wcb"
+      ],
+      "note": "coupe"
+     },
+     "price": {
+      "v": "$33,460",
+      "src": [
+       "wcb"
+      ],
+      "note": "2003 coupe MSRP; 2004 coupe $34,575"
+     },
      "what": "2003 was the first year (13,476 built). 2004 was mostly a carryover: a new integrated shift light removed the gas guzzler tax, and 1,010 limited Mystichrome Cobras were built.",
-     "what_src": ["wcb"]
+     "what_src": [
+      "wcb"
+     ]
     }
    ]
   }
@@ -80,11 +179,32 @@
    "what": "4.6-liter V-8, naturally aspirated, dual overhead cams, 32 valves",
    "study": "",
    "page": "",
-   "yt": ["scy", ""],
+   "yt": [
+    "scy",
+    ""
+   ],
    "facts": [
-    ["Output", "320 hp / 317 lb-ft in the 2001 Cobra", ["sc01"]],
-    ["Layout", "4,601 cc, 32-valve DOHC, 9.85:1 compression, 6,800 rpm redline", ["sc01"]],
-    ["Block", "Windsor Aluminum Plant block replaced the earlier Teksid block for 2001", ["wcb"]]
+    [
+     "Output",
+     "320 hp / 317 lb-ft in the 2001 Cobra",
+     [
+      "sc01"
+     ]
+    ],
+    [
+     "Layout",
+     "4,601 cc, 32-valve DOHC, 9.85:1 compression, 6,800 rpm redline",
+     [
+      "sc01"
+     ]
+    ],
+    [
+     "Block",
+     "Windsor Aluminum Plant block replaced the earlier Teksid block for 2001",
+     [
+      "wcb"
+     ]
+    ]
    ],
    "issues": [
     {
@@ -93,7 +213,9 @@
      "rx": "cylinder head|valve seat|valves?|head gasket|overheat",
      "x": "Earlier Cobras had valve-seating problems around cylinders 6 to 8. For 2001 Ford revised the cylinder heads for better cooling there, and a technical service bulletin covered head replacement on earlier cars (per Wikipedia).",
      "fix": "Dealer repair under the bulletin on earlier cars; the 2001 build carries the revised heads. Warranty is long over, so ask a Mustang specialist.",
-     "src": ["wcb"]
+     "src": [
+      "wcb"
+     ]
     }
    ]
   },
@@ -102,11 +224,33 @@
    "what": "4.6-liter V-8, supercharged, DOHC",
    "study": "",
    "page": "",
-   "yt": ["scy", ""],
+   "yt": [
+    "scy",
+    ""
+   ],
    "facts": [
-    ["Output", "390 hp / 390 lb-ft in the 2003-2004 Cobra", ["sc03", "wcb"]],
-    ["Boost", "Eaton Roots-type supercharger with a water-to-air intercooler", ["sc03"]],
-    ["Block", "Cast-iron block, DOHC four valves per cylinder", ["sc03"]]
+    [
+     "Output",
+     "390 hp / 390 lb-ft in the 2003-2004 Cobra",
+     [
+      "sc03",
+      "wcb"
+     ]
+    ],
+    [
+     "Boost",
+     "Eaton Roots-type supercharger with a water-to-air intercooler",
+     [
+      "sc03"
+     ]
+    ],
+    [
+     "Block",
+     "Cast-iron block, DOHC four valves per cylinder",
+     [
+      "sc03"
+     ]
+    ]
    ],
    "issues": [
     {
@@ -115,24 +259,67 @@
      "rx": "accelerator pedal|gas pedal|pedal (stuck|sticks|caught|carpet|did not return)|throttle (stuck|stay)",
      "x": "NHTSA recall 06V-108 (Ford 06S43) covers certain 2003 and 2004 Mustang Cobras: the back of the pedal could catch on the floor carpet during heavy throttle and keep the car from returning to idle.",
      "fix": "Dealer installs a shield over the carpet cutout for free (NHTSA 06V-108). Check your VIN at nhtsa.gov/recalls.",
-     "src": ["r06"]
+     "src": [
+      "r06"
+     ]
     }
    ]
   }
  },
  "compare": [
-  {"slug": "mustang-gt", "name": "Ford Mustang GT"},
-  {"slug": "shelby-gt500", "name": "Shelby GT500"},
-  {"slug": "shelby-gt350", "name": "Shelby GT350"},
-  {"slug": "camaro-ss", "name": "Chevrolet Camaro SS"}
+  {
+   "slug": "mustang-gt",
+   "name": "Ford Mustang GT"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  },
+  {
+   "slug": "shelby-gt350",
+   "name": "Shelby GT350"
+  },
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  }
  ],
  "sources": {
-  "sc01": {"t": "Supercars.net: 2001 Ford Mustang SVT Cobra (engine and gearbox specs)", "u": "https://www.supercars.net/blog/2001-ford-mustang-svt-cobra/", "k": "outlet"},
-  "sc03": {"t": "Supercars.net: 2003 Ford Mustang SVT Cobra (390 hp, T-56, supercharger specs)", "u": "https://www.supercars.net/blog/2003-ford-mustang-svt-cobra/", "k": "outlet"},
-  "wcb": {"t": "Wikipedia: Ford Mustang SVT Cobra (2001 and 2003-2004 sections: MSRP, weight, production, top speed)", "u": "https://en.wikipedia.org/wiki/Ford_Mustang_SVT_Cobra", "k": "Wikipedia (fallback)"},
-  "z60": {"t": "0-60specs.com: Mustang SVT Cobra 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)", "u": "https://www.0-60specs.com/index.php/ford/mustang-svt-cobra-0-60-times", "k": "magazine tests, aggregated"},
-  "r06": {"t": "NHTSA recall 06V-108: Mustang Cobra accelerator pedal, 2003 and 2004 records", "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2003", "k": "NHTSA"},
-  "nhtsa": {"t": "NHTSA owner complaints and recalls", "u": "https://www.nhtsa.gov/recalls", "k": "NHTSA"}
+  "sc01": {
+   "t": "Supercars.net: 2001 Ford Mustang SVT Cobra (engine and gearbox specs)",
+   "u": "https://www.supercars.net/blog/2001-ford-mustang-svt-cobra/",
+   "k": "outlet"
+  },
+  "sc03": {
+   "t": "Supercars.net: 2003 Ford Mustang SVT Cobra (390 hp, T-56, supercharger specs)",
+   "u": "https://www.supercars.net/blog/2003-ford-mustang-svt-cobra/",
+   "k": "outlet"
+  },
+  "wcb": {
+   "t": "Wikipedia: Ford Mustang SVT Cobra (2001 and 2003-2004 sections: MSRP, weight, production, top speed)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_SVT_Cobra",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Mustang SVT Cobra 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)",
+   "u": "https://www.0-60specs.com/index.php/ford/mustang-svt-cobra-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r06": {
+   "t": "NHTSA recall 06V-108: Mustang Cobra accelerator pedal, 2003 and 2004 records",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2003",
+   "k": "NHTSA"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  },
+  "cc01": {
+   "t": "Cars.com: 2001 Ford Mustang SVT Cobra specs",
+   "u": "https://www.cars.com/research/ford-mustang-2001/specs/11650",
+   "k": "outlet"
+  }
  },
  "yt_study": "car-svt-cobra",
  "img": "/assets/ai-perf/svt-cobra.webp?v=1"
