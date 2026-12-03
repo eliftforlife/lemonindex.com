@@ -11,7 +11,7 @@
 import json as _lcj, os as _lcos, re as _lcre, html as _lch
 import listing_v2 as _LCV2
 
-LC_V = '1202r6'
+LC_V = '1202r7'
 _LC_DIR = f'{OUT}/listing-check'
 _LC_TAG = _lcre.compile(r'<[^>]+>')
 _lc_txt = lambda s: _lcre.sub(r'\s+', ' ', _lch.unescape(_LC_TAG.sub('', s or ''))).strip()

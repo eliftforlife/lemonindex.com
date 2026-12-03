@@ -30,7 +30,9 @@ export const lcFile = id => String(id).replace(/[^A-Za-z0-9-]/g, '_');   // same
 const sq = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const BRAND_ALIAS = { chevrolet: ['chevy'], volkswagen: ['vw'], mercedesbenz: ['mercedes', 'benz', 'mb'], ram: ['dodge', 'dodgeram'], landrover: ['rangerover'],
   mini: ['minicooper'], alfaromeo: ['alfa'], hyundai: [], gmc: [], infiniti: ['infinity'], lexus: [], mazda: [], toyota: ['toyta'], honda: [] };
-const MIN_YEAR = 1980, MAX_YEAR = new Date().getUTCFullYear() + 1;
+// 12-02 r7: the newest year is worked out per request. Workers read the clock as 1970 while the module loads, so a module-level
+// `new Date()` capped years at 1971 and refused every car.
+const MIN_YEAR = 1980, maxYear = () => new Date(Date.now()).getUTCFullYear() + 1;
 
 let IDXC = null;
 function prepIndex(idx) {
@@ -90,7 +92,7 @@ export function readCar(text, idx) {
   const I = prepIndex(idx), low = text.toLowerCase(), toks = [];
   for (let m, re = /[a-z0-9]+/g; (m = re.exec(low));) toks.push({ w: m[0], at: m.index });
   const years = toks.map((t, i) => ({ i, y: /^\d{4}$/.test(t.w) ? +t.w : /^\d{2}$/.test(t.w) && /['’]/.test(low[t.at - 1] || '') ? 2000 + +t.w : null }))
-    .filter(x => x.y && x.y >= MIN_YEAR && x.y <= MAX_YEAR);
+    .filter(x => x.y && x.y >= MIN_YEAR && x.y <= maxYear());
   const brandAt = new Map();                                       // token index -> brand keys mentioned there
   for (let i = 0; i < toks.length; i++) for (let k = 1; k <= 2 && i + k <= toks.length; k++) {
     const s = toks.slice(i, i + k).map(t => t.w).join(''); const b = I.brands.get(s);
@@ -490,7 +492,7 @@ export function readFields(car, idx, text) {
   if (!car || typeof car !== 'object' || Array.isArray(car)) throw new LcError('fields', 400);
   const m = prepIndex(idx).byId.get(typeof car.model === 'string' ? car.model : '');
   const year = int(car.year), miles = int(car.miles), price = car.price == null || car.price === '' ? null : int(car.price);
-  const bad = !m ? 'model' : !(year >= MIN_YEAR && year <= MAX_YEAR) ? 'year' : !(miles >= 0 && miles <= 600000) ? 'miles'
+  const bad = !m ? 'model' : !(year >= MIN_YEAR && year <= maxYear()) ? 'year' : !(miles >= 0 && miles <= 600000) ? 'miles'
     : price != null && !(price >= 500 && price <= 500000) ? 'price' : null;
   if (bad) { console.log('lc: fields', bad); throw new LcError('fields:' + bad, 400); }
   const trim = cleanTrim(car.trim);
