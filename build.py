@@ -2701,7 +2701,7 @@ exec(open('studies_month.py', encoding='utf-8').read())   # 11-12 monthly data s
 exec(open('electric_pages.py', encoding='utf-8').read())
 exec(open('brands_pages.py', encoding='utf-8').read())   # 11-03 brand pages
 exec(open('vehicles_pages.py', encoding='utf-8').read())   # 11-04 planes + motorcycles
-ytq_build()   # 11-25 viewer-requested vehicles: YouTube-only pages (yt_req_pages.py)
+YTQ_URLS = ytq_build() or []   # 11-25 viewer-requested vehicles: YouTube-only pages (yt_req_pages.py); 12-03: their URLs now go in the sitemap (thin ones drop out as noindex)
 exec(open('advanced_pages.py', encoding='utf-8').read())   # 11-06 advanced mode (11-25: no longer built; defines ADV_REDIRECTS, run after the alias stubs)
 exec(open('engine_pages.py', encoding='utf-8').read())   # 11-10 engine code search + code pages (before gap_pages: the hub lists them)
 exec(open('symptom_pages.py', encoding='utf-8').read())   # 11-14 growth plan 2C: car symptom pages /symptoms/ from NHTSA complaint text (after the code pages it links, before gap_pages: the check engine hub links them)
@@ -2757,7 +2757,7 @@ _404 = re.sub(r'<main>.*</main>', lambda m: (
 _404 = _404.replace('</body>', f'<script src="/assets/lx404.js?v={LXS_V}" defer></script></body>', 1)
 open(f'{OUT}/404.html', 'w', encoding='utf-8').write(_404)
 RCLP = 'pages'; exec(open('recall_pages.py', encoding='utf-8').read())   # 11-14 growth plan 2B-1: /recalls/ hub, make and model recall pages (RCL_URLS)
-urls = ['/', '/rankings/', STUDY, '/studies/', '/method/'] + globals().get('LS_URLS', []) + ['/vin/', '/car-loan-rates/', '/vote/', '/data/', '/brands/'] + PERF_URLS + JDM_URLS + (SUB_ALL() if 'SUB_ALL' in globals() else []) + CAT_URLS + burls + purls + murls + surls + eurls + GAP_URLS + CODE_URLS + globals().get('SYM_URLS', []) + SEO_URLS + EXTRA_URLS + BMW_URLS + SCE_URLS + AE_URLS + yurls + ADV_URLS + curls + LEGAL_URLS + UXC_URLS + MST_URLS + globals().get('HD_URLS', []) + globals().get('VE_URLS', []) + globals().get('RC_URLS', []) + globals().get('CM_URLS', []) + globals().get('RCL_URLS', []) + globals().get('UK_URLS', [])
+urls = ['/', '/rankings/', STUDY, '/studies/', '/method/'] + globals().get('LS_URLS', []) + ['/vin/', '/car-loan-rates/', '/vote/', '/data/', '/brands/'] + PERF_URLS + JDM_URLS + (SUB_ALL() if 'SUB_ALL' in globals() else []) + CAT_URLS + burls + purls + murls + surls + eurls + GAP_URLS + CODE_URLS + globals().get('SYM_URLS', []) + SEO_URLS + EXTRA_URLS + BMW_URLS + SCE_URLS + AE_URLS + yurls + ADV_URLS + curls + LEGAL_URLS + UXC_URLS + MST_URLS + globals().get('HD_URLS', []) + globals().get('VE_URLS', []) + globals().get('RC_URLS', []) + globals().get('CM_URLS', []) + globals().get('RCL_URLS', []) + globals().get('UK_URLS', []) + globals().get('YTQ_URLS', [])
 exec(open('quality_gate.py', encoding='utf-8').read())   # 11-18 low-value review fix: thin pages noindex + out of the sitemap (THIN)
 # 11-23 (GSC "Not found (404)" email of 11-19): the sitemap lists only real pages. The built file must exist and must not be a
 # redirect stub (alias_pages.py, K5 stubs) or noindex. Runs on quick builds too, against the docs/ left by the last full build.
