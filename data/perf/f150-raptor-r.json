@@ -1,0 +1,239 @@
+{
+ "slug": "f150-raptor-r",
+ "name": "Ford F-150 Raptor R",
+ "short": "Raptor R",
+ "make": "Ford",
+ "page": "/cars/f150-raptor-r/",
+ "focus": "rr",
+ "star": "rr24",
+ "h1": "Ford F-150 Raptor R: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "F-150"
+  ],
+  "from": 2023,
+  "note": "NHTSA files the Raptor R under F-150, so these counts are every F-150 of these years."
+ },
+ "compare": [
+  {
+   "slug": "f150-raptor",
+   "name": "Ford F-150 Raptor"
+  },
+  {
+   "slug": "ram-trx",
+   "name": "Ram 1500 TRX"
+  },
+  {
+   "slug": "svt-lightning",
+   "name": "Ford F-150 SVT Lightning"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  }
+ ],
+ "yt_study": "car-f150-raptor-r",
+ "img": "/assets/ai-perf/f150-raptor-r.webp?v=1",
+ "topics_extra": {
+  "Supercharger / boost": "supercharg\\w*|boost",
+  "37-inch tires / wheels": "37.?inch|lug nuts?|wheel (stud|bolt)s?",
+  "10-speed shifting": "10.?speed|10r80|harsh (shift|downshift)",
+  "Fox shocks / Live Valve": "fox shocks?|live valve|shocks? (leak\\w*|fail\\w*|blown)"
+ },
+ "gens": [
+  {
+   "id": "rr",
+   "code": "Raptor R (13th gen F-150)",
+   "years": "2023–",
+   "y0": 2023,
+   "y1": 2026,
+   "engine": "predator",
+   "body": "SuperCrew pickup",
+   "tag": "Supercharged 5.2 V8 Raptor: 700 hp in 2023, 720 hp from 2024, 10-speed automatic, four-wheel drive.",
+   "variants": [
+    {
+     "id": "rr23",
+     "name": "Raptor R",
+     "years": "2023",
+     "hp": {
+      "v": 700,
+      "src": [
+       "drr"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 640,
+      "src": [
+       "drr"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60f"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "10-speed automatic, four-wheel drive",
+      "src": [
+       "drr"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "6,077 lb",
+      "src": [
+       "drr"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$109,245",
+      "src": [
+       "drr"
+      ],
+      "note": "2023 base price; destination not stated"
+     },
+     "what": "Launch year: 5.2 supercharged V8 and 37-inch tires from the factory.",
+     "what_src": [
+      "drr"
+     ]
+    },
+    {
+     "id": "rr24",
+     "name": "Raptor R",
+     "years": "2024–",
+     "star": true,
+     "hp": {
+      "v": 720,
+      "src": [
+       "ftr24"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 640,
+      "src": [
+       "ftr24"
+      ],
+      "note": "lb-ft, unchanged"
+     },
+     "z60": {
+      "v": 3.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60f"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "10-speed automatic, four-wheel drive",
+      "src": [
+       "drr"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$111,550",
+      "src": [
+       "ma24"
+      ],
+      "note": "2024, includes $1,995 destination"
+     },
+     "what": "+20 hp from less intake restriction and a recalibrated tune; Fox Dual Live Valve shocks, bigger screens, wireless CarPlay and Android Auto.",
+     "what_src": [
+      "ftr24",
+      "ma24"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "predator": {
+   "name": "Ford 5.2 supercharged Predator V8",
+   "what": "5.2-liter V8, supercharged",
+   "study": "ford-predator",
+   "page": "/engines/ford-predator/",
+   "yt": [
+    "scy",
+    "ford-predator"
+   ],
+   "facts": [
+    [
+     "Output",
+     "700 hp / 640 lb-ft in 2023; 720 hp / 640 lb-ft from 2024",
+     [
+      "drr",
+      "ftr24"
+     ]
+    ],
+    [
+     "2024 change",
+     "Less air-intake restriction and a new calibration, which also widens the torque curve",
+     [
+      "ftr24"
+     ]
+    ],
+    [
+     "Drivetrain",
+     "10-speed automatic, four-wheel drive, 37-inch tires",
+     [
+      "drr"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine recall found",
+     "kind": "Recall",
+     "rx": "",
+     "x": "None of the 13 NHTSA recalls listed for 2023 F-150s names the Raptor R or its supercharged V8; most cover other trims and models. Check your VIN at nhtsa.gov/recalls.",
+     "fix": "",
+     "src": [
+      "rf23"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "z60f": {
+   "t": "0-60specs.com: Ford F-150 0-60 runs by magazine (Raptor R, SVT Lightning)",
+   "u": "https://www.0-60specs.com/ford/f-150-0-60-times/",
+   "k": "magazine tests, aggregated"
+  },
+  "ftr24": {
+   "t": "Ford From the Road: New F-150 Raptor R cranks out 720 horsepower (Dec 2023)",
+   "u": "https://www.fromtheroad.ford.com/us/en/articles/2023/dashing-through-the-sand--new-ford-f-150-raptor-r-cranks-out-720.html",
+   "k": "Ford"
+  },
+  "ma24": {
+   "t": "Motor Authority: 2024 Ford F-150 Raptor R price",
+   "u": "https://www.motorauthority.com/news/1141798_2024-ford-f-150-raptor-r-price",
+   "k": "outlet"
+  },
+  "drr": {
+   "t": "The Drive: 2023 Ford F-150 Raptor R review, specs, price (May 2023)",
+   "u": "https://www.thedrive.com/car-reviews/2023-ford-f-150-raptor-r-review-specs-price-options-impressions",
+   "k": "outlet"
+  },
+  "rf23": {
+   "t": "NHTSA recalls API: Ford F-150, model year 2023",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=f-150&modelYear=2023",
+   "k": "NHTSA"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "slug": "cobalt-ss",
+ "name": "Chevrolet Cobalt SS",
+ "short": "Cobalt SS",
+ "make": "Chevrolet",
+ "page": "/cars/cobalt-ss/",
+ "focus": "turbo",
+ "star": "ss-turbo",
+ "h1": "Chevrolet Cobalt SS: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "CHEVROLET",
+  "models": [
+   "COBALT SS"
+  ],
+  "note": "NHTSA only has a separate COBALT SS name for 2008–2010 (the turbo cars). Supercharged 2005–2007 SS owners filed under plain Cobalt, which also covers every other Cobalt, so those years are not counted here."
+ },
+ "topics_extra": {
+  "Ignition switch": "ignition (switch)?|key (turn|moved|slip)",
+  "Power steering": "power steering|loss of (power )?(assist|steering)|steering (assist|warning|light|heavy)",
+  "Turbo / boost": "turbo(charger)?|boost|wastegate|blow.?off",
+  "Clutch": "\\bclutch\\b",
+  "Supercharger": "supercharger|blower"
+ },
+ "gens": [
+  {
+   "id": "sc",
+   "code": "Cobalt SS Supercharged",
+   "years": "2005–2007",
+   "y0": 2005,
+   "y1": 2007,
+   "engine": "LSJ",
+   "body": "Coupe",
+   "tag": "The first Cobalt SS: a supercharged 2.0-liter four with 205 hp, front-drive, 5-speed manual.",
+   "variants": [
+    {
+     "id": "ss-sc",
+     "name": "SS Supercharged coupe",
+     "years": "2005–2007",
+     "star": true,
+     "hp": {
+      "v": 205,
+      "src": [
+       "wcs"
+      ],
+      "note": "at 5,600 rpm"
+     },
+     "tq": {
+      "v": 200,
+      "src": [
+       "wcs"
+      ],
+      "note": "lb-ft at 4,400 rpm"
+     },
+     "z60": {
+      "v": 5.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "158 mph",
+      "src": [
+       "wcs"
+      ],
+      "note": "ECU-limited"
+     },
+     "trans": {
+      "v": "5-speed manual (Saab F35), front-drive",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,925 lb",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "what": "Launched as a 2005 model; 2007 was the last supercharged year before the turbo car took over.",
+     "what_src": [
+      "wcs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "code": "Cobalt SS Turbo",
+   "years": "2008–2010",
+   "y0": 2008,
+   "y1": 2010,
+   "engine": "LNF",
+   "body": "Coupe, sedan (2009)",
+   "tag": "A direct-injected turbo 2.0-liter with 260 hp; the quickest Cobalt, with launch control and no-lift shift.",
+   "variants": [
+    {
+     "id": "ss-turbo",
+     "name": "SS Turbo coupe",
+     "years": "2008–2010",
+     "star": true,
+     "hp": {
+      "v": 260,
+      "src": [
+       "wcs"
+      ],
+      "note": "at 5,300 rpm"
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "wcs"
+      ],
+      "note": "lb-ft at 2,000 rpm"
+     },
+     "z60": {
+      "v": 5.7,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "wcs"
+      ],
+      "note": "ECU-limited"
+     },
+     "trans": {
+      "v": "5-speed manual (Saab F35), front-drive",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,975 lb",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$22,995",
+      "src": [
+       "wcs"
+      ],
+      "note": "2008 turbo coupe MSRP; $24,095 for 2009"
+     },
+     "what": "2009 added an optional Reconfigurable Performance Display; for 2010 it and a power sunroof became standard.",
+     "what_src": [
+      "wcs"
+     ]
+    },
+    {
+     "id": "ss-turbo-sedan",
+     "name": "SS Turbo sedan",
+     "years": "2009",
+     "hp": {
+      "v": 260,
+      "src": [
+       "wcs"
+      ],
+      "note": "at 5,300 rpm"
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "wcs"
+      ],
+      "note": "lb-ft at 2,000 rpm"
+     },
+     "z60": {
+      "v": 5.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "wcs"
+      ],
+      "note": "ECU-limited"
+     },
+     "trans": {
+      "v": "5-speed manual (Saab F35), front-drive",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,001 lb",
+      "src": [
+       "wcs"
+      ],
+      "note": ""
+     },
+     "what": "Sedan added for 2009 and dropped again for 2010.",
+     "what_src": [
+      "wcs"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "LSJ": {
+   "name": "GM LSJ 2.0 Ecotec",
+   "what": "2.0-liter inline-4, supercharged",
+   "facts": [
+    [
+     "Output",
+     "205 hp / 200 lb-ft",
+     [
+      "wcs"
+     ]
+    ],
+    [
+     "Supercharger",
+     "Eaton M62 Roots-type with an air-to-liquid intercooler, about 12 psi",
+     [
+      "wcs",
+      "wcob"
+     ]
+    ],
+    [
+     "Compression / limit",
+     "9.5:1; 6,450 rpm engine speed limit",
+     [
+      "wcs"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Ignition switch recall (engine shuts off)",
+     "kind": "Recall",
+     "rx": "ignition (switch)?|key (turn|moved|slip)|(shut|shuts|cut|cuts|turn|turns) off (while|when)|stall(ed|s|ing)?",
+     "x": "In 2014 GM recalled Cobalts and other small cars because the ignition switch can slip out of Run, shutting off the engine and, in a crash, keeping the air bags from firing.",
+     "fix": "Dealer replaces the ignition switch for free (NHTSA 14V-047; related key recall 14V-171).",
+     "src": [
+      "r09",
+      "wcob"
+     ]
+    },
+    {
+     "t": "Electric power steering assist loss (recall)",
+     "kind": "Recall",
+     "rx": "power steering|loss of (power )?(assist|steering)|steering (assist|warning|light|heavy)",
+     "x": "Power steering assist can suddenly drop out on 2005–2010 Cobalts, so the wheel needs much more effort at low speed.",
+     "fix": "Dealer replaces the electric power steering motor for free (NHTSA 10V-073).",
+     "src": [
+      "r09"
+     ]
+    }
+   ]
+  },
+  "LNF": {
+   "name": "GM LNF 2.0 Ecotec",
+   "what": "2.0-liter inline-4, turbocharged, direct injection",
+   "facts": [
+    [
+     "Output",
+     "260 hp / 260 lb-ft",
+     [
+      "wcs"
+     ]
+    ],
+    [
+     "Boost and fuel",
+     "Turbocharger up to about 20 psi, direct injection, variable valve timing",
+     [
+      "wcob"
+     ]
+    ],
+    [
+     "Compression / limit",
+     "9.2:1; 6,300 rpm engine speed limit",
+     [
+      "wcs"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Ignition switch recall (engine shuts off)",
+     "kind": "Recall",
+     "rx": "ignition (switch)?|key (turn|moved|slip)|(shut|shuts|cut|cuts|turn|turns) off (while|when)|stall(ed|s|ing)?",
+     "x": "In 2014 GM recalled Cobalts and other small cars because the ignition switch can slip out of Run, shutting off the engine and, in a crash, keeping the air bags from firing.",
+     "fix": "Dealer replaces the ignition switch for free (NHTSA 14V-047; related key recall 14V-171).",
+     "src": [
+      "r09",
+      "wcob"
+     ]
+    },
+    {
+     "t": "Electric power steering assist loss (recall)",
+     "kind": "Recall",
+     "rx": "power steering|loss of (power )?(assist|steering)|steering (assist|warning|light|heavy)",
+     "x": "Power steering assist can suddenly drop out on 2005–2010 Cobalts, so the wheel needs much more effort at low speed.",
+     "fix": "Dealer replaces the electric power steering motor for free (NHTSA 10V-073).",
+     "src": [
+      "r09"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "wrx-sti",
+   "name": "Subaru WRX STI"
+  },
+  {
+   "slug": "lancer-evolution",
+   "name": "Mitsubishi Lancer Evolution"
+  },
+  {
+   "slug": "focus-rs",
+   "name": "Ford Focus RS"
+  },
+  {
+   "slug": "golf-r",
+   "name": "Volkswagen Golf R"
+  }
+ ],
+ "sources": {
+  "wcs": {
+   "t": "Wikipedia: Chevrolet Cobalt SS",
+   "u": "https://en.wikipedia.org/wiki/Chevrolet_Cobalt_SS",
+   "k": "Wikipedia (fallback)"
+  },
+  "wcob": {
+   "t": "Wikipedia: Chevrolet Cobalt",
+   "u": "https://en.wikipedia.org/wiki/Chevrolet_Cobalt",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Chevrolet Cobalt SS 0-60 runs by magazine (Car and Driver, Motor Trend, Road & Track)",
+   "u": "https://www.0-60specs.com/index.php/chevrolet/cobalt-ss-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r09": {
+   "t": "NHTSA recalls for the 2009 Chevrolet Cobalt (14V-047, 14V-171, 10V-073 and others)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=cobalt&modelYear=2009",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-cobalt-ss",
+ "img": "/assets/ai-perf/cobalt-ss.webp?v=1"
+}

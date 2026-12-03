@@ -1,0 +1,251 @@
+{
+ "slug": "mustang-boss-302",
+ "name": "Ford Mustang Boss 302",
+ "short": "Boss 302",
+ "make": "Ford",
+ "page": "/cars/mustang-boss-302/",
+ "focus": "s197-boss",
+ "star": "boss302",
+ "h1": "Ford Mustang Boss 302: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "MUSTANG"
+  ],
+  "note": "NHTSA has no separate Boss 302 name. NHTSA files these under Mustang, so these counts include every Mustang of these years, not only this version."
+ },
+ "compare": [
+  {
+   "slug": "mustang-gt",
+   "name": "Ford Mustang GT"
+  },
+  {
+   "slug": "shelby-gt350",
+   "name": "Shelby GT350"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  },
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  },
+  {
+   "slug": "challenger-392",
+   "name": "Dodge Challenger 392"
+  }
+ ],
+ "yt_study": "car-mustang-boss-302",
+ "img": "/assets/ai-perf/mustang-boss-302.webp?v=1",
+ "topics_extra": {
+  "MT-82 manual gearbox": "mt-?82|grind(s|ing)? (into|in) gear|hard to shift|won'?t (go|shift) into gear",
+  "Clutch": "\\bclutch\\b",
+  "Engine tick": "\\btick(s|ing)?\\b",
+  "Reverse / range sensor": "reverse (gear|lamp|light)|back ?up (lamp|light)"
+ },
+ "gens": [
+  {
+   "id": "s197-boss",
+   "code": "S197 Boss 302",
+   "years": "2012–2013",
+   "y0": 2012,
+   "y1": 2013,
+   "engine": "boss302",
+   "body": "Coupe",
+   "tag": "Track-focused S197 Mustang with a 444 hp 5.0, a six-speed manual only and a limited Laguna Seca version.",
+   "variants": [
+    {
+     "id": "boss302",
+     "name": "Boss 302",
+     "years": "2012–2013",
+     "star": true,
+     "hp": {
+      "v": 444,
+      "src": [
+       "w5"
+      ],
+      "note": "at 7,500 rpm; some launch material says 440"
+     },
+     "tq": {
+      "v": 380,
+      "src": [
+       "w5"
+      ],
+      "note": "lb-ft at 4,250 rpm"
+     },
+     "z60": {
+      "v": 4.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual, 3.73 rear axle, rear-drive",
+      "src": [
+       "w5"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,631 lb",
+      "src": [
+       "w5"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$40,995",
+      "src": [
+       "ms12"
+      ],
+      "note": "2012 base price"
+     },
+     "what": "Brembo brakes, adjustable shocks, Pirelli P Zero tires and a limited-slip rear axle.",
+     "what_src": [
+      "ms12",
+      "w5"
+     ]
+    },
+    {
+     "id": "boss302-ls",
+     "name": "Boss 302 Laguna Seca",
+     "years": "2012–2013",
+     "hp": {
+      "v": 444,
+      "src": [
+       "w5"
+      ],
+      "note": "at 7,500 rpm"
+     },
+     "tq": {
+      "v": 380,
+      "src": [
+       "w5"
+      ],
+      "note": "lb-ft at 4,250 rpm"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual, Torsen rear differential optional, rear-drive",
+      "src": [
+       "w5"
+      ],
+      "note": ""
+     },
+     "what": "Recaro seats, revised suspension and an X-brace in place of the rear seats; limited to about 750 cars a year over two years.",
+     "what_src": [
+      "w5"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "boss302": {
+   "name": "Ford 5.0 Boss 302",
+   "what": "5.0-liter V8, DOHC 4-valve",
+   "study": "",
+   "page": "",
+   "yt": [
+    "scy",
+    ""
+   ],
+   "facts": [
+    [
+     "Output",
+     "444 hp at 7,500 rpm, 380 lb-ft at 4,250 rpm",
+     [
+      "w5"
+     ]
+    ],
+    [
+     "Compression",
+     "11.0:1, redline 7,500 rpm",
+     [
+      "ms12"
+     ]
+    ],
+    [
+     "Gearbox",
+     "Six-speed manual only (MT-82)",
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "MT-82 manual gearbox lawsuit (disputed)",
+     "kind": "Lawsuit",
+     "rx": "mt-?82|grind(s|ing)? (into|in) gear|hard to shift|won'?t (go|shift) into gear",
+     "x": "A 2020 lawsuit says the Getrag MT-82 six-speed in 2011-2020 Mustangs slips, jerks and clashes gears. Ford denies a defect and blames wear. The article does not name the Boss 302, which used the MT-82 per Wikipedia.",
+     "fix": "Ford issued service bulletins to dealers; no recall.",
+     "src": [
+      "drive20",
+      "w5"
+     ]
+    },
+    {
+     "t": "No engine recall",
+     "kind": "Recall",
+     "rx": "",
+     "x": "NHTSA lists no recall on the 5.0 for 2012 or 2013 Mustangs. The recalls found cover air bag inflators and an automatic-only reverse sensor.",
+     "fix": "",
+     "src": [
+      "rm12",
+      "rm13"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "w5": {
+   "t": "Wikipedia: Ford Mustang (fifth generation)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ford Mustang 0-60 runs by magazine (Car and Driver, MotorTrend, MotorWeek)",
+   "u": "https://www.0-60specs.com/ford/mustang-0-60-times/",
+   "k": "magazine tests, aggregated"
+  },
+  "ms12": {
+   "t": "MustangSpecs: 2012 Ford Mustang Boss 302 guide",
+   "u": "https://www.mustangspecs.com/2012-ford-mustang-boss-302-model/",
+   "k": "spec aggregator"
+  },
+  "rm12": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2012",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2012",
+   "k": "NHTSA"
+  },
+  "rm13": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2013",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2013",
+   "k": "NHTSA"
+  },
+  "drive20": {
+   "t": "The Drive: Mustang owners file lawsuit over six-speed manual transmissions (Jun 2020)",
+   "u": "https://www.thedrive.com/news/33972/fed-up-ford-mustang-owners-file-lawsuit-over-faulty-six-speed-manual-transmissions",
+   "k": "outlet"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

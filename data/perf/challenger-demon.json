@@ -1,0 +1,402 @@
+{
+ "slug": "challenger-demon",
+ "name": "Dodge Challenger SRT Demon",
+ "short": "Challenger Demon",
+ "make": "Dodge",
+ "page": "/cars/challenger-demon/",
+ "focus": "d18",
+ "star": "d18-100",
+ "h1": "Dodge Challenger SRT Demon: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "DODGE",
+  "models": [
+   "CHALLENGER"
+  ],
+  "note": "NHTSA files the Challenger SRT Demon under Challenger, so these counts are every Challenger of these years."
+ },
+ "topics_extra": {
+  "Supercharger noise": "supercharger (noise|rattle|whine|bearings?)|blower (noise|rattle|bearings?)|coupler",
+  "Cruise control": "cruise( control)?|unintended acceleration",
+  "Stall / no-start": "stall(ed|s|ing)?|no.?start|won.?t start|pcm",
+  "Fuel / E85": "e85|flex.?fuel|fuel (pump|leak|rail)",
+  "Parking brake": "parking brake|park(ing)? brake"
+ },
+ "gens": [
+  {
+   "id": "d18",
+   "code": "SRT Demon",
+   "years": "2018",
+   "y0": 2018,
+   "y1": 2018,
+   "engine": "demon",
+   "body": "Coupe",
+   "tag": "A one-year, 3,300-car drag-strip Challenger: 808 hp on 91 octane, 840 hp on 100 octane, TransBrake and drag radials.",
+   "variants": [
+    {
+     "id": "d18-100",
+     "name": "SRT Demon (100 octane, red key)",
+     "years": "2018",
+     "star": true,
+     "hp": {
+      "v": 840,
+      "src": [
+       "wdem",
+       "wh"
+      ],
+      "note": "on 100-octane fuel with the red key fob"
+     },
+     "tq": {
+      "v": 770,
+      "src": [
+       "wdem"
+      ],
+      "note": "lb-ft on 100 octane"
+     },
+     "z60": {
+      "v": null,
+      "claim": 2.3,
+      "csrc": [
+       "wdem",
+       "hag"
+      ]
+     },
+     "top": {
+      "v": "168 mph",
+      "src": [
+       "wdem"
+      ],
+      "note": "factory-limited"
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF) with TransBrake, rear-drive",
+      "src": [
+       "wdem",
+       "hag"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "about 4,255 lb",
+      "src": [
+       "wdem"
+      ],
+      "note": "Wikipedia also gives 4,237 lb; roughly 215 lb less than a Hellcat"
+     },
+     "price": {
+      "v": "$86,090",
+      "src": [
+       "kbb18"
+      ],
+      "note": "2018, includes $1,095 destination and $1,700 gas-guzzler tax"
+     },
+     "what": "The only Demon year: 3,300 built, the last leaving the Brampton line on May 31, 2018.",
+     "what_src": [
+      "wdem"
+     ]
+    },
+    {
+     "id": "d18-91",
+     "name": "SRT Demon (91 octane)",
+     "years": "2018",
+     "hp": {
+      "v": 808,
+      "src": [
+       "wdem",
+       "wh",
+       "kbb18"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 717,
+      "src": [
+       "wdem"
+      ],
+      "note": "lb-ft on 91 octane"
+     },
+     "z60": {
+      "v": null,
+      "claim": 2.3,
+      "csrc": [
+       "wdem",
+       "hag"
+      ]
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF) with TransBrake, rear-drive",
+      "src": [
+       "wdem"
+      ],
+      "note": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "d23",
+   "code": "SRT Demon 170",
+   "years": "2023",
+   "y0": 2023,
+   "y1": 2023,
+   "engine": "demon170",
+   "body": "Coupe",
+   "tag": "The last Challenger: a 3.0-liter-supercharger Hemi making 1,025 hp on E85 (900 hp on pump gas).",
+   "variants": [
+    {
+     "id": "d23-e85",
+     "name": "SRT Demon 170 (E85)",
+     "years": "2023",
+     "star": true,
+     "hp": {
+      "v": 1025,
+      "src": [
+       "m23",
+       "wdem"
+      ],
+      "note": "at 6,500 rpm, needs a blend over 65% ethanol"
+     },
+     "tq": {
+      "v": 945,
+      "src": [
+       "m23",
+       "wdem"
+      ],
+      "note": "lb-ft at 4,200 rpm"
+     },
+     "z60": {
+      "v": null,
+      "claim": 1.66,
+      "csrc": [
+       "m23",
+       "wdem"
+      ]
+     },
+     "trans": {
+      "v": "8-speed automatic with TransBrake 2.0, rear-drive",
+      "src": [
+       "m23"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$96,666",
+      "src": [
+       "m23",
+       "wdem"
+      ],
+      "note": "2023, before destination"
+     },
+     "what": "A larger 3.0-liter supercharger at 21.3 psi; a Pitch-Black Demon 170 was the final Challenger built (Dec 22, 2023).",
+     "what_src": [
+      "m23",
+      "wdem"
+     ]
+    },
+    {
+     "id": "d23-e10",
+     "name": "SRT Demon 170 (E10 pump gas)",
+     "years": "2023",
+     "hp": {
+      "v": 900,
+      "src": [
+       "m23"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 810,
+      "src": [
+       "m23"
+      ],
+      "note": "lb-ft"
+     },
+     "trans": {
+      "v": "8-speed automatic with TransBrake 2.0, rear-drive",
+      "src": [
+       "m23"
+      ],
+      "note": ""
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "demon": {
+   "name": "Demon 6.2 supercharged HEMI (2018)",
+   "what": "6.2-liter V-8, supercharged",
+   "study": "chrysler-hellcat",
+   "page": "/engines/chrysler-hellcat/",
+   "yt": [
+    "scy",
+    "chrysler-hellcat"
+   ],
+   "facts": [
+    [
+     "Output",
+     "808 hp on 91 octane, 840 hp on 100 octane",
+     [
+      "wdem",
+      "wh"
+     ]
+    ],
+    [
+     "Supercharger",
+     "2.7-liter twin-screw (Hellcat: 2.4 liter) at 14.5 psi (Hellcat: 11.6 psi)",
+     [
+      "hag",
+      "m18"
+     ]
+    ],
+    [
+     "Bottom end",
+     "Reinforced reciprocating parts and a new camshaft over the Hellcat; cast-iron block",
+     [
+      "wh"
+     ]
+    ],
+    [
+     "Cooling",
+     "Charge cooling that uses air-conditioning coolant, plus a functional Air-Grabber hood scoop",
+     [
+      "wh"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cruise control may not release (recall)",
+     "kind": "Recall",
+     "rx": "cruise( control)?|unintended acceleration|won.?t (disengage|slow)",
+     "x": "In 2018 Dodge recalled Challengers where a wiring short can stop cruise control from disengaging. A related equipment recall names the Demon Crate engine computer among the affected parts.",
+     "fix": "Free software update or computer replacement at a dealer (NHTSA 18V-332 and 18E-053).",
+     "src": [
+      "r18"
+     ]
+    },
+    {
+     "t": "Engine computer chip failure (recall)",
+     "kind": "Recall",
+     "rx": "stall(ed|s|ing)?|no.?start|won.?t start|pcm|powertrain control",
+     "x": "A voltage regulator chip on the powertrain control module's circuit board may fail, causing a stall or a no-start. The recall spans many 2017–2019 Chrysler products.",
+     "fix": "Dealer replaces the control module for free (NHTSA 18V-524).",
+     "src": [
+      "r18"
+     ]
+    }
+   ]
+  },
+  "demon170": {
+   "name": "Demon 170 6.2 supercharged HEMI (2023)",
+   "what": "6.2-liter V-8, supercharged, E85",
+   "study": "chrysler-hellcat",
+   "page": "/engines/chrysler-hellcat/",
+   "yt": [
+    "scy",
+    "chrysler-hellcat"
+   ],
+   "facts": [
+    [
+     "Output",
+     "1,025 hp / 945 lb-ft on E85; 900 hp / 810 lb-ft on E10",
+     [
+      "m23"
+     ]
+    ],
+    [
+     "Supercharger",
+     "3.0-liter at 21.3 psi (2018 Demon: 2.7 liter), with a 105 mm throttle body (2018: 92 mm)",
+     [
+      "m23"
+     ]
+    ],
+    [
+     "Fuel",
+     "Full output needs a blend over 65% ethanol",
+     [
+      "m23"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Parking brake adjustment (2023 recall)",
+     "kind": "Recall",
+     "rx": "parking brake|park(ing)? brake|roll(ed|s|ing)? away",
+     "x": "The parking brake on 2023 Challengers (and Charger, 300) may be improperly adjusted, letting the car roll away. NHTSA's notice does not name trims, so check your VIN.",
+     "fix": "Dealer adjusts the parking brake for free (NHTSA 24V-112).",
+     "src": [
+      "r23"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "challenger-hellcat",
+   "name": "Dodge Challenger SRT Hellcat"
+  },
+  {
+   "slug": "charger-hellcat",
+   "name": "Dodge Charger SRT Hellcat"
+  },
+  {
+   "slug": "camaro-zl1",
+   "name": "Chevrolet Camaro ZL1"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Ford Shelby GT500"
+  }
+ ],
+ "sources": {
+  "wdem": {
+   "t": "Wikipedia: Dodge Challenger SRT Demon",
+   "u": "https://en.wikipedia.org/wiki/Dodge_Challenger_SRT_Demon",
+   "k": "Wikipedia (fallback)"
+  },
+  "wh": {
+   "t": "Wikipedia: Chrysler Hemi engine (Hellcat and Demon entries)",
+   "u": "https://en.wikipedia.org/wiki/Chrysler_Hemi_engine",
+   "k": "Wikipedia (fallback)"
+  },
+  "hag": {
+   "t": "Hagerty: 2018 Dodge Challenger Demon",
+   "u": "https://www.hagerty.com/learning-garage/vehicles/2018-dodge-challenger-demon",
+   "k": "outlet"
+  },
+  "m18": {
+   "t": "Motor1: 2018 Dodge Challenger SRT Demon debut",
+   "u": "https://www.motor1.com/news/141928/2018-dodge-challenger-demon-debut/",
+   "k": "outlet"
+  },
+  "m23": {
+   "t": "Motor1: Dodge Challenger SRT Demon 170 debuts with 1,025 hp",
+   "u": "https://www.motor1.com/news/658069/dodge-challenger-srt-demon-170-debuts-with-1025-hp/",
+   "k": "outlet"
+  },
+  "kbb18": {
+   "t": "Kelley Blue Book: 2018 Dodge Challenger SRT Demon long-term review",
+   "u": "https://www.kbb.com/reviews/2018-dodge-challenger-srt-demon-long-term-review",
+   "k": "outlet"
+  },
+  "r18": {
+   "t": "NHTSA recalls for the 2018 Dodge Challenger (18V-332, 18E-053, 18V-524, 18V-280)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=dodge&model=challenger&modelYear=2018",
+   "k": "Recall"
+  },
+  "r23": {
+   "t": "NHTSA recalls for the 2023 Dodge Challenger (24V-112, 24V-573)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=dodge&model=challenger&modelYear=2023",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-challenger-demon",
+ "img": "/assets/ai-perf/challenger-demon.webp?v=1"
+}

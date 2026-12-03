@@ -1,0 +1,282 @@
+{
+ "slug": "f-pace-svr",
+ "name": "Jaguar F-Pace SVR",
+ "short": "F-Pace SVR",
+ "make": "Jaguar",
+ "page": "/cars/f-pace-svr/",
+ "focus": "x761f",
+ "star": "svr21",
+ "h1": "Jaguar F-Pace SVR: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "JAGUAR",
+  "models": [
+   "F-PACE"
+  ],
+  "from": 2019,
+  "note": "NHTSA has no separate F-Pace SVR name. SVR owners file under F-PACE, which also covers the four-cylinder and V6 versions, so these counts include those."
+ },
+ "gens": [
+  {
+   "id": "x761",
+   "code": "F-Pace SVR (first)",
+   "years": "2019–2020",
+   "y0": 2019,
+   "y1": 2020,
+   "engine": "aj133",
+   "body": "SUV",
+   "tag": "Supercharged V8 five-seat SUV; 8-speed automatic, all-wheel drive.",
+   "variants": [
+    {
+     "id": "svr19",
+     "name": "SVR",
+     "years": "2019–2020",
+     "hp": {
+      "v": 550,
+      "src": [
+       "wfp"
+      ],
+      "note": "550 PS (Wikipedia converts to 542 hp)"
+     },
+     "tq": {
+      "v": 502,
+      "src": [
+       "wfp",
+       "z60"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "176 mph",
+      "src": [
+       "wfp"
+      ],
+      "note": "283 km/h"
+     },
+     "trans": {
+      "v": "8-speed automatic",
+      "src": [
+       "wfp"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,550 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2019, as tested by Car and Driver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "x761f",
+   "code": "F-Pace SVR (2021 update)",
+   "years": "2021–2025",
+   "y0": 2021,
+   "y1": 2025,
+   "engine": "aj133",
+   "body": "SUV",
+   "tag": "Same V8 with more torque, new brakes, a new cabin and, from 2024, a bump to 567 hp.",
+   "variants": [
+    {
+     "id": "svr21",
+     "name": "SVR (P550)",
+     "years": "2021–2023",
+     "star": true,
+     "hp": {
+      "v": 550,
+      "src": [
+       "jr21"
+      ],
+      "note": "Jaguar US release"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "jr21"
+      ],
+      "note": "lb-ft, up 14 from before"
+     },
+     "z60": {
+      "v": 3.7,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.8,
+      "csrc": [
+       "jr21"
+      ]
+     },
+     "top": {
+      "v": "178 mph",
+      "src": [
+       "jr21"
+      ],
+      "note": "claimed"
+     },
+     "trans": {
+      "v": "8-speed automatic, all-wheel drive standard",
+      "src": [
+       "jr21"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,574 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2021, as tested by Car and Driver"
+     },
+     "what": "More torque from a revised curve and a new torque converter, a Dynamic Launch function, larger brake discs, electric power steering, less aerodynamic lift and a redesigned cabin with an 11.4-inch touchscreen.",
+     "what_src": [
+      "jr21"
+     ]
+    },
+    {
+     "id": "svr24",
+     "name": "SVR (P575)",
+     "years": "2024–2025",
+     "hp": {
+      "v": 567,
+      "src": [
+       "wfp"
+      ],
+      "note": "575 PS, per Wikipedia's production table"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "wfp"
+      ],
+      "note": "lb-ft"
+     },
+     "top": {
+      "v": "178 mph",
+      "src": [
+       "wfp"
+      ],
+      "note": "286 km/h"
+     },
+     "trans": {
+      "v": "8-speed automatic, all-wheel drive",
+      "src": [
+       "wfp"
+      ],
+      "note": ""
+     },
+     "what": "Output rose from 542 hp (550 PS) to 567 hp (575 PS); market dates are Wikipedia's.",
+     "what_src": [
+      "wfp"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "aj133": {
+   "name": "Jaguar AJ133 5.0 supercharged V8",
+   "what": "5.0-liter V-8, supercharged",
+   "study": "jaguar-aj133-sc",
+   "page": "/engines/jaguar-aj133-sc/",
+   "yt": [
+    "scy",
+    "jaguar-aj133-sc"
+   ],
+   "facts": [
+    [
+     "Output",
+     "550 hp / 516 lb-ft in the 2021 SVR (502 lb-ft before)",
+     [
+      "jr21",
+      "wfp"
+     ]
+    ],
+    [
+     "2021 changes",
+     "The V8 became the only F-Pace engine for the SVR, with a revised torque curve and a torque converter borrowed from the XE SV Project 8",
+     [
+      "jr21"
+     ]
+    ],
+    [
+     "Later output",
+     "567 hp (575 PS) from the 2024 model year",
+     [
+      "wfp"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Crankshaft pulley bolt recall (2019)",
+     "kind": "Recall",
+     "rx": "crank(shaft)? pulley|pulley bolt|engine (fail|stall|seiz)",
+     "x": "NHTSA recall 19V-039: on certain 2019 F-Pace, F-Type and XJ with V6 or V8 gasoline engines, the crankshaft pulley bolt may have been made wrongly and could fracture, which could cause engine failure.",
+     "fix": "Dealer replaces the bolt for free (NHTSA 19V-039). Check your VIN at nhtsa.gov/recalls.",
+     "src": [
+      "r19"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "audi-rs-q8",
+   "name": "Audi RS Q8"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  },
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "f-type-r",
+   "name": "Jaguar F-Type R"
+  }
+ ],
+ "sources": {
+  "jr21": {
+   "t": "Jaguar US press release: Thundering performance and luxury, new Jaguar F-Pace SVR debuts (Dec 2020)",
+   "u": "https://media.jlr.com/jaguar/en-us/news/2020/12/thundering-performance-and-luxury-new-jaguar-f-pace-svr-debuts",
+   "k": "Jaguar"
+  },
+  "wfp": {
+   "t": "Wikipedia: Jaguar F-Pace (SVR production table)",
+   "u": "https://en.wikipedia.org/wiki/Jaguar_F-Pace",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Jaguar F-Pace SVR 0-60 runs by magazine (Car and Driver, Motor Trend)",
+   "u": "https://www.0-60specs.com/index.php/jaguar/f-pace-svr-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r19": {
+   "t": "NHTSA recall 19V-039: crankshaft pulley bolt, 2019 F-Pace, F-Type, XJ (NHTSA recalls API)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=jaguar&model=f-pace&modelYear=2019",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-f-pace-svr",
+ "img": "/assets/ai-perf/f-pace-svr.webp?v=1"
+}

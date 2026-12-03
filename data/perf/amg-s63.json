@@ -1,0 +1,966 @@
+{
+ "slug": "amg-s63",
+ "name": "Mercedes-AMG S63 / S65",
+ "short": "S63",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-s63/",
+ "focus": "w222b",
+ "star": "w222b-s63",
+ "h1": "Mercedes-AMG S63 / S65: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "S63",
+   "AMG S63",
+   "AMG S63 4MATIC",
+   "S65"
+  ],
+  "note": "These are complaints filed under the S63 and S65 names: S63 (2008-2015), AMG S63 (2015-2020) and S65 (only 3, for 2007). Owners who filed under S-Class or S550 aren't counted, so the real number is higher. NHTSA doesn't list a separate S65 name after 2007."
+ },
+ "topics_extra": {
+  "Head bolts": "head bolts?|head studs?",
+  "Plugs and coils": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+  "Air suspension": "air (suspension|spring|strut)s?|airmatic|active body control|\\babc\\b",
+  "Sunroof": "sun ?roof|moon ?roof|panoramic",
+  "Infotainment": "comand|infotainment|screen (freez|black)"
+ },
+ "gens": [
+  {
+   "id": "w221",
+   "code": "W221 S63",
+   "years": "2008–2010",
+   "y0": 2008,
+   "y1": 2010,
+   "engine": "M156",
+   "body": "Sedan",
+   "tag": "A naturally aspirated 6.2-liter V8 with 518 hp in a big luxury sedan, rear-drive, seven-speed automatic.",
+   "variants": [
+    {
+     "id": "s63-08",
+     "name": "S63 AMG",
+     "years": "2008–2010",
+     "hp": {
+      "v": 518,
+      "src": [
+       "mb08s"
+      ],
+      "note": "at 6,800 rpm"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "mb08s"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60s63b"
+      ],
+      "claim": 4.5,
+      "csrc": [
+       "mb08s"
+      ]
+     },
+     "trans": {
+      "v": "7-speed automatic with AMG SPEEDSHIFT, rear-drive",
+      "src": [
+       "mb08s"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,630 lb",
+      "src": [
+       "z60s63b"
+      ],
+      "note": "listed with the test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w221b",
+   "code": "W221 S63 (twin-turbo)",
+   "years": "2011–2013",
+   "y0": 2011,
+   "y1": 2013,
+   "engine": "M157",
+   "body": "Sedan",
+   "tag": "The V8 became a 5.5-liter twin-turbo with more torque. A Performance Package raised output again.",
+   "variants": [
+    {
+     "id": "s63-11",
+     "name": "S63 AMG",
+     "years": "2011–2013",
+     "hp": {
+      "v": 536,
+      "src": [
+       "z60s63b"
+      ],
+      "note": "the road-test listing; Wikipedia lists 537"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "z60s63b",
+       "s221"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60s63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,630 lb",
+      "src": [
+       "z60s63b"
+      ],
+      "note": "listed with the test"
+     }
+    },
+    {
+     "id": "s63-11pp",
+     "name": "S63 AMG Performance Package",
+     "years": "2011–2013",
+     "hp": {
+      "v": 563,
+      "src": [
+       "s221"
+      ],
+      "note": "global figure"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "s221"
+      ],
+      "note": "lb-ft"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w221-s65",
+   "code": "W221 S65",
+   "years": "2007–2013",
+   "y0": 2007,
+   "y1": 2013,
+   "engine": "M275",
+   "body": "Sedan",
+   "tag": "A 6.0-liter twin-turbo V12 with 738 lb-ft, the most expensive way to buy an S-Class.",
+   "variants": [
+    {
+     "id": "s65-07",
+     "name": "S65 AMG",
+     "years": "2007–2010",
+     "hp": {
+      "v": 604,
+      "src": [
+       "s221"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "s221",
+       "z60s65"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60s65"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,938 lb",
+      "src": [
+       "z60s65"
+      ],
+      "note": "listed with the 2007 test"
+     }
+    },
+    {
+     "id": "s65-11",
+     "name": "S65 AMG",
+     "years": "2011–2013",
+     "hp": {
+      "v": 620,
+      "src": [
+       "s221"
+      ],
+      "note": "Wikipedia; the 2013 road-test listing says 621"
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "s221"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.3,
+      "who": "Motor Trend",
+      "src": [
+       "z60s65"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,920 lb",
+      "src": [
+       "z60s65"
+      ],
+      "note": "listed with the 2013 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w222",
+   "code": "W222 S63 (M157)",
+   "years": "2014–2017",
+   "y0": 2014,
+   "y1": 2017,
+   "engine": "M157",
+   "body": "Sedan, Coupe, Cabriolet",
+   "tag": "Standard 4MATIC all-wheel drive and 577 hp from the 5.5-liter twin-turbo V8.",
+   "variants": [
+    {
+     "id": "s63-14",
+     "name": "S63 AMG 4MATIC (sedan)",
+     "years": "2014–2017",
+     "hp": {
+      "v": 577,
+      "src": [
+       "mb14s"
+      ],
+      "note": "at 5,500 rpm"
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "mb14s"
+      ],
+      "note": "lb-ft at 2,250–3,750 rpm"
+     },
+     "z60": {
+      "v": 3.7,
+      "who": "Motor Trend",
+      "src": [
+       "z60s63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT, AMG Performance 4MATIC all-wheel drive",
+      "src": [
+       "mb14s"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,806 lb",
+      "src": [
+       "mb14s"
+      ],
+      "note": ""
+     }
+    },
+    {
+     "id": "s63-15c",
+     "name": "S63 AMG 4MATIC Coupe",
+     "years": "2015–2017",
+     "hp": {
+      "v": 577,
+      "src": [
+       "z60s63b"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "z60s63b"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.6,
+      "who": "Motor Trend",
+      "src": [
+       "z60s63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,694 lb",
+      "src": [
+       "z60s63b"
+      ],
+      "note": "listed with the 2015 test"
+     }
+    },
+    {
+     "id": "s63-17cab",
+     "name": "S63 AMG 4MATIC Cabriolet",
+     "years": "2017",
+     "hp": {
+      "v": 577,
+      "src": [
+       "z60s63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "z60s63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.7,
+      "who": "Car and Driver",
+      "src": [
+       "z60s63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,697 lb",
+      "src": [
+       "z60s63a"
+      ],
+      "note": "listed with the 2017 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w222b",
+   "code": "W222 S63 (M177)",
+   "years": "2018–2020",
+   "y0": 2018,
+   "y1": 2020,
+   "engine": "M177",
+   "body": "Sedan, Coupe",
+   "tag": "The V8 became a 4.0-liter twin-turbo with 603 hp and a nine-speed automatic.",
+   "variants": [
+    {
+     "id": "w222b-s63",
+     "name": "S63 AMG 4MATIC+ (sedan)",
+     "years": "2018–2020",
+     "star": true,
+     "hp": {
+      "v": 603,
+      "src": [
+       "s222",
+       "z60s63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "z60s63a",
+       "s222"
+      ],
+      "note": "lb-ft (900 N·m)"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Motor Trend",
+      "src": [
+       "z60s63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "9-speed AMG SPEEDSHIFT MCT, 4MATIC+ all-wheel drive",
+      "src": [
+       "s222"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,892 lb",
+      "src": [
+       "z60s63a"
+      ],
+      "note": "listed with the 2018 test"
+     }
+    },
+    {
+     "id": "w222b-c",
+     "name": "S63 AMG 4MATIC+ Coupe",
+     "years": "2018–2020",
+     "hp": {
+      "v": 603,
+      "src": [
+       "s222",
+       "z60s63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "z60s63a",
+       "s222"
+      ],
+      "note": "lb-ft (900 N·m)"
+     },
+     "z60": {
+      "v": 3.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60s63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,690 lb",
+      "src": [
+       "z60s63a"
+      ],
+      "note": "listed with the 2018 Carbon Fiber Pack test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w222-s65",
+   "code": "W222 S65",
+   "years": "2014–2020",
+   "y0": 2014,
+   "y1": 2020,
+   "engine": "M279",
+   "body": "Sedan, Coupe",
+   "tag": "A 6.0-liter twin-turbo V12, 621 hp and 738 lb-ft, in the S-Class sedan and coupe.",
+   "variants": [
+    {
+     "id": "s65-15c",
+     "name": "S65 AMG Coupe",
+     "years": "2015",
+     "hp": {
+      "v": 621,
+      "src": [
+       "s222",
+       "z60s65"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "z60s65"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Motor Trend",
+      "src": [
+       "z60s65"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,950 lb",
+      "src": [
+       "z60s65"
+      ],
+      "note": "listed with the 2015 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w223",
+   "code": "W223 S63 E PERFORMANCE",
+   "years": "2024–",
+   "y0": 2024,
+   "y1": 2025,
+   "engine": "M177-EP",
+   "body": "Sedan",
+   "tag": "A plug-in hybrid: the 4.0 V8 plus an electric motor on the rear axle, 791 hp combined.",
+   "variants": [
+    {
+     "id": "s63-ep",
+     "name": "S63 E PERFORMANCE",
+     "years": "2024–",
+     "hp": {
+      "v": 791,
+      "src": [
+       "s223",
+       "z60s63a"
+      ],
+      "note": "combined"
+     },
+     "tq": {
+      "v": 1055,
+      "src": [
+       "s223",
+       "z60s63a"
+      ],
+      "note": "lb-ft combined"
+     },
+     "z60": {
+      "v": 2.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60s63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "s223"
+      ],
+      "note": "limited; about 180 mph with the AMG Driver's Package"
+     },
+     "trans": {
+      "v": "9-speed automatic, plus a two-speed gearbox for the electric motor",
+      "src": [
+       "s223"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,842 lb",
+      "src": [
+       "z60s63a"
+      ],
+      "note": "listed with the 2025 test"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M156": {
+   "name": "Mercedes-AMG M156",
+   "what": "6.2-liter V8, naturally aspirated",
+   "study": "amg-m156",
+   "page": "/engines/amg-m156/",
+   "yt": [
+    "scy",
+    "amg-m156"
+   ],
+   "facts": [
+    [
+     "Output",
+     "518 hp / 465 lb-ft",
+     [
+      "mb08s"
+     ]
+    ],
+    [
+     "Displacement",
+     "6,208 cc, 11.3:1 compression",
+     [
+      "mb08s"
+     ]
+    ],
+    [
+     "Valvetrain",
+     "AMG-built DOHC 32-valve V8",
+     [
+      "mb08s"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cylinder head bolts",
+     "kind": "Parts seller",
+     "rx": "head bolts?|head studs?|coolant in (the )?(oil|cylinders?)|white smoke",
+     "x": "The head bolts can break on early engines (serial 60-060658 and below), letting coolant into the combustion chamber.",
+     "fix": "Fit the revised bolts; look for a low-coolant light and misfires.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Camshaft and lifter wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? lobes?|lifters?|tappets?|cold start (rattle|clatter|tick)",
+     "x": "Intake cam lobes can wear into the hydraulic lifters, often around 100,000 miles.",
+     "fix": "Replace the worn camshafts and lifters; frequent oil changes help prevent it.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Valve cover and filter housing leaks",
+     "kind": "Parts seller",
+     "rx": "valve cover|oil leaks?|leaking oil|oil filter housing",
+     "x": "Gaskets at the valve cover, camshaft solenoid cover and oil filter housing can leak oil onto the belt and accessories.",
+     "fix": "Replace the valve cover and solenoid cover gaskets together, and the filter housing gasket.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Crankcase breather valve",
+     "kind": "Parts seller",
+     "rx": "crankcase breather|breather valve|\\bpcv\\b|p0170",
+     "x": "The breather valve diaphragm or its hose can crack, which burns oil, causes misfires and often sets a P0170 fuel trim code.",
+     "fix": "Replace the valve and hose; the intake manifold has to come off.",
+     "src": [
+      "fcp156"
+     ]
+    }
+   ]
+  },
+  "M157": {
+   "name": "Mercedes-AMG M157",
+   "what": "5.5-liter V8, twin-turbo",
+   "study": "amg-m157",
+   "page": "/engines/amg-m157/",
+   "yt": [
+    "scy",
+    "amg-m157"
+   ],
+   "facts": [
+    [
+     "Output",
+     "536–577 hp, up to 664 lb-ft",
+     [
+      "z60s63b",
+      "mb14s",
+      "s221"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,461 cc",
+     [
+      "s221"
+     ]
+    ],
+    [
+     "Turbos",
+     "Twin turbochargers",
+     [
+      "mb14s"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Timing chain stretch",
+     "kind": "Enthusiast outlet",
+     "rx": "timing chain|chain stretch|chain tensioner|long crank",
+     "x": "On 2011-2012 engines, oil can drain out of the cylinder head at startup and briefly starve the chain tensioner, which stretches the chain. Mercedes later added a check valve and revised the tensioner and guides.",
+     "fix": "Replace the chain with the revised parts. The outlet says there was no recall.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Spark plug wear",
+     "kind": "Enthusiast outlet",
+     "rx": "spark plugs?|misfir(e|es|ing)|rough idle",
+     "x": "The twin turbos wear plugs quickly, and misfires follow. Stock engines need plugs about every 40,000-50,000 miles.",
+     "fix": "Replace all eight plugs together with OEM parts.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Valve timing cover leak",
+     "kind": "Enthusiast outlet",
+     "rx": "timing cover|cover leak",
+     "x": "Oil or coolant can leak from the front timing cover when it is not seated right. Mercedes issued a service bulletin.",
+     "fix": "Reseal the cover, which means taking off the valve covers.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Coolant hose leaks",
+     "kind": "Enthusiast outlet",
+     "rx": "coolant (hose|leak)s?|low coolant|overheat(s|ing|ed)?",
+     "x": "Coolant hoses split, crack or pop off with age and mileage, and the engine can overheat within minutes.",
+     "fix": "Replace the leaking hose and check the ones next to it.",
+     "src": [
+      "a157"
+     ]
+    }
+   ]
+  },
+  "M177": {
+   "name": "Mercedes-AMG M177",
+   "what": "4.0-liter V8, twin-turbo",
+   "study": "amg-m177-m178",
+   "page": "/engines/amg-m177-m178/",
+   "yt": [
+    "scy",
+    "amg-m177-m178"
+   ],
+   "facts": [
+    [
+     "Displacement",
+     "3,982 cc",
+     [
+      "s222"
+     ]
+    ],
+    [
+     "Output",
+     "603 hp, 664 lb-ft in the S63",
+     [
+      "s222",
+      "z60s63a"
+     ]
+    ],
+    [
+     "Transmission",
+     "9-speed AMG SPEEDSHIFT MCT",
+     [
+      "s222"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cam adjuster wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? (adjuster|phaser)s?|p0011|p0021",
+     "x": "Dirty or old oil can leave varnish that slows the cam adjusters. Signs are a rough cold idle, a rattle at startup and P0011/P0021 codes.",
+     "fix": "Change the oil on schedule with an approved 5W-40 full synthetic.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Turbo oil line seepage",
+     "kind": "Parts seller",
+     "rx": "turbo(charger)? oil (feed |supply |return )?lines?|oil feed line",
+     "x": "Banjo fittings and return-line seals can weep from heat cycling, usually between 50,000 and 90,000 miles.",
+     "fix": "Check the lines at each service and replace any that seep.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Spark plugs and coils",
+     "kind": "Parts seller",
+     "rx": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+     "x": "Boost and high compression wear plugs quickly. Misfires and hesitation at full throttle are the signs.",
+     "fix": "Replace plugs on schedule, and coils as a set if one fails.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Water pump and thermostat",
+     "kind": "Parts seller",
+     "rx": "water pump|thermostat|overheat(s|ing|ed)?|coolant loss",
+     "x": "The water pump and electric thermostat can fail, usually after 70,000 miles, causing coolant loss and overheating.",
+     "fix": "Replace the pump and thermostat together.",
+     "src": [
+      "p177"
+     ]
+    }
+   ]
+  },
+  "M275": {
+   "name": "Mercedes-AMG M275",
+   "what": "6.0-liter V12, twin-turbo",
+   "facts": [
+    [
+     "Displacement",
+     "5,980 cc",
+     [
+      "s221"
+     ]
+    ],
+    [
+     "Output",
+     "604 hp (2006–2010), 620 hp (2010–2013)",
+     [
+      "s221"
+     ]
+    ],
+    [
+     "Torque",
+     "738 lb-ft",
+     [
+      "s221",
+      "z60s65"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "M279": {
+   "name": "Mercedes-AMG M279",
+   "what": "6.0-liter V12, twin-turbo",
+   "facts": [
+    [
+     "Displacement",
+     "5,980 cc",
+     [
+      "s222"
+     ]
+    ],
+    [
+     "Output",
+     "621 hp",
+     [
+      "s222",
+      "z60s65"
+     ]
+    ],
+    [
+     "Torque",
+     "738 lb-ft",
+     [
+      "z60s65"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "M177-EP": {
+   "name": "Mercedes-AMG M177 with E PERFORMANCE hybrid",
+   "what": "4.0-liter twin-turbo V8 plus a rear electric motor",
+   "facts": [
+    [
+     "Combined output",
+     "791 hp / 1,055 lb-ft",
+     [
+      "s223"
+     ]
+    ],
+    [
+     "Battery",
+     "13.1 kWh",
+     [
+      "s223"
+     ]
+    ],
+    [
+     "V8 alone",
+     "612 PS (about 603 hp) and 900 N·m; the motor adds 190 PS",
+     [
+      "s223"
+     ]
+    ]
+   ],
+   "issues": []
+  }
+ },
+ "compare": [
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "amg-c63",
+   "name": "Mercedes-AMG C63"
+  },
+  {
+   "slug": "amg-sl63",
+   "name": "Mercedes-AMG SL55 / SL63 / SL65"
+  },
+  {
+   "slug": "amg-g63",
+   "name": "Mercedes-AMG G63"
+  },
+  {
+   "slug": "cts-v",
+   "name": "Cadillac CTS-V"
+  }
+ ],
+ "yt_study": "car-amg-s63",
+ "img": "/assets/ai-perf/amg-s63.webp?v=1",
+ "sources": {
+  "mb08s": {
+   "t": "Mercedes-Benz USA: 2008 S-Class brochure, S 63 AMG specifications (copy hosted by w124performance.com)",
+   "u": "https://w124performance.com/docs/mb/brochures/2008_brochures/2008-S-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "mb14s": {
+   "t": "Mercedes-Benz USA: 2014 S-Class brochure, specifications",
+   "u": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2014-S-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "z60s63a": {
+   "t": "0-60specs.com: Mercedes-AMG S63 (2017 and later) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-amg/s63-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60s63b": {
+   "t": "0-60specs.com: Mercedes-Benz S63 AMG (2008-2015) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/s63-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60s65": {
+   "t": "0-60specs.com: Mercedes-Benz S65 AMG 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/s65-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "s221": {
+   "t": "Wikipedia: Mercedes-Benz S-Class (W221), S 63 AMG and S 65 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W221)",
+   "k": "Wikipedia (fallback)"
+  },
+  "s222": {
+   "t": "Wikipedia: Mercedes-Benz S-Class (W222), S 63 AMG and S 65 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)",
+   "k": "Wikipedia (fallback)"
+  },
+  "s223": {
+   "t": "Wikipedia: Mercedes-Benz S-Class (W223), AMG S 63 E Performance",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)",
+   "k": "Wikipedia (fallback)"
+  },
+  "fcp156": {
+   "t": "FCP Euro: Mercedes-Benz AMG M156 engine common issues",
+   "u": "https://www.fcpeuro.com/blog/mercedes-benz-amg-m156-engine-common-issues",
+   "k": "parts seller"
+  },
+  "a157": {
+   "t": "8020 Automotive: the most common Mercedes M157 AMG engine problems",
+   "u": "https://8020automotive.com/the-5-most-common-mercedes-m157-amg-engine-problems/",
+   "k": "enthusiast outlet"
+  },
+  "p177": {
+   "t": "Euro Premium Parts: Mercedes-Benz M177 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m177-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

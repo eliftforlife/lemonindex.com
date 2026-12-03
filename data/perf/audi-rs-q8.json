@@ -1,0 +1,236 @@
+{
+ "slug": "audi-rs-q8",
+ "name": "Audi RS Q8",
+ "short": "RS Q8",
+ "make": "Audi",
+ "page": "/cars/audi-rs-q8/",
+ "focus": "4m",
+ "star": "rsq8p",
+ "h1": "Audi RS Q8: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "AUDI",
+  "models": [
+   "RS Q8"
+  ],
+  "note": "Counted from the complaints owners filed under RS Q8. NHTSA files some RS Q8 recalls under other Audi models, so the recall list here can be short or empty; check a VIN for open recalls."
+ },
+ "gens": [
+  {
+   "id": "4m",
+   "code": "Q8 (4M)",
+   "years": "2021–",
+   "y0": 2021,
+   "y1": 2026,
+   "engine": "ea825",
+   "body": "SUV",
+   "tag": "Twin-turbo V8 five-seat performance SUV; quattro all-wheel drive, 8-speed Tiptronic, and from 2025 a more powerful performance version.",
+   "variants": [
+    {
+     "id": "rsq8",
+     "name": "RS Q8",
+     "years": "2021–",
+     "hp": {
+      "v": 591,
+      "src": [
+       "m1"
+      ],
+      "note": "per Motor1's comparison table"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "m1"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "m1"
+      ],
+      "note": "electronic limit; 174 or 190 mph with option packages"
+     },
+     "weight": {
+      "v": "5,340 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2021, as tested by Motor Trend"
+     }
+    },
+    {
+     "id": "rsq8p",
+     "name": "RS Q8 performance",
+     "years": "2025–",
+     "star": true,
+     "hp": {
+      "v": 631,
+      "src": [
+       "cc",
+       "m1"
+      ],
+      "note": "Audi calls it its most powerful combustion engine yet"
+     },
+     "tq": {
+      "v": 627,
+      "src": [
+       "cc",
+       "m1"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "190 mph",
+      "src": [
+       "m1"
+      ],
+      "note": "Motor1, German-market figure"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic automatic, quattro all-wheel drive",
+      "src": [
+       "cc"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,370 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2025, as tested by Car and Driver"
+     },
+     "price": {
+      "v": "$137,495",
+      "src": [
+       "cc"
+      ],
+      "note": "2025, includes $1,295 destination"
+     },
+     "what": "The V8 was uprated from 591 to 631 hp, with a lighter exhaust that has less back pressure. Adaptive air suspension, all-wheel steering and ceramic brakes are standard.",
+     "what_src": [
+      "cc",
+      "m1"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "ea825": {
+   "name": "VW Group 4.0 TFSI V8 (EA825)",
+   "what": "4.0-liter V-8, twin-turbo",
+   "study": "vw-ea825",
+   "page": "/engines/vw-ea825/",
+   "yt": [
+    "scy",
+    "vw-ea825"
+   ],
+   "facts": [
+    [
+     "Output",
+     "591 hp / 590 lb-ft in the RS Q8; 631 hp / 627 lb-ft in the 2025 RS Q8 performance",
+     [
+      "m1",
+      "cc"
+     ]
+    ],
+    [
+     "Transmission",
+     "8-speed Tiptronic automatic with quattro all-wheel drive",
+     [
+      "cc"
+     ]
+    ],
+    [
+     "Performance changes",
+     "A newly developed lighter exhaust with reduced back pressure and a deeper sound",
+     [
+      "m1"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cylinder bore crack recall (2021)",
+     "kind": "Recall",
+     "rx": "cylinder (bore|wall)|bore crack|cracked (block|cylinder)",
+     "x": "NHTSA recall 21V-339: cracks may form on the cylinder bore surfaces of the 4.0-liter V8, which can cause a stall or an oil leak. It is filed under the RS Q8 and a few other 2021 Audi models.",
+     "fix": "Dealer repair is free under the recall. Check your VIN at nhtsa.gov/recalls.",
+     "src": [
+      "r21"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "audi-rs7",
+   "name": "Audi RS 7"
+  },
+  {
+   "slug": "audi-rs6",
+   "name": "Audi RS 6"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  },
+  {
+   "slug": "amg-gle63",
+   "name": "Mercedes-AMG GLE63"
+  },
+  {
+   "slug": "cayenne-turbo",
+   "name": "Porsche Cayenne Turbo"
+  }
+ ],
+ "sources": {
+  "m1": {
+   "t": "Motor1: Audi RS Q8 performance debut (RS Q8 and RS Q8 performance compared)",
+   "u": "https://www.motor1.com/news/724415/audi-rs-q8-performance-debut/",
+   "k": "outlet"
+  },
+  "cc": {
+   "t": "Cars.com: 2025 Audi RS Q8 performance starts at $137,495",
+   "u": "https://www.cars.com/articles/2025-audi-rs-q8-performance-brands-most-powerful-combustion-engine-starts-at-137495-491186",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: Audi RS Q8 0-60 runs by magazine (Car and Driver, Motor Trend)",
+   "u": "https://www.0-60specs.com/index.php/audi/rs-q8-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r21": {
+   "t": "NHTSA recall 21V-339: engine cylinder bore cracks, 2021 Audi models incl. RS Q8 (NHTSA recalls API)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=audi&model=rs%20q8&modelYear=2021",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-audi-rs-q8",
+ "img": "/assets/ai-perf/audi-rs-q8.webp?v=1"
+}

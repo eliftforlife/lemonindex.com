@@ -1,0 +1,115 @@
+{
+ "slug": "ats-v",
+ "name": "Cadillac ATS-V",
+ "short": "ATS-V",
+ "make": "Cadillac",
+ "page": "/cars/ats-v/",
+ "focus": "ats-v",
+ "star": "atsv-sedan-8a",
+ "h1": "Cadillac ATS-V: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "CADILLAC",
+  "models": ["ATS-V", "ATS"],
+  "note": "Only a handful of complaints are filed as ATS-V. Most ATS-V owners file under ATS, which also covers the 2.0T, 2.5 and 3.6 ATS cars, so these counts include those versions.",
+  "from": 2016
+ },
+ "topics_extra": {
+  "Power steering": "power steering|steering (assist|gear|rack)|electric power steering",
+  "Turbo / boost": "\bturbo\b|boost",
+  "Transmission": "transmission|shift(s|ing)? (hard|harsh|rough)|downshift",
+  "CUE infotainment": "\bcue\b|infotainment|touch ?screen|screen (freez|black)"
+ },
+ "gens": [
+  {
+   "id": "ats-v",
+   "code": "ATS-V",
+   "years": "2016–2019",
+   "y0": 2016,
+   "y1": 2019,
+   "engine": "LF4",
+   "body": "Coupe and sedan",
+   "tag": "Cadillac's M3 fighter: a 464 hp twin-turbo 3.6-liter V6, rear-drive, as a coupe or a sedan with a six-speed manual or an eight-speed automatic.",
+   "variants": [
+    {
+     "id": "atsv-sedan-8a",
+     "name": "ATS-V sedan (8-speed automatic)",
+     "years": "2016–2019",
+     "star": true,
+     "hp": {"v": 464, "src": ["jal", "wca"], "note": "SAE-certified; at 5,850 rpm per Wikipedia"},
+     "tq": {"v": 444, "src": ["jal"], "note": "lb-ft, SAE-certified (Wikipedia lists 445)"},
+     "z60": {"v": 3.9, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
+     "top": {"v": "189 mph", "src": ["jal", "wca"], "note": "Cadillac's revised figure (first announced as 185)"},
+     "trans": {"v": "8-speed automatic, rear-drive", "src": ["wca"], "note": ""}
+    },
+    {
+     "id": "atsv-sedan-6m",
+     "name": "ATS-V sedan (6-speed manual)",
+     "years": "2016–2019",
+     "hp": {"v": 464, "src": ["jal", "wca"], "note": "SAE-certified"},
+     "tq": {"v": 444, "src": ["jal"], "note": "lb-ft, SAE-certified (Wikipedia lists 445)"},
+     "z60": {"v": 4.2, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
+     "trans": {"v": "6-speed Tremec manual with rev matching, rear-drive", "src": ["wca"], "note": ""}
+    },
+    {
+     "id": "atsv-coupe-8a",
+     "name": "ATS-V coupe (8-speed automatic)",
+     "years": "2016–2019",
+     "hp": {"v": 464, "src": ["jal", "wca"], "note": "SAE-certified"},
+     "tq": {"v": 444, "src": ["jal"], "note": "lb-ft, SAE-certified (Wikipedia lists 445)"},
+     "z60": {"v": 3.9, "who": "MotorTrend", "src": ["z60"], "claim": null, "csrc": []},
+     "trans": {"v": "8-speed automatic, rear-drive", "src": ["wca"], "note": ""}
+    },
+    {
+     "id": "atsv-coupe-6m",
+     "name": "ATS-V coupe (6-speed manual)",
+     "years": "2016–2019",
+     "hp": {"v": 464, "src": ["jal", "wca"], "note": "SAE-certified"},
+     "tq": {"v": 444, "src": ["jal"], "note": "lb-ft, SAE-certified (Wikipedia lists 445)"},
+     "z60": {"v": 4.2, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
+     "trans": {"v": "6-speed Tremec manual with rev matching, rear-drive", "src": ["wca"], "note": ""}
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "LF4": {
+   "name": "GM LF4",
+   "what": "3.6-liter V-6, twin-turbo",
+   "study": "gm-lf4",
+   "page": "/engines/gm-lf4/",
+   "yt": ["scy", "gm-lf4"],
+   "facts": [
+    ["Output", "464 hp / 444-445 lb-ft in the ATS-V", ["jal", "whf"]],
+    ["Turbos", "Low-inertia titanium-aluminide turbine wheels; peak boost 18 psi, up from 12 psi in the regular twin-turbo 3.6", ["whf"]],
+    ["Gearboxes", "6-speed Tremec TR6060 manual or 8-speed Hydra-Matic 8L90 automatic", ["wca"]]
+   ],
+   "issues": [
+    {
+     "t": "Electric power steering recalls",
+     "kind": "Recall",
+     "rx": "power steering|steering (assist|gear|rack)|electric power steering|lost steering|steering (failed|failure)",
+     "x": "NHTSA recalls 19V-086 (2019) and 25V-175 (2025) cover certain 2017 and 2017-2018 Cadillac ATS cars, plus CTS, Camaro and Corvette: the electric power steering assist may fail. NHTSA's text names the ATS, not the ATS-V by name, so check your VIN.",
+     "fix": "Dealer replaces the power steering gear for free (GM numbers N182182760 and N252497020).",
+     "src": ["rapi17"]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {"slug": "cts-v", "name": "Cadillac CTS-V"},
+  {"slug": "bmw-m3", "name": "BMW M3"},
+  {"slug": "bmw-m4", "name": "BMW M4"},
+  {"slug": "amg-c63", "name": "Mercedes-AMG C63"},
+  {"slug": "lexus-rc-f", "name": "Lexus RC F"}
+ ],
+ "sources": {
+  "jal": {"t": "Jalopnik: Turns out the Cadillac ATS-V is more powerful than expected (Mar 2015), 464 hp SAE-certified", "u": "https://www.jalopnik.com/turns-out-the-cadillac-ats-v-is-more-powerful-than-expe-1693364811/", "k": "outlet"},
+  "wca": {"t": "Wikipedia: Cadillac ATS (ATS-V section: LF4, gearboxes, 2016-2019 model years)", "u": "https://en.wikipedia.org/wiki/Cadillac_ATS", "k": "Wikipedia (fallback)"},
+  "whf": {"t": "Wikipedia: GM High Feature engine (LF4 section)", "u": "https://en.wikipedia.org/wiki/GM_High_Feature_engine", "k": "Wikipedia (fallback)"},
+  "z60": {"t": "0-60specs.com: Cadillac ATS-V 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)", "u": "https://www.0-60specs.com/index.php/cadillac/ats-v-0-60-times", "k": "magazine tests, aggregated"},
+  "rapi17": {"t": "NHTSA recalls by vehicle: Cadillac ATS, 2017 (19V-086, 25V-175)", "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=cadillac&model=ats&modelYear=2017", "k": "NHTSA"},
+  "nhtsa": {"t": "NHTSA owner complaints and recalls", "u": "https://www.nhtsa.gov/recalls", "k": "NHTSA"}
+ },
+ "yt_study": "car-ats-v",
+ "img": "/assets/ai-perf/ats-v.webp?v=1"
+}

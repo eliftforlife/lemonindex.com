@@ -1,0 +1,244 @@
+{
+ "slug": "vw-r32",
+ "name": "Volkswagen R32",
+ "short": "R32",
+ "make": "Volkswagen",
+ "page": "/cars/vw-r32/",
+ "focus": "mk5",
+ "star": "r32b",
+ "h1": "Volkswagen R32: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "VOLKSWAGEN",
+  "models": [
+   "R32"
+  ],
+  "note": "Counted from the complaints owners filed under R32. Most are for the 2008 car, whose DSG gearbox owners mention most."
+ },
+ "topics_extra": {
+  "DSG gearbox": "\\bdsg\\b|direct shift|mechatronic|dual.?clutch",
+  "Fuel system": "fuel (tank|system|vent|smell|pump)|evap|charcoal canister",
+  "Ignition coils": "coil|misfire"
+ },
+ "gens": [
+  {
+   "id": "mk4",
+   "code": "Golf R32 (Mk4)",
+   "years": "2004",
+   "y0": 2004,
+   "y1": 2004,
+   "engine": "VR6 3.2",
+   "body": "Hatchback",
+   "tag": "The first R32: a 3.2 L VR6 in a three-door Golf, six-speed manual and 4Motion all-wheel drive.",
+   "variants": [
+    {
+     "id": "r32a",
+     "name": "R32 (manual)",
+     "years": "2004",
+     "hp": {
+      "v": 240,
+      "src": [
+       "c04"
+      ],
+      "note": "at 6,250 rpm"
+     },
+     "tq": {
+      "v": 236,
+      "src": [
+       "c04"
+      ],
+      "note": "lb-ft at 2,800–3,200 rpm"
+     },
+     "z60": {
+      "v": null,
+      "who": null,
+      "src": [],
+      "claim": 6.4,
+      "csrc": [
+       "c04"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual, all-wheel-drive (4Motion)",
+      "src": [
+       "c04"
+      ],
+      "note": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "mk5",
+   "code": "Golf R32 (Mk5)",
+   "years": "2008",
+   "y0": 2008,
+   "y1": 2008,
+   "engine": "VR6 3.2",
+   "body": "Hatchback",
+   "tag": "The second R32 came back with 10 more hp, and only with the DSG gearbox.",
+   "variants": [
+    {
+     "id": "r32b",
+     "name": "R32 (DSG)",
+     "years": "2008",
+     "hp": {
+      "v": 250,
+      "src": [
+       "mw08",
+       "c08"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 236,
+      "src": [
+       "mw08"
+      ],
+      "note": ""
+     },
+     "star": true,
+     "z60": {
+      "v": 6.2,
+      "who": "MotorWeek",
+      "src": [
+       "mw08"
+      ],
+      "claim": 6.4,
+      "csrc": [
+       "c08"
+      ]
+     },
+     "trans": {
+      "v": "6-speed DSG dual-clutch, all-wheel-drive (4Motion)",
+      "src": [
+       "mw08",
+       "c08"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$33,630",
+      "src": [
+       "mw08"
+      ],
+      "note": "2008 base; the test car was $35,430"
+     },
+     "what": "Dual-clutch gearbox only. MotorWeek says the car weighs 138 lb more than the 2004 R32.",
+     "what_src": [
+      "mw08"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "VR6 3.2": {
+   "name": "Volkswagen 3.2 VR6",
+   "what": "3.2-liter narrow-angle V-6, naturally aspirated",
+   "facts": [
+    [
+     "Output (2004)",
+     "240 hp, 236 lb-ft",
+     [
+      "c04"
+     ]
+    ],
+    [
+     "Output (2008)",
+     "250 hp, 236 lb-ft",
+     [
+      "mw08",
+      "c08"
+     ]
+    ],
+    [
+     "Layout",
+     "Volkswagen calls the narrow-angle six a VR6; it sat across the front, driving all four wheels through 4Motion",
+     [
+      "c08"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "DSG mechatronic unit",
+     "kind": "Maker letter",
+     "rx": "\\bdsg\\b|direct shift|mechatronic|jerk(y|s|ing)|harsh (shift|engage)|choppy",
+     "x": "On some 2007–2009 VWs with DSG (the 2008 R32 among them), a bushing in the mechatronic unit can wear early. The clutches then engage less smoothly and the car shudders or jerks. VW says the car stays safe to drive.",
+     "fix": "Volkswagen ran a customer satisfaction program to replace faulty mechatronic units and extended the DSG warranty to 10 years or 100,000 miles.",
+     "src": [
+      "own09",
+      "ja09"
+     ]
+    },
+    {
+     "t": "Fuel tank vent valve recall",
+     "kind": "Recall",
+     "rx": "fuel (tank|system|vent|smell|pump)|evap|charcoal canister|smell of (gas|fuel)",
+     "x": "About 5,000 2008 R32s were recalled because the fuel tank ventilation valve might not stay closed in hot weather, letting liquid fuel into the evaporative system.",
+     "fix": "Dealer replaces the valve with an improved one for free (NHTSA 09V-093).",
+     "src": [
+      "r09"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "golf-r",
+   "name": "Volkswagen Golf R"
+  },
+  {
+   "slug": "wrx-sti",
+   "name": "Subaru WRX STI"
+  },
+  {
+   "slug": "lancer-evolution",
+   "name": "Mitsubishi Lancer Evolution"
+  },
+  {
+   "slug": "focus-rs",
+   "name": "Ford Focus RS"
+  }
+ ],
+ "sources": {
+  "c04": {
+   "t": "Cars.com: 2004 Volkswagen R32, what's new (240 hp 3.2 V6, 6-speed, 4Motion)",
+   "u": "https://www.cars.com/articles/2004-volkswagen-r32-whats-new-1420687141802",
+   "k": "outlet"
+  },
+  "c08": {
+   "t": "Cars.com: 2008 Volkswagen R32, what's new (250 hp, DSG, 4Motion)",
+   "u": "https://www.cars.com/articles/2008-volkswagen-r32-whats-new-1420685390297",
+   "k": "outlet"
+  },
+  "mw08": {
+   "t": "MotorWeek: 2008 Volkswagen R32 road test",
+   "u": "https://motorweek.org/road_tests/2008_volkswagen_r32",
+   "k": "outlet"
+  },
+  "own09": {
+   "t": "Volkswagen of America owner letter (Dec 2009): mechatronic unit customer satisfaction program and DSG warranty extension",
+   "u": "https://static.nhtsa.gov/odi/inv/2009/INOT-PE09035-45391.pdf",
+   "k": "Maker letter"
+  },
+  "ja09": {
+   "t": "Just Auto: US VW recall to fix DSG gearboxes (about 43,000 VWs, 2007-2009)",
+   "u": "https://www.just-auto.com/news/us-vw-recall-to-fix-dsg-gearboxes",
+   "k": "outlet"
+  },
+  "r09": {
+   "t": "NHTSA recall 09V-093: 2008 R32 fuel tank ventilation valve (about 5,000 cars)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=09V093",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-vw-r32",
+ "img": "/assets/ai-perf/vw-r32.webp?v=1"
+}

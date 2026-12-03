@@ -1,0 +1,545 @@
+{
+ "slug": "macan-gts-turbo",
+ "name": "Porsche Macan GTS / Turbo",
+ "short": "Macan GTS / Turbo",
+ "make": "Porsche",
+ "page": "/cars/macan-gts-turbo/",
+ "focus": "95b2",
+ "star": "gts22",
+ "h1": "Porsche Macan GTS / Turbo: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "PORSCHE",
+  "models": [
+   "MACAN GTS",
+   "MACAN TURBO",
+   "MACAN S",
+   "MACAN"
+  ],
+  "note": "Few owners file under the GTS or Turbo name. Most file under plain Macan or Macan S, which also cover the four-cylinder and S versions, so these counts include those. The electric Macan (2024 on) is in the same files."
+ },
+ "topics_extra": {
+  "Fuel leak / pump flange": "fuel pump|fuel leak|(smell|odor) of (gas|fuel)|(gas|fuel) (smell|odor)",
+  "Water pump / coolant": "coolant|water pump|overheat",
+  "Brake / rotor": "brake (vibrat|shudder|squeal|noise)|rotor",
+  "PDK / transmission": "pdk|transmission (slip|jerk|shudder|delay)|harsh shift",
+  "Infotainment": "pcm|infotainment|screen (freez|black|reboot)"
+ },
+ "gens": [
+  {
+   "id": "95b",
+   "code": "95B (first generation)",
+   "years": "2015–2018",
+   "y0": 2015,
+   "y1": 2018,
+   "engine": "M46",
+   "body": "SUV",
+   "tag": "The original compact Porsche SUV: Porsche’s own twin-turbo V6, 7-speed PDK and all-wheel drive. The Turbo has the 3.6; the GTS arrived for 2017 with a tuned 3.0.",
+   "variants": [
+    {
+     "id": "turbo15",
+     "name": "Macan Turbo",
+     "years": "2015–2018",
+     "hp": {
+      "v": 400,
+      "src": [
+       "t15"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 406,
+      "src": [
+       "t15"
+      ],
+      "note": "lb-ft at 1,350–4,500 rpm"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.6,
+      "csrc": [
+       "t15"
+      ]
+     },
+     "top": {
+      "v": "164 mph",
+      "src": [
+       "t15"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "7-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "t15"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "from 4,244 lb",
+      "src": [
+       "t15"
+      ],
+      "note": "Porsche lists 4,244–4,652 lb depending on options"
+     },
+     "what": "Porsche claimed 4.4 s with the optional Sport Chrono package. Motor Trend also ran 4.2 s.",
+     "what_src": [
+      "t15",
+      "z60"
+     ]
+    },
+    {
+     "id": "turbo-pp",
+     "name": "Macan Turbo with Performance Package",
+     "years": "2017–2018",
+     "star": false,
+     "hp": {
+      "v": 440,
+      "src": [
+       "tpp",
+       "tpc"
+      ],
+      "note": "40 hp more than the Turbo"
+     },
+     "tq": {
+      "v": 442,
+      "src": [
+       "tpp"
+      ],
+      "note": "lb-ft (600 Nm), 1,500–4,500 rpm"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.2,
+      "csrc": [
+       "tpc"
+      ]
+     },
+     "price": {
+      "v": "$87,495",
+      "src": [
+       "tpc"
+      ],
+      "note": "2017, including destination"
+     },
+     "what": "Same 3.6 V6 recalibrated, with a lowered suspension and standard Sport Chrono. Car and Driver also ran 3.7 s; Motor Trend ran 3.7 s (2017) and 3.8 s (2018).",
+     "what_src": [
+      "tpp",
+      "tpc",
+      "z60"
+     ]
+    },
+    {
+     "id": "gts17",
+     "name": "Macan GTS",
+     "years": "2017–2018",
+     "hp": {
+      "v": 360,
+      "src": [
+       "g15",
+       "t20"
+      ],
+      "note": "the Macan S 3.0 V6 retuned"
+     },
+     "tq": {
+      "v": 369,
+      "src": [
+       "g15",
+       "t20"
+      ],
+      "note": "lb-ft (500 Nm)"
+     },
+     "z60": {
+      "v": 4.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "159 mph",
+      "src": [
+       "g15"
+      ],
+      "note": "256 km/h"
+     },
+     "trans": {
+      "v": "7-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "g15"
+      ],
+      "note": ""
+     },
+     "what": "Motor Trend ran 4.4 s on summer tires and 4.5 s on all-season tires.",
+     "what_src": [
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "95b2",
+   "code": "95B (2019 update)",
+   "years": "2019–2024",
+   "y0": 2019,
+   "y1": 2024,
+   "engine": "EA839",
+   "body": "SUV",
+   "tag": "Updated styling and a new 2.9-liter twin-turbo V6 in every V6 version. The Turbo returned for 2020–2021; the GTS then took its 434 hp.",
+   "variants": [
+    {
+     "id": "turbo20",
+     "name": "Macan Turbo",
+     "years": "2020–2021",
+     "hp": {
+      "v": 434,
+      "src": [
+       "t20t"
+      ],
+      "note": "at 5,700–6,600 rpm"
+     },
+     "tq": {
+      "v": 405,
+      "src": [
+       "t20t"
+      ],
+      "note": "lb-ft at 1,800–5,600 rpm"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.3,
+      "csrc": [
+       "t20t"
+      ]
+     },
+     "top": {
+      "v": "167 mph",
+      "src": [
+       "t20t"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "7-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "t20"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$83,600",
+      "src": [
+       "t20t"
+      ],
+      "note": "2020, plus $1,350 destination"
+     },
+     "what": "Swapped the 3.6 V6 for the 2.9. Porsche’s 4.3 s claim is 4.1 s with Sport Chrono.",
+     "what_src": [
+      "t20t"
+     ]
+    },
+    {
+     "id": "gts20",
+     "name": "Macan GTS",
+     "years": "2020–2021",
+     "hp": {
+      "v": 375,
+      "src": [
+       "t20"
+      ],
+      "note": "15 hp more than the old GTS"
+     },
+     "tq": {
+      "v": 383,
+      "src": [
+       "t20"
+      ],
+      "note": "lb-ft at 1,750–5,000 rpm"
+     },
+     "z60": {
+      "v": 3.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.7,
+      "csrc": [
+       "t20"
+      ]
+     },
+     "top": {
+      "v": "162 mph",
+      "src": [
+       "t20"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "7-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "t20"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$71,300",
+      "src": [
+       "t20"
+      ],
+      "note": "2020, plus $1,350 destination"
+     },
+     "what": "Porsche’s 4.7 s claim is 4.5 s with Sport Chrono. Motor Trend ran 3.9 s in a 2021.",
+     "what_src": [
+      "t20",
+      "z60"
+     ]
+    },
+    {
+     "id": "gts22",
+     "name": "Macan GTS",
+     "years": "2022–2024",
+     "star": true,
+     "hp": {
+      "v": 434,
+      "src": [
+       "t22"
+      ],
+      "note": "the engine of the previous Macan Turbo"
+     },
+     "tq": {
+      "v": 406,
+      "src": [
+       "t22"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.1,
+      "csrc": [
+       "t22"
+      ]
+     },
+     "top": {
+      "v": "169 mph",
+      "src": [
+       "t22"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "7-speed PDK dual-clutch, all-wheel drive",
+      "src": [
+       "t22"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$79,900",
+      "src": [
+       "t22"
+      ],
+      "note": "2022, plus $1,350 destination"
+     },
+     "what": "59 hp more than the 2021 GTS. Porsche’s 4.1 s claim needs the Sport Chrono package; Motor Trend ran 3.6 s.",
+     "what_src": [
+      "t22",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M46": {
+   "name": "Porsche M46 V6 (3.0 / 3.6 twin-turbo)",
+   "what": "3.0-liter (Macan S, GTS) or 3.6-liter (Turbo) V6, twin-turbo",
+   "facts": [
+    [
+     "Turbo",
+     "3.6 L, 400 hp / 406 lb-ft, 10.5:1 compression, 6,700 rpm limit",
+     [
+      "t15"
+     ]
+    ],
+    [
+     "GTS",
+     "3.0 L from the Macan S, retuned to 360 hp / 369 lb-ft",
+     [
+      "g15"
+     ]
+    ],
+    [
+     "Build",
+     "90-degree V6, aluminum block and heads, direct injection, dry-sump lubrication",
+     [
+      "t15"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Fuel pump flange recall",
+     "kind": "Recall",
+     "rx": "fuel pump|fuel leak|(smell|odor) of (gas|fuel)|(gas|fuel) (smell|odor)",
+     "x": "The fuel pump flange on 2015–2017 Macan S and Turbo and 2017 GTS vehicles can crack and leak fuel (NHTSA 17V-289). A 2020 recall (20V-077) covers 2015–2018 Macans: the pump service cover can touch the flow nozzle and crack the flange.",
+     "fix": "Dealer inspects, applies a protective film or replaces the flange for free (NHTSA 17V-289, 20V-077).",
+     "src": [
+      "r17",
+      "r20"
+     ]
+    }
+   ]
+  },
+  "EA839": {
+   "name": "Porsche 2.9 twin-turbo V6",
+   "what": "2.9-liter V6, twin-turbo",
+   "facts": [
+    [
+     "Turbo (2020)",
+     "434 hp / 405 lb-ft",
+     [
+      "t20t"
+     ]
+    ],
+    [
+     "GTS (2020)",
+     "375 hp / 383 lb-ft",
+     [
+      "t20"
+     ]
+    ],
+    [
+     "GTS (2022)",
+     "434 hp / 406 lb-ft, the former Turbo’s tune",
+     [
+      "t22"
+     ]
+    ],
+    [
+     "Transmission",
+     "Newly adapted 7-speed PDK",
+     [
+      "t20"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine recall in the 2020–2021 lists",
+     "kind": "NHTSA",
+     "rx": "",
+     "x": "NHTSA’s recall lists for 2020 and 2021 Macans show no engine recall. The 2021 recall 21V-224 covers shock absorber screws; neither is engine related.",
+     "fix": "",
+     "src": [
+      "r21"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "bmw-x3-m",
+   "name": "BMW X3 M / X4 M"
+  },
+  {
+   "slug": "stelvio-qv",
+   "name": "Alfa Romeo Stelvio Quadrifoglio"
+  },
+  {
+   "slug": "cayenne-turbo",
+   "name": "Porsche Cayenne Turbo / Turbo GT"
+  },
+  {
+   "slug": "f-pace-svr",
+   "name": "Jaguar F-Pace SVR"
+  }
+ ],
+ "sources": {
+  "t15": {
+   "t": "Porsche Cars North America: 2015 Macan models technical data (PDF)",
+   "u": "https://newsroom.porsche.com/dam/jcr:d2d3f34c-33d8-49e2-85f4-c7b8ccb1b017/2015_Porsche_Macan_Models_Tech_Specs.pdf.PDF",
+   "k": "Porsche"
+  },
+  "tpp": {
+   "t": "Porsche Newsroom: Macan Turbo with Performance Package (2016)",
+   "u": "https://newsroom.porsche.com/en/products/porsche-macan-turbo-performance-package-12842.html",
+   "k": "Porsche"
+  },
+  "tpc": {
+   "t": "Cars.com: 2017 Porsche Macan gets faster with the Turbo Performance Package",
+   "u": "https://www.cars.com/articles/2017-porsche-macan-gets-faster-with-turbo-performance-package-1420690241902",
+   "k": "outlet"
+  },
+  "g15": {
+   "t": "Porsche Newsroom: Macan GTS, the sports car among SUVs (2015)",
+   "u": "https://newsroom.porsche.com/en/products/porsche-macan-gts-sportscar-suv-11543.html",
+   "k": "Porsche"
+  },
+  "t20": {
+   "t": "Porsche Newsroom USA: 2020 Porsche Macan GTS",
+   "u": "https://newsroom.porsche.com/en_US/products/2020-porsche-macan-gts-19591.html",
+   "k": "Porsche"
+  },
+  "t20t": {
+   "t": "Porsche Newsroom USA: Macan Turbo returns for 2020 model year",
+   "u": "https://newsroom.porsche.com/en_US/products/porsche-macan-turbo-returns-for-2020-model-year-18677.html",
+   "k": "Porsche"
+  },
+  "t22": {
+   "t": "Porsche Newsroom USA: the new 2022 Macan models",
+   "u": "https://newsroom.porsche.com/en_US/2021/products/porsche-new-macan-models-25181.html",
+   "k": "Porsche"
+  },
+  "z60": {
+   "t": "0-60specs.com: Porsche Macan 0-60 runs by magazine (Car and Driver, MotorTrend)",
+   "u": "https://www.0-60specs.com/index.php/porsche/macan-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r17": {
+   "t": "NHTSA recall 17V-289: fuel pump flange, 2015–2017 Macan S and Turbo, 2017 Macan GTS (May 2017)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=17V289",
+   "k": "Recall"
+  },
+  "r20": {
+   "t": "NHTSA recall 20V-077: fuel pump flange, 2015–2018 Macan (Feb 2020)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=20V077",
+   "k": "Recall"
+  },
+  "r21": {
+   "t": "NHTSA recall 21V-224: shock absorber screws, 2021 Macan (Mar 2021)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=21V224",
+   "k": "Recall"
+  },
+  "wmc": {
+   "t": "Wikipedia: Porsche Macan",
+   "u": "https://en.wikipedia.org/wiki/Porsche_Macan",
+   "k": "Wikipedia (fallback, model years only)"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-macan-gts-turbo",
+ "img": "/assets/ai-perf/macan-gts-turbo.webp?v=1"
+}

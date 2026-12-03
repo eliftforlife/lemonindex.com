@@ -1,0 +1,229 @@
+{
+ "slug": "wrangler-392",
+ "name": "Jeep Wrangler Rubicon 392",
+ "short": "Wrangler 392",
+ "make": "Jeep",
+ "page": "/cars/wrangler-392/",
+ "focus": "jl",
+ "star": "jl-392",
+ "h1": "Jeep Wrangler Rubicon 392: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "JEEP",
+  "models": [
+   "WRANGLER"
+  ],
+  "note": "NHTSA files the Rubicon 392 under Wrangler, so these counts are every Wrangler of these years, four-cylinder, V6, diesel and 4xe included.",
+  "from": 2021
+ },
+ "topics_extra": {
+  "HEMI tick / lifters": "hemi tick|lifters?|ticking|tick(ing)? noise|cam(shaft)? (failure|wipe|wiped|lobe)",
+  "Death wobble": "death wobble|steering wobble|shimmy",
+  "Top / roof leaks": "leak(s|ing)?|water (intrusion|in)|soft ?top|hard ?top",
+  "Transmission": "transmission (slip|slipping|shudder|delay|failure)|harsh shift"
+ },
+ "gens": [
+  {
+   "id": "jl",
+   "code": "JL",
+   "years": "2021–2025",
+   "y0": 2021,
+   "y1": 2025,
+   "engine": "392",
+   "body": "SUV",
+   "tag": "Four-door Rubicon with the 6.4-liter HEMI V8, 470 hp, eight-speed automatic and full-time four-wheel drive. Sold as the Final Edition for 2024 and, after Jeep brought it back, 2025.",
+   "variants": [
+    {
+     "id": "jl-392",
+     "name": "Unlimited Rubicon 392",
+     "years": "2021–2024",
+     "star": true,
+     "hp": {
+      "v": 470,
+      "src": [
+       "wpjl",
+       "m1"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 470,
+      "src": [
+       "wpjl",
+       "m1"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.5,
+      "csrc": [
+       "m1"
+      ]
+     },
+     "trans": {
+      "v": "8-speed automatic with paddle shifters, full-time Selec-Trac four-wheel drive (2.72 low range)",
+      "src": [
+       "m1"
+      ],
+      "note": "Dana 44 axles with electronic locking differentials"
+     },
+     "price": {
+      "v": "$74,995",
+      "src": [
+       "td"
+      ],
+      "note": "2021 Launch Edition starting price; the report does not say if destination is included"
+     },
+     "what": "Two-inch factory lift, Fox shocks, upgraded frame rails and a water-separating air intake rated for 32.5 inches of water. Magazine run is a 2021 Unlimited Rubicon 392; Motor Trend ran 4.2 s.",
+     "what_src": [
+      "m1",
+      "td",
+      "z60"
+     ]
+    },
+    {
+     "id": "jl-fe",
+     "name": "Rubicon 392 Final Edition",
+     "years": "2024–2025",
+     "hp": {
+      "v": 470,
+      "src": [
+       "ma25"
+      ],
+      "note": "6.4 V8"
+     },
+     "z60": {
+      "v": 5.2,
+      "who": "MotorWeek",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "price": {
+      "v": "$101,890",
+      "src": [
+       "ma25"
+      ],
+      "note": "the 2024 model's price as reported; Jeep had not announced a 2025 price"
+     },
+     "what": "2024 run was 3,700 trucks, with a half-inch lift, Warn winch, rock sliders and 35-inch tires. Jeep said the V8 would end after 2024, then brought it back for 2025. Car and Driver ran 4.0 s in a 2024 and 4.2 s in a 2025 Unlimited Rubicon 392.",
+     "what_src": [
+      "ma25",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "392": {
+   "name": "392 HEMI 6.4",
+   "what": "6.4-liter V-8",
+   "study": "chrysler-392",
+   "page": "/engines/chrysler-392/",
+   "yt": [
+    "scy",
+    "chrysler-392"
+   ],
+   "facts": [
+    [
+     "Output",
+     "470 hp, 470 lb-ft",
+     [
+      "wpjl",
+      "m1"
+     ]
+    ],
+    [
+     "Size",
+     "6.4 L (392 cu in), naturally aspirated",
+     [
+      "wpjl"
+     ]
+    ],
+    [
+     "Same engine as",
+     "Dodge Scat Pack Charger and Jeep Grand Cherokee SRT",
+     [
+      "wpjl"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Lifter and camshaft failure (\"HEMI tick\")",
+     "kind": "Owner-reported",
+     "rx": "hemi tick|lifters?|cam(shaft)? (failure|wipe|wiped|lobe)|ticking|tick(ing)? noise",
+     "x": "Owners of 6.4 HEMI vehicles report a tick from failed roller lifters. SlashGear ties it to the cylinder-deactivation (MDS) valvetrain and reduced oil flow to the lifters. The article is about the engine in general, not the Wrangler.",
+     "fix": "Replacing the lifters and camshaft fixes it; on-time oil changes with the right oil help prevent it.",
+     "src": [
+      "sg24"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "grand-cherokee-srt",
+   "name": "Jeep Grand Cherokee SRT / SRT8"
+  },
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "f150-raptor",
+   "name": "Ford F-150 Raptor"
+  },
+  {
+   "slug": "ram-trx",
+   "name": "Ram 1500 TRX"
+  }
+ ],
+ "sources": {
+  "wpjl": {
+   "t": "Wikipedia: Jeep Wrangler (JL)",
+   "u": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)",
+   "k": "Wikipedia"
+  },
+  "m1": {
+   "t": "Motor1: 2021 Jeep Wrangler Rubicon 392 revealed, 470-hp Hemi V8",
+   "u": "https://www.motor1.com/news/454745/2021-jeep-wrangler-rubicon-392/",
+   "k": "outlet"
+  },
+  "td": {
+   "t": "The Drive: V8-powered 2021 Jeep Wrangler Rubicon 392 Launch Edition starts at $74,995",
+   "u": "https://www.thedrive.com/news/39437/the-v8-powered-2021-jeep-wrangler-rubicon-392-launch-edition-starts-at-74995.md",
+   "k": "outlet"
+  },
+  "ma25": {
+   "t": "Motor Authority: the V-8 Wrangler Rubicon 392 returns for 2025",
+   "u": "https://www.motorauthority.com/news/1143567_2025-jeep-wrangler-rubicon-392-final-edition-v-8-revealed",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: Jeep Wrangler 0-60 runs by magazine, Rubicon 392 rows (Car and Driver, MotorTrend, MotorWeek, Four Wheeler)",
+   "u": "https://www.0-60specs.com/jeep/wrangler-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "sg24": {
+   "t": "SlashGear: How reliable are 6.4L HEMI engines? Here's what owners have to say (Sep 2024)",
+   "u": "https://www.slashgear.com/1656386/6-4-hemi-engine-reliability-owner-reviews",
+   "k": "outlet, summarizing owner reports"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-wrangler-392",
+ "img": "/assets/ai-perf/wrangler-392.webp?v=1"
+}

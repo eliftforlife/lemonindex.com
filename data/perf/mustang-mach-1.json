@@ -1,0 +1,381 @@
+{
+ "slug": "mustang-mach-1",
+ "name": "Ford Mustang Mach 1",
+ "short": "Mach 1",
+ "make": "Ford",
+ "page": "/cars/mustang-mach-1/",
+ "focus": "mach1-21",
+ "star": "m1-21",
+ "h1": "Ford Mustang Mach 1: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "MUSTANG"
+  ],
+  "note": "NHTSA has no separate Mach 1 name. NHTSA files these under Mustang, so these counts include every Mustang of these years, not only this version."
+ },
+ "compare": [
+  {
+   "slug": "mustang-gt",
+   "name": "Ford Mustang GT"
+  },
+  {
+   "slug": "shelby-gt350",
+   "name": "Shelby GT350"
+  },
+  {
+   "slug": "mustang-dark-horse",
+   "name": "Ford Mustang Dark Horse"
+  },
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  }
+ ],
+ "yt_study": "car-mustang-mach-1",
+ "img": "/assets/ai-perf/mustang-mach-1.webp?v=1",
+ "topics_extra": {
+  "Fuel pump": "fuel pump|stall(ed|s|ing)? (while|when) driving",
+  "Brake fluid warning": "brake fluid (level|warning|sensor)",
+  "Engine tick": "\\btick(s|ing)?\\b",
+  "Manual gearbox": "tremec|grind(s|ing)? (into|in) gear|hard to shift|clutch"
+ },
+ "gens": [
+  {
+   "id": "mach1-03",
+   "code": "Mach 1 (SN95 2003–2004)",
+   "years": "2003–2004",
+   "y0": 2003,
+   "y1": 2004,
+   "engine": "dohc46",
+   "body": "Coupe",
+   "tag": "Retro Mach 1 with a Shaker hood scoop and a 305 hp 4.6-liter DOHC V8, sold on the late SN95 Mustang.",
+   "variants": [
+    {
+     "id": "m1-03",
+     "name": "Mach 1",
+     "years": "2003–2004",
+     "star": true,
+     "hp": {
+      "v": 305,
+      "src": [
+       "w4",
+       "mw03"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 320,
+      "src": [
+       "mw03"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 5.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "5-speed manual or optional 4-speed automatic, rear-drive",
+      "src": [
+       "mw03"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$28,370",
+      "src": [
+       "mw03"
+      ],
+      "note": "2003 sticker; $28,665 as tested by MotorWeek"
+     },
+     "what": "Shaker scoop, three-tier hood, chin spoiler and Magnum 500-style wheels; Cobra-derived cylinder heads; Bullitt-style suspension upgrades.",
+     "what_src": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mach1-21",
+   "code": "Mach 1 (S550 2021–2023)",
+   "years": "2021–2023",
+   "y0": 2021,
+   "y1": 2023,
+   "engine": "coyote3",
+   "body": "Fastback",
+   "tag": "The 5.0 Coyote with GT350 and GT500 parts, a GT350 manual gearbox and a 480 hp rating in 2021; it ended after 2023.",
+   "variants": [
+    {
+     "id": "m1-21",
+     "name": "Mach 1",
+     "years": "2021",
+     "star": true,
+     "hp": {
+      "v": 480,
+      "src": [
+       "w6",
+       "c21"
+      ],
+      "note": "at 7,000 rpm"
+     },
+     "tq": {
+      "v": 420,
+      "src": [
+       "w6",
+       "c21"
+      ],
+      "note": "lb-ft at 4,600 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual (GT350 Tremec 3160, rev-matching) or optional 10-speed automatic, rear-drive",
+      "src": [
+       "w6",
+       "c21"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,844 lb",
+      "src": [
+       "ms21"
+      ],
+      "note": "listed for manual and automatic alike"
+     },
+     "price": {
+      "v": "$52,915",
+      "src": [
+       "c21"
+      ],
+      "note": "announced Oct 2020, includes $1,195 destination"
+     },
+     "what": "Launch year: GT350 intake manifold, oil cooler, subframes and manual gearbox; GT500 rear cooling, toe link and diffuser.",
+     "what_src": [
+      "w6"
+     ]
+    },
+    {
+     "id": "m1-22",
+     "name": "Mach 1",
+     "years": "2022",
+     "hp": {
+      "v": 470,
+      "src": [
+       "d22"
+      ],
+      "note": "Ford 2022 figure"
+     },
+     "tq": {
+      "v": 410,
+      "src": [
+       "d22"
+      ],
+      "note": "lb-ft"
+     },
+     "trans": {
+      "v": "6-speed manual or optional 10-speed automatic, rear-drive",
+      "src": [
+       "w6"
+      ],
+      "note": ""
+     },
+     "what": "Ford cut the 5.0 by 10 hp and 10 lb-ft to meet emissions rules (the GT dropped too).",
+     "what_src": [
+      "d22"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "dohc46": {
+   "name": "Ford 4.6 DOHC V8 (Mach 1)",
+   "what": "4.6-liter V8, DOHC 4-valve",
+   "study": "",
+   "page": "",
+   "yt": [
+    "scy",
+    ""
+   ],
+   "facts": [
+    [
+     "Output",
+     "305 hp, 320 lb-ft in the 2003 Mach 1",
+     [
+      "w4",
+      "mw03"
+     ]
+    ],
+    [
+     "Valvetrain",
+     "DOHC; based on the Cobra engine with 2003–2004 Cobra cylinder heads",
+     [
+      "w4"
+     ]
+    ],
+    [
+     "Intake",
+     "Functional Shaker hood scoop",
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine recall",
+     "kind": "Recall",
+     "rx": "",
+     "x": "NHTSA lists no recall naming the Mach 1 or its 4.6 DOHC for 2003 or 2004 Mustangs. The one Ford recall listed, for the accelerator pedal catching the carpet, is limited to Cobras.",
+     "fix": "",
+     "src": [
+      "rm03",
+      "rm04"
+     ]
+    }
+   ]
+  },
+  "coyote3": {
+   "name": "Ford Coyote 5.0 (Mach 1)",
+   "what": "5.0-liter V8, DOHC 4-valve",
+   "study": "ford-coyote",
+   "page": "/engines/ford-coyote/",
+   "yt": [
+    "scy",
+    "ford-coyote"
+   ],
+   "facts": [
+    [
+     "Output",
+     "480 hp / 420 lb-ft in 2021; 470 / 410 in 2022",
+     [
+      "w6",
+      "d22"
+     ]
+    ],
+    [
+     "Shared parts",
+     "Intake manifold, oil-filter adapter and oil cooler from the Shelby GT350",
+     [
+      "w6"
+     ]
+    ],
+    [
+     "Redline",
+     "Peak power at 7,000 rpm",
+     [
+      "w6"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Low-pressure fuel pump recall",
+     "kind": "Recall",
+     "rx": "fuel pump|stall(ed|s|ing)? (while|when) driving|engine (shut|cut) off",
+     "x": "NHTSA recall 25V-455 covers 2021–2023 Mustangs, among other models: the low-pressure fuel pump may fail and stall the engine while driving.",
+     "fix": "Dealer updates the engine computer software for free (25V-455).",
+     "src": [
+      "rm21"
+     ]
+    },
+    {
+     "t": "Brake fluid warning sensor",
+     "kind": "Recall",
+     "rx": "brake fluid (level|warning|sensor)|low brake fluid",
+     "x": "Recall 23V-727 covers 2020–2023 Mustangs: the brake fluid sensor may fail to trigger the low-fluid warning light. 25V-689 covers 2021–2023 cars repaired incorrectly the first time.",
+     "fix": "Dealer updates the body control module software for free.",
+     "src": [
+      "rm21"
+     ]
+    },
+    {
+     "t": "Ticking noise",
+     "kind": "Maker bulletin",
+     "rx": "\\btick(s|ing)?\\b",
+     "x": "Ford says a light tick on 5.0 Coyotes in 2011–2024 Mustangs is normal and harmless. The article does not name the Mach 1 specifically.",
+     "fix": "Ford says no repair should be attempted.",
+     "src": [
+      "aut24"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "w4": {
+   "t": "Wikipedia: Ford Mustang (fourth generation)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "w6": {
+   "t": "Wikipedia: Ford Mustang (sixth generation)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ford Mustang 0-60 runs by magazine (Car and Driver, MotorTrend, MotorWeek)",
+   "u": "https://www.0-60specs.com/ford/mustang-0-60-times/",
+   "k": "magazine tests, aggregated"
+  },
+  "mw03": {
+   "t": "MotorWeek road test: 2003 Ford Mustang Mach 1",
+   "u": "https://motorweek.org/road_tests/2003_ford_mustang_mach_1/",
+   "k": "outlet"
+  },
+  "c21": {
+   "t": "Cars.com: 2021 Ford Mustang Mach 1 pulls 53 Gs; price and equipment (Oct 2020)",
+   "u": "https://www.cars.com/articles/2021-ford-mustang-mach-1-pulls-53-gs-from-muscle-car-lovers-bank-accounts-428273",
+   "k": "outlet"
+  },
+  "ms21": {
+   "t": "MustangSpecs: 2021 Ford Mustang Mach 1 guide",
+   "u": "https://www.mustangspecs.com/2021-ford-mustang-mach-1/",
+   "k": "spec aggregator"
+  },
+  "d22": {
+   "t": "The Drive: 2022 Mustang 5.0 down 10 hp to meet emissions rules (Oct 2021)",
+   "u": "https://www.thedrive.com/news/42730/2022-ford-mustangs-5-0l-v8-down-10-hp-to-meet-emissions-standards",
+   "k": "outlet"
+  },
+  "rm21": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2021",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2021",
+   "k": "NHTSA"
+  },
+  "rm03": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2003",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2003",
+   "k": "NHTSA"
+  },
+  "rm04": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2004",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2004",
+   "k": "NHTSA"
+  },
+  "aut24": {
+   "t": "The Autopian: Nobody knows what's making Ford's Coyote engines tick (Aug 2024)",
+   "u": "https://www.theautopian.com/nobody-knows-whats-making-fords-coyote-engines-tick/",
+   "k": "outlet"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

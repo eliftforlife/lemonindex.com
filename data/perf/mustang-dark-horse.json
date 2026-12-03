@@ -1,0 +1,204 @@
+{
+ "slug": "mustang-dark-horse",
+ "name": "Ford Mustang Dark Horse",
+ "short": "Dark Horse",
+ "make": "Ford",
+ "page": "/cars/mustang-dark-horse/",
+ "focus": "s650-dh",
+ "star": "dh",
+ "h1": "Ford Mustang Dark Horse: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "MUSTANG"
+  ],
+  "from": 2024,
+  "note": "NHTSA has no separate Dark Horse name. NHTSA files these under Mustang, so these counts include every Mustang of these years, not only this version."
+ },
+ "compare": [
+  {
+   "slug": "mustang-gt",
+   "name": "Ford Mustang GT"
+  },
+  {
+   "slug": "mustang-mach-1",
+   "name": "Ford Mustang Mach 1"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  },
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  },
+  {
+   "slug": "nissan-z",
+   "name": "Nissan Z"
+  }
+ ],
+ "yt_study": "car-mustang-dark-horse",
+ "img": "/assets/ai-perf/mustang-dark-horse.webp?v=1",
+ "topics_extra": {
+  "Clutch line / hydraulic": "clutch (line|hose|pressure|fluid)",
+  "Instrument cluster": "instrument (cluster|panel)|(gauge|cluster|dash) (blank|black|dark|went out)",
+  "Manual gearbox": "tremec|grind(s|ing)? (into|in) gear|hard to shift",
+  "10-speed shifting": "10.?speed|10r80|harsh shift"
+ },
+ "gens": [
+  {
+   "id": "s650-dh",
+   "code": "S650 Dark Horse",
+   "years": "2024–",
+   "y0": 2024,
+   "y1": 2026,
+   "engine": "coyote4",
+   "body": "Fastback",
+   "tag": "Track-focused S650 Mustang: a 500 hp Coyote with a Tremec manual or 10-speed automatic.",
+   "variants": [
+    {
+     "id": "dh",
+     "name": "Dark Horse",
+     "years": "2024–",
+     "star": true,
+     "hp": {
+      "v": 500,
+      "src": [
+       "w7"
+      ],
+      "note": "at 7,250 rpm"
+     },
+     "tq": {
+      "v": 418,
+      "src": [
+       "w7"
+      ],
+      "note": "lb-ft at 4,900 rpm"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "Tremec TR-3160 6-speed manual or 10R80 10-speed automatic, rear-drive",
+      "src": [
+       "w7"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,949–3,993 lb",
+      "src": [
+       "w7"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$59,565",
+      "src": [
+       "ddh"
+      ],
+      "note": "2024, includes $1,595 destination (announced Feb 2023)"
+     },
+     "what": "Own engine tune with a unique crankshaft and forged rods from the GT500.",
+     "what_src": [
+      "w7"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "coyote4": {
+   "name": "Ford Coyote 5.0 (Dark Horse)",
+   "what": "5.0-liter V8, DOHC 4-valve",
+   "study": "ford-coyote",
+   "page": "/engines/ford-coyote/",
+   "yt": [
+    "scy",
+    "ford-coyote"
+   ],
+   "facts": [
+    [
+     "Output",
+     "500 hp / 418 lb-ft in the Dark Horse",
+     [
+      "w7"
+     ]
+    ],
+    [
+     "Internals",
+     "12:1 compression, unique crankshaft, forged connecting rods from the GT500",
+     [
+      "w7"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Clutch pressure line recall",
+     "kind": "Recall",
+     "rx": "clutch (line|hose|pressure|fluid)|(melt\\w*|leak\\w*) (brake|clutch) fluid",
+     "x": "Certain 2024 manual Mustangs, Dark Horse included, may have a clutch line not secured to the firewall. It can touch hot exhaust parts, melt and leak, risking loss of power or fire (about 8,161 cars).",
+     "fix": "Dealer inspects and repairs the line for free (NHTSA 24V-394 / Ford 24S36).",
+     "src": [
+      "r394",
+      "f24s36"
+     ]
+    },
+    {
+     "t": "Instrument cluster not lighting",
+     "kind": "Recall",
+     "rx": "instrument (cluster|panel)|(gauge|cluster|dash) (blank|black|dark|went out)",
+     "x": "Recall 24V-802: the cluster on some 2024 Mustangs may not light at startup or while driving, hiding speed and warnings. The list read does not say which trims.",
+     "fix": "Dealer updates the cluster software for free.",
+     "src": [
+      "rm24"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "w7": {
+   "t": "Wikipedia: Ford Mustang (seventh generation)",
+   "u": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Ford Mustang 0-60 runs by magazine (Car and Driver, MotorTrend, MotorWeek)",
+   "u": "https://www.0-60specs.com/ford/mustang-0-60-times/",
+   "k": "magazine tests, aggregated"
+  },
+  "ddh": {
+   "t": "The Drive: 2024 Ford Mustang price starts at $32,515, Dark Horse nearly $60,000 (Feb 2023)",
+   "u": "https://www.thedrive.com/news/2024-ford-mustang-price-starts-at-32515-dark-horse-runs-nearly-60000",
+   "k": "outlet"
+  },
+  "rm24": {
+   "t": "NHTSA recalls API: Ford Mustang, model year 2024",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=2024",
+   "k": "NHTSA"
+  },
+  "r394": {
+   "t": "NHTSA recall 24V-394 (Ford 24S36): clutch pressure line, 2024 Mustang manuals (Jun 2024)",
+   "u": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V394",
+   "k": "Recall"
+  },
+  "f24s36": {
+   "t": "Ford: 2024 Mustang manual transmission clutch pressure line recall 24S36 (FAQ says Dark Horse is included)",
+   "u": "https://www.ford.com/support/how-tos/recall/recalls-and-faqs/24s36-mustang-2024-manual-transmission-clutch-pressure-line-recall/",
+   "k": "Ford"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

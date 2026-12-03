@@ -1,0 +1,361 @@
+{
+ "slug": "q50-red-sport",
+ "name": "Infiniti Q50 / Q60 Red Sport 400",
+ "short": "Red Sport 400",
+ "make": "Infiniti",
+ "page": "/cars/q50-red-sport/",
+ "focus": "q50",
+ "star": "q50r",
+ "h1": "Infiniti Q50 / Q60 Red Sport 400: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "INFINITI",
+  "models": [
+   "Q50",
+   "Q60"
+  ],
+  "from": 2016,
+  "note": "NHTSA has no separate Red Sport name in its complaint files. Red Sport owners file under Q50 (sedan) or Q60 (coupe), which also cover the 2.0t, 3.0t 300 hp and (Q50) hybrid versions, so these counts include those versions."
+ },
+ "topics_extra": {
+  "Turbo oil leak": "turbo(charger)? (oil|leak|smok|fail)|white smoke",
+  "Direct adaptive steering": "direct adaptive|steer.?by.?wire",
+  "Driveshaft": "drive ?shaft",
+  "Infotainment": "infotainment|touch ?screen|navigation|screen (freez|black)"
+ },
+ "gens": [
+  {
+   "id": "q50",
+   "code": "Q50 (V37)",
+   "years": "2016–2024",
+   "y0": 2016,
+   "y1": 2024,
+   "engine": "VR30DDTT",
+   "body": "Sedan",
+   "tag": "A 400 hp twin-turbo V6 sports sedan; rear-drive or all-wheel-drive, seven-speed automatic only.",
+   "variants": [
+    {
+     "id": "q50r",
+     "name": "Q50 Red Sport 400 (RWD)",
+     "years": "2016–2024",
+     "hp": {
+      "v": 400,
+      "src": [
+       "gn16"
+      ],
+      "note": "at 6,400 rpm"
+     },
+     "tq": {
+      "v": 350,
+      "src": [
+       "gn16"
+      ],
+      "note": "lb-ft at 1,600–5,200 rpm"
+     },
+     "star": true,
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z50"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed automatic, rear-drive",
+      "src": [
+       "gn16"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$47,950",
+      "src": [
+       "cs16"
+      ],
+      "note": "2016 launch, RWD; AWD $49,950"
+     },
+     "what": "The 400 hp version of the 3.0-liter twin-turbo V6; the 300 hp 3.0t shares its engine family. Staggered 19-inch wheels and unique exhaust tips.",
+     "what_src": [
+      "gn16"
+     ]
+    },
+    {
+     "id": "q50ra",
+     "name": "Q50 Red Sport 400 (AWD)",
+     "years": "2016–2024",
+     "hp": {
+      "v": 400,
+      "src": [
+       "gn16"
+      ],
+      "note": "at 6,400 rpm"
+     },
+     "tq": {
+      "v": 350,
+      "src": [
+       "gn16"
+      ],
+      "note": "lb-ft at 1,600–5,200 rpm"
+     },
+     "z60": {
+      "v": 4.9,
+      "who": "MotorTrend",
+      "src": [
+       "z50"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed automatic, all-wheel-drive",
+      "src": [
+       "gn16",
+       "z50"
+      ],
+      "note": ""
+     },
+     "what": "The MotorTrend time is from a 2024 car.",
+     "what_src": [
+      "z50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q60",
+   "code": "Q60 (CV37)",
+   "years": "2017–2022",
+   "y0": 2017,
+   "y1": 2022,
+   "engine": "VR30DDTT",
+   "body": "Coupe",
+   "tag": "The two-door Red Sport 400, with the same V6. Infiniti ended the Q60 after 2022.",
+   "variants": [
+    {
+     "id": "q60r",
+     "name": "Q60 Red Sport 400 (RWD)",
+     "years": "2017–2022",
+     "hp": {
+      "v": 400,
+      "src": [
+       "gn16"
+      ],
+      "note": "at 6,400 rpm"
+     },
+     "tq": {
+      "v": 350,
+      "src": [
+       "gn16"
+      ],
+      "note": "lb-ft at 1,600–5,200 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60q"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed automatic, rear-drive",
+      "src": [
+       "gn16"
+      ],
+      "note": ""
+     },
+     "what": "Car and Driver timed a 2017 car at 4.5 s; MotorTrend got 4.8 s with a 2018 car.",
+     "what_src": [
+      "z60q"
+     ]
+    },
+    {
+     "id": "q60ra",
+     "name": "Q60 Red Sport 400 (AWD)",
+     "years": "2017–2022",
+     "hp": {
+      "v": 400,
+      "src": [
+       "gn16"
+      ],
+      "note": "at 6,400 rpm"
+     },
+     "tq": {
+      "v": 350,
+      "src": [
+       "gn16"
+      ],
+      "note": "lb-ft at 1,600–5,200 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60q"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed automatic, all-wheel-drive",
+      "src": [
+       "gn16",
+       "wq60"
+      ],
+      "note": ""
+     },
+     "what": "Wikipedia lists 4.7 s for the all-wheel-drive coupe; Car and Driver timed a 2017 AWD car at 4.5 s.",
+     "what_src": [
+      "wq60",
+      "z60q"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "VR30DDTT": {
+   "name": "Nissan VR30DDTT",
+   "what": "3.0-liter twin-turbo V-6",
+   "study": "nissan-vr30ddtt",
+   "page": "/engines/nissan-vr30ddtt/",
+   "yt": [
+    "scy",
+    "nissan-vr30ddtt"
+   ],
+   "facts": [
+    [
+     "Output (Red Sport 400)",
+     "400 hp at 6,400 rpm, 350 lb-ft at 1,600–5,200 rpm",
+     [
+      "gn16"
+     ]
+    ],
+    [
+     "Output (3.0t)",
+     "300 hp at 6,400 rpm, 295 lb-ft at 1,600–5,200 rpm",
+     [
+      "gn16"
+     ]
+    ],
+    [
+     "Gearbox",
+     "The same seven-speed automatic with magnesium paddle shifters in both versions",
+     [
+      "gn16"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Turbo bearing oil leak",
+     "kind": "Maker bulletin",
+     "rx": "turbo(charger)? (oil|leak|smok|fail|bearing)|white smoke|smoke from exhaust",
+     "x": "On 2016–2018 Q50s and 2017–2018 Q60s, a turbocharger bearing can wear early and leak oil internally. Signs are white exhaust smoke, a check-engine light and, in severe cases, lost power.",
+     "fix": "Infiniti extended coverage to 10 years or 120,000 miles for the turbo replacement when this smoke and warning light appear (campaign P4A05/P4A06, Feb 2025).",
+     "src": [
+      "p4a05"
+     ]
+    },
+    {
+     "t": "Engine software recall (2021)",
+     "kind": "Recall",
+     "rx": "stall(ed|s|ing)?|loss of power|reduced power|engine power",
+     "x": "On 2021 Q50 and Q60, after rapid acceleration the engine computer can wrongly cut power and fuel.",
+     "fix": "Dealer reprograms the engine computer for free (NHTSA 21V-234).",
+     "src": [
+      "r21"
+     ]
+    },
+    {
+     "t": "Driveshaft recall (rear-drive Q50)",
+     "kind": "Recall",
+     "rx": "drive ?shaft|prop ?shaft|vibration",
+     "x": "NHTSA recall 24V-470 covers two-wheel-drive 2014–2018 Q50s and other Infiniti models: the driveshaft can fatigue and break.",
+     "fix": "Check your VIN at nhtsa.gov/recalls for the remedy.",
+     "src": [
+      "r24"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "bmw-m340i",
+   "name": "BMW M340i"
+  },
+  {
+   "slug": "genesis-g70-33t",
+   "name": "Genesis G70 3.3T"
+  },
+  {
+   "slug": "kia-stinger-gt",
+   "name": "Kia Stinger GT"
+  },
+  {
+   "slug": "tlx-type-s",
+   "name": "Acura TLX Type S"
+  },
+  {
+   "slug": "nissan-z",
+   "name": "Nissan Z"
+  }
+ ],
+ "sources": {
+  "gn16": {
+   "t": "Nissan global newsroom: 2016 Infiniti Q50, new engines and chassis technologies (300 hp and 400 hp 3.0 V6)",
+   "u": "https://global.nissannews.com/en/releases/2016-infiniti-q50-sports-sedan-new-engines-and-chassis-technologies-deliver-empowering-performance-and-a-more-rewarding-driving-experience",
+   "k": "Infiniti"
+  },
+  "cs16": {
+   "t": "Carscoops: Infiniti's 400-hp twin-turbo Q50 priced (Apr 2016)",
+   "u": "https://www.carscoops.com/2016/04/infinitis-400hp-twin-turbo-q50-priced/",
+   "k": "outlet"
+  },
+  "z50": {
+   "t": "0-60specs.com: Infiniti Q50 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/infiniti/q50-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60q": {
+   "t": "0-60specs.com: Infiniti Q60 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/infiniti/q60-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "wq60": {
+   "t": "Wikipedia: Infiniti Q60",
+   "u": "https://en.wikipedia.org/wiki/Infiniti_Q60",
+   "k": "Wikipedia (fallback, model years)"
+  },
+  "wq50": {
+   "t": "Wikipedia: Infiniti Q50",
+   "u": "https://en.wikipedia.org/wiki/Infiniti_Q50",
+   "k": "Wikipedia (fallback)"
+  },
+  "p4a05": {
+   "t": "INFINITI campaign bulletin P4A05/P4A06 (Feb 2025): turbocharger emission warranty extension, 2016-2018 Q50, 2017-2018 Q60",
+   "u": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014069-0001.pdf",
+   "k": "Maker bulletin"
+  },
+  "r21": {
+   "t": "NHTSA recall 21V-234: 2021 Infiniti Q50 and Q60 engine control module software",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=21V234",
+   "k": "Recall"
+  },
+  "r24": {
+   "t": "NHTSA recall 24V-470: driveshaft on 2014-2018 Q50 two-wheel-drive and other Infiniti models (Jun 2024)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=24V470",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-q50-red-sport",
+ "img": "/assets/ai-perf/q50-red-sport.webp?v=1"
+}

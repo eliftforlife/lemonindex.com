@@ -1,0 +1,270 @@
+{
+ "slug": "chevrolet-ss",
+ "name": "Chevrolet SS",
+ "short": "SS",
+ "make": "Chevrolet",
+ "page": "/cars/chevrolet-ss/",
+ "focus": "ss",
+ "star": "ss-auto",
+ "h1": "Chevrolet SS: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "CHEVROLET",
+  "models": [
+   "CHEVEROLET SS"
+  ],
+  "note": "NHTSA files the Chevrolet SS under the misspelled name CHEVEROLET SS, so these counts are the SS only (2014–2017)."
+ },
+ "topics_extra": {
+  "Power steering": "power steering|loss of (power )?(assist|steering)|steering (assist|warning|light|heavy)",
+  "Seat belt": "seat ?belt|tensioner|pretensioner",
+  "Transmission": "transmission|6l80|shift(s|ing)? (hard|harsh|rough)|clutch",
+  "Magnetic ride": "magnetic ride|\\bmrc\\b|shocks?|struts?"
+ },
+ "gens": [
+  {
+   "id": "ss",
+   "code": "SS",
+   "years": "2014–2017",
+   "y0": 2014,
+   "y1": 2017,
+   "engine": "LS3",
+   "body": "Sedan",
+   "tag": "A 415 hp V8 rear-drive sedan built in Australia on the Holden Commodore; automatic from 2014, manual added for 2015.",
+   "variants": [
+    {
+     "id": "ss-auto",
+     "name": "SS (6-speed automatic)",
+     "years": "2014–2017",
+     "star": true,
+     "hp": {
+      "v": 415,
+      "src": [
+       "wss",
+       "pr14"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 415,
+      "src": [
+       "wss",
+       "pr14"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "160 mph",
+      "src": [
+       "wss"
+      ],
+      "note": "governor-limited"
+     },
+     "trans": {
+      "v": "6-speed automatic (6L80-E) with paddle shifters, rear-drive",
+      "src": [
+       "wss"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,946 lb",
+      "src": [
+       "wss"
+      ],
+      "note": "Wikipedia figure; other listings round to 3,975 lb"
+     },
+     "price": {
+      "v": "$44,470",
+      "src": [
+       "pr14"
+      ],
+      "note": "2014 launch price, includes $995 destination"
+     },
+     "what": "2016 brought a facelift (new front and rear fascias, dual-mode exhaust, red Brembo calipers); 2017 only changed paint colors.",
+     "what_src": [
+      "wss"
+     ]
+    },
+    {
+     "id": "ss-manual",
+     "name": "SS (6-speed manual)",
+     "years": "2015–2017",
+     "hp": {
+      "v": 415,
+      "src": [
+       "wss"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 415,
+      "src": [
+       "wss"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual (Tremec TR-6060), rear-drive",
+      "src": [
+       "wss"
+      ],
+      "note": ""
+     },
+     "what": "Added for 2015, the same year Magnetic Ride Control became standard.",
+     "what_src": [
+      "wss"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "LS3": {
+   "name": "GM LS3 (SS version)",
+   "what": "6.2-liter V-8, naturally aspirated",
+   "study": "gm-ls3",
+   "page": "/engines/gm-ls3/",
+   "yt": [
+    "scy",
+    "gm-ls3"
+   ],
+   "facts": [
+    [
+     "Output",
+     "415 hp / 415 lb-ft in the SS (the Corvette version is rated higher)",
+     [
+      "wss",
+      "wls"
+     ]
+    ],
+    [
+     "Size",
+     "6.2 L, 103.25 mm bore x 92.0 mm stroke, 10.7:1 compression (LS3 family)",
+     [
+      "wls"
+     ]
+    ],
+    [
+     "Heads and valves",
+     "Aluminum heads with sodium-filled exhaust valves",
+     [
+      "wls"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Power steering assist loss (recall)",
+     "kind": "Recall",
+     "rx": "power steering|loss of (power )?(assist|steering)|steering (assist|warning|light|heavy)",
+     "x": "Corrosion in the connector between the power steering module and its torque sensor can cut power assist on 2014–2016 SS sedans, so the wheel suddenly takes more effort.",
+     "fix": "Dealer replaces the steering gear assembly for free (NHTSA 17V-382, 19V-801, 20V-254).",
+     "src": [
+      "r14",
+      "r15"
+     ]
+    },
+    {
+     "t": "Driver seat belt cable (recall)",
+     "kind": "Recall",
+     "rx": "seat ?belt|tensioner|pretensioner",
+     "x": "On SS sedans built May 2013 to April 2016, the driver's seat belt tensioner cable can fatigue and separate, so the belt may not hold in a crash.",
+     "fix": "Dealer inspects or replaces the cable and fits new seat trim for free (NHTSA 16V-518; follow-up 20V-638).",
+     "src": [
+      "r14",
+      "r15"
+     ]
+    },
+    {
+     "t": "Air bag module software (recall)",
+     "kind": "Recall",
+     "rx": "air ?bags?|srs|restraint",
+     "x": "Software in the air bag control module can run a diagnostic that keeps the front air bags and belt pretensioners from firing in a crash; the recall covers many GM cars including the 2014–2016 SS.",
+     "fix": "Dealer reflashes the module for free (NHTSA 16V-651, repeated as 17V-437).",
+     "src": [
+      "r14"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "camaro-ss",
+   "name": "Chevrolet Camaro SS"
+  },
+  {
+   "slug": "camaro-zl1",
+   "name": "Chevrolet Camaro ZL1"
+  },
+  {
+   "slug": "cts-v",
+   "name": "Cadillac CTS-V"
+  },
+  {
+   "slug": "charger-392",
+   "name": "Dodge Charger 392"
+  },
+  {
+   "slug": "challenger-392",
+   "name": "Dodge Challenger 392"
+  }
+ ],
+ "sources": {
+  "wss": {
+   "t": "Wikipedia: Chevrolet SS",
+   "u": "https://en.wikipedia.org/wiki/Chevrolet_SS",
+   "k": "Wikipedia (fallback)"
+  },
+  "wls": {
+   "t": "Wikipedia: GM LS-based small-block engine (LS3 entry)",
+   "u": "https://en.wikipedia.org/wiki/General_Motors_LS-based_small-block_engine",
+   "k": "Wikipedia (fallback)"
+  },
+  "pr14": {
+   "t": "Cars.com: 2014 Chevrolet SS starts at $44,470 (quotes the Chevrolet price announcement)",
+   "u": "https://www.cars.com/articles/2014-chevrolet-ss-starts-at-44470-1420663066332/",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: Chevrolet SS 0-60 runs by magazine (Car and Driver, Motor Trend)",
+   "u": "https://www.0-60specs.com/index.php/chevrolet/ss-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r14": {
+   "t": "NHTSA recalls for the 2014 Chevrolet SS (15V-636, 14V-446, 14V-375, 16V-518, 16V-651, 17V-382 and others)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=ss&modelYear=2014",
+   "k": "Recall"
+  },
+  "r15": {
+   "t": "NHTSA recalls for the 2015 Chevrolet SS (17V-382, 19V-801, 20V-254, 20V-638 and others)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=ss&modelYear=2015",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-chevrolet-ss",
+ "img": "/assets/ai-perf/chevrolet-ss.webp?v=1"
+}

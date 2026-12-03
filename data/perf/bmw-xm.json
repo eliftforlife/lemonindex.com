@@ -1,0 +1,289 @@
+{
+ "slug": "bmw-xm",
+ "name": "BMW XM",
+ "short": "XM",
+ "make": "BMW",
+ "page": "/cars/bmw-xm/",
+ "focus": "g09",
+ "star": "xm-label",
+ "h1": "BMW XM: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "BMW",
+  "models": [
+   "XM"
+  ],
+  "note": "NHTSA files the XM under its own name. The count is small because the car is new and low-volume."
+ },
+ "topics_extra": {
+  "Brake assist / ABS": "brake (assist|pedal|booster)|\babs\b|\bdsc\b|integrated brake",
+  "Hybrid / charging": "plug.?in|charging|hybrid battery|high.?voltage",
+  "Infotainment": "infotainment|idrive|screen (freez|black|reboot)",
+  "Exhaust / catalytic": "catalytic|exhaust"
+ },
+ "gens": [
+  {
+   "id": "g09",
+   "code": "XM",
+   "years": "2023–",
+   "y0": 2023,
+   "y1": 2026,
+   "engine": "S68",
+   "body": "SUV",
+   "tag": "The first M-only BMW since the M1: a 4.4-liter twin-turbo V8 plug-in hybrid with an electric motor in the 8-speed automatic. Over 6,000 lb, all-wheel drive.",
+   "variants": [
+    {
+     "id": "xm",
+     "name": "XM",
+     "years": "2023–2025",
+     "hp": {
+      "v": 644,
+      "src": [
+       "xm22"
+      ],
+      "note": "combined; the V8 alone is 483 hp at 5,400–7,200 rpm"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "xm22"
+      ],
+      "note": "lb-ft combined at 1,600–5,000 rpm; V8 alone 479"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.1,
+      "csrc": [
+       "xm22"
+      ]
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "xm22"
+      ],
+      "note": "limited; 168 with the M Driver’s Package"
+     },
+     "trans": {
+      "v": "8-speed M Steptronic automatic with a 194 hp electric motor, all-wheel drive",
+      "src": [
+       "xm22"
+      ],
+      "note": "19.2 kWh net battery; BMW expected about 30 miles of electric range"
+     },
+     "weight": {
+      "v": "6,062 lb",
+      "src": [
+       "xm22"
+      ],
+      "note": "curb weight"
+     },
+     "price": {
+      "v": "$159,000",
+      "src": [
+       "xm22"
+      ],
+      "note": "2023 launch, plus $995 destination"
+     },
+     "what": "Car and Driver ran 3.4 s in a 2023 XM; Motor Trend ran 3.6 s.",
+     "what_src": [
+      "z60"
+     ]
+    },
+    {
+     "id": "xm-label",
+     "name": "XM Label (Label Red)",
+     "years": "2024–",
+     "star": true,
+     "hp": {
+      "v": 738,
+      "src": [
+       "xm26"
+      ],
+      "note": "combined; the V8 is 577 hp at 5,600 rpm"
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "xm26"
+      ],
+      "note": "lb-ft combined; V8 alone 553 at 1,800–5,400 rpm"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.6,
+      "csrc": [
+       "xm26"
+      ]
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "xm26"
+      ],
+      "note": "limited; 175 with the M Driver’s Package"
+     },
+     "trans": {
+      "v": "8-speed M Steptronic automatic with electric motor, all-wheel drive",
+      "src": [
+       "xm26"
+      ],
+      "note": "19.2 kWh net battery; AC charging raised to 11 kW for 2026"
+     },
+     "weight": {
+      "v": "6,091 lb",
+      "src": [
+       "xm26"
+      ],
+      "note": "2026 curb weight"
+     },
+     "what": "Sold in 2024 as the Label Red, limited to 500 units, and for 2026 as the only XM, the XM Label. The Motor Trend run is listed on 0-60specs.com as a 2024 XM Label; BMW’s 3.6 s claim is the 2026 figure.",
+     "what_src": [
+      "wxm",
+      "xm26",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "S68": {
+   "name": "BMW S68",
+   "what": "4.4-liter V8, twin-turbo, plug-in hybrid",
+   "study": "bmw-s68",
+   "page": "/engines/bmw-s68/",
+   "yt": [
+    "scy",
+    "bmw-s68"
+   ],
+   "facts": [
+    [
+     "V8 output",
+     "483 hp, 479 lb-ft (base XM)",
+     [
+      "xm22"
+     ]
+    ],
+    [
+     "With electric motor",
+     "644 hp, 590 lb-ft; the motor adds 194 hp",
+     [
+      "xm22"
+     ]
+    ],
+    [
+     "Size",
+     "4,395 cc, 89.0 x 88.3 mm bore and stroke, 10.5:1 compression",
+     [
+      "xm22"
+     ]
+    ],
+    [
+     "Turbos",
+     "Two TwinScroll turbochargers with a cross-bank exhaust manifold",
+     [
+      "xm22"
+     ]
+    ],
+    [
+     "Label",
+     "577 hp V8, 738 hp combined",
+     [
+      "xm26"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Exhaust fastener recall",
+     "kind": "Recall",
+     "rx": "catalytic|exhaust|fire|burning smell",
+     "x": "NHTSA recall 23V-294 (Apr 2023): on certain 2023 X7 M60i and XM vehicles, exhaust-to-catalytic-converter fasteners were not tightened correctly, which can cause a fire.",
+     "fix": "Dealer replaces the gasket and tightens the fasteners for free (NHTSA 23V-294).",
+     "src": [
+      "r294"
+     ]
+    },
+    {
+     "t": "Integrated brake module recall",
+     "kind": "Recall",
+     "rx": "brake (assist|pedal|booster)|loss of (power )?brak|\babs\b|\bdsc\b",
+     "x": "NHTSA recall 24V-739 (Oct 2024) covers 2023–2024 XM and other BMWs: the integrated brake module can lose power brake assist or cause the ABS and DSC to malfunction. Later recall 26V-422 widens the remedy.",
+     "fix": "Dealer replaces the module for free (NHTSA 24V-739, 26V-422).",
+     "src": [
+      "r739"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M / X6 M"
+  },
+  {
+   "slug": "amg-gle63",
+   "name": "Mercedes-AMG GLE63"
+  },
+  {
+   "slug": "audi-rs-q8",
+   "name": "Audi RS Q8"
+  },
+  {
+   "slug": "cayenne-turbo",
+   "name": "Porsche Cayenne Turbo / Turbo GT"
+  },
+  {
+   "slug": "ferrari-purosangue",
+   "name": "Ferrari Purosangue"
+  }
+ ],
+ "sources": {
+  "xm22": {
+   "t": "BMW Group Americas: The first-ever BMW XM, a BMW M original (Sep 2022)",
+   "u": "https://newsroom.bmwgroup.com/americas/the-first-ever-bmw-xm-a-bmw-m-original",
+   "k": "BMW"
+  },
+  "xm26": {
+   "t": "BMW Group Americas: The 2026 BMW XM Label",
+   "u": "https://newsroom.bmwgroup.com/americas/the-2026-bmw-xm-label",
+   "k": "BMW"
+  },
+  "z60": {
+   "t": "0-60specs.com: BMW XM 0-60 runs by magazine (Car and Driver, MotorTrend)",
+   "u": "https://www.0-60specs.com/index.php/bmw/xm-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r294": {
+   "t": "NHTSA recall 23V-294: exhaust fasteners, 2023 X7 M60i and XM (Apr 2023)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=23V294",
+   "k": "Recall"
+  },
+  "r739": {
+   "t": "NHTSA recall 24V-739: integrated brake module, 2023–2024 XM and other BMWs (Oct 2024)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=24V739",
+   "k": "Recall"
+  },
+  "wxm": {
+   "t": "Wikipedia: BMW XM",
+   "u": "https://en.wikipedia.org/wiki/BMW_XM",
+   "k": "Wikipedia (fallback, model years only)"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-bmw-xm",
+ "img": "/assets/ai-perf/bmw-xm.webp?v=1"
+}

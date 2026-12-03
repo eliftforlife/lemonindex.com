@@ -1,0 +1,362 @@
+{
+ "slug": "370z-nismo",
+ "name": "Nissan 370Z NISMO",
+ "short": "370Z NISMO",
+ "make": "Nissan",
+ "page": "/cars/370z-nismo/",
+ "focus": "z34b",
+ "star": "nm15m",
+ "h1": "Nissan 370Z NISMO: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "NISSAN",
+  "models": [
+   "370Z"
+  ],
+  "note": "NHTSA has no separate NISMO name in its complaint files. NISMO owners file under 370Z, which also covers the standard coupe and roadster, so these counts include those versions."
+ },
+ "topics_extra": {
+  "Steering lock / no start": "steering (wheel )?lock|steering lock|eslu|slcu|won.?t start",
+  "Clutch pedal / slave cylinder": "clutch (pedal|fluid)|slave cylinder|clutch.{0,30}(floor|stuck)",
+  "Gear grind": "gear ?(box )?grind|grinding noise|second gear"
+ },
+ "gens": [
+  {
+   "id": "z34a",
+   "code": "Z34 NISMO",
+   "years": "2009–2014",
+   "y0": 2009,
+   "y1": 2014,
+   "engine": "VQ37VHR",
+   "body": "Coupe",
+   "tag": "The first NISMO 370Z: the same 3.7 L V6 retuned to 350 hp, six-speed manual only, rear-drive.",
+   "variants": [
+    {
+     "id": "nm09",
+     "name": "370Z NISMO (manual)",
+     "years": "2009–2014",
+     "hp": {
+      "v": 350,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "at 7,400 rpm"
+     },
+     "tq": {
+      "v": 276,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "z60": {
+      "v": 5.0,
+      "who": "Road & Track",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual with SynchroRev Match, rear-drive",
+      "src": [
+       "w370"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$39,130",
+      "src": [
+       "w370"
+      ],
+      "note": "2009 launch MSRP"
+     },
+     "what": "Launched for 2009 with 19-inch RAYS forged wheels, a chin spoiler, upgraded brakes and a retuned engine. Road & Track timed a 2010 car; Car and Driver got 5.2 s with a 2009 car.",
+     "what_src": [
+      "w370",
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "z34b",
+   "code": "Z34 NISMO (2015 update)",
+   "years": "2015–2020",
+   "y0": 2015,
+   "y1": 2020,
+   "engine": "VQ37VHR",
+   "body": "Coupe",
+   "tag": "The refreshed NISMO: new nose, Recaro seats and, for the first time, a seven-speed automatic option.",
+   "variants": [
+    {
+     "id": "nm15m",
+     "name": "370Z NISMO (manual)",
+     "years": "2015–2020",
+     "hp": {
+      "v": 350,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "at 7,400 rpm"
+     },
+     "tq": {
+      "v": 276,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "star": true,
+     "z60": {
+      "v": 4.9,
+      "who": "MotorTrend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual with SynchroRev Match, rear-drive",
+      "src": [
+       "nk15"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,372 lb",
+      "src": [
+       "nk15"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$41,990",
+      "src": [
+       "nk15"
+      ],
+      "note": "2015, excluding an $810 destination charge"
+     },
+     "what": "New front fascia with LED daytime lights, a smaller rear spoiler, restyled 19-inch RAYS wheels and redesigned Recaro seats.",
+     "what_src": [
+      "nk15"
+     ]
+    },
+    {
+     "id": "nm15a",
+     "name": "370Z NISMO (7-speed automatic)",
+     "years": "2015–2020",
+     "hp": {
+      "v": 350,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "at 7,400 rpm"
+     },
+     "tq": {
+      "v": 276,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "z60": {
+      "v": 4.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed automatic with paddle shifters, rear-drive",
+      "src": [
+       "nk15"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$43,290",
+      "src": [
+       "nk15"
+      ],
+      "note": "2015, excluding an $810 destination charge"
+     },
+     "what": "The seven-speed automatic was new for 2015, the first automatic offered on the NISMO.",
+     "what_src": [
+      "nk15"
+     ]
+    },
+    {
+     "id": "nm15t",
+     "name": "370Z NISMO Tech (manual)",
+     "years": "2015–2020",
+     "hp": {
+      "v": 350,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "at 7,400 rpm"
+     },
+     "tq": {
+      "v": 276,
+      "src": [
+       "w370",
+       "nk15"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "trans": {
+      "v": "6-speed manual with SynchroRev Match, rear-drive",
+      "src": [
+       "nk15"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,394 lb",
+      "src": [
+       "nk15"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$45,490",
+      "src": [
+       "nk15"
+      ],
+      "note": "2015, excluding an $810 destination charge"
+     },
+     "what": "Adds navigation and a Bose audio system.",
+     "what_src": [
+      "nk15"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "VQ37VHR": {
+   "name": "Nissan VQ37VHR",
+   "what": "3.7-liter V-6, naturally aspirated",
+   "study": "nissan-vq37vhr",
+   "page": "/engines/nissan-vq37vhr/",
+   "yt": [
+    "scy",
+    "nissan-vq37vhr"
+   ],
+   "facts": [
+    [
+     "Output (NISMO)",
+     "350 hp at 7,400 rpm, 276 lb-ft at 5,200 rpm",
+     [
+      "nk15"
+     ]
+    ],
+    [
+     "Output (standard 370Z)",
+     "332 hp at 7,000 rpm, 270 lb-ft at 5,200 rpm",
+     [
+      "nk15"
+     ]
+    ],
+    [
+     "Tuning",
+     "The NISMO engine has revised ECU settings and exhaust against the standard car",
+     [
+      "w370"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Steering lock unit (no start)",
+     "kind": "Maker bulletin",
+     "rx": "steering (wheel )?lock|steering lock|eslu|slcu|won.?t start",
+     "x": "On some 2009–2010 370Zs the steering lock unit can fail and the car will not start when the ignition is cycled. Nissan says excessive oil inside the assembly can make the body control module block starting.",
+     "fix": "Nissan ran voluntary service campaign P3208 (NTB13-014): the dealer replaces the steering lock unit at no cost. Check eligibility by VIN with a Nissan dealer.",
+     "src": [
+      "n13014"
+     ]
+    },
+    {
+     "t": "Clutch pedal sticks down",
+     "kind": "Maker bulletin",
+     "rx": "clutch (pedal|fluid)|slave cylinder|clutch.{0,30}(floor|stuck)",
+     "x": "On 2009–2013 manual 370Z coupes and 2010–2013 roadsters, the clutch pedal may not return after being pressed to the floor with no leak in the system. A separate 2015 dealer action replaced the clutch slave cylinder tube on 267 unsold 2015–16 cars for a possibly out-of-spec O-ring.",
+     "fix": "Nissan bulletin NTB13-026: flush the clutch fluid and refill with the GT-R special brake fluid; P5319 swapped the tube on the affected unsold cars.",
+     "src": [
+      "n13026",
+      "p5319"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "nissan-z",
+   "name": "Nissan Z"
+  },
+  {
+   "slug": "bmw-m2",
+   "name": "BMW M2"
+  },
+  {
+   "slug": "subaru-brz",
+   "name": "Subaru BRZ"
+  },
+  {
+   "slug": "gr86",
+   "name": "Toyota GR86"
+  }
+ ],
+ "sources": {
+  "nk15": {
+   "t": "Nissan USA: 2015 Nissan 370Z Coupe press kit (NISMO and base specs, prices)",
+   "u": "https://usa.nissannews.com/en-US/releases/us-2015-nissan-370z-coupe-press-kit",
+   "k": "Nissan"
+  },
+  "w370": {
+   "t": "Wikipedia: Nissan 370Z",
+   "u": "https://en.wikipedia.org/wiki/Nissan_370Z",
+   "k": "Wikipedia (fallback, launch specs)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Nissan 370Z NISMO 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)",
+   "u": "https://www.0-60specs.com/index.php/nissan/370z-nismo-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "n13014": {
+   "t": "Nissan bulletin NTB13-014 (Mar 2013): voluntary service campaign P3208, steering lock unit, 2009-2010 370Z",
+   "u": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10192137-9999.pdf",
+   "k": "Maker bulletin"
+  },
+  "n13026": {
+   "t": "Nissan bulletin NTB13-026b (Feb 2015): 370Z clutch pedal does not return to rest, 2009-2013",
+   "u": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10192530-9999.pdf",
+   "k": "Maker bulletin"
+  },
+  "p5319": {
+   "t": "Nissan bulletin P5319 (Nov 2015): concentric slave cylinder tube, 267 dealer-inventory 2015-16 370Zs",
+   "u": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10192676-9999.pdf",
+   "k": "Maker bulletin"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-370z-nismo",
+ "img": "/assets/ai-perf/370z-nismo.webp?v=1"
+}

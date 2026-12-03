@@ -209,8 +209,11 @@ def real_page(u, out='docs'):
     if not os.path.exists(p): return False
     with open(p, encoding='utf-8', errors='replace') as fh: return not fh.read(40).startswith('<!doctype html><!--lx-alias-->')
 
+# 12-02: JDM cars that already have a US page (42841e39804b): their coming-soon card points at it instead of a duplicate page
+JDM_PAGES = {'subaru-impreza-wrx-sti-gd': '/cars/wrx-sti/', 'mitsubishi-lancer-evolution-ix': '/cars/lancer-evolution/', 'mazda-mx-5-miata-na': '/cars/mx-5-miata/'}
 def perf_url(slug, out='docs'):
     """the page a performance car lives at once it has one ('' = coming soon)"""
+    if slug in JDM_PAGES and real_page(JDM_PAGES[slug], out): return JDM_PAGES[slug]
     D = _load(f'data/perf/{slug}.json')
     if D and D.get('page'): return D['page']
     for u in (f'/cars/{slug}/', f'/performance/{slug}/', f'/supercars/{slug}/'):

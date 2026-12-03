@@ -1,0 +1,881 @@
+{
+ "slug": "amg-sl63",
+ "name": "Mercedes-AMG SL55 / SL63 / SL65",
+ "short": "SL63",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-sl63/",
+ "focus": "r231",
+ "star": "s63-13",
+ "h1": "Mercedes-AMG SL55 / SL63 / SL65: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "SL55",
+   "SL63",
+   "SL63 AMG",
+   "AMG SL63",
+   "SL65"
+  ],
+  "note": "These are complaints filed under the SL55, SL63 and SL65 names (SL65: 2005-2006 only). The 2022 AMG SL55 is a different car and isn't counted. Owners who filed under SL550 aren't counted, so the real number is higher."
+ },
+ "topics_extra": {
+  "Intercooler pump": "intercooler pump|heat ?soak",
+  "Supercharger": "supercharger (coupl(er|ing)|clutch|whine|rattle|bearing)s?|loss of boost",
+  "Active Body Control": "active body control|\\babc\\b",
+  "Convertible roof": "(convertible|folding|retractable|soft) (top|roof)|roof (hydraulic|pump|leak)",
+  "Plugs and coils": "spark plugs?|ignition coils?|misfir(e|es|ing)"
+ },
+ "gens": [
+  {
+   "id": "r230-55",
+   "code": "R230 SL55",
+   "years": "2003–2008",
+   "y0": 2003,
+   "y1": 2008,
+   "engine": "M113K",
+   "body": "Convertible",
+   "tag": "The supercharged 5.4-liter V8 SL, rear-drive. Output rose from 493 to 510 hp with the 2006 update.",
+   "variants": [
+    {
+     "id": "sl55",
+     "name": "SL55 AMG",
+     "years": "2003–2005",
+     "hp": {
+      "v": 493,
+      "src": [
+       "r230",
+       "z60sl55"
+      ],
+      "note": "at the original rating"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "z60sl55"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl55"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "r230"
+      ],
+      "note": "limited; 186 mph for an extra cost"
+     },
+     "weight": {
+      "v": "4,230 lb",
+      "src": [
+       "z60sl55"
+      ],
+      "note": "listed with the 2003 test"
+     }
+    },
+    {
+     "id": "sl55-06",
+     "name": "SL55 AMG (2006 update)",
+     "years": "2006–2008",
+     "hp": {
+      "v": 510,
+      "src": [
+       "r230"
+      ],
+      "note": "720 N·m torque (about 531 lb-ft)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r230-63",
+   "code": "R230 SL63",
+   "years": "2009–2011",
+   "y0": 2009,
+   "y1": 2011,
+   "engine": "M156",
+   "body": "Convertible",
+   "tag": "A naturally aspirated 6.2-liter V8 replaced the supercharged V8: 518 hp.",
+   "variants": [
+    {
+     "id": "sl63-09",
+     "name": "SL63 AMG",
+     "years": "2009–2011",
+     "hp": {
+      "v": 518,
+      "src": [
+       "r230",
+       "z60sl63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "z60sl63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "r230"
+      ],
+      "note": "limited"
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT",
+      "src": [
+       "r230"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,560 lb",
+      "src": [
+       "z60sl63a"
+      ],
+      "note": "listed with the 2009 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r230-65",
+   "code": "R230 SL65",
+   "years": "2005–2011",
+   "y0": 2005,
+   "y1": 2011,
+   "engine": "M275",
+   "body": "Convertible, Coupe",
+   "tag": "A 6.0-liter twin-turbo V12 with 738 lb-ft. The Black Series was a hardtop coupe with 661 hp.",
+   "variants": [
+    {
+     "id": "sl65",
+     "name": "SL65 AMG",
+     "years": "2005–2010",
+     "hp": {
+      "v": 604,
+      "src": [
+       "r230",
+       "z60sl65"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "z60sl65"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl65"
+      ],
+      "claim": 4.2,
+      "csrc": [
+       "r230"
+      ]
+     },
+     "weight": {
+      "v": "4,675 lb",
+      "src": [
+       "z60sl65"
+      ],
+      "note": "listed with the 2005 test"
+     }
+    },
+    {
+     "id": "sl65-bs",
+     "name": "SL65 AMG Black Series",
+     "years": "2010",
+     "hp": {
+      "v": 661,
+      "src": [
+       "z60sl65",
+       "r230"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "z60sl65"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl65"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,120 lb",
+      "src": [
+       "z60sl65"
+      ],
+      "note": "listed with the 2010 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r231",
+   "code": "R231 SL63",
+   "years": "2013–2019",
+   "y0": 2013,
+   "y1": 2019,
+   "engine": "M157",
+   "body": "Convertible",
+   "tag": "An aluminum-body SL with a 5.5-liter twin-turbo V8: 530 hp at launch, 577 hp later.",
+   "variants": [
+    {
+     "id": "s63-13",
+     "name": "SL63 AMG",
+     "years": "2013–2014",
+     "star": true,
+     "hp": {
+      "v": 530,
+      "src": [
+       "mb14sl"
+      ],
+      "note": "at 5,500 rpm"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "mb14sl"
+      ],
+      "note": "lb-ft at 2,000–4,500 rpm"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Motor Trend",
+      "src": [
+       "z60sl63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT, rear-drive",
+      "src": [
+       "mb14sl"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,068 lb",
+      "src": [
+       "mb14sl"
+      ],
+      "note": ""
+     }
+    },
+    {
+     "id": "s63-13pp",
+     "name": "SL63 AMG Performance Package",
+     "years": "2013–2014",
+     "hp": {
+      "v": 557,
+      "src": [
+       "mb14sl"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "mb14sl"
+      ],
+      "note": "lb-ft"
+     }
+    },
+    {
+     "id": "s63-15",
+     "name": "SL63 AMG (577 hp)",
+     "years": "2015–2018",
+     "hp": {
+      "v": 577,
+      "src": [
+       "r231",
+       "z60sl63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 664,
+      "src": [
+       "r231"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,122 lb",
+      "src": [
+       "z60sl63a"
+      ],
+      "note": "listed with the 2015 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r231-65",
+   "code": "R231 SL65",
+   "years": "2013–2018",
+   "y0": 2013,
+   "y1": 2018,
+   "engine": "M279",
+   "body": "Convertible",
+   "tag": "A 6.0-liter twin-turbo V12 with 621 hp and 738 lb-ft.",
+   "variants": [
+    {
+     "id": "sl65-13",
+     "name": "SL65 AMG",
+     "years": "2013–2018",
+     "hp": {
+      "v": 621,
+      "src": [
+       "mb14sl",
+       "r231"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 738,
+      "src": [
+       "mb14sl"
+      ],
+      "note": "lb-ft at 2,300–4,300 rpm"
+     },
+     "z60": {
+      "v": 3.7,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl65"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT PLUS",
+      "src": [
+       "mb14sl"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,299 lb",
+      "src": [
+       "mb14sl"
+      ],
+      "note": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "r232",
+   "code": "R232 SL63",
+   "years": "2022–",
+   "y0": 2022,
+   "y1": 2025,
+   "engine": "M177",
+   "body": "Convertible",
+   "tag": "The new SL is built by AMG: a 4.0-liter twin-turbo V8 with 577 hp and 4MATIC+ all-wheel drive.",
+   "variants": [
+    {
+     "id": "sl63-22",
+     "name": "SL63 4MATIC+",
+     "years": "2022–",
+     "hp": {
+      "v": 577,
+      "src": [
+       "r232",
+       "z60sl63b"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "r232",
+       "z60sl63b"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60sl63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "196 mph",
+      "src": [
+       "r232"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,343 lb",
+      "src": [
+       "z60sl63b"
+      ],
+      "note": "listed with the 2022 test"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M113K": {
+   "name": "Mercedes-AMG M113K",
+   "what": "5.4-liter V8, supercharged",
+   "study": "amg-m113k",
+   "page": "/engines/amg-m113k/",
+   "yt": [
+    "scy",
+    "amg-m113k"
+   ],
+   "facts": [
+    [
+     "Output",
+     "493 hp / 516 lb-ft, 510 hp from 2006",
+     [
+      "r230",
+      "z60sl55"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,439 cc, supercharged",
+     [
+      "r230"
+     ]
+    ],
+    [
+     "Supercharger",
+     "IHI Lysholm-type screw supercharger with an intercooler",
+     [
+      "p113"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Intercooler pump failure",
+     "kind": "Enthusiast outlet",
+     "rx": "intercooler pump|heat ?soak|supercharger (cuts?|shuts?) (out|off)",
+     "x": "The pump that circulates coolant through the supercharger intercooler can fail. Intake air gets hot and the engine loses power.",
+     "fix": "Replace it with the updated Bosch 010 pump, which the outlet says is a short job.",
+     "src": [
+      "a113"
+     ]
+    },
+    {
+     "t": "Supercharger coupler",
+     "kind": "Parts seller",
+     "rx": "supercharger coupl(er|ing)|loss of boost|lost boost",
+     "x": "The plastic coupler between the crank pulley and the supercharger can wear and break, usually between 80,000 and 120,000 miles, and boost drops suddenly.",
+     "fix": "Replace it with a billet aluminum coupler before it breaks.",
+     "src": [
+      "p113"
+     ]
+    },
+    {
+     "t": "Rear main seal leak",
+     "kind": "Enthusiast outlet",
+     "rx": "rear main seal|oil leaks?|leaking oil",
+     "x": "The seal where the crankshaft meets the transmission hardens with age and starts to leak oil.",
+     "fix": "Replace the seal before the leak gets worse; most of the cost is labor.",
+     "src": [
+      "a113"
+     ]
+    }
+   ]
+  },
+  "M156": {
+   "name": "Mercedes-AMG M156",
+   "what": "6.2-liter V8, naturally aspirated",
+   "study": "amg-m156",
+   "page": "/engines/amg-m156/",
+   "yt": [
+    "scy",
+    "amg-m156"
+   ],
+   "facts": [
+    [
+     "Output",
+     "518 hp / 465 lb-ft",
+     [
+      "r230",
+      "z60sl63a"
+     ]
+    ],
+    [
+     "Displacement",
+     "6,208 cc",
+     [
+      "r230"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cylinder head bolts",
+     "kind": "Parts seller",
+     "rx": "head bolts?|head studs?|coolant in (the )?(oil|cylinders?)|white smoke",
+     "x": "The head bolts can break on early engines (serial 60-060658 and below), letting coolant into the combustion chamber.",
+     "fix": "Fit the revised bolts; look for a low-coolant light and misfires.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Camshaft and lifter wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? lobes?|lifters?|tappets?|cold start (rattle|clatter|tick)",
+     "x": "Intake cam lobes can wear into the hydraulic lifters, often around 100,000 miles.",
+     "fix": "Replace the worn camshafts and lifters; frequent oil changes help prevent it.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Valve cover and filter housing leaks",
+     "kind": "Parts seller",
+     "rx": "valve cover|oil leaks?|leaking oil|oil filter housing",
+     "x": "Gaskets at the valve cover, camshaft solenoid cover and oil filter housing can leak oil onto the belt and accessories.",
+     "fix": "Replace the valve cover and solenoid cover gaskets together, and the filter housing gasket.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Crankcase breather valve",
+     "kind": "Parts seller",
+     "rx": "crankcase breather|breather valve|\\bpcv\\b|p0170",
+     "x": "The breather valve diaphragm or its hose can crack, which burns oil, causes misfires and often sets a P0170 fuel trim code.",
+     "fix": "Replace the valve and hose; the intake manifold has to come off.",
+     "src": [
+      "fcp156"
+     ]
+    }
+   ]
+  },
+  "M275": {
+   "name": "Mercedes-AMG M275",
+   "what": "6.0-liter V12, twin-turbo",
+   "facts": [
+    [
+     "Displacement",
+     "5,980 cc",
+     [
+      "r230"
+     ]
+    ],
+    [
+     "Output",
+     "604 hp / 738 lb-ft; 661 hp in the Black Series",
+     [
+      "r230",
+      "z60sl65"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "M157": {
+   "name": "Mercedes-AMG M157",
+   "what": "5.5-liter V8, twin-turbo",
+   "study": "amg-m157",
+   "page": "/engines/amg-m157/",
+   "yt": [
+    "scy",
+    "amg-m157"
+   ],
+   "facts": [
+    [
+     "Output",
+     "530 hp (557 with the Performance Package), 577 hp later",
+     [
+      "mb14sl",
+      "r231"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,461 cc",
+     [
+      "r231"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Timing chain stretch",
+     "kind": "Enthusiast outlet",
+     "rx": "timing chain|chain stretch|chain tensioner|long crank",
+     "x": "On 2011-2012 engines, oil can drain out of the cylinder head at startup and briefly starve the chain tensioner, which stretches the chain. Mercedes later added a check valve and revised the tensioner and guides.",
+     "fix": "Replace the chain with the revised parts. The outlet says there was no recall.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Spark plug wear",
+     "kind": "Enthusiast outlet",
+     "rx": "spark plugs?|misfir(e|es|ing)|rough idle",
+     "x": "The twin turbos wear plugs quickly, and misfires follow. Stock engines need plugs about every 40,000-50,000 miles.",
+     "fix": "Replace all eight plugs together with OEM parts.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Valve timing cover leak",
+     "kind": "Enthusiast outlet",
+     "rx": "timing cover|cover leak",
+     "x": "Oil or coolant can leak from the front timing cover when it is not seated right. Mercedes issued a service bulletin.",
+     "fix": "Reseal the cover, which means taking off the valve covers.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Coolant hose leaks",
+     "kind": "Enthusiast outlet",
+     "rx": "coolant (hose|leak)s?|low coolant|overheat(s|ing|ed)?",
+     "x": "Coolant hoses split, crack or pop off with age and mileage, and the engine can overheat within minutes.",
+     "fix": "Replace the leaking hose and check the ones next to it.",
+     "src": [
+      "a157"
+     ]
+    }
+   ]
+  },
+  "M279": {
+   "name": "Mercedes-AMG M279",
+   "what": "6.0-liter V12, twin-turbo",
+   "facts": [
+    [
+     "Displacement",
+     "5,980 cc",
+     [
+      "r231"
+     ]
+    ],
+    [
+     "Output",
+     "621 hp / 738 lb-ft",
+     [
+      "mb14sl",
+      "r231"
+     ]
+    ]
+   ],
+   "issues": []
+  },
+  "M177": {
+   "name": "Mercedes-AMG M177",
+   "what": "4.0-liter V8, twin-turbo",
+   "study": "amg-m177-m178",
+   "page": "/engines/amg-m177-m178/",
+   "yt": [
+    "scy",
+    "amg-m177-m178"
+   ],
+   "facts": [
+    [
+     "Output",
+     "577 hp / 590 lb-ft in the SL63",
+     [
+      "r232",
+      "z60sl63b"
+     ]
+    ],
+    [
+     "Displacement",
+     "3,982 cc",
+     [
+      "r232"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cam adjuster wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? (adjuster|phaser)s?|p0011|p0021",
+     "x": "Dirty or old oil can leave varnish that slows the cam adjusters. Signs are a rough cold idle, a rattle at startup and P0011/P0021 codes.",
+     "fix": "Change the oil on schedule with an approved 5W-40 full synthetic.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Turbo oil line seepage",
+     "kind": "Parts seller",
+     "rx": "turbo(charger)? oil (feed |supply |return )?lines?|oil feed line",
+     "x": "Banjo fittings and return-line seals can weep from heat cycling, usually between 50,000 and 90,000 miles.",
+     "fix": "Check the lines at each service and replace any that seep.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Spark plugs and coils",
+     "kind": "Parts seller",
+     "rx": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+     "x": "Boost and high compression wear plugs quickly. Misfires and hesitation at full throttle are the signs.",
+     "fix": "Replace plugs on schedule, and coils as a set if one fails.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Water pump and thermostat",
+     "kind": "Parts seller",
+     "rx": "water pump|thermostat|overheat(s|ing|ed)?|coolant loss",
+     "x": "The water pump and electric thermostat can fail, usually after 70,000 miles, causing coolant loss and overheating.",
+     "fix": "Replace the pump and thermostat together.",
+     "src": [
+      "p177"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "amg-s63",
+   "name": "Mercedes-AMG S63 / S65"
+  },
+  {
+   "slug": "amg-c63",
+   "name": "Mercedes-AMG C63"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  },
+  {
+   "slug": "lexus-lc-500",
+   "name": "Lexus LC 500"
+  }
+ ],
+ "yt_study": "car-amg-sl63",
+ "img": "/assets/ai-perf/amg-sl63.webp?v=1",
+ "sources": {
+  "mb14sl": {
+   "t": "Mercedes-Benz USA: 2014 SL-Class brochure, SL 63 AMG and SL 65 AMG specifications",
+   "u": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2014-SL-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "z60sl55": {
+   "t": "0-60specs.com: Mercedes-Benz SL55 AMG 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/sl55-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60sl63a": {
+   "t": "0-60specs.com: Mercedes-Benz SL63 AMG (2009, 2013, 2015) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/sl63-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60sl63b": {
+   "t": "0-60specs.com: Mercedes-AMG SL63 (2022 and later) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-amg/sl63-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60sl65": {
+   "t": "0-60specs.com: Mercedes-Benz SL65 AMG 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/sl65-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r230": {
+   "t": "Wikipedia: Mercedes-Benz SL-Class (R230), SL 55, SL 63 and SL 65 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)",
+   "k": "Wikipedia (fallback)"
+  },
+  "r231": {
+   "t": "Wikipedia: Mercedes-Benz SL-Class (R231), SL 63 and SL 65 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_R231",
+   "k": "Wikipedia (fallback)"
+  },
+  "r232": {
+   "t": "Wikipedia: Mercedes-Benz SL-Class (R232), AMG SL 63",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R232)",
+   "k": "Wikipedia (fallback)"
+  },
+  "a113": {
+   "t": "8020 Automotive: Mercedes M113 V8 engine problems, reliability and specs",
+   "u": "https://8020automotive.com/mercedes-m113-v8-engine-problems-reliability-specs/",
+   "k": "enthusiast outlet"
+  },
+  "p113": {
+   "t": "Euro Premium Parts: Mercedes-Benz M113 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m113-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "fcp156": {
+   "t": "FCP Euro: Mercedes-Benz AMG M156 engine common issues",
+   "u": "https://www.fcpeuro.com/blog/mercedes-benz-amg-m156-engine-common-issues",
+   "k": "parts seller"
+  },
+  "a157": {
+   "t": "8020 Automotive: the most common Mercedes M157 AMG engine problems",
+   "u": "https://8020automotive.com/the-5-most-common-mercedes-m157-amg-engine-problems/",
+   "k": "enthusiast outlet"
+  },
+  "p177": {
+   "t": "Euro Premium Parts: Mercedes-Benz M177 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m177-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

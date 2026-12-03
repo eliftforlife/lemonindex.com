@@ -1,0 +1,469 @@
+{
+ "slug": "dodge-viper",
+ "name": "Dodge / SRT Viper",
+ "short": "Viper",
+ "make": "Dodge",
+ "page": "/cars/dodge-viper/",
+ "focus": "vx",
+ "star": "vx-viper",
+ "h1": "Dodge / SRT Viper: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "DODGE",
+  "models": [
+   "VIPER",
+   "VIPER COUPE",
+   "VIPER ROADSTER",
+   "VIPER GTS"
+  ],
+  "note": "NHTSA files Viper complaints under VIPER, VIPER COUPE, VIPER ROADSTER and VIPER GTS. Counts are small because few were built."
+ },
+ "topics_extra": {
+  "Air bag module": "air ?bag|pretension",
+  "Fuel pump / fuel smell": "fuel pump|smell (of )?(gas|fuel)|fuel leak",
+  "Door switch": "door (switch|opens?|open(ed)? unexpectedly)",
+  "Clutch": "clutch",
+  "Cooling / overheating": "overheat|coolant|radiator"
+ },
+ "gens": [
+  {
+   "id": "sr2",
+   "code": "SR II (RT/10, GTS)",
+   "years": "2000–2002",
+   "y0": 2000,
+   "y1": 2002,
+   "engine": "v10",
+   "body": "Roadster, coupe",
+   "tag": "8.0-liter V10, 450 hp, manual only; the RT/10 roadster and the GTS coupe.",
+   "variants": [
+    {
+     "id": "sr2-gts",
+     "name": "GTS coupe",
+     "years": "2000–2002",
+     "hp": {
+      "v": 450,
+      "src": [
+       "wpv"
+      ],
+      "note": "at 5,200 rpm (SR II 8.0 V10)"
+     },
+     "tq": {
+      "v": 490,
+      "src": [
+       "wpv"
+      ],
+      "note": "lb-ft at 3,700 rpm"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Magazine run is a 2001 GTS coupe. 2001 added ABS.",
+     "what_src": [
+      "wpv"
+     ]
+    },
+    {
+     "id": "sr2-rt10",
+     "name": "RT/10 roadster",
+     "years": "2000–2002",
+     "hp": {
+      "v": 450,
+      "src": [
+       "wpv"
+      ],
+      "note": "at 5,200 rpm (SR II 8.0 V10)"
+     },
+     "tq": {
+      "v": 490,
+      "src": [
+       "wpv"
+      ],
+      "note": "lb-ft at 3,700 rpm"
+     },
+     "z60": {
+      "v": 4.25,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Magazine run is a 2000 RT/10. The RT/10 was replaced by the SRT-10 roadster for 2003.",
+     "what_src": [
+      "wpv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zb1",
+   "code": "ZB I (SRT-10)",
+   "years": "2003–2006",
+   "y0": 2003,
+   "y1": 2006,
+   "engine": "v10",
+   "body": "Roadster, coupe",
+   "tag": "New 8.3-liter V10, 500 hp, six-speed manual; the roadster came first and a coupe followed in 2006. No 2007 model year.",
+   "variants": [
+    {
+     "id": "zb1-rd",
+     "name": "SRT-10 roadster",
+     "years": "2003–2006",
+     "hp": {
+      "v": 500,
+      "src": [
+       "wpv"
+      ],
+      "note": "at 5,600 rpm in 2003; the 8.3 was rated 510 hp (SAE-certified) from 2006"
+     },
+     "tq": {
+      "v": 525,
+      "src": [
+       "wpv"
+      ],
+      "note": "lb-ft at 4,200 rpm"
+     },
+     "z60": {
+      "v": 3.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Chassis about 80 lb lighter than the car it replaced. Magazine run is a 2003 roadster. The 200-car Mamba edition (2004) cost about $3,000 more.",
+     "what_src": [
+      "wpv"
+     ]
+    },
+    {
+     "id": "zb1-cp",
+     "name": "SRT-10 coupe",
+     "years": "2006",
+     "star": false,
+     "hp": {
+      "v": 510,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "at 5,600 rpm"
+     },
+     "tq": {
+      "v": 535,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "lb-ft at 4,200 rpm"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "The coupe replaced the GTS in 2006.",
+     "what_src": [
+      "wpv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zb2",
+   "code": "ZB II (SRT10)",
+   "years": "2008–2010",
+   "y0": 2008,
+   "y1": 2010,
+   "engine": "v10",
+   "body": "Roadster, coupe",
+   "tag": "8.4-liter V10 with variable valve timing, 600 hp, new Tremec TR6060 manual. Last of the old-shape Viper; production ended in 2010.",
+   "variants": [
+    {
+     "id": "zb2-srt10",
+     "name": "SRT10 coupe / roadster",
+     "years": "2008–2010",
+     "hp": {
+      "v": 600,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "at 6,100 rpm"
+     },
+     "tq": {
+      "v": 560,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "lb-ft at 5,000 rpm"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Vented engine cover, TR6060 gearbox and Michelin Pilot Sport 2 tires. Magazine run is a 2008 coupe; a 2008 roadster ran the same time.",
+     "what_src": [
+      "wpv"
+     ]
+    },
+    {
+     "id": "zb2-acr",
+     "name": "SRT10 ACR",
+     "years": "2008–2010",
+     "hp": {
+      "v": 600,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "at 6,100 rpm; same V10 as the SRT10"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Track-focused coupe. Magazine run is a 2008 ACR.",
+     "what_src": [
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vx",
+   "code": "VX I (SRT Viper)",
+   "years": "2013–2017",
+   "y0": 2013,
+   "y1": 2017,
+   "engine": "v10",
+   "body": "Coupe",
+   "tag": "All-aluminum 8.4-liter V10, 640 hp (645 from 2015), with stability control for the first time. Carbon-fiber and aluminum body; ended 2017.",
+   "variants": [
+    {
+     "id": "vx-viper",
+     "name": "SRT Viper / Viper GT / GTC",
+     "years": "2013–2017",
+     "star": true,
+     "hp": {
+      "v": 640,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "at 6,150 rpm in 2013-14; 645 hp from 2015"
+     },
+     "tq": {
+      "v": 600,
+      "src": [
+       "wpv",
+       "wpe"
+      ],
+      "note": "lb-ft at 4,950 rpm"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Stability control, traction control and four-channel ABS were added for 2013. 2015 was renamed Viper and rated 645 hp; Wikipedia lists a 3.50 s 0-62 mph time for the generation. Magazine run is a 2015 GTC.",
+     "what_src": [
+      "wpv",
+      "wpe",
+      "z60"
+     ]
+    },
+    {
+     "id": "vx-acr",
+     "name": "Viper ACR",
+     "years": "2016–2017",
+     "hp": {
+      "v": 645,
+      "src": [
+       "wpe"
+      ],
+      "note": "at 6,200 rpm"
+     },
+     "tq": {
+      "v": 600,
+      "src": [
+       "wpe"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.3,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "what": "Track-focused ACR. Magazine run is a 2016 ACR; Car and Driver ran 3.3 s in a 2017 ACR Extreme.",
+     "what_src": [
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v10": {
+   "name": "Viper V10",
+   "what": "V10, naturally aspirated, pushrod (8.0, 8.3 and 8.4 liter)",
+   "study": "dodge-viper-v10",
+   "page": "/engines/dodge-viper-v10/",
+   "yt": [
+    "scy",
+    "dodge-viper-v10"
+   ],
+   "facts": [
+    [
+     "Layout",
+     "90-degree pushrod V10, two valves per cylinder, aluminum block and heads, wet sump",
+     [
+      "wpe"
+     ]
+    ],
+    [
+     "8.0 L (SR II)",
+     "450 hp at 5,200 rpm, 490 lb-ft at 3,700 rpm",
+     [
+      "wpe"
+     ]
+    ],
+    [
+     "8.3 L (ZB I)",
+     "510 hp at 5,600 rpm, 535 lb-ft at 4,200 rpm; bore 102.4 mm, stroke 100.6 mm",
+     [
+      "wpe"
+     ]
+    ],
+    [
+     "8.4 L (ZB II, VX)",
+     "600 hp in 2008; 640-645 hp in the 2013-17 cars; 600 lb-ft at 4,950 rpm; variable valve timing",
+     [
+      "wpe",
+      "wpv"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Fuel pump wiring chafe (2003)",
+     "kind": "Recall",
+     "rx": "fuel pump|smell (of )?(gas|fuel)|fuel leak|stall",
+     "x": "On some 2003 Vipers the fuel pump wiring could be chafed by an underbody heat shield.",
+     "fix": "Dealers repair it free under recall 03V-292.",
+     "src": [
+      "r03"
+     ]
+    },
+    {
+     "t": "Air bag module (2003-2004)",
+     "kind": "Recall",
+     "rx": "air ?bag|pretension",
+     "x": "A component in the air bag control module of 2003-2004 Vipers built Nov 2001 to Jun 2004 could fail and set off the front air bags and seat belt pretensioners.",
+     "fix": "Dealers replace the module free under recall 13V-040.",
+     "src": [
+      "r13"
+     ]
+    },
+    {
+     "t": "Door may open (2013-2014)",
+     "kind": "Recall",
+     "rx": "door (switch|opens?|open(ed)? unexpectedly)",
+     "x": "Moisture could get into the door switch of some 2013-2014 Vipers, so a door could open unexpectedly.",
+     "fix": "Dealers fix it free under recall 15V-178.",
+     "src": [
+      "r15"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  },
+  {
+   "slug": "camaro-zl1",
+   "name": "Camaro ZL1"
+  },
+  {
+   "slug": "cts-v",
+   "name": "Cadillac CTS-V"
+  },
+  {
+   "slug": "acura-nsx-na1",
+   "name": "Acura NSX (NA1)"
+  }
+ ],
+ "sources": {
+  "wpv": {
+   "t": "Wikipedia: Dodge Viper",
+   "u": "https://en.wikipedia.org/wiki/Dodge_Viper",
+   "k": "Wikipedia"
+  },
+  "wpe": {
+   "t": "Wikipedia: Viper engine",
+   "u": "https://en.wikipedia.org/wiki/Viper_engine",
+   "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Dodge Viper 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)",
+   "u": "https://www.0-60specs.com/dodge/viper-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r03": {
+   "t": "NHTSA recall 03V292: 2003 Viper fuel pump wiring",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=03V292000",
+   "k": "Recall"
+  },
+  "r13": {
+   "t": "NHTSA recall 13V040: 2003-2004 Viper air bag control module",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=13V040000",
+   "k": "Recall"
+  },
+  "r15": {
+   "t": "NHTSA recall 15V178: 2013-2014 Viper door switch",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=15V178000",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-dodge-viper",
+ "img": "/assets/ai-perf/dodge-viper.webp?v=1"
+}

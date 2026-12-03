@@ -1,0 +1,353 @@
+{
+ "slug": "bmw-x3-m",
+ "name": "BMW X3 M / X4 M",
+ "short": "X3 M",
+ "make": "BMW",
+ "page": "/cars/bmw-x3-m/",
+ "focus": "f97b",
+ "star": "f97b-comp",
+ "h1": "BMW X3 M / X4 M: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "BMW",
+  "models": [
+   "X3",
+   "X4"
+  ],
+  "note": "NHTSA has no separate X3 M or X4 M name in its complaint files. Owners file under X3 or X4, which also cover the 30i, 30e, M40i and earlier-generation cars, so these counts include those versions.",
+  "from": 2020
+ },
+ "topics_extra": {
+  "Starter": "starter",
+  "Oil leaks": "oil leaks?|leaking oil|valve cover gasket|oil filter housing",
+  "Brake vibration": "brakes? (vibrat|shudder|judder|pulsat)|warped rotors?",
+  "Infotainment": "infotainment|idrive|screen (freez|black|reboot)"
+ },
+ "gens": [
+  {
+   "id": "f97",
+   "code": "F97 / F98",
+   "years": "2020–2021",
+   "y0": 2020,
+   "y1": 2021,
+   "engine": "S58",
+   "body": "SUV (X3 M) and coupe-style SUV (X4 M)",
+   "tag": "BMW's first full M versions of the X3 and X4, with the twin-turbo S58 six, an 8-speed automatic and xDrive all-wheel drive. The X4 M uses the same powertrain.",
+   "variants": [
+    {
+     "id": "f97-x3m",
+     "name": "X3 M",
+     "years": "2020–2021",
+     "hp": {
+      "v": 473,
+      "src": [
+       "bx3"
+      ],
+      "note": "at 5,600–7,300 rpm"
+     },
+     "tq": {
+      "v": 442,
+      "src": [
+       "bx3"
+      ],
+      "note": "lb-ft at 2,600–5,600 rpm"
+     },
+     "z60": {
+      "v": null,
+      "who": "",
+      "src": [],
+      "claim": 4.1,
+      "csrc": [
+       "bx3"
+      ]
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "bx3"
+      ],
+      "note": "limited; 173 with the M Driver’s Package"
+     },
+     "trans": {
+      "v": "8-speed M Steptronic automatic, all-wheel drive",
+      "src": [
+       "bx3"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,620 lb",
+      "src": [
+       "bx3"
+      ],
+      "note": "curb weight, same for X3 M and Competition"
+     }
+    },
+    {
+     "id": "f97-comp",
+     "name": "X3 M Competition",
+     "years": "2020–2021",
+     "hp": {
+      "v": 503,
+      "src": [
+       "bx3"
+      ],
+      "note": "at 5,950–7,300 rpm"
+     },
+     "tq": {
+      "v": 442,
+      "src": [
+       "bx3"
+      ],
+      "note": "lb-ft at 2,600–5,950 rpm"
+     },
+     "z60": {
+      "v": 3.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.0,
+      "csrc": [
+       "bx3"
+      ]
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "bx3"
+      ],
+      "note": "limited; 177 with the M Driver’s Package"
+     },
+     "trans": {
+      "v": "8-speed M Steptronic automatic, all-wheel drive",
+      "src": [
+       "bx3"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,620 lb",
+      "src": [
+       "bx3"
+      ],
+      "note": ""
+     },
+     "what": "30 hp more than the X3 M with the same torque. Car and Driver ran 3.3 s in a 2020 Competition; Motor Trend ran 4.0 s.",
+     "what_src": [
+      "bx3",
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f97b",
+   "code": "F97 / F98 (2022 update)",
+   "years": "2022–2024",
+   "y0": 2022,
+   "y1": 2024,
+   "engine": "S58",
+   "body": "SUV (X3 M) and coupe-style SUV (X4 M)",
+   "tag": "The mid-cycle update added more torque to the same S58 six plus new styling and technology.",
+   "variants": [
+    {
+     "id": "f97b-x3m",
+     "name": "X3 M",
+     "years": "2022–2024",
+     "hp": {
+      "v": 473,
+      "src": [
+       "bx22"
+      ],
+      "note": "at 6,250 rpm"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "bx22"
+      ],
+      "note": "lb-ft at 2,750–5,450 rpm"
+     },
+     "z60": {
+      "v": null,
+      "who": "",
+      "src": [],
+      "claim": 3.9,
+      "csrc": [
+       "bx22"
+      ]
+     },
+     "price": {
+      "v": "$69,900",
+      "src": [
+       "bx22"
+      ],
+      "note": "2022, plus $995 destination"
+     },
+     "what": "15 lb-ft more torque than the 2020–2021 car and a quicker maker figure (3.9 s, down from 4.1).",
+     "what_src": [
+      "bx22"
+     ]
+    },
+    {
+     "id": "f97b-comp",
+     "name": "X3 M Competition",
+     "years": "2022–2024",
+     "star": true,
+     "hp": {
+      "v": 503,
+      "src": [
+       "bx22"
+      ],
+      "note": "at 6,250 rpm"
+     },
+     "tq": {
+      "v": 479,
+      "src": [
+       "bx22"
+      ],
+      "note": "lb-ft at 2,750–5,500 rpm"
+     },
+     "z60": {
+      "v": 3.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.7,
+      "csrc": [
+       "bx22"
+      ]
+     },
+     "what": "37 lb-ft more torque than the 2020–2021 Competition. Car and Driver ran 3.2 s in a 2023 Competition.",
+     "what_src": [
+      "bx22",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "S58": {
+   "name": "BMW S58",
+   "what": "3.0-liter inline-6, twin-turbo",
+   "study": "bmw-s58",
+   "page": "/engines/bmw-s58/",
+   "yt": [
+    "scy",
+    "bmw-s58"
+   ],
+   "facts": [
+    [
+     "Output",
+     "473 hp (X3 M) or 503 hp (Competition); 442–479 lb-ft depending on year",
+     [
+      "bx3",
+      "bx22"
+     ]
+    ],
+    [
+     "Redline",
+     "7,200 rpm",
+     [
+      "bx3"
+     ]
+    ],
+    [
+     "Build",
+     "Two mono-scroll turbochargers, forged crankshaft, 9.3:1 compression",
+     [
+      "bx3"
+     ]
+    ],
+    [
+     "Injection",
+     "Fuel pressure raised from 200 to 350 bar",
+     [
+      "bx3"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No known pattern yet",
+     "kind": "Owner-reported",
+     "rx": "",
+     "x": "BMWBLOG calls the S58 generally reliable when serviced on time, and names no specific failure. Long-term data is still limited.",
+     "fix": "",
+     "src": [
+      "bb58"
+     ]
+    },
+    {
+     "t": "Engine starter recall",
+     "kind": "Recall",
+     "rx": "starter|(won.?t|fail(s|ed)? to|not) start|no start",
+     "x": "NHTSA recall 26V-056 (Jan 2026) says the starter on certain 2021–2024 X3 vehicles can overheat and catch fire from internal wear. It lists many BMW models; check a VIN to see if an X3 M is included.",
+     "fix": "Dealer replaces the starter for free (NHTSA 26V-056).",
+     "src": [
+      "r26"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M / X6 M"
+  },
+  {
+   "slug": "macan-gts-turbo",
+   "name": "Porsche Macan GTS / Turbo"
+  },
+  {
+   "slug": "stelvio-qv",
+   "name": "Alfa Romeo Stelvio Quadrifoglio"
+  },
+  {
+   "slug": "f-pace-svr",
+   "name": "Jaguar F-Pace SVR"
+  }
+ ],
+ "sources": {
+  "bx3": {
+   "t": "BMW Group Americas: The first-ever 2020 BMW X3 M and BMW X4 M",
+   "u": "https://newsroom.bmwgroup.com/americas/the-first-ever-2020-bmw-x3-m-and-bmw-x4-m",
+   "k": "BMW"
+  },
+  "bx22": {
+   "t": "BMW Group Americas: The new BMW X3 M Competition and the new BMW X4 M Competition (2022 update)",
+   "u": "https://newsroom.bmwgroup.com/americas/the-new-bmw-x3-m-competition-and-the-new-bmw-x4-m-competition",
+   "k": "BMW"
+  },
+  "z60": {
+   "t": "0-60specs.com: BMW X3 M 0-60 runs by magazine (Car and Driver, MotorTrend, MotorWeek)",
+   "u": "https://www.0-60specs.com/index.php/bmw/x3-m-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "bb58": {
+   "t": "BMWBLOG: BMW S58 reliability, efficiency and tuning (2024)",
+   "u": "https://www.bmwblog.com/2024/04/29/bmw-s58-reliability-efficiency-and-tuning/",
+   "k": "outlet"
+  },
+  "r26": {
+   "t": "NHTSA recall 26V-056: engine starter may overheat, certain 2021–2024 BMW X3 and Toyota Supra (Jan 2026)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=26V056",
+   "k": "Recall"
+  },
+  "wx3": {
+   "t": "Wikipedia: BMW X3 (G01)",
+   "u": "https://en.wikipedia.org/wiki/BMW_X3_(G01)",
+   "k": "Wikipedia (fallback, model years only)"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-bmw-x3-m",
+ "img": "/assets/ai-perf/bmw-x3-m.webp?v=1"
+}

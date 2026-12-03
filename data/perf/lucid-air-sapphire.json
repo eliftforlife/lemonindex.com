@@ -1,0 +1,212 @@
+{
+ "slug": "lucid-air-sapphire",
+ "name": "Lucid Air Sapphire",
+ "short": "Air Sapphire",
+ "make": "Lucid",
+ "page": "/cars/lucid-air-sapphire/",
+ "focus": "sapphire",
+ "star": "sapphire24",
+ "h1": "Lucid Air Sapphire: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "LUCID",
+  "models": [
+   "AIR"
+  ],
+  "from": 2024,
+  "note": "NHTSA has no separate Sapphire name. Sapphire owners file under AIR, which also covers the Pure, Touring, Grand Touring and Dream Edition, so these counts include those."
+ },
+ "gens": [
+  {
+   "id": "sapphire",
+   "code": "Air Sapphire",
+   "years": "2024–",
+   "y0": 2024,
+   "y1": 2026,
+   "engine": "lucid3",
+   "body": "Sedan",
+   "tag": "Three-motor electric sedan, the top Air: 1,234 hp, with a front motor and a twin-motor rear drive unit.",
+   "variants": [
+    {
+     "id": "sapphire24",
+     "name": "Sapphire",
+     "years": "2024–",
+     "star": true,
+     "hp": {
+      "v": 1234,
+      "src": [
+       "lu",
+       "wlu"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 1430,
+      "src": [
+       "wlu"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 2.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 1.89,
+      "csrc": [
+       "lu"
+      ]
+     },
+     "top": {
+      "v": "205 mph",
+      "src": [
+       "lu"
+      ],
+      "note": "claimed"
+     },
+     "trans": {
+      "v": "Three motors, all-wheel drive",
+      "src": [
+       "lu"
+      ],
+      "note": "one front motor and a twin rear unit"
+     },
+     "weight": {
+      "v": "5,360 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2024, as tested by Car and Driver"
+     },
+     "price": {
+      "v": "$249,000",
+      "src": [
+       "lu"
+      ],
+      "note": "fully equipped, before tax, title and fees"
+     },
+     "what": "Compared with the other Airs, the Sapphire adds a third motor and an aluminum roof to cut weight.",
+     "what_src": [
+      "lu"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "lucid3": {
+   "name": "Lucid tri-motor Sapphire drive",
+   "what": "Three in-house electric motors, all-wheel drive, high-voltage battery",
+   "facts": [
+    [
+     "Output",
+     "1,234 hp and 1,430 lb-ft",
+     [
+      "lu",
+      "wlu"
+     ]
+    ],
+    [
+     "Layout",
+     "One front motor and a twin-motor rear drive unit, all made in-house",
+     [
+      "lu"
+     ]
+    ],
+    [
+     "Range",
+     "427 miles EPA-estimated",
+     [
+      "lu"
+     ]
+    ],
+    [
+     "Battery",
+     "118 kWh",
+     [
+      "wlu"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Rear subframe wiring harness recall",
+     "kind": "Recall",
+     "rx": "loss of (drive )?power|lost power|rear drive unit|limp mode|(power|propulsion) (loss|fault)",
+     "x": "NHTSA recall 24V-836: the rear subframe wiring harness may be too short, which can cut power to the rear drive unit. It is filed under all 2022–2026 Airs.",
+     "fix": "Lucid replaces the harness for free (NHTSA 24V-836).",
+     "src": [
+      "rl"
+     ]
+    },
+    {
+     "t": "Half-shaft bolt recall",
+     "kind": "Recall",
+     "rx": "half.?shaft|axle (shaft|broke|snap)|driveshaft|drive shaft",
+     "x": "NHTSA recalls 25V-669 and 26V-193: improperly secured bolts may let the half-shaft disconnect from the drive unit.",
+     "fix": "Lucid replaces the bolts for free.",
+     "src": [
+      "rl"
+     ]
+    },
+    {
+     "t": "Gen 4 inverter recall",
+     "kind": "Recall",
+     "rx": "inverter|loss of (drive )?power|lost power",
+     "x": "NHTSA recall 26V-309: the Gen 4 inverter may become damaged and cause loss of drive power.",
+     "fix": "An over-the-air update watches for failure, and failed inverters are replaced for free (NHTSA 26V-309).",
+     "src": [
+      "rl"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "model-s-plaid",
+   "name": "Tesla Model S Plaid"
+  },
+  {
+   "slug": "taycan-turbo-s",
+   "name": "Porsche Taycan Turbo S"
+  },
+  {
+   "slug": "rimac-nevera",
+   "name": "Rimac Nevera"
+  },
+  {
+   "slug": "amg-s63",
+   "name": "Mercedes-AMG S63"
+  }
+ ],
+ "sources": {
+  "lu": {
+   "t": "Lucid: Final production specs, Air Sapphire",
+   "u": "https://lucidmotors.com/stories/final-production-specs-sapphire",
+   "k": "Lucid"
+  },
+  "wlu": {
+   "t": "Wikipedia: Lucid Air",
+   "u": "https://en.wikipedia.org/wiki/Lucid_Air",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Lucid Air 0-60 runs by magazine (Sapphire runs by Car and Driver, Motor Trend)",
+   "u": "https://www.0-60specs.com/index.php/lucid/air-sapphire-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "rl": {
+   "t": "NHTSA recalls for the 2024 Lucid Air (24V-836, 25V-669, 26V-193, 26V-309 and others) (NHTSA recalls API)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lucid&model=air&modelYear=2024",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-lucid-air-sapphire",
+ "img": "/assets/ai-perf/lucid-air-sapphire.webp?v=1"
+}

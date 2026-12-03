@@ -120,7 +120,7 @@ def recalls(D):
             for m in D['nhtsa']['models'][:1]:
                 k = f'{m}|{y}'
                 if k not in cache:
-                    u = f'https://api.nhtsa.gov/recalls/recallsByVehicle?make={D["nhtsa"]["make"]}&model={urllib.request.quote(m)}&modelYear={y}'
+                    u = f'https://api.nhtsa.gov/recalls/recallsByVehicle?make={urllib.request.quote(D["nhtsa"]["make"])}&model={urllib.request.quote(m)}&modelYear={y}'
                     try: cache[k] = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'LemonIndex/1.0 (lemonindex.com)'}), timeout=20)).get('results', [])
                     except urllib.error.HTTPError as e:
                         if e.code != 400: print('recall fetch failed', k, e); continue

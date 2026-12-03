@@ -1,0 +1,100 @@
+{
+ "slug": "fiesta-st",
+ "name": "Ford Fiesta ST",
+ "short": "Fiesta ST",
+ "make": "Ford",
+ "page": "/cars/fiesta-st/",
+ "focus": "fiesta-st",
+ "star": "fst",
+ "h1": "Ford Fiesta ST: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": ["FIESTA"],
+  "note": "NHTSA has no separate Fiesta ST name in its complaint files. ST owners file under Fiesta, which also covers the regular SE, SES and Titanium cars (many with the dual-clutch automatic), so these counts include those versions.",
+  "from": 2014
+ },
+ "topics_extra": {
+  "Coolant loss / overheating": "coolant (loss|leak|low)|(losing|lost|low) coolant|overheat",
+  "Door latch": "door latch|door (opens|open) (while|when)",
+  "Clutch": "\bclutch\b|flywheel",
+  "Turbo / boost": "\bturbo\b|boost"
+ },
+ "gens": [
+  {
+   "id": "fiesta-st",
+   "code": "Fiesta ST (North America)",
+   "years": "2014–2019",
+   "y0": 2014,
+   "y1": 2019,
+   "engine": "EB16",
+   "body": "Hatchback",
+   "tag": "A 197 hp turbo 1.6-liter front-drive five-door hot hatch, six-speed manual only, built in Mexico.",
+   "variants": [
+    {
+     "id": "fst",
+     "name": "Fiesta ST",
+     "years": "2014–2019",
+     "star": true,
+     "hp": {"v": 197, "src": ["c14"], "note": "peak power comes on overboost"},
+     "tq": {"v": 202, "src": ["c14"], "note": "lb-ft"},
+     "z60": {"v": 6.7, "who": "Car and Driver", "src": ["z60"], "claim": null, "csrc": []},
+     "top": {"v": "137 mph", "src": ["wf6"], "note": "electronically limited"},
+     "trans": {"v": "6-speed manual, front-drive", "src": ["c14", "hr"], "note": "Torque Vectoring Control; no automatic offered"},
+     "weight": {"v": "2,742 lb", "src": ["hr"], "note": "2014, as reported by a reviewer"},
+     "price": {"v": "$22,195", "src": ["c14", "hr"], "note": "2014, with $795 destination"},
+     "what": "2014 was the first model year (Recaro seats optional). For 2017 the ST got a new Orange Spice Metallic color and a painted wheel option.",
+     "what_src": ["c14", "wf6", "c17"]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "EB16": {
+   "name": "Ford 1.6 EcoBoost (Fiesta ST)",
+   "what": "1.6-liter inline-4, turbo, direct injection",
+   "study": "",
+   "page": "",
+   "yt": ["scy", ""],
+   "facts": [
+    ["Output", "197 hp / 202 lb-ft in the Fiesta ST", ["c14"]],
+    ["Overboost", "The 197 hp US rating is reached on brief overboost; Europe rated the same engine at 182 PS without it", ["wf6"]],
+    ["Layout", "Turbocharged direct-injection (GTDI) four-cylinder, six-speed manual", ["c14", "rapi"]]
+   ],
+   "issues": [
+    {
+     "t": "Low coolant recall (2014-2015 ST)",
+     "kind": "Recall",
+     "rx": "coolant (loss|leak|low)|(losing|lost|low) coolant|overheat|cylinder head|head gasket|white smoke",
+     "x": "NHTSA recall 17V-209 covers 2014-2015 Fiesta STs with the 1.6L GTDI engine (and some Escape, Fusion and Transit Connect): driving with low coolant can overheat the engine, crack the cylinder head and leak oil, which raises fire risk.",
+     "fix": "Dealer installs a coolant level sensor and software for free (NHTSA 17V-209). Check your VIN at nhtsa.gov/recalls.",
+     "src": ["rapi"]
+    },
+    {
+     "t": "Fuel pump recall",
+     "kind": "Recall",
+     "rx": "fuel pump|stall(ed|s|ing)? (while|when) driving|engine (shut|cut) off",
+     "x": "NHTSA recall 15V-005 covers certain 2014-2015 Fiestas (among other Fords): improper nickel plating can cause fuel pump failure and sudden stalling.",
+     "fix": "Dealer replaces the fuel pump for free (NHTSA 15V-005).",
+     "src": ["rapi"]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {"slug": "focus-rs", "name": "Ford Focus RS"},
+  {"slug": "civic-type-r", "name": "Honda Civic Type R"},
+  {"slug": "golf-r", "name": "Volkswagen Golf R"},
+  {"slug": "wrx-sti", "name": "Subaru WRX STI"}
+ ],
+ "sources": {
+  "c14": {"t": "Cars.com: 2014 Ford Fiesta ST first drive (197 hp, 202 lb-ft, $22,195 with destination)", "u": "https://www.cars.com/articles/2013/08/2014-ford-fiesta-st-first-drive", "k": "outlet"},
+  "hr": {"t": "HeraldNet: Ford Fiesta ST is a red-hot hatchback (weight, price, six-speed manual)", "u": "https://heraldnet.com/business/ford-fiesta-st-is-a-red-hot-hatchback", "k": "outlet"},
+  "c17": {"t": "Yahoo Autos: 2017 Ford Fiesta ST (new color and painted wheel option)", "u": "https://autos.yahoo.com/2017-ford-fiesta-st-171000043.html", "k": "outlet"},
+  "z60": {"t": "0-60specs.com: Ford Fiesta 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track)", "u": "https://www.0-60specs.com/index.php/ford/fiesta-st-0-60-times", "k": "magazine tests, aggregated"},
+  "rapi": {"t": "NHTSA recalls by vehicle: Ford Fiesta, 2014 (17V-209, 15V-005 and others)", "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=fiesta&modelYear=2014", "k": "NHTSA"},
+  "wf6": {"t": "Wikipedia: Ford Fiesta (sixth generation)", "u": "https://en.wikipedia.org/wiki/Ford_Fiesta_(sixth_generation)", "k": "Wikipedia (fallback)"},
+  "nhtsa": {"t": "NHTSA owner complaints and recalls", "u": "https://www.nhtsa.gov/recalls", "k": "NHTSA"}
+ },
+ "yt_study": "car-fiesta-st",
+ "img": "/assets/ai-perf/fiesta-st.webp?v=1"
+}

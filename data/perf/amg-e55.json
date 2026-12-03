@@ -1,0 +1,342 @@
+{
+ "slug": "amg-e55",
+ "name": "Mercedes-Benz E55 AMG",
+ "short": "E55",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-e55/",
+ "focus": "w211",
+ "star": "e55",
+ "h1": "Mercedes-Benz E55 AMG: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "AMG E55",
+   "E55"
+  ],
+  "note": "NHTSA files the 2003-2006 supercharged E55 under AMG E55 and the older 1999-2002 V8 under plain E55 (only 2 complaints). Owners who filed under E-Class or E500 aren't counted, so the real number is higher."
+ },
+ "topics_extra": {
+  "Intercooler pump": "intercooler pump|heat ?soak",
+  "Supercharger": "supercharger (coupl(er|ing)|clutch|whine|rattle|bearing)s?|loss of boost",
+  "Rear main seal": "rear main seal",
+  "Brake system (SBC)": "sensotronic|\\bsbc\\b|brake (pump|accumulator)",
+  "Sunroof": "sun ?roof|moon ?roof|panoramic"
+ },
+ "gens": [
+  {
+   "id": "w210",
+   "code": "W210 E55",
+   "years": "2000–2002",
+   "y0": 2000,
+   "y1": 2002,
+   "engine": "M113",
+   "body": "Sedan",
+   "tag": "The first E55 AMG: a naturally aspirated 5.4-liter V8, no supercharger. About 500 a year were imported to North America.",
+   "variants": [
+    {
+     "id": "w210",
+     "name": "E55 AMG",
+     "years": "2000–2002",
+     "hp": {
+      "v": 349,
+      "src": [
+       "w210"
+      ],
+      "note": "at 5,500 rpm"
+     },
+     "tq": {
+      "v": 391,
+      "src": [
+       "w210"
+      ],
+      "note": "lb-ft at 3,000 rpm"
+     },
+     "z60": {
+      "v": 4.99,
+      "who": "Motor Trend",
+      "src": [
+       "z60e55"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "w210"
+      ],
+      "note": "electronically limited"
+     },
+     "weight": {
+      "v": "4,010 lb",
+      "src": [
+       "z60e55"
+      ],
+      "note": "listed with the 2002 Motor Trend run"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w211",
+   "code": "W211 E55",
+   "years": "2003–2006",
+   "y0": 2003,
+   "y1": 2006,
+   "engine": "M113K",
+   "body": "Sedan, Wagon",
+   "tag": "The supercharged E55: 469 hp, 516 lb-ft, rear-drive, a five-speed automatic. Mercedes called it the quickest production sedan you could buy in 2005.",
+   "variants": [
+    {
+     "id": "e55",
+     "name": "E55 AMG (sedan)",
+     "years": "2003–2006",
+     "star": true,
+     "hp": {
+      "v": 469,
+      "src": [
+       "mb05e"
+      ],
+      "note": "at 6,100 rpm"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "mb05e"
+      ],
+      "note": "lb-ft at 2,650–4,500 rpm"
+     },
+     "z60": {
+      "v": 4.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60e55"
+      ],
+      "claim": 4.5,
+      "csrc": [
+       "mb05e"
+      ]
+     },
+     "trans": {
+      "v": "AMG-enhanced 5-speed automatic with AMG SPEEDSHIFT, rear-drive",
+      "src": [
+       "mb05e"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,010 lb",
+      "src": [
+       "z60e55"
+      ],
+      "note": "listed with the 2003 test"
+     }
+    },
+    {
+     "id": "e55-wagon",
+     "name": "E55 AMG (wagon)",
+     "years": "2005",
+     "hp": {
+      "v": 469,
+      "src": [
+       "mb05e"
+      ],
+      "note": "at 6,100 rpm"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "mb05e"
+      ],
+      "note": "lb-ft at 2,650–4,500 rpm"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60e55"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,230 lb",
+      "src": [
+       "z60e55"
+      ],
+      "note": "listed with the 2005 wagon test"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M113": {
+   "name": "Mercedes-AMG M113 (naturally aspirated)",
+   "what": "5.4-liter V8, naturally aspirated",
+   "facts": [
+    [
+     "Output",
+     "349 hp / 391 lb-ft",
+     [
+      "w210"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,439 cc",
+     [
+      "w210"
+     ]
+    ],
+    [
+     "Valvetrain",
+     "Aluminum block and heads, SOHC per bank, 3 valves per cylinder",
+     [
+      "p113"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Rear main seal leak",
+     "kind": "Enthusiast outlet",
+     "rx": "rear main seal|oil leaks?|leaking oil",
+     "x": "The seal where the crankshaft meets the transmission hardens with age and starts to leak oil. The outlet says this applies to the 4.3, 5.0 and 5.4-liter M113 engines.",
+     "fix": "Replace the seal before the leak gets worse; most of the cost is labor.",
+     "src": [
+      "a113"
+     ]
+    }
+   ]
+  },
+  "M113K": {
+   "name": "Mercedes-AMG M113K",
+   "what": "5.4-liter V8, supercharged",
+   "study": "amg-m113k",
+   "page": "/engines/amg-m113k/",
+   "yt": [
+    "scy",
+    "amg-m113k"
+   ],
+   "facts": [
+    [
+     "Output",
+     "469 hp / 516 lb-ft",
+     [
+      "mb05e"
+     ]
+    ],
+    [
+     "Supercharger",
+     "Helical supercharger with a liquid-to-air intercooler; 9.0:1 compression",
+     [
+      "mb05e"
+     ]
+    ],
+    [
+     "Build",
+     "Hand-built by one technician who signs the engine; forged aluminum pistons",
+     [
+      "mb05e"
+     ]
+    ],
+    [
+     "Ignition",
+     "Two spark plugs per cylinder, 100,000-mile plug interval",
+     [
+      "mb05e"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Intercooler pump failure",
+     "kind": "Enthusiast outlet",
+     "rx": "intercooler pump|heat ?soak|supercharger (cuts?|shuts?) (out|off)",
+     "x": "The pump that circulates coolant through the supercharger intercooler can fail. Intake air gets hot and the engine loses power.",
+     "fix": "Replace it with the updated Bosch 010 pump, which the outlet says is a short job.",
+     "src": [
+      "a113"
+     ]
+    },
+    {
+     "t": "Supercharger coupler",
+     "kind": "Parts seller",
+     "rx": "supercharger coupl(er|ing)|loss of boost|lost boost",
+     "x": "The plastic coupler between the crank pulley and the supercharger can wear and break, usually between 80,000 and 120,000 miles, and boost drops suddenly.",
+     "fix": "Replace it with a billet aluminum coupler before it breaks.",
+     "src": [
+      "p113"
+     ]
+    },
+    {
+     "t": "Rear main seal leak",
+     "kind": "Enthusiast outlet",
+     "rx": "rear main seal|oil leaks?|leaking oil",
+     "x": "The seal where the crankshaft meets the transmission hardens with age and starts to leak oil.",
+     "fix": "Replace the seal before the leak gets worse; most of the cost is labor.",
+     "src": [
+      "a113"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "amg-c63",
+   "name": "Mercedes-AMG C63"
+  },
+  {
+   "slug": "amg-sl63",
+   "name": "Mercedes-AMG SL55 / SL63 / SL65"
+  },
+  {
+   "slug": "amg-g63",
+   "name": "Mercedes-AMG G63"
+  },
+  {
+   "slug": "cts-v",
+   "name": "Cadillac CTS-V"
+  }
+ ],
+ "yt_study": "car-amg-e55",
+ "img": "/assets/ai-perf/amg-e55.webp?v=1",
+ "sources": {
+  "mb05e": {
+   "t": "Mercedes-Benz USA: 2005 E-Class brochure, specifications (copy hosted by w124performance.com)",
+   "u": "https://w124performance.com/docs/mb/brochures/2005_brochures/2005-E-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "z60e55": {
+   "t": "0-60specs.com: Mercedes-Benz E55 AMG 0-60 runs by magazine (Car and Driver, Motor Trend, Road & Track, MotorWeek)",
+   "u": "https://www.0-60specs.com/mercedes-benz/e55-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "w210": {
+   "t": "Wikipedia: Mercedes-Benz E-Class (W210), E 55 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)",
+   "k": "Wikipedia (fallback)"
+  },
+  "a113": {
+   "t": "8020 Automotive: Mercedes M113 V8 engine problems, reliability and specs",
+   "u": "https://8020automotive.com/mercedes-m113-v8-engine-problems-reliability-specs/",
+   "k": "enthusiast outlet"
+  },
+  "p113": {
+   "t": "Euro Premium Parts: Mercedes-Benz M113 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m113-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

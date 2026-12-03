@@ -1,0 +1,308 @@
+{
+ "slug": "taycan-turbo-s",
+ "name": "Porsche Taycan Turbo S",
+ "short": "Taycan Turbo S",
+ "make": "Porsche",
+ "page": "/cars/taycan-turbo-s/",
+ "focus": "j1",
+ "star": "ts20",
+ "h1": "Porsche Taycan Turbo S: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "PORSCHE",
+  "models": [
+   "TAYCAN",
+   "TAYCAN TURBO S"
+  ],
+  "note": "NHTSA files nearly all Taycan complaints under TAYCAN, covering every trim (4S, GTS, Turbo, Turbo S), so these counts include the non-Turbo S versions."
+ },
+ "gens": [
+  {
+   "id": "j1",
+   "code": "Taycan (first)",
+   "years": "2020–2024",
+   "y0": 2020,
+   "y1": 2024,
+   "engine": "taycan",
+   "body": "Sedan",
+   "tag": "Dual-motor electric sport sedan; two-speed gearbox on the rear motor, 750 hp with launch control.",
+   "variants": [
+    {
+     "id": "ts20",
+     "name": "Turbo S",
+     "years": "2020–2024",
+     "star": true,
+     "hp": {
+      "v": 750,
+      "src": [
+       "jal",
+       "wtay"
+      ],
+      "note": "with Launch Control and overboost; 616 hp without"
+     },
+     "tq": {
+      "v": 774,
+      "src": [
+       "jal",
+       "wtay"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 2.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 2.6,
+      "csrc": [
+       "jal"
+      ]
+     },
+     "top": {
+      "v": "161 mph",
+      "src": [
+       "jal"
+      ],
+      "note": "claimed"
+     },
+     "trans": {
+      "v": "All-wheel drive; single-speed front motor, two-speed rear motor",
+      "src": [
+       "jal"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,121 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2020, as tested by Car and Driver"
+     },
+     "price": {
+      "v": "$185,000",
+      "src": [
+       "jal"
+      ],
+      "note": "2020 launch, before tax and delivery"
+     }
+    }
+   ]
+  },
+  {
+   "id": "j1f",
+   "code": "Taycan (2025 update)",
+   "years": "2025–",
+   "y0": 2025,
+   "y1": 2026,
+   "engine": "taycan",
+   "body": "Sedan / Cross Turismo",
+   "tag": "Updated Taycan with a new rear motor and a bigger battery; the Turbo S now makes 938 hp.",
+   "variants": [
+    {
+     "id": "ts25",
+     "name": "Turbo S (sedan)",
+     "years": "2025–",
+     "hp": {
+      "v": 938,
+      "src": [
+       "pns"
+      ],
+      "note": "with Launch Control"
+     },
+     "tq": {
+      "v": 819,
+      "src": [
+       "wtay"
+      ],
+      "note": "lb-ft, 1,110 N·m"
+     },
+     "z60": {
+      "v": null,
+      "who": "",
+      "src": [],
+      "claim": 2.3,
+      "csrc": [
+       "pns"
+      ]
+     },
+     "price": {
+      "v": "$209,000",
+      "src": [
+       "pns"
+      ],
+      "note": "2025, excludes $1,995 delivery"
+     },
+     "what": "A new rear motor (up to 80 kW more than before) and a 105 kWh gross Performance Battery Plus, up from 93 kWh.",
+     "what_src": [
+      "pns"
+     ]
+    },
+    {
+     "id": "tsx25",
+     "name": "Turbo S Cross Turismo",
+     "years": "2025–",
+     "hp": {
+      "v": 938,
+      "src": [
+       "pns"
+      ],
+      "note": "with Launch Control"
+     },
+     "tq": {
+      "v": 819,
+      "src": [
+       "wtay"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 2.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,180 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2025, as tested by Car and Driver"
+     },
+     "price": {
+      "v": "$211,700",
+      "src": [
+       "pns"
+      ],
+      "note": "2025, excludes delivery"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "taycan": {
+   "name": "Porsche Taycan dual-motor drive",
+   "what": "Two permanent-magnet electric motors, all-wheel drive, high-voltage battery",
+   "facts": [
+    [
+     "Layout",
+     "One motor on the front axle (single-speed) and one on the rear axle (two-speed gearbox)",
+     [
+      "jal"
+     ]
+    ],
+    [
+     "Output (2020–2024)",
+     "750 hp / 774 lb-ft with Launch Control and overboost; 616 hp otherwise",
+     [
+      "jal",
+      "wtay"
+     ]
+    ],
+    [
+     "Battery (2020–2024)",
+     "93 kWh pack weighing about 1,389 lb",
+     [
+      "jal"
+     ]
+    ],
+    [
+     "Output (2025–)",
+     "938 hp with Launch Control; 105 kWh gross battery and a new rear motor",
+     [
+      "pns",
+      "wtay"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "High-voltage battery module recall",
+     "kind": "Recall",
+     "rx": "high.?voltage battery|battery (module|fire|short)|battery (caught|on) fire|charge to 80",
+     "x": "NHTSA recalls 24V-731 and 24V-732: a battery module may short circuit, which raises fire risk. Porsche advised owners of affected 2020–2024 cars to charge no higher than 80% until fixed.",
+     "fix": "Dealer repair or battery module replacement at no charge (NHTSA 24V-732 replaces earlier campaigns 23V-840, 24V-215 and 24V-217).",
+     "src": [
+      "rt"
+     ]
+    },
+    {
+     "t": "Powertrain shutdown software recall",
+     "kind": "Recall",
+     "rx": "loss of (motive )?power|(shut|shuts|shutting) (down|off)|powertrain (shut|fault)|limp mode",
+     "x": "NHTSA recall 21V-486: monitoring software on 2020–2021 Taycans could wrongly detect a fault and shut down the powertrain, causing loss of motive power.",
+     "fix": "Dealer software update at no charge (NHTSA 21V-486).",
+     "src": [
+      "rt"
+     ]
+    },
+    {
+     "t": "Front brake hose recall",
+     "kind": "Recall",
+     "rx": "brake (hose|line|fluid leak)|brake fluid",
+     "x": "NHTSA recall 24V-455: front brake hoses on 2020–2025 Taycans may crack and leak brake fluid, which reduces braking.",
+     "fix": "Dealer replaces the hoses for free (NHTSA 24V-455).",
+     "src": [
+      "rt"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "model-s-plaid",
+   "name": "Tesla Model S Plaid"
+  },
+  {
+   "slug": "lucid-air-sapphire",
+   "name": "Lucid Air Sapphire"
+  },
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  }
+ ],
+ "sources": {
+  "jal": {
+   "t": "Jalopnik: The 750 HP 2020 Porsche Taycan Turbo S (launch specs and price)",
+   "u": "https://jalopnik.com/the-750-hp-2020-porsche-taycan-turbo-s-is-a-stupidly-qu-1837865197?rev=1567604671730",
+   "k": "outlet"
+  },
+  "pns": {
+   "t": "Porsche US newsroom: The new 2025 Porsche Taycan models (Feb 2024)",
+   "u": "https://newsroom.porsche.com/en_US/2024/products/02062024_The_new_2025-_Porsche_Taycan_models.html",
+   "k": "Porsche"
+  },
+  "z60": {
+   "t": "0-60specs.com: Porsche Taycan Turbo S 0-60 runs by magazine (Car and Driver, Motor Trend, MotorWeek)",
+   "u": "https://www.0-60specs.com/index.php/porsche/taycan-turbo-s-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "wtay": {
+   "t": "Wikipedia: Porsche Taycan",
+   "u": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+   "k": "Wikipedia (fallback)"
+  },
+  "rt": {
+   "t": "NHTSA recalls for the 2020 Porsche Taycan (24V-731/732, 21V-486, 24V-455) (NHTSA recalls API)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=porsche&model=taycan&modelYear=2020",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-taycan-turbo-s",
+ "img": "/assets/ai-perf/taycan-turbo-s.webp?v=1"
+}

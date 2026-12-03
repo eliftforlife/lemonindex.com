@@ -1,0 +1,218 @@
+{
+ "slug": "trailblazer-ss",
+ "name": "Chevrolet TrailBlazer SS",
+ "short": "TrailBlazer SS",
+ "make": "Chevrolet",
+ "page": "/cars/trailblazer-ss/",
+ "focus": "ss",
+ "star": "ss-awd",
+ "h1": "Chevrolet TrailBlazer SS: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "CHEVROLET",
+  "models": [
+   "TRAILBLAZER"
+  ],
+  "note": "NHTSA has no separate TrailBlazer SS name. SS owners file under TrailBlazer, which also covers every six-cylinder TrailBlazer, so these counts include those versions.",
+  "from": 2006
+ },
+ "topics_extra": {
+  "Door module / windows": "door (lock|window|module)|window switch|master (window )?switch|power windows?",
+  "Transmission": "transmission|4l70|shift(s|ing)? (hard|harsh|rough)|slip(s|ping)?",
+  "Air suspension": "air (ride|suspension|leveling)|rear (air|level)",
+  "Fuel pump": "fuel pump|stall(ed|s|ing)?"
+ },
+ "gens": [
+  {
+   "id": "ss",
+   "code": "TrailBlazer SS",
+   "years": "2006–2009",
+   "y0": 2006,
+   "y1": 2009,
+   "engine": "LS2",
+   "body": "SUV",
+   "tag": "A mid-size SUV with the Corvette's 6.0-liter V8, 4-speed automatic and a one-inch-lower suspension; rear-drive or all-wheel drive.",
+   "variants": [
+    {
+     "id": "ss-awd",
+     "name": "SS (all-wheel drive)",
+     "years": "2006–2009",
+     "star": true,
+     "hp": {
+      "v": 395,
+      "src": [
+       "cc06",
+       "wtb"
+      ],
+      "note": "at launch; Wikipedia lists 390 hp for 2008–2009"
+     },
+     "tq": {
+      "v": 400,
+      "src": [
+       "cc06",
+       "wtb"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 5.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "4-speed automatic (4L70-E), full-time all-wheel drive",
+      "src": [
+       "cc06"
+      ],
+      "note": "Torsen center differential, normally 67% of torque to the rear"
+     },
+     "what": "Suspension lowered about one inch with stiffer springs, tuned in part at the Nurburgring, per GM's launch release.",
+     "what_src": [
+      "cc06"
+     ]
+    },
+    {
+     "id": "ss-rwd",
+     "name": "SS (rear-drive)",
+     "years": "2006–2009",
+     "hp": {
+      "v": 395,
+      "src": [
+       "cc06",
+       "wtb"
+      ],
+      "note": "at launch; Wikipedia lists 390 hp for 2008–2009"
+     },
+     "tq": {
+      "v": 400,
+      "src": [
+       "cc06",
+       "wtb"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 5.8,
+      "who": "Road & Track",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "4-speed automatic (4L70-E), rear-drive, 4.10 rear axle",
+      "src": [
+       "cc06",
+       "wtb"
+      ],
+      "note": ""
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "LS2": {
+   "name": "GM LS2 6.0",
+   "what": "6.0-liter V-8, naturally aspirated",
+   "study": "gm-ls-gen3",
+   "page": "/engines/gm-ls-gen3/",
+   "yt": [
+    "scy",
+    "gm-ls-gen3"
+   ],
+   "facts": [
+    [
+     "Output",
+     "395 hp / 400 lb-ft in the TrailBlazer SS (400 / 400 in the engine's base rating)",
+     [
+      "cc06",
+      "wls"
+     ]
+    ],
+    [
+     "Size",
+     "6.0 L, 101.6 mm bore x 92 mm stroke, aluminum block, 10.9:1 compression",
+     [
+      "wls"
+     ]
+    ],
+    [
+     "Relation to the Corvette",
+     "The same engine as the 2005–2007 Corvette, with a more restrictive exhaust and a taller intake manifold",
+     [
+      "wtb"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Driver door module corrosion (recall)",
+     "kind": "Recall",
+     "rx": "door (lock|window|module)|window switch|master (window )?switch|power windows?",
+     "x": "Fluid can get into the driver's door master window switch module on 2006–2007 TrailBlazers, corroding it. It can make door lock and window switches fail and, GM said, can overheat and start a fire even when parked. This recall is for all 2006–2007 TrailBlazers, not just the SS.",
+     "fix": "Dealer installs a new driver's door module for free (NHTSA 15V-599; earlier 12V-406, 13V-248, 14V-404).",
+     "src": [
+      "r07"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "durango-srt",
+   "name": "Dodge Durango SRT"
+  },
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  },
+  {
+   "slug": "escalade-v",
+   "name": "Cadillac Escalade-V"
+  }
+ ],
+ "sources": {
+  "cc06": {
+   "t": "Conceptcarz (reproduces GM's 2006 launch release): New SS model highlights the 2006 TrailBlazer lineup",
+   "u": "https://www.conceptcarz.com/vehicle/z10646/view/eras.aspx?eraID=2",
+   "k": "outlet"
+  },
+  "wtb": {
+   "t": "Wikipedia: Chevrolet Trailblazer (SUV)",
+   "u": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(SUV)",
+   "k": "Wikipedia (fallback)"
+  },
+  "wls": {
+   "t": "Wikipedia: GM LS-based small-block engine (LS2 entry)",
+   "u": "https://en.wikipedia.org/wiki/General_Motors_LS-based_small-block_engine",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Chevrolet TrailBlazer SS 0-60 runs by magazine (Car and Driver, Motor Trend, MotorWeek, Road & Track)",
+   "u": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-ss-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r07": {
+   "t": "NHTSA recalls for the 2007 Chevrolet TrailBlazer (15V-599, 14V-404, 13V-248, 12V-406 and others)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=chevrolet&model=trailblazer&modelYear=2007",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-trailblazer-ss",
+ "img": "/assets/ai-perf/trailblazer-ss.webp?v=1"
+}

@@ -1,0 +1,811 @@
+{
+ "slug": "cayenne-turbo",
+ "name": "Porsche Cayenne Turbo / Turbo GT",
+ "short": "Cayenne Turbo",
+ "make": "Porsche",
+ "page": "/cars/cayenne-turbo/",
+ "parent": "/cars/porsche-cayenne/",
+ "focus": "9y0",
+ "star": "gt22",
+ "h1": "Porsche Cayenne Turbo / Turbo GT: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "PORSCHE",
+  "models": [
+   "CAYENNE TURBO"
+  ],
+  "note": "NHTSA only has a separate Cayenne Turbo name for model years 2003–2012. Later Turbos are filed under plain Cayenne with every other trim and can’t be split out, so these counts cover the first two generations. The plug-in hybrid Turbos (Turbo S E-Hybrid, Turbo E-Hybrid) are not on this page."
+ },
+ "topics_extra": {
+  "Turbocharger": "turbo(charger)?s?\\b|boost",
+  "Coolant / water pump": "coolant|water pump|overheat",
+  "Air suspension": "air suspension|air spring|air bag suspension|ride height",
+  "Transmission": "transmission (slip|jerk|shudder|delay|leak)|harsh shift|tiptronic",
+  "Oil leaks": "oil leaks?|leaking oil"
+ },
+ "gens": [
+  {
+   "id": "955",
+   "code": "955 (first generation)",
+   "years": "2003–2006",
+   "y0": 2003,
+   "y1": 2006,
+   "engine": "V8-45",
+   "body": "SUV",
+   "tag": "The first Cayenne Turbo: a 4.5-liter twin-turbo V8 with a 6-speed Tiptronic S automatic and all-wheel drive. A Turbo S arrived for 2006.",
+   "variants": [
+    {
+     "id": "t955",
+     "name": "Cayenne Turbo",
+     "years": "2003–2006",
+     "hp": {
+      "v": 450,
+      "src": [
+       "wcay"
+      ],
+      "note": "Porsche’s PS rating; Wikipedia lists 444 hp"
+     },
+     "tq": {
+      "v": 457,
+      "src": [
+       "wcay"
+      ],
+      "note": "lb-ft (620 Nm)"
+     },
+     "z60": {
+      "v": 5.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "wcay"
+      ],
+      "note": ""
+     },
+     "what": "Motor Trend ran 5.4 s in a 2003 and 5.1 s in a 2005.",
+     "what_src": [
+      "z60"
+     ]
+    },
+    {
+     "id": "ts955",
+     "name": "Cayenne Turbo S",
+     "years": "2006",
+     "hp": {
+      "v": 521,
+      "src": [
+       "wcay"
+      ],
+      "note": "Porsche’s PS rating; Wikipedia lists 514 hp"
+     },
+     "tq": {
+      "v": 531,
+      "src": [
+       "wcay"
+      ],
+      "note": "lb-ft (720 Nm)"
+     },
+     "z60": {
+      "v": 4.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "wcay"
+      ],
+      "note": ""
+     },
+     "what": "A single model year in this generation.",
+     "what_src": [
+      "wcay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "957",
+   "code": "957 (facelift)",
+   "years": "2008–2010",
+   "y0": 2008,
+   "y1": 2010,
+   "engine": "V8-48",
+   "body": "SUV",
+   "tag": "The first-generation Cayenne’s update brought a 4.8-liter twin-turbo V8 to both Turbo and Turbo S.",
+   "variants": [
+    {
+     "id": "t957",
+     "name": "Cayenne Turbo",
+     "years": "2008–2010",
+     "hp": {
+      "v": 500,
+      "src": [
+       "wcay"
+      ],
+      "note": "Porsche’s PS rating; Wikipedia lists 493 hp"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "wcay"
+      ],
+      "note": "lb-ft (700 Nm)"
+     },
+     "z60": {
+      "v": 4.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed automatic, all-wheel drive",
+      "src": [
+       "wcay"
+      ],
+      "note": ""
+     }
+    },
+    {
+     "id": "ts957",
+     "name": "Cayenne Turbo S",
+     "years": "2008–2010",
+     "hp": {
+      "v": 550,
+      "src": [
+       "wcay"
+      ],
+      "note": "Porsche’s PS rating; Wikipedia lists 542 hp"
+     },
+     "tq": {
+      "v": 553,
+      "src": [
+       "wcay"
+      ],
+      "note": "lb-ft (750 Nm)"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed automatic, all-wheel drive",
+      "src": [
+       "wcay"
+      ],
+      "note": ""
+     },
+     "what": "Car and Driver ran 4.1 s in one 2009 Turbo S and 4.4 s in another.",
+     "what_src": [
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "958",
+   "code": "958 (second generation)",
+   "years": "2011–2018",
+   "y0": 2011,
+   "y1": 2018,
+   "engine": "V8-48",
+   "body": "SUV",
+   "tag": "Lighter, with an 8-speed Tiptronic S. The 4.8 V8 gained 20 hp for 2015 and the Turbo S climbed to 570 hp.",
+   "variants": [
+    {
+     "id": "t958",
+     "name": "Cayenne Turbo",
+     "years": "2011–2014",
+     "hp": {
+      "v": 500,
+      "src": [
+       "t11"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "t11"
+      ],
+      "note": "lb-ft at 2,250–4,500 rpm"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.4,
+      "csrc": [
+       "t11"
+      ]
+     },
+     "top": {
+      "v": "172 mph",
+      "src": [
+       "t11"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "t11"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,784 lb",
+      "src": [
+       "t11"
+      ],
+      "note": "2011 curb weight"
+     },
+     "what": "Car and Driver also ran 4.5 s in a 2012; Motor Trend ran 4.3 s in a 2011.",
+     "what_src": [
+      "z60"
+     ]
+    },
+    {
+     "id": "ts958",
+     "name": "Cayenne Turbo S",
+     "years": "2013–2014",
+     "hp": {
+      "v": 550,
+      "src": [
+       "ts13"
+      ],
+      "note": "50 hp more than the Turbo"
+     },
+     "tq": {
+      "v": 553,
+      "src": [
+       "ts13"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.3,
+      "csrc": [
+       "ts13"
+      ]
+     },
+     "top": {
+      "v": "175 mph",
+      "src": [
+       "ts13"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "ts13"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$146,000",
+      "src": [
+       "ts13"
+      ],
+      "note": "2013 launch, plus $975 destination"
+     }
+    },
+    {
+     "id": "t958b",
+     "name": "Cayenne Turbo",
+     "years": "2015–2018",
+     "hp": {
+      "v": 520,
+      "src": [
+       "p15"
+      ],
+      "note": "20 hp more than before"
+     },
+     "tq": {
+      "v": 553,
+      "src": [
+       "p15"
+      ],
+      "note": "lb-ft (750 Nm) at 2,250–4,000 rpm"
+     },
+     "top": {
+      "v": "173 mph",
+      "src": [
+       "p15"
+      ],
+      "note": "279 km/h"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "p15"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$113,600",
+      "src": [
+       "stu"
+      ],
+      "note": "2014 launch figure as reported, plus $995 destination"
+     },
+     "what": "Porsche gave 0–100 km/h in 4.5 s; no Car and Driver or Motor Trend run is listed for this version.",
+     "what_src": [
+      "p15",
+      "z60"
+     ]
+    },
+    {
+     "id": "ts958b",
+     "name": "Cayenne Turbo S",
+     "years": "2015–2018",
+     "hp": {
+      "v": 570,
+      "src": [
+       "ts16",
+       "ts15"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "ts16",
+       "ts15"
+      ],
+      "note": "lb-ft at 2,500–4,000 rpm"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.8,
+      "csrc": [
+       "ts16"
+      ]
+     },
+     "top": {
+      "v": "176 mph",
+      "src": [
+       "ts16"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "ts16"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "from 4,927 lb",
+      "src": [
+       "ts16"
+      ],
+      "note": "Porsche lists 4,927–5,478 lb depending on options"
+     },
+     "what": "Porsche’s 3.8 s claim is with Sport Chrono. Car and Driver ran 3.8 s in a 2017; Motor Trend ran 4.2 s in a 2016.",
+     "what_src": [
+      "ts16",
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9y0",
+   "code": "9Y0 (third generation)",
+   "years": "2019–",
+   "y0": 2019,
+   "y1": 2025,
+   "engine": "EA825",
+   "body": "SUV and coupe-style SUV",
+   "tag": "A 4.0-liter twin-turbo V8 with the turbos inside the V and an 8-speed Tiptronic S. For 2022 the Turbo GT coupe added 631 hp; for 2024 Porsche’s US release calls the Turbo GT the top Cayenne.",
+   "variants": [
+    {
+     "id": "t9y0",
+     "name": "Cayenne Turbo",
+     "years": "2019–2023",
+     "hp": {
+      "v": 541,
+      "src": [
+       "t19"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 567,
+      "src": [
+       "t19"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.9,
+      "csrc": [
+       "t19"
+      ]
+     },
+     "top": {
+      "v": "177 mph",
+      "src": [
+       "t19"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "t19"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$124,600",
+      "src": [
+       "t19"
+      ],
+      "note": "2019, plus $1,050 destination"
+     },
+     "what": "Porsche’s claim is 3.9 s, or 3.7 s with Sport Chrono. Motor Trend ran 3.2 s in a 2019.",
+     "what_src": [
+      "t19",
+      "z60"
+     ]
+    },
+    {
+     "id": "gt22",
+     "name": "Cayenne Turbo GT",
+     "years": "2022–2023",
+     "star": true,
+     "hp": {
+      "v": 631,
+      "src": [
+       "gt21"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 626,
+      "src": [
+       "gt21"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 2.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.1,
+      "csrc": [
+       "gt21"
+      ]
+     },
+     "top": {
+      "v": "186 mph",
+      "src": [
+       "gt21"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "gt21"
+      ],
+      "note": "coupe body only"
+     },
+     "price": {
+      "v": "$180,800",
+      "src": [
+       "gt21"
+      ],
+      "note": "2022, plus $1,350 destination"
+     },
+     "what": "Porsche’s most powerful V8 at launch. Car and Driver ran 2.8 s and 2.9 s in 2022s; Motor Trend ran 3.0 s.",
+     "what_src": [
+      "gt21",
+      "z60"
+     ]
+    },
+    {
+     "id": "gt24",
+     "name": "Cayenne Turbo GT",
+     "years": "2024–",
+     "hp": {
+      "v": 650,
+      "src": [
+       "c24"
+      ],
+      "note": "19 hp more"
+     },
+     "z60": {
+      "v": 2.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.1,
+      "csrc": [
+       "c24"
+      ]
+     },
+     "top": {
+      "v": "189 mph",
+      "src": [
+       "c24"
+      ],
+      "note": "track speed"
+     },
+     "trans": {
+      "v": "8-speed Tiptronic S automatic, all-wheel drive",
+      "src": [
+       "c24"
+      ],
+      "note": "coupe body only"
+     },
+     "price": {
+      "v": "$196,300",
+      "src": [
+       "c24"
+      ],
+      "note": "2024, plus $1,650 destination"
+     },
+     "what": "Motor Trend ran 2.9 s in a 2024 Turbo GT.",
+     "what_src": [
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "V8-45": {
+   "name": "Porsche 4.5 twin-turbo V8",
+   "what": "4.5-liter V8, twin-turbo",
+   "facts": [
+    [
+     "Turbo",
+     "450 hp / 457 lb-ft (Porsche rating)",
+     [
+      "wcay"
+     ]
+    ],
+    [
+     "Turbo S",
+     "521 hp / 531 lb-ft, 2006",
+     [
+      "wcay"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine recall in the 2005 list",
+     "kind": "NHTSA",
+     "rx": "",
+     "x": "NHTSA’s recall list for model year 2005 lists seat-belt, shifter, fuel pump flange and headlight campaigns, none for the engine itself.",
+     "fix": "",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
+  },
+  "V8-48": {
+   "name": "Porsche 4.8 twin-turbo V8",
+   "what": "4.8-liter V8, twin-turbo",
+   "facts": [
+    [
+     "Output",
+     "500 hp (Turbo 2008–2014), 520 hp (Turbo 2015–2018), 550–570 hp (Turbo S)",
+     [
+      "wcay",
+      "t11",
+      "p15",
+      "ts16"
+     ]
+    ],
+    [
+     "Build",
+     "Aluminum block and heads, direct injection, integrated dry sump, 10.5:1 compression",
+     [
+      "t11",
+      "ts16"
+     ]
+    ],
+    [
+     "Engine speed limit",
+     "6,700 rpm",
+     [
+      "t11",
+      "ts16"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Turbine wheel recall",
+     "kind": "Recall",
+     "rx": "turbo(charger)?|smoke|oil (in|into) (the )?exhaust|loss of power",
+     "x": "NHTSA recall 12V-329 (Jul 2012): a casting defect in the turbine wheel of some 2011–2012 Panamera Turbo and 2012 Cayenne Turbo can fracture it, which reduces performance and can let oil into the exhaust.",
+     "fix": "Dealer replaces the turbine wheels for free (NHTSA 12V-329).",
+     "src": [
+      "r12"
+     ]
+    }
+   ]
+  },
+  "EA825": {
+   "name": "Porsche 4.0 twin-turbo V8",
+   "what": "4.0-liter V8, twin-turbo, turbos in the V",
+   "facts": [
+    [
+     "Turbo",
+     "541 hp / 567 lb-ft",
+     [
+      "t19"
+     ]
+    ],
+    [
+     "Turbo GT",
+     "631 hp / 626 lb-ft (2022), 650 hp (2024)",
+     [
+      "gt21",
+      "c24"
+     ]
+    ],
+    [
+     "Layout",
+     "Both turbochargers sit inside the cylinder V",
+     [
+      "t19"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Transmission oil pipe recall",
+     "kind": "Recall",
+     "rx": "transmission (fluid|oil) leak|leak(ing)? (transmission|fluid)",
+     "x": "NHTSA recall 20V-271 (May 2020): on certain 2020 Cayennes a poorly welded transmission oil pipe can leak fluid onto the road.",
+     "fix": "Dealer inspects and replaces the pipe if needed, for free (NHTSA 20V-271).",
+     "src": [
+      "r20"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "macan-gts-turbo",
+   "name": "Porsche Macan GTS / Turbo"
+  },
+  {
+   "slug": "audi-rs-q8",
+   "name": "Audi RS Q8"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M / X6 M"
+  },
+  {
+   "slug": "bmw-xm",
+   "name": "BMW XM"
+  },
+  {
+   "slug": "amg-gle63",
+   "name": "Mercedes-AMG GLE63"
+  }
+ ],
+ "sources": {
+  "wcay": {
+   "t": "Wikipedia: Porsche Cayenne (engine tables)",
+   "u": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+   "k": "Wikipedia"
+  },
+  "t11": {
+   "t": "Porsche Cars North America: 2011 Cayenne Turbo specifications (PDF)",
+   "u": "https://newsroom.porsche.com/dam/jcr:e8b3d72b-929f-466f-83d1-e28d9ddaeb1d/2011_Cayenne_Turbo_Specifications.pdf.PDF",
+   "k": "Porsche"
+  },
+  "ts13": {
+   "t": "Porsche Cars North America: Porsche introduces new Cayenne Turbo S with 550 hp (PR Newswire, 2012)",
+   "u": "https://prnewswire.com/news-releases/porsche-introduces-new-cayenne-turbo-s-with-550-hp-173841121.html",
+   "k": "Porsche"
+  },
+  "p15": {
+   "t": "Porsche press information: the new Cayenne (2015 update, PDF)",
+   "u": "https://newsroom.porsche.com/dam/jcr:13b2afec-e26a-4280-8e16-06686a45d53b/Press",
+   "k": "Porsche"
+  },
+  "stu": {
+   "t": "Stuttcars: Porsche Cayenne Turbo (2015–2018)",
+   "u": "https://www.stuttcars.com/porsche-cayenne-turbo-2015-2018/",
+   "k": "outlet"
+  },
+  "ts15": {
+   "t": "Porsche press release: 911 Targa 4 GTS and Cayenne Turbo S (Jan 2015, PDF)",
+   "u": "https://newsroom.porsche.com/dam/jcr%3A304b7f4d-476c-48e2-af8b-e6bf9a4f57d6/Press%20release%20-%20911%20Targa%204%20GTS%20and%20Cayenne%20Turbo%20S.pdf",
+   "k": "Porsche"
+  },
+  "ts16": {
+   "t": "Porsche Cars North America: 2016 Cayenne Turbo S technical data (PDF)",
+   "u": "https://newsroom.porsche.com/dam/jcr:446e190a-a989-406e-9a05-4ec1a19a1f98/2016_Cayenne_Turbo_S_Technical_Data.pdf",
+   "k": "Porsche"
+  },
+  "t19": {
+   "t": "Porsche Newsroom USA: the new 2019 Cayenne Turbo",
+   "u": "https://newsroom.porsche.com/en_US/products/the-new-2019-cayenne-turbo-19870.html",
+   "k": "Porsche"
+  },
+  "gt21": {
+   "t": "Porsche Newsroom USA: New sporting hero from Porsche, the Cayenne Turbo GT (Jun 2021)",
+   "u": "https://newsroom.porsche.com/en_US/2021/products/porsche-cayenne-turbo-gt-24954.html",
+   "k": "Porsche"
+  },
+  "c24": {
+   "t": "Porsche Newsroom USA: Porsche presents the 2024 Cayenne",
+   "u": "https://newsroom.porsche.com/en_US/2023/products/Porsche_Presents_The_2024_Cayenne.html",
+   "k": "Porsche"
+  },
+  "z60": {
+   "t": "0-60specs.com: Porsche Cayenne 0-60 runs by magazine (Car and Driver, MotorTrend)",
+   "u": "https://www.0-60specs.com/index.php/porsche/cayenne-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r12": {
+   "t": "NHTSA recall 12V-329: turbine wheel, 2011–2012 Panamera Turbo and 2012 Cayenne Turbo (Jul 2012)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=12V329",
+   "k": "Recall"
+  },
+  "r20": {
+   "t": "NHTSA recall 20V-271: transmission oil pipe, certain 2020 Cayenne (May 2020)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=20V271",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-cayenne-turbo",
+ "img": "/assets/ai-perf/cayenne-turbo.webp?v=1"
+}

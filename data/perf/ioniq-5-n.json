@@ -1,0 +1,219 @@
+{
+ "slug": "ioniq-5-n",
+ "name": "Hyundai Ioniq 5 N",
+ "short": "Ioniq 5 N",
+ "make": "Hyundai",
+ "page": "/cars/ioniq-5-n/",
+ "focus": "in5",
+ "star": "in5n",
+ "h1": "Hyundai Ioniq 5 N: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "HYUNDAI",
+  "models": [
+   "IONIQ 5 N"
+  ],
+  "note": "Counted from the complaints owners filed under Ioniq 5 N. NHTSA files some Ioniq 5 N recalls under the regular Ioniq 5, so check a VIN for open recalls. A new car, so the complaint count is small."
+ },
+ "topics_extra": {
+  "N e-shift": "e.?shift|n e-shift|shift(ing)? mode|continues? (to )?accelerat",
+  "12-volt battery / ICCU": "12.?v(olt)? battery|iccu|dead battery",
+  "Left-foot braking": "left.?foot|brake"
+ },
+ "gens": [
+  {
+   "id": "in5",
+   "code": "Ioniq 5 N (NE1)",
+   "years": "2025–",
+   "y0": 2025,
+   "y1": 2026,
+   "engine": "Dual motors",
+   "body": "Hatchback",
+   "tag": "A two-motor, all-wheel-drive electric hatchback with 601 hp, or 641 hp for 10 seconds with N Grin Boost.",
+   "variants": [
+    {
+     "id": "in5n",
+     "name": "Ioniq 5 N",
+     "years": "2025–",
+     "hp": {
+      "v": 641,
+      "src": [
+       "ca25",
+       "kbb25",
+       "wi5"
+      ],
+      "note": "with N Grin Boost for up to 10 seconds; 601 hp normally"
+     },
+     "tq": {
+      "v": 568,
+      "src": [
+       "wi5"
+      ],
+      "note": "lb-ft with N Grin Boost; 546 lb-ft normally"
+     },
+     "star": true,
+     "z60": {
+      "v": 3.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.25,
+      "csrc": [
+       "ca25"
+      ]
+     },
+     "top": {
+      "v": "162 mph",
+      "src": [
+       "ca25",
+       "wi5"
+      ],
+      "note": "governed"
+     },
+     "trans": {
+      "v": "Single-speed, dual-motor all-wheel-drive; N e-shift simulates an 8-speed",
+      "src": [
+       "kbb25",
+       "wi5"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,860–4,927 lb",
+      "src": [
+       "wi5"
+      ],
+      "note": "listed as 2,205–2,235 kg"
+     },
+     "price": {
+      "v": "$67,475",
+      "src": [
+       "ca25"
+      ],
+      "note": "2025, including $1,375 destination"
+     },
+     "what": "84 kWh battery. Hyundai claims about 3.25 s to 60; MotorTrend got 2.8 s and Car and Driver 3.0 s (3.5 s in manual mode).",
+     "what_src": [
+      "ca25",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "Dual motors": {
+   "name": "Ioniq 5 N dual-motor electric drive",
+   "what": "Two permanent-magnet motors, 84 kWh battery",
+   "facts": [
+    [
+     "Output",
+     "601 hp normally; 641 hp for up to 10 seconds with N Grin Boost",
+     [
+      "ca25",
+      "wi5"
+     ]
+    ],
+    [
+     "Torque",
+     "546 lb-ft, 568 lb-ft with N Grin Boost",
+     [
+      "wi5"
+     ]
+    ],
+    [
+     "Battery",
+     "84 kWh",
+     [
+      "wi5"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Left-foot braking and N e-shift software recalls",
+     "kind": "Recall",
+     "rx": "e.?shift|n e-shift|continues? (to )?accelerat|accelerat\\w* (after|when) (releas|lift)|left.?foot",
+     "x": "Two 2025 recalls cover the N. Braking performance can drop when left-foot braking is used (25V-065, 25V-235), and with N e-shift engaged the car may keep accelerating after the pedal is released (25V-235).",
+     "fix": "Dealers update the brake and vehicle control software for free; until then Hyundai advises not to use left-foot braking or N e-shift.",
+     "src": [
+      "r065",
+      "r235"
+     ]
+    },
+    {
+     "t": "High-voltage battery bus bar recall",
+     "kind": "Recall",
+     "rx": "bus ?bar|battery (fire|short)|short.?circuit",
+     "x": "Some 2025 Ioniq 5 vehicles may have an improperly tightened bus bar in the high-voltage battery, which can short-circuit. Check whether your N is in the recall by VIN.",
+     "fix": "Dealer inspects and repairs for free (NHTSA 25V-482); until fixed, park outside away from structures.",
+     "src": [
+      "r482"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "civic-type-r",
+   "name": "Honda Civic Type R"
+  },
+  {
+   "slug": "golf-r",
+   "name": "Volkswagen Golf R"
+  },
+  {
+   "slug": "gr86",
+   "name": "Toyota GR86"
+  },
+  {
+   "slug": "bmw-m2",
+   "name": "BMW M2"
+  }
+ ],
+ "sources": {
+  "ca25": {
+   "t": "Cars.com: Electrifying 2025 Hyundai Ioniq N priced from $67,475",
+   "u": "https://www.cars.com/articles/electrifying-2025-hyundai-ioniq-n-priced-from-67475-479393",
+   "k": "outlet"
+  },
+  "kbb25": {
+   "t": "Kelley Blue Book: Hyundai shows off 641-horsepower Ioniq 5 N for the US",
+   "u": "https://www.kbb.com/car-news/hyundai-shows-off-641-horsepower-ioniq-5-n-for-u-s",
+   "k": "outlet"
+  },
+  "wi5": {
+   "t": "Wikipedia: Hyundai Ioniq 5 N (powertrain, weight, top speed)",
+   "u": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5_N",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Hyundai Ioniq 5 N 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/index.php/hyundai/ioniq-5-n-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r065": {
+   "t": "NHTSA recall 25V-065: 2025 Ioniq 5 N left-foot braking software",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=25V065",
+   "k": "Recall"
+  },
+  "r235": {
+   "t": "NHTSA recall 25V-235: 2025 Ioniq 5 N left-foot braking and N e-shift software",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=25V235",
+   "k": "Recall"
+  },
+  "r482": {
+   "t": "NHTSA recall 25V-482: 2025 Ioniq 5 high-voltage battery bus bar",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=25V482",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-ioniq-5-n",
+ "img": "/assets/ai-perf/ioniq-5-n.webp?v=1"
+}

@@ -1,0 +1,615 @@
+{
+ "slug": "amg-gle63",
+ "name": "Mercedes-AMG GLE63 / ML63",
+ "short": "GLE63",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-gle63/",
+ "focus": "w166",
+ "star": "gle63s",
+ "h1": "Mercedes-AMG GLE63 / ML63: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "ML63",
+   "AMG ML63",
+   "AMG GLE63",
+   "GLE63S",
+   "AMG GLE63 S",
+   "AMG GLE63 S 4MATIC+"
+  ],
+  "note": "These are complaints filed under the ML63 and GLE63 names: ML63 (2006-2009), AMG ML63 (2008-2014), AMG GLE63 and GLE63S (2016 and later). Owners who filed under M-Class, ML550 or GLE-Class aren't counted, so the real number is higher."
+ },
+ "topics_extra": {
+  "Head bolts": "head bolts?|head studs?",
+  "Plugs and coils": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+  "Air suspension": "air (suspension|spring|strut)s?|airmatic",
+  "Sunroof": "sun ?roof|moon ?roof|panoramic",
+  "Transmission": "transmission|shifts? (hard|rough)|gear ?box"
+ },
+ "gens": [
+  {
+   "id": "w164",
+   "code": "W164 ML63",
+   "years": "2007–2011",
+   "y0": 2007,
+   "y1": 2011,
+   "engine": "M156",
+   "body": "SUV",
+   "tag": "The first AMG M-Class: a naturally aspirated 6.2-liter V8 in a five-seat SUV, all-wheel drive.",
+   "variants": [
+    {
+     "id": "ml63-07",
+     "name": "ML63 AMG",
+     "years": "2007–2011",
+     "hp": {
+      "v": 503,
+      "src": [
+       "z60ml"
+      ],
+      "note": "as listed with the 2007 tests; Wikipedia lists 510 hp"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "z60ml"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.6,
+      "who": "Car and Driver",
+      "src": [
+       "z60ml"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT automatic",
+      "src": [
+       "m164"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,100 lb",
+      "src": [
+       "z60ml"
+      ],
+      "note": "listed with the 2007 tests"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w166",
+   "code": "W166 ML63 / GLE63",
+   "years": "2012–2019",
+   "y0": 2012,
+   "y1": 2019,
+   "engine": "M157",
+   "body": "SUV, Coupe",
+   "tag": "A 5.5-liter twin-turbo V8 with 518–577 hp. The M-Class became the GLE in 2016 and added a coupe body.",
+   "variants": [
+    {
+     "id": "ml63-12",
+     "name": "ML63 AMG",
+     "years": "2012–2015",
+     "hp": {
+      "v": 518,
+      "src": [
+       "mb14m"
+      ],
+      "note": "at 5,250 rpm"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "mb14m"
+      ],
+      "note": "lb-ft at 1,750–5,000 rpm"
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT with paddles, 4MATIC with an AMG transfer case",
+      "src": [
+       "mb14m"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,238 lb",
+      "src": [
+       "mb14m"
+      ],
+      "note": ""
+     }
+    },
+    {
+     "id": "ml63-12pp",
+     "name": "ML63 AMG Performance Package",
+     "years": "2012",
+     "hp": {
+      "v": 550,
+      "src": [
+       "z60ml"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 560,
+      "src": [
+       "z60ml"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60ml"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,238 lb",
+      "src": [
+       "z60ml"
+      ],
+      "note": "listed with the test"
+     }
+    },
+    {
+     "id": "gle63s",
+     "name": "GLE63 S 4MATIC (SUV)",
+     "years": "2016–2019",
+     "star": true,
+     "hp": {
+      "v": 577,
+      "src": [
+       "gle",
+       "z60gle"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 561,
+      "src": [
+       "gle",
+       "z60gle"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60gle"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,360 lb",
+      "src": [
+       "z60gle"
+      ],
+      "note": "listed with the 2016 test"
+     }
+    },
+    {
+     "id": "gle63sc",
+     "name": "GLE63 S 4MATIC Coupe",
+     "years": "2016–2019",
+     "hp": {
+      "v": 577,
+      "src": [
+       "gle",
+       "z60gle"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 561,
+      "src": [
+       "gle",
+       "z60gle"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60gle"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,245 lb",
+      "src": [
+       "z60gle"
+      ],
+      "note": "listed with the 2016 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w167",
+   "code": "W167 GLE63 S",
+   "years": "2021–",
+   "y0": 2021,
+   "y1": 2025,
+   "engine": "M177",
+   "body": "SUV, Coupe",
+   "tag": "The 4.0-liter twin-turbo V8 with 603 hp.",
+   "variants": [
+    {
+     "id": "gle63s-21",
+     "name": "GLE63 S 4MATIC+ (SUV)",
+     "years": "2021–",
+     "hp": {
+      "v": 603,
+      "src": [
+       "z60gle"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 627,
+      "src": [
+       "z60gle"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Motor Trend",
+      "src": [
+       "z60gle"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,556 lb",
+      "src": [
+       "z60gle"
+      ],
+      "note": "listed with the 2021 test"
+     }
+    },
+    {
+     "id": "gle63s-21c",
+     "name": "GLE63 S 4MATIC+ Coupe",
+     "years": "2021–",
+     "hp": {
+      "v": 603,
+      "src": [
+       "z60gle"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 627,
+      "src": [
+       "z60gle"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.5,
+      "who": "Motor Trend",
+      "src": [
+       "z60gle"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "5,379 lb",
+      "src": [
+       "z60gle"
+      ],
+      "note": "listed with the 2021 coupe test"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M156": {
+   "name": "Mercedes-AMG M156",
+   "what": "6.2-liter V8, naturally aspirated",
+   "study": "amg-m156",
+   "page": "/engines/amg-m156/",
+   "yt": [
+    "scy",
+    "amg-m156"
+   ],
+   "facts": [
+    [
+     "Output",
+     "503–510 hp (ML63), 465 lb-ft",
+     [
+      "z60ml",
+      "m164"
+     ]
+    ],
+    [
+     "Displacement",
+     "6,208 cc",
+     [
+      "m164"
+     ]
+    ],
+    [
+     "Used in",
+     "2007–2011 ML63 AMG, plus the E63, S63 and C63",
+     [
+      "fcp156"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cylinder head bolts",
+     "kind": "Parts seller",
+     "rx": "head bolts?|head studs?|coolant in (the )?(oil|cylinders?)|white smoke",
+     "x": "The head bolts can break on early engines (serial 60-060658 and below), letting coolant into the combustion chamber.",
+     "fix": "Fit the revised bolts; look for a low-coolant light and misfires.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Camshaft and lifter wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? lobes?|lifters?|tappets?|cold start (rattle|clatter|tick)",
+     "x": "Intake cam lobes can wear into the hydraulic lifters, often around 100,000 miles.",
+     "fix": "Replace the worn camshafts and lifters; frequent oil changes help prevent it.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Valve cover and filter housing leaks",
+     "kind": "Parts seller",
+     "rx": "valve cover|oil leaks?|leaking oil|oil filter housing",
+     "x": "Gaskets at the valve cover, camshaft solenoid cover and oil filter housing can leak oil onto the belt and accessories.",
+     "fix": "Replace the valve cover and solenoid cover gaskets together, and the filter housing gasket.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Crankcase breather valve",
+     "kind": "Parts seller",
+     "rx": "crankcase breather|breather valve|\\bpcv\\b|p0170",
+     "x": "The breather valve diaphragm or its hose can crack, which burns oil, causes misfires and often sets a P0170 fuel trim code.",
+     "fix": "Replace the valve and hose; the intake manifold has to come off.",
+     "src": [
+      "fcp156"
+     ]
+    }
+   ]
+  },
+  "M157": {
+   "name": "Mercedes-AMG M157",
+   "what": "5.5-liter V8, twin-turbo",
+   "study": "amg-m157",
+   "page": "/engines/amg-m157/",
+   "yt": [
+    "scy",
+    "amg-m157"
+   ],
+   "facts": [
+    [
+     "Output",
+     "518 hp (2012–2015 ML63), 577 hp in the GLE63 S",
+     [
+      "mb14m",
+      "gle"
+     ]
+    ],
+    [
+     "Displacement",
+     "5,461 cc, 5.5-liter twin-turbo",
+     [
+      "mb14m"
+     ]
+    ],
+    [
+     "Used in",
+     "2012–2015 ML63 AMG and 2015–2019 GLE63 AMG",
+     [
+      "a157"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Timing chain stretch",
+     "kind": "Enthusiast outlet",
+     "rx": "timing chain|chain stretch|chain tensioner|long crank",
+     "x": "On 2011-2012 engines, oil can drain out of the cylinder head at startup and briefly starve the chain tensioner, which stretches the chain. Mercedes later added a check valve and revised the tensioner and guides.",
+     "fix": "Replace the chain with the revised parts. The outlet says there was no recall.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Spark plug wear",
+     "kind": "Enthusiast outlet",
+     "rx": "spark plugs?|misfir(e|es|ing)|rough idle",
+     "x": "The twin turbos wear plugs quickly, and misfires follow. Stock engines need plugs about every 40,000-50,000 miles.",
+     "fix": "Replace all eight plugs together with OEM parts.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Valve timing cover leak",
+     "kind": "Enthusiast outlet",
+     "rx": "timing cover|cover leak",
+     "x": "Oil or coolant can leak from the front timing cover when it is not seated right. Mercedes issued a service bulletin.",
+     "fix": "Reseal the cover, which means taking off the valve covers.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Coolant hose leaks",
+     "kind": "Enthusiast outlet",
+     "rx": "coolant (hose|leak)s?|low coolant|overheat(s|ing|ed)?",
+     "x": "Coolant hoses split, crack or pop off with age and mileage, and the engine can overheat within minutes.",
+     "fix": "Replace the leaking hose and check the ones next to it.",
+     "src": [
+      "a157"
+     ]
+    }
+   ]
+  },
+  "M177": {
+   "name": "Mercedes-AMG M177",
+   "what": "4.0-liter V8, twin-turbo",
+   "study": "amg-m177-m178",
+   "page": "/engines/amg-m177-m178/",
+   "yt": [
+    "scy",
+    "amg-m177-m178"
+   ],
+   "facts": [
+    [
+     "Output",
+     "603 hp / 627 lb-ft in the GLE63 S",
+     [
+      "z60gle"
+     ]
+    ],
+    [
+     "Displacement",
+     "4.0-liter twin-turbo V8",
+     [
+      "z60gle"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cam adjuster wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? (adjuster|phaser)s?|p0011|p0021",
+     "x": "Dirty or old oil can leave varnish that slows the cam adjusters. Signs are a rough cold idle, a rattle at startup and P0011/P0021 codes.",
+     "fix": "Change the oil on schedule with an approved 5W-40 full synthetic.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Turbo oil line seepage",
+     "kind": "Parts seller",
+     "rx": "turbo(charger)? oil (feed |supply |return )?lines?|oil feed line",
+     "x": "Banjo fittings and return-line seals can weep from heat cycling, usually between 50,000 and 90,000 miles.",
+     "fix": "Check the lines at each service and replace any that seep.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Spark plugs and coils",
+     "kind": "Parts seller",
+     "rx": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+     "x": "Boost and high compression wear plugs quickly. Misfires and hesitation at full throttle are the signs.",
+     "fix": "Replace plugs on schedule, and coils as a set if one fails.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Water pump and thermostat",
+     "kind": "Parts seller",
+     "rx": "water pump|thermostat|overheat(s|ing|ed)?|coolant loss",
+     "x": "The water pump and electric thermostat can fail, usually after 70,000 miles, causing coolant loss and overheating.",
+     "fix": "Replace the pump and thermostat together.",
+     "src": [
+      "p177"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "amg-g63",
+   "name": "Mercedes-AMG G63"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  },
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "durango-srt",
+   "name": "Dodge Durango SRT"
+  }
+ ],
+ "yt_study": "car-amg-gle63",
+ "img": "/assets/ai-perf/amg-gle63.webp?v=1",
+ "sources": {
+  "mb14m": {
+   "t": "Mercedes-Benz USA: 2014 M-Class brochure, ML 63 AMG specifications",
+   "u": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2014-M-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "z60ml": {
+   "t": "0-60specs.com: Mercedes-Benz M-Class (ML63 AMG rows) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/m-class-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60gle": {
+   "t": "0-60specs.com: Mercedes-AMG GLE-Class (GLE63 S rows) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-amg/gle-class-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "m164": {
+   "t": "Wikipedia: Mercedes-Benz M-Class (W164), ML 63 AMG",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_M-Class_(W164)",
+   "k": "Wikipedia (fallback)"
+  },
+  "gle": {
+   "t": "Wikipedia: Mercedes-Benz GLE-Class, GLE 63 S (W166)",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE-Class",
+   "k": "Wikipedia (fallback)"
+  },
+  "fcp156": {
+   "t": "FCP Euro: Mercedes-Benz AMG M156 engine common issues",
+   "u": "https://www.fcpeuro.com/blog/mercedes-benz-amg-m156-engine-common-issues",
+   "k": "parts seller"
+  },
+  "a157": {
+   "t": "8020 Automotive: the most common Mercedes M157 AMG engine problems",
+   "u": "https://8020automotive.com/the-5-most-common-mercedes-m157-amg-engine-problems/",
+   "k": "enthusiast outlet"
+  },
+  "p177": {
+   "t": "Euro Premium Parts: Mercedes-Benz M177 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m177-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

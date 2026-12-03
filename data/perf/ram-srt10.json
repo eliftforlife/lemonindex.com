@@ -1,0 +1,228 @@
+{
+ "slug": "ram-srt10",
+ "name": "Dodge Ram SRT-10",
+ "short": "Ram SRT-10",
+ "make": "Dodge",
+ "page": "/cars/ram-srt10/",
+ "focus": "srt10",
+ "star": "srt10-reg",
+ "h1": "Dodge Ram SRT-10: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "DODGE",
+  "models": [
+   "RAM SRT-10"
+  ],
+  "note": "NHTSA has a separate RAM SRT-10 name, but it holds only a handful of files (all 2006). Most SRT-10 owners filed under RAM 1500, which also covers every other 1500, so the counts here understate what SRT-10 owners reported."
+ },
+ "gens": [
+  {
+   "id": "srt10",
+   "code": "Ram SRT-10",
+   "years": "2004–2006",
+   "y0": 2004,
+   "y1": 2006,
+   "engine": "v10",
+   "body": "Pickup",
+   "tag": "Viper 8.3-liter V10 in a half-ton pickup: 500 hp, six-speed manual in the regular cab, four-speed automatic in the Quad Cab. 10,046 built over three years.",
+   "variants": [
+    {
+     "id": "srt10-reg",
+     "name": "Regular cab, manual",
+     "years": "2004–2006",
+     "star": true,
+     "hp": {
+      "v": 500,
+      "src": [
+       "wpr"
+      ],
+      "note": "at 5,600 rpm (the article's infobox says 510)"
+     },
+     "tq": {
+      "v": 525,
+      "src": [
+       "wpr"
+      ],
+      "note": "lb-ft at 4,200 rpm"
+     },
+     "z60": {
+      "v": 4.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "154 mph",
+      "src": [
+       "wpr"
+      ],
+      "note": "as listed on Wikipedia"
+     },
+     "trans": {
+      "v": "6-speed Tremec T-56 manual, rear-drive",
+      "src": [
+       "wpr"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,130 lb",
+      "src": [
+       "wpr"
+      ],
+      "note": "curb weight, as listed on Wikipedia"
+     },
+     "what": "2004 had two-piston front calipers and a 4.10 final drive. 2005-06 moved to four-piston calipers and a 4.56 final drive. 3,057 trucks in 2004.",
+     "what_src": [
+      "wpr"
+     ]
+    },
+    {
+     "id": "srt10-quad",
+     "name": "Quad Cab, automatic",
+     "years": "2005–2006",
+     "hp": {
+      "v": 500,
+      "src": [
+       "wpr"
+      ],
+      "note": "at 5,600 rpm"
+     },
+     "tq": {
+      "v": 525,
+      "src": [
+       "wpr"
+      ],
+      "note": "lb-ft at 4,200 rpm"
+     },
+     "z60": {
+      "v": 5.3,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "147 mph",
+      "src": [
+       "wpr"
+      ],
+      "note": "as listed on Wikipedia"
+     },
+     "trans": {
+      "v": "4-speed 48RE automatic, rear-drive",
+      "src": [
+       "wpr"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "5,618 lb",
+      "src": [
+       "wpr"
+      ],
+      "note": "curb weight, as listed on Wikipedia"
+     },
+     "what": "Quad Cab arrived for 2005 with the automatic only. The 2006 model year was a smaller run (1,973 trucks).",
+     "what_src": [
+      "wpr"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "v10": {
+   "name": "Viper 8.3 V10",
+   "what": "8.3-liter V10, naturally aspirated, pushrod",
+   "study": "dodge-viper-v10",
+   "page": "/engines/dodge-viper-v10/",
+   "yt": [
+    "scy",
+    "dodge-viper-v10"
+   ],
+   "facts": [
+    [
+     "Output",
+     "500 hp at 5,600 rpm, 525 lb-ft at 4,200 rpm",
+     [
+      "wpr"
+     ]
+    ],
+    [
+     "Size",
+     "8.3 L (505 cu in), the Viper's ZB I V10; bore 102.4 mm, stroke 100.6 mm",
+     [
+      "wpr",
+      "wpe"
+     ]
+    ],
+    [
+     "Layout",
+     "90-degree pushrod V10, two valves per cylinder, aluminum block and heads",
+     [
+      "wpe"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine failure pattern found",
+     "kind": "Owner-reported",
+     "rx": "",
+     "x": "The sources checked here document no recurring V10 failure in the Ram SRT-10 and no recall that names it. Any recall for these model years is listed under Problems & recalls.",
+     "fix": "",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "dodge-viper",
+   "name": "Dodge / SRT Viper"
+  },
+  {
+   "slug": "f150-raptor",
+   "name": "Ford F-150 Raptor"
+  },
+  {
+   "slug": "ram-trx",
+   "name": "Ram 1500 TRX"
+  },
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  }
+ ],
+ "sources": {
+  "wpr": {
+   "t": "Wikipedia: Dodge Ram SRT-10",
+   "u": "https://en.wikipedia.org/wiki/Dodge_Ram_SRT-10",
+   "k": "Wikipedia"
+  },
+  "wpe": {
+   "t": "Wikipedia: Viper engine",
+   "u": "https://en.wikipedia.org/wiki/Viper_engine",
+   "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Dodge Ram 1500 0-60 runs by magazine, SRT-10 rows (Car and Driver, MotorTrend, MotorWeek)",
+   "u": "https://www.0-60specs.com/dodge/ram-1500-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-ram-srt10",
+ "img": "/assets/ai-perf/ram-srt10.webp?v=1"
+}

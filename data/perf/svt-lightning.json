@@ -1,0 +1,234 @@
+{
+ "slug": "svt-lightning",
+ "name": "Ford F-150 SVT Lightning",
+ "short": "SVT Lightning",
+ "make": "Ford",
+ "page": "/cars/svt-lightning/",
+ "focus": "lt2",
+ "star": "lt01",
+ "h1": "Ford F-150 SVT Lightning: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "FORD",
+  "models": [
+   "F-150"
+  ],
+  "from": 2000,
+  "note": "NHTSA has no separate SVT Lightning name. Owners file under F-150, so these counts are every F-150 of these years, not only Lightnings."
+ },
+ "compare": [
+  {
+   "slug": "f150-raptor",
+   "name": "Ford F-150 Raptor"
+  },
+  {
+   "slug": "f150-raptor-r",
+   "name": "Ford F-150 Raptor R"
+  },
+  {
+   "slug": "ram-srt10",
+   "name": "Dodge Ram SRT-10"
+  },
+  {
+   "slug": "shelby-gt500",
+   "name": "Shelby GT500"
+  }
+ ],
+ "yt_study": "car-svt-lightning",
+ "img": "/assets/ai-perf/svt-lightning.webp?v=1",
+ "topics_extra": {
+  "Spark plugs": "spark plugs?",
+  "Supercharger": "supercharg\\w*|boost",
+  "Fuel tank / leak": "fuel (tank|leak)|(gas|fuel) (smell|odor)",
+  "Transmission": "4r100|transmission"
+ },
+ "gens": [
+  {
+   "id": "lt2",
+   "code": "SVT Lightning (2nd gen)",
+   "years": "2000–2004",
+   "y0": 2000,
+   "y1": 2004,
+   "engine": "mod54sc",
+   "body": "Regular-cab pickup",
+   "tag": "Supercharged 5.4 V8 street truck on the tenth-gen F-150; 360 hp to 2000, 380 hp from 2001 (the run began in 1999).",
+   "variants": [
+    {
+     "id": "lt00",
+     "name": "SVT Lightning",
+     "years": "2000",
+     "hp": {
+      "v": 360,
+      "src": [
+       "wf",
+       "fhub"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 440,
+      "src": [
+       "wf",
+       "fhub"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 5.6,
+      "who": "Motor Trend",
+      "src": [
+       "z60f"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "about 140 mph",
+      "src": [
+       "fhub"
+      ],
+      "note": "site-listed, not a magazine test"
+     },
+     "trans": {
+      "v": "4-speed automatic (modified 4R100) with overdrive lockout, 3.55 rear axle, rear-drive",
+      "src": [
+       "wf"
+      ],
+      "note": ""
+     },
+     "what": "Silver Metallic paint added; 4,966 built.",
+     "what_src": [
+      "fhub",
+      "wf"
+     ]
+    },
+    {
+     "id": "lt01",
+     "name": "SVT Lightning",
+     "years": "2001–2004",
+     "star": true,
+     "hp": {
+      "v": 380,
+      "src": [
+       "wf",
+       "fhub"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 450,
+      "src": [
+       "wf",
+       "fhub"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 5.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60f"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "about 140 mph",
+      "src": [
+       "fhub"
+      ],
+      "note": "site-listed, not a magazine test"
+     },
+     "trans": {
+      "v": "4-speed automatic (modified 4R100) with overdrive lockout, 3.73 rear axle, rear-drive",
+      "src": [
+       "wf"
+      ],
+      "note": ""
+     },
+     "what": "2001: larger air inlet, new lower intake manifold, 3.73 axle and a bigger driveshaft; 2003: revised cylinder heads and payload raised to 1,350 lb. 6,381 built in 2001 and 3,781 in 2004.",
+     "what_src": [
+      "fhub",
+      "wf"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "mod54sc": {
+   "name": "Ford 5.4 supercharged Modular V8",
+   "what": "5.4-liter V8, supercharged",
+   "study": "ford-modular-sc",
+   "page": "/engines/ford-modular-sc/",
+   "yt": [
+    "scy",
+    "ford-modular-sc"
+   ],
+   "facts": [
+    [
+     "Output",
+     "360 hp / 440 lb-ft in 1999–2000; 380 hp / 450 lb-ft from 2001",
+     [
+      "wf",
+      "fhub"
+     ]
+    ],
+    [
+     "Supercharger",
+     "Eaton Gen IV Roots-type, 8 psi, water-to-air intercooler",
+     [
+      "fhub"
+     ]
+    ],
+    [
+     "Compression",
+     "8.4:1, lowered for boost",
+     [
+      "fhub"
+     ]
+    ],
+    [
+     "Brakes",
+     "12.1 in vented front rotors, 13.1 in vented rear rotors",
+     [
+      "fhub"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Spark plug threads",
+     "kind": "Outlet",
+     "rx": "spark plugs?|plug (blew|blown) out|stripped (spark )?plug",
+     "x": "F150Hub says Ford Modular engines had too little thread for the spark plugs, which can let a plug loosen. The 2003 revised cylinder heads addressed it.",
+     "fix": "",
+     "src": [
+      "fhub"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "wf": {
+   "t": "Wikipedia: Ford F-Series (tenth generation), SVT Lightning",
+   "u": "https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation)",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60f": {
+   "t": "0-60specs.com: Ford F-150 0-60 runs by magazine (Raptor R, SVT Lightning)",
+   "u": "https://www.0-60specs.com/ford/f-150-0-60-times/",
+   "k": "magazine tests, aggregated"
+  },
+  "fhub": {
+   "t": "F150Hub: Ford F-150 SVT Lightning (1999-2004) specs by year",
+   "u": "https://www.f150hub.com/svt/lightning.html",
+   "k": "outlet"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

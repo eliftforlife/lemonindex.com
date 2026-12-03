@@ -1,0 +1,422 @@
+{
+ "slug": "lotus-elise-exige",
+ "name": "Lotus Elise / Exige",
+ "short": "Elise / Exige",
+ "make": "Lotus",
+ "page": "/cars/lotus-elise-exige/",
+ "focus": "elise",
+ "star": "exs",
+ "h1": "Lotus Elise / Exige: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "LOTUS",
+  "models": [
+   "ELISE",
+   "EXIGE",
+   "EXIGE S"
+  ],
+  "note": "Counted from the complaints owners filed under Elise, Exige and Exige S. These are small, low-volume cars, so the totals are small."
+ },
+ "topics_extra": {
+  "Oil cooler line": "oil cooler|oil (line|hose)|oil leak|leaking oil",
+  "Gear lever": "gear (lever|shifter|stick)|shift (lever|knob)",
+  "Rear hub bolts": "hub|wheel bolt"
+ },
+ "gens": [
+  {
+   "id": "elise",
+   "code": "Elise (Series 2)",
+   "years": "2005–2011",
+   "y0": 2005,
+   "y1": 2011,
+   "engine": "2ZZ-GE",
+   "body": "Roadster",
+   "tag": "A sub-2,000 lb two-seat roadster with a Toyota 1.8 L four behind the seats; the SC added a supercharger.",
+   "variants": [
+    {
+     "id": "el05",
+     "name": "Elise",
+     "years": "2005–2007",
+     "hp": {
+      "v": 190,
+      "src": [
+       "c05",
+       "mw05"
+      ],
+      "note": "at 7,800 rpm"
+     },
+     "tq": {
+      "v": 138,
+      "src": [
+       "c05",
+       "mw05"
+      ],
+      "note": "lb-ft at 6,800 rpm"
+     },
+     "z60": {
+      "v": 4.6,
+      "who": "Road & Track",
+      "src": [
+       "ze"
+      ],
+      "claim": 4.8,
+      "csrc": [
+       "mw05"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual (Toyota C64), rear-drive",
+      "src": [
+       "c05"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "1,975 lb",
+      "src": [
+       "c05"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$39,985",
+      "src": [
+       "c05",
+       "mw05"
+      ],
+      "note": "2005 base"
+     },
+     "what": "The first Elise sold in the US. Wikipedia lists 189 hp for the federalized car; the Cars.com and MotorWeek figure is 190.",
+     "what_src": [
+      "wel",
+      "c05"
+     ]
+    },
+    {
+     "id": "elsc",
+     "name": "Elise SC",
+     "years": "2008–2011",
+     "hp": {
+      "v": 218,
+      "src": [
+       "cs08",
+       "wel"
+      ],
+      "note": "at 8,000 rpm"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "ze"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wel"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,006 lb",
+      "src": [
+       "cs08"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$54,500",
+      "src": [
+       "cs08"
+      ],
+      "note": "2008 MSRP"
+     },
+     "what": "Supercharged. Lotus claims 1,987 lb; Cars.com lists 2,006 lb.",
+     "what_src": [
+      "wel",
+      "cs08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exige",
+   "code": "Exige (Series 2)",
+   "years": "2007–2011",
+   "y0": 2007,
+   "y1": 2011,
+   "engine": "2ZZ-GE",
+   "body": "Coupe",
+   "tag": "The hard-top, wider and more powerful sibling: sold in the US only with the supercharger.",
+   "variants": [
+    {
+     "id": "exs",
+     "name": "Exige S",
+     "years": "2007",
+     "hp": {
+      "v": 218,
+      "src": [
+       "wex"
+      ],
+      "note": "Wikipedia lists 218 hp, 220 in its intro"
+     },
+     "tq": {
+      "v": 159,
+      "src": [
+       "wex"
+      ],
+      "note": "lb-ft"
+     },
+     "star": true,
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "zx"
+      ],
+      "claim": 4.1,
+      "csrc": [
+       "wex"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wex"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,057 lb",
+      "src": [
+       "wex"
+      ],
+      "note": ""
+     },
+     "what": "The first supercharged Exige sold in North America (a 2007 model).",
+     "what_src": [
+      "wex"
+     ]
+    },
+    {
+     "id": "ex240",
+     "name": "Exige S 240",
+     "years": "2008–2011",
+     "hp": {
+      "v": 240,
+      "src": [
+       "wex"
+      ],
+      "note": ""
+     },
+     "z60": {
+      "v": null,
+      "who": null,
+      "src": [],
+      "claim": 4.0,
+      "csrc": [
+       "wex"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wex"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$65,690",
+      "src": [
+       "wex"
+      ],
+      "note": "base MSRP"
+     },
+     "what": "Replaced the Exige S.",
+     "what_src": [
+      "wex"
+     ]
+    },
+    {
+     "id": "ex260",
+     "name": "Exige S 260 Sport",
+     "years": "2009–2011",
+     "hp": {
+      "v": 256,
+      "src": [
+       "wex"
+      ],
+      "note": "260 PS"
+     },
+     "z60": {
+      "v": 4.3,
+      "who": "Car and Driver",
+      "src": [
+       "zx"
+      ],
+      "claim": 4.0,
+      "csrc": [
+       "wex"
+      ]
+     },
+     "trans": {
+      "v": "6-speed manual, rear-drive",
+      "src": [
+       "wex"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "2,020 lb",
+      "src": [
+       "wex"
+      ],
+      "note": "916 kg with a full tank"
+     },
+     "what": "Car and Driver's time is from a 2010 car; Road & Track got 4.1 s with a 2009 car.",
+     "what_src": [
+      "zx"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "2ZZ-GE": {
+   "name": "Toyota 2ZZ-GE (Lotus-tuned)",
+   "what": "1.8-liter inline-4 with variable valve timing; supercharged in the Elise SC and Exige S",
+   "facts": [
+    [
+     "Output (Elise, US)",
+     "190 hp, 138 lb-ft",
+     [
+      "c05"
+     ]
+    ],
+    [
+     "Valve timing",
+     "Toyota VVTL-i variable valve timing, tuned by Lotus",
+     [
+      "c05"
+     ]
+    ],
+    [
+     "Supercharged",
+     "Elise SC 218 hp; Exige S 218 hp; Exige S 240 240 hp",
+     [
+      "wel",
+      "wex"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Oil cooler line / hose can detach",
+     "kind": "Recall",
+     "rx": "oil cooler|oil (line|hose)|oil leak|leaking oil|lost oil",
+     "x": "Three recalls in a row cover the oil cooler line or hose coming off its fitting on 2005–2011 Elise and Exige cars (11V-510, 13V-041, 14V-280). A detached line loses engine oil.",
+     "fix": "Dealer repairs the line or hose for free. Check the VIN: each recall covers a different build period.",
+     "src": [
+      "r11",
+      "r13",
+      "r14"
+     ]
+    },
+    {
+     "t": "Gear lever can break",
+     "kind": "Recall",
+     "rx": "gear (lever|shifter|stick)|shift (lever|knob)|shifter",
+     "x": "NHTSA recall 05V-571: the gear lever on certain cars with the six-speed manual may break.",
+     "fix": "Dealer repair under the recall; check your VIN.",
+     "src": [
+      "r05"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "mx-5-miata",
+   "name": "Mazda MX-5 Miata"
+  },
+  {
+   "slug": "honda-s2000",
+   "name": "Honda S2000"
+  },
+  {
+   "slug": "porsche-911-carrera",
+   "name": "Porsche 911 Carrera"
+  },
+  {
+   "slug": "subaru-brz",
+   "name": "Subaru BRZ"
+  }
+ ],
+ "sources": {
+  "c05": {
+   "t": "Cars.com: 2005 Lotus Elise specs (190 hp, 138 lb-ft, 1,975 lb, $39,985)",
+   "u": "https://www.cars.com/articles/2005-lotus-elise-whats-new-1420687142418",
+   "k": "outlet"
+  },
+  "mw05": {
+   "t": "MotorWeek: 2005 Lotus Elise road test",
+   "u": "https://motorweek.org/road_tests/2005_lotus_elise_program_2337/",
+   "k": "outlet"
+  },
+  "cs08": {
+   "t": "Cars.com: 2008 Lotus Elise SC specs",
+   "u": "https://www.cars.com/research/lotus-elise-2008/specs/297523/",
+   "k": "outlet"
+  },
+  "wel": {
+   "t": "Wikipedia: Lotus Elise (Series 2, US sales window, Elise SC)",
+   "u": "https://en.wikipedia.org/wiki/Lotus_Elise",
+   "k": "Wikipedia (fallback)"
+  },
+  "wex": {
+   "t": "Wikipedia: Lotus Exige (Series 2, Exige S, S 240, S 260)",
+   "u": "https://en.wikipedia.org/wiki/Lotus_Exige",
+   "k": "Wikipedia (fallback)"
+  },
+  "ze": {
+   "t": "0-60specs.com: Lotus Elise 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/index.php/lotus/elise-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "zx": {
+   "t": "0-60specs.com: Lotus Exige 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/index.php/lotus/exige-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r11": {
+   "t": "NHTSA recall 11V-510: oil cooler line, 2005-2007 Elise and Exige",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=11V510",
+   "k": "Recall"
+  },
+  "r13": {
+   "t": "NHTSA recall 13V-041: oil cooler line, 2007-2008 Elise and Exige",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=13V041",
+   "k": "Recall"
+  },
+  "r14": {
+   "t": "NHTSA recall 14V-280: oil cooler hose, 2008-2011 Elise and Exige",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=14V280",
+   "k": "Recall"
+  },
+  "r05": {
+   "t": "NHTSA recall 05V-571: 6-speed manual gear lever may break (Elise)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=05V571",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-lotus-elise-exige",
+ "img": "/assets/ai-perf/lotus-elise-exige.webp?v=1"
+}

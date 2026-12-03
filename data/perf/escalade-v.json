@@ -1,0 +1,203 @@
+{
+ "slug": "escalade-v",
+ "name": "Cadillac Escalade-V",
+ "short": "Escalade-V",
+ "make": "Cadillac",
+ "page": "/cars/escalade-v/",
+ "focus": "g5",
+ "star": "v",
+ "h1": "Cadillac Escalade-V: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "CADILLAC",
+  "models": [
+   "ESCALADE",
+   "ESCALADE ESV"
+  ],
+  "note": "NHTSA has no separate Escalade-V name. V owners file under Escalade, which also covers the regular V8 Escalades, so these counts include those versions.",
+  "from": 2023
+ },
+ "topics_extra": {
+  "Supercharger": "supercharger|blower",
+  "Rear suspension / control arm": "control arm|rear suspension|air (ride|suspension)",
+  "Infotainment / screen": "infotainment|screen (freez|black|flick)|curved (display|screen)|touch ?screen",
+  "Engine failure": "connecting rod|crankshaft|rod knock|engine (fail|seiz|knock)|spun a bearing"
+ },
+ "gens": [
+  {
+   "id": "g5",
+   "code": "5th gen Escalade-V",
+   "years": "2023–",
+   "y0": 2023,
+   "y1": 2026,
+   "engine": "LT4",
+   "body": "SUV",
+   "tag": "The V-Series Escalade: a supercharged 6.2-liter V8 with 682 hp, 10-speed automatic and all-wheel drive.",
+   "variants": [
+    {
+     "id": "v",
+     "name": "Escalade-V",
+     "years": "2023–",
+     "star": true,
+     "hp": {
+      "v": 682,
+      "src": [
+       "td",
+       "wesc"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 653,
+      "src": [
+       "td",
+       "wesc"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.4,
+      "csrc": [
+       "td"
+      ]
+     },
+     "trans": {
+      "v": "10-speed automatic, all-wheel drive with an electronic rear limited-slip differential",
+      "src": [
+       "td",
+       "wesc"
+      ],
+      "note": "Torque split 30/70 front/rear in Sport"
+     },
+     "weight": {
+      "v": "6,217 lb",
+      "src": [
+       "td"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$151,685",
+      "src": [
+       "td"
+      ],
+      "note": "2023 launch price, destination not stated"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "LT4": {
+   "name": "GM LT4 (Escalade-V version)",
+   "what": "6.2-liter V-8, supercharged",
+   "study": "gm-lt4",
+   "page": "/engines/gm-lt4/",
+   "yt": [
+    "scy",
+    "gm-lt4"
+   ],
+   "facts": [
+    [
+     "Output",
+     "682 hp / 653 lb-ft",
+     [
+      "td",
+      "wesc"
+     ]
+    ],
+    [
+     "Supercharger",
+     "Enlarged 2.65-liter unit making 10 psi of boost",
+     [
+      "td"
+     ]
+    ],
+    [
+     "Build",
+     "Hand-built components",
+     [
+      "td"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Rear control arm bolts (2023 recall)",
+     "kind": "Recall",
+     "rx": "control arm|rear suspension|bolts? (broke|snapped)|wheel (fell|collapse)",
+     "x": "The rear outer control arm bolts on 2023 Escalades may not have been heat-treated properly and can break. NHTSA's record names 2023 Escalade and Escalade ESV without saying whether V models are included, so check your VIN.",
+     "fix": "Dealer replaces both bolts for free (NHTSA 23V-642).",
+     "src": [
+      "r23"
+     ]
+    },
+    {
+     "t": "6.2-liter rod / crankshaft recall (check your VIN)",
+     "kind": "Recall",
+     "rx": "connecting rod|crankshaft|rod knock|engine (fail|seiz|knock)|spun a bearing",
+     "x": "NHTSA 25V-274 covers 2021–2024 Escalades with a 6.2-liter gas V8 whose connecting rods or crankshaft may have manufacturing defects. The record does not say whether the supercharged V engine is included.",
+     "fix": "Dealer inspects the engine, repairs or replaces it as needed, and adds thicker oil, free of charge (NHTSA 25V-274). Confirm with your VIN at nhtsa.gov/recalls.",
+     "src": [
+      "r23"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "ram-trx",
+   "name": "Ram TRX"
+  },
+  {
+   "slug": "durango-srt",
+   "name": "Dodge Durango SRT"
+  },
+  {
+   "slug": "amg-g63",
+   "name": "Mercedes-AMG G63"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  }
+ ],
+ "sources": {
+  "td": {
+   "t": "The Drive: 2023 Cadillac Escalade-V has 682 HP and a $151,685 price tag",
+   "u": "https://www.thedrive.com/news/2023-cadillac-escalade-v-has-682-hp-151685-price-tag",
+   "k": "outlet"
+  },
+  "wesc": {
+   "t": "Wikipedia: Cadillac Escalade",
+   "u": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Cadillac Escalade V 0-60 runs by magazine (Car and Driver, Motor Trend, MotorWeek)",
+   "u": "https://www.0-60specs.com/index.php/cadillac/escalade-v-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r23": {
+   "t": "NHTSA recalls for the 2023 Cadillac Escalade (23V-642, 25V-274, 22V-903, 24V-674)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=cadillac&model=escalade&modelYear=2023",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-escalade-v",
+ "img": "/assets/ai-perf/escalade-v.webp?v=1"
+}

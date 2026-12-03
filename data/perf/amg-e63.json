@@ -1,0 +1,718 @@
+{
+ "slug": "amg-e63",
+ "name": "Mercedes-AMG E63",
+ "short": "E63",
+ "make": "Mercedes-Benz",
+ "page": "/cars/amg-e63/",
+ "focus": "w213",
+ "star": "e63s-18",
+ "h1": "Mercedes-AMG E63: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "MERCEDES-BENZ",
+  "models": [
+   "AMG E63",
+   "E63",
+   "AMG E63S"
+  ],
+  "note": "These are complaints filed under the E63 names: AMG E63 (2007-2009), E63 (2010-2015) and AMG E63S (2014-2020). Owners who filed under E-Class or E550 aren't counted, so the real number is higher."
+ },
+ "topics_extra": {
+  "Head bolts": "head bolts?|head studs?",
+  "Cam and lifter wear": "cam(shaft)? lobes?|lifters?|tappets?",
+  "Timing chain": "timing chain|chain stretch",
+  "Plugs and coils": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+  "Air suspension": "air (suspension|spring|strut)s?|airmatic",
+  "Sunroof": "sun ?roof|moon ?roof|panoramic"
+ },
+ "gens": [
+  {
+   "id": "w211",
+   "code": "W211 E63",
+   "years": "2007–2009",
+   "y0": 2007,
+   "y1": 2009,
+   "engine": "M156",
+   "body": "Sedan, Wagon",
+   "tag": "The first E63: a hand-built 6.2-liter V8 with 507 hp and no turbos, rear-drive, a seven-speed automatic.",
+   "variants": [
+    {
+     "id": "e63-07",
+     "name": "E63 AMG (sedan)",
+     "years": "2007–2009",
+     "hp": {
+      "v": 507,
+      "src": [
+       "mb08e"
+      ],
+      "note": "at 6,800 rpm"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "mb08e"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": 4.3,
+      "csrc": [
+       "mb08e"
+      ]
+     },
+     "trans": {
+      "v": "7-speed automatic with AMG SPEEDSHIFT, rear-drive",
+      "src": [
+       "mb08e"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,012 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the Car and Driver test"
+     }
+    },
+    {
+     "id": "e63-07w",
+     "name": "E63 AMG (wagon)",
+     "years": "2007–2009",
+     "hp": {
+      "v": 507,
+      "src": [
+       "mb08e"
+      ],
+      "note": "at 6,800 rpm"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "mb08e"
+      ],
+      "note": "lb-ft at 5,200 rpm"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,400 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the 2007 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w212a",
+   "code": "W212 E63",
+   "years": "2010–2011",
+   "y0": 2010,
+   "y1": 2011,
+   "engine": "M156",
+   "body": "Sedan",
+   "tag": "The new-shape E-Class kept the 6.2 V8: 518 hp, a seven-speed MCT automatic.",
+   "variants": [
+    {
+     "id": "e63-10",
+     "name": "E63 AMG",
+     "years": "2010–2011",
+     "hp": {
+      "v": 518,
+      "src": [
+       "w212",
+       "z60e63a"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "z60e63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT automatic",
+      "src": [
+       "w212"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,300 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the 2010 test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w212b",
+   "code": "W212 E63 (twin-turbo)",
+   "years": "2012–2016",
+   "y0": 2012,
+   "y1": 2016,
+   "engine": "M157",
+   "body": "Sedan, Wagon",
+   "tag": "The V8 became a 5.5-liter twin-turbo. A Performance Package added power, and the 2014 E63 S added more again.",
+   "variants": [
+    {
+     "id": "e63-12",
+     "name": "E63 AMG",
+     "years": "2012–2013",
+     "hp": {
+      "v": 518,
+      "src": [
+       "z60e63a",
+       "w212"
+      ],
+      "note": "at the sedan listing"
+     },
+     "tq": {
+      "v": 516,
+      "src": [
+       "z60e63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT automatic",
+      "src": [
+       "w212"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,300 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the 2012 sedan test"
+     }
+    },
+    {
+     "id": "e63-12pp",
+     "name": "E63 AMG Performance Package (wagon)",
+     "years": "2012–2013",
+     "hp": {
+      "v": 550,
+      "src": [
+       "z60e63a",
+       "w212"
+      ],
+      "note": "listed as 549–550 hp"
+     },
+     "tq": {
+      "v": 531,
+      "src": [
+       "z60e63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "186 mph",
+      "src": [
+       "w212"
+      ],
+      "note": "limiter raised from 155 mph with the Performance Package"
+     },
+     "weight": {
+      "v": "4,540 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the 2012 wagon test"
+     }
+    },
+    {
+     "id": "e63s-14",
+     "name": "E63 AMG S 4MATIC",
+     "years": "2014–2016",
+     "hp": {
+      "v": 577,
+      "src": [
+       "z60e63a",
+       "w212"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 590,
+      "src": [
+       "z60e63a"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.4,
+      "who": "Motor Trend",
+      "src": [
+       "z60e63a"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "7-speed AMG SPEEDSHIFT MCT, 4MATIC all-wheel drive",
+      "src": [
+       "w212"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,322 lb",
+      "src": [
+       "z60e63a"
+      ],
+      "note": "listed with the 2014 sedan test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w213",
+   "code": "W213 E63 S",
+   "years": "2018–2023",
+   "y0": 2018,
+   "y1": 2023,
+   "engine": "M177",
+   "body": "Sedan, Wagon",
+   "tag": "A 4.0-liter twin-turbo V8 with 603 hp, nine-speed automatic and 4MATIC+ all-wheel drive in the E63 S.",
+   "variants": [
+    {
+     "id": "e63s-18",
+     "name": "E63 S 4MATIC+ (sedan)",
+     "years": "2018–2023",
+     "star": true,
+     "hp": {
+      "v": 603,
+      "src": [
+       "w213",
+       "z60e63b"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 627,
+      "src": [
+       "w213",
+       "z60e63b"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 2.9,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "155 mph",
+      "src": [
+       "w213"
+      ],
+      "note": "limited; 186 mph with the AMG Driver's Package"
+     },
+     "trans": {
+      "v": "9-speed AMG SPEEDSHIFT MCT, 4MATIC+ all-wheel drive",
+      "src": [
+       "w213"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,516 lb",
+      "src": [
+       "z60e63b"
+      ],
+      "note": "listed with the 2018 test"
+     }
+    },
+    {
+     "id": "e63s-18w",
+     "name": "E63 S 4MATIC+ (wagon)",
+     "years": "2018–2023",
+     "hp": {
+      "v": 603,
+      "src": [
+       "w213",
+       "z60e63b"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 627,
+      "src": [
+       "w213",
+       "z60e63b"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.0,
+      "who": "Car and Driver",
+      "src": [
+       "z60e63b"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,616 lb",
+      "src": [
+       "z60e63b"
+      ],
+      "note": "listed with the 2018 wagon test"
+     }
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "M156": {
+   "name": "Mercedes-AMG M156",
+   "what": "6.2-liter V8, naturally aspirated",
+   "study": "amg-m156",
+   "page": "/engines/amg-m156/",
+   "yt": [
+    "scy",
+    "amg-m156"
+   ],
+   "facts": [
+    [
+     "Output",
+     "507 hp / 465 lb-ft (2007–2009); 518 hp (2010–2011)",
+     [
+      "mb08e",
+      "w212"
+     ]
+    ],
+    [
+     "Displacement",
+     "6,208 cc, 11.3:1 compression",
+     [
+      "mb08e"
+     ]
+    ],
+    [
+     "Valvetrain",
+     "AMG-built DOHC 32-valve V8, one technician builds each engine",
+     [
+      "mb08e"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cylinder head bolts",
+     "kind": "Parts seller",
+     "rx": "head bolts?|head studs?|coolant in (the )?(oil|cylinders?)|white smoke",
+     "x": "The head bolts can break on early engines (serial 60-060658 and below), letting coolant into the combustion chamber.",
+     "fix": "Fit the revised bolts; look for a low-coolant light and misfires.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Camshaft and lifter wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? lobes?|lifters?|tappets?|cold start (rattle|clatter|tick)",
+     "x": "Intake cam lobes can wear into the hydraulic lifters, often around 100,000 miles.",
+     "fix": "Replace the worn camshafts and lifters; frequent oil changes help prevent it.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Valve cover and filter housing leaks",
+     "kind": "Parts seller",
+     "rx": "valve cover|oil leaks?|leaking oil|oil filter housing",
+     "x": "Gaskets at the valve cover, camshaft solenoid cover and oil filter housing can leak oil onto the belt and accessories.",
+     "fix": "Replace the valve cover and solenoid cover gaskets together, and the filter housing gasket.",
+     "src": [
+      "fcp156"
+     ]
+    },
+    {
+     "t": "Crankcase breather valve",
+     "kind": "Parts seller",
+     "rx": "crankcase breather|breather valve|\\bpcv\\b|p0170",
+     "x": "The breather valve diaphragm or its hose can crack, which burns oil, causes misfires and often sets a P0170 fuel trim code.",
+     "fix": "Replace the valve and hose; the intake manifold has to come off.",
+     "src": [
+      "fcp156"
+     ]
+    }
+   ]
+  },
+  "M157": {
+   "name": "Mercedes-AMG M157",
+   "what": "5.5-liter V8, twin-turbo",
+   "study": "amg-m157",
+   "page": "/engines/amg-m157/",
+   "yt": [
+    "scy",
+    "amg-m157"
+   ],
+   "facts": [
+    [
+     "Displacement",
+     "5,461 cc",
+     [
+      "w212"
+     ]
+    ],
+    [
+     "Output",
+     "518 hp, 550 hp with the Performance Package, 577 hp in the E63 S",
+     [
+      "w212",
+      "z60e63a"
+     ]
+    ],
+    [
+     "Turbos",
+     "Twin turbochargers, seven-speed MCT automatic",
+     [
+      "w212"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Timing chain stretch",
+     "kind": "Enthusiast outlet",
+     "rx": "timing chain|chain stretch|chain tensioner|long crank",
+     "x": "On 2011-2012 engines, oil can drain out of the cylinder head at startup and briefly starve the chain tensioner, which stretches the chain. Mercedes later added a check valve and revised the tensioner and guides.",
+     "fix": "Replace the chain with the revised parts. The outlet says there was no recall.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Spark plug wear",
+     "kind": "Enthusiast outlet",
+     "rx": "spark plugs?|misfir(e|es|ing)|rough idle",
+     "x": "The twin turbos wear plugs quickly, and misfires follow. Stock engines need plugs about every 40,000-50,000 miles.",
+     "fix": "Replace all eight plugs together with OEM parts.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Valve timing cover leak",
+     "kind": "Enthusiast outlet",
+     "rx": "timing cover|cover leak",
+     "x": "Oil or coolant can leak from the front timing cover when it is not seated right. Mercedes issued a service bulletin.",
+     "fix": "Reseal the cover, which means taking off the valve covers.",
+     "src": [
+      "a157"
+     ]
+    },
+    {
+     "t": "Coolant hose leaks",
+     "kind": "Enthusiast outlet",
+     "rx": "coolant (hose|leak)s?|low coolant|overheat(s|ing|ed)?",
+     "x": "Coolant hoses split, crack or pop off with age and mileage, and the engine can overheat within minutes.",
+     "fix": "Replace the leaking hose and check the ones next to it.",
+     "src": [
+      "a157"
+     ]
+    }
+   ]
+  },
+  "M177": {
+   "name": "Mercedes-AMG M177",
+   "what": "4.0-liter V8, twin-turbo",
+   "study": "amg-m177-m178",
+   "page": "/engines/amg-m177-m178/",
+   "yt": [
+    "scy",
+    "amg-m177-m178"
+   ],
+   "facts": [
+    [
+     "Displacement",
+     "3,982 cc",
+     [
+      "w213"
+     ]
+    ],
+    [
+     "Output",
+     "603 hp / 627 lb-ft in the E63 S",
+     [
+      "w213",
+      "z60e63b"
+     ]
+    ],
+    [
+     "Transmission",
+     "9-speed AMG SPEEDSHIFT MCT, 4MATIC+",
+     [
+      "w213"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Cam adjuster wear",
+     "kind": "Parts seller",
+     "rx": "cam(shaft)? (adjuster|phaser)s?|p0011|p0021",
+     "x": "Dirty or old oil can leave varnish that slows the cam adjusters. Signs are a rough cold idle, a rattle at startup and P0011/P0021 codes.",
+     "fix": "Change the oil on schedule with an approved 5W-40 full synthetic.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Turbo oil line seepage",
+     "kind": "Parts seller",
+     "rx": "turbo(charger)? oil (feed |supply |return )?lines?|oil feed line",
+     "x": "Banjo fittings and return-line seals can weep from heat cycling, usually between 50,000 and 90,000 miles.",
+     "fix": "Check the lines at each service and replace any that seep.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Spark plugs and coils",
+     "kind": "Parts seller",
+     "rx": "spark plugs?|ignition coils?|misfir(e|es|ing)",
+     "x": "Boost and high compression wear plugs quickly. Misfires and hesitation at full throttle are the signs.",
+     "fix": "Replace plugs on schedule, and coils as a set if one fails.",
+     "src": [
+      "p177"
+     ]
+    },
+    {
+     "t": "Water pump and thermostat",
+     "kind": "Parts seller",
+     "rx": "water pump|thermostat|overheat(s|ing|ed)?|coolant loss",
+     "x": "The water pump and electric thermostat can fail, usually after 70,000 miles, causing coolant loss and overheating.",
+     "fix": "Replace the pump and thermostat together.",
+     "src": [
+      "p177"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "amg-c63",
+   "name": "Mercedes-AMG C63"
+  },
+  {
+   "slug": "amg-s63",
+   "name": "Mercedes-AMG S63 / S65"
+  },
+  {
+   "slug": "amg-e55",
+   "name": "Mercedes-Benz E55 AMG"
+  },
+  {
+   "slug": "lexus-gs-f",
+   "name": "Lexus GS F"
+  },
+  {
+   "slug": "cts-v",
+   "name": "Cadillac CTS-V"
+  }
+ ],
+ "yt_study": "car-amg-e63",
+ "img": "/assets/ai-perf/amg-e63.webp?v=1",
+ "sources": {
+  "mb08e": {
+   "t": "Mercedes-Benz USA: 2008 E-Class brochure, E 63 AMG specifications (copy hosted by w124performance.com)",
+   "u": "https://w124performance.com/docs/mb/brochures/2008_brochures/2008-E-Class.pdf",
+   "k": "Mercedes-Benz"
+  },
+  "z60e63a": {
+   "t": "0-60specs.com: Mercedes-Benz E63 AMG (W211, W212) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-benz/e63-amg-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "z60e63b": {
+   "t": "0-60specs.com: Mercedes-AMG E63 (W213) 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/mercedes-amg/e63-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "w212": {
+   "t": "Wikipedia: Mercedes-Benz E-Class (W212), E 63 AMG versions",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)",
+   "k": "Wikipedia (fallback)"
+  },
+  "w213": {
+   "t": "Wikipedia: Mercedes-Benz E-Class (W213), AMG E 63 and E 63 S",
+   "u": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)",
+   "k": "Wikipedia (fallback)"
+  },
+  "fcp156": {
+   "t": "FCP Euro: Mercedes-Benz AMG M156 engine common issues",
+   "u": "https://www.fcpeuro.com/blog/mercedes-benz-amg-m156-engine-common-issues",
+   "k": "parts seller"
+  },
+  "a157": {
+   "t": "8020 Automotive: the most common Mercedes M157 AMG engine problems",
+   "u": "https://8020automotive.com/the-5-most-common-mercedes-m157-amg-engine-problems/",
+   "k": "enthusiast outlet"
+  },
+  "p177": {
+   "t": "Euro Premium Parts: Mercedes-Benz M177 engine guide, common problems",
+   "u": "https://europremiumparts.com/blogs/buying-guides/mercedes-benz-m177-engine-guide-reliability-common-problems-tuning-potential",
+   "k": "parts seller"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ }
+}

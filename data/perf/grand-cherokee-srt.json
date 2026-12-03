@@ -1,0 +1,334 @@
+{
+ "slug": "grand-cherokee-srt",
+ "name": "Jeep Grand Cherokee SRT / SRT8",
+ "short": "Grand Cherokee SRT",
+ "make": "Jeep",
+ "page": "/cars/grand-cherokee-srt/",
+ "focus": "wk2",
+ "star": "wk2-srt8",
+ "h1": "Jeep Grand Cherokee SRT / SRT8: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "JEEP",
+  "models": [
+   "GRAND CHEROKEE"
+  ],
+  "note": "NHTSA files the SRT8 and SRT under Grand Cherokee, so these counts are every Grand Cherokee of these years, V6 and regular V8 versions included. The supercharged Trackhawk has its own page."
+ },
+ "topics_extra": {
+  "HEMI tick / lifters": "hemi tick|lifters?|ticking|tick(ing)? noise|cam(shaft)? (failure|wipe|wiped|lobe)",
+  "Transfer case": "transfer ?case",
+  "Brakes": "brembo|brake (pads?|rotors?|squeal|wear|vibrat)",
+  "Transmission": "transmission (slip|slipping|shudder|delay|failure)|harsh shift"
+ },
+ "gens": [
+  {
+   "id": "wk",
+   "code": "WK SRT8",
+   "years": "2006–2010",
+   "y0": 2006,
+   "y1": 2010,
+   "engine": "hemi61",
+   "body": "SUV",
+   "tag": "6.1-liter HEMI V8, five-speed automatic, standard four-wheel drive with a torque-biasing transfer case.",
+   "variants": [
+    {
+     "id": "wk-srt8",
+     "name": "SRT8",
+     "years": "2006–2010",
+     "hp": {
+      "v": 425,
+      "src": [
+       "wpwk"
+      ],
+      "note": "Wikipedia's engine table; its SRT8 text says 420 hp"
+     },
+     "tq": {
+      "v": 420,
+      "src": [
+       "wpwk"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.5,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "top": {
+      "v": "170 mph",
+      "src": [
+       "wpwk"
+      ],
+      "note": "rev-limited, no governor, per Road & Track as cited on Wikipedia"
+     },
+     "trans": {
+      "v": "5-speed automatic (NAG1 / W5A580), four-wheel drive",
+      "src": [
+       "wpwk"
+      ],
+      "note": "transfer case sends 0-50% of torque to the front axle"
+     },
+     "what": "A 2008 facelift changed the looks only; the SRT8 powertrain stayed the same. Magazine run is a 2006 SRT8; Road & Track measured 4.6 s.",
+     "what_src": [
+      "wpwk",
+      "z60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wk2",
+   "code": "WK2 SRT8 / SRT",
+   "years": "2012–2021",
+   "y0": 2012,
+   "y1": 2021,
+   "engine": "392",
+   "body": "SUV",
+   "tag": "New 6.4-liter (392) HEMI V8, 470 hp. The 2014 refresh dropped the \"8\" and added the eight-speed automatic. The supercharged Trackhawk is a separate page.",
+   "variants": [
+    {
+     "id": "wk2-srt8",
+     "name": "SRT8",
+     "years": "2012–2013",
+     "star": true,
+     "hp": {
+      "v": 470,
+      "src": [
+       "s12"
+      ],
+      "note": "hp"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "s12"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.6,
+      "who": "Motor Trend",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.8,
+      "csrc": [
+       "s12"
+      ]
+     },
+     "top": {
+      "v": "160 mph",
+      "src": [
+       "s12"
+      ],
+      "note": "maker claim"
+     },
+     "trans": {
+      "v": "Automatic, four-wheel drive",
+      "src": [
+       "s12"
+      ],
+      "note": "the release gives no gear count"
+     },
+     "price": {
+      "v": "$54,470",
+      "src": [
+       "c11"
+      ],
+      "note": "2012 launch price, destination not included"
+     },
+     "what": "Launch of the 6.4. Maker claims a mid-13-second quarter mile and a 5,000 lb tow rating.",
+     "what_src": [
+      "s12"
+     ]
+    },
+    {
+     "id": "wk2-srt",
+     "name": "SRT",
+     "years": "2014–2021",
+     "hp": {
+      "v": 470,
+      "src": [
+       "wpwk2"
+      ],
+      "note": "2015 got a 5 hp bump from a reflash (Wikipedia lists 475 hp)"
+     },
+     "tq": {
+      "v": 465,
+      "src": [
+       "wpwk2"
+      ],
+      "note": "lb-ft; Wikipedia's engine table lists 470"
+     },
+     "z60": {
+      "v": 4.4,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "8-speed automatic (TorqueFlite 8), four-wheel drive",
+      "src": [
+       "wpwk2"
+      ],
+      "note": "with over 90 shift programs per Wikipedia"
+     },
+     "what": "2014 dropped the 8 from the name and moved all Grand Cherokees to the eight-speed. 2018 added new 20-inch wheels and an interior package shared with the Summit and Trackhawk. Magazine run is a 2017 SRT; Car and Driver ran 4.6 s in a 2014.",
+     "what_src": [
+      "wpwk2",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "hemi61": {
+   "name": "6.1 SRT8 HEMI",
+   "what": "6.1-liter V-8",
+   "study": "chrysler-61-hemi",
+   "page": "/engines/chrysler-61-hemi/",
+   "yt": [
+    "scy",
+    "chrysler-61-hemi"
+   ],
+   "facts": [
+    [
+     "Output",
+     "425 hp, 420 lb-ft",
+     [
+      "wpwk"
+     ]
+    ],
+    [
+     "Size",
+     "6,059 cc (370 cu in), bore 4.05 in, stroke 3.58 in",
+     [
+      "wpwk"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "No engine failure pattern found",
+     "kind": "Owner-reported",
+     "rx": "",
+     "x": "The sources checked here document no recurring 6.1 HEMI failure in the Grand Cherokee. Any recall for these model years is listed under Problems & recalls.",
+     "fix": "",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
+  },
+  "392": {
+   "name": "392 HEMI 6.4",
+   "what": "6.4-liter V-8",
+   "study": "chrysler-392",
+   "page": "/engines/chrysler-392/",
+   "yt": [
+    "scy",
+    "chrysler-392"
+   ],
+   "facts": [
+    [
+     "Output",
+     "470 hp, 465 lb-ft in the 2012 Grand Cherokee SRT8",
+     [
+      "s12"
+     ]
+    ],
+    [
+     "Size",
+     "6,417 cc (392 cu in)",
+     [
+      "wpwk2"
+     ]
+    ],
+    [
+     "Brakes",
+     "Six-piston Brembo front, four-piston Brembo rear",
+     [
+      "wpwk2"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Lifter and camshaft failure (\"HEMI tick\")",
+     "kind": "Owner-reported",
+     "rx": "hemi tick|lifters?|cam(shaft)? (failure|wipe|wiped|lobe)|ticking|tick(ing)? noise",
+     "x": "Owners report a tick from failed roller lifters that then spread metal through the oil. SlashGear ties it to the cylinder-deactivation (MDS) valvetrain and reduced oil flow to the lifters.",
+     "fix": "Replacing the lifters and camshaft fixes it; on-time oil changes with the right oil help prevent it.",
+     "src": [
+      "sg24"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "trackhawk",
+   "name": "Jeep Grand Cherokee Trackhawk"
+  },
+  {
+   "slug": "durango-srt",
+   "name": "Dodge Durango SRT"
+  },
+  {
+   "slug": "chrysler-300-srt8",
+   "name": "Chrysler 300C SRT8 / 300 SRT"
+  },
+  {
+   "slug": "bmw-x5-m",
+   "name": "BMW X5 M"
+  }
+ ],
+ "sources": {
+  "wpwk": {
+   "t": "Wikipedia: Jeep Grand Cherokee (WK)",
+   "u": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK)",
+   "k": "Wikipedia"
+  },
+  "wpwk2": {
+   "t": "Wikipedia: Jeep Grand Cherokee (WK2)",
+   "u": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK2)",
+   "k": "Wikipedia"
+  },
+  "s12": {
+   "t": "Chrysler Group: All-new 2012 Jeep Grand Cherokee SRT8, the ultimate performance SUV (PR Newswire)",
+   "u": "https://prnewswire.com/news-releases/all-new-2012-jeep-grand-cherokee-srt8-the-ultimate-performance-suv-125613543.html",
+   "k": "Jeep"
+  },
+  "c11": {
+   "t": "Cars.com: Chrysler's SRT8 lineup priced (Jul 2011)",
+   "u": "https://www.cars.com/articles/chryslers-srt8-lineup-priced-1420669044320",
+   "k": "Cars.com"
+  },
+  "z60": {
+   "t": "0-60specs.com: Jeep Grand Cherokee 0-60 runs by magazine (Car and Driver, MotorTrend, Road & Track, MotorWeek)",
+   "u": "https://www.0-60specs.com/jeep/grand-cherokee-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "sg24": {
+   "t": "SlashGear: How reliable are 6.4L HEMI engines? Here's what owners have to say (Sep 2024)",
+   "u": "https://www.slashgear.com/1656386/6-4-hemi-engine-reliability-owner-reviews",
+   "k": "outlet, summarizing owner reports"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-grand-cherokee-srt",
+ "img": "/assets/ai-perf/grand-cherokee-srt.webp?v=1"
+}

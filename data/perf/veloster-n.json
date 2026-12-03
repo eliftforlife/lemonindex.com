@@ -1,0 +1,336 @@
+{
+ "slug": "veloster-n",
+ "name": "Hyundai Veloster N",
+ "short": "Veloster N",
+ "make": "Hyundai",
+ "page": "/cars/veloster-n/",
+ "focus": "js",
+ "star": "vn21m",
+ "h1": "Hyundai Veloster N: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "HYUNDAI",
+  "models": [
+   "VELOSTER N"
+  ],
+  "note": "Counted from the complaints owners filed under Veloster N, which is kept apart from the regular Veloster in NHTSA files."
+ },
+ "topics_extra": {
+  "Fuel pump": "fuel pump|loss of (drive )?power|stall",
+  "8-speed DCT": "\\bdct\\b|dual.?clutch|transmission",
+  "Air bag software": "air ?bag"
+ },
+ "gens": [
+  {
+   "id": "js",
+   "code": "Veloster N (JS)",
+   "years": "2019–2022",
+   "y0": 2019,
+   "y1": 2022,
+   "engine": "G4KH",
+   "body": "Hatchback",
+   "tag": "A 2.0-liter turbo hot hatch, front-drive, with 250 or 275 hp, a six-speed manual and, from 2021, an eight-speed dual-clutch.",
+   "variants": [
+    {
+     "id": "vn19",
+     "name": "Veloster N (base manual)",
+     "years": "2019–2020",
+     "hp": {
+      "v": 250,
+      "src": [
+       "m19",
+       "td19"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "m19"
+      ],
+      "note": "lb-ft from 1,450 rpm"
+     },
+     "trans": {
+      "v": "6-speed manual, front-drive",
+      "src": [
+       "m19"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$27,785",
+      "src": [
+       "td19"
+      ],
+      "note": "2019, including $885 destination"
+     },
+     "what": "The 2019 launch car, the first N sold in the US.",
+     "what_src": [
+      "wv"
+     ]
+    },
+    {
+     "id": "vn19p",
+     "name": "Veloster N (Performance Package)",
+     "years": "2019–2020",
+     "hp": {
+      "v": 275,
+      "src": [
+       "m19",
+       "td19"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "m19"
+      ],
+      "note": "lb-ft from 1,450 rpm"
+     },
+     "z60": {
+      "v": 5.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual, front-drive",
+      "src": [
+       "m19"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "3,117 lb",
+      "src": [
+       "m19"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "+$2,100",
+      "src": [
+       "td19"
+      ],
+      "note": "Performance Package, 2019"
+     },
+     "what": "Adds 25 hp. Press tests of 2019 cars ran from 5.2 to 5.9 s to 60.",
+     "what_src": [
+      "td19",
+      "z60"
+     ]
+    },
+    {
+     "id": "vn21m",
+     "name": "Veloster N (manual)",
+     "years": "2021–2022",
+     "hp": {
+      "v": 275,
+      "src": [
+       "jl21"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "m19"
+      ],
+      "note": "lb-ft, 2019 spec"
+     },
+     "star": true,
+     "z60": {
+      "v": 5.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "6-speed manual, front-drive",
+      "src": [
+       "jl21"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$32,250",
+      "src": [
+       "jl21"
+      ],
+      "note": "2021 base MSRP, up from $27,600 for 2020"
+     },
+     "what": "The 275 hp Performance Package became standard for 2021. Car and Driver's time is from a 2022 car.",
+     "what_src": [
+      "jl21",
+      "z60"
+     ]
+    },
+    {
+     "id": "vn21a",
+     "name": "Veloster N (8-speed DCT)",
+     "years": "2021–2022",
+     "hp": {
+      "v": 275,
+      "src": [
+       "jl21"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 260,
+      "src": [
+       "m19"
+      ],
+      "note": "lb-ft, 2019 spec"
+     },
+     "z60": {
+      "v": 4.8,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "trans": {
+      "v": "8-speed wet dual-clutch, front-drive",
+      "src": [
+       "jl21"
+      ],
+      "note": ""
+     },
+     "price": {
+      "v": "$34,745",
+      "src": [
+       "jl21"
+      ],
+      "note": "2021, including $995 destination"
+     },
+     "what": "The dual-clutch automatic was new for 2021 and cost $1,500.",
+     "what_src": [
+      "jl21"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "G4KH": {
+   "name": "Hyundai G4KH (Theta II 2.0 turbo)",
+   "what": "2.0-liter turbo inline-4, direct injection",
+   "study": "hyundai-g4kh",
+   "page": "/engines/hyundai-g4kh/",
+   "yt": [
+    "scy",
+    "hyundai-g4kh"
+   ],
+   "facts": [
+    [
+     "Output",
+     "250 hp, or 275 hp with the Performance Package (standard from 2021); 260 lb-ft",
+     [
+      "m19",
+      "jl21"
+     ]
+    ],
+    [
+     "Gearboxes",
+     "Six-speed manual; eight-speed wet dual-clutch from 2021",
+     [
+      "jl21"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Fuel pump recall",
+     "kind": "Recall",
+     "rx": "fuel pump|loss of (drive )?power|stall(ed|s|ing)?|engine (shut|cut)",
+     "x": "The fuel pump may fail and the car can lose drive power. NHTSA recall 24V-528 covers 2019–2022 Veloster N and other N models.",
+     "fix": "Dealer updates the engine software and inspects or replaces the fuel pump assembly for free (NHTSA 24V-528).",
+     "src": [
+      "r24"
+     ]
+    },
+    {
+     "t": "Dual-clutch oil pump recall",
+     "kind": "Recall",
+     "rx": "transmission|dct|limp|loss of (drive )?power|fail.?safe",
+     "x": "On 2021–2022 cars with the eight-speed dual-clutch, a transmission oil pump fault can leave the fail-safe mode impaired and cause a complete loss of drive power.",
+     "fix": "Dealer inspects and replaces the transmission as necessary and updates its software, free (NHTSA 22V-746).",
+     "src": [
+      "r22"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "civic-type-r",
+   "name": "Honda Civic Type R"
+  },
+  {
+   "slug": "golf-r",
+   "name": "Volkswagen Golf R"
+  },
+  {
+   "slug": "focus-rs",
+   "name": "Ford Focus RS"
+  },
+  {
+   "slug": "subaru-brz",
+   "name": "Subaru BRZ"
+  }
+ ],
+ "sources": {
+  "m19": {
+   "t": "Motor1: 2019 Hyundai Veloster N review (spec box)",
+   "u": "https://www.motor1.com/reviews/348290/2019-hyundai-veloster-n-review/",
+   "k": "outlet"
+  },
+  "td19": {
+   "t": "The Drive: 2019 Hyundai Veloster N pricing announced",
+   "u": "https://www.thedrive.com/news/24918/2019-hyundai-veloster-n-pricing-announced-aimed-squarely-at-volkswagen-gti",
+   "k": "outlet"
+  },
+  "jl21": {
+   "t": "Jalopnik: Hyundai boosts Veloster N price by nearly $5,000 (2021 model)",
+   "u": "https://jalopnik.com/hyundai-boosts-veloster-n-price-by-nearly-5-000-but-it-1845429591",
+   "k": "outlet"
+  },
+  "wv": {
+   "t": "Wikipedia: Hyundai Veloster",
+   "u": "https://en.wikipedia.org/wiki/Hyundai_Veloster",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Hyundai Veloster 0-60 runs by magazine",
+   "u": "https://www.0-60specs.com/index.php/hyundai/veloster-n-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r24": {
+   "t": "NHTSA recall 24V-528: fuel pump on 2019-2022 Veloster N and other N models (2024)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=24V528",
+   "k": "Recall"
+  },
+  "r22": {
+   "t": "NHTSA recall 22V-746: transmission oil pump fail-safe on 2021-2022 Veloster N and other Hyundais",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=22V746",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-veloster-n",
+ "img": "/assets/ai-perf/veloster-n.webp?v=1"
+}

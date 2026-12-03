@@ -1,0 +1,223 @@
+{
+ "slug": "model-s-plaid",
+ "name": "Tesla Model S Plaid",
+ "short": "Model S Plaid",
+ "make": "Tesla",
+ "page": "/cars/model-s-plaid/",
+ "focus": "plaid",
+ "star": "plaid21",
+ "parent": "/cars/tesla-model-s/",
+ "h1": "Tesla Model S Plaid: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "TESLA",
+  "models": [
+   "MODEL S"
+  ],
+  "from": 2021,
+  "note": "NHTSA has no separate Plaid name. Plaid owners file under MODEL S, which also covers the Long Range and other Model S versions, so these counts include those."
+ },
+ "gens": [
+  {
+   "id": "plaid",
+   "code": "Model S (2021 update)",
+   "years": "2021–",
+   "y0": 2021,
+   "y1": 2026,
+   "engine": "trimotor",
+   "body": "Sedan",
+   "tag": "Three-motor electric sedan with 1,020 hp; the Plaid launched with the 2021 Model S update.",
+   "variants": [
+    {
+     "id": "plaid21",
+     "name": "Plaid",
+     "years": "2021–",
+     "star": true,
+     "hp": {
+      "v": 1020,
+      "src": [
+       "td",
+       "wms"
+      ],
+      "note": "peak; Tesla says about 1,000 hp is sustainable"
+     },
+     "tq": {
+      "v": 770,
+      "src": [
+       "wms"
+      ],
+      "note": "lb-ft (1,050 N·m)"
+     },
+     "z60": {
+      "v": 2.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 1.99,
+      "csrc": [
+       "td"
+      ]
+     },
+     "top": {
+      "v": "200 mph",
+      "src": [
+       "td"
+      ],
+      "note": "claimed; needs the right wheels and tires"
+     },
+     "trans": {
+      "v": "Three motors, all-wheel drive",
+      "src": [
+       "wms"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,766 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2021, as tested by Car and Driver"
+     },
+     "what": "The Plaid launched with the 2021 update, a new battery and a claimed range of 390 miles.",
+     "what_src": [
+      "td",
+      "wms"
+     ]
+    },
+    {
+     "id": "plaid26",
+     "name": "Plaid (2026 update)",
+     "years": "2026",
+     "hp": {
+      "v": 1020,
+      "src": [
+       "wms"
+      ],
+      "note": ""
+     },
+     "z60": {
+      "v": 2.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": null,
+      "csrc": []
+     },
+     "weight": {
+      "v": "4,828 lb",
+      "src": [
+       "z60"
+      ],
+      "note": "2026, 21-inch wheels"
+     },
+     "what": "In June 2025 the Plaid got an updated rear diffuser and slightly altered front fascia, which Tesla said were meant to optimize high-speed stability.",
+     "what_src": [
+      "wms"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "trimotor": {
+   "name": "Tesla tri-motor Plaid drive",
+   "what": "Three electric motors, all-wheel drive, high-voltage battery",
+   "facts": [
+    [
+     "Output",
+     "1,020 hp peak and 770 lb-ft",
+     [
+      "td",
+      "wms"
+     ]
+    ],
+    [
+     "Layout",
+     "Three permanent-magnet motors with all-wheel drive",
+     [
+      "wms"
+     ]
+    ],
+    [
+     "Battery and range",
+     "95 kWh battery; 390 miles of claimed range",
+     [
+      "wms",
+      "td"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Power steering assist recall",
+     "kind": "Recall",
+     "rx": "power steering|steering assist|(lost|loss of) steering",
+     "x": "NHTSA recall 22V-818, filed under the 2021 Model S: power steering assist may be lost on rough roads or after hitting a pothole. It is filed under all Model S, not only the Plaid.",
+     "fix": "Tesla fixes it under the recall at no charge; check your VIN at nhtsa.gov/recalls.",
+     "src": [
+      "rs"
+     ]
+    },
+    {
+     "t": "Rearview camera and screen recall",
+     "kind": "Recall",
+     "rx": "rear.?view camera|backup camera|screen (black|blank|froze|freez|reboot)|infotainment",
+     "x": "NHTSA recall 22V-296, filed under the 2021 Model S: the infotainment CPU can overheat during fast charging and stop the rearview camera image from displaying.",
+     "fix": "Tesla fixes it under the recall at no charge (NHTSA 22V-296).",
+     "src": [
+      "rs"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "lucid-air-sapphire",
+   "name": "Lucid Air Sapphire"
+  },
+  {
+   "slug": "taycan-turbo-s",
+   "name": "Porsche Taycan Turbo S"
+  },
+  {
+   "slug": "amg-e63",
+   "name": "Mercedes-AMG E63"
+  },
+  {
+   "slug": "ct5-v-blackwing",
+   "name": "Cadillac CT5-V Blackwing"
+  }
+ ],
+ "sources": {
+  "td": {
+   "t": "The Drive: 1,020 HP 2021 Tesla Model S Plaid revealed",
+   "u": "https://www.thedrive.com/news/41043/1020-hp-2021-tesla-model-s-plaid-revealed-heres-what-you-need-to-know.md",
+   "k": "outlet"
+  },
+  "wms": {
+   "t": "Wikipedia: Tesla Model S",
+   "u": "https://en.wikipedia.org/wiki/Tesla_Model_S",
+   "k": "Wikipedia (fallback)"
+  },
+  "z60": {
+   "t": "0-60specs.com: Tesla Model S 0-60 runs by magazine (Plaid runs by Car and Driver, Motor Trend, Edmunds)",
+   "u": "https://www.0-60specs.com/index.php/tesla/model-s-plaid-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "rs": {
+   "t": "NHTSA recalls for the 2021 Tesla Model S (22V-818, 22V-296 and others) (NHTSA recalls API)",
+   "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=tesla&model=model%20s&modelYear=2021",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-model-s-plaid",
+ "img": "/assets/ai-perf/model-s-plaid.webp?v=1"
+}

@@ -1,0 +1,98 @@
+{
+ "slug": "lexus-is-f",
+ "name": "Lexus IS F",
+ "short": "IS F",
+ "make": "Lexus",
+ "page": "/cars/lexus-is-f/",
+ "focus": "xe20",
+ "star": "isf",
+ "h1": "Lexus IS F: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "LEXUS",
+  "models": ["IS F"],
+  "note": "NHTSA files the IS F under its own name, so these counts are IS F complaints only (a small number, because few were built)."
+ },
+ "topics_extra": {
+  "Airbag inflator": "air ?bag|inflator|takata",
+  "Fuel leak": "fuel (leak|smell)|smell (of )?(gas|fuel)|fuel pressure sensor",
+  "Brake vibration": "brakes? (vibrat|shudder|judder|pulsat)|warped rotors?",
+  "Transmission": "transmission|shift(s|ing)? (hard|harsh|rough)|downshift"
+ },
+ "gens": [
+  {
+   "id": "xe20",
+   "code": "IS F (XE20)",
+   "years": "2008–2014",
+   "y0": 2008,
+   "y1": 2014,
+   "engine": "2UR-GSE",
+   "body": "Sedan",
+   "tag": "The first F car from Lexus: a 416 hp 5.0-liter V8 in the compact IS body, rear-drive, with an eight-speed automatic from day one.",
+   "variants": [
+    {
+     "id": "isf",
+     "name": "IS F",
+     "years": "2008–2014",
+     "star": true,
+     "hp": {"v": 416, "src": ["lx12", "lx13"], "note": "at 6,600 rpm"},
+     "tq": {"v": 371, "src": ["lx12", "lx13"], "note": "lb-ft at 5,200 rpm"},
+     "z60": {"v": 4.2, "who": "Car and Driver", "src": ["z60"], "claim": 4.6, "csrc": ["lx12"]},
+     "top": {"v": "170 mph", "src": ["wis"], "note": "electronically limited; Lexus cites 170-mph track capability"},
+     "trans": {"v": "8-speed Sport Direct Shift automatic, rear-drive", "src": ["lx12", "lx10"], "note": "Torsen rear limited-slip differential standard from 2010"},
+     "what": "2010 made the Torsen rear differential standard and added a new 19-inch wheel; 2012 added forged 19-inch BBS wheels and a red leather interior; 2013 refined the suspension tuning.",
+     "what_src": ["lx10", "lx12", "lx13"]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "2UR-GSE": {
+   "name": "Lexus 2UR-GSE",
+   "what": "5.0-liter V-8, naturally aspirated",
+   "study": "toyota-2ur-gse",
+   "page": "/engines/toyota-2ur-gse/",
+   "yt": ["scy", "toyota-2ur-gse"],
+   "facts": [
+    ["Output", "416 hp / 371 lb-ft in the IS F", ["lx12", "lx13"]],
+    ["Redline", "6,800 rpm", ["lx12", "lx13"]],
+    ["Compression", "11.8:1", ["lx12", "lx10"]],
+    ["Valvetrain", "Titanium valves on roller rocker arms; forged crankshaft and forged sintered-iron connecting rods", ["lx13"]]
+   ],
+   "issues": [
+    {
+     "t": "Fuel pressure sensor recall",
+     "kind": "Recall",
+     "rx": "fuel (leak|smell)|smell (of )?(gas|fuel)|(gas|fuel) (smell|odor)|fuel pressure sensor",
+     "x": "NHTSA recall 14V-647 covers certain 2006-2011 Lexus LS, GS and IS vehicles built in specific date ranges: leftover plating could let fuel leak where the fuel pressure sensor meets the delivery pipe. NHTSA lists it under the 2010 IS F record.",
+     "fix": "Dealer cleans and reseals the sensor mount at no charge (NHTSA 14V-647). Check your VIN at nhtsa.gov/recalls.",
+     "src": ["rapi"]
+    },
+    {
+     "t": "Passenger airbag inflator recalls",
+     "kind": "Recall",
+     "rx": "air ?bag|inflator|takata",
+     "x": "Recalls 18V-024 and 19V-005 cover passenger frontal airbag inflators on many 2009-2017 Toyota and Lexus vehicles, which can rupture after years of humidity and heat. NHTSA lists both under the IS F 2010 and 2013 records.",
+     "fix": "Dealer replaces the inflator or the airbag assembly for free. Check your VIN at nhtsa.gov/recalls.",
+     "src": ["rapi"]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {"slug": "lexus-gs-f", "name": "Lexus GS F"},
+  {"slug": "lexus-rc-f", "name": "Lexus RC F"},
+  {"slug": "bmw-m3", "name": "BMW M3"},
+  {"slug": "amg-c63", "name": "Mercedes-AMG C63"}
+ ],
+ "sources": {
+  "lx12": {"t": "Lexus USA: Lexus IS F high-performance sedan thrills from 0-60 mph in 4.6 seconds (2012 model, Aug 2011)", "u": "https://pressroom.lexus.com/2012-lexus-is-f-sedan-thrills/", "k": "Lexus"},
+  "lx13": {"t": "Lexus USA: 2013 Lexus IS F sedan, 416 hp 5.0-L V8 (Aug 2012)", "u": "https://pressroom.lexus.com/2013-lexus-is-f-sedan-aug12/", "k": "Lexus"},
+  "lx10": {"t": "Lexus USA: 2010 IS F, Torsen limited-slip differential, iPod/USB connectivity new for 2010", "u": "https://pressroom.lexus.com/?p=54792", "k": "Lexus"},
+  "z60": {"t": "0-60specs.com: Lexus IS F 0-60 runs by magazine (Car and Driver, MotorTrend)", "u": "https://www.0-60specs.com/index.php/lexus/is-f-0-60-times", "k": "magazine tests, aggregated"},
+  "rapi": {"t": "NHTSA recalls by vehicle: Lexus IS F (2010 and 2013 records)", "u": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=lexus&model=is%20f&modelYear=2010", "k": "NHTSA"},
+  "wis": {"t": "Wikipedia: Lexus IS (XE20)", "u": "https://en.wikipedia.org/wiki/Lexus_IS", "k": "Wikipedia (fallback)"},
+  "nhtsa": {"t": "NHTSA owner complaints and recalls", "u": "https://www.nhtsa.gov/recalls", "k": "NHTSA"}
+ },
+ "yt_study": "car-lexus-is-f",
+ "img": "/assets/ai-perf/lexus-is-f.webp?v=1"
+}

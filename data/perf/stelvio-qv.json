@@ -1,0 +1,202 @@
+{
+ "slug": "stelvio-qv",
+ "name": "Alfa Romeo Stelvio Quadrifoglio",
+ "short": "Stelvio QV",
+ "make": "Alfa Romeo",
+ "page": "/cars/stelvio-qv/",
+ "focus": "qv",
+ "star": "qv-505",
+ "h1": "Alfa Romeo Stelvio Quadrifoglio: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "ALFA ROMEO",
+  "models": [
+   "STELVIO"
+  ],
+  "note": "NHTSA has no separate Quadrifoglio name in its complaint files. Owners file under Stelvio, which also covers the 2.0-liter turbo four versions, so these counts include those."
+ },
+ "topics_extra": {
+  "Coolant hose / overheating": "coolant|overheat",
+  "Fuel pump": "fuel pump|fuel (delivery|module)|loss of (fuel|power)|stall",
+  "Infotainment": "infotainment|screen (freez|black|reboot)|apple carplay|android auto",
+  "Brakes": "brakes? (vibrat|shudder|squeal|noise|fail)"
+ },
+ "gens": [
+  {
+   "id": "qv",
+   "code": "Stelvio Quadrifoglio",
+   "years": "2018–2025",
+   "y0": 2018,
+   "y1": 2025,
+   "engine": "690T",
+   "body": "SUV",
+   "tag": "A 505 hp twin-turbo V6 SUV with an 8-speed automatic and Q4 all-wheel drive. The 2.9 was developed for Alfa Romeo by Ferrari.",
+   "variants": [
+    {
+     "id": "qv-505",
+     "name": "Stelvio Quadrifoglio",
+     "years": "2018–2025",
+     "star": true,
+     "hp": {
+      "v": 505,
+      "src": [
+       "wst"
+      ],
+      "note": "North America"
+     },
+     "tq": {
+      "v": 443,
+      "src": [
+       "wst"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 3.3,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 3.6,
+      "csrc": [
+       "wst"
+      ]
+     },
+     "top": {
+      "v": "177 mph",
+      "src": [
+       "wst"
+      ],
+      "note": "North America"
+     },
+     "trans": {
+      "v": "8-speed automatic (ZF 8HP75), Q4 all-wheel drive",
+      "src": [
+       "wst"
+      ],
+      "note": ""
+     },
+     "weight": {
+      "v": "4,309 lb",
+      "src": [
+       "wst"
+      ],
+      "note": "curb weight as listed by Wikipedia"
+     },
+     "what": "Car and Driver ran 3.3 s in a 2018 and a 2020 (3.4 s in another 2018); Motor Trend ran 3.3 s (2018) and 3.5 s (2020). Wikipedia lists 3.6 s as the North American figure. The 2024 refresh brought special editions in the US.",
+     "what_src": [
+      "wst",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "690T": {
+   "name": "Alfa Romeo 690T",
+   "what": "2.9-liter V6, twin-turbo",
+   "study": "alfa-690t",
+   "page": "/engines/alfa-690t/",
+   "yt": [
+    "scy",
+    "alfa-690t"
+   ],
+   "facts": [
+    [
+     "Output",
+     "505 hp, 443 lb-ft (North America)",
+     [
+      "wst"
+     ]
+    ],
+    [
+     "Size",
+     "2.9 L twin-turbo V6, developed for Alfa Romeo by Ferrari",
+     [
+      "wst"
+     ]
+    ],
+    [
+     "Gearbox",
+     "8-speed ZF 8HP75 automatic",
+     [
+      "wst"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Coolant hose recall",
+     "kind": "Recall",
+     "rx": "coolant|overheat|stall",
+     "x": "NHTSA recall 18V-635 (Sep 2018): the coolant hose on 2018–2019 Stelvio Quadrifoglios may leak, which can cause overheating and stalling.",
+     "fix": "Dealer replaces the coolant hose for free (NHTSA 18V-635).",
+     "src": [
+      "r635"
+     ]
+    },
+    {
+     "t": "Fuel pump recall",
+     "kind": "Recall",
+     "rx": "fuel pump|fuel (delivery|module)|loss of (fuel|power)|stall(ed|s|ing)?",
+     "x": "NHTSA recall 25V-586 (Sep 2025): the fuel pump on 2018–2019 Stelvios (and 2017–2019 Giulias) may fail, which cuts fuel flow and drive power. It covers 2.0 and 2.9 versions.",
+     "fix": "Dealer replaces the fuel delivery module for free (NHTSA 25V-586). The final remedy was expected around July 2026.",
+     "src": [
+      "r586"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "giulia-qv",
+   "name": "Alfa Romeo Giulia Quadrifoglio"
+  },
+  {
+   "slug": "bmw-x3-m",
+   "name": "BMW X3 M / X4 M"
+  },
+  {
+   "slug": "macan-gts-turbo",
+   "name": "Porsche Macan GTS / Turbo"
+  },
+  {
+   "slug": "f-pace-svr",
+   "name": "Jaguar F-Pace SVR"
+  },
+  {
+   "slug": "amg-gle63",
+   "name": "Mercedes-AMG GLE63"
+  }
+ ],
+ "sources": {
+  "wst": {
+   "t": "Wikipedia: Alfa Romeo Stelvio",
+   "u": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+   "k": "Wikipedia"
+  },
+  "z60": {
+   "t": "0-60specs.com: Alfa Romeo Stelvio 0-60 runs by magazine (Car and Driver, MotorTrend)",
+   "u": "https://www.0-60specs.com/index.php/alfa-romeo/stelvio-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "r635": {
+   "t": "NHTSA recall 18V-635: coolant hose, 2018–2019 Stelvio Quadrifoglio (Sep 2018)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=18V635",
+   "k": "Recall"
+  },
+  "r586": {
+   "t": "NHTSA recall 25V-586: fuel pump, 2017–2019 Giulia and 2018–2019 Stelvio (Sep 2025)",
+   "u": "https://www.nhtsa.gov/recalls?nhtsaId=25V586",
+   "k": "Recall"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-stelvio-qv",
+ "img": "/assets/ai-perf/stelvio-qv.webp?v=1"
+}

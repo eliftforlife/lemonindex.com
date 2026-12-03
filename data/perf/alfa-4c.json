@@ -1,0 +1,229 @@
+{
+ "slug": "alfa-4c",
+ "name": "Alfa Romeo 4C",
+ "short": "4C",
+ "make": "Alfa Romeo",
+ "page": "/cars/alfa-4c/",
+ "focus": "4c",
+ "star": "4c-coupe",
+ "h1": "Alfa Romeo 4C: performance, engines and what owners say",
+ "nhtsa": {
+  "make": "ALFA ROMEO",
+  "models": [
+   "4C"
+  ],
+  "note": "NHTSA has its own 4C name. Very few owners filed complaints, so the counts are tiny."
+ },
+ "gens": [
+  {
+   "id": "4c",
+   "code": "4C",
+   "years": "2015–2020",
+   "y0": 2015,
+   "y1": 2020,
+   "engine": "1750TBi",
+   "body": "Coupe, then Spider",
+   "tag": "A carbon-fiber-tub mid-engine two-seater with a 1.75-liter turbo four and a dual-clutch automatic. The coupe left North America after 2018; the Spider was sold through 2020.",
+   "variants": [
+    {
+     "id": "4c-coupe",
+     "name": "4C Coupe",
+     "years": "2015–2018",
+     "star": true,
+     "hp": {
+      "v": 237,
+      "src": [
+       "w4c"
+      ],
+      "note": "at 6,000 rpm"
+     },
+     "tq": {
+      "v": 258,
+      "src": [
+       "w4c"
+      ],
+      "note": "lb-ft at 2,100–3,750 rpm"
+     },
+     "z60": {
+      "v": 4.1,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.1,
+      "csrc": [
+       "mi19"
+      ]
+     },
+     "top": {
+      "v": "160 mph",
+      "src": [
+       "mi19"
+      ],
+      "note": "Alfa Romeo’s claim"
+     },
+     "trans": {
+      "v": "6-speed Alfa TCT dual dry-clutch automatic, rear-drive",
+      "src": [
+       "w4c"
+      ],
+      "note": "paddle shifters"
+     },
+     "weight": {
+      "v": "2,464 lb",
+      "src": [
+       "w4c"
+      ],
+      "note": "US coupe curb weight as listed by Wikipedia (1,118 kg)"
+     },
+     "what": "The US car carries about 220 lb of extra bracing and aluminum inserts to meet crash rules. Alfa’s 4.1 s claim is from its 2019 release for the Spider. Car and Driver also ran 4.3 s; Motor Trend ran 4.1 s, 4.3 s and 4.6 s.",
+     "what_src": [
+      "w4c",
+      "mi19",
+      "z60"
+     ]
+    },
+    {
+     "id": "4c-spider",
+     "name": "4C Spider",
+     "years": "2019–2020",
+     "hp": {
+      "v": 237,
+      "src": [
+       "mi19"
+      ],
+      "note": ""
+     },
+     "tq": {
+      "v": 258,
+      "src": [
+       "mi19"
+      ],
+      "note": "lb-ft"
+     },
+     "z60": {
+      "v": 4.2,
+      "who": "Car and Driver",
+      "src": [
+       "z60"
+      ],
+      "claim": 4.1,
+      "csrc": [
+       "mi19"
+      ]
+     },
+     "top": {
+      "v": "160 mph",
+      "src": [
+       "mi19"
+      ],
+      "note": ""
+     },
+     "trans": {
+      "v": "6-speed Alfa TCT dual dry-clutch automatic, rear-drive",
+      "src": [
+       "w4c"
+      ],
+      "note": ""
+     },
+     "what": "For 2019 the Spider was the only 4C left in the US, with a standard backup camera, cruise control and rear park sensors. The Car and Driver run is from a 2015 Spider.",
+     "what_src": [
+      "mi19",
+      "z60"
+     ]
+    }
+   ]
+  }
+ ],
+ "engines": {
+  "1750TBi": {
+   "name": "Alfa Romeo 1750 TBi",
+   "what": "1.75-liter inline-4, turbocharged",
+   "facts": [
+    [
+     "Output",
+     "237 hp at 6,000 rpm, 258 lb-ft at 2,100–3,750 rpm",
+     [
+      "w4c",
+      "mi19"
+     ]
+    ],
+    [
+     "Size",
+     "1,742 cc, all-aluminum, direct injection",
+     [
+      "w4c"
+     ]
+    ],
+    [
+     "Gearbox",
+     "6-speed TCT dual dry-clutch automatic, Race mode on the 4C",
+     [
+      "w4c"
+     ]
+    ],
+    [
+     "Tub",
+     "Carbon-fiber monocoque weighing 65 kg (143 lb)",
+     [
+      "w4c"
+     ]
+    ]
+   ],
+   "issues": [
+    {
+     "t": "Too few complaints to judge",
+     "kind": "NHTSA",
+     "rx": "",
+     "x": "NHTSA’s complaint files hold a single 4C complaint (model year 2017), too few to show a pattern. This page lists no engine recall; check a VIN at nhtsa.gov/recalls.",
+     "fix": "",
+     "src": [
+      "nhtsa"
+     ]
+    }
+   ]
+  }
+ },
+ "compare": [
+  {
+   "slug": "cayman-gt4",
+   "name": "Porsche Cayman GT4"
+  },
+  {
+   "slug": "lotus-elise-exige",
+   "name": "Lotus Elise / Exige"
+  },
+  {
+   "slug": "giulia-qv",
+   "name": "Alfa Romeo Giulia Quadrifoglio"
+  },
+  {
+   "slug": "mx-5-miata",
+   "name": "Mazda MX-5 Miata"
+  }
+ ],
+ "sources": {
+  "w4c": {
+   "t": "Wikipedia: Alfa Romeo 4C",
+   "u": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
+   "k": "Wikipedia"
+  },
+  "mi19": {
+   "t": "Mopar Insiders: 2019 Alfa Romeo 4C Spider information released (coupe is gone)",
+   "u": "https://moparinsiders.com/community/threads/2019-alfa-romeo-4c-spider-information-released.433/latest",
+   "k": "outlet"
+  },
+  "z60": {
+   "t": "0-60specs.com: Alfa Romeo 4C 0-60 runs by magazine (Car and Driver, MotorTrend)",
+   "u": "https://www.0-60specs.com/index.php/alfa-romeo/4c-0-60-times",
+   "k": "magazine tests, aggregated"
+  },
+  "nhtsa": {
+   "t": "NHTSA owner complaints and recalls",
+   "u": "https://www.nhtsa.gov/recalls",
+   "k": "NHTSA"
+  }
+ },
+ "yt_study": "car-alfa-4c",
+ "img": "/assets/ai-perf/alfa-4c.webp?v=1"
+}
