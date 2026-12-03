@@ -305,6 +305,10 @@ function fillFlag(f, c) {
   const why = keys.every(k => slot[k] != null) ? f.why.replace(/\{(\w+)\}/g, (m, k) => String(slot[k])) : (f.why0 || f.why.replace(/\{\w+\}/g, ''));
   return { id: f.id, title: f.title, why, ask: f.ask };
 }
+// a quote that reports finished work (English or Spanish) and says nothing about a problem now
+const DONE_RE = /(\bse le (cambi|hizo|hicieron|puso|pusieron|reemplaz|arregl)|\ble (cambiaron|hicieron|pusieron)|\b(cambiad[oa]s?|nuev[oa]s?|reci[eé]n|reemplazad[oa]s?|arreglad[oa]s?|replaced|new|brand new|recently|was (done|fixed|replaced|changed)|were (done|fixed|replaced|changed)|has (new|been)|just (did|done|had|got|replaced|put))\b)/i;
+const NEED_RE = /\b(needs?|necesita|necesitan|falla|fallando|no (funciona|sirve|prende|enciende|jala)|hay que|leak(s|ing)?|gotea|tira (aceite|agua)|broken|rot[oa]s?|not working|doesn'?t work|bad|issue|problem|problema|check engine|luz de|da (problema|falla)|ruido|noise|grind(s|ing)?|slips?|patina)\b/i;
+export const doneNotNeeded = q => !!q && DONE_RE.test(q) && !NEED_RE.test(q);
 // raw = lc-ai's checked ids; ctx = our facts for this check. Returns the result the page shows (all text ours, quotes labeled), the
 // repairs for fixesFrom, warnings, and the note (never shown; store_lib keeps it in lc_notes).
 export function buildResult(raw, ctx) {
@@ -322,7 +326,9 @@ export function buildResult(raw, ctx) {
   }
   const quoteOf = id => { const i = /^q([1-4])$/.exec(id || ''); return i ? quotes[Number(i[1]) - 1] || null : null; };
   // each quote labels one repair at most (the first that points to it): a quote the model reused can't sit under the wrong job
-  const usedQ = new Set(), fixes = (raw.repairs || []).map(f => { const id = f.quote_id, q = usedQ.has(id) ? null : quoteOf(id); if (q) usedQ.add(id); return { job: f.job, what: q || '' }; });
+  // 12-02 r8 backstop: a quote that says the work was DONE ("se le cambiaron las brakes", "new tires") is never a repair the car needs
+  const usedQ = new Set(), fixes = (raw.repairs || []).map(f => { const id = f.quote_id, q = usedQ.has(id) ? null : quoteOf(id); if (q) usedQ.add(id); return { job: f.job, what: q || '' }; })
+    .filter(f => !doneNotNeeded(f.what));
   const c = { pc, yd, upkeep, fixes, nums, read, year: read.year, price: nums.price };
   // flags: the AI's picks that our facts allow, plus the ones code always raises
   const picked = new Map();
@@ -608,9 +614,13 @@ export function offerFor(pc, price, fixes, upkeep) {
   if (price == null) { kind = 'no-price'; open = r50(lo); walk = r50(hi); }
   else if (price > hi) { kind = 'over'; open = r50(lo); walk = r50(hi); }
   else if (price >= lo) { kind = 'inside'; open = r50(lo); walk = price; }
-  else { kind = 'under'; open = r50(price - offAd); walk = price; if (open < price * 0.25) open = r50(price * 0.25); }
-  if (open > walk) open = walk;
-  return { kind, open, walk, asis: [r50(lo), r50(hi)], off, off_ad: offAd, off_maint: offMaint, steps };
+  // 12-02 r8: already under what it's worth as-is. Don't push a lowball: only the repairs the ad says it needs come off; with none,
+  // there's no counter-offer at all (the page says "already priced low, find out why"). far = more than 30% under our private range.
+  else if (offAd > 0) { kind = 'under'; open = r50(price - offAd); walk = price; if (open < price * 0.25) open = r50(price * 0.25); }
+  else { kind = 'low'; open = null; walk = price; }
+  if (open != null && open > walk) open = walk;
+  const gap = price != null && price < pl ? pl - price : 0, far = price != null && price < pl * 0.7;
+  return { kind, open, walk, asis: [r50(lo), r50(hi)], off, off_ad: offAd, off_maint: offMaint, steps, gap, far: far || undefined };
 }
 // what the page pre-fills from pasted text: no paid call (POST /lc/read)
 export async function readAd(env, text) {

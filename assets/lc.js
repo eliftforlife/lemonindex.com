@@ -241,7 +241,8 @@
   }
 
   // ---------------------------------------------------------------- the result: one answer at the top, everything else one tap away
-  function verdictOf(pc, r) {             // the chip: from our price check (code), never the AI
+  function verdictOf(pc, r, ls) {         // the chip: from our price check (code), never the AI
+    if ((pc.verdict === 'far-below' || pc.verdict === 'below') && ls && ls.score < 45) return ['mid', 'Cheap, but a risky year'];
     var v = pc.verdict;
     if (v === 'far-below' || v === 'below') return ['good', 'Good deal if it checks out'];
     if (v === 'fair-private') return ['good', 'Fair price'];
@@ -259,8 +260,8 @@
     if (p <= dh) return 'In our dealer range, above private-seller prices';
     return $(p - dh) + ' over our highest dealer price';
   }
-  function moneyBlock(r, pc) {
-    var v = verdictOf(pc, r), p = r.price;
+  function moneyBlock(r, pc, ls) {
+    var v = verdictOf(pc, r, ls), p = r.price;
     var h = '<span class="chip big ' + v[0] + '">' + v[1] + '</span>' + (p != null ? '<p class="ask num">' + $(p) + '<small>asking</small></p>' : '');
     if (!pc.private_party) return '<div class="cd money">' + h + '</div>';
     var pl = pc.private_party[0], ph = pc.private_party[1], dl = pc.dealer[0], dh = pc.dealer[1];
@@ -275,41 +276,50 @@
       '. AI estimates for average condition, clean title, automatic. Not listings or an appraisal.</p></details>';
     return '<div class="cd money">' + h + '</div>';
   }
-  var OFFER_SAY = {over: 'Priced above what it’s worth with these costs.', inside: 'Start at what it’s worth as-is.', under: 'Start with the listing’s repairs taken off.', 'no-price': 'Our numbers for this car as-is.'};
-  function offerBlock(o) {
-    if (!o) return '';
+  // 12-02 r8: the offer. Already under what it's worth: no lowball (only the ad's own repairs come off); with none, no counter at all.
+  function offerParts(o, ls, car) {
+    if (!o) return null;
     var steps = (o.steps || []).map(function (s) {
       if (s.k === 'range') return '<li><span>Our private-seller price at ' + esc(s.band) + '</span><b class="num">' + rng(s.lo, s.hi) + '</b></li>';
-      if (s.k === 'fix') return '<li><span>' + esc(s.name || 'Listed repair') + ' <small>(listed)</small></span><b class="num neg">−' + $(s.amt) + '</b></li>';
+      if (s.k === 'fix') return '<li><span>' + esc(s.name || 'Listed repair') + ' <small>(the ad says it needs it)</small></span><b class="num neg">−' + $(s.amt) + '</b></li>';
       if (s.k === 'fix-unpriced') return '<li class="dim"><span>' + esc(s.name || 'Other repair') + ' <small>(no estimate)</small></span><b class="num">–</b></li>';
       if (s.k === 'maint') return '<li><span>' + esc(s.name) + ' <small>(due at ' + K(s.at) + ')</small></span><b class="num neg">−' + $(s.amt) + '</b></li>';
       if (s.k === 'asis') return '<li class="tot"><span>Worth as-is</span><b class="num">' + rng(s.lo, s.hi) + '</b></li>';
       return '';
     }).join('');
-    var under = o.kind === 'under' && o.off_ad ? '<li class="tot"><span>Asking minus the listed repairs</span><b class="num">' + $(o.open) + '</b></li>' : '';
+    var under = o.kind === 'under' ? '<li class="tot"><span>Asking minus the repairs the ad lists</span><b class="num">' + $(o.open) + '</b></li>' : '';
     var how = '<details class="info"><summary>How we got these numbers</summary><ul class="math">' + steps + under + '</ul><p>Repair costs: the middle of our estimate (AI estimate, not a quote). Got receipts for the maintenance? Add it back.</p></details>';
-    if (o.kind === 'project') return '<div class="cd offer"><p class="lab">What to offer</p><p class="one">The repairs cost about what the car is worth. Only as a project.</p>' + how + '</div>';
-    return '<div class="cd offer tipbox"><p class="lab">What to offer</p><div class="two"><div><span>Open at ' + tip('Your first offer. Start here and let the seller come up.') + '</span><b class="num">' + $(o.open) + '</b></div>' +
-      '<div><span>Walk away above ' + tip('The most to pay. Above this, the repairs and overdue maintenance cost more than the price saves.') + '</span><b class="num">' + $(o.walk) + '</b></div></div>' +
-      '<p class="one">' + esc(o.kind === 'under' && !o.off_ad ? 'Already under what it’s worth as-is.' : OFFER_SAY[o.kind] || '') + '</p>' + how + '</div>';
+    var two = function (a, b) { return '<div class="two"><div><span>Start at ' + tip('Your first offer. Let the seller come up from here.') + '</span><b class="num">' + $(a) + '</b></div>' +
+      '<div><span>Pay up to ' + tip('The most this car is worth to you with these costs. Above it, walk away.') + '</span><b class="num">' + $(b) + '</b></div></div>'; };
+    if (o.kind === 'project') return {val: 'Project', sub: 'Repairs ≈ its value', tone: 'bad', html: '<p class="one">The repairs cost about what the car is worth. Only buy it as a project.</p>' + how};
+    if (o.kind === 'low') {
+      var why = o.far ? 'That’s a lot lower than normal, and a price this low usually has a reason. Ask why it’s so cheap, check the title and get an inspection before you pay.'
+        : 'No need to haggle hard. Get an inspection first; if it checks out, the asking price is fair.';
+      // a low price on a low-scoring year: say why these are cheap (our score, not a guess about this car)
+      if (ls && ls.score < 45) why += ' The ' + esc(car) + ' also scores ' + esc(Number(ls.score)) + ' on our Lemon Score, so cheap ones are common: they cost a lot to keep running. Budget for repairs.';
+      return {val: 'Asking', sub: $(o.gap) + ' under our range', tone: o.far ? 'mid' : 'good',
+        html: '<div class="lowbox"><b>Already priced low</b><p>The asking price is ' + $(o.gap) + ' under our lowest private-seller price. ' + why + '</p></div>' + how};
+    }
+    var say = {over: 'Priced above what it’s worth with these costs.', inside: 'Start at what it’s worth as-is.', under: 'Already under our range, so only the repairs the ad says it needs come off.', 'no-price': 'Our numbers for this car as-is.'}[o.kind] || '';
+    return {val: $(o.open), sub: 'Up to ' + $(o.walk), tone: 'good', html: two(o.open, o.walk) + '<p class="one">' + esc(say) + '</p>' + how};
   }
   // compact rows: name + small tag on the left, cost on the right; the detail line is muted
   function row(name, sub, tag, c, diy) {
     return '<li><div><b>' + esc(name) + '</b>' + (tag ? '<em class="doc">' + tag + '</em>' : '') + (sub ? '<small>' + sub + '</small>' : '') + '</div>' +
       '<span class="rc">' + (c ? '<b class="num">' + rng(c.lo, c.hi) + '</b>' : '<small>No estimate</small>') + (diy ? '<a href="' + esc(diy) + '">DIY</a>' : '') + '</span></li>';
   }
+  function sum(list) { var lo = 0, hi = 0, n = 0, none = 0; list.forEach(function (x) { if (x.cost) { lo += num(x.cost.lo); hi += num(x.cost.hi); n++; } else none++; }); return {lo: lo, hi: hi, n: n, none: none}; }
   function totalRow(label, list) {
-    var lo = 0, hi = 0, n = 0, none = 0;
-    list.forEach(function (x) { if (x.cost) { lo += num(x.cost.lo); hi += num(x.cost.hi); n++; } else none++; });
-    if (!n) return '';
-    return '<li class="tot"><div><b>' + label + '</b>' + (none ? '<small>+ ' + none + ' with no estimate</small>' : '') + '</div><span class="rc"><b class="num">' + rng(lo, hi) + '</b></span></li>';
+    var t = sum(list);
+    if (!t.n) return '';
+    return '<li class="tot"><div><b>' + label + '</b>' + (t.none ? '<small>+ ' + t.none + ' with no estimate</small>' : '') + '</div><span class="rc"><b class="num">' + rng(t.lo, t.hi) + '</b></span></li>';
   }
-  function upkeepBlock(u, miles) {
-    if (!u || !((u.done || []).length || (u.soon || []).length || u.minder)) return '';
+  function upkeepParts(u, miles) {
+    if (!u || !((u.done || []).length || (u.soon || []).length || u.minder)) return null;
     var done = u.done || [], soon = u.soon || [], h = '';
     // Honda/Acura oil-life minder: no fixed miles in the manual, so one plain row (never a made-up interval), then any fixed-mile jobs
     if (u.minder) h += '<ul class="items mt"><li><div><b>Follows the car’s oil-life minder</b><small>Ask for the service records</small></div><span class="rc"></span></li></ul>';
-    if (done.length) h += '<ul class="items mt">' + done.map(function (m) { return row(m.name, 'Due at ' + K(m.last), 'Need receipt', m.cost, m.diy); }).join('') + totalRow('If none of this was done', done) + '</ul>';
+    if (done.length) h += '<p class="grp">Should already be done: buy only with receipts</p><ul class="items mt">' + done.map(function (m) { return row(m.name, 'Due at ' + K(m.last), 'Need receipt', m.cost, m.diy); }).join('') + totalRow('If none of this was done', done) + '</ul>';
     if (soon.length) h += '<p class="grp">Coming up</p><ul class="items mt">' + soon.map(function (m) { return row(m.name, m.watch ? esc(m.why) : 'Due at ' + K(m.next), '', m.cost, m.diy); }).join('') + '</ul>';
     if (u.need_engine) h += '<p class="note">Add the trim or engine to see the engine’s jobs.</p>';
     var srcs = [], seen = {};
@@ -319,77 +329,102 @@
       (u.from_year ? ' (the ' + esc(u.from_year) + ' schedule, same generation)' : '') + ': ' +
       srcs.map(function (s) { return /^https:\/\//.test(s.url) ? '<a href="' + esc(s.url) + '" rel="nofollow noopener" target="_blank">' + esc(s.title) + '</a>' : esc(s.title); }).join(', ') +
       '. Costs: AI estimate, not a quote (labor hours × $140/h + parts).</p></details>';
-    return sec('Due at ' + K(miles) + ' miles', done.length || null, h, true);
+    var t = sum(done);
+    return {title: 'Maintenance at ' + K(miles) + ' miles', val: t.n ? rng(t.lo, t.hi) : done.length ? done.length + ' due' : u.minder && !soon.length ? 'Records' : soon.length + ' soon',
+      sub: done.length ? done.length + ' job' + (done.length === 1 ? '' : 's') + ' need receipts' : soon.length ? 'Nothing overdue' : 'Oil-life minder', tone: done.length ? 'mid' : 'good', html: h};
   }
-  function fixesBlock(fx) {
+  function fixesParts(fx) {
     var list = (fx || []).filter(function (f) { return f.what || f.name || f.job; });
-    if (!list.length) return '';
+    if (!list.length) return null;
     // the job name is ours; the ad's own words (an exact quote the server checked) only as a labeled line
-    return sec('Repairs the listing mentions', list.length, '<ul class="items mt">' + list.map(function (f) {
-      return row(f.name || 'Other repair', f.what ? 'The listing says: “' + esc(f.what) + '”' : '', '', f.cost, f.diy);
-    }).join('') + totalRow('To fix all of it', list) + '</ul>', true);
-  }
-  function sec(title, count, inner, open) {
-    return '<details class="sec"' + (open ? ' open' : '') + '><summary>' + esc(title) + '<span class="c">' + (count != null ? esc(count) : '') + '</span>' + '</summary><div class="in">' + inner + '</div></details>';
+    var t = sum(list);
+    return {val: t.n ? rng(t.lo, t.hi) : list.length, sub: list.length + ' the ad says it needs', tone: 'bad',
+      html: '<ul class="items mt">' + list.map(function (f) { return row(f.name || 'Other repair', f.what ? 'The listing says: “' + esc(f.what) + '”' : '', '', f.cost, f.diy); }).join('') + totalRow('To fix all of it', list) + '</ul>'};
   }
   function recallLead(F) {
     var by = {}, n = num(F.recall_count);
     (F.recalls || []).forEach(function (x) { var k = String(x.part || '').split(/[,&]/)[0].trim().replace(/bags$/, 'bag'); by[k] = (by[k] || 0) + 1; });
     var top = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; })[0];
-    if (!n) return 'No recalls for this model year';
-    return top && by[top] > 1 ? by[top] + ' ' + top + ' recalls: check the VIN' : n + ' recall' + (n === 1 ? '' : 's') + ': check the VIN';
+    if (!n) return 'None for this year';
+    return top && by[top] > 1 ? by[top] + ' for the ' + top : 'Check the VIN';
   }
   function result(j, shared) {
     // 12-02 security fix: a shared page shows only code-computed fields, never AI text (the server doesn't store it either)
     var r = j.read || {}, R = shared ? {} : (j.result || {}), F = j.facts || {}, pc = j.price_check || {}, W = j.warnings || [];
-    var h = '<p class="read"><b>' + esc((r.year || '') + ' ' + (r.car || '')) + '</b>' + (r.engine ? ' · ' + esc(shortEng(r.engine)) : '') + (r.miles != null ? ' · ' + mi(r.miles) : '') + '</p>';
+    // ---- the summary: car, warnings, price, then one tile per topic (each opens its own page)
+    var top = '<p class="read"><b>' + esc((r.year || '') + ' ' + (r.car || '')) + '</b>' + (r.engine ? ' · ' + esc(shortEng(r.engine)) : '') + (r.miles != null ? ' · ' + mi(r.miles) : '') + '</p>';
     var line = function (t, more) { return '<p class="wl"><span class="bang">!</span><span>' + t + '</span></p>' + (more || ''); };
-    if (W.indexOf('other_cars') >= 0) h += line('Your screenshots show more than one car. We checked the ' + esc((r.year || '') + ' ' + (r.car || '')) + ' only. Each car is its own check.',
+    if (W.indexOf('other_cars') >= 0) top += line('Your screenshots show more than one car. We checked the ' + esc((r.year || '') + ' ' + (r.car || '')) + ' only. Each car is its own check.',
       shared ? '' : '<button class="btn ghost sm" id="other" type="button">Check the other car</button>');
-    if (W.indexOf('mismatch') >= 0) h += line('The listing looks like a different car than the one picked. Check the year and model.');
-    if (W.indexOf('instructions') >= 0) h += line('This listing has text aimed at AI tools. We ignored it.');
-    if (W.indexOf('links') >= 0) h += line('This listing points buyers to its own website or contact details. Don’t use them.');
-    h += moneyBlock(r, pc) + offerBlock(j.offer);
-    h += upkeepBlock(j.upkeep, r.miles) + fixesBlock(j.fixes);
-    var why = (F.lemon_score ? '<div class="ls"><span>Lemon Score</span><b class="num">' + esc(F.lemon_score.score) + '</b><span class="chip ' + (F.lemon_score.score >= 56 ? 'good' : F.lemon_score.score >= 45 ? 'mid' : 'bad') + '">' + esc(F.lemon_score.band) + '</span></div>' : '') +
-      // 12-02 structural switch: every line here is written by our code from the flag bank and our facts (the AI only picks ids)
-      ((R.why || []).length ? '<p class="say">' + esc(R.why[0]) + '</p>' + (R.why.length > 1 ? '<ul class="whyl">' + R.why.slice(1).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') : '');
-    if (shared) h += why;                                   // the Lemon Score only
-    else h += sec('Why', null, why, false);
+    if (W.indexOf('mismatch') >= 0) top += line('The listing looks like a different car than the one picked. Check the year and model.');
+    if (W.indexOf('instructions') >= 0) top += line('This listing has text aimed at AI tools. We ignored it.');
+    if (W.indexOf('links') >= 0) top += line('This listing points buyers to its own website or contact details. Don’t use them.');
+    top += moneyBlock(r, pc, F.lemon_score);
+    var T = [], add = function (id, label, p) { if (p) T.push({id: id, label: label, title: p.title || label, val: p.val, sub: p.sub, tone: p.tone || '', html: p.html}); };
+    add('offer', 'What to offer', offerParts(j.offer, F.lemon_score, (r.year || '') + ' ' + (r.car || '')));
+    add('fix', 'Repairs it needs', fixesParts(j.fixes));
+    add('due', 'Maintenance', upkeepParts(j.upkeep, r.miles));
     // the ad's own words appear only inside a labeled quote box, as escaped text
     var quote = function (q) { return q ? '<div class="lq"><small>The listing says</small><p>“' + esc(q) + '”</p></div>' : ''; };
-    if ((R.flags || []).length) h += sec('Red flags', R.flags.length, '<ul class="items flag">' + R.flags.map(function (p) {
-      return '<li><b>' + esc(p.title) + '</b><span>' + esc(p.why) + '</span>' + (p.ask ? '<span class="ask">' + esc(p.ask) + '</span>' : '') + quote(p.quote) + '</li>'; }).join('') + '</ul>', false);
-    if ((R.questions || []).length) h += sec('Ask the seller', R.questions.length, '<ol class="qs">' + R.questions.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>', false);
+    if ((R.flags || []).length) add('flags', 'Red flags', {val: R.flags.length, sub: R.flags[0].title, tone: 'bad', html: '<ul class="items flag">' + R.flags.map(function (p) {
+      return '<li><b>' + esc(p.title) + '</b><span>' + esc(p.why) + '</span>' + (p.ask ? '<span class="ask">' + esc(p.ask) + '</span>' : '') + quote(p.quote) + '</li>'; }).join('') + '</ul>'});
+    if ((R.questions || []).length) add('ask', 'Ask the seller', {val: R.questions.length, sub: 'questions', html: '<ol class="qs">' + R.questions.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>'});
     var rl = (F.recalls || []).map(function (x) { return '<li><b>' + esc(cap1(x.part)) + '</b><span>' + esc(x.year_issued) + ' · NHTSA ' + esc(x.id) + '</span></li>'; }).join('');
-    h += '<details class="sec"><summary><span class="rl">' + esc(recallLead(F)) + '</span><span class="c">' + esc(num(F.recall_count)) + '</span></summary><div class="in">' + (R.recalls ? '<p class="say sm" style="margin-top:0">' + esc(R.recalls) + '</p>' : '') +
-      (rl ? '<ul class="items">' + rl + '</ul>' : '') + '<p class="note">Recall repairs are free at any dealer. <a href="/vin/">Check the VIN</a></p></div></details>';
-    if (shared) h += '<p class="say sm">Run your own check to see the full write-up: why, red flags and what to ask the seller.</p><div class="row2"><a class="btn" href="/listing-check/">Listing Checker</a></div>';
-    else h += '<div class="row2">' + (j.rid ? '<button class="btn ghost" id="share" type="button">Share</button>' : '') + '<button class="btn" id="again" type="button">Check another listing</button></div><p class="note" id="shmsg"></p>';
+    add('recalls', 'Recalls', {val: num(F.recall_count), sub: recallLead(F), tone: num(F.recall_count) ? 'mid' : 'good', html: (R.recalls ? '<p class="say sm" style="margin-top:0">' + esc(R.recalls) + '</p>' : '') +
+      (rl ? '<ul class="items">' + rl + '</ul>' : '') + '<p class="note">Recall repairs are free at any dealer. <a href="/vin/">Check the VIN</a></p>'});
+    // 12-02 structural switch: every line here is written by our code from the flag bank and our facts (the AI only picks ids)
+    var whyTxt = (R.why || []).length ? '<p class="say">' + esc(R.why[0]) + '</p>' + (R.why.length > 1 ? '<ul class="whyl">' + R.why.slice(1).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') : '';
+    // the Lemon Score rates the model year (reliability, safety, cost to own, owners), never this ad's price: say so on the tile and the page
+    if (F.lemon_score) { var s = F.lemon_score.score; add('why', 'Lemon Score', {title: 'Lemon Score and our read', val: s, sub: 'The ' + (r.year || '') + ' model, not this price', tone: s >= 56 ? 'good' : s >= 45 ? 'mid' : 'bad',
+      html: '<p class="say" style="margin-top:0"><b>' + esc(s) + '</b> <span class="chip big ' + (s >= 56 ? 'good' : s >= 45 ? 'mid' : 'bad') + '">' + esc(F.lemon_score.band) + '</span></p>' +
+        '<p class="note">The Lemon Score rates every ' + esc((r.year || '') + ' ' + (r.car || '')) + ': reliability, safety, cost to own and owner reviews. It doesn’t look at this listing or its price.' +
+        (r.year_page ? ' <a href="' + esc(r.year_page) + '">See the full score</a>' : '') + '</p>' + whyTxt}); }
+    else if (whyTxt) add('why', 'Our read', {val: 'Why', sub: 'Tap to read', html: whyTxt});
+    var tiles = '<div class="tiles">' + T.map(function (t, i) {
+      return '<button type="button" class="tile ' + t.tone + '" data-t="' + i + '"><span class="tl">' + esc(t.label) + '</span><b class="tv num">' + esc(t.val) + '</b><span class="ts">' + esc(t.sub || '') + '</span></button>'; }).join('') + '</div>';
+    var foot = '';
+    if (shared) foot += '<p class="say sm">Run your own check to see the full write-up: red flags and what to ask the seller.</p><div class="row2"><a class="btn" href="/listing-check/">Listing Checker</a></div>';
+    else foot += '<div class="row2">' + (j.rid ? '<button class="btn ghost" id="share" type="button">Share</button>' : '') + '<button class="btn" id="again" type="button">Check another listing</button></div><p class="note" id="shmsg"></p>';
     var go = [];
     if (r.year_page) go.push('<a class="btn ghost" href="' + esc(r.year_page) + '">' + esc(r.year + ' ' + r.car) + '</a>');
     if (r.checklist) go.push('<a class="btn ghost" href="' + esc(r.checklist) + '">Inspection checklist</a>');
-    if (go.length) h += '<div class="row2">' + go.join('') + '</div>';
-    h += '<p class="note">' + (shared ? 'Worked out by code from our data for this model year, not an inspection of this car. A shared link holds no listing text, screenshots or AI write-up.'
+    if (go.length) foot += '<div class="row2">' + go.join('') + '</div>';
+    foot += '<p class="note">' + (shared ? 'Worked out by code from our data for this model year, not an inspection of this car. A shared link holds no listing text, screenshots or AI write-up.'
       : 'AI read the listing and picked which of our warning signs and questions fit. Every sentence is ours, from our data for this model year; quotes from the listing are marked. Not an inspection of this car.') + '</p>';
-    if (!shared) h += '<p class="note">' + leftLine(ME) + '</p>';
-    body.innerHTML = h;
-    if (shared) return;
-    var again = function () { S = fresh(); ls.del(DRAFT); form(); window.scrollTo(0, 0); };
-    document.getElementById('again').onclick = again;
-    var oc = document.getElementById('other'); if (oc) oc.onclick = again;
-    var sb = document.getElementById('share');
-    if (sb) sb.onclick = function () {
-      sb.disabled = true;
-      api('POST', '/lc/share', {rid: j.rid}).then(function (k) {
-        var msg = document.getElementById('shmsg');
-        if (k._s !== 200 || typeof k.url !== 'string' || !/^https?:\/\/[A-Za-z0-9.:-]+\/listing-check\/r\/#[A-Za-z0-9_-]{16}$/.test(k.url)) { sb.disabled = false; msg.textContent = 'Couldn’t make a link. Try again in a minute.'; return; }
-        var done = function () { msg.textContent = 'Link copied. It works for 90 days and has no listing text or screenshots.'; sb.disabled = false; };
-        if (navigator.share) navigator.share({title: 'Listing Checker: ' + (r.year || '') + ' ' + (r.car || ''), url: k.url}).then(done, done);
-        else if (navigator.clipboard) navigator.clipboard.writeText(k.url).then(done, function () { msg.textContent = k.url; sb.disabled = false; });
-        else { msg.textContent = k.url; sb.disabled = false; }
-      });
+    if (!shared) foot += '<p class="note">' + leftLine(ME) + '</p>';
+    var hero = function (on) { var e = document.querySelector('.lc-hero'); if (e) e.hidden = !on; };
+    var summary = function (toTiles) {
+      hero(true); body.innerHTML = top + tiles + foot;
+      Array.prototype.forEach.call(body.querySelectorAll('.tile'), function (b) { b.onclick = function () { detail(+b.getAttribute('data-t')); }; });
+      if (toTiles) { var g = body.querySelector('.tiles'); if (g) window.scrollTo(0, g.getBoundingClientRect().top + window.scrollY - 70); }
+      if (!shared) wire();
     };
+    var detail = function (i) {
+      var t = T[i], back = '<button type="button" class="back">‹ Summary</button>'; hero(false);
+      body.innerHTML = '<div class="dv">' + back + '<p class="read"><b>' + esc((r.year || '') + ' ' + (r.car || '')) + '</b>' + (r.miles != null ? ' · ' + mi(r.miles) : '') + '</p><h2 class="dh">' + esc(t.title) + '</h2>' +
+        '<div class="tipbox">' + t.html + '</div>' + (T[i + 1] ? '<button type="button" class="btn ghost nx">Next: ' + esc(T[i + 1].label) + '</button>' : '') + '<button type="button" class="btn ghost back2">Back to the summary</button></div>';
+      window.scrollTo(0, 0);
+      Array.prototype.forEach.call(body.querySelectorAll('.back,.back2'), function (b) { b.onclick = function () { summary(true); }; });
+      var nx = body.querySelector('.nx'); if (nx) nx.onclick = function () { detail(i + 1); };
+    };
+    var wire = function () {
+      var again = function () { S = fresh(); ls.del(DRAFT); form(); window.scrollTo(0, 0); };
+      document.getElementById('again').onclick = again;
+      var oc = document.getElementById('other'); if (oc) oc.onclick = again;
+      var sb = document.getElementById('share');
+      if (sb) sb.onclick = function () {
+        sb.disabled = true;
+        api('POST', '/lc/share', {rid: j.rid}).then(function (k) {
+          var msg = document.getElementById('shmsg');
+          if (k._s !== 200 || typeof k.url !== 'string' || !/^https?:\/\/[A-Za-z0-9.:-]+\/listing-check\/r\/#[A-Za-z0-9_-]{16}$/.test(k.url)) { sb.disabled = false; msg.textContent = 'Couldn’t make a link. Try again in a minute.'; return; }
+          var done = function () { msg.textContent = 'Link copied. It works for 90 days and has no listing text or screenshots.'; sb.disabled = false; };
+          if (navigator.share) navigator.share({title: 'Listing Checker: ' + (r.year || '') + ' ' + (r.car || ''), url: k.url}).then(done, done);
+          else if (navigator.clipboard) navigator.clipboard.writeText(k.url).then(done, function () { msg.textContent = k.url; sb.disabled = false; });
+          else { msg.textContent = k.url; sb.disabled = false; }
+        });
+      };
+    };
+    summary(false);
   }
 
   // ---------------------------------------------------------------- start
