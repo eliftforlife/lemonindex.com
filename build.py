@@ -366,7 +366,7 @@ def gh_header(path):
     cur = lambda u: ' aria-current="page"' if path.startswith(u) else ''
     _mi = next((t for u, t in NAV_MORE if path.startswith(u) and u != '/'), None) if not any(path.startswith(u) for u, _ in NAV_TOP) else None   # 11-13 nav (N2)
     _mi = {'Engine code lookup': 'Engine codes', 'Recall check': 'Recalls'}.get(_mi, _mi)
-    _mc, _ml = (' data-cur="1" style="color:var(--gh-ink);font-weight:500"', f'<span class="gh-ml">· {_mi}</span>') if _mi else ('', '')   # 11-15 4c: the label may shorten (lxs.css), never runs under the search box
+    _mc, _ml = (' data-cur="1"', f'<span class="gh-ml">· {_mi}</span>') if _mi else ('', '')   # 12-04: the current-page look lives in ghl.css (white on the UK / motorcycle bars)   # 11-15 4c: the label may shorten (lxs.css), never runs under the search box
     _cc = path.startswith(tuple(u for u, _ in NAV_CARS)) and not path.startswith(('/supercars/', '/jdm/'))
     _dd = (f'<div class="gh-dd"><button class="gh-ddb" type="button" aria-expanded="false" aria-controls="gh-carsdd"{" data-cur=\"1\"" if _cc else ""}>Cars{GH_DOWN}</button>'
            f'<div class="gh-ddm" id="gh-carsdd">' + ''.join(f'<a href="{GH_HREF.get(u, u)}"{cur(u) if u != "/cars/" else ""}>{t}</a>' for u, t in NAV_CARS) + '</div></div>')
@@ -400,14 +400,17 @@ def gh_header(path):
              + ''.join(f'<div class="mn-p" id="mn-{k}" data-c="{k}"><button type="button" class="mn-bk"><span aria-hidden="true">‹</span> Menu</button><p class="mn-h">{E(t)}</p>'
                        + ''.join(f'<a href="{GH_HREF.get(u, u)}"{mcur(u)}><span>{E(l)}</span>{mchev}</a>' for u, l in ls) + '</div>' for k, t, ls in grp)
              + '</div><div class="mn-f"><button type="button" class="supl mn-don"><span aria-hidden="true">♡</span> Donate</button>' + ''.join(f'<a href="{u}"{cur(u)}>{E(l)}</a>' for u, l in mfoot) + '</div>')
-    # 12-03 (Elijah approved mockup A, then: menu + search on the left, account alone on the right, a bigger logo): "The Lemon Index" +
-    # tagline centered; from 1024 px the link row sits under that row (styles: assets/ghc.css). Same buttons, ids and sheet as before,
-    # so gh.js / lookup.js / saved.js are unchanged.
-    return (f'<header class="gh wide ghc" data-tuck="all"><div class="gh-in">'
-            f'<div class="gh-l"><button class="gh-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gh-sheet"><i></i><i></i></button>{GH_SD}{GH_SB}</div>'
-            f'<a class="gh-brand" href="/"><img src="/assets/icon-64.png" alt="" width="24" height="24"><span class="gh-bn">The Lemon Index</span><span class="gh-tag">The unbiased guide to cars</span></a>'
-            f'<div class="gh-r">{GH_ACC}</div>'   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
-            f'<nav class="gh-links" aria-label="Main">{top}<button class="gh-more" type="button" aria-expanded="false" aria-controls="gh-sheet"{_mc}>More{_ml}{GH_DOWN}</button></nav></div>'
+    # 12-04 (Elijah approved 'header mocks 1204.png', "ship it"): back to the pre-12-03 bar: logo + "The Lemon Index" on the left, the link row
+    # beside it, search / account / menu on the right. Logo = the social profile picture of that section. UK pages (/uk/) get a navy bar with a
+    # white-red-white stripe and a yellow "UK" pill; motorcycle pages a near-black bar with a yellow line and a "MOTORCYCLES" pill.
+    # Styles: assets/ghl.css. Same buttons, ids and sheet as before, so gh.js / lookup.js / saved.js are unchanged.
+    th = 'uk' if path.startswith('/uk/') else 'moto' if path.startswith('/motorcycles/') else 'cars'
+    pill = {'uk': '<span class="gh-pill">UK</span>', 'moto': '<span class="gh-pill">MOTORCYCLES</span>'}.get(th, '')
+    return (f'<header class="gh wide{"" if th == "cars" else " gh-" + th}" data-tuck="all"><div class="gh-in">'
+            f'<a class="gh-brand" href="/"><img src="/assets/logo/lemon-{th}-64.webp" srcset="/assets/logo/lemon-{th}-128.webp 2x" alt="" width="30" height="30"><span class="gh-bn">The Lemon Index</span>{pill}</a>'
+            f'<nav class="gh-links" aria-label="Main">{top}<button class="gh-more" type="button" aria-expanded="false" aria-controls="gh-sheet"{_mc}>More{_ml}{GH_DOWN}</button></nav>'
+            f'<div class="gh-r">{GH_SD}{GH_SB}{GH_ACC}'   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
+            f'<button class="gh-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gh-sheet"><i></i><i></i></button></div></div>'
             f'<div class="gh-dim" aria-hidden="true"></div><nav class="gh-sheet" id="gh-sheet" aria-label="All pages"><div class="gh-sheet-in"><p>More from the Lemon Index</p>{GH_SEARCH}{sheet}</div></nav></header>')
 # 11-12 (Jess: "no search in the menu"): one search box at the top of the menu on every page; the same search as the home finder
 # (assets/lookup.js: cars, years, engine codes, problem words and questions). Without JS it opens the home finder with ?q=.
@@ -425,7 +428,7 @@ GH_SD = (f'<form class="lxs-d" role="search" action="/" method="get"><div class=
          '<input id="ghd" name="q" type="search" autocomplete="off" placeholder="Search cars, codes, lists" aria-label="Search cars, engine codes and lists" enterkeyhint="search">'
          '<div id="ghds" class="fsug" role="listbox" hidden></div></div></form>')
 LXS_V = '1126nm'   # lxs.css + lookup.js version (N1 navigation fixes; 11-15 4c: header fit + symptom search)
-GHC_V = '1203e'   # 12-03 centered header: assets/ghc.css (bump on every change)
+GHL_V = '1204a'   # 12-04 header (logo left, UK / motorcycle bars): assets/ghl.css (bump on every change)
 GH_IC.setdefault('/rankings/', '<path d="M4 6h16M4 12h11M4 18h6"/>')   # 11-13 (N1, problem 12): "Every car ranked" in the menu, best to worst bars
 def navlinks(path):
     on = lambda u: path.startswith(u) or (u == '/cars/' and path.startswith('/cars'))
@@ -674,7 +677,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com{_CSP_YT} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/lxs.css?v={LXS_V}">
-<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghc.css?v={GHC_V}"><script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
+<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghl.css?v={GHL_V}"><script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
 <body>{_top}{gh_header(path)}
 <main>{body}{_eb}{_rel}{'' if path == '/vote/' else ask_html(path)}</main>
 <footer class="foot f2 f3"><div class="f3-top"><a class="f3-name" href="/"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>Lemon Index</span></a><p class="f3-tag">Check here before you buy.</p><div class="f3-soc">{F3_SOC}</div></div><div class="f2-in">
