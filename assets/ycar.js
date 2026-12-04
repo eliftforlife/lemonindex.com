@@ -54,7 +54,7 @@
     function pre(i) { if (i < 0 || i >= Y.length || cache[i]) return; var im = new Image(); im.decoding = 'async'; im.src = Y[i].src; cache[i] = im; }
     function info(i) {
       var v = Y[i]; yr.textContent = v.y; gen.textContent = v.gen || ''; r.setAttribute('aria-valuetext', String(v.y)); if (+r.value !== i) r.value = i;
-      li.textContent = v.li != null ? 'Lemon Index ' + v.li : 'No score for ' + v.y;
+      li.textContent = v.li != null ? 'Lemon Index ' + v.li : d.wt && v.why ? 'No score yet: ' + v.why : 'No score for ' + v.y;   // 12-04: wt = the page names each year's reason (ycarousel.nolink_explorer)
       li.className = 'yx-li ' + (v.li == null ? 'na' : v.li > 110 ? 'bad' : 'good');
       yt.textContent = v.rk ? 'YouTube #' + v.rk + ' of ' + v.n : ''; yt.hidden = !v.rk;
       best.hidden = v.y !== d.best;

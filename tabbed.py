@@ -455,8 +455,10 @@ def transform_adv(body, short, eng_html=''):
     ans = (hd.find('p', class_='ans') or next((p for p in hd.find_all('p', recursive=False) if p is not crumbs), None)) if hd else None
     img = root.find('div', class_='advimg', recursive=False); yts = root.find('div', class_='yts', recursive=False)
     short_ans = f'<p class="ans tb-ans">{_first_sentence(ans)}</p>' if ans else ''
-    hero = (f'<section class="ph tb-hero">{_s(crumbs)}' + (f'<div class="tb-img">{img.decode_contents()}</div>' if img else '')
-            + f'{_s(h1)}{short_ans}{_s(yts)}</section>')
+    tbi = f'<div class="tb-img">{img.decode_contents()}</div>' if img else ''
+    if img is not None and img.find('section', class_='yx') is not None:   # 12-04: the year explorer (ycarousel.nolink_explorer) goes under the answer, as on scored model pages
+        hero = f'<section class="ph tb-hero">{_s(crumbs)}{_s(h1)}{short_ans}{tbi}{_s(yts)}</section>'
+    else: hero = f'<section class="ph tb-hero">{_s(crumbs)}{tbi}{_s(h1)}{short_ans}{_s(yts)}</section>'
     items = []
     for c in root.find_all(recursive=False):
         if c in (hd, img, yts): continue

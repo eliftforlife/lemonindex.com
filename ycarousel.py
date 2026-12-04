@@ -143,8 +143,8 @@ def _explorer(c, d, best):
         h = 8 if v.get('li') is None else max(10, min(100, round(v['li'] / mx * 100)))
         return f'<i class="{_cls(v.get("li"))}{" on" if i == si else ""}" style="--h:{h}%"></i>'
     def ytxt(v): return f'YouTube #{v["rk"]} of {nrk}' if v.get('rk') else ''
-    li = v0.get('li')
-    info = (f'<div class="yx-info"><span class="yx-li {_cls(li)}">' + (f'Lemon Index {li}' if li is not None else f'No score for {v0["y"]}') + '</span>'
+    li = v0.get('li'); w0 = ((c.get('yr') or {}).get('why') or {}).get(str(v0['y'])) if c.get('wt') else None
+    info = (f'<div class="yx-info"><span class="yx-li {_cls(li)}">' + (f'Lemon Index {li}' if li is not None else f'No score yet: {E(w0)}' if w0 else f'No score for {v0["y"]}') + '</span>'
             f'<span class="yx-yt"{"" if v0.get("rk") else " hidden"}>{ytxt(v0)}</span>'
             f'<span class="yx-best"{"" if v0["y"] == best else " hidden"}>Fewest complaints</span>'
             + (f'<a class="yx-go" href="{E(v0["url"])}">See the {v0["y"]} report ›</a>' if v0.get('url') else '<a class="yx-go" href="#" hidden></a>') + '</div>')
@@ -156,7 +156,7 @@ def _explorer(c, d, best):
             f'<p class="yx-yr"><b>{v0["y"]}</b><span class="yx-gen">{E(v0.get("gen") or "")}</span></p>{info}'
             f'<div class="yx-strip"><div class="yx-bars" aria-hidden="true">{"".join(bar(i, v) for i, v in enumerate(ys))}</div>'
             f'<input class="yx-r" type="range" min="0" max="{len(ys) - 1}" step="1" value="{si}" aria-label="Model year" aria-valuetext="{v0["y"]}"></div>'
-            f'<div class="yx-ends"><span>{ys[0]["y"]}</span><span class="yx-key">{"Taller bar = more owner complaints (a count, not per truck sold)" if co else "Taller bar = more complaints per car sold"}</span><span>{ys[-1]["y"]}</span></div>'
+            f'<div class="yx-ends"><span>{ys[0]["y"]}</span><span class="yx-key">{c.get("key") or ("Taller bar = more owner complaints (a count, not per truck sold)" if co else "Taller bar = more complaints per car sold")}</span><span>{ys[-1]["y"]}</span></div>'
             f'<script type="application/json" class="yx-data">{_yx_json(c, best, ys)}</script></section>')
 
 def _yx_json(c, best, ys):
@@ -164,7 +164,27 @@ def _yx_json(c, best, ys):
     ('too new' / 'too few complaints' / 'too few sold' / 'no sales data'; build.py YR_DATA). ycar.js reads name/best/years only."""
     yr = c.get('yr') or {}; w = yr.get('why') or {}
     return json.dumps({"name": c["name"], "best": best, "years": [{k: v.get(k) for k in ("y", "src", "gen", "li", "rk", "n", "url")} | ({"why": w[str(v["y"])]} if v.get("li") is None and str(v["y"]) in w else {}) for v in ys]}
-                      | {k: yr[k] for k in ("sold", "scored", "why") if k in yr}).replace('</', '<\\/')
+                      | {k: yr[k] for k in ("sold", "scored", "why") if k in yr} | ({"wt": 1} if c.get('wt') else {})).replace('</', '<\\/')
+
+# 12-04 (group A year pictures): the explorer on model pages that have no year pages and no Lemon Index (complaints-only models in
+# extra_pages.py, the no-sales BMW pages in bmw_pages.py). Only what is real: each year's picture, its generation, why it has no score
+# (the 12-04 reasons), its YouTube rank where one exists, and the raw complaint count as the bar strip. No "See the report" link: those
+# year pages don't exist. ims = the model's year pictures (year_slider AIY), cnt = {year: complaints}, rk = {year: YouTube rank},
+# why = {year: reason}, dflt = the reason for a pictured year with none on file.
+def nolink_explorer(fid, name, cnt=None, rk=None, why=None, dflt=None):
+    import year_slider as YSL
+    ims = YSL.AIY.get(fid) or {}
+    if not YSL.has(fid): return ''   # one picture (or none): the plain hero stays
+    info = YSL.info(f'Illustrations (AI-generated) of every {E(name)} model year. Typical factory color of the era, not sales data. Free to use under '
+                    f'<a href="{YSL.LIC}" rel="license noopener">CC BY 4.0</a>: credit The Lemon Index (lemonindex.com). <a href="/images/">Download and credit text</a>')
+    ys = sorted(int(y) for y in ims); cnt = cnt or {}; why = {int(k): v for k, v in (why or {}).items()}
+    yrs = [{'y': y, 'li': None, 'cnt': cnt.get(y, 0)} for y in ys]
+    start = max(ys, key=lambda y: (cnt.get(y, 0), y))   # the year owners filed the most about (the most common one on the road), newest on a tie
+    w = {str(y): why.get(y) or dflt for y in ys if why.get(y) or dflt}
+    c = dict(fid=fid, name=name, short=name.split(' ', 1)[-1], years=yrs, yt_rank=rk or {}, start=start, yr={'why': w}, wt=1,
+             key='Taller bar = more owner complaints (a count, not per car sold)')
+    d = {'years': [{'y': y, 'src': ims[str(y)]['src'], 'gen': ims[str(y)].get('gen') or '', 'url': None} for y in ys]}
+    return ASSET + _explorer(c, d, None).replace('{INFO}', info)
 
 def _bars(rows, cls):
     if not rows: return '<p class="yot-none">Nothing stands out.</p>'
