@@ -23,3 +23,19 @@ article.sy5 > .cpm { margin-top: 10px; }
   .mhb.sy-top .cpl summary.mhc .mhc-p.mhc-ic img { width: 104px; height: 104px; }
 }
 .sy-hub .mhb-p .cpl-b > details.qa:first-child { border-top: 0; } .sy-hub .mhb-p .cpl-b > details.qa:last-child { border-bottom: 0; }
+/* 12-03 audit step 3: the top three cards show the answer's first sentence (.sy-a) under the title; the tap opens the rest.
+   Shorter title, smaller picture and no fixed height, so the sentence gets the room and the cards stay compact. */
+.mhb.sy-top .cpl > details > summary.mhc { min-height: 0; }
+.mhb.sy-top .cpl summary.mhc .mhc-t { gap: 6px; }
+.mhb.sy-top .cpl summary.mhc .mhc-h { font-size: 21px; }
+.mhb.sy-top .cpl summary.mhc .sy-a { display: block; font-size: 15.5px; line-height: 1.4; font-weight: 500; color: #1d1d1f; letter-spacing: -.005em; text-wrap: pretty; }
+.mhb.sy-top .cpl summary.mhc .mhc-p { width: 64px; max-width: none; }
+.mhb.sy-top .cpl summary.mhc .mhc-p.mhc-ic img { width: 56px; height: 56px; }
+@media (min-width: 640px) {
+  .mhb.sy-top .cpl > details > summary.mhc { min-height: 0; }
+  .mhb.sy-top .cpl summary.mhc .mhc-t { padding: 20px 0; }
+  .mhb.sy-top .cpl summary.mhc .mhc-h { font-size: 26px; }
+  .mhb.sy-top .cpl summary.mhc .sy-a { font-size: 17px; max-width: 34em; }
+  .mhb.sy-top .cpl summary.mhc .mhc-p { width: 120px; }
+  .mhb.sy-top .cpl summary.mhc .mhc-p.mhc-ic img { width: 84px; height: 84px; }
+}
