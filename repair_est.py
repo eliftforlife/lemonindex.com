@@ -27,8 +27,8 @@ def _data():
 ALIAS = {'kia-k5': 'kia-optima'}   # the 2021+ Optima pages became the K5 (k5_split.py); the dataset keeps them under the Optima's generation
 RATE = lambda: _data()['rate']
 TS_KEY = '0x4AAAAAAFyhvovKDo2j0cLa'   # the site's public Turnstile key (same as the opinions box)
-CSS = '<link rel="stylesheet" href="/assets/rest.css?v=3">'
-JS = '<script src="/assets/rest.js?v=4" defer></script>'
+CSS = '<link rel="stylesheet" href="/assets/rest.css?v=4">'
+JS = '<script src="/assets/rest.js?v=5" defer></script>'
 BAND = {'H': ('High', 'hi'), 'M': ('Medium', 'md'), 'L': ('Low', 'lo')}
 LABEL = ('Estimate: labor hours × your shop rate + parts. Owner prices are mostly dealer bills from NHTSA complaints.')
 HOW = ('<p>Labor hours and parts prices are AI estimates (written by Claude for each generation, for an independent shop with quality aftermarket parts), '
@@ -61,6 +61,18 @@ def money(v):
     v = max(0, v); v = round(v / 10) * 10 if v < 1000 else round(v / 50) * 50
     return f'${v:,.0f}'
 def rng(a, b): return money(a) if money(a) == money(b) else f'{money(a)}–{money(b)}'
+WIDE = 10   # 12-04 (audit step 5): an estimate whose high end is more than 10x its low end (a range across very different versions,
+# e.g. a mild-hybrid vs a plug-in battery) shows one typical number instead: the middle of the versions' own midpoints. rest.js does the same.
+def typical(rows, rate):
+    mids = sorted((r[1] + r[2]) / 2 * rate + (r[3] + r[4]) / 2 for r in rows)
+    n = len(mids); return mids[n // 2] if n % 2 else (mids[n // 2 - 1] + mids[n // 2]) / 2
+def est_html(rows, rate, tag='b'):
+    """the estimate for these rows: the range, or the typical number with a small 'typical' when the range is wider than WIDE x"""
+    lo, hi = _span(rows, rate)
+    if lo > 0 and hi > lo * WIDE:
+        t = f'<{tag} class="rst-e" data-typ="1">{money(typical(rows, rate))}</{tag}>'
+        return t + (' typical' if tag == 'em' else '<small class="rst-typ">typical</small>')
+    return f'<{tag} class="rst-e">{rng(lo, hi)}</{tag}>'
 
 def gen_for(fid, y):
     D = _data(); fid = ALIAS.get(fid, fid)
@@ -87,7 +99,10 @@ def _rows(gid, slug, head=None):
         return [f'<li class="rst-x"><span class="rst-n">{head}</span><span class="rst-v"><a href="#paid" class="rst-ask">Not enough data yet — tell us what you paid</a></span></li>']
     if len(ok) < len(rows) or len(rows) > 1:
         eng = [E(g['e'].get(r[0]) or 'other engines') for r in ok]
-        head += f'<small>{len(ok)} engines: {", ".join(eng)}</small>' if len(ok) > 1 else f'<small>{eng[0]}</small>'
+        # 12-04 (audit step 5): a job that applies to every engine of the generation says "all N engines" instead of repeating the list
+        # on every row (the Ram's 5-engine list showed on 4 rows); the list stays where it says which engines (a subset)
+        if len(ok) > 2 and len(ok) == len(g['e']) and len(rows) == len(ok): head += f'<small>all {len(ok)} engines</small>'
+        else: head += f'<small>{len(ok)} engines: {", ".join(eng)}</small>' if len(ok) > 1 else f'<small>{eng[0]}</small>'
     w = min(ok, key=lambda r: r[6])   # the band shown is the weakest one in the range
     bl, bc = BAND[w[5]]
     chip = f'<i class="rst-b rst-{bc}" title="Confidence {w[6]}/100">{bl}</i>'
@@ -96,8 +111,8 @@ def _rows(gid, slug, head=None):
     o = next((r for r in ok if r[7] == 'o' and r[8]), None)
     if o:
         return [f'<li class="rst-o"{data}>{t}<span class="rst-v"><b>{rng(o[10], o[11])}</b>{chip}'
-                f'<small>What owners paid (middle half of {o[8]} bills, mostly dealers) · estimate at your rate <em class="rst-e">{rng(lo, hi)}</em></small></span></li>']
-    return [f'<li{data}>{t}<span class="rst-v"><b class="rst-e">{rng(lo, hi)}</b>{chip}</span></li>']
+                f'<small>What owners paid (middle half of {o[8]} bills, mostly dealers) · estimate at your rate {est_html(ok, RATE(), "em")}</small></span></li>']
+    return [f'<li{data}>{t}<span class="rst-v">{est_html(ok, RATE())}{chip}</span></li>']
 
 def rate_input(uid):
     return (f'<div class="rst-rate"><label for="rst-r-{uid}">Your shop rate</label><span class="rst-in">$<input id="rst-r-{uid}" class="rst-ri" type="number" inputmode="numeric" '
@@ -229,8 +244,8 @@ def _xrows(uid, slug, kind, head=None):
     o = next((r for r in ok if r[7] == 'o' and r[8]), None)
     if o:
         return [f'<li class="rst-o"{data}>{t}<span class="rst-v"><b>{rng(o[10], o[11])}</b>{chip}'
-                f'<small>{XOWN.get(o[12], XOWN["y"])(o[8])} · estimate at your rate <em class="rst-e">{rng(lo, hi)}</em></small></span></li>']
-    return [f'<li{data}>{t}<span class="rst-v"><b class="rst-e">{rng(lo, hi)}</b>{chip}</span></li>']
+                f'<small>{XOWN.get(o[12], XOWN["y"])(o[8])} · estimate at your rate {est_html(ok, K["rate"], "em")}</small></span></li>']
+    return [f'<li{data}>{t}<span class="rst-v">{est_html(ok, K["rate"])}{chip}</span></li>']
 
 def _xorder(u, kind):
     X = _xdata(); top = XTOP.get(kind, []); pop = _data()['pop']; nm = X['kinds'][kind]['names']

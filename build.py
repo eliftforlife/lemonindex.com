@@ -2550,8 +2550,19 @@ for _k, _m in _load('data/extra_models.json').items():
 def _brand(b):
     _in = (''.join(mcard(n, i) for n, i, _ in pick.get(b, [])) + ''.join(h for _, h in sorted(_xb.get(b, [])))
            + ''.join(ndcard(m) for m in sorted(_nd.get(b, []), key=lambda m: m['name'])))
-    return f'<div class="mb"><h3>{E(b)}</h3><div class="mg">{_in}</div></div>' if _in else ''   # 11-18: a brand with no live card isn't listed
-lst = ''.join(_brand(b) for b in sorted(set(pick) | set(_xb) | set(_nd)))
+    return f'<div class="mb" id="{_bid(b)}"><h3>{E(b)}</h3><div class="mg">{_in}</div></div>' if _in else ''   # 11-18: a brand with no live card isn't listed
+_bid = lambda b: 'b-' + re.sub(r'[^a-z0-9]+', '-', b.lower()).strip('-')   # 12-04: each brand's anchor for the jump bar
+_BRS = [b for b in sorted(set(pick) | set(_xb) | set(_nd)) if _brand(b)]
+lst = ''.join(_brand(b) for b in _BRS)
+# 12-04 (audit step 5: the home page is ~81 phone screens): a compact "jump to brand" row above the grid, one tap to any brand.
+# Shows only on All cars (a kind filter hides it, data-hide); one swipeable line on phones, a few wrapped lines on wide screens.
+BJUMP = ('<nav class="bjump" aria-label="Jump to a brand" data-hide="tk sv cr mv p s e j"><span class="bj-k">Jump to</span>'
+         + ''.join(f'<a href="#{_bid(b)}">{E(b)}</a>' for b in _BRS) + '</nav>'
+         '<style>.bjump{display:flex;gap:6px;align-items:center;max-width:1100px;margin:0 auto 26px;overflow-x:auto;scrollbar-width:none;padding:2px 0}'
+         '.bjump::-webkit-scrollbar{display:none}.bjump .bj-k{flex:0 0 auto;font-size:13px;font-weight:700;color:var(--mute,#6e6e73);margin-right:2px}'
+         '.bjump a{flex:0 0 auto;padding:7px 12px;border:1px solid var(--line,#e3e5e8);border-radius:999px;background:#fff;color:var(--ink,#111214);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}'
+         '.bjump a:hover{border-color:var(--ink,#111214)}.bjump[hidden]{display:none}.mbs .mb{scroll-margin-top:76px}'
+         '@media (min-width:900px){.bjump{flex-wrap:wrap;justify-content:center;overflow:visible}}</style>')
 def _mwcard(s):
     if s == 'bmw-m3':
         m = YSL.model_img('bmw-m3')
@@ -2584,7 +2595,7 @@ CNOTES = (f'<div class="ctn pfh" data-for="performance" hidden><h3>Performance c
                     for k, g, w, x in (('trucks', 'tk', 'trucks', ', from the Tacoma to the HD pickups and the Raptor'), ('suvs', 'sv', 'SUVs', ''), ('cars', 'cr', 'sedans, hatchbacks and other cars', '. Sports cars are under Performance'), ('minivans', 'mv', 'minivans and vans', '')))
           + f'<p class="ctn" data-for="jdm" hidden>The Japanese hero cars of The Fast and the Furious (2001) and 2 Fast 2 Furious (2003), plus JDM legends like the AE86, R32 GT-R and Silvia S15: specs, the engine and, where they were sold in the US, owner complaints and recalls. <a href="/jdm/">Every JDM car and its engine</a></p>'
           + f'<p class="ctn" data-for="electric" hidden>EV scores cover model years {EV_WIN}, with complaints filed by the end of the year after the model year. Under All cars, an EV with its own page (Bolt, Model Y) shows the main Lemon Index for its own years instead, so its two numbers differ. <a href="/electric/">The most reliable EVs, ranked</a></p>')
-CARS_GRID = f'''<section class="cgrid">{CTABS}{HCHIPS}<h2 data-hide="p j">Every model. <span class="h2s" data-hide="s p j">Lemon Score in the corner: out of 100, higher is better.</span></h2>{CNOTES}<div class="mbs">{_MW}{lst}</div><p class="ph-cr" data-hide="p">Car images: AI-generated illustrations by The Lemon Index, free under CC BY 4.0 (<a href="/images/">download</a>).</p></section><script src="/assets/soonvote.js?v=2" defer></script>
+CARS_GRID = f'''<section class="cgrid">{CTABS}{HCHIPS}<h2 data-hide="p j">Every model. <span class="h2s" data-hide="s p j">Lemon Score in the corner: out of 100, higher is better.</span></h2>{BJUMP}{CNOTES}<div class="mbs">{_MW}{lst}</div><p class="ph-cr" data-hide="p">Car images: AI-generated illustrations by The Lemon Index, free under CC BY 4.0 (<a href="/images/">download</a>).</p></section><script src="/assets/soonvote.js?v=2" defer></script>
 <style>.pfh{{max-width:560px}}.pfh h3{{font-size:clamp(28px,6.5vw,36px);letter-spacing:-.03em;margin:10px 0 6px}}.pfh-pill{{display:inline-block;padding:4px 12px;border-radius:999px;background:#ffd400;color:#17161a;font-size:12.5px;font-weight:700;letter-spacing:.02em}}.pfh-s{{margin:0 0 6px;font-size:16px}}.pfh-n{{margin:0;font-size:14px;color:#6e6e73}}.cgrid[data-tab="performance"] .mc.mc-dup:not([hidden]){{display:flex}}.cgrid .ph-cr{{margin-top:28px}}
 .ctabs.ctb8{{grid-template-columns:repeat(4,minmax(0,1fr));max-width:720px;border-radius:24px;scroll-margin-top:72px}}.ctabs.ctb8 a{{border-radius:20px}}.ctabs.ctb8 a[data-type=cars]{{white-space:normal;text-align:center;line-height:1.12}}.ctabs.ctb9{{grid-template-columns:repeat(3,minmax(0,1fr));max-width:600px}}
 @media (max-width:600px){{.ctabs.ctb8{{gap:3px;padding:3px;border-radius:20px}}.ctabs.ctb8 a{{min-height:40px;padding:0 2px;font-size:13px;gap:3px;border-radius:17px}}.ctabs.ctb8 a small{{display:none}}}}</style>'''   # 11-11: shared by /cars/ and the home page

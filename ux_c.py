@@ -388,9 +388,11 @@ elif UXC == 'compare':
             ka = kb = 'cb-dm'
             if x is not None and y is not None and x != y: ka, kb = ('cb-dg', 'cb-dr') if (x > y) == high else ('cb-dr', 'cb-dg')
             return f'<div class="cb-duo">{cell(sa, va, x, ka, extra[0])}{cell(sb, vb, y, kb, extra[1])}</div>'
+        _pfirst = [True]   # 12-04 (audit step 5: all 7 boxes were closed on arrival): the first box with something in it opens
         def pbox(ic, t, sub, body, id_=''):
             if not body: return ''
-            return (f'<details{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#{ic}"></use></svg>'
+            op = ' open' if _pfirst[0] else ''; _pfirst[0] = False
+            return (f'<details{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}{op}><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#{ic}"></use></svg>'
                     f'<span><b>{t}</b>' + (f'<small>{sub}</small>' if sub else '') + f'</span>{PILL_AR}</summary><div class="cpl-b">{body}</div></details>')
         _eng = lambda g: (f'<p class="cb-dx">{eng(g)}</p>')
         boxes = ('<div class="cpl cb-pills">'

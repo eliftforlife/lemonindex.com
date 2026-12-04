@@ -10,7 +10,10 @@
 import math, html as _html, re as _mh_re
 from bs4 import BeautifulSoup as _MHS
 
-_MH_PATH = _mh_re.compile(r'/cars/[a-z0-9-]+/')
+# 12-04 (audit step 5): + the slash ids (mercedes-benz-glk/glc, mercedes-benz-m/gle), which kept the old gauge top: three numbers on the
+# first screen (Complaint Score gauge, the year chip, the Lemon Score lower down). Now one headline number like every other model page.
+MH_SLASH = '|'.join(_mh_re.escape(i) for i in sorted(globals().get('FY', {})) if '/' in i)
+_MH_PATH = _mh_re.compile(r'/cars/(?:[a-z0-9-]+' + ('|' + MH_SLASH if MH_SLASH else '') + r')/')
 
 def _mh_gauge(li, cls, label):
     """11-19 r2 (Elijah: "make the rainbow meter a bar instead that's the length of the car ... a line or needle where the car lands"):

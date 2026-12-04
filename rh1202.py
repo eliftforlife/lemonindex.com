@@ -12,7 +12,7 @@
 # <details> (still in the HTML for search). Never touches noindex / sitemap rules.
 import re as _rhre, html as _rhh, json as _rhj, os as _rhos, glob as _rhglob
 
-RH_V = '2'
+RH_V = '3'
 RH_CSS = f'<link rel="stylesheet" href="/assets/rd.css?v=1"><link rel="stylesheet" href="/assets/rh.css?v={RH_V}">'   # rd.css: the (i) lines, buttons and EST tag
 RH_JS = f'<script src="/assets/rh.js?v={RH_V}" defer></script>'
 _rhe = lambda s: _rhh.escape(str(s), quote=True)
@@ -344,7 +344,8 @@ def rh_repairs(path, doc, kind):
         a, z = min(r['lo'] for r in rs), max(r['hi'] for r in rs)
         gh += (f'<details class="rh-row rh-rg"><summary><span><b>{_rhe(g)}</b>'
                '</span>'
-               f'<em class="rh-gr" data-g="1">{_rh_money(a)}–{_rh_money(z)}</em><i class="rh-rb" aria-hidden="true"><s style="left:{100 * a / mx:.1f}%;width:{max(1.5, 100 * (z - a) / mx):.1f}%"></s></i></summary><ul class="rst-list rh-jobs">{"".join(r["li"] for r in rs)}</ul></details>')
+               + (f'<em class="rh-gr" data-g="1">from {_rh_money(a)}</em>' if a > 0 and z > a * 10 else   # 12-04 (audit step 5): no "$350–$100,000 engine" group line
+                  f'<em class="rh-gr" data-g="1">{_rh_money(a)}–{_rh_money(z)}</em>') + f'<i class="rh-rb" aria-hidden="true"><s style="left:{100 * a / mx:.1f}%;width:{max(1.5, 100 * (z - a) / mx):.1f}%"></s></i></summary><ul class="rst-list rh-jobs">{"".join(r["li"] for r in rs)}</ul></details>')
     keep = lambda rx: ''.join(_rhre.findall(rx, sec, _rhre.S))
     links = keep(r'<link\b[^>]*>')
     rate = (_rhre.search(r'<div class="rst-rate">.*?</div>', sec, _rhre.S) or [None])[0] or ''

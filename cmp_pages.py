@@ -152,6 +152,15 @@ def cmp_page(a, b):
     if use_ls: close = abs(lsA - lsB) <= 2; aL = lsA >= lsB
     else: close = abs(ca['li'] - cb['li']) <= max(ca['li'], cb['li']) * .08; aL = ca['li'] <= cb['li']   # A leads
     L, T, cL, cT, sL, sT = (A, B, ca, cb, _sa, _sb) if aL else (B, A, cb, ca, _sb, _sa)
+    # 12-04 (audit step 5): the verdict follows the "Who wins what" bars. A part counts as won the way the bars mark it (3+ points ahead);
+    # when the car with the lower Lemon Score wins the parts that weigh more (Grand Caravan: reliability + cost to own = 65% vs the
+    # Town & Country's YouTube + resale = 35%), the headline says it's a split and names what each car wins, and no WINNER flag shows.
+    split = None
+    if use_ls and not close:
+        _pL, _pT = LS_M[L['id']]['parts'], LS_M[T['id']]['parts']
+        _won = lambda P, Q: [p_ for p_ in LS_W if p_ in P and p_ in Q and P[p_] - Q[p_] >= 3]
+        wonL, wonT = _won(_pL, _pT), _won(_pT, _pL)
+        if wonT and sum(LS_W[p_] for p_ in wonT) > sum(LS_W[p_] for p_ in wonL): split = (wonL, wonT)
     fewer = round((1 - cL['li'] / max(cT['li'], 1)) * 100)
     nm = {A['id']: _sa, B['id']: _sb}
     fa, fb = _cb_facts(A), _cb_facts(B)
@@ -165,7 +174,7 @@ def cmp_page(a, b):
         ph = mphoto(F['id'])
         return pimg(ph, F['name'], 'cb-im').replace(' loading="lazy"', '') if ph else '<span class="cb-im cb-im0"></span>'
     def car(F, c):
-        win = (not close) and F is L
+        win = (not close) and not split and F is L
         return (f'<a class="cb-car{" cb-win" if win else ""}" href="{CARU(F)}">{img(F)}<b>{E(F["name"])}</b>'
                 + (globals().get('LS_CSS', '') + ls_chip(F['id']) if use_ls else _cb_gauge(c['li']))   # 11-26 v2: the Lemon Score decides, so the card shows it
                 + ('<span class="cb-flag">WINNER</span>' if win else '') + '</a>')
@@ -380,7 +389,12 @@ def cmp_page(a, b):
     # pages' compact style), and the boxes that compare one number show it as two side-by-side Lemon bars under big car-name headers.
     # 11-23 Job C (answer box): a second plain sentence from the same numbers (model years won head to head, each car's best year)
     _v2 = (f' Head to head, the {E(sL)} drew fewer complaints in {lw} of {len(full)} model years ({span})' + (f'; best years: {lb_["y"]} {E(sL)}, {tb_["y"]} {E(sT)}.' if lb_ and tb_ else '.')) if len(full) >= 3 and lw > tw else ''
-    if use_ls:
+    _cbp = {'rel': 'reliability', 'cost': 'cost to own', 'yt': 'YouTube reviews', 'val': 'resale'}
+    _and = lambda ps: ' and '.join([', '.join(_cbp[p_] for p_ in ps[:-1]), _cbp[ps[-1]]] if len(ps) > 1 else [_cbp[ps[0]]])
+    if split:
+        verdict = (f'<p class="cb-vline">Split. The <b>{E(sT)}</b> wins {_and(split[1])}; the <b>{E(sL)}</b> wins '
+                   + (f'{_and(split[0])}, so its' if split[0] else 'on the total, so its') + f' Lemon Score is higher (<b>{_lsLT[0]}</b> vs {_lsLT[1]}).</p>')
+    elif use_ls:
         verdict = (f'<p class="cb-vline">Too close to call: about the same Lemon Score ({lsA} vs {lsB} out of 100).</p>' if close else
                    f'<p class="cb-vline">The <b>{E(sL)}</b> is the better buy: a Lemon Score of <b>{_lsLT[0]}</b> vs {_lsLT[1]} out of 100.{_v2}</p>')
     else:
@@ -413,8 +427,8 @@ def cmp_page(a, b):
                 if _fA and _fB and fa['ev'] == fb['ev'] else '')
     def _strip(h):   # the section's h2 is the box title now; keep its (i) / VIN buttons
         return re.sub(r'<div class="cb-sh2"><h2[^>]*>.*?</h2><div class="cb-sha">(.*?)</div></div>', r'<div class="cb-sha cb-sha2">\1</div>', h, count=1, flags=re.S)
-    def box(ic, t, sub, body, id_=''):
-        return (f'<details{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#{ic}"></use></svg>'
+    def box(ic, t, sub, body, id_='', op=False):
+        return (f'<details{f" id={chr(34)}{id_}{chr(34)}" if id_ else ""}{" open" if op else ""}><summary><svg class="cpl-i" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/ic.svg?v=1#{ic}"></use></svg>'
                 f'<span><b>{t}</b>' + (f'<small>{sub}</small>' if sub else '') + f'</span>{PILL_AR}</summary><div class="cpl-b">{body}</div></details>')
     # 12-01 M7 (Elijah approved the Camry vs Civic mockup): "Who wins what" open as bars, the head-to-head numbers open, the pick for the
     # newest years, then only 3 rows to open (year by year / recalls and what breaks / YouTube), and a button to each car's rivals.
@@ -456,7 +470,7 @@ def cmp_page(a, b):
         pick7 = (f'<section class="m7-pick" id="our-pick"><p class="m7-pq">Shopping {nf[0]}–{nf[-1]}?</p><div class="m7-pr"><b>{E(_pw)}</b><span>average Complaint Score<br><b>{_pv}</b></span></div>'
                  f'<a class="mr-btn2" href="#years-pick">Pick your years</a></section>')
     rows7 = ('<div class="cpl cb-pills m7-rows">'
-             + box('history', 'Year by year', f'{shared[0]}–{shared[-1]}, both cars', _strip(ybys).replace('<form class="lfa-yp cb-yp"', '<form id="years-pick" class="lfa-yp cb-yp"', 1), 'your-years')
+             + box('history', 'Year by year', f'{shared[0]}–{shared[-1]}, both cars', _strip(ybys).replace('<form class="lfa-yp cb-yp"', '<form id="years-pick" class="lfa-yp cb-yp"', 1), 'your-years', True)   # 12-04: the first box is open on arrival
              + box('wrench', 'Recalls and what breaks', f'Recalls {E(_sa)} {ra[0]} · {E(_sb)} {rb[0]}', _strip(brk) + f'<div id="recalls" class="m7-rc"><h3 class="m7-h3">Recalls</h3>{rec_body}</div>', 'breaks')
              + box('youtube', 'What YouTube owners say', 'Owner tone and what they praise', yt_duo + _strip(yt), 'youtube')
              + '</div>')

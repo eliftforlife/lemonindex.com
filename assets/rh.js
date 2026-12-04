@@ -10,7 +10,9 @@
         var n = (e.textContent.match(/[\d,]+/g) || []).map(function (s) { return +s.replace(/,/g, ''); });
         if (n.length) { lo = Math.min(lo, n[0]); hi = Math.max(hi, n[n.length - 1]); }
       });
-      var em = g.querySelector('.rh-gr'); if (em && hi) em.textContent = money(lo) + '–' + money(hi);
+      var em = g.querySelector('.rh-gr'); if (!em || !hi) return;
+      // 12-04: a group whose cheapest and dearest jobs are more than 10x apart shows where it starts, not a "$350–$100,000" range
+      em.textContent = lo > 0 && hi > lo * 10 ? 'from ' + money(lo) : money(lo) + '–' + money(hi);
     });
   }
   function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }

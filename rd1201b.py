@@ -11,7 +11,8 @@
 import re as _rd2re, html as _rd2h, statistics as _rd2st
 from bs4 import BeautifulSoup as _RD2BS
 
-RD2_V = '1'
+RD2_V = '2'
+RD2_SHOW = 6   # 12-04: repairs shown before "Show all" on a year's Repairs page
 RD2_CSS = RD_CSS + f'<link rel="stylesheet" href="/assets/rd2.css?v={RD2_V}">'   # rd.css too: some sub pages get no phase 1 block
 RD2_JS = f'<script src="/assets/rd2.js?v={RD2_V}" defer></script>'
 _rd2e = lambda s: _rd2h.escape(str(s), quote=True)
@@ -84,7 +85,8 @@ def rd2_repairs(doc):
     lists = [(m.start(), m.end(), m.group(1)) for m in _rd2re.finditer(r'<ul class="rst-list">(.*?)</ul>', doc[h.end():nx], _rd2re.S)]
     if not lists: return doc
     priced, none = [], []
-    top = list(_rd2re.finditer(r'<ul class="rst-list">(.*?)</ul>', doc[max(0, h.start() - 30000):h.start()], _rd2re.S))   # the short top list just above: in the search too
+    tb = max(0, h.start() - 30000)
+    top = list(_rd2re.finditer(r'<ul class="rst-list">(.*?)</ul>', doc[tb:h.start()], _rd2re.S))   # the short top list just above: in the search too
     for _, _, inner in ([(0, 0, top[-1].group(1))] if top else []) + lists:
         for li in _rd2re.findall(r'<li\b.*?</li>', inner, _rd2re.S):
             nm = (_rd2re.search(r'<span class="rst-n">(.*?)(?:<small>|</span>)', li, _rd2re.S) or [None, ''])[1]
@@ -103,10 +105,17 @@ def rd2_repairs(doc):
     tools = (f'{RD2_CSS}<div class="rd2-rf"><input type="search" class="rd2-q" placeholder="Search {len(priced)} repairs" aria-label="Search repairs" autocomplete="off">'
              f'<div class="rd2-chips"><button type="button" class="rd2-chip" data-s="" aria-pressed="true">All</button>{chips}</div></div>')
     tail = (f'<p class="rd-none rd2-nx">{len(none)} more repair{"s" if len(none) != 1 else ""} with too little data for a number. <a href="#paid">Tell us what you paid</a></p>' if none else '')
-    new = tools + f'<ul class="rst-list rd2-list">{"".join(li for _, _, li in priced)}</ul><p class="rd-none rd2-empty" hidden>No repair matches.</p>' + tail + RD2_JS
+    # 12-04 (audit step 5: the Repairs page ran 10+ phone screens): one list instead of the top 8 + every repair again; the priciest
+    # RD2_SHOW show, the rest wait behind "Show all N repairs" (search and the system chips still look through all of them)
+    lis = [li if i < RD2_SHOW else li.replace('<li', '<li hidden data-more="1"', 1) for i, (_, _, li) in enumerate(priced)]
+    more = f'<button type="button" class="rd-btn2 rd2-all">Show all {len(priced)} repairs</button>' if len(priced) > RD2_SHOW else ''
+    new = tools + f'<ul class="rst-list rd2-list">{"".join(lis)}</ul><p class="rd-none rd2-empty" hidden>No repair matches.</p>' + more + tail + RD2_JS
     o = h.end(); seg = doc[o:nx]
     seg = seg[:lists[0][0]] + new + ''.join(seg[lists[i][1]:lists[i + 1][0]] for i in range(len(lists) - 1)) + seg[lists[-1][1]:]
-    return doc[:h.start()] + f'<h2 class="sb-sh">All {len(priced)} priced repairs</h2>' + seg + doc[nx:]
+    pre = doc[:h.start()]
+    if top:   # the top list's repairs are all in the one list now
+        t = top[-1]; pre = pre[:tb + t.start()] + pre[tb + t.end():]
+    return pre + seg + doc[nx:]
 
 # ---------- #7 What owners say ----------
 def rd2_owners(fid, y, doc):

@@ -11,7 +11,7 @@
 # Styles: assets/owners.css (linked from the box, so no page head changes); assets/owners.js swaps the chart's "Lower is better" line.
 import html as _ownh, json as _ownj, re as _ownre
 
-OWN_V = '1203e'
+OWN_V = '1204a'
 OWN_ON = True
 _OWN = _ownj.load(open('data/owner_boxes.json', encoding='utf-8')) if os.path.exists('data/owner_boxes.json') else {}
 _OWN_YEAR = _ownre.compile(r'^/cars/([a-z0-9-]+)/(\d{4})/$')

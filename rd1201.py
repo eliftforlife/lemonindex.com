@@ -552,12 +552,12 @@ def _rd_one_rest(doc):
     seen = [False]
     def one(mm):
         if seen[0]: return ''
-        seen[0] = True; return '<script src="/assets/rest.js?v=4" defer></script>'
+        seen[0] = True; return '<script src="/assets/rest.js?v=5" defer></script>'
     return _RD_REST_JS.sub(one, doc)
 
 # ---------- the hook ----------
 _RD_YEAR = _rdre.compile(r'/cars/(.+?)/(\d{4})/(?:(problems|repairs|recalls|mileage|engines)/)?')
-_RD_MODEL = _rdre.compile(r'/cars/([^/]+)/')
+_RD_MODEL = _rdre.compile(r'/cars/([^/]+' + ('|' + MH_SLASH if globals().get('MH_SLASH') else '') + r')/')   # 12-04: + slash ids (model_hero.py)
 _RD_TF = _rdre.compile(r'<ol class="tf-l">.*?</ol>(?:<p class="yc-cap">Specific parts named.*?</p>)?', _rdre.S)
 _RD_ASKL = _rdre.compile(r'<ol class="yask-l">.*?</ol>(?:<p class="yc-cap">From this year.*?</p>)?', _rdre.S)
 _RD_WORDS = _rdre.compile(r'(?:<blockquote>(?:(?!</section>).)*?</blockquote>|<details><summary>More owner reports</summary>(?:(?!</section>).)*?</details>)+', _rdre.S)

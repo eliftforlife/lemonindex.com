@@ -17,7 +17,7 @@ MR_V = 6
 _MR_CSS = f'<link rel="stylesheet" href="/assets/mr.css?v={MR_V}">'
 _MR_JS = f'<script defer src="/assets/mr.js?v={MR_V}"></script>'
 MR_ASSET_CSS = _MR_CSS   # cmp_pages.py (M7) loads the same sheet
-_MR_PATH = re.compile(r'^/cars/([a-z0-9-]+)/(youtube/)?$')
+_MR_PATH = re.compile(r'^/cars/([a-z0-9-]+' + ('|' + MH_SLASH if globals().get('MH_SLASH') else '') + r')/(youtube/)?$')   # 12-04: + slash ids (model_hero.py)
 _mre = lambda s: _mrh.escape(str(s), quote=True)
 
 
