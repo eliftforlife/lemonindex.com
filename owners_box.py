@@ -11,7 +11,7 @@
 # Styles: assets/owners.css (linked from the box, so no page head changes); assets/owners.js swaps the chart's "Lower is better" line.
 import html as _ownh, json as _ownj, re as _ownre
 
-OWN_V = '1203d'
+OWN_V = '1203e'
 OWN_ON = True
 _OWN = _ownj.load(open('data/owner_boxes.json', encoding='utf-8')) if os.path.exists('data/owner_boxes.json') else {}
 _OWN_YEAR = _ownre.compile(r'^/cars/([a-z0-9-]+)/(\d{4})/$')
@@ -141,7 +141,7 @@ def _own_year_page(fid, y, doc):
     return doc[:i] + summ2 + '</summary>' + f'<div class="cpl-b mhb-af own-w">{body}</div>' + doc[j + 10:]
 
 
-def own_years_html(fid):
+def own_years_html(fid, have=None):   # have = years the model page itself links to (no link to a year page that isn't built)
     ys = (_OWN.get(fid) or {}).get('years') or {}
     rows = []
     for y in sorted((int(k) for k in ys), reverse=True):
@@ -156,7 +156,8 @@ def own_years_html(fid):
                    f'<i class="u" style="width:{up}%"></i></span><b class="own-yc">{r["happy"]} of {t}</b>')
         else:
             val = '<span class="own-yt none"></span><b class="own-yc">too few</b>'
-        rows.append(f'<a class="own-y" href="/cars/{fid}/{y}/#owners-say"><span class="own-yn">{y}</span>{val}</a>')
+        if have is None or str(y) in have: rows.append(f'<a class="own-y" href="/cars/{fid}/{y}/#owners-say"><span class="own-yn">{y}</span>{val}</a>')
+        else: rows.append(f'<div class="own-y"><span class="own-yn">{y}</span>{val}</div>')
     if not rows: return ''
     car, short = _own_names(fid)
     tot = sum(r.get('verdicts', 0) for r in ys.values())
@@ -170,7 +171,7 @@ def own_years_html(fid):
 
 def _own_model_page(fid, doc):
     if 'data-v="owners"' in doc: return doc
-    yh = own_years_html(fid)
+    yh = own_years_html(fid, set(_ownre.findall(r'href="/cars/' + _ownre.escape(fid) + r'/(\d{4})/', doc)))
     if not yh: return doc
     i = doc.find('<section class="yyears noph" id="years">')
     if i < 0: return doc
