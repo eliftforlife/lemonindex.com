@@ -135,6 +135,14 @@ def _qg_thin(u):
 if globals().get('QG_DRY'): pass   # 12-03: a dry run (scratch harness) stops here with the rules defined; nothing below writes
 elif QM.ON:
     THIN = set(_jl(_QG_THIN_F) or [])
+    # 12-03 audit step 3: the pages this quick build wrote get the same check, so a page added between full builds (the Lamborghini
+    # Temerario's 110-word 0-60 and buying pages, YouTube-rank quick build) can't reach the sitemap. Only adds; the next full build redoes the list.
+    _qg_new = [u for u in dict.fromkeys(urls) if QM.want(u) and u not in THIN]
+    if _qg_new:
+        _QG_CLK = _qg_clicks()
+        _qg_add = {u for u in _qg_new if _qg_thin(u) and _QG_CLK.get(u, 0) < QG['CLICKS_MIN']}
+        THIN |= _qg_add
+        print('quality gate (quick):', len(_qg_add), 'of', len(_qg_new), 'rebuilt pages are thin', sorted(_qg_add)[:8])
 else:
     _QG_SEEN = _qg_seen(); json.dump(sorted(_QG_SEEN), open(_QG_SEEN_F, 'w', encoding='utf-8'), indent=0)
     _QG_CLK = _qg_clicks()

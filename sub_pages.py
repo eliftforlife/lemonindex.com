@@ -21,6 +21,18 @@ SUB_THIN = set()   # subpages with under 60 words of their own (noindex, out of 
 # of the sitemap, via SUB_THIN + quality_gate.py) so old links and bookmarks don't 404.
 SUB_INLINE_WORDS = 60
 SUB_INLINE = {}   # subpage url -> card key, for the ones that stayed dropdowns
+# 12-03 site audit step 3 ("the 5 near-empty pages still indexable", 44-109 words: the Ferrari 612 / Daytona SP3 / Purosangue 0-60 cards,
+# the Ferrari 599 / Venom GT problems cards): the card stays a dropdown on the car page (nothing is lost) and the old address becomes a
+# redirect stub to the car page, the same stub alias_pages.py writes (meta refresh + canonical, noindex, out of the sitemap). No video
+# links them (checked 12-03). Audit step 4 widens this to the other near-empty card pages.
+SUB_REDIRECT = {'/cars/ferrari-599/problems/', '/cars/ferrari-612/0-60/', '/cars/ferrari-daytona-sp3/0-60/', '/cars/ferrari-purosangue/0-60/',
+                '/cars/hennessey-venom-gt/problems/'}
+def _sb_stub(u, tgt):
+    f = os.path.join(OUT, u.strip('/'), 'index.html'); os.makedirs(os.path.dirname(f), exist_ok=True)
+    with open(f, 'w', encoding='utf-8') as fh:
+        fh.write('<!doctype html><!--lx-alias--><html lang="en"><head><meta charset="utf-8"><title>Moved | The Lemon Index</title><meta name="robots" content="noindex">'
+                 f'<link rel="canonical" href="{BASE}{tgt}"><meta http-equiv="refresh" content="0; url={tgt}"><meta name="viewport" content="width=device-width,initial-scale=1"></head>'
+                 f'<body style="font-family:system-ui,sans-serif;padding:24px"><p>This page is now part of <a href="{tgt}">lemonindex.com{tgt}</a>.</p></body></html>')
 SUB_CARS = {
     '/jdm/acura-integra-gs-r/': {
         'name': 'Integra GS-R', 'crumb': '<a href="/jdm/">JDM</a> · <a href="/jdm/acura-integra-gs-r/">Acura Integra GS-R</a>',
@@ -353,6 +365,11 @@ def _sub_hook(path, body, cfg):
         # 12-02 (Elijah approved, page-audit-1202): a year's mileage card always stays on the year page ("When problems show up", rh1202.py
         # bands); /<year>/mileage/ is still written so old links work, but noindex + out of the sitemap (SUB_FOLD_KEYS, quality_gate.py)
         if key in SUB_FOLD_KEYS or len(re.sub(r'<[^>]+>', ' ', inner).split()) < SUB_INLINE_WORDS: SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
+        if u in SUB_REDIRECT:   # 12-03 audit step 3: the card stays a dropdown on the car page and its old address forwards there
+            SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
+            if QM.want(u): _sb_stub(u, path)
+            if isinstance(PD.get(u), dict): PD[u].pop('sb', None)   # not a card page any more (SUB_ALL)
+            continue
         if u not in NOFB: globals()['NOFB'] = tuple(NOFB) + (u,)   # no feedback box on these short pages
         page(u, title.replace('&#39;', "'"), desc, sub)
         if u not in SUB_URLS: SUB_URLS.append(u)

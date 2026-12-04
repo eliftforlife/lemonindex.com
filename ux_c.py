@@ -275,6 +275,7 @@ elif UXC == 'compare':
         D = _PD[slug]; A = _load(f'data/perf/{slug}.auto.json') or {}
         SCY = {**(A.get('scores') or {}), **(_SCYJ or {})}
         YS = (_YSJ or {}).get(D.get('yt_model') or '', {}) or (SCY.get(D.get('yt_study') or '') or {}).get('years') or {}
+        if D.get('yt_must'): YS = {}   # 12-03 audit step 3: no tone from a study that pulled unrelated videos (perf_page.py)
         nh = A.get('nhtsa') or {}; rc = A.get('recalls') or {}; out = []
         for g in D['gens']:
             vs = g['variants']
