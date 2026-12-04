@@ -149,3 +149,7 @@ details.sec>summary .rl{font-weight:700}
 .lnk{border:0;background:none;padding:0;color:#0066cc;font-size:15px;font-weight:600;cursor:pointer}
 .cd .back{border:0;background:none;color:#0066cc;font-size:16px;font-weight:600;padding:0}
 [hidden]{display:none!important}
+/* 12-04 "Parts this car will need soon": EPN-tagged eBay searches under the tiles; the commission line sits right above the block */
+.lcp{margin:20px 0 4px}.lcp .lcp-d{margin:0 0 6px;font-size:13px}.lcp-h{font-size:17px;font-weight:700;margin:0 0 6px}
+.lcp-l a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:inherit}.lcp-l a:hover{text-decoration:none}
+.lcp-l a>span:first-child{min-width:0}.lcp-l small{display:block;color:var(--gray);font-size:14px}.lcp-go{white-space:nowrap;color:#0066cc;font-size:14px}

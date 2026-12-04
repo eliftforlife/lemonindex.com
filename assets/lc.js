@@ -180,6 +180,9 @@
         F.year.value = S.f.year; F.miles.value = commas(S.f.miles); F.price.value = commas(S.f.price); F.trim.value = S.f.trim;
         if (F.model.options.length > 1) F.model.value = S.f.model;
         el.textContent = 'Filled in from the listing. ' + (S.km ? 'It says ' + commas(String(S.km)) + ' km, so we put ' + commas(S.f.miles) + ' miles. ' : '') + 'Check it’s right.';
+        // 12-04: the check refuses these without using a check; say so before the shopper confirms anything
+        if (j.region === 'non-us') el.textContent = ERR['non-us'];
+        else if (j.thin && !S.imgs.length) el.textContent = ERR.thin;
         engines(); ready();
       });
     };
@@ -257,6 +260,8 @@
     fields: 'Check the year, model and miles.', image: 'A screenshot didn’t work. Use up to 3 JPG or PNG screenshots under 2 MB each.',
     busy: 'Too many checks at once. Wait a few minutes.', 'free-limit': 'Free checks are limited for now. Try again tomorrow, or get a pack of 20 for $5.', timeout: 'That took too long. Try again in a minute.', upstream: 'Something went wrong on our side. Try again in a minute.',
     format: 'Something went wrong on our side.', cut: 'Something went wrong on our side.', refused: 'We couldn’t check this listing.',
+    'non-us': 'This looks like a listing from outside the US. Our prices, recalls and repair costs are US data, so we can’t check it.',
+    thin: 'Paste the whole listing: the seller’s description with the price and miles. A link or one line isn’t enough.',
     offline: 'You seem to be offline.', 'not-configured': 'The Listing Checker is being set up. Try again later.', data: 'Our data didn’t load. Try again in a minute.'};
   function run() {
     var text = String(S.text || '').trim(), car = {year: +S.f.year, model: S.f.model, trim: S.f.trim.replace(/[\u200b-\u200f\u202a-\u202e\u2060\ufeff]/g, '').replace(/[\s\u00a0]+/g, ' ').trim().slice(0, 60), miles: +digits(S.f.miles), price: digits(S.f.price) ? +digits(S.f.price) : null};
@@ -423,7 +428,13 @@
     else if (whyTxt) add('why', 'Our read', {val: 'Why', sub: 'Tap to read', html: whyTxt});
     var tiles = '<div class="tiles">' + T.map(function (t, i) {
       return '<button type="button" class="tile ' + t.tone + '" data-t="' + i + '"><span class="tl">' + esc(t.label) + '</span><b class="tv num">' + esc(t.val) + '</b><span class="ts">' + esc(t.sub || '') + '</span></button>'; }).join('') + '</div>';
-    var foot = '';
+    // 12-04 parts this car will need soon: EPN-tagged eBay searches the Worker built from our data (never on a shared page or a refused check);
+    // the commission line sits right above the block, and only eBay search links are ever shown
+    var PI = shared || !j.parts ? [] : (j.parts.items || []).filter(function (x) { return /^https:\/\/www\.ebay\.com\/sch\/i\.html\?[^"<>\s]*$/.test(String(x.url || '')); }).slice(0, 5);
+    var parts = PI.length ? '<div class="lcp"><p class="note lcp-d">' + esc(j.parts.note) + '</p><p class="lcp-h">Parts this car will need soon</p><ul class="items lcp-l">' + PI.map(function (x) {
+      return '<li><a href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank" data-part="' + esc(x.key) + '"><span><b>' + esc(x.label) + '</b><small>' + esc(x.why) + '</small></span><span class="lcp-go">Search eBay ›</span></a></li>'; }).join('') +
+      '</ul>' + (j.parts.fit ? '<p class="note">' + esc(j.parts.fit) + '</p>' : '') + '</div>' : '';
+    var foot = parts;
     if (shared) foot += '<p class="say sm">Run your own check to see the full write-up: red flags and what to ask the seller.</p><div class="row2"><a class="btn" href="/listing-check/">Listing Checker</a></div>';
     else foot += '<div class="row2">' + (j.rid ? '<button class="btn ghost" id="share" type="button">Share</button>' : '') + '<button class="btn" id="again" type="button">Check another listing</button></div><p class="note" id="shmsg"></p>';
     var go = [];

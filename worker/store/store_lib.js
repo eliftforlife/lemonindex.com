@@ -156,6 +156,8 @@ async function sweep(env) {                                         // ~1 in 50 
     env.DB.prepare('DELETE FROM lc_share WHERE exp < ?').bind(t)]);
   try { await env.DB.prepare('DELETE FROM lc_notes WHERE day < ?').bind(new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10)).run(); }   // own try: a D1 without the table yet never fails a write
   catch (e) { console.log('lc: note sweep failed', e && e.name); }
+  try { await env.DB.prepare('DELETE FROM lc_fail WHERE day < ?').bind(new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10)).run(); }
+  catch (e) { console.log('lc: fail sweep failed', e && e.name); }
 }
 const ipOf = req => req.headers.get('CF-Connecting-IP') || 'none';
 const bearer = req => { const m = /^Bearer (lss_[A-Za-z0-9_-]{43})$/.exec(req.headers.get('Authorization') || ''); return m ? m[1] : null; };
@@ -706,6 +708,16 @@ async function lcNote(env, out, prep) {
     await env.DB.prepare('INSERT INTO lc_notes (note, model, year, day) VALUES (?1, ?2, ?3, ?4)').bind(n, prep.read.car.id, prep.read.year, lcDay()).run();
   } catch (e) { console.log('lc: note failed', e && e.name); }
 }
+// 12-04 (Elijah: "start counting failed checks"): one row per POST /lc/check that doesn't end in a result, for the nightly report. reason =
+// a short code (short, long, thin, non-us, nodata:car, busy, none, paused, free-limit, fields:miles, image, upstream, timeout, refused,
+// format...), model = our model id when we know it, chars = the pasted text's length, used = 'free' | 'paid' when the try still used a check
+// (a billed AI failure). NEVER stored: the ad text, the email, the account id, the IP. Never fails the request. Swept after 180 days.
+async function lcFail(env, reason, { model = null, chars = null, used = null } = {}) {
+  try {
+    await env.DB.prepare('INSERT INTO lc_fail (day, reason, model, chars, used, at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)')
+      .bind(lcDay(), String(reason || 'unknown').slice(0, 40), model, Number.isInteger(chars) ? chars : null, used || null, now()).run();
+  } catch (e) { console.log('lc: fail count failed', e && e.name); }
+}
 // round 2: the share copy of a finished check (private for a day until the owner shares it). Never fails a check; null = no link offered.
 async function lcShareSave(env, s, out) {
   try {
@@ -752,44 +764,52 @@ async function lcRoute(ctx, s, ip) {
     return json(ctx, { url: `${SITE}/listing-check/r/#${r.id}`, exp: t + LC_SHARE_TTL });
   }
   if (m === 'POST' && p === '/lc/check') {
-    const b = await body(req, IMG_B64_MAX * IMG.MAX_N + 12000); if (!b || typeof (b.text == null ? '' : b.text) !== 'string') return json(ctx, { error: 'bad' }, 400);
+    // 12-04: every way out that isn't a result is counted in lc_fail (no ad text, no account); no() = that answer + its row
+    let chars = null, model = null;
+    const no = async (reason, o, status, used = null) => { await lcFail(env, reason, { model, chars, used }); return json(ctx, o, status); };
+    const b = await body(req, IMG_B64_MAX * IMG.MAX_N + 12000); if (!b || typeof (b.text == null ? '' : b.text) !== 'string') return no('bad', { error: 'bad' }, 400);
     const text = String(b.text || '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, ' ').trim();
+    chars = text.length; if (b.car && typeof b.car.model === 'string' && /^[a-z0-9-]{1,60}$/.test(b.car.model)) model = b.car.model;
     let images = null, car = b.car == null ? null : b.car;
-    try { images = checkImages(b.images != null ? b.images : b.image != null ? [b.image] : null); } catch (e) { return json(ctx, { error: 'image' }, 400); }
-    if (images && !car) return json(ctx, { error: 'fields' }, 400);                 // screenshots need the confirmed car: we look it up before any paid call
-    if (!images && text.length < LC.MIN_IN) return json(ctx, { error: 'short' }, 400);
-    if (text.length > LC.MAX_IN) return json(ctx, { error: 'long', max: LC.MAX_IN }, 413);
-    if (await limited(env, 'lcu|' + s.uid, 30, HOUR) || await limited(env, 'lci|' + ip, 60, DAY)) return json(ctx, { error: 'busy' }, 429);
-    if (!env.LC_AI) return json(ctx, { error: 'not-configured' }, 503);           // the AI Worker binding (worker/lc-ai); this Worker never holds the API key
+    try { images = checkImages(b.images != null ? b.images : b.image != null ? [b.image] : null); } catch (e) { return no('image', { error: 'image' }, 400); }
+    if (images && !car) return no('fields', { error: 'fields' }, 400);                 // screenshots need the confirmed car: we look it up before any paid call
+    if (!images && text.length < LC.MIN_IN) return no('short', { error: 'short' }, 400);
+    if (text.length > LC.MAX_IN) return no('long', { error: 'long', max: LC.MAX_IN }, 413);
+    if (await limited(env, 'lcu|' + s.uid, 30, HOUR) || await limited(env, 'lci|' + ip, 60, DAY)) return no('busy', { error: 'busy' }, 429);
+    if (!env.LC_AI) return no('not-configured', { error: 'not-configured' }, 503);           // the AI Worker binding (worker/lc-ai); this Worker never holds the API key
     const st = await lcState(env, s);
-    if (st.capAll) { console.log('lc: ALL-checks monthly cap reached'); return json(ctx, { error: 'paused', left: lcLeft(st) }, 402); }
-    if (!st.free && !st.credits) return json(ctx, { error: st.paused ? 'paused' : 'none', left: lcLeft(st) }, 402);
+    if (st.capAll) { console.log('lc: ALL-checks monthly cap reached'); return no('paused', { error: 'paused', left: lcLeft(st) }, 402); }
+    if (!st.free && !st.credits) return no(st.paused ? 'paused' : 'none', { error: st.paused ? 'paused' : 'none', left: lcLeft(st) }, 402);
     // read the ad and look up our data FIRST (no paid call, nothing taken): no data for the car = nothing is used, nothing to give back
     let prep;
     try { prep = await prepCheck(env, text, car, images); }
-    catch (e) { if (e instanceof LcError) return json(ctx, { error: e.code, used: null, left: lcLeft(st) }, e.status); throw e; }
+    catch (e) { if (e instanceof LcError) return no(e.code, { error: e.code, used: null, left: lcLeft(st) }, e.status); throw e; }
+    model = (prep.shown && prep.shown.model) || (prep.read && prep.read.model) || model;
+    // 12-04: a listing from outside the US, or one line / a bare link: refused before a check is taken (the free check is never touched)
+    if (prep.kind === 'refuse') return no(prep.why, { error: prep.why, used: null, left: lcLeft(st) }, 422);
     if (prep.kind === 'nodata') await lcMiss(env, s, prep.miss);
-    if (prep.kind === 'nodata') return json(ctx, { kind: 'nodata', read: prep.read, why: prep.why, range: prep.range, used: null, left: lcLeft(st) });
+    if (prep.kind === 'nodata') return no('nodata:' + prep.why, { kind: 'nodata', read: prep.read, why: prep.why, range: prep.range, used: null, left: lcLeft(st) }, 200);
     // free-check farming: at most LC_FREE_IP_DAY accounts per IP a day may start their free checks
     let ipCapped = false;
     if (st.fresh && st.free > 0 && await limited(env, 'lcfg|' + ip, LC_FREE_IP_DAY, DAY)) { st.free = 0; ipCapped = true; }
-    if (!st.free && !st.credits) return json(ctx, { error: 'free-limit', left: lcLeft(st) }, 429);
+    if (!st.free && !st.credits) return no('free-limit', { error: 'free-limit', left: lcLeft(st) }, 429);
     // take a check, then reserve its worst-case cost; if the caps have no room for a free one, try a paid one (a paid check only needs the all-checks cap)
     let kind = await lcTake(env, s, st), rs = null;
-    if (!kind) return json(ctx, { error: 'none', left: lcLeft(await lcState(env, s)) }, 402);
+    if (!kind) return no('none', { error: 'none', left: lcLeft(await lcState(env, s)) }, 402);
     const hold = LC_RESERVE + (images ? images.length : 0) * LC_IMG_RESERVE;
     rs = await lcReserve(env, kind, hold);
     if (!rs && kind === 'free') {
       await lcUndo(env, s, st, kind); st.free = 0;
       kind = await lcTake(env, s, st, ['paid']); rs = kind ? await lcReserve(env, kind, hold) : null;
     }
-    if (!rs) { if (kind) await lcUndo(env, s, st, kind); const l = await lcState(env, s); console.log('lc: no room under the spend caps'); return json(ctx, { error: 'paused', left: lcLeft(l) }, 402); }
+    if (!rs) { if (kind) await lcUndo(env, s, st, kind); const l = await lcState(env, s); console.log('lc: no room under the spend caps'); return no('paused', { error: 'paused', left: lcLeft(l) }, 402); }
     let out;
     try { out = await finishCheck(env, prep, text); }
     catch (e) {
       // the AI Worker's own answer says what it cost (billed or not); with no answer at all we can't know, so the reservation stays booked
       if (e && e.known) await lcSettle(env, rs, e.cost || 0);
       const back = e && e.billed ? false : await lcGiveBack(env, s, st, kind);   // billed (refusal, cut, format, timeout): the check is used
+      await lcFail(env, e instanceof LcError ? e.code : 'error', { model, chars, used: back ? null : kind });
       if (e instanceof LcError) return json(ctx, { error: e.code, used: back ? null : kind, left: lcLeft(await lcState(env, s)) }, e.status);
       throw e;
     }

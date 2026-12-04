@@ -1297,6 +1297,133 @@ await test('feed: cached 60 s, then Stripe again; Stripe down -> the last good f
     assert.equal(checkInput({ facts, ad_text: '', images: [{ type: 'image/svg+xml', data: png }] }), null);
     assert.equal(AI.IMG_TOKENS, 4784); assert.equal(AI.IMG_MAX_N, 3); assert.equal(AI.MODEL, 'claude-sonnet-5-5'); assert.equal(AI.MAX_TOKENS, 3000);
   });
+  // ---- 12-04: the 4 bugs found in the real checks (lc_ads), failed-check counting, and the eBay parts block
+  const fails = () => env.DB.raw.prepare('SELECT * FROM lc_fail ORDER BY id').all();
+  await test('12-04 bug 1: masked or spelled-out mileage is 187,000 or unknown, never 187', async () => {
+    for (const t of ['2010 Hyundai Sonata GLS, 187,xxx miles, $2,000', 'Mileage: 187,xxx. Asking $2,000', '187xxx miles, $2000 obo', '187,XXX mi', '187,*** miles', '187 thousand miles', 'Odometer: 187k'])
+      assert.equal(V2L.readNumbers(t).miles, 187000, t);
+    for (const t of ['18x,xxx miles, $2,000', 'Mileage: 1XX,XXX', 'Mileage: 1**,*** $2,000']) assert.equal(V2L.readNumbers(t).miles, null, t);
+    assert.equal(V2L.readNumbers('Asking $4,xxx, 120k miles').price, null);                        // a masked price is never guessed
+    assert.equal(V2L.readNumbers('Low miles 2016 Accord, 98k miles, $9000').miles, 98000);         // a year after "miles" is not the miles
+    // and a misread that still says 187 on an old car never reaches the ad stats as 187
+    const prep = { read: { car: { id: 'hyundai-sonata' }, year: 2010 }, nums: { miles: 187, price: 2000, seller: null }, agrees: true };
+    assert.equal(V2L.adFacts('2010 Hyundai Sonata, 187 miles, $2,000', prep).miles, null);
+    assert.equal(V2L.adFacts('2010 Hyundai Sonata, 187 miles, $2,000', { ...prep, nums: { ...prep.nums, miles: 187000 } }).miles, 187000);
+    // /lc/read pre-fills 187,000 from the real ad's wording
+    const U = await signin('masked@example.com');
+    const rd = await call('POST', '/lc/read', { token: U.token, body: { text: '2016 Honda Accord EX, 187,xxx miles, asking $3,500. Runs and drives, cold AC.' } });
+    assert.equal(rd.j.miles, 187000);
+  });
+  await test('12-04 bug 2: the engine and transmission come from the ad\'s own words (535i is never a 528i; a manual is never an automatic)', async () => {
+    const G6 = { '2.0t': '2.0L turbo I4 (N20, 528i 2012-2016)', '3.0d': '3.0L turbo-diesel I6 (N57, 535d)', '3.0t': '3.0L turbo I6 (N55, 535i; 2011 528i used the non-turbo N52)',
+      '4.4tt': '4.4L twin-turbo V8 (N63 / N63TU, 550i)', 'hyb': 'ActiveHybrid 5 (N55 turbo I6 + motor, Li-ion)' };
+    assert.equal(V2L.engineFor('2013 BMW 535i xDrive, bought it in 2015, 98k miles', G6), '3.0t');       // "in 2015" once read as N20 (the 528i)
+    assert.equal(V2L.engineFor('Clean 2014 BMW 535i M Sport', G6), '3.0t');
+    assert.equal(V2L.engineFor('2014 BMW 528i, N20 turbo four', G6), '2.0t');
+    assert.equal(V2L.engineFor('2012 BMW 550i', G6), '4.4tt'); assert.equal(V2L.engineFor('2014 BMW 528i', G6), null);   // 528i = two engines in 2011-2016: not sure
+    assert.equal(V2L.engineFor('selling in 2020, runs great', G6), null);
+    const G5 = { 'n52': '3.0L N52 I6 (525i / 530i / 528i)', 'n54': '3.0L N54 twin-turbo I6 (535i)' };
+    assert.equal(V2L.engineFor('2008 BMW 535i', G5), 'n54'); assert.equal(V2L.engineFor('2008 BMW 528i', G5), 'n52');
+    const IDXB = { v: 1, models: [...IDX.models, ['bmw-5-series', 'BMW 5 Series', 'BMW', 2000, 2025, ['5 SERIES', '528I', '530I']]] };
+    for (const t of ['2013 BMW 535i xDrive, 98k miles, $11,500', '2013 535i for sale, 98k miles']) { const r = readCar(t, IDXB); assert.equal(r.car && r.car.id, 'bmw-5-series', t); assert.equal(r.year, 2013); }
+    // transmission: only clear phrases
+    for (const t of ['2012 Civic Si. Manual. 98k miles', '6-speed manual', '5 spd manual, cold AC', 'Manual transmission', 'stick shift', 'Transmission: Manual', '6MT', 'transmisión estándar']) assert.equal(V2L.readTrans(t), 'manual', t);
+    for (const t of ['Automatic, cold AC', 'Runs great. Automatic. 98k miles', 'automatic transmission', '6-speed automatic', 'CVT', 'Transmission: Automatic', 'transmisión automática']) assert.equal(V2L.readTrans(t), 'automatic', t);
+    for (const t of ['manual windows, owner\'s manual included, automatic headlights', 'sticker on the window', 'manual seats', 'Comes with the owner\'s manual.', 'Owners manual, 2 keys', 'Has the service manual.'])
+      assert.equal(V2L.readTrans(t), null, t);
+    // a schedule line for the automatic is left out on a manual car; a torque converter job is never priced on one
+    const Gt = { y: [2013, 2017], eng: { '2.4': '2.4L I4' }, cost: {}, maint: { items: [{ job: 'transmission-fluid', every_mi: null, first_mi: 60000, note: 'Automatic transaxle, fluid and filter' },
+      { job: 'spark-plugs', every_mi: 100000 }], watch: [{ job: 'transmission-fluid', why: 'CVT judder past 80K' }], src: {} } };
+    assert.deepEqual(V2L.maintAt(Gt, 2015, '2.4', 120000, null, 'manual').done.map(m => m.job), ['spark-plugs']);
+    assert.deepEqual(V2L.maintAt(Gt, 2015, '2.4', 120000, null, 'manual').soon, []);
+    assert.deepEqual(V2L.maintAt(Gt, 2015, '2.4', 120000, null, null).done.map(m => m.job).sort(), ['spark-plugs', 'transmission-fluid']);
+    const fx = V2L.fixesFrom([{ job: 'torque-converter', what: '' }], G, { names: { 'torque-converter': 'Torque converter' } }, '2.4', null, 'manual');
+    assert.equal(fx[0].job, 'other');
+    // through the route: the ad's words win over the trim box, and Claude is told the ad's transmission
+    const U = await signin('trans@example.com');
+    const car = { year: 2016, model: 'honda-accord', trim: '2.4L EX', miles: 120000, price: 9000 };
+    const r = await call('POST', '/lc/check', { token: U.token, body: { text: '2016 Honda Accord EX-L V6 6-speed manual, 120,000 miles, $9,000. Clean title, new clutch last year.', car } });
+    assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.read.engine, '3.5L V6 J35Y1 (EX-L V6)'); assert.equal(r.j.read.trans, 'manual');
+    const facts = JSON.parse(CL.calls.at(-1).messages[0].content[0].text.replace(/^<listing_facts>\n|\n<\/listing_facts>$/g, ''));
+    assert.equal(facts.read_from_ad.transmission, 'manual'); assert.equal(facts.read_from_ad.engine, '3.5L V6 J35Y1 (EX-L V6)');
+    assert.ok(CL.calls.at(-1).system.includes('torque converter or automatic-transmission problems when the transmission is manual'));
+  });
+  await test('12-04 bug 3: a listing from outside the US is refused before a check is taken; the odometer beats a service-history entry', async () => {
+    const UK = '2012 BMW 320d SE Saloon. Mileage: 98,000. Full service history: 2015 at 20,000 miles, 2018 at 45,000 miles, cambelt n/a. Long MOT till Aug. £4,995 ono. Collection from Leeds LS1 4AP.';
+    assert.equal(V2L.regionOf(UK), 'non-us'); assert.equal(V2L.readNumbers(UK).miles, 98000);
+    assert.equal(V2L.readNumbers('Serviced every 10,000 miles. Cambelt done at 60,000 miles. 98,000 miles on the clock.').miles, 98000);
+    for (const t of ['2014 Honda Civic, 120,000 km, $8,500, Toronto ON M5V 2T6', 'Selling my 2010 Golf TDI, petrol? no, diesel. 140k km. Tyres new. €6,500',
+      '2015 Ford Focus 1.6 petrol manual, 60k miles, MOT till June, HPI clear']) assert.equal(V2L.regionOf(t), 'non-us', t);
+    for (const t of [AD, '225.000 km, precio 9.800 dólares, vendo mi carro 2014 Honda Accord', '2016 Honda Accord EX, Austin, TX 78701, 98k miles, $15,000, new tires and brakes',
+      '2016 Honda Accord, Manchester NH, 98k miles, $15,000', 'Brand new tyres? No, new tires. 2016 Accord 98k miles $15,000']) assert.equal(V2L.regionOf(t), 'us', t);
+    const U = await signin('uk@example.com'), n0 = CL.calls.length, f0 = fails().length;
+    const r = await call('POST', '/lc/check', { token: U.token, body: { text: UK.replace('BMW 320d SE Saloon', 'Honda Accord EX').replace('2012', '2016') } });
+    assert.equal(r.s, 422); assert.equal(r.j.error, 'non-us'); assert.equal(r.j.used, null); assert.equal(r.j.left.free, 5); assert.equal(CL.calls.length, n0);
+    const car = { year: 2016, model: 'honda-accord', trim: '', miles: 98000, price: 6000 };
+    const r2 = await call('POST', '/lc/check', { token: U.token, body: { text: UK.replace('2012 BMW 320d', '2016 Honda Accord'), car } });
+    assert.equal(r2.s, 422); assert.equal(r2.j.error, 'non-us'); assert.equal((await call('GET', '/lc/me', { token: U.token })).j.free, 5);
+    const rows = fails().slice(f0); assert.deepEqual(rows.map(x => x.reason), ['non-us', 'non-us']); assert.equal(rows[1].model, 'honda-accord');
+    const rd = await call('POST', '/lc/read', { token: U.token, body: { text: UK } }); assert.equal(rd.j.region, 'non-us'); assert.equal(rd.j.miles, 98000);
+  });
+  await test('12-04 bug 4: one line or a bare link is refused without using the free check (and without a Claude call)', async () => {
+    const U = await signin('thin@example.com'), n0 = CL.calls.length, f0 = fails().length;
+    const car = { year: 2016, model: 'honda-accord', trim: '', miles: 98000, price: 15000 };
+    for (const text of ['https://www.facebook.com/marketplace/item/123456789012345/', 'https://www.facebook.com/marketplace/item/1234567/ 2016 Accord', '2016 Honda Accord EX for sale cheap']) {
+      const r = await call('POST', '/lc/check', { token: U.token, body: { text, car } });
+      assert.equal(r.s, 422, text); assert.equal(r.j.error, 'thin'); assert.equal(r.j.used, null); assert.equal(r.j.left.free, 5);
+    }
+    // text only (no confirmed fields): the year and model are there but no price or miles
+    const r = await call('POST', '/lc/check', { token: U.token, body: { text: '2016 Honda Accord EX-L sedan, clean title, runs and drives great, one owner, garage kept' } });
+    assert.equal(r.s, 422); assert.equal(r.j.error, 'thin');
+    assert.equal(CL.calls.length, n0); assert.equal((await call('GET', '/lc/me', { token: U.token })).j.free, 5);
+    assert.deepEqual(fails().slice(f0).map(x => x.reason), ['thin', 'thin', 'thin', 'thin']);
+    assert.ok(V2L.thinAd('https://x.com/a') && !V2L.thinAd('', [{ type: 'image/png', data: 'x' }]) && !V2L.thinAd(AD));
+    const rd = await call('POST', '/lc/read', { token: U.token, body: { text: 'https://www.facebook.com/marketplace/item/123/' } }); assert.equal(rd.j.thin, true);
+  });
+  await test('12-04 failed checks are counted (reason, model, length, used) with no ad text, email, account or IP', async () => {
+    const U = await signin('failcount@example.com'), f0 = fails().length;
+    await call('POST', '/lc/check', { token: U.token, body: { text: 'hi' } });
+    await call('POST', '/lc/check', { token: U.token, body: { text: 'x'.repeat(4001) } });
+    await call('POST', '/lc/check', { token: U.token, body: { text: '2009 Saab 9-3 Aero convertible, 120k miles, $4,500' } });
+    await call('POST', '/lc/check', { token: U.token, body: { text: AD, car: { year: 2016, model: 'honda-accord', miles: 900000 } } });
+    CL.stop = 'refusal'; const r = await call('POST', '/lc/check', { token: U.token, body: { text: AD } }); CL.stop = null; assert.equal(r.j.used, 'free');
+    CL.fail = 500; await call('POST', '/lc/check', { token: U.token, body: { text: AD } }); CL.fail = null;
+    const rows = fails().slice(f0);
+    assert.deepEqual(rows.map(x => [x.reason, x.model, x.used]), [['short', null, null], ['long', null, null], ['nodata:car', null, null], ['fields:miles', 'honda-accord', null],
+      ['refused', 'honda-accord', 'free'], ['upstream', 'honda-accord', null]]);
+    assert.equal(rows[0].chars, 2); assert.equal(rows[4].chars, AD.length); assert.ok(rows.every(x => /^\d{4}-\d\d-\d\d$/.test(x.day) && x.at > 0));
+    assert.deepEqual(Object.keys(rows[0]), ['id', 'day', 'reason', 'model', 'chars', 'used', 'at']);
+    assert.ok(!JSON.stringify(fails()).includes('example.com') && !JSON.stringify(fails()).includes('Accord EX'));
+    // a good check writes no row
+    const f1 = fails().length; assert.equal((await call('POST', '/lc/check', { token: U.token, body: { text: AD } })).s, 200); assert.equal(fails().length, f1);
+  });
+  await test('12-04 parts block: 3-5 parts for this car at this mileage, EPN links exactly like ebay_parts.py, the FTC line, never on a refused check', async () => {
+    assert.equal(V2L.ebayUrl('2016 Honda Accord 2.4L spark plugs', 'lc-honda-accord-2016-spark-plugs'),
+      'https://www.ebay.com/sch/i.html?_nkw=2016%20Honda%20Accord%202.4L%20spark%20plugs&_sacat=6030&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339264853&customid=lc-honda-accord-2016-spark-plugs&toolid=10001&mkevt=1');
+    assert.equal(V2L.ebayUrl("2016 Honda Accord A/C compressor (it's *new*)", 'x!y'),       // python urllib.parse.quote(safe='') for every odd character
+      'https://www.ebay.com/sch/i.html?_nkw=2016%20Honda%20Accord%20A%2FC%20compressor%20%28it%27s%20%2Anew%2A%29&_sacat=6030&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339264853&customid=x%21y&toolid=10001&mkevt=1');
+    const up = V2L.maintAt(G, 2016, '2.4', 186000, null), read = { year: 2016, car: { id: 'honda-accord', name: 'Honda Accord' } };
+    const yd = { parts_that_fail: [{ part: 'Engine stalling', complaints: 40 }, { part: 'Headlights', complaints: 54, miles: { p25: 36000, median: 41100, p75: 52700 } },
+      { part: 'Starter', complaints: 9, miles: { p25: 150000, median: 170000, p75: 200000 } }] };
+    let P = V2L.partsFor({ read, yd, G, ek: '2.4', upkeep: up, fixes: [{ job: 'brakes' }], miles: 186000 });
+    assert.equal(P.note, 'We earn a commission if you buy through these eBay links.');
+    assert.deepEqual(P.items.map(x => x.key), ['brakes', 'spark-plugs', 'starter', 'headlight-assembly']);   // the ad's repair, maintenance due, failures near this mileage first
+    assert.equal(P.items[1].why, 'Was due at 100,000 miles: replace it unless there\'s a receipt');
+    assert.ok(P.items[1].url.includes('_nkw=2016%20Honda%20Accord%202.4L%20spark%20plugs') && P.items[1].url.includes('customid=lc-honda-accord-2016-spark-plugs'));
+    assert.ok(P.items[0].url.includes('_nkw=2016%20Honda%20Accord%20brake%20pads%20and%20rotors'));   // body and brake parts: no engine size
+    assert.ok(P.items.every(x => x.url.startsWith('https://www.ebay.com/sch/i.html?') && /campid=5339264853&/.test(x.url) && !/\$|\d{3,},/.test(x.why.replace(/[\d,]+ miles|[\d,]+ owner/g, ''))));
+    P = V2L.partsFor({ read, yd: {}, G, ek: null, upkeep: null, fixes: [], miles: 50000 });                        // nothing known: 3 common wear parts
+    assert.deepEqual(P.items.map(x => [x.key, x.why]), [['brake-pads', 'Common wear part'], ['engine-air-filter', 'Common wear part'], ['battery', 'Common wear part']]);
+    assert.ok(P.items.length >= 3 && P.items.length <= 5);
+    // through the route: in the result; never on a refused check
+    const U = await signin('parts@example.com');
+    const r = await call('POST', '/lc/check', { token: U.token, body: { text: '2016 Honda Accord EX 2.4L, 186,000 miles, $3,500. Runs great, cold AC, needs brakes.',
+      car: { year: 2016, model: 'honda-accord', trim: '2.4L EX', miles: 186000, price: 3500 } } });
+    assert.equal(r.s, 200); assert.ok(r.j.parts.items.length >= 3 && r.j.parts.items.length <= 5); assert.equal(r.j.parts.note, 'We earn a commission if you buy through these eBay links.');
+    assert.ok(r.j.parts.items.every(x => x.url.includes('customid=lc-honda-accord-2016-')));
+    const bad = await call('POST', '/lc/check', { token: U.token, body: { text: 'https://www.facebook.com/marketplace/item/123456789/' , car: { year: 2016, model: 'honda-accord', miles: 186000 } } });
+    assert.equal(bad.s, 422); assert.equal(bad.j.parts, undefined);
+  });
   globalThis.fetch = prev;
 }
 console.log(`\n${pass} tests passed`);

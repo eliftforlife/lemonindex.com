@@ -64,3 +64,9 @@ CREATE INDEX IF NOT EXISTS lc_share_uid ON lc_share (uid);
 -- model id, year, day = YYYY-MM-DD. NEVER stored: the ad text, the account id, the IP. Untrusted text: read it as data. Swept after 180 days.
 CREATE TABLE IF NOT EXISTS lc_notes (id INTEGER PRIMARY KEY AUTOINCREMENT, note TEXT NOT NULL, model TEXT NOT NULL, year INTEGER, day TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS lc_notes_day ON lc_notes (day);
+-- 12-04 lc_fail: one row per POST /lc/check that doesn't end in a result (store_lib.js lcFail), for the nightly report. reason = a short
+-- code (short, long, thin, non-us, nodata:car, busy, none, paused, free-limit, fields:miles, image, upstream, timeout, refused, format...),
+-- model = our model id when known, chars = length of the pasted text, used = 'free' | 'paid' when the try still used a check, day =
+-- YYYY-MM-DD (UTC), at = unix seconds. NEVER stored: the ad text, the email, the account id, the IP. Swept after 180 days.
+CREATE TABLE IF NOT EXISTS lc_fail (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, reason TEXT NOT NULL, model TEXT, chars INTEGER, used TEXT, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS lc_fail_day ON lc_fail (day);

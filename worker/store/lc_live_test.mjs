@@ -33,7 +33,7 @@ for (const [name, text] of Object.entries(ADS)) {
     const r = await runCheck(env, text);
     const row = { name, ms: Date.now() - t0, kind: r.kind, read: r.read, why: r.why, range: r.range, price_check: r.price_check, facts: r.facts, cost: r.cost, usage: r.usage, unverified: r.unverified, warnings: r.warnings, result: r.result };
     out.push(row);
-    console.log(`${name}: ${r.kind} ${r.read.year || ''} ${r.read.car || ''} ${row.ms}ms` + (r.kind === 'ok' ? ` $${r.cost.toFixed(4)} in=${r.usage.in} out=${r.usage.out} model=${r.usage.model} fb=${r.usage.fallback} verdict=${r.price_check.verdict} unverified=[${r.unverified.join(',')}] inj=${r.result.ad_has_instructions} warn=${(r.warnings || []).join('+')}` : ` why=${r.why}`));
+    console.log(`${name}: ${r.kind} ${r.read.year || ''} ${r.read.car || ''} ${row.ms}ms` + (r.kind === 'ok' ? ` $${r.cost.toFixed(4)} in=${r.usage.in} out=${r.usage.out} model=${r.usage.model} fb=${r.usage.fallback} verdict=${r.price_check.verdict} unverified=[${(r.unverified || []).join(',')}] inj=${r.result.ad_has_instructions} warn=${(r.warnings || []).join('+')}` : ` why=${r.why}`));
   } catch (e) { out.push({ name, error: e.code || String(e) }); console.log(`${name}: ERROR ${e.code || e}`); }
 }
 const oks = out.filter(r => r.kind === 'ok');

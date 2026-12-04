@@ -8,7 +8,7 @@
 // Safety: the pasted ad is untrusted. lc-ai sends it as one escaped JSON string in its own block (never the system prompt), the model has
 // no tools, the output is a fixed JSON schema checked twice, and the page renders every string as text (escaped), never as HTML.
 
-export const LC = { MAX_IN: 4000, MIN_IN: 25, PACK: 20, PACK_CENTS: 500 };   // model, prompt, max_tokens, timeout: worker/lc-ai (the only place with the key)
+export const LC = { MAX_IN: 4000, MIN_IN: 25, MIN_REAL: 40, PACK: 20, PACK_CENTS: 500 };   // MIN_REAL (12-04): characters of real listing text, links taken out;   // model, prompt, max_tokens, timeout: worker/lc-ai (the only place with the key)
 import { TLDS } from './tlds.js';
 import BANK from './lc_bank.json' with { type: 'json' };
 const SITE = 'https://lemonindex.com';
@@ -45,6 +45,9 @@ function prepIndex(idx) {
     add(sq(model), m); add(sq(name), m);
     for (const a of alt || []) { add(sq(a), m); }
     if (id === 'ford-f-series') for (const a of ['f150', 'f250', 'f350']) add(a, m);
+    // 12-04: BMW ads name the car by its badge ("2013 BMW 535i", "328xi"): the badge's first digit is the series
+    const bs = /^BMW ([1-8]) Series$/.exec(name);
+    if (bs) for (let n = 16; n <= 60; n++) for (const suf of ['i', 'xi', 'ix', 'd', 'e', 'ci', 'is']) add(`${bs[1]}${n}${suf}`, m);
     for (const k of [b, ...(BRAND_ALIAS[b] || [])]) { if (!brands.has(k)) brands.set(k, new Set()); brands.get(k).add(b); }
   }
   return (IDXC = { src: idx, keys, brands, byId });
@@ -56,36 +59,84 @@ const NUMX = s => /^\d{1,3}(?:\.\d{3})+$/.test(String(s)) ? Number(String(s).rep
 const NRE = String.raw`\d{1,3}(?:[,.]\d{3})+|\d+(?:\.\d+)?`;
 const KM_MI = 0.621371;
 // 12-02 r6: Spanish and mixed ads too (millas, kilometraje / km -> miles with `km` kept so the page can say so, precio, a tratar = OBO)
+// 12-04 bug fix (a real "187,xxx miles" ad was read as 187 miles): sellers mask or spell out the thousands. "187,xxx" / "187xxx" /
+// "187,***" / "187 thousand" -> 187,000; a partly hidden number ("18x,xxx", "1XX,XXX") -> no number at all (unknown, never 18 or 1).
+export const unmaskMiles = t => String(t || '')
+  .replace(/(?<![A-Za-z0-9])\d{1,2}[xX*#]{1,2}\s?[,.]?\s?[xX*#]{3}(?![A-Za-z0-9])/g, ' (hidden) ')
+  .replace(/(?<![A-Za-z0-9])(\d{1,3})\s?[,.]?\s?(?:[xX]{3}|\*{3}|#{3})(?![A-Za-z0-9])/g, '$1,000')
+  .replace(/(?<![\d.,])(\d{1,3}(?:\.\d{1,2})?)\s*(?:thousand|thou)\b/gi, (m, n) => String(Math.round(parseFloat(n) * 1000)));
+// 12-04 bug fix (a UK ad's miles came from its service history): a number inside a service entry ("cambelt done at 60,000 miles", "serviced
+// every 10,000 miles", a dated history line) is used only when nothing better is there; the ad's own odometer field always wins.
+const SERVICE_CTX = /\b(?:at|@|every|each|per|due|done|changed|replaced|serviced?|history|since|until|till|last|next|ago|interval|warranty|before|after|by|mot|cambelt|timing belt|oil change)\b[^.;\n]{0,25}$/i;
+const DATED_LINE = /(?:^|\n)\s*(?:\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{2,4}|(?:19|20)\d\d\s*[:\-\u2013])[^\n]*$/;
 export function readNumbers(text) {
-  const t = text.replace(/[\u00a0\u2007\u202f]/g, ' ').replace(/[\u200b-\u200f\u2060\ufeff]/g, '');
+  const t0 = text.replace(/[\u00a0\u2007\u202f]/g, ' ').replace(/[\u200b-\u200f\u2060\ufeff]/g, '');
+  const t = unmaskMiles(t0);   // miles only: a masked PRICE ("$4,xxx") is never guessed
   let miles = null, price = null, km = null;
   const MI_U = String.raw`miles|mi\b|mile\b|mls\b|millas|milla\b|kil[oó]metros|kms?\b|kil[oó]metraje`;
   const mi = [new RegExp(String.raw`(${NRE})\s*(k|K|mil\b)?\s*(${MI_U})`, 'gi'),
-    new RegExp(String.raw`(mileage|odometer|miles|millas|millaje|kilometraje|kil[oó]metros|od[oó]metro|km)\s*[:\-\u2013]?\s*(${NRE})\s*(k|K|mil\b)?`, 'gi')];
-  // every match, first that fits; a bare year before "mi" is Spanish "my" ("2012 mi carro"), never miles
-  outer: for (const [i, re] of mi.entries()) for (const m of t.matchAll(re)) {
-    const num = i ? m[2] : m[1], kk = i ? m[3] : m[2], unit = (i ? m[1] : m[3]).toLowerCase();
+    new RegExp(String.raw`(current mileage|mileage|odometer|miles|millas|millaje|kilometraje|kil[oó]metros|od[oó]metro|km)\s*([:\-\u2013])?\s*(${NRE})\s*(k|K|mil\b)?`, 'gi')];
+  // every match is a candidate: the odometer field first ("Mileage: 98,000"), then a number + unit, then one inside a service entry;
+  // a bare year before "mi" is Spanish "my" ("2012 mi carro"), never miles
+  const mc = [];
+  for (const [i, re] of mi.entries()) for (const m of t.matchAll(re)) {
+    const num = i ? m[3] : m[1], kk = i ? m[4] : m[2], unit = (i ? m[1] : m[3]).toLowerCase();
     if (!i && !kk && unit === 'mi' && /^(19[89]\d|20[0-3]\d)$/.test(num)) continue;
+    const field = i && (/^(current mileage|mileage|odometer|od[oó]metro|kilometraje|millaje)$/.test(unit) || !!m[2]);
+    if (i && !field && !kk && /^(19[89]\d|20[0-3]\d)$/.test(num)) continue;   // "low miles 2016 Accord": a year, not miles
     let v = NUMX(num) * (kk ? 1000 : 1);
     if (!kk && v < 1000 && /\.\d/.test(num)) v *= 1000;          // "98.5 miles" is never meant
     const isKm = /^(km|kms|kil[oó]metros)$/.test(unit);          // kilometraje / millaje are just 'mileage' (US ads in Spanish): miles
     if (isKm) v *= KM_MI;
-    if (v >= 50 && v <= 600000) { miles = Math.round(v); km = isKm ? Math.round(v / KM_MI) : null; break outer; }
+    if (!(v >= 50 && v <= 600000)) continue;
+    const service = SERVICE_CTX.test(t.slice(Math.max(0, m.index - 60), m.index).split(/[.;\n]/).pop()) || DATED_LINE.test(t.slice(0, m.index));
+    mc.push({ v, isKm, at: m.index, pri: service ? 0 : field ? 3 : i ? 1 : 2 });
   }
+  if (mc.length) { const c = mc.sort((a, b) => b.pri - a.pri || a.at - b.at)[0]; miles = Math.round(c.v); km = c.isKm ? Math.round(c.v / KM_MI) : null; }
   const cands = [];
   const pr = new RegExp(String.raw`(\$\s*(${NRE})(\s*[kK]\b)?)|(?:asking|price|precio|obo|firm|cash|efectivo|pido)\s*[:\-\u2013]?\s*\$?\s*(\d{1,3}(?:[,.]\d{3})+|\d{4,6})`, 'gi');
-  for (let m; (m = pr.exec(t));) {
+  for (let m; (m = pr.exec(t0));) {
     const raw = m[2] || m[4], v = NUMX(raw) * (m[3] ? 1000 : 1);
     if (!(v >= 500 && v <= 500000)) continue;
-    const near = t.slice(Math.max(0, m.index - 30), m.index + m[0].length + 30).toLowerCase();
+    const near = t0.slice(Math.max(0, m.index - 30), m.index + m[0].length + 30).toLowerCase();
     const strong = /asking|price|precio|obo|firm|cash|efectivo|negotiable|negociable|a tratar|o\.b\.o|listed at|pido/.test(near) || !m[2];
     const weak = /repair|spent|replaced|new |worth|receipts|invested|paid|book|kbb|msrp|reparaci|gast[eé]|invert|pagu[eé]|nuev[oa]/.test(near);
     cands.push({ v: Math.round(v), at: m.index, s: (strong ? 2 : 0) - (weak ? 3 : 0) });
   }
   if (cands.length) price = cands.sort((a, b) => b.s - a.s || a.at - b.at)[0].v;
-  const dealer = /\bdealer(ship)?\b|\bwe finance\b|financing available|stock\s*#|\bdoc(ument)? fee\b|\bcertified pre-owned\b|\bconcesionari[oa]\b|\bfinanciamos\b|financiamiento disponible|\bagencia\b/i.test(t);
-  const privat = /\bprivate (seller|party|sale)\b|\bby owner\b|\bmy (car|truck)\b|\bi('ve| have) (owned|had)\b|\bpor due[nñ]o\b|\b(vendedor|venta) particular\b|\bmi (carro|coche|auto|troca|camioneta)\b/i.test(t);
+  const dealer = /\bdealer(ship)?\b|\bwe finance\b|financing available|stock\s*#|\bdoc(ument)? fee\b|\bcertified pre-owned\b|\bconcesionari[oa]\b|\bfinanciamos\b|financiamiento disponible|\bagencia\b/i.test(t0);
+  const privat = /\bprivate (seller|party|sale)\b|\bby owner\b|\bmy (car|truck)\b|\bi('ve| have) (owned|had)\b|\bpor due[nñ]o\b|\b(vendedor|venta) particular\b|\bmi (carro|coche|auto|troca|camioneta)\b/i.test(t0);
   return { miles, price, seller: dealer && !privat ? 'dealer' : privat && !dealer ? 'private' : null, ...(km ? { km } : {}) };
+}
+
+// 12-04 bug fix (a UK ad was checked as a US car): our prices, recalls and repair costs are US data, so a listing from another country is
+// refused before any check is taken. Strong signs score 2 (a pound or euro sign, MOT, V5C, ULEZ, HPI, a UK or Canadian postcode, a foreign
+// currency code), weak ones 1 (km in an English ad, petrol, tyres, "full service history", ono, cambelt, a UK plate, a Canadian province
+// or big city, rego / RWC). 2 or more = not a US listing. km alone is not enough: US ads in Spanish often say kilometraje or km.
+const NONUS_STRONG = [/[£€]/, /\b(?:GBP|EUR|AUD|NZD|CAD)\b|(?:\bC|\bA|\bAU|\bNZ)\$/, /\bM\.?O\.?T\b(?!\w)|\b(?:long|full|new|months?|yrs?|years?)\s+mot\b|\bmot(?:'d| until| till| expires| due| history)\b/i,
+  /\bV5C?\b/, /\bULEZ\b/i, /\bHPI(?: clear)?\b/, /\b(?:[A-PR-UWYZ][A-HK-Y]?\d[A-Z\d]?)\s\d[ABD-HJLNP-UW-Z]{2}\b/, /\b[ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]\s?\d[ABCEGHJ-NPRSTV-Z]\d\b/];
+const NONUS_WEAK = [/\bpetrol\b/i, /\btyres?\b/i, /\bfull service history\b|\bFSH\b/i, /\bo\.?n\.?o\b/i, /\bcambelt\b/i, /\b[A-Z]{2}\d{2}\s?[A-Z]{3}\b/,
+  /\b(?:Ontario|Qu[eé]bec|British Columbia|Alberta|Manitoba|Saskatchewan|Nova Scotia|New Brunswick|Toronto|Vancouver|Montr[eé]al|Calgary|Edmonton|Ottawa|Winnipeg|Mississauga)\b/,
+  /\b(?:NSW|QLD|Sydney|Melbourne|Brisbane|Perth|Auckland)\b/, /\brego\b|\bRWC\b/i, /\b(?:London|Manchester|Birmingham|Glasgow|Leeds|Liverpool|Bristol|Cardiff|Edinburgh)\b/];
+const ES_HINT = /\b(?:precio|millas|vendo|kilometraje|t[ií]tulo|carro|troca|a tratar|efectivo)\b/i;
+export function regionOf(text) {
+  const t = String(text || '');
+  let n = NONUS_STRONG.reduce((s, re) => s + (re.test(t) ? 2 : 0), 0) + NONUS_WEAK.reduce((s, re) => s + (re.test(t) ? 1 : 0), 0);
+  if (/\d\s*kms?\b|\bkms?\s*[:\-]?\s*\d/i.test(t) && !ES_HINT.test(t)) n += 1;
+  return n >= 2 ? 'non-us' : 'us';
+}
+// 12-04 bug fix (checks ran on one line or just a link): what's left once links are taken out. A check needs a real listing: at least
+// LC.MIN_REAL characters of text that isn't a link, and (text-only, no confirmed fields) a price or miles we can read. Screenshots count as content.
+const LINK_ANY = /\b(?:https?:\/\/|www\.)\S+|\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|net|org|ca|co|us|uk|io|app|me|ly|gl|link|page)(?:\/\S*)?/gi;
+export const realText = text => String(text || '').replace(LINK_ANY, ' ').replace(/\s+/g, ' ').trim();
+export const thinAd = (text, images = null) => !(images && images.length) && realText(text).length < LC.MIN_REAL;
+// 12-04 bug fix (a manual car was checked as an automatic): the transmission the AD names, or null. Only clear phrases count ("manual
+// windows", "automatic headlights" and "owner's manual" don't); the bare word counts only on its own ("Automatic, cold AC", "Manual.").
+const TR_MAN = /(?<!owner'?s?\s|owners\s|service\s|repair\s|shop\s|user\s|the\s)\bmanual(?=\s*(?:[.,;!|\n]|$))|\b(?:manual (?:trans(?:mission)?|gearbox|tranny|shift)|[456][\s-]?(?:speed|spd|sp)\.?\s*manual|manual\s*[456][\s-]?(?:speed|spd)|stick(?:\s?shift)?|standard (?:trans(?:mission)?|shift)|[456]\s?MT\b|M\/T|three pedals|transmisi[oó]n (?:manual|est[aá]ndar))\b|\btrans(?:mission)?\s*[:\-]\s*(?:manual|stick|standard)\b/i;
+const TR_AUTO = /\bautomatic(?=\s*(?:[.,;!|\n]|$))|\b(?:automatic (?:trans(?:mission)?|gearbox|tranny)|[4-9][\s-]?(?:speed|spd|sp)\.?\s*(?:automatic|auto)\b|auto trans|A\/T\b|CVT|tiptronic|steptronic|DSG|PDK|transmisi[oó]n autom[aá]tica)\b|\btrans(?:mission)?\s*[:\-]\s*(?:automatic|auto|cvt)\b/i;
+export function readTrans(...texts) {
+  const t = texts.filter(Boolean).join(' \n '), man = TR_MAN.test(t), aut = TR_AUTO.test(t);
+  return man && !aut ? 'manual' : aut && !man ? 'automatic' : null;
 }
 
 export function readCar(text, idx) {
@@ -417,7 +468,9 @@ export function adFacts(text, prep) {
   if (nums.price != null && !(nums.price >= 500 && nums.price <= 500000)) return null;
   if (nums.miles != null && !(nums.miles >= 0 && nums.miles <= 500000)) return null;
   const pl = readPlace(text), tf = readTitle(text);
-  return { model: read.car.id, year: read.year, trim: prep.ek || null, miles: nums.miles, price: nums.price, seller: nums.seller, state: pl.state, zip3: pl.zip3,
+  // 12-04: under 1,000 miles on a car 3+ model years old is a misread ("187,xxx" was once kept as 187): kept with the miles unknown
+  const miles = nums.miles != null && nums.miles < 1000 && read.year <= maxYear() - 4 ? null : nums.miles;
+  return { model: read.car.id, year: read.year, trim: prep.ek || null, miles, price: nums.price, seller: nums.seller, state: pl.state, zip3: pl.zip3,
     salvage: +tf.salvage, rebuilt: +tf.rebuilt, buyback: +tf.buyback, flood: +tf.flood };
 }
 // missed lookups: the car the ad names when we have no data for it, as make / model / year (make from a fixed list, model one short token)
@@ -507,17 +560,26 @@ export function readFields(car, idx, text) {
   return { read: { year, car: m }, nums: { miles, price, seller }, trim };
 }
 // which of the generation's engines the trim / ad names: the label's model names ("IS 250") or its size ("2.5L"); one clear match or null
+// 12-04 bug fix (a BMW 535i ad was checked as a 528i): names are matched as whole words of the ad, never as a substring of the ad with its
+// spaces taken out (the old way, "in 2013" -> "n2013" held "N20", the 528i's engine code), and every model or engine code inside the label
+// counts ("N55, 535i; 2011 528i used the non-turbo N52" names 535i), so the ad's own words pick the engine.
 const nz = s => String(s || '').toLowerCase().replace(/[^a-z0-9.]/g, '');
+const ENG_SKIP = /^(?:\d\.\d[lt]?|\d+v|[ivwh]\d{1,2}|\d+-?(?:speed|spd)|\d+kw)$/i;
+export function engineNames(label) {
+  const names = new Set(), par = /\(([^)]*)\)/.exec(label), disp = /^(\d\.\d)\s*([LT])\b/i.exec(label);
+  if (par) for (let x of par[1].split(/,|\/|;|\bincl\.|\bwith\b/)) { x = x.trim(); if (/\d/.test(x) && x.length >= 3 && x.length <= 14) names.add(nz(x)); }
+  for (const w of String(label).split(/[\s,\/;()]+/)) { const n = nz(w); if (n.length >= 3 && /[a-z]/.test(n) && /\d/.test(n) && !ENG_SKIP.test(n)) names.add(n); }
+  if (disp) names.add(disp[1] + disp[2].toLowerCase());
+  return [...names].filter(n => n.length >= 3);
+}
 export function engineFor(text, eng) {
   if (!text || !eng) return null;
-  const t = nz(text), hits = [];
-  for (const [k, label] of Object.entries(eng)) {
-    const names = [], par = /\(([^)]*)\)/.exec(label), disp = /^(\d\.\d)\s*L\b/i.exec(label);
-    if (par) for (let x of par[1].split(/,|\/|\bincl\.|\bwith\b/)) { x = x.trim(); if (/\d/.test(x) && x.length >= 3 && x.length <= 14) names.push(x); }
-    if (disp) names.push(disp[1] + 'l');
-    if (names.some(n => nz(n).length >= 3 && t.includes(nz(n)))) hits.push(k);
-  }
-  return hits.length === 1 ? hits[0] : null;
+  const toks = String(text).toLowerCase().replace(/(\d\.\d)\s*-?\s*lit(?:er|re)s?\b/g, '$1l').split(/[^a-z0-9.]+/).map(x => x.replace(/^\.+|\.+$/g, '')).filter(Boolean);
+  const win = new Set();
+  for (let i = 0; i < toks.length; i++) { let s = ''; for (let k = 0; k < 4 && i + k < toks.length; k++) { s += toks[i + k]; win.add(s); } }
+  // the engine whose names the ad uses most ("528i, N20" -> the N20 even though the 2011 528i had another engine); a tie = not sure
+  const hits = Object.entries(eng).map(([k, label]) => [k, engineNames(label).filter(n => win.has(n)).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
+  return hits.length && (hits.length === 1 || hits[0][1] > hits[1][1]) ? hits[0][0] : null;
 }
 export const genFor = (V, year) => { if (!V || !V.gens) return null; for (const [id, g] of Object.entries(V.gens)) if (g.y[0] <= year && year <= g.y[1]) return { id, ...g }; return null; };
 const r10 = n => Math.round(n / 10) * 10;
@@ -546,13 +608,15 @@ function dueOf(it, miles) {
   return { last, next: last + ev };
 }
 // maintenance at this mileage, from the maker's schedule for this engine: {done: [...], soon: [...], need_engine, from_year} or null (no schedule)
-export function maintAt(G, year, ek, miles, yearPage) {
+// 12-04: a job the maker's schedule ties to the other transmission ("Automatic transaxle, fluid and filter" on a manual car) is left out
+const otherTrans = (trans, s) => trans === 'manual' ? /\bautomatic\b|\bCVT\b|\bATF\b|\bauto(?:matic)? trans/i.test(s || '') : trans === 'automatic' ? /\bmanual (?:trans|gearbox|transaxle)/i.test(s || '') : false;
+export function maintAt(G, year, ek, miles, yearPage, trans = null) {
   const Mt = G && G.maint;
   if (!Mt || miles == null) return null;
   const engs = Object.keys(G.eng || {}), one = engs.length <= 1, src = ids => (ids || []).map(i => Mt.src[i]).filter(Boolean);
   const span = it => it.years || G.y, fitsEng = it => !it.engines || !it.engines.length || !ek || it.engines.includes(ek);
   const byJob = new Map();
-  for (const it of Mt.items || []) { if (!MJOB[it.job] || !fitsEng(it)) continue; if (!byJob.has(it.job)) byJob.set(it.job, []); byJob.get(it.job).push(it); }
+  for (const it of Mt.items || []) { if (!MJOB[it.job] || !fitsEng(it) || otherTrans(trans, it.note)) continue; if (!byJob.has(it.job)) byJob.set(it.job, []); byJob.get(it.job).push(it); }
   const done = [], soon = [];
   let needEngine = false, fromYear = null;
   for (const [job, its0] of byJob) {
@@ -575,7 +639,7 @@ export function maintAt(G, year, ek, miles, yearPage) {
   }
   for (const w of Mt.watch || []) {
     const ok = !w.engines || !w.engines.length || (ek ? w.engines.includes(ek) : one);
-    if (!MJOB[w.job] || !ok) continue;
+    if (!MJOB[w.job] || !ok || otherTrans(trans, w.why)) continue;
     const [name, slug, dk] = MJOB[w.job];
     soon.push({ job: w.job, name, watch: true, why: w.why, src: src(w.src), cost: slug ? costFor(G, slug, ek) : null, diy: diyLink(yearPage, G, dk) });
   }
@@ -586,10 +650,11 @@ export function maintAt(G, year, ek, miles, yearPage) {
   return { miles, engine: ek ? G.eng[ek] : null, done, soon, need_engine: needEngine || undefined, from_year: fromYear, minder };
 }
 // the repairs the ad says the car needs (the AI picks each from our fixed list of jobs; the cost is ours)
-export function fixesFrom(list, G, V, ek, yearPage) {
+const AUTO_ONLY = new Set(['torque-converter', 'valve-body', 'tcm']);   // 12-04: never priced as such on a car the ad says is a manual
+export function fixesFrom(list, G, V, ek, yearPage, trans = null) {
   const seen = new Set(), out = [];
   for (const f of list || []) {
-    const job = f.job === 'other' || !(V && V.names && V.names[f.job]) ? 'other' : f.job;
+    const job = f.job === 'other' || !(V && V.names && V.names[f.job]) || (trans === 'manual' && AUTO_ONLY.has(f.job)) ? 'other' : f.job;
     if (job !== 'other' && seen.has(job)) continue; seen.add(job);
     out.push({ job, name: job === 'other' ? null : V.names[job], what: f.what || '', cost: job === 'other' ? null : costFor(G, job, ek), diy: diyLink(yearPage, G, FIX_DIY[job]) });
     if (out.length >= 5) break;
@@ -622,6 +687,71 @@ export function offerFor(pc, price, fixes, upkeep) {
   const gap = price != null && price < pl ? pl - price : 0, far = price != null && price < pl * 0.7;
   return { kind, open, walk, asis: [r50(lo), r50(hi)], off, off_ad: offAd, off_maint: offMaint, steps, gap, far: far || undefined };
 }
+// ---------------------------------------------------------------- 12-04 "Parts this car will need soon" (Elijah): eBay Partner Network search links
+// 3-5 parts for THIS car at THIS mileage, all picked by code from what the check already worked out: repairs the ad says it needs, the
+// maker's maintenance due now or soon, the engine's known weak spots, then the model year's top owner-reported failures (our NHTSA data,
+// yd.parts_that_fail, the same names as data/top_fails.json) and, only to reach 3, common wear parts. No prices, no part numbers, no fitment
+// claims: each link is an eBay search for "<year> <car> [<engine size>] <part>", built exactly like ebay_parts.py ebay_url() (same EPN
+// parameters and campaign id, URL-encoded the same way), with customid lc-<model>-<year>-<part> so EPN reports show the Listing Checker.
+export const EPN = { CAMPID: '5339264853', NOTE: 'We earn a commission if you buy through these eBay links.', FIT: 'eBay search results, not checked for fit. Match the part to the trim and engine before you buy.' };
+const pyQuote = v => encodeURIComponent(String(v)).replace(/[!'()*]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());   // = urllib.parse.quote(v, safe='')
+export function ebayUrl(q, customid) {
+  if (!/^\d{10}$/.test(EPN.CAMPID)) return null;                       // like ebay_parts.py: no real campaign id = no links at all
+  const p = [['_nkw', q], ['_sacat', '6030'], ['mkcid', '1'], ['mkrid', '711-53200-19255-0'], ['siteid', '0'], ['campid', EPN.CAMPID], ['customid', customid], ['toolid', '10001'], ['mkevt', '1']];
+  return 'https://www.ebay.com/sch/i.html?' + p.map(([k, v]) => k + '=' + pyQuote(v)).join('&');
+}
+// part key -> [eBay search words, label, engine part (the search adds the engine size)]
+const PART = {
+  'spark-plugs': ['spark plugs', 'Spark plugs', 1], 'timing-belt': ['timing belt kit', 'Timing belt kit', 1], 'water-pump': ['water pump', 'Water pump', 1],
+  'drive-belt': ['serpentine belt', 'Drive belt', 1], 'ignition-coil': ['ignition coil', 'Ignition coil', 1], 'alternator': ['alternator', 'Alternator', 1], 'starter': ['starter', 'Starter', 1],
+  'fuel-pump': ['fuel pump', 'Fuel pump', 1], 'timing-chain': ['timing chain kit', 'Timing chain kit', 1], 'thermostat': ['thermostat', 'Thermostat', 1], 'radiator': ['radiator', 'Radiator', 1],
+  'oxygen-sensor': ['oxygen sensor', 'Oxygen sensor', 1], 'catalytic-converter': ['catalytic converter', 'Catalytic converter', 1], 'head-gasket': ['head gasket set', 'Head gasket set', 1],
+  'valve-cover-gasket': ['valve cover gasket', 'Valve cover gasket', 1], 'maf-sensor': ['mass air flow sensor', 'MAF sensor', 1], 'crank-sensor': ['crankshaft position sensor', 'Crank sensor', 1],
+  'cam-sensor': ['camshaft position sensor', 'Cam sensor', 1], 'throttle-body': ['throttle body', 'Throttle body', 1], 'engine-mounts': ['engine mount', 'Engine mount', 1], 'turbocharger': ['turbocharger', 'Turbocharger', 1],
+  'egr': ['EGR valve', 'EGR valve', 1], 'torque-converter': ['torque converter', 'Torque converter', 0], 'clutch': ['clutch kit', 'Clutch kit', 1],
+  'brake-pads': ['brake pads', 'Brake pads', 0], 'brakes': ['brake pads and rotors', 'Brake pads and rotors', 0], 'battery': ['battery', 'Battery', 0], 'ac-compressor': ['AC compressor', 'A/C compressor', 0],
+  'ac-condenser': ['AC condenser', 'A/C condenser', 0], 'wheel-bearing': ['wheel bearing', 'Wheel bearing', 0], 'control-arm': ['control arm', 'Control arm', 0], 'tie-rods': ['tie rod end', 'Tie rod end', 0],
+  'struts': ['struts', 'Struts', 0], 'cv-axle': ['CV axle', 'CV axle', 0], 'window-regulator': ['window regulator', 'Window regulator', 0], 'door-lock-actuator': ['door lock actuator', 'Door lock actuator', 0],
+  'backup-camera': ['backup camera', 'Backup camera', 0], 'headlight-assembly': ['headlight assembly', 'Headlight assembly', 0], 'steering-rack': ['steering rack', 'Steering rack', 0],
+  'power-steering-pump': ['power steering pump', 'Power steering pump', 0], 'abs-module': ['ABS module', 'ABS module', 0], 'brake-booster': ['brake booster', 'Brake booster', 0],
+  'engine-air-filter': ['engine air filter', 'Engine air filter', 1], 'cabin-air-filter': ['cabin air filter', 'Cabin air filter', 0],
+};
+const FIX_PART = { 'ignition-coils': 'ignition-coil', 'control-arms': 'control-arm', 'ball-joints': 'control-arm', turbo: 'turbocharger' };   // the repair jobs' slugs -> part keys
+// data/top_fails.json names -> part key (ebay_parts.py EBP_FAIL: only failures that ARE one part)
+const FAIL_PART = { Headlights: 'headlight-assembly', Alternator: 'alternator', Starter: 'starter', 'Water pump': 'water-pump', 'Power window regulator': 'window-regulator',
+  'A/C compressor': 'ac-compressor', 'A/C condenser': 'ac-condenser', 'Ignition coils / misfire': 'ignition-coil', 'Fuel pump': 'fuel-pump', 'Timing chain': 'timing-chain',
+  Turbocharger: 'turbocharger', 'Catalytic converter': 'catalytic-converter', 'Head gasket': 'head-gasket', 'Torque converter': 'torque-converter',
+  'Steering rack / power steering': 'steering-rack', 'Ball joint / control arm': 'control-arm', 'Wheel bearing': 'wheel-bearing', 'Door lock actuator': 'door-lock-actuator',
+  'Backup camera': 'backup-camera', 'Brakes: ABS module / pump': 'abs-module', 'Brake booster / hard pedal': 'brake-booster' };
+const EV_IDS = new Set(['tesla-model-s', 'tesla-model-3', 'tesla-model-x', 'tesla-model-y', 'nissan-leaf', 'chevrolet-bolt', 'chevy-bolt']);
+const EV_SKIP = new Set(['spark-plugs', 'timing-belt', 'timing-chain', 'drive-belt', 'ignition-coil', 'alternator', 'starter', 'fuel-pump', 'oxygen-sensor', 'catalytic-converter', 'head-gasket',
+  'valve-cover-gasket', 'maf-sensor', 'crank-sensor', 'cam-sensor', 'throttle-body', 'turbocharger', 'egr', 'engine-air-filter', 'torque-converter', 'clutch']);
+const kmi = n => Math.round(n).toLocaleString('en-US');
+export function partsFor({ read, yd, G, ek, trans = null, upkeep = null, fixes = [], miles = null }) {
+  if (!read || !read.car || !read.year) return null;
+  const ev = EV_IDS.has(read.car.id), out = [], seen = new Set();
+  const add = (key, why) => {
+    if (!PART[key] || seen.has(key) || out.length >= 5 || (ev && EV_SKIP.has(key))) return;
+    if ((trans === 'manual' && key === 'torque-converter') || (trans === 'automatic' && key === 'clutch')) return;
+    seen.add(key); out.push({ key, why });
+  };
+  for (const f of fixes || []) add(FIX_PART[f.job] || f.job, 'The listing says it needs this');
+  for (const m of (upkeep && upkeep.done) || []) add(m.job, `Was due at ${kmi(m.last)} miles: replace it unless there's a receipt`);
+  for (const m of (upkeep && upkeep.soon) || []) add(m.job, m.watch ? 'A known weak spot on this engine' : `Due at ${kmi(m.next)} miles`);
+  // the year's top owner-reported failures: the ones that usually show up around this mileage first, then by complaints
+  const pf = ((yd && yd.parts_that_fail) || []).filter(p => FAIL_PART[p.part]);
+  const near = p => miles != null && p.miles && p.miles.p25 != null && p.miles.p75 != null && miles >= p.miles.p25 * 0.8 && miles <= p.miles.p75 * 1.3;
+  pf.sort((a, b) => (near(b) - near(a)) || ((b.complaints || 0) - (a.complaints || 0)));
+  for (const p of pf) add(FAIL_PART[p.part], `${kmi(p.complaints || 0)} owner complaint${p.complaints === 1 ? '' : 's'} for this year` + (p.miles && p.miles.median ? `, often near ${kmi(p.miles.median)} miles` : ''));
+  for (const k of ['brake-pads', 'engine-air-filter', 'battery', 'cabin-air-filter']) { if (out.length >= 3) break; add(k, 'Common wear part'); }
+  const disp = (/^(\d\.\d)\s*L\b/i.exec((G && ek && G.eng && G.eng[ek]) || '') || [])[1];
+  const items = out.map(({ key, why }) => {
+    const [w, label, engPart] = PART[key], q = `${read.year} ${read.car.name}${engPart && disp ? ' ' + disp + 'L' : ''} ${w}`;
+    return { key, label, why, url: ebayUrl(q, `lc-${read.car.id}-${read.year}-${key}`) };
+  }).filter(x => x.url);
+  return items.length ? { note: EPN.NOTE, fit: EPN.FIT, items } : null;
+}
+
 // what the page pre-fills from pasted text: no paid call (POST /lc/read)
 export async function readAd(env, text) {
   const idx = await siteJson(env, '/listing-check/d/index.json');
@@ -632,13 +762,17 @@ export async function readAd(env, text) {
     const M = await siteJson(env, `/listing-check/d/${lcFile(read.car.id)}.json`), G = M && read.year ? genFor(M.v2, read.year) : null;
     if (G) { const k = engineFor(text, G.eng); engine = k ? G.eng[k] : null; }
   }
-  return { year: read.year, model: read.car ? read.car.id : null, name: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller, engine, km: nums.km || null };
+  // 12-04: the page warns before the shopper confirms anything (the check itself refuses these too, without using a check)
+  const region = regionOf(text), thin = thinAd(text);
+  return { year: read.year, model: read.car ? read.car.id : null, name: read.car ? read.car.name : null, miles: nums.miles, price: nums.price, seller: nums.seller, engine,
+    trans: readTrans(text), km: nums.km || null, ...(region !== 'us' ? { region } : {}), ...(thin ? { thin: true } : {}) };
 }
 
 export class LcError extends Error { constructor(code, status) { super(code); this.code = code; this.status = status; } }
 
 // The check in two steps (12-02 security review: no data is found out BEFORE a check is taken, so a no-data paste never costs anything).
-// prepCheck: read the ad (or the shopper's fields) and our data, no paid call. {kind: 'nodata', read, why, range} or {kind: 'ready', ...}.
+// prepCheck: read the ad (or the shopper's fields) and our data, no paid call. {kind: 'nodata', read, why, range}, {kind: 'refuse', why: 'non-us' |
+// 'thin'} (12-04: a listing from another country, or one line / a bare link: refused before anything is taken) or {kind: 'ready', ...}.
 // v2: with `car` (the confirmed fields) those drive the lookup instead of the regex guesses; a screenshot needs them (no paid OCR before prep).
 // round 2: `mismatch` = the pasted text names a different car or year than the fields (warned on the page, never kept in the ad stats);
 // `agrees` = the text's own car, year, miles and price are exactly the fields (only then can the ad feed lc_ads: typed or screenshot-only
@@ -655,18 +789,24 @@ export async function prepCheck(env, text, car = null, images = null) {
     mismatch = !!(tr.car && tr.car.id !== read.car.id) || !!(tr.year && tr.year !== read.year);
     agrees = !mismatch && !!tr.car && tr.year === read.year && tn.miles === nums.miles && tn.price === nums.price;
   } else { read = readCar(text, idx); nums = readNumbers(text); }
+  const refuse = why => ({ kind: 'refuse', why, read: { year: read.year, car: read.car ? read.car.name : null, model: read.car ? read.car.id : null } });
+  if (text && regionOf(text) !== 'us') return refuse('non-us');
+  if (thinAd(text, images)) return refuse('thin');
   const M = read.car ? await siteJson(env, `/listing-check/d/${lcFile(read.car.id)}.json`) : null;
   const yd = M && read.year && M.years[String(read.year)];
   const G = M && read.year ? genFor(M.v2, read.year) : null;
   const engs = G ? Object.keys(G.eng || {}) : [];
-  const ek = G ? (engineFor(trim, G.eng) || engineFor(text, G.eng) || (engs.length === 1 ? engs[0] : null)) : null;
+  // 12-04: the ad's own words win (they name the engine the seller has); then the trim box; the generation's only engine last
+  const ek = G ? (engineFor(text, G.eng) || engineFor(trim, G.eng) || (engs.length === 1 ? engs[0] : null)) : null;
+  const trans = readTrans(text) || readTrans(trim);
   const shown = { year: read.year, car: read.car ? read.car.name : null, model: read.car ? read.car.id : null, miles: nums.miles, price: nums.price, seller: nums.seller,
-    trim: trim || null, engine: G && ek ? G.eng[ek] : null, year_page: yd ? yd.year_page : null, model_page: M ? M.model_page : null, checklist: yd ? yd.checklist : null };
+    trim: trim || null, engine: G && ek ? G.eng[ek] : null, trans, year_page: yd ? yd.year_page : null, model_page: M ? M.model_page : null, checklist: yd ? yd.checklist : null };
   if (!yd) {
     const why = !read.car ? 'car' : !read.year ? 'year' : 'year-range';
     return { kind: 'nodata', read: shown, why, range: read.car ? [read.car.y0, read.car.y1] : null, miss: why === 'year' ? null : missKey(text, idx, read) };
   }
-  return { kind: 'ready', read, nums, M, yd, G, ek, trim, shown, images, mismatch, agrees };
+  if (!car && nums.price == null && nums.miles == null) return refuse('thin');      // text only: we need the price or the miles from the ad
+  return { kind: 'ready', read, nums, M, yd, G, ek, trans, trim, shown, images, mismatch, agrees };
 }
 // the maintenance lines Claude may mention (a short list from the code above; every number in it is ours)
 const upkeepFacts = u => u ? { engine: u.engine || 'not given', should_already_be_done: u.done.map(m => `${m.name} (due at ${m.last.toLocaleString('en-US')} miles)`),
@@ -674,12 +814,13 @@ const upkeepFacts = u => u ? { engine: u.engine || 'not given', should_already_b
   ...(u.minder ? { schedule: 'follows the car\'s oil-life minder (no fixed miles in the manual); ask for the service records' } : {}) } : null;
 // finishCheck: the Claude call (through the LC_AI binding) and the page text from the bank (buildResult). Returns {kind: 'ok', ...}; throws LcError (with .billed / .cost).
 export async function finishCheck(env, prep, text) {
-  const { read, nums, M, yd, G, ek, shown, images } = prep;
+  const { read, nums, M, yd, G, ek, shown, images, trans = null } = prep;
   text = text || '';
   const facts = factsFor(read, nums, M);
   if (G && ek) facts.read_from_ad.engine = G.eng[ek];
   if (prep.trim) facts.read_from_ad.trim_entered = prep.trim;
-  const upkeep = G ? maintAt(G, read.year, ek, nums.miles, yd.year_page) : null;
+  if (trans) facts.read_from_ad.transmission = trans;                              // 12-04: from the ad's own words only
+  const upkeep = G ? maintAt(G, read.year, ek, nums.miles, yd.year_page, trans) : null;
   if (upkeep) facts.maintenance = upkeepFacts(upkeep);
   if (!env.LC_AI) throw new LcError('not-configured', 503);
   let res, j;
@@ -697,17 +838,18 @@ export async function finishCheck(env, prep, text) {
   // the structural switch: the page text is built here from the bank + our facts; the ad's words only as checked, labeled quotes
   const built = buildResult(raw, { text, pc: facts.price_check || {}, yd, upkeep, nums, read, fset: factNumbers(facts) });
   const { result, warnings } = built;
-  const fixes = fixesFrom(built.fixes, G, M.v2, ek, yd.year_page);
+  const fixes = fixesFrom(built.fixes, G, M.v2, ek, yd.year_page, trans);
   if (prep.mismatch || raw.ad_matches_car === false) warnings.push('mismatch');     // the ad shows a different car than the fields
   // one check = one car (the fields'): every number here is code for that car only; other cars in the screenshots are only noticed, never checked
   if (raw.other_cars_seen === true) warnings.push('other_cars');
   const offer = offerFor(facts.price_check, nums.price, fixes, upkeep);
-  return { kind: 'ok', read: shown, price_check: facts.price_check, facts: { lemon_score: yd.lemon_score || null, recalls: yd.recalls ? yd.recalls.list.map(x => ({ id: x.id, part: x.part, year_issued: x.year_issued })) : [], recall_count: yd.recalls ? yd.recalls.count : null,
+  const parts = partsFor({ read, yd, G, ek, trans, upkeep, fixes, miles: nums.miles });
+  return { kind: 'ok', parts, read: shown, price_check: facts.price_check, facts: { lemon_score: yd.lemon_score || null, recalls: yd.recalls ? yd.recalls.list.map(x => ({ id: x.id, part: x.part, year_issued: x.year_issued })) : [], recall_count: yd.recalls ? yd.recalls.count : null,
     generation: yd.generation || null }, asks: asksFor(yd, nums), upkeep, fixes, offer, result, warnings, cost, usage: { in: u.in, out: u.out, model: u.model, fallback: !!u.fallback }, note: built.note };
 }
 export async function runCheck(env, text, car = null, images = null) {
   const p = await prepCheck(env, text, car, images);
-  return p.kind === 'nodata' ? p : await finishCheck(env, p, text);
+  return p.kind !== 'ready' ? p : await finishCheck(env, p, text);
 }
 
 // ---------------------------------------------------------------- round 2 (12-02): a shared result (/listing-check/r/#<id>, store_lib.js lc_share)
