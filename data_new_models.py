@@ -57,9 +57,21 @@ def clean(t, names):
         for w in names: t = re.sub(r'\b' + re.escape(w.lower()) + r'\b', w, t)
     return t
 
-def sales_for(p):
+# 12-04 (Elijah approved): hand-sourced U.S. sales for models no parser can read, ONE row per year with its own source url (data/sales_manual.json,
+# plan sales {"table": true}). Same convention as every other source here: calendar-year U.S. sales. Years nobody published stay unsourced.
+SALES_TABLE = json.load(open(os.path.join(HERE, 'data', 'sales_manual.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'data', 'sales_manual.json')) else {}
+def year_src(slug, y, url):
+    """the source page of one year's sales figure (the table's own row url when it has one)"""
+    return ((SALES_TABLE.get(slug) or {}).get('rows', {}).get(str(y)) or {}).get('url') or url
+
+def sales_for(p, slug=None):
     """{calendar or model year: units}, kind, source url, note."""
     src = p.get('sales') or {}
+    if src.get('table'):   # 12-04: data/sales_manual.json; the page-level url is the source most of the rows come from
+        t = SALES_TABLE.get(slug) or {}; rows = t.get('rows') or {}
+        if not rows: return {}, 'none', '', 'no sales source (sales_manual.json: ' + (t.get('note') or 'not researched')[:120] + ')'
+        urls = collections.Counter(r['url'] for r in rows.values())
+        return {int(y): int(r['units']) for y, r in rows.items()}, t.get('kind', 'calendar'), urls.most_common(1)[0][0], f'sales_manual.json ({len(rows)} cited years, {len(urls)} source page{"s" if len(urls) != 1 else ""})'
     if src.get('manual'):   # figures typed from a cited table that the parser can't read; every row keeps its own source
         return {int(y): int(v) for y, v in src['manual'].items()}, src.get('kind', 'calendar'), src['url'], src.get('note', '')
     if src.get('gcbc'):
@@ -116,12 +128,13 @@ def run(slug, p):
         for c in set((comps or '').split(' | ')):
             c = c.split(':')[0].strip() or 'UNKNOWN'; comp[year][c] += 1; ids[year][c].append(odino)
         cat[year].update(cats(comps))
-    cs, kind, url, note = sales_for(p)
+    cs, kind, url, note = sales_for(p, slug)
     sold, into, flags = (mysales.merge(cs, win, p['name'], Y0, Y1) if kind == 'calendar' else ({y: v for y, v in cs.items() if Y0 <= y <= Y1}, {}, []))
     blended = mysales.blend(sold, into, cs) if kind == 'calendar' else sold
     years, xl, years_all = [], {}, []
-    thin, pend = set(), []   # 11-26 gap years: sold plenty, (almost) no complaints in the window
+    thin, pend, nos = set(), [], []   # 11-26 gap years: sold plenty, (almost) no complaints in the window; 12-04 nos: no published sales
     med = sorted(win[y] for y in sold if win[y]) or [0]; med = med[len(med) // 2]
+    meda = sorted(allc[y] for y in sold if allc[y]) or [0]; meda = meda[len(meda) // 2]   # 12-04: the typical year's complaints (all filed), for no-sales year pages
     for y in range(max(Y0, p.get('first', Y0)), Y1 + 1):   # 11-17: `first` = first U.S. model year (RSX: 2002)
         n = win[y]
         if not allc[y]: continue
@@ -148,7 +161,11 @@ def run(slug, p):
         years_all.append(dict(y=y, n=allc[y], quotes=qs))
         if li is not None: years.append(dict(y=y, li=li, n=n, sold=s, parts=parts, quotes=qs) | ({'early': True} if y >= 2023 else {}))   # like years.json: scored years only
         elif n >= LOW_MIN and cs.get(y) is not None and cs[y] < MIN_SOLD:   # 11-11 (Elijah): low-sales years are listed too, complaints only, no score
-            years.append(dict(y=y, li=None, n=n, sold=None, parts=parts, quotes=qs, low=dict(sold=cs[y], url=url, kind=kind)) | ({'early': True} if y >= 2023 else {}))
+            years.append(dict(y=y, li=None, n=n, sold=None, parts=parts, quotes=qs, low=dict(sold=cs[y], url=year_src(slug, y, url), kind=kind)) | ({'early': True} if y >= 2023 else {}))
+        elif cs.get(y) is None and y not in sold and n >= 5 and allc[y] >= max(30, .05 * meda):
+            # 12-04 (Elijah: every year sold must say why it has no score): a real model year nobody published U.S. sales for (TrailBlazer 2002-2004)
+            # gets a complaints-only year page that says so, like Tesla's years (low.why 'nosrc'); kept only if the model gets a score (below)
+            nos.append(dict(y=y, li=None, n=n, sold=None, parts=parts, quotes=qs, low=dict(sold=None, url='', kind='none', why='nosrc')) | ({'early': True} if y >= 2023 else {}))
         elif y in thin and allc[y] >= 3:   # 11-26 (Elijah, Mini Cooper 2018: "fix the gaps, even if it's just YouTube numbers"): kept as a year page, no score
             pend.append(dict(y=y, li=None, n=n, sold=None, parts=parts, quotes=qs, few=True) | ({'early': True} if y >= 2023 else {}))
     # ... but only inside the model's run (a listed year on both sides): a flagged year at either end is usually one the model wasn't
@@ -156,10 +173,15 @@ def run(slug, p):
     _ly = [v['y'] for v in years]
     for v in pend:
         if _ly and min(_ly) < v['y'] < max(_ly): years.append(v); flags.append(f'{p["name"]} {v["y"]}: listed as a year page with no score (gap year)')
+    years += nos
     years.sort(key=lambda v: v['y'])
     # the whole-model score: model years 2010-2022 like the study; a model that mostly ended before 2010 uses all its scored years (the page says which)
     scored = [v for v in years if 2010 <= v['y'] <= 2022 and v['li'] is not None]
     if len(scored) < 3: scored = [v for v in years if not v.get('early') and v['li'] is not None]
+    early_car = False
+    if len(scored) < 2:   # 12-04 (Elijah approved): a NEW model (2020+) whose complete years are too few scores from its early 2023+ years too
+        ev = [v for v in years if v['li'] is not None and (not v.get('early') or v['n'] >= 20)]   # an early year needs 20+ complaints, like the site's early reads
+        if len(ev) >= 2 and min(v['y'] for v in ev) >= 2020 and any(v.get('early') for v in ev): scored = ev; early_car = True   # (Maverick, GV70, CX-90 ...)
     car = None
     if len(scored) < 2 or sum(v['n'] for v in scored) < 30:   # too thin for a whole-model score (e.g. sales mostly under 20,000 a year): complaints-only page
         flags.append(f'{p["name"]}: {len(scored)} scorable model years / {sum(v["n"] for v in scored)} complaints -> complaints only'); scored = []
@@ -171,7 +193,19 @@ def run(slug, p):
         ser = sum(sev[v['y']]['crash'] + sev[v['y']]['fire'] + sev[v['y']]['injured'] for v in scored)
         car = dict(name=p['name'], brand=p['brand'], segment=p['seg'], years=f'{scored[0]["y"]}-{scored[-1]["y"]}', sold=S_, n=N, per100k=round(N / S_ * 1e5),
                    expected=EXP, li=round(100 * N / EXP), serious=round(100 * ser / max(N, 1)), worst=str(max(scored, key=lambda v: v['li'])['y']),
-                   issues=[[c, round(100 * k / N)] for c, k in top_of(tot)[:3]], sales_url=url, sales_kind=kind)
+                   issues=[[c, round(100 * k / N)] for c, k in top_of(tot)[:3]], sales_url=url, sales_kind=kind) | ({'early': True} if early_car else {})
+    # 12-04 (Elijah: every year sold without a score says why): the model years 2000+ it sold (5+ complaints filed, or a listed year) and, for
+    # each one without a score, the reason: 'no sales data' / 'too few sold' (under 20,000) / 'too new' (2023+) / 'too few complaints'.
+    # Scored years that the site still shows unscored (pre-2010 with under 20 complaints) get their reason in build.py, which sets 'ok'.
+    byy = {v['y']: v for v in years}
+    span = sorted({y for y in allc if y >= max(Y0, p.get('first', Y0)) and allc[y] >= 5} | set(byy))
+    yr_why = {}
+    for y in span:
+        v = byy.get(y)
+        if v and v['li'] is not None: continue
+        lo_ = (v or {}).get('low') or {}; s_ = sold.get(y) if y in sold else cs.get(y)
+        yr_why[str(y)] = ('no sales data' if lo_.get('why') == 'nosrc' or (not lo_ and s_ is None) else 'too few sold' if lo_ or s_ < MIN_SOLD
+                          else 'too new' if y >= 2023 else 'too few complaints')
     ms = sorted(miles_all); n_all = sum(allc.values()); tp = sum(comp_all.values()) or 1
     by = {y: allc[y] for y in sorted(allc) if allc[y]}
     extra = dict(id=slug, name=p['name'], brand=p['brand'], a=min(by) if by else Y0, b=max(by) if by else Y1, n=n_all, by_year={str(y): v for y, v in by.items()},
@@ -179,7 +213,8 @@ def run(slug, p):
                  crash=tot_all['crash'], fire=tot_all['fire'], injured=tot_all['injured'], deaths=tot_all['deaths'],
                  miles={'median': ms[len(ms) // 2], 'p25': ms[len(ms) // 4], 'p75': ms[3 * len(ms) // 4], 'n': len(ms)} if len(ms) >= 5 else None,
                  quotes=[dict(y=v['y'], odi=q['odi'], text=q['text']) for v in sorted(years_all, key=lambda v: -v['n'])[:3] for q in v['quotes'][:1]])
-    return dict(id=slug, name=p['name'], years=years), car, xl, extra, dict(slug=slug, sales=cs, kind=kind, url=url, note=note, flags=flags, complaints=sum(allc.values()),
+    extra.update(sold_years=span, yr_why=yr_why)
+    return dict(id=slug, name=p['name'], years=years, sold_years=span, yr_why=yr_why), car, xl, extra, dict(slug=slug, sales=cs, kind=kind, url=url, note=note, flags=flags, complaints=sum(allc.values()),
                                                                      scored=[v['y'] for v in years if v['li'] is not None])
 
 # ---- the same public APIs as data_fetch_api.py (its own functions and disk cache)

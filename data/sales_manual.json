@@ -1,0 +1,1217 @@
+{
+ "_about": "12-04 (Elijah approved: hand-sourced U.S. sales for the group-A models with no machine-readable source). U.S. CALENDAR-year new-car sales, the same convention as every other sales source on the site (mysales.merge/blend turn them into model-year denominators). Every figure is copied from the page at its url (automaker release, a Wikipedia table that cites one, or GoodCarBadCar's U.S. table); nothing interpolated or estimated. A year with no source is listed under unsourced and stays unscored. Read by data_new_models.py (plan sales: {\"table\": true}).",
+ "_dropped": {
+  "suzuki-forenza": "GoodCarBadCar's only table combines the Forenza with the Reno hatchback (filed with NHTSA as RENO), so it is not a Forenza denominator. GoodCarBadCar page says figures include Forenza sedan + wagon AND the Reno hatchback (not separable). 2005 value 41,394 matches American Suzuki Jan 2006 release (theautochannel.com/news/2006/01/04/205048.html) where Forenza total includes Wagon and Reno. Treat as slight overcount vs sedan+wagon only. 2010-2011 are sell-down."
+ },
+ "chevrolet-monte-carlo": {
+  "kind": "calendar",
+  "rows": {},
+  "unsourced": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007
+  ],
+  "note": "No fetchable source: GCBC Monte Carlo page had no table in fetched content, carsalesbase 404, carfigures shows dashes, Wikipedia has no calendar sales table (only SS production counts)."
+ },
+ "chevrolet-trailblazer": {
+  "kind": "calendar",
+  "rows": {
+   "2005": {
+    "units": 244150,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 174797,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 134626,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 75878,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2009": {
+    "units": 8829,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2010": {
+    "units": 218,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2011": {
+    "units": 33,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2020": {
+    "units": 34292,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2021": {
+    "units": 90163,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2022": {
+    "units": 60888,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2023": {
+    "units": 111014,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2024": {
+    "units": 104400,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   },
+   "2025": {
+    "units": 101363,
+    "url": "https://goodcarbadcar.net/chevrolet-trailblazer-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [
+   2001,
+   2002,
+   2003,
+   2004
+  ],
+  "note": "GoodCarBadCar U.S.-only annual table; its table starts at 2005 so 2001-2004 (first-gen TrailBlazer) are unsourced. 2005-2011 = body-on-frame SUV era; 2020+ = small-SUV era (no sales 2012-2019). 2025 table total 101,363 (page narrative says 100,698; monthly sum matches table). 2026 partial not recorded. GCBC is an aggregator; no automaker release checked."
+ },
+ "chevrolet-venture": {
+  "kind": "calendar",
+  "rows": {},
+  "unsourced": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "note": "Only source found is GCBC chevrolet-uplander-venture-sales-figures-usa-canada, whose table COMBINES Venture+Uplander (2000 97,450; 2001 88,788; 2002 94,056; 2003 94,521; 2004 70,470; 2005 80,009) with two contradictory unclear footnote sets for Venture-only; not recorded. Wikipedia Venture page has no sales table."
+ },
+ "chrysler-pt-cruiser": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 91996,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2001": {
+    "units": 144717,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2002": {
+    "units": 138260,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 107759,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 115955,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 132159,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 138650,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 99585,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 50910,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2009": {
+    "units": 17941,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2010": {
+    "units": 9440,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   },
+   "2011": {
+    "units": 1328,
+    "url": "https://www.goodcarbadcar.net/chrysler-pt-cruiser-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S. table (site says it sources from manufacturers/Desrosiers/Automotive News). Sum 2000-2011 = 1,048,700 vs Wikipedia's 'total 1,050,281 marketed in US' (0.15% apart). Includes convertible. Page also lists 1 unit in 2018 (ignored)."
+ },
+ "chrysler-sebring": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 62616,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2001": {
+    "units": 118459,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2002": {
+    "units": 112367,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2003": {
+    "units": 100109,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2004": {
+    "units": 104094,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2005": {
+    "units": 84015,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2006": {
+    "units": 69357,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2007": {
+    "units": 93130,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2008": {
+    "units": 71663,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2009": {
+    "units": 27460,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2010": {
+    "units": 39585,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   },
+   "2011": {
+    "units": 2426,
+    "url": "https://www.goodcarbadcar.net/chrysler-sebring-sales-figures/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S. table, all Sebring body styles combined (sedan/coupe/convertible). Wikipedia 'Total U.S. sales' table (https://en.wikipedia.org/wiki/Chrysler_Sebring) agrees for 2007 93,130, 2008 71,663, 2009 27,460; differs slightly 2010 38,330 vs 39,585 (3.3%) and 2011 2,380 vs 2,426. Kept GCBC for consistency; Wikipedia figures only cover 2007-2011."
+ },
+ "dodge-intrepid": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 143840,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   },
+   "2001": {
+    "units": 109098,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   },
+   "2002": {
+    "units": 111356,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 76473,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 7880,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 285,
+    "url": "https://www.goodcarbadcar.net/dodge-intrepid-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S. table (Canada table separate, not used). 2005 = 285 sell-down units."
+ },
+ "dodge-magnum": {
+  "kind": "calendar",
+  "rows": {
+   "2004": {
+    "units": 39217,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 52487,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 40095,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 30166,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 6912,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   },
+   "2009": {
+    "units": 113,
+    "url": "https://www.goodcarbadcar.net/dodge-magnum-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S. table. Page labels 2009 as Jan-Jun (113 units, sell-down). Wikipedia (https://en.wikipedia.org/wiki/Dodge_Magnum) 'Total U.S. sales' agrees except 2007: 30,256 vs GCBC 30,166 (0.3%)."
+ },
+ "fisker-ocean": {
+  "kind": "calendar",
+  "rows": {},
+  "unsourced": [
+   2023,
+   2024
+  ],
+  "note": "No U.S.-only calendar-year sales found. Only global figures (2023: 4,929 delivered globally per Fisker) and the 22 first U.S. deliveries on 2023-06-23; not usable."
+ },
+ "ford-excursion": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 50786,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   },
+   "2001": {
+    "units": 34710,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   },
+   "2002": {
+    "units": 29042,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   },
+   "2003": {
+    "units": 26259,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   },
+   "2004": {
+    "units": 20010,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   },
+   "2005": {
+    "units": 16283,
+    "url": "https://en.wikipedia.org/wiki/Ford_Excursion"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia Ford Excursion article table (cites Ford/Auto Channel releases; some rows lack inline citation). No 2006 figure on page."
+ },
+ "ford-five-hundred": {
+  "kind": "calendar",
+  "rows": {
+   "2004": {
+    "units": 14106,
+    "url": "https://en.wikipedia.org/wiki/Ford_Five_Hundred"
+   },
+   "2005": {
+    "units": 107932,
+    "url": "https://en.wikipedia.org/wiki/Ford_Five_Hundred"
+   },
+   "2006": {
+    "units": 84218,
+    "url": "https://en.wikipedia.org/wiki/Ford_Five_Hundred"
+   },
+   "2007": {
+    "units": 35146,
+    "url": "https://en.wikipedia.org/wiki/Ford_Five_Hundred"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia Ford Five Hundred article table (2004 and 2006 cite Ford/Auto Channel; 2005, 2007 no inline citation). Domestic = U.S. per article heading; not independently verified."
+ },
+ "ford-freestar": {
+  "kind": "calendar",
+  "rows": {
+   "2003": {
+    "units": 15771,
+    "url": "https://en.wikipedia.org/wiki/Ford_Freestar"
+   },
+   "2004": {
+    "units": 100622,
+    "url": "https://en.wikipedia.org/wiki/Ford_Freestar"
+   },
+   "2005": {
+    "units": 77585,
+    "url": "https://en.wikipedia.org/wiki/Ford_Freestar"
+   },
+   "2006": {
+    "units": 50125,
+    "url": "https://en.wikipedia.org/wiki/Ford_Freestar"
+   },
+   "2007": {
+    "units": 2390,
+    "url": "https://en.wikipedia.org/wiki/Ford_Freestar"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia Ford Freestar article, third-gen table (Freestar column only, Monterey excluded); cites Ford/Auto Channel releases though not every row has an inline citation. Not independently checked against Ford press releases."
+ },
+ "honda-clarity": {
+  "kind": "calendar",
+  "rows": {
+   "2016": {
+    "units": 8,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2017": {
+    "units": 2455,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2018": {
+    "units": 20174,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2019": {
+    "units": 11654,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2020": {
+    "units": 3664,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2021": {
+    "units": 2597,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   },
+   "2022": {
+    "units": 208,
+    "url": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar Clarity U.S. table, all variants combined (EV, Fuel Cell, PHEV; page does not split them). 2016 (8) is a tiny fuel-cell lease launch; 2022 (208) is sell-down. Page also lists odd tiny rows for 2005-2015 (1-15 units) that were ignored. Wikipedia cites GCBC for 2018 ~20,000 and 2021 2,597, consistent."
+ },
+ "honda-prelude": {
+  "kind": "calendar",
+  "rows": {
+   "2002": {
+    "units": 1966,
+    "url": "https://www.goodcarbadcar.net/honda-prelude-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 10,
+    "url": "https://www.goodcarbadcar.net/honda-prelude-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [
+   2000,
+   2001
+  ],
+  "note": "GoodCarBadCar U.S. table (old Prelude; page also lists new 2025/2026 Prelude which are ignored). 2003 (10) is sell-down. 2000/2001 not on GCBC; Cars.com says 9,692 Preludes sold 'during 2000' but Cars.com is not an allowed source and the basis is unclear, so not recorded."
+ },
+ "honda-prologue": {
+  "kind": "calendar",
+  "rows": {
+   "2024": {
+    "units": 33017,
+    "url": "https://www.goodcarbadcar.net/honda-prologue-sales-figures/"
+   },
+   "2025": {
+    "units": 39194,
+    "url": "https://www.goodcarbadcar.net/honda-prologue-sales-figures/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar Prologue U.S. table. 2024 also matches the Wikipedia Honda Prologue table (which cites GCBC)."
+ },
+ "infiniti-g35": {
+  "kind": "calendar",
+  "rows": {
+   "2005": {
+    "units": 68728,
+    "url": "https://www.goodcarbadcar.net/infiniti-g-sales-figures/"
+   },
+   "2006": {
+    "units": 60741,
+    "url": "https://www.goodcarbadcar.net/infiniti-g-sales-figures/"
+   },
+   "2007": {
+    "units": 71809,
+    "url": "https://www.goodcarbadcar.net/infiniti-g-sales-figures/"
+   },
+   "2008": {
+    "units": 64181,
+    "url": "https://www.goodcarbadcar.net/infiniti-g-sales-figures/"
+   }
+  },
+  "unsourced": [
+   2002,
+   2003,
+   2004
+  ],
+  "note": "GoodCarBadCar page titled 'Infiniti G35 - U.S.' (sedan+coupe), table starts 2005. 2006 shows 60,741 on GCBC but Wikipedia Infiniti G35 'G line' table (uncited) shows 60,471 (likely typo, <1%); GCBC kept. 2002-2004 not sourced: only the uncited Wikipedia G-line table (2002 40,535; 2003 64,730; 2004 71,177, also on carsalesbase which says G35+G37) exists, so left out per rules."
+ },
+ "isuzu-rodeo": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 59568,
+    "url": "https://www.goodcarbadcar.net/isuzu-rodeo-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 2373,
+    "url": "https://www.goodcarbadcar.net/isuzu-rodeo-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 129,
+    "url": "https://www.goodcarbadcar.net/isuzu-rodeo-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 4,
+    "url": "https://www.goodcarbadcar.net/isuzu-rodeo-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 1,
+    "url": "https://www.goodcarbadcar.net/isuzu-rodeo-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [
+   2001,
+   2002,
+   2003,
+   2004
+  ],
+  "note": "GoodCarBadCar Isuzu Rodeo (five-door) U.S. page has only 1997-2000 and 2005-2008 rows. Rodeo Sport NOT included: its GCBC page has only 1998 (7,088) and 2005 (7); other Sport years unsourced (aggregator carsalesbase returned 404, not used). 2005-2008 are sell-down."
+ },
+ "kia-spectra": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 13642,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2001": {
+    "units": 29817,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2002": {
+    "units": 72382,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 63049,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 44004,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 56088,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 72557,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 73474,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 68465,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2009": {
+    "units": 47114,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2010": {
+    "units": 272,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   },
+   "2011": {
+    "units": 1,
+    "url": "https://www.goodcarbadcar.net/kia-spectra-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S.-only annual table (separate Canada table ignored). Page does not mention Spectra5 explicitly; 2000-2003 rows are listed under the Spectra page (model was sold as Sephia/Spectra early on). 2010-2011 are sell-down (2011 = Jan-Mar)."
+ },
+ "lincoln-ls": {
+  "kind": "calendar",
+  "rows": {
+   "1999": {
+    "units": 26368,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2000": {
+    "units": 51039,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2001": {
+    "units": 39787,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2002": {
+    "units": 39775,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2003": {
+    "units": 33581,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2004": {
+    "units": 27066,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2005": {
+    "units": 19109,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   },
+   "2006": {
+    "units": 8797,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_LS"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia Lincoln LS article table (cites Ford releases/Auto Channel; 2000, 2003, 2005 rows lack inline citation). Total 245,522 per page."
+ },
+ "lincoln-town-car": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 81399,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2001": {
+    "units": 66859,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2002": {
+    "units": 59312,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2003": {
+    "units": 56566,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2004": {
+    "units": 51908,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2005": {
+    "units": 47122,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2006": {
+    "units": 39295,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2007": {
+    "units": 26739,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2008": {
+    "units": 15653,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2009": {
+    "units": 11375,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2010": {
+    "units": 11264,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   },
+   "2011": {
+    "units": 9460,
+    "url": "https://en.wikipedia.org/wiki/Lincoln_Town_Car"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia Lincoln Town Car article sales table (cites Forbes, Ford press releases 2001/2006/2010/2011, Auto Channel); 2007-2009 rows have no inline citation."
+ },
+ "mercury-grand-marquis": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 122572,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2001": {
+    "units": 112034,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2002": {
+    "units": 80271,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 86986,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 79329,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 64716,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 54688,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 50664,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 29766,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2009": {
+    "units": 24783,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   },
+   "2010": {
+    "units": 28542,
+    "url": "https://goodcarbadcar.net/mercury-grand-marquis-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [
+   2011
+  ],
+  "note": "GoodCarBadCar U.S. table (Canada separate). Aggregator, not automaker. Wikipedia Grand Marquis 'Sales' table (labelled production, scope not stated) gives 2003 92,140; 2004 87,583; 2005 66,133 (differs 1.5-10% from GCBC; 2006-2009 identical; 2010 28,543); GCBC preferred as it is explicitly U.S. 2011 shown on GCBC as 248 for Jan only (partial), not recorded."
+ },
+ "mercury-mariner": {
+  "kind": "calendar",
+  "rows": {
+   "2004": {
+    "units": 7171,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2005": {
+    "units": 34099,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2006": {
+    "units": 33941,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2007": {
+    "units": 34844,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2008": {
+    "units": 32306,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2009": {
+    "units": 28688,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   },
+   "2010": {
+    "units": 29912,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mariner"
+   }
+  },
+  "unsourced": [
+   2011
+  ],
+  "note": "Wikipedia 'American sales' table citing Ford releases (2005, 2007 uncited); GoodCarBadCar identical. Includes Hybrid. No 2011 row anywhere found."
+ },
+ "mercury-milan": {
+  "kind": "calendar",
+  "rows": {
+   "2005": {
+    "units": 5321,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   },
+   "2006": {
+    "units": 35853,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   },
+   "2007": {
+    "units": 37244,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   },
+   "2008": {
+    "units": 31393,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   },
+   "2009": {
+    "units": 27403,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   },
+   "2010": {
+    "units": 28912,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Milan"
+   }
+  },
+  "unsourced": [
+   2011
+  ],
+  "note": "Wikipedia 'American sales' calendar-year table citing Ford releases (2007 row uncited). GoodCarBadCar agrees except 2009 = 27,313 (0.3% diff). Includes Milan Hybrid. 2011 sell-down not on either page."
+ },
+ "mercury-mountaineer": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 46547,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2001": {
+    "units": 45574,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2002": {
+    "units": 48144,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2003": {
+    "units": 49692,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2004": {
+    "units": 43916,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2005": {
+    "units": 32491,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2006": {
+    "units": 29567,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2007": {
+    "units": 23850,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2008": {
+    "units": 10596,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2009": {
+    "units": 5169,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   },
+   "2010": {
+    "units": 5791,
+    "url": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+   }
+  },
+  "unsourced": [],
+  "note": "Wikipedia 'American sales' calendar-year table (2000, 2003, 2005, 2007 rows uncited; others cite Ford/theautochannel releases). Column labelled American; sources are Ford U.S. releases."
+ },
+ "mercury-sable": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 103030,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2001": {
+    "units": 102646,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2002": {
+    "units": 98998,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2003": {
+    "units": 61342,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2004": {
+    "units": 42737,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2005": {
+    "units": 24149,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2007": {
+    "units": 10366,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2008": {
+    "units": 16187,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2009": {
+    "units": 6256,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   },
+   "2010": {
+    "units": 37,
+    "url": "https://goodcarbadcar.net/mercury-sable-sales-figures-usa/"
+   }
+  },
+  "unsourced": [
+   2006
+  ],
+  "note": "GoodCarBadCar U.S. table (aggregator); covers both 2000-2005 and 2008-2009 Sable combined by calendar year. Page has no 2006 row. 2007 and 2010 are sell-down units (2010 = 37)."
+ },
+ "mitsubishi-eclipse": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 71307,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2001": {
+    "units": 70351,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2002": {
+    "units": 72041,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2003": {
+    "units": 38875,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2004": {
+    "units": 19361,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2005": {
+    "units": 21193,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2006": {
+    "units": 26385,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2007": {
+    "units": 20154,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2008": {
+    "units": 15241,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2009": {
+    "units": 4262,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2010": {
+    "units": 2898,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2011": {
+    "units": 4455,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2012": {
+    "units": 712,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   },
+   "2013": {
+    "units": 40,
+    "url": "https://goodcarbadcar.net/mitsubishi-eclipse-sales-figures-2/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar Eclipse U.S. table (Eclipse nameplate, coupe + Spyder; page does not split them; Eclipse Cross is a separate page). 2012 is 712 on the fetched page; a search snippet of the same site showed 784, so verify. 2013 (40) is a sell-down year. Same page also has 1999 61,874."
+ },
+ "oldsmobile-alero": {
+  "kind": "calendar",
+  "rows": {
+   "2002": {
+    "units": 94286,
+    "url": "https://www.goodcarbadcar.net/oldsmobile-alero-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 99123,
+    "url": "https://www.goodcarbadcar.net/oldsmobile-alero-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 20156,
+    "url": "https://www.goodcarbadcar.net/oldsmobile-alero-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 1382,
+    "url": "https://www.goodcarbadcar.net/oldsmobile-alero-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [
+   2000,
+   2001
+  ],
+  "note": "GoodCarBadCar U.S. annual table (2002-2005). Wikipedia Alero Sales table (uncited, unlabelled market) lists 2000 137,140; 2001 129,726; 2002 98,979 (4.7% off GCBC); 2004 79,796 (conflicts with GCBC 20,156; implausible vs Oldsmobile brand 2004 total 28,851) - judged unreliable, not recorded for 2000/2001."
+ },
+ "saab-9-3": {
+  "kind": "calendar",
+  "rows": {
+   "2002": {
+    "units": 20499,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2003": {
+    "units": 34075,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2004": {
+    "units": 27322,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2005": {
+    "units": 24107,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2006": {
+    "units": 24133,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2007": {
+    "units": 22979,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2008": {
+    "units": 15167,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2009": {
+    "units": 5428,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2010": {
+    "units": 4481,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   },
+   "2011": {
+    "units": 3820,
+    "url": "https://www.goodcarbadcar.net/saab-9-3-sales-figures/"
+   }
+  },
+  "unsourced": [
+   2000,
+   2001
+  ],
+  "note": "GoodCarBadCar U.S. table starts 2002. Saab press releases found only give brand totals (2000: 39,479 all models) and monthly 9-3 figures, so 2000/2001 left unsourced."
+ },
+ "saturn-aura": {
+  "kind": "calendar",
+  "rows": {
+   "2006": {
+    "units": 19746,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Aura"
+   },
+   "2007": {
+    "units": 59964,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Aura"
+   },
+   "2008": {
+    "units": 59380,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Aura"
+   },
+   "2009": {
+    "units": 21395,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Aura"
+   }
+  },
+  "unsourced": [
+   2010
+  ],
+  "note": "Wikipedia Yearly American sales table; 2007 footnoted to GM Media Online (Jan 5 2009), 2009 to GM Deliveries December 2009; 2008 footnote not seen. Table also lists 2006 = 19,746 with no per-row citation (not recorded). GM stopped reporting Saturn models after Jan 2010. 12-04 check: the 2006 row (19,746) is on the same Wikipedia table without its own footnote, kept like the uncited rows of the Ford tables."
+ },
+ "saturn-ion": {
+  "kind": "calendar",
+  "rows": {
+   "2002": {
+    "units": 6066,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 117230,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 104044,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 100891,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 102042,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2007": {
+    "units": 47873,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   },
+   "2008": {
+    "units": 315,
+    "url": "https://goodcarbadcar.net/saturn-ion-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S.-only table; aggregator. 2002 pre-launch figure as shown on page. 2008 = sell-down. 2009 (Jan-Jun) 10 units shown, not recorded."
+ },
+ "saturn-ls": {
+  "kind": "calendar",
+  "rows": {
+   "2000": {
+    "units": 94034,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2001": {
+    "units": 98227,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2002": {
+    "units": 81172,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2003": {
+    "units": 64957,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2004": {
+    "units": 19453,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2005": {
+    "units": 5042,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   },
+   "2006": {
+    "units": 20,
+    "url": "https://goodcarbadcar.net/saturn-l-series-sales-figures-usa-canada/"
+   }
+  },
+  "unsourced": [],
+  "note": "GoodCarBadCar U.S.-only Saturn L-Series table; aggregator. 2005-2006 = sell-down; 2007 (Jan-Apr) 2 units not recorded. 1999 24,456 out of scope."
+ },
+ "saturn-outlook": {
+  "kind": "calendar",
+  "rows": {
+   "2006": {
+    "units": 144,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Outlook"
+   },
+   "2007": {
+    "units": 34748,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Outlook"
+   },
+   "2008": {
+    "units": 25340,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Outlook"
+   },
+   "2009": {
+    "units": 13115,
+    "url": "https://en.wikipedia.org/wiki/Saturn_Outlook"
+   }
+  },
+  "unsourced": [
+   2010
+  ],
+  "note": "Wikipedia Yearly American sales table; 2008 footnoted to a GM press release (title looks like the 2007 one - caveat), 2009 to GM Deliveries December 2009, 2007 no citation shown. 2006 (144) is on the same table without its own footnote, kept like the uncited Ford rows. 2010 value 3,637 is a model-year build count, not sales."
+ },
+ "toyota-matrix": {
+  "kind": "calendar",
+  "rows": {},
+  "unsourced": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013
+  ],
+  "note": "No U.S. figures found. Wikipedia Toyota Matrix and GCBC state U.S. Matrix sales are included in Corolla totals (only Canada is split out). Ward's snippets (2002 66,836; 2009 49,567; 2010 14,492 vs 14,592) are not an allowed source and were not verified, so not recorded."
+ },
+ "volkswagen-beetle": {
+  "kind": "calendar",
+  "rows": {
+   "2004": {
+    "units": 42157,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2005": {
+    "units": 36339,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2006": {
+    "units": 35110,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2007": {
+    "units": 36421,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2008": {
+    "units": 26477,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2009": {
+    "units": 14085,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2010": {
+    "units": 16537,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2011": {
+    "units": 1042,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2012": {
+    "units": 29174,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2013": {
+    "units": 43134,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2014": {
+    "units": 29182,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2015": {
+    "units": 22667,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2016": {
+    "units": 15667,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2017": {
+    "units": 15166,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2018": {
+    "units": 14411,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2019": {
+    "units": 17215,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   },
+   "2020": {
+    "units": 4421,
+    "url": "https://www.goodcarbadcar.net/volkswagen-beetle-sales-figures/"
+   }
+  },
+  "unsourced": [
+   2000,
+   2001,
+   2002,
+   2003
+  ],
+  "note": "GoodCarBadCar single U.S. table combining New Beetle (1998-2010) and Beetle (2011+), incl. convertible; page gives no rows for 2000-2003 (only 1998 55,842 and 1999 83,434). Unverified 2000 figure 91,048 seen in a search snippet from unnamed source: not recorded."
+ }
+}

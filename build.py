@@ -79,7 +79,7 @@ CARS_NEW = []
 for r in (json.load(open('data/cars_new.json', encoding='utf-8')) if os.path.exists('data/cars_new.json') else []):
     CARS_NEW.append(dict(id=r['id'], name=r['name'], brand=r['brand'], seg=r['segment'], segName=SEGN.get(r['segment'], r['segment']), years=r['years'], sold=r['sold'], est=False,
                          n=r['n'], per100k=r['per100k'], avg=round(r['expected'] / r['sold'] * 1e5), li=r['li'], serious=r['serious'], worst=r['worst'], issues=r['issues'],
-                         new=True, sales_url=r.get('sales_url'), sales_kind=r.get('sales_kind')))
+                         new=True, sales_url=r.get('sales_url'), sales_kind=r.get('sales_kind'), early=bool(r.get('early'))))   # 12-04: early = scored from 2023+ years too (data_new_models.py)
 K5_CARS(CARS, CARS_NEW, SEGN)   # 11-20: Optima 2010-2020 + Kia K5 2021-2022 (data/k5_split.json); the study's ranking re-sorted with the Optima's new score
 CARS.sort(key=lambda c: c['li'])
 for i, c in enumerate(CARS, 1): c['rank'] = i
@@ -993,11 +993,33 @@ for f in YEARS:
     for v in f['years']: v['ok'] = v.get('li') is not None and ((v['y'] >= 2010 and not v.get('early')) or v['n'] >= 20)   # 11-03: early-read years (2023-2025) need 20+ complaints too; 11-11: low-sales years never
 LOWS = lambda v: f'{v["low"]["sold"]:,}'   # the cited calendar-year U.S. sales of a low-sales year
 # 11-12: a Tesla year with no per-model sales figure at all (low.why == 'tesla'): complaints only, and the page says why
-NOSALES = lambda v: (v.get('low') or {}).get('why') in ('tesla', 'fseries')
+NOSALES = lambda v: (v.get('low') or {}).get('why') in ('tesla', 'fseries', 'nosrc')
 NOSALES_WHY = 'Tesla doesn&#39;t report U.S. sales by model, and no estimate covers this model year on its own'
-NSW = lambda v: FS_WHY if FS_CO(v) else NOSALES_WHY   # 11-17: the F-150 (f150_split.py) has its own reason
+NOSRC_WHY = 'we couldn&#39;t find a published U.S. sales figure for this model year'   # 12-04: data_new_models.py low.why 'nosrc' (TrailBlazer 2002-2004)
+NSW = lambda v: FS_WHY if FS_CO(v) else NOSRC_WHY if (v.get('low') or {}).get('why') == 'nosrc' else NOSALES_WHY   # 11-17: the F-150 (f150_split.py) has its own reason
 LOWSRC = lambda v: (f' (<a href="{E(v["low"]["url"])}" rel="nofollow">sales source</a>)' if v['low'].get('url') else '')
 LIS = lambda v: v['li'] if v['ok'] else '–'
+# 12-04 (Elijah approved, completeness step 2): every model year 2000+ a model sold that has no score says why, on the page and in its data:
+# 'too new' (2023+, still in its 3-year window), 'too few complaints', 'too few sold' (under 20,000 U.S. sales) or 'no sales data'.
+# Listed years get it from their own flags; years with no year page from data_new_models.py (f['yr_why'], f['sold_years']).
+YR_REASONS = ('too new', 'too few complaints', 'too few sold', 'no sales data')
+def V_WHY(v):
+    if v['ok']: return None
+    if v.get('low'): return 'no sales data' if NOSALES(v) else 'too few sold'
+    return 'too new' if v.get('early') else 'too few complaints'
+def YR_WHY(f):
+    """{year: reason} for every unscored model year 2000+ the model sold"""
+    byy = {v['y']: v for v in f['years']}; xw = f.get('yr_why') or {}; out = {}
+    for y in sorted(set(byy) | {int(k) for k in xw}):
+        r = V_WHY(byy[y]) if y in byy else xw.get(str(y))
+        if y >= 2000 and r: out[y] = r
+    return out
+def YR_DATA(f):
+    """the years-sold record ycarousel's yx-data carries (and model pages without the explorer, as their own yx-data)"""
+    return dict(sold=sorted({v['y'] for v in f['years'] if v['y'] >= 2000} | {int(y) for y in f.get('sold_years') or [] if int(y) >= 2000}),
+                scored=[v['y'] for v in f['years'] if v['ok'] and v['y'] >= 2000], why={str(y): r for y, r in YR_WHY(f).items()})
+def YR_SCRIPT(name, d, years=None):
+    return '<script type="application/json" class="yx-data yx-why">' + json.dumps(dict(name=name, years=years or [], **d)).replace('</', '<\\/') + '</script>'
 USD = lambda a: f'${a[0]:,}' if a[0] == a[1] else f'${a[0]:,}–${a[1]:,}'   # 11-12 r2 (Ryan: "$3050–4000"): money ranges with commas
 # 11-12 round 2 (UX test: "Worth a look" on both 106 and 46, 3 labels for one car): ONE verdict per score band, used on year pages, model
 # pages, compare, match-ups, the Years tab and brand pages (assets/compare.js and brands_pages.py mirror it). 2023+ years are partial everywhere.
@@ -1222,10 +1244,12 @@ def yt_rankable(f, sc):
 def _yb_skip(f, vs):
     """11-20 (Elijah, Corvette: many empty "–" rows): years with no score and no YouTube rank leave the Every year chart; one line under it
     names them, each still linked to its year page."""
-    if not vs: return ''
-    rs = [('no sales figure' if NOSALES(v) else 'too few sold') if v.get('low') else 'too few complaints' for v in vs]
-    why = ' or '.join(dict.fromkeys(rs))
-    return f'<p class="yb-ns">No score ({why}): ' + ', '.join(f'<a href="{CARU(f, v["y"])}">{v["y"]}</a>' for v in vs) + '.</p>'
+    # 12-04: every unscored year the model sold (also the ones the chart shows with a YouTube rank, and the ones with no year page), by reason
+    w = YR_WHY(f); pg = {v['y'] for v in f['years']}
+    if not w: return ''
+    by = {}
+    for y in sorted(w, reverse=True): by.setdefault(w[y], []).append(y)
+    return ('<p class="yb-ns">No score: ' + '; '.join(', '.join(f'<a href="{CARU(f, y)}">{y}</a>' if y in pg else str(y) for y in ys_) + f' ({r})' for r, ys_ in by.items()) + '.</p>')
 def ybars_yt(f, cur, sc):
     mx = max(120, max(v['li'] for v in f['years'] if v['ok']) * 1.08); byy = {v['y']: v for v in f['years']}
     okr = yt_rankable(f, sc)
@@ -1294,7 +1318,7 @@ def _yc_ctx(fid):
     f = FY[fid]; mi = (YSL.model_img(fid) or {}).get('src')
     yrs = [{'y': v['y'], 'li': round(v['li']) if v['ok'] else None, 'url': CARU(f, v['y']), 'src': YSL.ai_src(fid, v['y']) or (None if YSL.no_img(fid, v['y']) else mi), 'gen': gen_of(f, v['y']), 'top': NICE(v['parts'][0][0]) if v.get('parts') else None} | ({'cnt': v['n']} if fid in FS_IDS else {}) for v in f['years']]
     _YC[fid] = dict(fid=fid, name=f['name'], short=f['name'].split(' ', 1)[-1], years=yrs, yt_rank=yt_rank_map(f), ytr=YTR.get(fid), ytv=YTV.get(fid, []),
-                    start=popular_year(f), url=lambda yy: CARU(f, yy))
+                    start=popular_year(f), url=lambda yy: CARU(f, yy), yr=YR_DATA(f))   # 12-04: years sold + why unscored (yx-data)
     return _YC[fid]
 def _tab_body(fid, y, body):
     f = FY.get(fid)
@@ -1586,7 +1610,9 @@ MAKER = lambda name: (BYNAME[name]['brand'] if name in BYNAME else name.split(' 
 # A year is only "good" at or under the average car (110). A model with no such year gets a "least bad" year, which is never worse than
 # the model's own average. Best and avoid lists can't overlap, and both hide when fewer than 5 years are scored.
 LIST_MIN = 5
-def scored(f): return [v for v in f['years'] if v['ok'] and not v.get('early')]
+def scored(f):
+    # 12-04: a new model scored only from early (2023+) years (data_new_models.py early car) uses those, labelled partial everywhere
+    return [v for v in f['years'] if v['ok'] and not v.get('early')] or ([v for v in f['years'] if v['ok']] if (BYNAME.get(f['name']) or {}).get('early') else [])
 def year_pool(f):
     # 11-20 (QA: the Fewest/Most boxes skipped years the chart shows: 2007 3 Series at 150, 2001 CR-V at 18): every scored year, the same
     # range as the Every year chart (which notes that pre-2010 scores are rough). Partial (too new) years stay out, as before (scored()).
@@ -1895,6 +1921,16 @@ def answer_box(f, v, y, x, best):
     s3 = (f' {ctx}' if ctx else '') + (f' Nearby, the {nb["y"]} drew fewer complaints.' if how == 'near' else f' The {nb["y"]} drew the fewest complaints of any {n} year.' if how == 'model' else
                                        f' It drew the fewest complaints of any {n} year.' if best and best['y'] == y else '')
     return f'<p class="ans">{s1} {s2}{s3}</p>'
+# 12-04 (Elijah approved): a new model whose score rests on early (2023+) model years says so in ONE tap-to-open line under the score
+# (same look as HD_ALERT, never a big box: memory no-big-alert-boxes)
+def EARLY_NOTE_M(f, c):
+    if not c.get('early'): return ''
+    ey = [v['y'] for v in f['years'] if v.get('early') and v['ok']]
+    return ('<details class="pinb hda" role="note"><summary><span class="hda-i" aria-hidden="true">!</span><span class="hda-t">Early score: '
+            + ('the ' + str(ey[0]) + ' model year is' if len(ey) == 1 else f'{ey[0]}&ndash;{ey[-1]} model years are' if ey else 'its newest years are') + ' still being counted</span><span class="hda-m">Why</span></summary>'
+            f'<div class="hda-b"><p>The {E(f["name"])} is too new for a full Lemon Index: we normally count each model year&#39;s owner complaints for its first 3 years, '
+            f'and {"its " + ("only" if len(ey) == len([v for v in f["years"] if v["ok"]]) else "newest") + " scored years haven&#39;t" if ey else "its newest years haven&#39;t"} finished that window yet. '
+            'This early score compares the complaints filed so far with other cars of the same model years after the same time on the road. It can still change as more owners report problems.</p></div></details>')
 # 11-03 (Elijah: "add newer car years... just have a disclaimer"): 2023-2025 are early reads
 ASOF = 'October 2026'
 EARLY_NOTE = lambda y, nm: (f'<div class="early-n"><b>Too new: partial score.</b> The {y} {nm} hasn&#39;t finished its 3-year window yet. This counts every owner complaint filed so far '
@@ -2191,9 +2227,9 @@ for f in YEARS:
     page(CARU(f), _tt,
          f'{qn} reliability: {_mcmp}, per car sold (Lemon Index {li}, {c["years"].replace("-", "–")}). Fewest complaints: {best["y"]}. Most: {(worst or best)["y"]}.', f'''
 <div class="pg mp6"><section class="ph yph6"><div class="yh-t">{N2_CRUMB(f)}{rel_html}{f'<p class="yc-note">{SN[f["id"]][1]}</p>' if f["id"] in SN else ""}{PIN_HTML(f['id'])}
-<div class="yhero">{gauge(c["li"], 190, "All years " + c["years"].replace("-", "–"))}<div class="yverd {verdict(c["li"])[0]}"><p><b>{verdict(c["li"])[1]}.</b> <span>Whole model, {c["years"]}{"" if plain(c["li"]).lower() in verdict(c["li"])[1].lower() else ": " + E(plain(c["li"]))}.</span></p><p class="ybw">Fewest complaints <a class="{'good' if best['li'] <= 110 else ''}" href="{CARU(f, best["y"])}">{best["y"]}</a>{f' · Most complaints <a class="bad" href="{CARU(f, worst["y"])}">{worst["y"]}</a>' if worst and worst['y'] != best['y'] else ''}</p>{N2_RANK(f)}</div></div>{(globals().get('HD_ALERT') or (lambda *a: ''))(f['id'])}
+<div class="yhero">{gauge(c["li"], 190, ("Early read " if c.get("early") else "All years ") + c["years"].replace("-", "–"))}<div class="yverd {verdict(c["li"])[0]}"><p><b>{verdict(c["li"])[1]}.</b> <span>Whole model, {c["years"]}{"" if plain(c["li"]).lower() in verdict(c["li"])[1].lower() else ": " + E(plain(c["li"]))}.</span></p><p class="ybw">Fewest complaints <a class="{'good' if best['li'] <= 110 else ''}" href="{CARU(f, best["y"])}">{best["y"]}</a>{f' · Most complaints <a class="bad" href="{CARU(f, worst["y"])}">{worst["y"]}</a>' if worst and worst['y'] != best['y'] else ''}</p>{N2_RANK(f)}</div></div>{(globals().get('HD_ALERT') or (lambda *a: ''))(f['id'])}{EARLY_NOTE_M(f, c)}
 <p><button type="button" class="btn btn-ghost" data-share="{E(f'Every {snm} year ranked by owner complaints. Fewest: {best["y"]}. Most: {(worst or best)["y"]}. Free report:')}">Share ↗</button></p></div><div class="ph-v">{(YSL.year_slider_html(f['id'], f['name'], {v['y']: round(v['li']) for v in ys if v.get('ok') and v.get('li') is not None}, {y: sc_ for y, sc_ in YSL.yt_scores(f['id']).items() if y in yt_rankable(f, YTS.get(f['id'], {}))}, {v['y'] for v in ys}, start=max((v['y'] for v in ys if YSL.ai_src(f['id'], v['y'])), default=popular_year(f)), best=best['y'], hero=True, mli=c['li'], early={v['y'] for v in ys if v.get('early')}) if YSL.has(f['id']) else (YSL.model_hero_html(f['id'], f['name']) or car_hero(f, ys[-1]["y"])))}{rel_tiles}</div></section>
-<section class="yyears noph" id="years"><div class="yy-ch"><h2>Every year. <span class="h2s">Lower is better. Tap a year for its full report.</span></h2>{N2_SORT}{CHART_PILLS(f, ybars(f), EMX_BTN(f), ('<p class="yc-cap">Scores before 2010 are rough: fewer owners filed complaints back then.</p>' if ys[0]["y"] < 2010 else '') + (lambda t: f'<p class="yc-cap">{t}</p>' if t else '')(two_windows(f['id'])))}</div></section>
+{"" if YSL.has(f["id"]) else YR_SCRIPT(f["name"], YR_DATA(f), [dict(y=v["y"], li=round(v["li"]) if v["ok"] else None) for v in ys])}<section class="yyears noph" id="years"><div class="yy-ch"><h2>Every year. <span class="h2s">Lower is better. Tap a year for its full report.</span></h2>{N2_SORT}{CHART_PILLS(f, ybars(f), EMX_BTN(f), ('<p class="yc-cap">Scores before 2010 are rough: fewer owners filed complaints back then.</p>' if ys[0]["y"] < 2010 else '') + (lambda t: f'<p class="yc-cap">{t}</p>' if t else '')(two_windows(f['id'])))}</div></section>
 {ytfix("model:" + f["id"])}{picks}{gas_hybrid_html(f)}{SPECS_HOOK(f["id"])}
 {f'<section><h2>Compare the {E(f["name"])}.</h2><div class="mus">{vcards}</div>' + (f'<p class="yc-cap">{vs}</p>' if vs else '') + '</section>' if vcards or vs else N2_CMP(f)}
 {model_qa_html}

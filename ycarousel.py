@@ -157,7 +157,14 @@ def _explorer(c, d, best):
             f'<div class="yx-strip"><div class="yx-bars" aria-hidden="true">{"".join(bar(i, v) for i, v in enumerate(ys))}</div>'
             f'<input class="yx-r" type="range" min="0" max="{len(ys) - 1}" step="1" value="{si}" aria-label="Model year" aria-valuetext="{v0["y"]}"></div>'
             f'<div class="yx-ends"><span>{ys[0]["y"]}</span><span class="yx-key">{"Taller bar = more owner complaints (a count, not per truck sold)" if co else "Taller bar = more complaints per car sold"}</span><span>{ys[-1]["y"]}</span></div>'
-            f'<script type="application/json" class="yx-data">{json.dumps({"name": c["name"], "best": best, "years": [{k: v.get(k) for k in ("y", "src", "gen", "li", "rk", "n", "url")} for v in ys]})}</script></section>')
+            f'<script type="application/json" class="yx-data">{_yx_json(c, best, ys)}</script></section>')
+
+def _yx_json(c, best, ys):
+    """12-04: besides the slider's years, every model year 2000+ the model sold (sold), the scored ones and, for each unscored one, why
+    ('too new' / 'too few complaints' / 'too few sold' / 'no sales data'; build.py YR_DATA). ycar.js reads name/best/years only."""
+    yr = c.get('yr') or {}; w = yr.get('why') or {}
+    return json.dumps({"name": c["name"], "best": best, "years": [{k: v.get(k) for k in ("y", "src", "gen", "li", "rk", "n", "url")} | ({"why": w[str(v["y"])]} if v.get("li") is None and str(v["y"]) in w else {}) for v in ys]}
+                      | {k: yr[k] for k in ("sold", "scored", "why") if k in yr}).replace('</', '<\\/')
 
 def _bars(rows, cls):
     if not rows: return '<p class="yot-none">Nothing stands out.</p>'

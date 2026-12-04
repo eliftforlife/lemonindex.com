@@ -31,6 +31,16 @@ def _ytx_block(m, by, RK):
              start=max(by, key=by.get) if by else None, url=lambda y: '#yt-years')
     h = re.sub(r'<img src="https://i\.ytimg\.com[^>]*>', '', YC.yt_block(c))   # titles and channels only
     return YC.ASSET + h.replace('<section class="yot" id="youtube">', '<section class="yot" id="yt-owners">', 1)   # Overview tab, not Repairs
+def _xwhy(m, by):
+    """12-04 (Elijah: every year sold without a score says why): (years sold 2000+, {year: reason}) for a complaints-only model. Per-year reasons
+    come from data_new_models.py (yr_why); a year it could score on its own still has no score here because the model has none: 'too new'
+    for a model whose complete years are too few (why 'young'), 'too few sold' for a thin-sales model. Older no-sales models: 'no sales data'."""
+    w = m.get('yr_why')
+    if w is None:
+        if m.get('why'): return [], {}   # a thin/young model not re-run since 12-04: no per-year reasons on file
+        sold = [y for y in sorted(by) if y >= 2000 and by[y] >= 5]; return sold, {y: 'no sales data' for y in sold}
+    sold = sorted({int(y) for y in m.get('sold_years') or []} | {int(y) for y in w}); dflt = 'too new' if m.get('why') == 'young' else 'too few sold' if m.get('why') == 'thin' else 'too few complaints'
+    return [y for y in sold if y >= 2000], {y: w.get(str(y)) or dflt for y in sold if y >= 2000}
 def _extra_pages():
     if not os.path.exists('data/extra_models.json'): return
     X = _load('data/extra_models.json'); X.update(_load('data/extra_models_new.json'));   # 11-11 + complaints-only new models
@@ -47,7 +57,9 @@ def _extra_pages():
         nol = (f'<section class="yc xc-no"><p><b>No Lemon Index score yet:</b> {"too few were sold in the U.S. for a fair per-car score" if m.get("why") == "thin" else "too few model years have finished our complaint window" if m.get("why") == "young" else "we don&#39;t have reliable sales numbers for this car"}, '
                'so here&#39;s what YouTube owners say, next to the raw complaint counts.</p></section>') if (RK or ytblock) else ''
         sec = [x for x in (nol, ytbars, ytblock) if x]
-        sec += [f'<section class="yc" id="years"><h2>Complaints {"and recalls " if rc else ""}by model year</h2>' + rows(['Model year', 'Complaints'] + (['Recalls'] if rc else []), [[y, f'{by[y]:,}'] + ([rc.get(y, 0)] if rc else []) for y in sorted(by)]) + '<p class="yc-cap">Popular years draw more complaints partly because more were sold. We don&#39;t have usable sales for this model, so these are counts, not a score.</p></section>']
+        xs, xw = _xwhy(m, by)   # 12-04: each year's reason for no score, in the table and in the page's yx-data
+        sec += [f'<section class="yc" id="years"><h2>Complaints {"and recalls " if rc else ""}by model year</h2>' + rows(['Model year', 'Complaints'] + (['Recalls'] if rc else []) + (['Score'] if xw else []), [[y, f'{by[y]:,}'] + ([rc.get(y, 0)] if rc else []) + ([f'Not scored: {xw[y]}' if y in xw else '–'] if xw else []) for y in sorted(by)]) + '<p class="yc-cap">Popular years draw more complaints partly because more were sold. ' + ('A model year gets a Lemon Index score only with 20,000+ U.S. sales, enough complaints and a finished 3-year window; each year says what it&#39;s missing.' if xw else 'We don&#39;t have usable sales for this model, so these are counts, not a score.') + '</p>'
+                + (YR_SCRIPT(m['name'], dict(sold=xs, scored=[], why={str(y): r for y, r in xw.items()}), [dict(y=y, li=None) for y in xs]) if xs else '') + '</section>']
         if m['parts']: sec.append('<section class="yc" id="problems"><h2>What owners complain about</h2>' + rows(['System', 'Share of complaints'], [[E(p).capitalize(), f'{k}%'] for p, k in m['parts']]) + '</section>')
         if m['miles']: g = m['miles']; sec.append(f'<section class="yc"><h2>When problems show up</h2><p>Half of the owners who gave a mileage reported the problem between <b>{g["p25"]:,}</b> and <b>{g["p75"]:,}</b> miles. The middle report was at <b>{g["median"]:,}</b> miles, from {g["n"]:,} complaints.</p></section>')
         sec.append('<section class="yc"><h2>How serious</h2>' + rows(['Crashes', 'Fires', 'Injury reports', 'Death reports'], [[f'{m["crash"]:,}', f'{m["fire"]:,}', f'{m["injured"]:,}', f'{m["deaths"]:,}']]) + '<p class="yc-cap">As reported by owners to NHTSA. Not verified.</p></section>')
