@@ -146,6 +146,7 @@ for b in _MAKES:
     npg = len(ms) + len(co) + len(live) + len(moto)
     if not (npg or later or soon or b in _xb): continue   # 11-23: a make whose only cards are coming soon keeps its page (alias stubs point at it), noindex below
     bn = BNAME.get(b, b); path = f'/brands/{BSLUG(b)}/'
+    if path in globals().get('SUB_BRAND_RD', {}): continue   # 12-03 audit step 4: a one-car make forwards to that car (sub_pages.py), not listed on /brands/
     thin = npg < 3 and len(ms) < 2   # 2+ scored models (Volvo: XC90, S60) is a real ranking
     best, worst = (ms[0], ms[-1]) if ms else (None, None)
     top = max(ms, key=lambda c: c['sold']) if ms else None; ph = aph(top['id']) if top else None

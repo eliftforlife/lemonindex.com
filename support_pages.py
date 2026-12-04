@@ -59,13 +59,15 @@ def _sp_goal():
             else f'<p class="spg-goal-n">Last month: ${last:,} raised.</p>' if last else '')
     # 11-25: this baked number is the fallback; assets/goal.js swaps in the live total from the lemon-store Worker's GET /goal (Stripe, cached
     # 5 min) when its month matches data-month. Same elements, only text and the bar width change. Keep goal.js's ladder in step with _SP_LADDER.
-    return (f'<div class="spg-goal" data-month="{now}"><div class="spg-goal-t"><b>${raised:,} raised</b><span>of ${goal:,} this month</span></div>'
+    # 12-03 audit step 4 (page review: "$0 raised of $100" read as unfinished): before the month's first donation the box states the goal
+    top = f'<b>${raised:,} raised</b><span>of ${goal:,} this month</span>' if raised else f'<b>This month&#39;s goal: ${goal:,}</b><span>New month</span>'
+    return (f'<div class="spg-goal" data-month="{now}"><div class="spg-goal-t">{top}</div>'
             f'<div class="spg-bar" role="img" aria-label="${raised:,} of ${goal:,} raised this month"><i style="width:{pct:.1f}%"></i></div>{note}</div>')
 
 
 _SP_CSS = ('<link rel="stylesheet" href="/assets/support-pages.css?v=' + _SV + '">' + DV_CSS   # 11-27 donations v2: the widget, feed and wall (donate_v2.py)
            + 
-           '<script src="/assets/goal.js?v=1125" defer></script>')   # 11-25: live goal number (see _sp_goal)
+           '<script src="/assets/goal.js?v=1203" defer></script>')   # 11-25: live goal number (see _sp_goal)
 
 # 11-27 donations v2 (Elijah, modeled on Blender's fund page): the goal, then the Monthly | One-time widget, the latest donations with this
 # month's count, the supporters wall, then what it pays for.
@@ -82,10 +84,12 @@ _SUPPORT = (_SP_CSS + '<div class="pg spg">' + _sp_hero('Where your money goes.'
     + '<p class="spg-note">Payments by Stripe. Not tax-deductible. Full refund within 14 days, unless your shout-out has already been posted.</p>' + (f'<p class="spg-note spg-mng">{DV_MNG}</p>' if DV_MON and DV_MNG else '') + '</div>')   # 11-27: Stripe customer portal
 
 _COMING = (_SP_CSS + '<div class="pg spg">' + _sp_hero('What’s coming to Lemon.', 'Everything we’re building next. Donations decide how fast.')
-    + '<h2>Building now</h2>' + _sp_grid([
-        ('checklists', 'Before-you-buy checklists', 'What to check, car by car', None, 'Soon'),
-        ('budget', 'Cars for your budget', 'The 5 best picks per price', '/budget/', 'New'),
-        ('performance', 'Performance cars', 'Prices and owner scores', None, 'Soon'),
+    # 12-03 audit step 4 (page review: "cards say Soon/New but lead nowhere"): what has shipped since 11-24 is "Live now" and opens it
+    + '<h2>Live now</h2>' + _sp_grid([
+        ('checklists', 'Before-you-buy checklists', 'What to check, car by car', '/checklist/', 'Free'),
+        ('budget', 'Cars for your budget', 'The 5 best picks per price', '/budget/', 'Live'),
+        ('performance', 'Performance cars', 'Prices and owner scores', '/performance/', 'Live'),
+        ('listing', 'Listing Checker', 'Paste a listing, get a report', '/listing-check/', 'New'),
     ])
     + '<h2>Next</h2>' + _sp_grid([
         ('offroad', '4x4s, quads and UTVs', 'Problems and recalls'),
@@ -96,7 +100,6 @@ _COMING = (_SP_CSS + '<div class="pg spg">' + _sp_hero('What’s coming to Lemon
     + '<h2>Later</h2>' + _sp_grid([
         ('toys', 'Lemon Index Toys', 'E-bikes, scooters, RC cars'),
         ('world', 'India and Latin America', 'Local cars, own sites'),
-        ('listing', 'Listing checker', 'Paste a listing, get a report'),
         ('canada', 'Canada, Australia, NZ', 'Local cars and recalls'),
         ('semis', 'Semi trucks', 'Problems, recalls and costs'),   # 11-25 Elijah
     ])

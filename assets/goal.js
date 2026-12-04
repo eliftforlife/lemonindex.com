@@ -11,6 +11,7 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (g) {
       if (!g || typeof g.month !== 'string' || typeof g.raised !== 'number' || !isFinite(g.raised) || g.raised < 0) return;
+      if (g.raised < 1) return;                             // 12-03: before the month's first donation the baked box shows the goal, not "$0 raised"
       var raised = Math.floor(g.raised), goal = LADDER[LADDER.length - 1], hit = 0, i;
       for (i = LADDER.length - 1; i >= 0; i--) { if (LADDER[i] > raised) goal = LADDER[i]; else if (!hit) hit = LADDER[i]; }
       var pct = Math.max(1.5, Math.min(100, raised * 100 / goal));
