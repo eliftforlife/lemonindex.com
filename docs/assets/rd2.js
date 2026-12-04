@@ -6,12 +6,16 @@
     document.querySelectorAll('.rd2-rf').forEach(function (box) {
       var list = box.nextElementSibling; if (!list || !list.classList.contains('rd2-list')) return;
       var q = box.querySelector('.rd2-q'), chips = box.querySelectorAll('.rd2-chip'), none = list.nextElementSibling, sys = '';
+      // 12-04: the priciest few show; "Show all N repairs" opens the rest. A search or a chip always looks through every repair.
+      var all = list.parentNode.querySelector('.rd2-all'), open = !all;
+      if (all) all.addEventListener('click', function () { open = true; all.hidden = true; run(); });
       function run() {
-        var t = (q.value || '').trim().toLowerCase(), shown = 0;
+        var t = (q.value || '').trim().toLowerCase(), shown = 0, f = t || sys;
         list.querySelectorAll('li[data-sys]').forEach(function (li) {
-          var ok = (!sys || li.getAttribute('data-sys') === sys) && (!t || li.textContent.toLowerCase().indexOf(t) >= 0);
+          var ok = (!sys || li.getAttribute('data-sys') === sys) && (!t || li.textContent.toLowerCase().indexOf(t) >= 0) && (f || open || !li.hasAttribute('data-more'));
           li.hidden = !ok; if (ok) shown++;
         });
+        if (all && !open) all.hidden = !!f;
         if (none && none.classList.contains('rd2-empty')) none.hidden = shown > 0;
       }
       q.addEventListener('input', run);

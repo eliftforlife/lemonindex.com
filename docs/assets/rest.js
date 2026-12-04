@@ -12,7 +12,11 @@
   const apply = rate => {
     for (const li of document.querySelectorAll('.rst li[data-v]')) {   // data-v = "h0,h1,p0,p1|..." (one per engine): lowest low to highest high
       const vs = li.dataset.v.split('|').map(x => x.split(',').map(Number)), e = li.querySelector('.rst-e');
-      if (e) e.textContent = rng(Math.min(...vs.map(v => v[0] * rate + v[2])), Math.max(...vs.map(v => v[1] * rate + v[3])));
+      if (!e) continue;
+      if (e.dataset.typ) {   // 12-04: a range wider than 10x shows one typical number (repair_est.py typical): the middle of the versions' midpoints
+        const m = vs.map(v => (v[0] + v[1]) / 2 * rate + (v[2] + v[3]) / 2).sort((a, b) => a - b), n = m.length;
+        e.textContent = money(n % 2 ? m[n >> 1] : (m[n / 2 - 1] + m[n / 2]) / 2);
+      } else e.textContent = rng(Math.min(...vs.map(v => v[0] * rate + v[2])), Math.max(...vs.map(v => v[1] * rate + v[3])));
     }
     for (const i of document.querySelectorAll('.rst-ri')) if (+i.value !== rate) i.value = rate;
   };

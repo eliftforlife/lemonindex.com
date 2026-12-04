@@ -94,3 +94,6 @@ a.rd2-ec { color: var(--ink, #111214); text-decoration: none; } a.rd2-ec:hover {
 .engc details.rd2-eg > summary small { font-weight: 400; }
 .engc details.rd2-eg > summary::after { content: none; }
 .rd2-eg .eg-n { display: none; }
+/* 12-04 (audit step 5): "Show all N repairs" under the year Repairs page's short list */
+.rd2-all { width: 100%; margin: 4px 0 12px; cursor: pointer; font-family: inherit; }
+.rd2-all[hidden] { display: none; }
