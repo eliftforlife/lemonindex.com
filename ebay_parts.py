@@ -19,8 +19,8 @@ EPN_CAMPID = '5339264853'   # <- the 10-digit EPN campaign id (Elijah, 12-01, fr
 EPN_LIVE = bool(_ebre.fullmatch(r'\d{10}', EPN_CAMPID or ''))
 EPN_PREVIEW = _ebos.environ.get('LEMON_EPN_PREVIEW') == '1' and not EPN_LIVE
 EPN_ON = EPN_LIVE or EPN_PREVIEW
-EPN_COUNT = {'year': 0, 'model': 0, 'skipped': 0}
-EBP_V = '2'
+EPN_COUNT = {'year': 0, 'model': 0, 'skipped': 0, 'diy': 0, 'diy_pages': 0, 'prob': 0, 'prob_pages': 0, 'prob_recall': 0}
+EBP_V = '3'
 _EBE = lambda s: _ebh.escape(str(s), quote=True)
 
 # common wear parts: (key, eBay search words, button label). ev=False: not on a battery-electric car (no engine).
@@ -64,6 +64,23 @@ EBP_FAIL = {
     'Brake booster / hard pedal': ('brake-booster', 'brake booster', 'Brake booster', True),
 }
 EBP_EV_IDS = {'tesla-model-s', 'tesla-model-3', 'tesla-model-x', 'tesla-model-y', 'nissan-leaf', 'chevrolet-bolt', 'chevy-bolt'}   # battery-electric only
+# 12-04 problem links (one small row under each "What breaks most" card on year pages and /problems/, ebp_prob_hook): EBP_FAIL plus
+# failures that are fine under their own card but would double a wear-part row in the #parts card (so they stay out of EBP_FAIL).
+# Still left out on purpose: everything EBP_FAIL leaves out (symptoms, several parts, airbags / seat belts, high-voltage hybrid parts) and
+# the broad NHTSA areas in the "What owners complain about most" bars ("engine", "electrical", "air bags", "unknown or other" ...): never one part.
+EBP_PROB = dict(EBP_FAIL, **{
+    'Battery drain / dead battery': ('battery', 'battery', 'Battery', True),   # on an EV it searches the 12-volt battery
+})
+# a recall of this model year that names the part = the dealer fixes it free, so that card gets no eBay link
+# (matched on the recall's NHTSA component and summary; a wider match only means fewer links)
+EBP_RECALL = {'headlight-assembly': r'head ?(light|lamp)', 'alternator': r'alternator', 'starter': r'\bstarter\b', 'water-pump': r'water pump',
+              'window-regulator': r'window', 'ac-compressor': r'compressor', 'ac-condenser': r'condenser', 'ignition-coil': r'ignition coil',
+              'fuel-pump': r'fuel pump', 'timing-chain': r'timing chain|cam phaser', 'turbocharger': r'turbo', 'catalytic-converter': r'catalytic',
+              'head-gasket': r'head gasket|cylinder head', 'torque-converter': r'torque converter',
+              'steering-rack': r'steering (gear|rack)|power steering|steering assist', 'control-arm': r'control arm|ball joint',
+              'wheel-bearing': r'wheel bearing|hub bearing|wheel hub', 'door-lock-actuator': r'door (lock|latch)', 'backup-camera': r'camera',
+              'abs-module': r'anti-?lock|\babs\b|hydraulic (control|modulator)', 'brake-booster': r'booster|vacuum pump', 'battery': r'\bbattery\b|12 ?v(olt)?\b'}
+_EBP_ENG = _ebre.compile(r'(\d\.\d)L\b')
 
 
 def ebay_url(q, customid):
@@ -200,6 +217,79 @@ def ebp_model_hook(path, doc):
     return doc[:i] + row + doc[i:]
 
 
+def ebp_engine(x):
+    """'2.4L' when every EPA version of this model year has the same engine size, else '' (several engines, or an EV)"""
+    m = (x or {}).get('mpg') or {}
+    sz = {s for e in m.get('engines') or [] for s in _EBP_ENG.findall(e)}
+    return next(iter(sz)) + 'L' if len(sz) == 1 else ''
+
+
+def ebp_diy_id(fid, y, key):
+    """customid of the eBay button inside a DIY job card (groups4.py), so EPN's by-subid report splits it from the #parts card"""
+    return f'diy-{fid}-{y}-{key}'
+
+
+# ---------------------------------------------------------------- 12-04 problem links: "What breaks most" cards (rd1201.rd_fails)
+_EBP_PROB_PATH = _ebre.compile(r'/cars/([a-z0-9-]+)/(\d{4})/(?:problems/)?')
+_EBP_CARD = _ebre.compile(r'<li class="rd-card"><div class="rd-ch"><b><span>\d+</span>(.*?)</b>.*?</li>', _ebre.S)
+_EBP_PROB_D = '<p class="ebp-d ebp-pd">We earn a commission if you buy through the eBay links below.</p>'
+
+
+def ebp_prob_link(fid, y, car, short, x, title):
+    """one small row for a failure that is one buyable part, or '' (no part, EV mismatch, or a recall of this year names the part)"""
+    p = EBP_PROB.get(title)
+    ev = ebp_is_ev(fid, y, x)
+    if not p or (ev and not p[3]): return ''
+    k, words, lab, okev = p
+    if ev and k == 'battery': words, lab = '12V battery', '12-volt battery'
+    rx = EBP_RECALL.get(k)
+    rec = (x or {}).get('recalls')
+    if rx and isinstance(rec, list) and any(_ebre.search(rx, f'{r.get("part") or ""} {r.get("summary") or ""}', _ebre.I) for r in rec):
+        EPN_COUNT['prob_recall'] += 1; return ''
+    eng = ebp_engine(x) if not okev else ''   # engine size only for engine-bay parts (alternator, pumps, coils ...), and only when there's one
+    q = ' '.join(w for w in (str(y), car, eng, words) if w)
+    EPN_COUNT['prob'] += 1
+    part = lab if lab[1:2].isupper() or lab[1:2] in ('/', '2') else lab[:1].lower() + lab[1:]   # 'A/C compressor', 'ABS module', '12-volt' keep their case
+    art = 'an' if _ebre.match(r'(A/C|ABS|[aeiou])', part) else 'a'
+    # one short line that fits a 375 px phone: the card above already names the problem, and the year and car are the page's
+    return (f'<a class="ebp-a ebp-pl" href="{_EBE(ebay_url(q, f"prob-{fid}-{y}-{k}"))}" rel="sponsored nofollow noopener" target="_blank" data-part="{_EBE(k)}" '
+            f'aria-label="{_EBE("Search eBay for " + q)} (opens eBay)"><span>Find {art} {_EBE(part)} on eBay</span>{_EBP_GO}</a>')
+
+
+def ebp_prob_hook(path, doc, info):
+    """year page + its /problems/ page: under each "What breaks most" card whose failure is one part, a one-line eBay search row;
+    one disclosure line above the list (only when a row went in). The cards themselves are not changed."""
+    m = _EBP_PROB_PATH.fullmatch(path)
+    if not m or '<ol class="rd-fails">' not in doc or 'ebp-pl' in doc: return doc
+    fid, y = m.group(1), int(m.group(2))
+    d = info(fid, y)
+    if not d: return doc
+    car, short, x, _ = d
+    n = 0
+    def rep(mm):
+        nonlocal n
+        a = ebp_prob_link(fid, y, car, short, x, _ebh.unescape(mm.group(1)))
+        if not a: return mm.group(0)
+        n += 1
+        return mm.group(0)[:-len('</li>')] + a + '</li>'
+    i = doc.find('<ol class="rd-fails">'); e = _ebp_end(doc, i, 'ol')
+    if e < 0: return doc
+    ol = _EBP_CARD.sub(rep, doc[i:e])
+    if not n: return doc
+    EPN_COUNT['prob_pages'] += 1
+    head = '' if f'/assets/ebparts.css?v={EBP_V}' in doc else f'<link rel="stylesheet" href="/assets/ebparts.css?v={EBP_V}">'
+    head += '' if '/assets/ebparts.js' in doc else f'<script src="/assets/ebparts.js?v={EBP_V}" defer></script>'
+    return doc[:i] + head + _EBP_PROB_D + ol + doc[e:]
+
+
+def PROB_HOOK_MAKE(info):
+    """build.py: PROB_HOOK = PROB_HOOK_MAKE(_ebp_info); runs in page() after RD_HOOK (which writes the cards). Off with the other links."""
+    def hook(path, doc):
+        if not EPN_ON or not path.startswith('/cars/'): return doc
+        return ebp_prob_hook(path, doc, info)
+    return hook
+
+
 def PARTS_HOOK_MAKE(info, known):
     """build.py: PARTS_HOOK = PARTS_HOOK_MAKE(info, known). known(fid) = a model with year pages. Off (pages unchanged) until EPN_CAMPID is set."""
     def hook(path, doc):
@@ -212,6 +302,8 @@ def PARTS_HOOK_MAKE(info, known):
 
 
 def ebp_report():
-    if EPN_LIVE: return f'EPN parts: ON (campid {EPN_CAMPID}): {EPN_COUNT["year"]} year pages, {EPN_COUNT["model"]} model pages, {EPN_COUNT["skipped"]} year pages without the hub skipped'
+    if EPN_LIVE: return (f'EPN parts: ON (campid {EPN_CAMPID}): {EPN_COUNT["year"]} year pages, {EPN_COUNT["model"]} model pages, {EPN_COUNT["skipped"]} year pages without the hub skipped; '
+                         f'DIY job-card links {EPN_COUNT["diy"]} on {EPN_COUNT["diy_pages"]} year pages; problem links {EPN_COUNT["prob"]} on {EPN_COUNT["prob_pages"]} pages '
+                         f'({EPN_COUNT["prob_recall"]} left out: a recall names the part)')
     if EPN_PREVIEW: return f'EPN parts: PREVIEW with the PLACEHOLDER campid (DO NOT SHIP this build): {EPN_COUNT["year"]} year pages, {EPN_COUNT["model"]} model pages'
     return 'EPN parts: OFF (EPN_CAMPID in ebay_parts.py is still the placeholder, so no eBay links were written)'

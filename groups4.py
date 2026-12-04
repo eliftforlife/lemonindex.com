@@ -730,6 +730,30 @@ def _g4_q(q, car):
     return ' '.join(q.split()) or None
 
 
+_G4_PN = _g4r.compile(r'(?<![\w-])(?=[A-Za-z0-9-]*\d)[A-Za-z0-9][A-Za-z0-9-]{4,}(?![\w-])')   # a part number / code in the eBay words (5+ chars, a digit)
+_G4_YR = _g4r.compile(r'(?<![\w-])((?:19|20)\d\d)(?:\s*[-–]\s*((?:19|20)?\d\d)|\s*(\+))?(?![\w-])')   # not inside a part number (90915-20004)
+
+
+def _g4_q_year(q, j, y):
+    """12-04: the research gives one set of eBay words per generation, but its "Get the right part" list can tie a part number to some years
+    only ("Oil filter, 2001-2002": 15400-P0H-305). A part number the list ties only to OTHER years leaves this year's search (the part
+    words stay), so a 2004 page never searches the 2001-2002 filter. Numbers the list doesn't mention, or lists without years, are kept."""
+    if not q: return q
+    nz = lambda s: _g4r.sub(r'[\s-]', '', s or '').upper()
+    def ok(tok):
+        hits = [p for p in j.get('parts') or [] if isinstance(p, dict) and nz(tok) in nz(f'{p.get("p", "")} {p.get("spec", "")}')]
+        if not hits: return True
+        for p in hits:
+            rs = []
+            for a, b, plus in _G4_YR.findall(f'{p.get("p", "")} {p.get("spec", "")}'):
+                a = int(a); b = 2100 if plus else (int(b) if len(b) == 4 else a // 100 * 100 + int(b)) if b else a
+                if 1980 <= a <= b <= 2100: rs.append((a, b))
+            if not rs or any(a <= y <= b for a, b in rs): return True
+        return False
+    out = _G4_PN.sub(lambda m: m.group(0) if ok(m.group(0)) else ' ', q)
+    return ' '.join(out.split()) or None
+
+
 def _g4_year(fid, y, doc):
     got = G4_DIY(fid, y)
     if not got or 'id="parts"' not in doc: return doc
@@ -742,20 +766,26 @@ def _g4_year(fid, y, doc):
         j = d['jobs'].get(key)
         if not j: return a
         lab = _g4r.search(r'<b>(.*?)</b>', a); lab = lab.group(1) if lab else key
-        q = _g4_q(j.get('ebay_q'), car)
-        a2 = a
+        q = _g4_q_year(_g4_q(j.get('ebay_q'), car), j, y)
         generic = next((w for k, w, _, _ in EBP.EBP_WEAR if k == key), None)
-        if q and generic and q.lower() != generic.lower():
-            new = EBP.ebay_url(f'{y} {car} {q}', f'{fid}-{y}-{key}')
-            a2 = _g4r.sub(r'href="[^"]*"', f'href="{_ge(new)}"', a2, count=1)
+        # 12-04: every DIY button gets its own EPN customid (diy-<model>-<year>-<job>), so the by-subid report splits DIY clicks from the
+        # #parts card's (<model>-<year>-<part>, unchanged). An EV's battery job searches the 12-volt battery, like the card's row.
+        words = q or generic or _g4r.sub(r'<[^>]+>', '', lab).lower()
+        if key == 'battery' and EBP.ebp_is_ev(fid, y, extra(fid, y)) and not _g4r.search(r'12 ?v|16 ?v|volt', words, _g4r.I): words = '12V battery'
+        qq = f'{y} {car} {words}'
+        a2 = _g4r.sub(r'href="[^"]*"', f'href="{_ge(EBP.ebay_url(qq, EBP.ebp_diy_id(fid, y, key)))}"', a, count=1)
+        a2 = _g4r.sub(r'aria-label="[^"]*"', f'aria-label="{_ge("Search eBay for " + qq)} (opens eBay)"', a2, count=1)
         btn = _g4r.sub(r'class="ebp-a ebp-row"', 'class="ebp-a g4-ebay"', a2, count=1)
-        btn = _g4r.sub(r'<span class="ebp-l">.*?</span><span class="ebp-r">', f'<span class="ebp-l"><b>{_ge((q or generic or lab)[:1].upper() + (q or generic or lab)[1:])}</b></span><span class="ebp-r">', btn, count=1, flags=_g4r.S)
+        EBP.EPN_COUNT['diy'] += 1
+        btn = _g4r.sub(r'<span class="ebp-l">.*?</span><span class="ebp-r">', f'<span class="ebp-l"><b>{_ge(words[:1].upper() + words[1:])}</b></span><span class="ebp-r">', btn, count=1, flags=_g4r.S)
+        btn = '<p class="ebp-d g4-ebd">We earn a commission if you buy via this link.</p>' + btn   # 12-04: the FTC line right above the button (the card's own line is far up)
         body, rt = _g4_job_card(fid, y, car, key, j, d, btn)
         n += 1
         return (f'<details class="g4-job" id="diy-{key}"><summary class="ebp-row g4-js"><span class="ebp-l"><b>{lab}</b><small>{rt}</small></span>'
                 f'<span class="ebp-r">DIY<span class="ebp-go" aria-hidden="true">›</span></span></summary><div class="g4-b">{body}</div></details>')
     doc2 = _g4r.sub(r'<a class="ebp-a ebp-row"[^>]*data-part="([a-z-]+)"[^>]*>.*?</a>', rep, doc, flags=_g4r.S)
     if not n: return doc
+    EBP.EPN_COUNT['diy_pages'] += 1
     doc2 = doc2.replace('<p class="mhb-lab">Common parts</p>', '<p class="mhb-lab">Common parts: do it yourself</p>', 1)
     # 12-01: the parts card lists only the top problems that have a part to buy; say so, so it doesn't read as a different top-problems list
     # than "What breaks most" (the year page's one problem ranking, which /guides/negotiate/ also uses)

@@ -702,6 +702,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'RD_HOOK' in globals(): doc = RD_HOOK(path, doc)   # 12-01 redesign (rd1201.py): number-first year page top, What breaks most, Ask the seller, Quick answers, engine card, one cost / value / fuel number per page, anchors; after the date hash
     if 'G4_HOOK' in globals(): doc = G4_HOOK(path, doc)   # 12-01 Accord pilot (groups4.py): the 4 groups' new sub-sections + year-page DIY job cards; only models with data/guides4/<id>.json
     if 'DIYT_HOOK' in globals(): doc = DIYT_HOOK(path, doc)   # 12-02 DIY owner tips: "Done this on your <car>? Share a tip" + approved tips inside each DIY job card (diy_tips.py), after G4_HOOK
+    if 'PROB_HOOK' in globals(): doc = PROB_HOOK(path, doc)   # 12-04 EPN: an eBay search row under each "What breaks most" card that is one part (ebay_parts.py ebp_prob_hook), after RD_HOOK writes the cards
     if 'LCK_HOOK' in globals(): doc = LCK_HOOK(path, doc)   # 12-02 round 2 (Elijah): the Listing Checker entry card on year pages, home, negotiate, budget, best, compare (lck_card.py), after the date hash
     if 'OWN_HOOK' in globals(): doc = OWN_HOOK(path, doc)   # 12-03 MOCKUP: "What owners say" from YouTube owner comments on year + model pages (owners_box.py, data/owner_boxes.json), after the date hash
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
@@ -2099,6 +2100,7 @@ def _ebp_info(fid, y):
     short = car[len(mk):].strip() if car.startswith(mk + ' ') else (car.split(' ', 1)[1] if ' ' in car else car)
     return car, short, extra(fid, y), ((TOPF.get(fid) or {}).get(str(y)) or {}).get('top') or []
 PARTS_HOOK = EBP.PARTS_HOOK_MAKE(_ebp_info, lambda fid: fid in FY)
+PROB_HOOK = EBP.PROB_HOOK_MAKE(_ebp_info)   # 12-04: eBay rows under the "What breaks most" cards (year pages + /problems/)
 import moto_parts as MPT; PARTS_HOOK = MPT.wrap(PARTS_HOOK)   # 12-02 motorcycle quick parts: 'Parts for your <bike>' card on /motorcycles/<slug>/ (moto_parts.py, data/moto_parts.json)
 # car loan rates table (moved up 12-01 for groups4.py; the /car-loan-rates/ page below uses it). Experian State of the Automotive Finance Market, Q2 2026 (VantageScore 4.0).
 LOAN = {'as_of': 'Q2 2026', 'tiers': [
@@ -2763,7 +2765,7 @@ AFF_NOTE = ('<p class="aff-n" style="margin:0 0 8px;font-size:13px;line-height:1
 legal('/disclosure/', 'Affiliate disclosure', f'''<p>Some links on lemonindex.com may be affiliate links. If you click one and buy something, such as a part, a tool, an insurance quote, a vehicle history report or a loan, we may earn a commission. It costs you nothing extra.</p>
 <h2>It never changes our data</h2><p>Commissions never change our data, scores or rankings. Those come only from public NHTSA complaint, recall and crash-test data, EPA fuel-economy data, what owners report, and our own repair estimates, all computed the same way for every car. No company can pay to move a car up or down.</p>
 <h2>How you can tell</h2><p>Wherever a block of affiliate links appears, one line right above it says so, such as &ldquo;We earn a commission if you buy through these eBay links.&rdquo; Links without that note are not affiliate links.</p>{'' if not EBP.EPN_ON else '''
-<h2>eBay</h2><p>We are a member of the eBay Partner Network. The &ldquo;Parts for your car&rdquo; buttons on our car pages are eBay searches tagged with our affiliate ID. They are search results, not parts we checked for fit, and we don&#39;t set their prices.</p>'''}
+<h2>eBay</h2><p>We are a member of the eBay Partner Network. The &ldquo;Parts for your car&rdquo; buttons on our car pages, the parts button in each do-it-yourself job card and the &ldquo;Search eBay&rdquo; rows under the problems owners report most are eBay searches tagged with our affiliate ID. They are search results, not parts we checked for fit, and we don&#39;t set their prices.</p>'''}
 <h2>Who runs the site</h2><p>The Lemon Index is run by Elijah Westbrook through {LEGAL_NAME}, {ADDRESS}. Questions about this page: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>''', 'Affiliate Disclosure: How Lemon Index Makes Money',
       'Some lemonindex.com links may earn a commission at no extra cost to you. It never changes our data, scores or rankings, which come from NHTSA, EPA and owner reports.')
 LEGAL_URLS = ['/contact/', '/refunds/', '/privacy/', '/terms/', '/disclosure/']
