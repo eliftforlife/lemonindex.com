@@ -55,3 +55,10 @@
 .own-y > b.good { color: var(--good, #137a3a); } .own-y > b.bad { color: var(--red, #d1121a); }
 .own-yx { font-size: 13.5px; color: #6e6e73; }
 .own-ys .own-ii { margin-top: 14px; }
+
+/* 12-03: 30-49 people = same bar, faded + counts; under 30 = empty track */
+.own-yt.few i { opacity: .38; }
+.own-yt.none { background: #f3f3f5; }
+.own-y > b.own-yc { font-size: 12.5px; font-weight: 600; color: #8e8e93; white-space: nowrap; }
+.own-yk i.f { background: var(--good, #137a3a); opacity: .38; }
+.own-yf { white-space: nowrap; margin-left: 8px; } .own-yf i.f { margin-left: 0; margin-right: 4px; }

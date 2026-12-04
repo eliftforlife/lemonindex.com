@@ -11,7 +11,7 @@
 # Styles: assets/owners.css (linked from the box, so no page head changes); assets/owners.js swaps the chart's "Lower is better" line.
 import html as _ownh, json as _ownj, re as _ownre
 
-OWN_V = '1'
+OWN_V = '1203d'
 OWN_ON = True
 _OWN = _ownj.load(open('data/owner_boxes.json', encoding='utf-8')) if os.path.exists('data/owner_boxes.json') else {}
 _OWN_YEAR = _ownre.compile(r'^/cars/([a-z0-9-]+)/(\d{4})/$')
@@ -150,19 +150,21 @@ def own_years_html(fid):
             p = r['happy_pct']
             val = (f'<span class="own-yt"><i class="h" style="width:{p}%"></i><i class="m" style="width:{r.get("mixed_pct", 0)}%"></i>'
                    f'<i class="u" style="width:{r.get("unhappy_pct", 0)}%"></i></span><b class="{_own_cls(p)}">{p}%</b>')
-        elif tier == 'lite':
-            val = f'<span class="own-yx">{r["happy"]} of {t} happy</span><b></b>'
+        elif tier == 'lite':   # 12-03 Elijah: a row with no bar looked broken -> the same bar, faded, + counts instead of a %
+            hp, mp = round(r['happy'] * 100 / t), round(r['mixed'] * 100 / t); up = max(0, 100 - hp - mp)
+            val = (f'<span class="own-yt few" title="Only {t} people: fewer than 50"><i class="h" style="width:{hp}%"></i><i class="m" style="width:{mp}%"></i>'
+                   f'<i class="u" style="width:{up}%"></i></span><b class="own-yc">{r["happy"]} of {t}</b>')
         else:
-            val = '<span class="own-yx">Too few to say</span><b></b>'
+            val = '<span class="own-yt none"></span><b class="own-yc">too few</b>'
         rows.append(f'<a class="own-y" href="/cars/{fid}/{y}/#owners-say"><span class="own-yn">{y}</span>{val}</a>')
     if not rows: return ''
     car, short = _own_names(fid)
     tot = sum(r.get('verdicts', 0) for r in ys.values())
     head = (f'<div class="own-yh" aria-hidden="true"><span></span><span>Happy, mixed or unhappy <em>people who say they own one</em>'
-            f'<span class="own-yk"><i class="h"></i>happy<i class="m"></i>mixed<i class="u"></i>unhappy</span></span></div>')
+            f'<span class="own-yk"><i class="h"></i>happy<i class="m"></i>mixed<i class="u"></i>unhappy<span class="own-yf"><i class="f"></i>faded = under 50 people</span></span></span></div>')
     info = (f'<details class="rd-ii own-ii"><summary><span class="rd-iic">{_OWN_I}</span><span>Where this comes from</span></summary><div class="rd-iib">'
             f'<p>{tot:,} people who say they own a {_OE(car or "")} told us how it&#39;s going in comments under YouTube videos. We can&#39;t check that they really own one.</p>'
-            '<p>AI read every comment; quotes are word for word. Years with 30-49 people show counts; under 30, too few to say. Refreshed every month.</p></div></details>')
+            '<p>AI read every comment; quotes are word for word. Years with 30-49 people show a faded bar and counts instead of a %; under 30, too few to say. Refreshed every month.</p></div></details>')
     return f'{_OWN_CSS}<div class="own-ys">{head}{"".join(rows)}{info}</div>{_OWN_JS}'
 
 
