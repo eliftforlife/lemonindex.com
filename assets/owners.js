@@ -11,7 +11,20 @@
           o.addEventListener('click', function () { s.textContent = o === b ? 'Higher is better. Tap a year for what owners say.' : was; });
         });
       }
-      if (location.hash === '#owners-years') setTimeout(function () { b.click(); var y = document.getElementById('years'); if (y) y.scrollIntoView({ block: 'start' }); }, 0);
+      if (location.hash === '#owners-years') {
+        // 12-04: after DOMContentLoaded, so tabs.js (which binds the toggle then) is listening; if the tab still isn't on, switch it here
+        var go = function () {
+          b.click();
+          var t = b.closest('.tg'), v = t && t.querySelector('.tg-v[data-v="owners"]');
+          if (t && b.getAttribute('aria-pressed') !== 'true') {
+            t.querySelectorAll('.tg-o').forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+            t.querySelectorAll('.tg-v').forEach(function (x) { x.classList.toggle('on', x === v); });
+          }
+          var y = document.getElementById('years'); if (y) y.scrollIntoView({ block: 'start' });
+        };
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(go, 0); });
+        else setTimeout(go, 0);
+      }
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

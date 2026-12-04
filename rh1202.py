@@ -326,7 +326,9 @@ def rh_repairs(path, doc, kind):
     rows = []
     for li in lis:
         nm = _rh_txt((_rhre.search(r'<span class="rst-n">(.*?)(?:<small>|</span>)', li, _rhre.S) or [None, ''])[1])
-        m = _RH_RNG.search(_rh_txt((_rhre.search(r'<b class="rst-e">(.*?)</b>', li, _rhre.S) or [None, ''])[1]))
+        # 12-04: the estimate wherever the row holds it (<b> on estimate rows, <em> on owner-bill rows, data-typ on typical rows), as rh.js
+        # reads it: owner-bill rows used to count as $0 and gave "$0–$X" group lines on 8 bike and plane pages
+        m = _RH_RNG.search(_rh_txt((_rhre.search(r'<(b|em) class="rst-e"[^>]*>(.*?)</(?:b|em)>', li, _rhre.S) or [None, '', ''])[2]))
         lo = int(m.group(1).replace(',', '')) if m else 0; hi = int((m.group(2) or m.group(1)).replace(',', '')) if m else 0
         pill = (_rhre.search(r'<i class="rst-b ([^"]*)"', li) or [None, ''])[1]
         rows.append(dict(nm=nm, lo=lo, hi=hi, li=li, pill=pill, sys=_rh_sys(kind, nm)))
