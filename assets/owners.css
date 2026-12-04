@@ -1,0 +1,57 @@
+/* 12-03 MOCKUP "What owners say" (owners_box.py): year-page box inside the #mhb-owners card + the model chart's Owners tab.
+   Same look as the hub cards (hub.css .mhb-lab) and rd.css tiles: Apple neutrals, one big number, hairline rows, no icons. */
+.own { max-width: 680px; margin-left: auto; margin-right: auto; --own-h: var(--good, #137a3a); --own-m: #c7c7cc; --own-u: var(--red, #d1121a); padding-bottom: 6px; }
+.own-sc { margin: 2px 0 10px; font-size: 14px; line-height: 1.4; color: #6e6e73; }
+.own-hero { display: flex; align-items: center; gap: 14px; margin: 4px 0 12px; }
+.own-n { flex: none; font-size: 52px; line-height: 1; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: #1d1d1f; }
+.own-n.good { color: var(--own-h); } .own-n.bad { color: var(--own-u); }
+.own-n span { font-size: 26px; font-weight: 700; letter-spacing: -.01em; color: #6e6e73; }
+.own-t { display: flex; flex-direction: column; min-width: 0; }
+.own-t b { font-size: 17px; font-weight: 700; color: #1d1d1f; }
+.own-t small { margin-top: 2px; font-size: 14px; line-height: 1.35; color: #6e6e73; }
+.own-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #f3f3f5; gap: 2px; }
+.own-bar i { display: block; height: 100%; }
+.own-bar i:first-child { border-radius: 999px 0 0 999px; } .own-bar i:last-child { border-radius: 0 999px 999px 0; }
+.own-bar .h { background: var(--own-h); } .own-bar .m { background: var(--own-m); } .own-bar .u { background: var(--own-u); }
+.own-leg { display: flex; justify-content: flex-end; gap: 14px; margin: 8px 0 4px; font-size: 13px; color: #6e6e73; }
+.own-leg i { display: inline-block; width: 8px; height: 8px; margin-right: 5px; border-radius: 50%; vertical-align: 0; }
+.own-leg i.m { background: var(--own-m); } .own-leg i.u { background: var(--own-u); }
+.own-leg-l { justify-content: flex-start; margin-top: -4px; }
+.own-leg-l span + span::before { content: "·"; margin-right: 14px; }
+.own .own-ii { margin: 4px 0 6px; }
+.own .own-ii > summary { font-size: 14px; }
+.own .mhb-lab { margin-top: 18px; }
+.own-rs { display: grid; grid-template-columns: minmax(0, 1fr); }
+.own-r { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 10px 2px; border-bottom: 1px solid #ececf0; }
+.own-r:last-child { border-bottom: 0; }
+.own-r span { min-width: 0; font-size: 15.5px; color: #1d1d1f; }
+.own-r b { flex: none; font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; color: #1d1d1f; }
+.own-r b small { font-size: 13px; font-weight: 500; color: #6e6e73; }
+.own-mi { margin: 0; font-size: 15.5px; line-height: 1.4; color: #1d1d1f; }
+.own-mi b { font-weight: 800; font-variant-numeric: tabular-nums; }
+.own-none { margin: 0; font-size: 15px; color: #6e6e73; }
+.own-q { margin: 10px 0 0; padding: 14px 16px; border-radius: 16px; background: var(--soft, #f5f5f7); }
+.own-q + .own-q { margin-top: 8px; }
+.own-q:first-of-type { margin-top: 18px; }
+.own-q blockquote { margin: 0; font-size: 16px; line-height: 1.45; color: #1d1d1f; overflow-wrap: anywhere; }
+.own-q small { display: block; margin-top: 6px; font-size: 13px; color: #6e6e73; }
+.mhb-af.own-w + .mhb-af { margin-top: 10px; padding-top: 14px; border-top: 1px solid #ececf0; }
+
+/* model page: the "Owners" tab of the Every year chart */
+.own-ys { max-width: 640px; }
+.own-yt i[style="width:0%"] { display: none; }
+.own-yh { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; margin: 0 0 6px; font-size: 13px; font-weight: 600; color: #1d1d1f; }
+.own-yh em { display: block; font-style: normal; font-weight: 400; color: #6e6e73; }
+.own-y { display: grid; grid-template-columns: 52px minmax(0, 1fr) 64px; align-items: center; gap: 12px; min-height: 30.5px; color: #1d1d1f; text-decoration: none; }
+.own-y:hover { background: #f5f5f7; }
+.own-yn { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.own-yt { display: flex; gap: 2px; height: 16px; border-radius: 6px; background: #f3f3f5; overflow: hidden; }
+.own-yt i { display: block; height: 100%; flex: 0 1 auto; min-width: 0; }
+.own-yt i.h, .own-yk i.h { background: var(--good, #137a3a); } .own-yt i.m, .own-yk i.m { background: #c7c7cc; } .own-yt i.u, .own-yk i.u { background: var(--red, #d1121a); }
+.own-yk { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin-top: 4px; font-weight: 400; color: #6e6e73; }
+.own-yk i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-left: 8px; }
+.own-yk i:first-child { margin-left: 0; }
+.own-y > b { text-align: right; font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.own-y > b.good { color: var(--good, #137a3a); } .own-y > b.bad { color: var(--red, #d1121a); }
+.own-yx { font-size: 13.5px; color: #6e6e73; }
+.own-ys .own-ii { margin-top: 14px; }

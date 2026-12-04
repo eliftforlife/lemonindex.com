@@ -700,6 +700,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'G4_HOOK' in globals(): doc = G4_HOOK(path, doc)   # 12-01 Accord pilot (groups4.py): the 4 groups' new sub-sections + year-page DIY job cards; only models with data/guides4/<id>.json
     if 'DIYT_HOOK' in globals(): doc = DIYT_HOOK(path, doc)   # 12-02 DIY owner tips: "Done this on your <car>? Share a tip" + approved tips inside each DIY job card (diy_tips.py), after G4_HOOK
     if 'LCK_HOOK' in globals(): doc = LCK_HOOK(path, doc)   # 12-02 round 2 (Elijah): the Listing Checker entry card on year pages, home, negotiate, budget, best, compare (lck_card.py), after the date hash
+    if 'OWN_HOOK' in globals(): doc = OWN_HOOK(path, doc)   # 12-03 MOCKUP: "What owners say" from YouTube owner comments on year + model pages (owners_box.py, data/owner_boxes.json), after the date hash
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
     doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
@@ -2069,6 +2070,7 @@ LOAN = {'as_of': 'Q2 2026', 'tiers': [
 exec(open('groups4.py', encoding='utf-8').read())   # 12-01 Accord pilot: G4_HOOK in page() (after RD_HOOK), G4_PAGES() with the seo pages
 exec(open('diy_tips.py', encoding='utf-8').read())   # 12-02 DIY owner tips: DIYT_HOOK in page() (after G4_HOOK); data/diy_owner.json from the Worker's /diy_all
 exec(open('lck_card.py', encoding='utf-8').read())   # 12-02 round 2: the Listing Checker entry card (LCK_HOOK in page())
+exec(open('owners_box.py', encoding='utf-8').read())   # 12-03 MOCKUP: What owners say boxes (OWN_HOOK in page())
 # ---- 11-12 round 2 (Carlos: "rav4 hybrid" opened a RAV4 page that never said what the hybrid saves): a Gas or hybrid card on the model page
 # of every model sold both ways (data_hybrid_split.py: EPA mpg and yearly fuel cost per version), with a commute line (assets/commute.js)
 HYB = (_load('data/hybrid_split.json') or {}).get('models', {})
