@@ -703,6 +703,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'OWN_HOOK' in globals(): doc = OWN_HOOK(path, doc)   # 12-03 MOCKUP: "What owners say" from YouTube owner comments on year + model pages (owners_box.py, data/owner_boxes.json), after the date hash
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
     doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
+    if 'SUB_LINKS' in globals(): doc = SUB_LINKS(path, doc)   # 12-03 audit step 4: no link to a redirected card page (sub_pages.py), straight to its card on the parent
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -2755,6 +2756,7 @@ CMP = 'pages'; exec(open('code_model_pages.py', encoding='utf-8').read())   # 11
 exec(open('alias_pages.py', encoding='utf-8').read())   # 11-13 (N1): redirect stubs at the addresses people type (/cars/ford-f150/, /cars/honda/, reversed match-ups)
 if not QM.ON or any(QM.want(f'/cars/kia-optima/{y}/') for y in range(2021, 2026)): print('K5 redirect stubs:', K5_REDIRECTS(OUT))   # 11-20: Optima 2021+ year pages moved to /cars/kia-k5/
 print('advanced redirect stubs (total, by section, rewritten):', ADV_REDIRECTS(OUT))   # 11-25: old /advanced/ pages -> their normal page (advanced_pages.py)
+if 'SUB_REDIRECT_WRITE' in globals(): SUB_REDIRECT_WRITE()   # 12-03 audit step 4: near-empty card pages -> stub + docs/_redirects 301 to their card (sub_pages.py), after alias_pages.py
 json.dump(PD, open('data/page_dates.json', 'w', encoding='utf-8'), separators=(',', ':'))
 
 # 11-13 navigation test (N1, problem 10: "the 404 page has 3 buttons and no search, and loads the whole 250 KB home page"): a light page

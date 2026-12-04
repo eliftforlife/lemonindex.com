@@ -27,11 +27,60 @@ SUB_INLINE = {}   # subpage url -> card key, for the ones that stayed dropdowns
 # links them (checked 12-03). Audit step 4 widens this to the other near-empty card pages.
 SUB_REDIRECT = {'/cars/ferrari-599/problems/', '/cars/ferrari-612/0-60/', '/cars/ferrari-daytona-sp3/0-60/', '/cars/ferrari-purosangue/0-60/',
                 '/cars/hennessey-venom-gt/problems/'}
+# 12-03 audit step 4 ("the 1,354 empty sub-pages": year mileage/engines/recalls/problems, motorcycle problems/specs/recalls, plane
+# accidents/by-year, supercar/JDM/performance 0-60/buying/problems/films/specs/recalls): the same treatment for the whole list in
+# data/sub_redirect.json (the audit's list re-checked against the 12-03 evening build: no video, post or caption links any of them, none has
+# 3+ non-brand search clicks (quality_gate.py's exception), and the 6 buying pages that gained a YouTube owner section since stay pages).
+# Each card stays a dropdown on its parent page and gets an anchor there; the old address forwards to parent#anchor twice over: a real 301
+# in docs/_redirects (Cloudflare Workers static assets apply it before the file) and the meta-refresh stub (GitHub Pages rollback, old
+# caches). page() rewrites any link to one of these addresses to parent#anchor (SUB_LINKS), so the site never links to a redirect.
+try: SUB_REDIRECT |= set(json.load(open('data/sub_redirect.json', encoding='utf-8')))
+except Exception as _ex: print('sub_pages: data/sub_redirect.json not read:', _ex)
+# the two one-car "brand" pages (audit "Other": a page that only links to one car) and the alias stubs typed at /cars/<make>/
+SUB_BRAND_RD = {'/brands/citroen/': '/cars/citroen-c5/', '/cars/citroen/': '/cars/citroen-c5/',
+                '/brands/polestar/': '/electric/polestar-2/', '/cars/polestar/': '/electric/polestar-2/'}
+SUB_REDIRECT |= set(SUB_BRAND_RD)
+SUB_RTGT = dict(SUB_BRAND_RD)   # redirected address -> parent#anchor, filled while the parents build
+# the parent's anchor for a year page's card: the card hub's ids (hub_cards.py, rh1202.py), which hub.js opens on a #hash
+_SB_YEAR_ID = {'problems': 'p-problems', 'recalls': 'p-recalls', 'mileage': 'mileage-guide', 'engines': 'mhb-engines', 'repairs': 'p-repairs'}
+def _sb_default(u):
+    """where an address goes before (or without) its parent's build: parent + the year-card anchor"""
+    if u in SUB_RTGT: return SUB_RTGT[u]
+    par, slug = re.sub(r'[^/]+/$', '', u), u.rstrip('/').rsplit('/', 1)[-1]
+    return par + ('#' + _SB_YEAR_ID[slug] if re.search(r'/\d{4}/$', par) and slug in _SB_YEAR_ID else '')
+_SB_HREF = re.compile(r'href="(/[^"#?]*/)(#[^"]*)?"')
+def SUB_LINKS(path, doc):
+    """page(): every link to a redirected address goes straight to parent#anchor (a same-page link becomes #anchor)"""
+    def rw(m):
+        if m.group(1) not in SUB_REDIRECT: return m.group(0)
+        t = _sb_default(m.group(1)); p, _, a = t.partition('#')
+        return f'href="#{a}"' if p == path and a else f'href="{t}"'
+    return _SB_HREF.sub(rw, doc) if 'href="/' in doc else doc
+def SUB_REDIRECT_WRITE():
+    """end of build: check each anchor on its built parent, write the stubs and docs/_redirects (quick builds keep the other lines)"""
+    real = lambda p: os.path.exists(f'{OUT}{p}index.html') and not open(f'{OUT}{p}index.html', encoding='utf-8', errors='replace').read(40).startswith('<!doctype html><!--lx-alias')
+    bad = []
+    for u, t in list(SUB_RTGT.items()):
+        p, _, a = t.partition('#')
+        if not real(p): bad.append(u); del SUB_RTGT[u]; continue
+        if a and f'id="{a}"' not in open(f'{OUT}{p}index.html', encoding='utf-8', errors='replace').read(): SUB_RTGT[u] = p; bad.append(u + ' (no #' + a + ')')
+    for u, t in SUB_RTGT.items():
+        if QM.want(u): _sb_stub(u, t)
+    rf, old = f'{OUT}/_redirects', {}
+    if QM.ON and os.path.exists(rf):
+        for ln in open(rf, encoding='utf-8'):
+            x = ln.split()
+            if len(x) == 3 and x[0] in SUB_REDIRECT and x[0] not in SUB_RTGT: old[x[0]] = x[1]
+    allr = {**old, **SUB_RTGT}
+    with open(rf, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write('# 12-03 audit step 4 (sub_pages.py SUB_REDIRECT_WRITE): near-empty card pages -> their card on the parent page. Built file, do not edit.\n'
+                 + ''.join(f'{u} {allr[u]} 301\n' for u in sorted(allr)))
+    print(f'sub-page redirects: {len(allr)} in _redirects ({len(SUB_RTGT)} from this build) | not redirected or no anchor: {len(bad)}', bad[:8])
 def _sb_stub(u, tgt):
     f = os.path.join(OUT, u.strip('/'), 'index.html'); os.makedirs(os.path.dirname(f), exist_ok=True)
     with open(f, 'w', encoding='utf-8') as fh:
         fh.write('<!doctype html><!--lx-alias--><html lang="en"><head><meta charset="utf-8"><title>Moved | The Lemon Index</title><meta name="robots" content="noindex">'
-                 f'<link rel="canonical" href="{BASE}{tgt}"><meta http-equiv="refresh" content="0; url={tgt}"><meta name="viewport" content="width=device-width,initial-scale=1"></head>'
+                 f'<link rel="canonical" href="{BASE}{tgt.split("#")[0]}"><meta http-equiv="refresh" content="0; url={tgt}"><meta name="viewport" content="width=device-width,initial-scale=1"></head>'
                  f'<body style="font-family:system-ui,sans-serif;padding:24px"><p>This page is now part of <a href="{tgt}">lemonindex.com{tgt}</a>.</p></body></html>')
 SUB_CARS = {
     '/jdm/acura-integra-gs-r/': {
@@ -367,7 +416,15 @@ def _sub_hook(path, body, cfg):
         if key in SUB_FOLD_KEYS or len(re.sub(r'<[^>]+>', ' ', inner).split()) < SUB_INLINE_WORDS: SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
         if u in SUB_REDIRECT:   # 12-03 audit step 3: the card stays a dropdown on the car page and its old address forwards there
             SUB_THIN.add(u); inline.add(key); SUB_INLINE[u] = key
-            if QM.want(u): _sb_stub(u, path)
+            # 12-03 step 4: ... to that card: a year page's hub id, else the card's own section id, else a new one named after the old address
+            if re.fullmatch(r'/cars/[^/]+/\d{4}/', path) and slug in _SB_YEAR_ID: aid = _SB_YEAR_ID[slug]
+            else:
+                sec = got[key][0].find_parent('section', class_='cpl-sec')
+                aid = sec.get('id') if sec is not None else None
+                if sec is not None and not aid:
+                    aid = slug if f'id="{slug}"' not in body and not soup.find(id=slug) else f'sb-{slug}'
+                    sec['id'] = aid
+            SUB_RTGT[u] = path + (f'#{aid}' if aid else '')   # stub + _redirects line written at the end of the build (SUB_REDIRECT_WRITE)
             if isinstance(PD.get(u), dict): PD[u].pop('sb', None)   # not a card page any more (SUB_ALL)
             continue
         if u not in NOFB: globals()['NOFB'] = tuple(NOFB) + (u,)   # no feedback box on these short pages
