@@ -49,5 +49,8 @@
       e.style.transitionDelay = Math.min(i++ * 45, 270) + 'ms'; e.classList.add('in');
       setTimeout(() => done(e), 900 + Math.min(i * 45, 270)); }); }, { rootMargin: '0px 0px -6% 0px', threshold: .08 });
   const vh = innerHeight;
-  document.querySelectorAll(SEL).forEach(e => { if (e.getBoundingClientRect().top > vh) { e.classList.add('rv'); io.observe(e); } });
+  // 12-04 speed: every position is read first, then the classes go on (reading and writing in turns forced one layout per card: 400+ ms
+  // on the home page's 600 cards)
+  const below = [...document.querySelectorAll(SEL)].filter(e => e.getBoundingClientRect().top > vh);
+  below.forEach(e => { e.classList.add('rv'); io.observe(e); });
 })();

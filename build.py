@@ -13,6 +13,7 @@ import year_slider as YSL   # 11-10: AI year illustrations + 'every year' slider
 import tabbed as TAB   # 11-10 (Elijah, Civic first): centered hero + tabs + Years/Engines chart for the models in TAB.ON
 OUT = 'docs'; TODAY = datetime.date.today().isoformat(); BASE = 'https://lemonindex.com'
 import quick_mode as QM; QM.setup(OUT)   # 11-17 quick mode: `py build.py --only / /cars/honda-civic/ model:<id> ...` writes only those pages (quick_mode.py)
+import perf_speed as PS   # 12-04 speed pass: small picture copies (img_hook, last step of page()), minified css/js, cache headers (perf_speed.py)
 E = lambda s: html.escape(str(s), quote=True)
 YT, TT, IG = 'https://www.youtube.com/@lemonindex', 'https://www.tiktok.com/@lemonindex', 'https://www.instagram.com/lemonindex/'
 # 11-10 footer social icons (monochrome line icons)
@@ -608,6 +609,7 @@ _ICONV = re.compile(r'(/assets/icons/[\w-]+\.webp)(?=")')
 # first 3 years). The label is baked into many data files, so it is renamed here, on every page, in one place.
 _WS_RE = re.compile(r'\b([Ww])ipers (&amp;|&|and) visibility\b')
 def WS_LABEL(s): return _WS_RE.sub(lambda m: ('W' if m.group(1) == 'W' else 'w') + 'indshield ' + m.group(2) + ' wipers', s) if s and 'ipers' in s else s
+_MINV = re.compile(r'(/assets/[\w.-]+\.(?:css|js))\?v=([\w.-]+)')
 def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, vis='', canon=None):
     if QM.ON and not QM.want(path): LG.setdefault(path, ()); return   # 11-17 quick mode: a page outside --only keeps its file and page_dates.json entry; LG still lists it ("built this build" checks)
     if TOV.get(path, {}).get('title'): title = TOV[path]['title']   # 11-12: search-title test from 0 HQ/Tools/gsc_titles.py (data/title_overrides.json)
@@ -666,7 +668,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'SL_LD' in globals(): ld = SL_LD(path, title, body, ld)   # 11-23 SEO batch: Car nodes, sub-page breadcrumbs, compare FAQ, recalls WebPage (seo_ld.py)
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or [])).replace('%%PD_ISO%%', _d)
     beacon = f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{CF}\"}}'></script>" if CF else ''
-    if GA4_ID: beacon += f'<script src="/assets/ga.js?v=3" data-ga="{GA4_ID}" defer></script>'   # 11-24: GA4_ID, not GA (ux_c.py runs at module level and once reused GA for car data, breaking the tag on 7.4K pages)
+    if GA4_ID: beacon += f'<script src="/assets/ga.js?v=4" data-ga="{GA4_ID}" defer></script>'   # 11-24: GA4_ID, not GA (ux_c.py runs at module level and once reused GA for car data, breaking the tag on 7.4K pages)
     if ADS and ADS_ON and path not in ('/thanks/', '/alerts/'): beacon += f'<script src="/assets/ads.js?v=1" data-ads="{ADS}" defer></script>'   # 11-09: ga.js loads gtag.js (180 KB) after the page has loaded
     _CSP_GOAL = ' https://lemon-store.elift08.workers.dev' if path in ('/support/', '/coming-soon/') else ''   # 11-25: only the donation goal box pages fetch the live total (assets/goal.js)
     _CSP_YT = G4_CSP(path) if 'G4_CSP' in globals() else ''   # 12-01 Accord pilot: click-to-play how-to videos (youtube-nocookie) on year pages with DIY cards only
@@ -677,7 +679,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com{_CSP_YT} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/lxs.css?v={LXS_V}">
-<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghl.css?v={GHL_V}"><script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1124mo" defer></script>{lds}</head>
+<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghl.css?v={GHL_V}"><script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1204s" defer></script>{lds}</head>
 <body>{_top}{gh_header(path)}
 <main>{body}{_eb}{_rel}{'' if path == '/vote/' else ask_html(path)}</main>
 <footer class="foot f2 f3"><div class="f3-top"><a class="f3-name" href="/"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>Lemon Index</span></a><p class="f3-tag">Check here before you buy.</p><div class="f3-soc">{F3_SOC}</div></div><div class="f2-in">
@@ -708,6 +710,8 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
     doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
     if 'SUB_LINKS' in globals(): doc = SUB_LINKS(path, doc)   # 12-03 audit step 4: no link to a redirected card page (sub_pages.py), straight to its card on the parent
+    doc = PS.img_hook(path, doc)   # 12-04 speed: card + thumbnail pictures get small copies (srcset), hub pages load their first row right away
+    doc = _MINV.sub(r'\1?v=\2m', doc)   # 12-04 speed: the shipped css/js are minified (PS.minify_assets), so every top-level asset gets a new ?v=
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(OUT, path.strip('/'))
     os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -2795,7 +2799,7 @@ exec(open('supercar_engine_pages.py', encoding='utf-8').read())   # 11-11 superc
 VEX = 'pages'; exec(open('vin_engine_pages.py', encoding='utf-8').read())   # 11-13 everyday engine pages matched by VIN (2GR-FKS, GM 5.3/6.2, Pentastar ...), in the YouTube rank pool
 BMW_PHASE = 'pages'; exec(open('bmw_pages.py', encoding='utf-8').read())   # 11-10 BMW model pages + engine pages
 exec(open('thanks_page.py', encoding='utf-8').read())   # 11-07 donation thank-you page (noindex)
-exec(open('checklist_pages.py', encoding='utf-8').read())   # 11-25 paid checklists (lemon-store): OFF unless LEMON_CHECKLIST=1; standalone app pages, own strict CSP
+exec(open('checklist_pages.py', encoding='utf-8').read()); PS.write_headers(OUT)   # 12-04 speed: cache rules appended to docs/_headers (perf_speed.py)   # 11-25 paid checklists (lemon-store): OFF unless LEMON_CHECKLIST=1; standalone app pages, own strict CSP
 exec(open('support_pages.py', encoding='utf-8').read())   # 11-24 /support/ + /coming-soon/ (Elijah approved the mockups)
 exec(open('saved_page.py', encoding='utf-8').read())   # 11-14 growth 4d: /saved/ "My cars" (browser storage only; noindex)
 RA_PAGE()   # 11-14 growth 4a: /alerts/ confirm + unsubscribe page (noindex, not in the sitemap)
@@ -2891,6 +2895,7 @@ page('/vin/', 'Free VIN Decoder and Recall Check: Look Up Any VIN | The Lemon In
 <p class="v5-line">Canada? See recalls at <a href="{TC_DB}" rel="noopener nofollow" target="_blank">Transport Canada</a></p>
 <script id="pick" type="application/json">{json.dumps(PICK, ensure_ascii=False).replace("</", "<\\/")}</script><script id="valias" type="application/json">{json.dumps(VALIAS, separators=(",", ":"))}</script><script id="vnames" type="application/json">{json.dumps(VNAMES, separators=(",", ":"))}</script><script id="vimg" type="application/json">{json.dumps(sorted(f[:-5] for f in os.listdir("assets/ai-models") if f.endswith(".webp")), separators=(",", ":"))}</script><script src="/assets/vin.js?v=1202wep" defer></script></section>{VR_BOXES}</div>''', ld=[faq_ld(VR_FAQ), {"@context": "https://schema.org", "@type": "WebApplication", "name": "Free VIN check and model-year report", "url": BASE + '/vin/', "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Decode a VIN with NHTSA vPIC, then see that model year's Lemon Index score, top complaint areas, NHTSA recalls and a test-drive checklist. Not a vehicle history report."}])
 QM.copy_assets('assets', f'{OUT}/assets') if QM.ON else shutil.copytree('assets', f'{OUT}/assets', dirs_exist_ok=True); print('vin report model years:', vr_write(f'{OUT}/assets/vr')); shutil.copy('data/survey.json', f'{OUT}/assets/survey-q.json'); shutil.copy('data/votes.json', f'{OUT}/assets/votes.json')
+PS.save_db(); print('speed: minified css/js (files, bytes before, after):', PS.minify_assets(f'{OUT}/assets'))   # 12-04 (perf_speed.py)
 if 'ls_export' in globals(): ls_export(f'{OUT}/data')   # 11-26 docs/data/lemon-score.json + .csv
 exec(open('listing_data.py', encoding='utf-8').read())   # 12-02 Listing Check: /listing-check/ (noindex, unlinked) + its per-model facts docs/listing-check/d/ for the lemon-store Worker
 print('built', len(urls), 'pages into', OUT)

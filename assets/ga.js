@@ -9,6 +9,18 @@
   window.gtag = function () { dataLayer.push(arguments); };
   gtag('js', new Date());
   gtag('config', id);
-  function go() { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id; document.head.appendChild(s); }
-  if (document.readyState === 'complete') setTimeout(go, 0); else addEventListener('load', function () { setTimeout(go, 0); });
+  // 12-04 speed (Lighthouse: gtag.js was the biggest file on every page): it now loads on the visitor's first tap, click, key, scroll or
+  // mouse move, or once the browser is idle 3.5 s after the page loaded, whichever comes first. The page_view above is queued
+  // either way and sent as soon as gtag.js arrives.
+  var done = false, EV = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove', 'wheel'];
+  function go() {
+    if (done) return; done = true;
+    EV.forEach(function (e) { removeEventListener(e, go, true); });
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id; document.head.appendChild(s);
+  }
+  EV.forEach(function (e) { addEventListener(e, go, { capture: true, passive: true, once: true }); });
+  function idle() { setTimeout(function () { if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 2000 }); else go(); }, 3500); }
+  if (document.readyState === 'complete') idle(); else addEventListener('load', idle);
+  // switching to another tab before that also loads it (the page view goes out while the tab is still open)
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') go(); });
 })();
