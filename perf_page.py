@@ -277,6 +277,7 @@ def build(slug, out='docs'):
     BYT = _load('data/bmw_engine_yt.json', {}) or {}
     SCY = {**(A.get('scores') or {}), **(_load('data/supercar_engine_yt.json', {}) or {})}   # the snapshot data_perf.py took, the live file wins
     YS = (_load('data/yt_scores.json', {}) or {}).get(D.get('yt_model') or '', {}) or (SCY.get(D.get('yt_study') or '') or {}).get('years') or {}
+    if D.get('yt_must'): YS = {}   # 12-03 audit step 3: a car whose YouTube study pulled unrelated videos (yt_must, the T.50: a revolver, a robot vacuum) gets no tone score, no "YouTube likes" year, no praise bars; only the videos that name it
     BPH = _load('data/bmw_engine_photos.json', {}) or {}; SCP = _load('data/supercar_engine_photos.json', {}) or {}
     R = Refs(D['sources']); short = D['short']; G = D['gens']
     focus = next((i for i, g in enumerate(G) if g['id'] == D.get('focus')), len(G) - 1)
@@ -365,6 +366,7 @@ def build(slug, out='docs'):
         # YouTube
         gs, _ = gsc[g['id']]; grk = granked.index(g['id']) + 1 if g['id'] in granked else None
         st = yt.get(g.get('yt_study') or '') or yt.get(D.get('yt_study') or '') or {}   # 11-14: a generation study (Miata NA, Evo IX) falls back to the car's until it lands
+        if D.get('yt_must'): st = {'top': st.get('top') or []} if st.get('top') else {}   # 12-03 audit step 3: no praise/complain shares from a mixed-up study (see YS)
         comp_sc = _avg((SCY.get(g.get('comp_study')) or {}).get('years'), g['y0'], g['y1'])[0] if g.get('comp_study') else None
         def bars(rows, cls):
             if not rows: return '<p class="pf-none">Nothing stands out.</p>'
@@ -378,14 +380,14 @@ def build(slug, out='docs'):
             cl = E(g.get('comp_label') or 'Competition')
             comp_line = f'<div class="pf-yb"><b>{comp_sc}</b><span>{cl} videos only</span></div>' if comp_sc is not None else ''   # 12-03: no "study scoring now" tile
         who = (g['code'] + ' ' + short) if pills else short
-        if gs is None and not st:
+        if (gs is None and not st) or (D.get('yt_must') and gs is None and not vids and not comp_line):   # 12-03 step 3: nothing left to show
             ytsec = ''   # 12-03 AdSense fix 2: the section stays hidden until the YouTube study has a score (was "The <car> YouTube study is queued ... when it lands")
         else:
             ytsec = (f'<section class="pf-sec"><h2>{ic("play")} What owners say on YouTube</h2><div class="pf-ys">'
                      + (f'<div class="pf-yb big"><b>{gs}</b><span>This car&#39;s YouTube owner tone, out of 100' + (f' · #{grk} of {len(granked)} generations' if grk and len(granked) > 1 else '') + ' · videos about this generation only (the engine&#39;s tone above covers every car with that engine)</span></div>' if gs is not None else '')   # 12-03: no "Not enough videos for a score" tile
                      + comp_line + '</div>'
                      + (f'<div class="pf-pc"><div><h3>Owners praise</h3>{bars(st.get("praise"), "pf-gd")}</div><div><h3>Owners complain about</h3>{bars(st.get("trouble"), "pf-bd")}</div></div>'
-                        f'<p class="pf-cap">Share of the {st.get("videos", 0)} most-watched {E(who)} videos that praise or criticize each topic (a praise or trouble word near it in the title or transcript).</p>' if st else '')
+                        f'<p class="pf-cap">Share of the {st.get("videos", 0)} most-watched {E(who)} videos that praise or criticize each topic (a praise or trouble word near it in the title or transcript).</p>' if st and not D.get('yt_must') else '')
                      + (f'<h3 class="pf-h3">Most-watched videos</h3><div class="pf-vids">{vids}</div>' if vids else '') + '</section>').replace('<div class="pf-ys"></div>', '')   # 12-03: no empty score row
         # should you buy one
         R.open()

@@ -159,6 +159,7 @@ def _h5_yt(D, g):
     A = _h5_load(f'data/perf/{D["slug"]}.auto.json', {}) or {}
     SCY = {**(A.get('scores') or {}), **_H5SY}
     YS = _H5YT.get(D.get('yt_model') or '', {}) or (SCY.get(D.get('yt_study') or '') or {}).get('years') or {}
+    if D.get('yt_must'): YS = {}   # 12-03 audit step 3: no tone from a study that pulled unrelated videos (perf_page.py)
     s = [v['score'] for y, v in YS.items() if g['y0'] <= int(y) <= g['y1'] and v and v.get('score') is not None]
     return int(sum(s) / len(s) + 0.5) if s else None
 

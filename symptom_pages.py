@@ -71,12 +71,18 @@ def _sy_rel_rows(ks): return '<div class="sy-rel">' + ''.join(f'<a href="{_sy_ur
 # 11-27 (Elijah): the big cards of the year and model pages (hub_cards.py markup, assets/hub.css) + assets/syhub.css (bigger top three,
 # severity dot) + assets/syhub.js (one card or panel open at a time). The ?sy=1 keeps car_pills.CPL_POLISH from swapping these
 # pictures for its flat line icons (it rewrites /assets/icons/<x>.webp and /assets/icons/<x>.webp?v=N).
-SY_HUB_HEAD = (f'<link rel="stylesheet" href="/assets/hub.css?v={globals().get("HUB_V", "3")}"><link rel="stylesheet" href="/assets/syhub.css?v=1">'
+SY_HUB_HEAD = (f'<link rel="stylesheet" href="/assets/hub.css?v={globals().get("HUB_V", "3")}"><link rel="stylesheet" href="/assets/syhub.css?v=2">'
                '<script src="/assets/syhub.js?v=1" defer></script>')
 def _SY_ICON(k): return f'/assets/icons/{k}.webp?sy=1'
-def _syc_face(title, sub, img, icon=True):
+# 12-03 audit step 3 (symptom cards hid the answer behind a tap): the top three cards show the answer's first sentence on the card itself
+# (ans, .sy-a); the tap still opens the rest. _sy_first splits the first sentence off ("U.S." and "e.g." don't end one).
+def _sy_first(t):
+    t = (t or '').strip(); m = re.match(r'(.+?[.!?])\s+(?=[A-Z(])', t)
+    return (m.group(1), t[m.end():].strip()) if m and not m.group(1).endswith(('U.S.', 'e.g.', 'i.e.')) else (t, '')
+def _syc_face(title, sub, img, icon=True, ans=''):
     pic = f'<span class="mhc-p{" mhc-ic" if icon else ""}"><img src="{img}" alt="" loading="lazy" decoding="async"></span>' if img else ''
-    return f'<summary class="mhc"><span class="mhc-t"><h2 class="mhc-h">{title}</h2>' + (f'<small>{sub}</small>' if sub else '') + f'</span>{pic}</summary>'
+    return (f'<summary class="mhc"><span class="mhc-t"><h2 class="mhc-h">{title}</h2>' + (f'<small>{sub}</small>' if sub else '')
+            + (f'<span class="sy-a">{ans}</span>' if ans else '') + f'</span>{pic}</summary>')
 def _syc_item(sid, face, body):
     return f'<section class="mhb-i" id="{sid}"><div class="cpl"><details class="mhx">{face}<div class="cpl-b">{body}</div></details></div></section>'
 def _sy_url(k): return f'/symptoms/{k}/'
@@ -152,19 +158,21 @@ def _sy_pages():
         bits = []
         if comps: bits.append('<p>The parts owners filed these complaints under: ' + ', '.join(f'{E(c.lower())} ({_sy_pct(x, n)})' for c, x in comps) + '. A complaint can list more than one.</p>')
         if v.get('miles'): bits.append(f'<p>Median odometer reading when owners reported it: <b>{v["miles"]:,} miles</b>.</p>')
-        means = f'<p>{E(info["what"])}</p>' + (f'<h3 class="mhb-ph">What the complaints show</h3>{"".join(bits)}' if bits else '')
+        w1, wr = _sy_first(info['what']); d1, dr = _sy_first(info['drive'])   # 12-03: first sentences go on the cards (ans), the rest stays inside
+        if not wr and not bits: wr = info['what']   # never an empty card body
+        means = (f'<p>{E(wr)}</p>' if wr else '') + (f'<h3 class="mhb-ph">What the complaints show</h3>{"".join(bits)}' if bits else '')
         now = info['now']
         flags = [(v['crash'], 'mention a crash'), (v['towed'], 'say the car was towed'), (v['fire'], 'mention a fire'), (v['injured'], 'report an injury')]
         fl = [f'{_sy_pct(c, n)} {w}' for c, w in flags if c >= 10 and c / n >= .005]
-        serious = (f'<h3 class="mhb-ph">{E(_sy_safeq(k))}</h3><p><b>{E(lab)}.</b> {E(info["drive"])}</p>' +
+        serious = (f'<h3 class="mhb-ph">{E(_sy_safeq(k))}</h3>' + (f'<p>{E(dr)}</p>' if dr else '') +
                    (('<p>Get help right away if ' + ('; '.join(E(x) for x in now) if now != ['always'] else 'you notice it at all') + '.</p>') if now else '') +
                    (f'<p>Of the {n:,} complaints describing it, {", ".join(fl[:-1]) + " and " + fl[-1] if len(fl) > 1 else fl[0]}.</p>' if fl else ''))
         shop = (f'<h3 class="mhb-ph">Common causes of {E(low)}</h3><ul class="fx">' + ''.join(f'<li>{E(c)}</li>' for c in info['causes']) + '</ul>'
                 '<p class="yc-cap">General causes, not a diagnosis. A shop should confirm the cause with tests before replacing parts.</p>')
         c0 = info['causes'][0]   # the card's small line: where a shop starts (the old "... Then: ..." sentence is the list, in the same order)
-        top = [_syc_item('sy-means', _syc_face('What it usually means', '', _SY_ICON('question')), means),
-               _syc_item('sy-serious', _syc_face('How serious', f'<i class="sy-dot s{s}"></i>{E(lab)}', _SY_ICON('warning')), serious),
-               _syc_item('sy-shop', _syc_face('Where a shop starts', E(c0) if len(c0) <= 52 else f'{len(info["causes"])} common causes', _SY_ICON('wrench')), shop)]
+        top = [_syc_item('sy-means', _syc_face('What it usually means', '', _SY_ICON('question'), ans=E(w1)), means),
+               _syc_item('sy-serious', _syc_face('How serious', f'<i class="sy-dot s{s}"></i>{E(lab)}', _SY_ICON('warning'), ans=E(d1)), serious),
+               _syc_item('sy-shop', _syc_face('Where a shop starts', '', _SY_ICON('wrench'), ans=E(c0.rstrip('.')) + '.'), shop)]
         body = [f'<article class="study cp2 tr2 cp5 sy5"><p class="kicker"><a href="/symptoms/">Car symptoms</a> · {E(grp)}</p><h1>{E(h1)}</h1>',
                 f'<p class="cpm">Owners describe this in <b>{n:,}</b> complaints to the U.S. government' + (f', most often on the {E(topm)}.' if topm else '.') + '</p>',
                 SY_HUB_HEAD + f'<section class="mhb sy-hub sy-top" aria-label="The short answer"><div class="mhb-g">{"".join(top)}</div></section>']
