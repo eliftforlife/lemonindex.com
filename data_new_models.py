@@ -63,7 +63,7 @@ def sales_for(p):
     if src.get('manual'):   # figures typed from a cited table that the parser can't read; every row keeps its own source
         return {int(y): int(v) for y, v in src['manual'].items()}, src.get('kind', 'calendar'), src['url'], src.get('note', '')
     if src.get('gcbc'):
-        url = f"https://www.goodcarbadcar.net/{src['gcbc']}-sales-figures/"; cp = os.path.join(HERE, 'data', 'cache', 'gcbc', src['gcbc'] + '.html')
+        url = f"https://www.goodcarbadcar.net/{src['gcbc']}-sales-figures/" if not src.get('gcbc_path') else f"https://www.goodcarbadcar.net/{src['gcbc_path']}/"; cp = os.path.join(HERE, 'data', 'cache', 'gcbc', src['gcbc'] + '.html')
         if not os.path.exists(cp):
             import urllib.request; os.makedirs(os.path.dirname(cp), exist_ok=True)
             open(cp, 'w', encoding='utf-8').write(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'LemonIndexResearch/0.1 (data journalism; lemonindex.com)'}), timeout=30).read().decode('utf-8', 'replace'))
@@ -197,6 +197,14 @@ for slug, p in PLAN.items():
     if ONLY and slug not in ONLY: continue
     if p.get('dupe_of'): print(f"{p['name']}: duplicate of /cars/{p['dupe_of']}/ (its card links there)"); continue
     fam, car, xl, extra, rep = run(slug, p); report.append(rep)
+    if p.get('extend'):   # 12-03: older years of a STUDY model (Audi A4): only the years the study doesn't list go to data/years_low.json (the study's own score, years and extras stay untouched)
+        _have = {v['y'] for f_ in json.load(open(os.path.join(HERE, 'data', 'years.json'), encoding='utf-8')) if f_['id'] == slug for v in f_['years']}
+        _lp = os.path.join(HERE, 'data', 'years_low.json'); _low = json.load(open(_lp, encoding='utf-8'))
+        _cur = {v['y']: v for v in _low.get(slug, [])}
+        for v in fam['years']:
+            if v['y'] not in _have and v['y'] not in _cur and v['y'] <= p.get('last', 2025): _cur[v['y']] = v
+        _low[slug] = sorted(_cur.values(), key=lambda v: v['y']); json.dump(_low, open(_lp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print(slug, 'extended with', [v['y'] for v in _low[slug]], [ (v['y'], v['li']) for v in _low[slug]]); continue
     if car and fam['years']: Y_[slug] = fam; XL_[slug] = xl; C_[slug] = dict(car, id=slug); EX_.pop(slug, None)
     else:
         Y_.pop(slug, None); C_.pop(slug, None); XL_.pop(slug, None); EX_[slug] = extra

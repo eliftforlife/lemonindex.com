@@ -70,7 +70,31 @@
   "make": "FORD",
   "rx": "(RANGER)",
   "sales": {
-   "gcbc": "ford-ranger"
+   "manual": {
+    "2000": 330125,
+    "2001": 272460,
+    "2002": 226094,
+    "2003": 209117,
+    "2004": 156322,
+    "2005": 120958,
+    "2006": 92420,
+    "2007": 72711,
+    "2008": 65872,
+    "2009": 55600,
+    "2010": 55364,
+    "2011": 70832,
+    "2012": 19366,
+    "2019": 83571,
+    "2020": 101485,
+    "2021": 94755,
+    "2022": 56987,
+    "2023": 32334,
+    "2024": 46205,
+    "2025": 70960
+   },
+   "url": "https://en.wikipedia.org/wiki/Ford_Ranger_(North_America)",
+   "kind": "calendar",
+   "note": "2000-2004: Wikipedia U.S. calendar-year sales table (rows citing Ford sales releases); 2005 on: GoodCarBadCar annual U.S. sales (goodcarbadcar.net/ford-ranger-sales-figures/)"
   }
  },
  "saturn-ion": {
@@ -3695,5 +3719,70 @@
   "rx": "PRELUDE",
   "sales": {},
   "note": "YouTube viewer requests 12-03; no per-model-year U.S. sales cited anywhere public (Wikipedia gives only the 1997-2001 generation total 58,118), so complaints-only"
+ },
+ "audi-a4": {
+  "name": "Audi A4",
+  "brand": "Audi",
+  "seg": "car",
+  "make": "AUDI",
+  "rx": "(A4( ALLROAD| AVANT)?|S4|ALLROAD)",
+  "sales": {
+   "gcbc": "audi-a4"
+  },
+  "extend": true,
+  "last": 2015,
+  "note": "older years only (study covers 2016+); 2005-2015 from GoodCarBadCar annual U.S. sales (no public 2000-2004 U.S. figure found)"
+ },
+ "kia-cadenza": {
+  "name": "Kia Cadenza",
+  "brand": "Kia",
+  "seg": "car",
+  "make": "KIA",
+  "rx": "CADENZA",
+  "sales": {
+   "gcbc": "kia-cadenza",
+   "gcbc_path": "kia-cadenza-sales-figures-usa-canada"
+  },
+  "note": "YouTube/TikTok viewer requests 12-03 (US 2014-2020 model years)",
+  "first": 2014
+ },
+ "bmw-2-series": {
+  "name": "BMW 2 Series",
+  "brand": "BMW",
+  "seg": "car",
+  "make": "BMW",
+  "rx": "(228I|230I|M235I|M240I|M2)",
+  "sales": {
+   "gcbc": "bmw-2-series",
+   "gcbc_path": "bmw-2-series-sales-figures-usa-canada"
+  },
+  "note": "viewer requests 12-03 (230i); sales count includes the M2",
+  "first": 2014
+ },
+ "fiat-500x": {
+  "name": "Fiat 500X",
+  "brand": "Fiat",
+  "seg": "suv",
+  "make": "FIAT",
+  "rx": "500X",
+  "sales": {
+   "gcbc": "fiat-500x",
+   "gcbc_path": "fiat-500x-usa-canada-monthly-yearly-sales-figures"
+  },
+  "note": "viewer requests 12-03",
+  "first": 2016
+ },
+ "fiat-500l": {
+  "name": "Fiat 500L",
+  "brand": "Fiat",
+  "seg": "car",
+  "make": "FIAT",
+  "rx": "500L",
+  "sales": {
+   "gcbc": "fiat-500l",
+   "gcbc_path": "fiat-500l-sales-figures-usa-canada"
+  },
+  "note": "viewer requests 12-03",
+  "first": 2014
  }
 }
