@@ -663,6 +663,35 @@ def _g4_torque(j, key, S):
     return out, bool(safety)
 
 
+
+def _g4_basis(b):
+    """12-05: the stored basis uses research shorthand (V1 = video 1, S3 = source 3). Readers get plain words."""
+    lead = 'Difficulty, time and risk are our own ratings'
+    b = (b or '').strip().rstrip('.')
+    m = _g4r.match(r'Our usual rating for this job \(the same job on (\d+) reviewed models\), checked against the ([\d:]+) video', b)
+    if m: return f'{lead}: we rate this job the same way on {m[1]} models we have reviewed, then check it against the {m[2]} video.'
+    if b.startswith('Our usual rating for this job on most cars'): return f'{lead}: this is our usual rating for this job, since we have no matched video for this generation yet.'
+    if b.lower().startswith('our rating; no sourced time') or not b: return f'{lead}. No source gave a time for this job.'
+    b = _g4_plain(b)
+    return f'{lead}. What we went on: {b[:1].upper() + b[1:]}.'
+
+
+_G4_ENG = r'(?:6|8|10|12)'   # V6/V8/V10/V12 are usually engines, so they only count as "video N" when followed by ':' or 'runs'
+def _g4_plain(b):
+    """12-05: research shorthand -> plain words. V1 = the Nth video, S3 = the Nth written source."""
+    b = _g4r.sub(r'\s*\((?:(?:V(?!' + _G4_ENG + r'\b)\d+|S\d+)(?:,\s*)?)+\)', '', b)              # (V1) / (V2, V3) / (S4)
+    b = _g4r.sub(r'(?<![\w-])(?:V(?!' + _G4_ENG + r'\b)\d+|S\d+):\s*', '', b)                       # 'S1: FCP says' -> 'FCP says'
+    b = _g4r.sub(r'(^|[.;]\s+)V' + _G4_ENG + r':\s*', r'\1', b)                                       # 'V6: 13 minutes...' at a sentence start = video 6
+    b = _g4r.sub(r'(?<![\w-])V' + _G4_ENG + r'(?=\s+runs\b)', 'the video', b)
+    b = _g4r.sub(r'(?<![\w-])V(?!' + _G4_ENG + r'\b)\d+(?![\w-])', 'the video', b)
+    b = _g4r.sub(r'(?<![\w-])S\d+(?=\s+(?:says|lists|calls)\b)', 'one how-to guide', b)
+    b = _g4r.sub(r'(?<=\()S\d+,\s*|,\s*S\d+(?=\))', '', b)                                          # (S1, 2015 ES 350 guide) -> (2015 ES 350 guide)
+    b = _g4r.sub(r'(?<![\w-])S\d+(?:/S\d+)+(?![\w-])', 'other written sources', b)
+    b = _g4r.sub(r'(?<![\w-])(?<!Audi )S\d+(?![\w-])', 'a written source', b)
+    b = _g4r.sub(r'\s*Interval source: a written source\.?', '', b)
+    b = _g4r.sub(r'\b(the|a|an) the video', r'\1 video', b)
+    return _g4r.sub(r'(^|\.\s+)([a-z])', lambda x: x[1] + x[2].upper(), b).strip()
+
 def _g4_job_card(fid, y, car, key, j, d, a_html):
     """12-01 visual pass (frozen DIY template, see research/TEMPLATE_FROZEN.md): video first (it is the step by step), three chips
     (difficulty, time, risk), one "watch out" line, one "skip it if" line, then tools / torque / parts / good to know as tap rows,
@@ -705,12 +734,12 @@ def _g4_job_card(fid, y, car, key, j, d, a_html):
         taps += _g4_tap('Get the right part', f'{len(parts)} to match', '<div class="g4-kvs">' + ''.join(
             f'<div class="g4-kv g4-kv2"><span>{_ge(p["p"])}</span><b>{_ge(p.get("spec") or "")}</b></div>' for p in parts) + '</div>')
     vn = ' '.join(x for x in _g4r.split(r'(?<=[.;])\s+', j.get('video_note') or '') if 'not checked' not in x and not _g4r.search(r'\(\w{11}[,)]', x)).strip().rstrip(';')   # research notes about other, unchecked videos stay out
-    notes = [x for x in (j.get('note'), vn) if x]
+    notes = [_g4_plain(x) for x in (j.get('note'), vn) if x]
     if notes: taps += _g4_tap('Good to know', '', ''.join(f'<p class="g4-line">{_ge(x)}</p>' for x in notes))
     ids = _g4_all_src_ids({k: j.get(k) for k in ('risk', 'tools', 'torque', 'parts')})
     srcs = ''.join(f'<li><a href="{_ge(S[i]["url"])}" rel="nofollow noopener" target="_blank">{_ge(S[i].get("title") or S[i]["url"])}</a></li>' for i in ids if S.get(i, {}).get('url'))
     if v and v.get('id'): srcs = f'<li><a href="https://www.youtube.com/watch?v={_ge(v["id"])}" rel="nofollow noopener" target="_blank">{_ge(v.get("title") or "The video")}</a></li>' + srcs
-    why = _g4_gi('Sources and how we rate it', f'<p>Difficulty, time and risk are our ratings from the video and the how-to sources: {_ge(j.get("basis") or "")}</p><ul class="g4-src">{srcs}</ul>')
+    why = _g4_gi('Sources and how we rate it', f'<p>{_ge(_g4_basis(j.get("basis") or ""))}</p><ul class="g4-src">{srcs}</ul>')
     body = (vid + (f'<div class="g4-chips3">{chips}</div>' if chips else '') + warn + skip + (f'<div class="g4-taps">{taps}</div>' if taps else '') + a_html + why)
     bits = []
     if dif: bits.append(_ge(_G4_DIFF.get(dif, '')))
