@@ -163,6 +163,7 @@ if not globals().get('QG_DRY'):
         if _u in globals().get('SUB_THIN', ()) or _par in THIN or any(_u.endswith(f'/{s}/') and re.search(r'/\d{4}/[^/]+/$', _u) for s in ('engines', 'mileage')): THIN.add(_u)   # 12-02: + /<year>/mileage/ (folded into the year page)
     THIN |= set(globals().get('YTQ_THIN', ()))   # 11-25 YouTube-only request pages with 1 ranked year or under 40 videos (yt_req_pages.py; quick builds too)
     THIN |= set(globals().get('INS_THIN', ()))   # 11-25 estimate-only /insurance/<state>/ pages (insurance_pages.py; quick builds too)
+    THIN |= set(globals().get('IMG58_THIN', ()))   # 12-04 AdSense #8: the /images/<group>/ gallery pages (bmw_pages.py; the /images/ hub stays indexed)
     _qg_n = 0
     for _u in THIN:
         if not QM.want(_u): continue

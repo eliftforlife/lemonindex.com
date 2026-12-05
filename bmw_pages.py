@@ -424,19 +424,63 @@ else:
             groups.append((f'years-{_fid}', f'{_nm}, every year', [card(im['src'], im['w'], im['h'], f'{y} {_nm} illustration', f'{y} {_nm}',
                                                                       f'/cars/{_fid}/{y}/' if int(y) in _yp.get(_fid, set()) else f'/cars/{_fid}/', 'Year page' if int(y) in _yp.get(_fid, set()) else 'Year slider',
                                                                       f'<small>{E(im["gen"])}</small>') for y, im in sorted(_ims.items(), key=lambda kv: int(kv[0]))]))
+        # 12-04 AdSense fix #8 (the one page was 2.2 MB of HTML, 4,000+ cards and 160 KB of image markup): /images/ is now a short hub
+        # (what the pictures are, how to credit, one row per group) and each group has its own pages of at most IMG58_PER cards,
+        # /images/<group>/, /images/<group>/2/ ... The many small "<model>, every year" groups share /images/years/. Every card and
+        # every ImageObject still exists, now on the page that shows it. The gallery pages are noindex,follow (pictures and names, little
+        # text: IMG58_THIN -> quality_gate.py); the hub stays indexed. Search (imgpage.js) filters the page you are on.
+        IMG58_PER = 120
+        _yrs = [g for g in groups if g[0].startswith('years-')]
+        _big = [g for g in groups if not g[0].startswith('years-')]
+        _ldmap = {'engines': [img_ld(p.split('bmw-')[1].strip('/').upper(), ph) for p, ph in ours],
+                  'supercar-engines': [dict(img_ld('', ph), name=ph['title'], description=ph['title'] + '. AI-generated illustration, not a photo of a specific engine.') for p, ph in list(globals().get('SCE_IMGS', []))],
+                  'everyday-engines': [dict(img_ld('', ph), name=ph['title'], description=ph['title'] + '. AI-generated illustration, not a photo of a specific engine.') for p, ph in list(globals().get('AIE_IMGS', []))]}
+        _cats = []   # (slug, title, [ (section id, section title, cards) ... ])
+        for gid, t, L in _big: _cats.append((gid, t, [(gid, t, L)]))
+        if _yrs: _cats.append(('years', 'Every model year', _yrs))
+        IMG58_THIN = []
         total = sum(len(g[2]) for g in groups)
-        jump = '<nav class="imgj" aria-label="Image groups">' + ''.join(f'<a href="#g-{gid}">{E(t)} <span>{len(L)}</span></a>' for gid, t, L in groups) + '</nav>'
-        secs = ''.join(f'<section class="yc imgsec" id="g-{gid}"><h2>{E(t)} <span class="h2s">{len(L)} images</span></h2><div class="imggrid ig2" data-cap="12">{"".join(L)}</div></section>' for gid, t, L in groups)
+        _tc = f'Free to use under <a href="{CCBY}" rel="license noopener">CC BY 4.0</a> with credit: <a href="/images/#credit">how to credit</a>.'
+        for slug, t, secs_ in _cats:
+            pages_, cur, n = [], [], 0   # split into pages of at most IMG58_PER cards (a big group is cut; small groups stay whole)
+            for sid, st, L in secs_:
+                for k in range(0, len(L), IMG58_PER):
+                    part = L[k:k + IMG58_PER]
+                    if cur and n + len(part) > IMG58_PER: pages_.append(cur); cur, n = [], 0
+                    cur.append((sid, st, part, len(L))); n += len(part)
+            if cur: pages_.append(cur)
+            cnt = sum(len(L) for _, _, L in secs_)
+            for pi, pg in enumerate(pages_, 1):
+                path = f'/images/{slug}/' + (f'{pi}/' if pi > 1 else '')
+                if len(pages_) > 1:
+                    nav = ('<nav class="pgn58" aria-label="Pages"><style>.pgn58{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:24px 0}'
+                           '.pgn58 a,.pgn58 span{min-width:40px;padding:8px 12px;border-radius:10px;border:1px solid #d2d2d7;text-align:center;text-decoration:none;color:inherit}'
+                           '.pgn58 span{background:#1d1d1f;color:#fff;border-color:#1d1d1f}</style>'
+                           + (f'<a href="/images/{slug}/{(str(pi - 1) + "/") if pi > 2 else ""}" rel="prev">‹ Back</a>' if pi > 1 else '')
+                           + ''.join(f'<span aria-current="page">{q}</span>' if q == pi else f'<a href="/images/{slug}/{(str(q) + "/") if q > 1 else ""}">{q}</a>' for q in range(1, len(pages_) + 1))
+                           + (f'<a href="/images/{slug}/{pi + 1}/" rel="next">Next ›</a>' if pi < len(pages_) else '') + '</nav>')
+                else: nav = ''
+                secs = ''.join(f'<section class="yc imgsec" id="g-{sid}"><h2>{E(st)} <span class="h2s">{tot} images</span></h2><div class="imggrid ig2" data-cap="999">{"".join(part)}</div></section>'
+                               for sid, st, part, tot in pg)
+                lede = (f'{cnt} AI-generated illustrations of {E(t[0].lower() + t[1:])}' + (f', page {pi} of {len(pages_)}' if len(pages_) > 1 else '') + '. Not photos of a specific vehicle. ')
+                body = (f'<div class="advp imgp"><header class="advh1"><p class="ph-e"><a href="/images/">Free images</a></p><h1>{E(t)}: free illustrations.</h1><p class="ans">{lede}{_tc}</p></header>'
+                        f'<input class="cf-q imgq" type="search" placeholder="Find an image on this page, e.g. Civic or N54" aria-label="Find an image on this page">'
+                        f'<p class="cf-none imgnone" hidden>No image on this page matches.</p>{secs}{nav}</div><script src="/assets/imgpage.js?v=2" defer></script>')
+                INFO5_KEEP[path] = 999   # v5 look (cp5_hook.py): every group open under its heading
+                page(path, f'{t}: Free Illustrations' + (f' (Page {pi})' if pi > 1 else '') + ' | Lemon Index', f'{cnt} free AI-generated illustrations of {t.lower()}, CC BY 4.0 with credit to The Lemon Index.',
+                     body, ld=(_ldmap.get(slug) or []) if pi == 1 else [])
+                BMW_URLS.append(path); IMG58_THIN.append(path)
+        _rows = ''.join(f'<div class="cpl">{V5_GO("engine" if "engine" in slug else "car", f"{E(t)} · {sum(len(L) for _, _, L in secs_)}", f"/images/{slug}/")}</div>' for slug, t, secs_ in _cats)
         lede = (f'{total} illustrations we made for the Lemon Index: cars, engines (BMW and supercar), motorcycles, supercars and planes. Free to use anywhere, including commercially, under CC BY 4.0. '
                 'They are AI-generated, not photos of a specific vehicle.')
         body = (f'<div class="advp imgp"><header class="advh1"><p class="ph-e"><a href="/data/">Free data</a></p><h1>Free car and engine illustrations.</h1><p class="ans">{E(lede)}</p></header>'
-                f'<section class="yc imgcr"><h2>How to credit</h2><p>Put this line next to the image: <code>Image: The Lemon Index (lemonindex.com), CC BY 4.0</code>, '
+                f'<section class="yc imgcr" id="credit"><h2>How to credit</h2><p>Put this line next to the image: <code>Image: The Lemon Index (lemonindex.com), CC BY 4.0</code>, '
                 f'and link "CC BY 4.0" to <a href="{CCBY}" rel="noopener license" style="overflow-wrap:anywhere">{CCBY}</a>. If you change the image, say so.</p></section>'
-                f'{jump}<input class="cf-q imgq" type="search" placeholder="Find an image, e.g. Civic or N54" aria-label="Find an image">'
-                f'<p class="cf-none imgnone" hidden>No image matches.</p>{secs}' + (f'<section class="yc imgsec">{TAB.images_cards()}</section>' if TAB.images_cards() else '') +
-                '<p class="yc-cap">Engine photos on our engine pages that come from Wikimedia Commons are not ours: they keep their authors&#39; own licenses, linked under each photo.</p></div>'
-                '<script src="/assets/imgpage.js?v=2" defer></script>')
-        page('/images/', 'Free Car & Engine Illustrations (CC BY 4.0) | Lemon Index', lede, body, ld=[img_ld(p.split('bmw-')[1].strip('/').upper(), ph) for p, ph in ours] + [dict(img_ld('', ph), name=ph['title'], description=ph['title'] + '. AI-generated illustration, not a photo of a specific engine.') for p, ph in list(globals().get('SCE_IMGS', [])) + list(globals().get('AIE_IMGS', []))])
+                f'<section class="yc imgidx"><h2>Browse the illustrations</h2><nav class="cpl-grp cpl-ins" aria-label="Image groups">{_rows}</nav></section>'
+                + (f'<section class="yc imgsec">{TAB.images_cards()}</section>' if TAB.images_cards() else '') +
+                '<p class="yc-cap">Engine photos on our engine pages that come from Wikimedia Commons are not ours: they keep their authors&#39; own licenses, linked under each photo.</p></div>')
+        INFO5_KEEP['/images/'] = 9
+        page('/images/', 'Free Car & Engine Illustrations (CC BY 4.0) | Lemon Index', lede, body)
         BMW_URLS.append('/images/')
     # ---- image sitemap (listed in robots.txt by build.py)
     _PFS = [c for c in (json.load(open('data/perf_cars.json', encoding='utf-8')) if os.path.exists('data/perf_cars.json') else []) if isinstance(c, dict) and c.get('img')]   # 11-11: the coming-soon performance cards on /cars/

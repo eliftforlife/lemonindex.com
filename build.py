@@ -710,6 +710,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
     doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
     if 'SUB_LINKS' in globals(): doc = SUB_LINKS(path, doc)   # 12-03 audit step 4: no link to a redirected card page (sub_pages.py), straight to its card on the parent
+    if 'TRUST_HOOK' in globals(): doc = TRUST_HOOK(path, doc)   # 12-04 AdSense #5: 'By Elijah Westbrook · Data updated <date> · Sources' under the headline + shorter boilerplate (trust58.py), after the date hash
     doc = PS.img_hook(path, doc)   # 12-04 speed: card + thumbnail pictures get small copies (srcset), hub pages load their first row right away
     doc = _MINV.sub(r'\1?v=\2m', doc)   # 12-04 speed: the shipped css/js are minified (PS.minify_assets), so every top-level asset gets a new ?v=
     LG[path] = (set(_LGHREF.findall(doc)), bool(_LGNOIX.search(doc)), url)   # 11-12 link graph (linkgraph.py, end of build)
@@ -721,6 +722,8 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
             if _try == 5: raise
             import time; time.sleep(.5)
     LG[path] += (os.path.getmtime(f),)   # linkgraph re-reads only pages something rewrote after this
+
+exec(open('trust58.py', encoding='utf-8').read())   # 12-04 AdSense #5: byline/date/sources line on data pages + shorter repeated boilerplate (TRUST_HOOK in page()), METHOD58
 
 def bars(rows, mx, cls=''):
     tip = lambda n, v: f'{n}: Lemon Index {v}, {plain(v)}.'
@@ -926,7 +929,7 @@ HOME_PAGE = dict(title="Lemon Index (LemonIndex): Look Up Any Car's Problems by 
 
 # ---- study
 page(STUDY, 'The Most Reliable Cars, According to 1.6 Million Owner Complaints', 'The most and least reliable cars and brands in the U.S., ranked by NHTSA owner complaints per 100,000 sold. Toyota 4Runner 26, Lexus 30, Tesla 322 (est.).', f'''
-<article class="study"><p class="kicker">Study #1 · {TODAY}</p><h1>The Most Reliable Cars, According to 1.6 Million Owner Complaints</h1>
+<article class="study"><p class="kicker">Study #1 · %%PD_DATE%%</p><h1>The Most Reliable Cars, According to 1.6 Million Owner Complaints</h1>
 <p class="lede">The Toyota 4Runner drew about a quarter of the complaints of the average car. The Tesla Model S drew more than four times as many. Here's every number.</p><p>{share_btn("The most reliable cars, ranked by 1.6 million owner complaints. The 4Runner drew a quarter of the average car's:")}</p>
 <div class="stats"><div><b>1,607,537</b><span>complaints in NHTSA's file since 1995</span></div><div><b>{COUNTED:,}</b><span>counted: filed within 3 years of a 2010-2022 model year</span></div><div><b>{len(CARS)}</b><span>models ranked</span></div><div><b>22</b><span>brands</span></div><div><b>2010-2022</b><span>model years</span></div></div>
 <p class="sub">How to read it: the Lemon Index compares a car's owner complaints per car sold with the average car of the same model years. <b>100 is average.</b> 26 means about a quarter of the average car's complaints; 430 means 4.3 times as many.</p>
@@ -986,7 +989,7 @@ page('/method/', 'Method: How We Score Car Reliability | The Lemon Index', 'How 
 <li><b>Fuel economy:</b> EPA combined mpg and yearly fuel cost from fueleconomy.gov, across the versions sold that year.</li>
 <li><b>When problems show up:</b> the odometer reading owners gave in their complaints. Unlike the score, this uses every complaint for the model year, because high-mileage failures come years later. Readings of 0 or over 400,000 miles are left out.</li>
 <li><b>How serious:</b> complaints in which the owner reported a crash, a fire, an injury, a death or a tow. Owners report these; NHTSA doesn&#39;t confirm the cause.</li></ul></details>
-<h2>What people ask</h2>''' + qa_fold('''<h3>Is it per car sold?</h3><p>Yes. Every score divides a car&#39;s complaints by how many were sold in the U.S. So Ford outselling Chevy doesn&#39;t make Ford look worse; a car only scores badly if it drew more complaints for each car on the road.</p><h3>Isn&#39;t it just owners who skip maintenance?</h3><p>We only count complaints filed in a car&#39;s first 3 years, when it&#39;s nearly new and usually still under the factory warranty. That points at problems the car left the factory with, not a 15-year-old car that missed its oil changes.</p><h3>Does it tell me how long a car will last?</h3><p>No. It measures early complaints, not lifespan. A truck can draw a lot of complaints in its first years and still run past 300,000 miles. Use it to see which years had problems, then check the car&#39;s own history.</p><h3>Why so few complaints for a problem everyone knows about?</h3><p>Most owners never file with the government; they just go to a mechanic. So the counts are a small slice of real failures. That&#39;s fine for comparing cars, because every car is measured the same way, but don&#39;t read a count as the number of cars that broke.</p><h3>Can you split it by engine or trim?</h3><p>The government files list make, model and year, not the engine. Where the model name gives the engine away (BMW files the 328i and 335i separately, for example), we can split by it. Otherwise a score covers every engine sold that year.</p>''') + '''<h2>Using the data</h2><p>Free to cite with a link to lemonindex.com (CC BY 4.0). <a href="/data/">Download it</a>.</p></article></div>''',
+''' + METHOD58 + '''<h2>What people ask</h2>''' + qa_fold('''<h3>Is it per car sold?</h3><p>Yes. Every score divides a car&#39;s complaints by how many were sold in the U.S. So Ford outselling Chevy doesn&#39;t make Ford look worse; a car only scores badly if it drew more complaints for each car on the road.</p><h3>Isn&#39;t it just owners who skip maintenance?</h3><p>We only count complaints filed in a car&#39;s first 3 years, when it&#39;s nearly new and usually still under the factory warranty. That points at problems the car left the factory with, not a 15-year-old car that missed its oil changes.</p><h3>Does it tell me how long a car will last?</h3><p>No. It measures early complaints, not lifespan. A truck can draw a lot of complaints in its first years and still run past 300,000 miles. Use it to see which years had problems, then check the car&#39;s own history.</p><h3>Why so few complaints for a problem everyone knows about?</h3><p>Most owners never file with the government; they just go to a mechanic. So the counts are a small slice of real failures. That&#39;s fine for comparing cars, because every car is measured the same way, but don&#39;t read a count as the number of cars that broke.</p><h3>Can you split it by engine or trim?</h3><p>The government files list make, model and year, not the engine. Where the model name gives the engine away (BMW files the 328i and 335i separately, for example), we can split by it. Otherwise a score covers every engine sold that year.</p>''') + '''<h2>Using the data</h2><p>Free to cite with a link to lemonindex.com (CC BY 4.0). <a href="/data/">Download it</a>.</p></article></div>''',
      ld=[{"@context": "https://schema.org", "@type": "WebPage", "name": "How We Score Car Reliability", "url": BASE + '/method/', "about": "Car reliability measured as NHTSA owner complaints per 100,000 U.S. sales"}, faq_ld([(q, '', a) for q, a in METHOD_QA])])
 
 # ---- model-year lookup (10-29, Elijah: "a per year / model lookup so people can look at their car's exact issues").
@@ -2455,7 +2458,7 @@ page('/data/', 'Free Car Reliability Data (CSV, CC BY 4.0) | Lemon Index',
 <a class="dl" href="/data/transmission-complaints-by-year.csv" download><b>Transmission complaints by model year</b><span>{DL2[0]:,} model years · CSV · {_kb(DL2[1])}</span></a>
 {''.join(f'<a class="dl" href="{u}" download><b>{E(t)}</b><span>{n:,} rows · CSV · {_kb(b)}</span></a>' for u, t, n, b, _, _ in DLX)}</div>
 <p class="note">Line 2 of each file says exactly what its counts cover, so totals from different files aren&#39;t mixed up. The worst model years are also a page: <a href="/rankings/worst-years/">the worst car model years, 2015–2025</a>.</p>
-<p class="note">Updated {TODAY}. Line 1 of each file is the credit line, starting with #. In a spreadsheet just delete that row; in code, skip comment lines (pandas: <code>comment=&#39;#&#39;</code>).</p>
+<p class="note">Updated %%PD_DATE%%. Line 1 of each file is the credit line, starting with #. In a spreadsheet just delete that row; in code, skip comment lines (pandas: <code>comment=&#39;#&#39;</code>).</p>
 <details class="yd"><summary>What&#39;s in the files</summary><h3>Lemon Index by model year</h3>{_tbl(_cols1)}<h3>Transmission complaints by model year</h3>{_tbl(_cols2)}{''.join(f'<h3>{E(t)}</h3><p>{E(d)}</p>' + _tbl([(a, html.unescape(b)) for a, b in c]) for _, t, _, _, c, d in DLX)}</details>
 {totals_html()}
 {embed_block(EMB, list(EMB), 'Charts to embed or download')}
@@ -2719,11 +2722,11 @@ UXC = 'compare'; exec(open('ux_c.py', encoding='utf-8').read())   # 11-12 UX tes
 # 10-31: policy pages Stripe checks before it activates payments (and that a paid report needs anyway).
 LEGAL_NAME, ADDRESS, CONTACT = 'Westbrook Software LLC', '4539 N 22nd St Ste R, Phoenix, AZ 85016', 'hello@lemonindex.com'   # 11-18: the site's own domain (was hello@elijahwestbrook.com)
 def legal(path, title, body, seo_title, desc):
-    page(path, seo_title, desc, f'<article class="study"><p class="kicker">Updated {TODAY}</p><h1>{title}</h1>{body}</article>')
+    page(path, seo_title, desc, f'<article class="study"><p class="kicker">Updated %%PD_DATE%%</p><h1>{title}</h1>{body}</article>')   # 12-04 AdSense #5: the page's own change date, not the build date
 # 11-19 v5 (polish list A9): centered hero, the email as a big button, where-to-go rows; same words
 page('/contact/', 'Contact the Lemon Index: Data Questions and Corrections',
      'Email the Lemon Index about our car reliability data, a correction, a car you want us to cover or a donation. We usually answer within 2 business days.',
-     '<div class="pg v5 ct5">' + V5_HERO(f'Updated {TODAY}', 'Contact.', f'Questions about the data, a correction, a car you want covered or a donation: email <a href="mailto:{CONTACT}">{CONTACT}</a>. We usually answer within 2 business days.',
+     '<div class="pg v5 ct5">' + V5_HERO('Updated %%PD_DATE%%', 'Contact.', f'Questions about the data, a correction, a car you want covered or a donation: email <a href="mailto:{CONTACT}">{CONTACT}</a>. We usually answer within 2 business days.',
      extra=f'<p class="ct5-b"><a class="btn" href="mailto:{CONTACT}">Email us</a></p>')
      + '<div class="cpl v5-pl">' + V5_GO('data', 'Free data and downloads', '/data/') + V5_GO('share', 'Press and citations', '/press/') + V5_GO('info', 'How the index works', '/method/') + '</div>'
      + f'<p class="v5-fn ct5-a">The Lemon Index is operated by {LEGAL_NAME}, {ADDRESS}.</p></div>')
@@ -2847,7 +2850,20 @@ def _sm_real(u):
     except OSError: return False
     return 'http-equiv="refresh"' not in h and not re.search(r'<meta name="robots" content="[^"]*noindex', h)
 _sm_in = list(dict.fromkeys(urls)); urls = [u for u in _sm_in if _sm_real(u)]
+# 12-04 AdSense #8: indexable pages no URL list named (e.g. /support/) go in too: a built index.html with no redirect, no noindex and a
+# canonical to itself. /es/ (the Spanish pages, their own sitemap when they launch) and /embed/ never.
+import redir58 as RD58
+_sm_stubs, _sm_all = RD58.rd58_scan(OUT); _sm_have = set(urls)
+def _sm_self(u):
+    try: h = open(f'{OUT}{u}index.html', encoding='utf-8', errors='replace').read(12000)
+    except OSError: return False
+    c = re.search(r'<link\b[^>]*rel="canonical"[^>]*>', h)
+    return bool(c) and f'href="{BASE}{u}"' in c.group(0)
+_sm_add = sorted(u for u in _sm_all if u.endswith('/') and u not in _sm_have and not u.startswith(('/es/', '/embed/')) and _sm_real(u) and _sm_self(u))
+urls += _sm_add
+print(f'sitemap: {len(_sm_add)} indexable pages added that no URL list named:', _sm_add[:10])
 print(f'sitemap check: {len(_sm_in) - len(urls)} URLs dropped (missing, redirect stub or noindex):', [u for u in _sm_in if u not in set(urls)][:10])
+RD58.RD58_WRITE(OUT)   # 12-04 AdSense #8: every meta-refresh stub answers with a real 301 (docs/_redirects; /compare/ ones by the Worker): redir58.py
 open(f'{OUT}/sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{PD.get(u, {}).get("d", TODAY)}</lastmod></url>' for u in urls) + '</urlset>')
 open(f'{OUT}/ads.txt', 'w').write(f'google.com, {ADS.replace("ca-", "")}, DIRECT, f08c47fec0942fa0\n')
 open(f'{OUT}/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\nUser-agent: Googlebot-Image\nAllow: /\n\n# bulk dataset scrapers: the data is free at /data/ with credit instead\nUser-agent: CCBot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: Omgilibot\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/image-sitemap.xml\n')
