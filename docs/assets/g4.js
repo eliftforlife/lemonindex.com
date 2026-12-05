@@ -1,4 +1,5 @@
 (function () {
+var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };
 function track(name, p) { try { if (window.gtag) window.gtag('event', name, p); } catch (e) {} }
 function pick(scope, t) {
 var pre = t.replace(/-[^-]+$/, '-');
@@ -12,13 +13,13 @@ var v = e.target.closest('.g4-vid');
 if (v && v.dataset.yt && !v.querySelector('iframe')) {
 var f = document.createElement('iframe');
 f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.dataset.yt) + '?autoplay=1&rel=0';
-f.title = v.getAttribute('aria-label') || 'How-to video';
+f.title = v.getAttribute('aria-label') || T('How-to video');
 f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
 v.appendChild(f); track('g4_video', { id: v.dataset.yt }); return;
 }
 var c = e.target.closest('.g4-copy');
 if (c) {
-var done = function () { var o = c.textContent; c.textContent = 'Copied'; setTimeout(function () { c.textContent = o; }, 1600); };
+var done = function () { var o = c.textContent; c.textContent = T('Copied'); setTimeout(function () { c.textContent = o; }, 1600); };
 try { navigator.clipboard.writeText(c.dataset.copy).then(done, function () {}); } catch (err) {}
 track('g4_copy', {}); return;
 }

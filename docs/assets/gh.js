@@ -1,4 +1,5 @@
 (() => {
+const T = (s, a) => { const L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, (_, i) => a[i]) : r; };
 const h = document.querySelector('.gh'); if (!h) return;
 const btns = h.querySelectorAll('.gh-menu, .gh-more'), bar = h.querySelector('.gh-progress i'), reading = document.body.classList.contains('reading');
 const phone = matchMedia('(max-width: 767px)');
@@ -8,7 +9,7 @@ const set = open => {
 h.style.setProperty('--gh-b', Math.max(0, h.getBoundingClientRect().bottom) + 'px');
 h.classList.toggle('open', open); h.classList.remove('tuck');
 btns.forEach(b => b.setAttribute('aria-expanded', String(open)));
-if (menu) menu.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+if (menu) menu.setAttribute('aria-label', open ? T('Close menu') : T('Menu'));
 document.documentElement.classList.toggle('gh-lock', open && phone.matches);
 };
 btns.forEach(b => b.addEventListener('click', e => { e.stopPropagation(); set(!h.classList.contains('open')); }));

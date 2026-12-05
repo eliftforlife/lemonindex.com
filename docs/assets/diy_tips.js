@@ -1,8 +1,9 @@
 (() => {
+const T = (s, a) => { const L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, (_, i) => a[i]) : r; };
 const W = 'https://lemon-survey.elift08.workers.dev';
-const ERR = { taps: 'Tap an answer for all three questions.', length: 'Tips need at least 10 characters (280 max).', job: 'You already shared a tip on this job. Thanks!',
-day: 'That’s 10 tips today. Come back tomorrow.', limit: 'Too many tries. Wait a minute and try again.', busy: 'Lots of tips today. Try again tomorrow.',
-vpn: 'Tips can’t be sent from a VPN or data-center network.', human: 'The human check didn’t go through. Try again.' };
+const ERR = { taps: T('Tap an answer for all three questions.'), length: T('Tips need at least 10 characters (280 max).'), job: T('You already shared a tip on this job. Thanks!'),
+day: T('That’s 10 tips today. Come back tomorrow.'), limit: T('Too many tries. Wait a minute and try again.'), busy: T('Lots of tips today. Try again tomorrow.'),
+vpn: T('Tips can’t be sent from a VPN or data-center network.'), human: T('The human check didn’t go through. Try again.') };
 const track = (n, p) => { try { if (window.gtag) window.gtag('event', n, p); } catch (e) {} };
 const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
 let tsReady = null;
@@ -38,24 +39,24 @@ const text = form.elements.text.value.replace(/\s+/g, ' ').trim();
 msg.hidden = true;
 if (!v('diff') || !v('mins') || !v('again')) return say(ERR.taps);
 if (text && text.length < 10) return say(ERR.length);
-btn.disabled = true; btn.textContent = 'Checking…';
+btn.disabled = true; btn.textContent = T('Checking…');
 try {
 const t = await token(box, form);
 const body = { fid: box.dataset.fid, gen: box.dataset.gen, job: box.dataset.job, year: +box.dataset.y || null, diff: +v('diff'), mins: v('mins'), again: v('again'), text, hp: form.elements.website.value, t };
 const r = await fetch(`${W}/diy`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
 const j = await r.json().catch(() => ({}));
-if (j.error || !j.ok) say(ERR[j.error] || 'Couldn’t send it. Try again in a minute.');
-else if (j.status === 'rejected') say(j.reason || 'It didn’t pass the check.');
+if (j.error || !j.ok) say(ERR[j.error] || T('Couldn’t send it. Try again in a minute.'));
+else if (j.status === 'rejected') say(j.reason || T('It didn’t pass the check.'));
 else {
 setOpen(box, false); form.reset(); box.querySelector('.dt-open').hidden = true; track('diy_tip_sent', { job: box.dataset.job, status: j.status });
-say(j.status === 'pending' ? 'Thanks! Your tip shows after a quick check.' : j.tip ? 'Thanks! Your tip is up.' : 'Thanks! Your answers are counted.', true);
+say(j.status === 'pending' ? T('Thanks! Your tip shows after a quick check.') : j.tip ? T('Thanks! Your tip is up.') : T('Thanks! Your answers are counted.'), true);
 if (j.tip) {
 let list = box.querySelector('.dt-tips');
-if (!list) { list = el('div', 'dt-tips'); box.insertBefore(list, box.querySelector('.dt-open')); box.insertBefore(el('p', 'dt-lab', 'Owner tips, not instructions'), list); }
+if (!list) { list = el('div', 'dt-tips'); box.insertBefore(list, box.querySelector('.dt-open')); box.insertBefore(el('p', 'dt-lab', T('Owner tips, not instructions')), list); }
 const tp = el('button', 'dt-tip dt-new'); tp.type = 'button'; tp.setAttribute('aria-expanded', 'true'); tp.append(el('span', '', j.tip.text)); list.prepend(tp);
 }
 }
-} catch (err) { say('Couldn’t send it. Check your connection and try again.'); }
-btn.disabled = false; btn.textContent = 'Share';
+} catch (err) { say(T('Couldn’t send it. Check your connection and try again.')); }
+btn.disabled = false; btn.textContent = T('Share');
 });
 })();

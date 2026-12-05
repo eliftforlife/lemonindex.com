@@ -15,6 +15,8 @@
 //      up to 4), and (11-15) "Get recall emails for these cars": the recall-alert signup (assets/ralert.js) for up to 5 of them at once
 (() => {
   if (window.LSAVE) return;
+  const T = (s, a) => { const L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, (_, i) => a[i]) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
+  const ES = document.documentElement.lang === 'es';
   const K = 'li-saved', MAX = 24, CMP = 4;
   const ok = (() => { try { localStorage.setItem('li-t', '1'); localStorage.removeItem('li-t'); return true; } catch (e) { return false; } })();
   const read = () => { if (!ok) return []; try { const a = JSON.parse(localStorage.getItem(K) || '[]'); return Array.isArray(a) ? a.filter(x => x && typeof x.id === 'string' && x.id) : []; } catch (e) { return []; } };
@@ -24,7 +26,7 @@
   const has = (id, y) => read().some(x => same(x, id, y));
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const HEART = '<svg class="lsv-h" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.9 3.6 4.5 7 4.5c2 0 3.7 1.1 5 3 1.3-1.9 3-3 5-3 3.4 0 5.3 3.4 4.2 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>';
-  const label = (n, y) => (y ? `${y} ` : '') + n;
+  const label = (n, y) => ES ? n + (y ? ` ${y}` : '') : (y ? `${y} ` : '') + n;   // Spanish pages name a car 'Honda Accord 2013'
   // 11-15: the pages with no vr file (saved_page.py SVX_WRITE), keyed by address; one small cached file
   let sxP = null;
   const SX = () => sxP || (sxP = fetch('/assets/saved-x.json?v=1').then(r => (r.ok ? r.json() : null)).then(j => (j && j.p) || {}).catch(() => ({})));
@@ -57,6 +59,17 @@
       const h = document.querySelector('h1'), n = h && (h.textContent.match(/^\d{4}\s+(.+?)\.\s*Advanced/) || [])[1];
       if (n) return { id: a[1], y: a[2], n, img: '' };
     }
+    // 12-04 Spanish pages (/es/cars/<id>/ and /es/cars/<id>/<year>/): i18n.py leaves out the English JSON-LD and the address starts with /es/,
+    // so the heart never showed. Same car, read from the address, the heading ("Honda Accord 2013") and og:image. Saves the same entry as the English page.
+    if (ES) {
+      const m = p.match(/^\/es\/cars\/(.+?)\/(?:(\d{4})\/)?$/), h = heroH1();
+      if (m && h && h.dataset.lsvShare) {
+        const n = ((h.querySelector('.yct-big') || h).textContent || '').replace(/\s+/g, ' ').replace(/(^|\s)\d{4}(?=\s|$)/, ' ').replace(/\s+/g, ' ').trim();
+        let img = ''; const og = document.querySelector('meta[property="og:image"]');
+        try { if (og && og.content) { const iu = new URL(og.content, location.origin); if (/^\/assets\/ai-(cars|models)\//.test(iu.pathname) && (iu.origin === location.origin || /(^|\.)lemonindex\.com$/.test(iu.hostname))) img = iu.pathname + iu.search; } } catch (e) { }
+        if (n) return { id: m[1], y: m[2] || null, n, img };
+      }
+    }
     return null;
   }
   // 11-15: performance (/cars/camaro-ss/), JDM, supercar, complaints-only, EV (/electric/<id>/) and motorcycle pages
@@ -77,7 +90,7 @@
     const b = document.createElement('button'); b.type = 'button';
     b.dataset.lsvId = c.id; if (c.y) b.dataset.lsvY = c.y; b.dataset.lsvN = c.n; if (c.img) b.dataset.lsvImg = c.img;
     if (c.u) { b.dataset.lsvU = c.u; b.dataset.lsvK = c.k || ''; b.dataset.lsvC = c.c || ''; }
-    b.className = 'lsv-ic lsv-b'; b.title = 'Save'; b.innerHTML = HEART.replace('width="18" height="18"', 'width="22" height="22"');
+    b.className = 'lsv-ic lsv-b'; b.title = T('Save'); b.innerHTML = HEART.replace('width="18" height="18"', 'width="22" height="22"');
     return b;
   }
   const heroH1 = () => { const h = document.querySelector('main .tb-hero, main .ph'); return (h && h.querySelector('h1')) || document.querySelector('main h1'); };
@@ -86,9 +99,9 @@
     if (!c && !h1.dataset.lsvShare) return;   // nothing to save and no Share was moved here: leave the page alone
     const box = document.createElement('span'); box.className = 'lsv-ta';
     if (c) box.appendChild(mkBtn(c));
-    const s = document.createElement('button'); s.type = 'button'; s.className = 'lsv-ic lsv-sh'; s.title = 'Share'; s.setAttribute('aria-label', 'Share this page');
+    const s = document.createElement('button'); s.type = 'button'; s.className = 'lsv-ic lsv-sh'; s.title = T('Share'); s.setAttribute('aria-label', T('Share this page'));
     const nm = c ? label(c.n, c.y) : h1.textContent.replace(/\s+/g, ' ').trim().replace(/[.:]$/, '');
-    s.dataset.share = h1.dataset.lsvShare || `${nm}: owner complaints, recalls and problems. Free report:`;
+    s.dataset.share = h1.dataset.lsvShare || T('{0}: owner complaints, recalls and problems. Free report:', [nm]);
     s.innerHTML = SHARE; box.appendChild(s);
     if (!h1.hasAttribute('aria-label')) h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim());   // the heading's name stays the title, not the buttons
     (h1.querySelector('.yct-big') || h1).appendChild(box);
@@ -100,8 +113,8 @@
     (root || document).querySelectorAll('[data-lsv-id]').forEach(b => {
       const on = L.some(x => same(x, b.dataset.lsvId, b.dataset.lsvY)), nm = label(b.dataset.lsvN || '', b.dataset.lsvY);
       b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('on', on);
-      b.setAttribute('aria-label', on ? `Saved to My cars: ${nm}. Tap to remove` : `Save the ${nm} to My cars`);
-      const l = b.querySelector('.tb-ic-l, .lsv-l'); if (l) l.textContent = on ? 'Saved' : 'Save';
+      b.setAttribute('aria-label', on ? T('Saved to My cars: {0}. Tap to remove', [nm]) : T('Save the {0} to My cars', [nm]));
+      const l = b.querySelector('.tb-ic-l, .lsv-l'); if (l) l.textContent = on ? T('Saved') : T('Save');
     });
     badge(L.length);
   }
@@ -113,13 +126,13 @@
     document.querySelectorAll('.gh .gh-more, .gh .gh-menu').forEach(b => {
       b.classList.toggle('lsv-dot', !!n);
       if (b.dataset.lsvL === undefined) b.dataset.lsvL = b.getAttribute('aria-label') || '';
-      if (n) { b.dataset.lsv = t; if (b.dataset.lsvL) b.setAttribute('aria-label', `${b.dataset.lsvL} (${n} saved car${n === 1 ? '' : 's'})`); }
+      if (n) { b.dataset.lsv = t; if (b.dataset.lsvL) b.setAttribute('aria-label', `${b.dataset.lsvL} (${n} ${n === 1 ? T('saved car') : T('saved cars')})`); }
       else { delete b.dataset.lsv; if (b.dataset.lsvL) b.setAttribute('aria-label', b.dataset.lsvL); }
     });
     const g = document.querySelector('.gh-sheet .gh-g0'); if (!g) return;
     if (!n) { if (sl) sl.hidden = true; return; }
     if (!sl) { sl = document.createElement('a'); sl.className = 'gh-i0 lsv-sl'; sl.href = '/saved/'; g.after(sl); }
-    sl.hidden = false; sl.innerHTML = `${HEART}<span>My cars</span><b>${t}</b>`;
+    sl.hidden = false; sl.innerHTML = `${HEART}<span>${T('My cars')}</span><b>${t}</b>`;
     if (location.pathname === '/saved/') sl.setAttribute('aria-current', 'page');
   }
 
@@ -135,10 +148,10 @@
     e.preventDefault();
     const c = { id: b.dataset.lsvId, y: b.dataset.lsvY || null, n: b.dataset.lsvN || b.dataset.lsvId, img: b.dataset.lsvImg || '', u: b.dataset.lsvU || '', k: b.dataset.lsvK || '', c: b.dataset.lsvC || '' };
     const r = toggle(c);
-    if (r === true) toast(`Saved the ${esc(label(c.n, c.y))}. <a href="/saved/">See My cars</a>`);
-    else if (r === false) toast(`Removed the ${esc(label(c.n, c.y))} from My cars.`);
-    else if (r === 'full') toast(`My cars holds up to ${MAX}. <a href="/saved/">Remove one first</a>`);
-    else toast('This browser is blocking site storage, so cars can&#39;t be saved here.');
+    if (r === true) toast(T('Saved the {0}. <a href="/saved/">See My cars</a>', [esc(label(c.n, c.y))]));
+    else if (r === false) toast(T('Removed the {0} from My cars.', [esc(label(c.n, c.y))]));
+    else if (r === 'full') toast(T('My cars holds up to {0}. <a href="/saved/">Remove one first</a>', [MAX]));
+    else toast(T('This browser is blocking site storage, so cars can&#39;t be saved here.'));
     sync(); if (view) view();
   });
   window.addEventListener('storage', e => { if (e.key === K) { sync(); if (view) view(); } });

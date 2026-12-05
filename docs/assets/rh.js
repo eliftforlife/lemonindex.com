@@ -1,4 +1,5 @@
 (function () {
+var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };
 if (window.__lemonRh) return; window.__lemonRh = 1;
 function money(v) { v = Math.max(0, v); v = v < 1000 ? Math.round(v / 10) * 10 : Math.round(v / 50) * 50; return '$' + v.toLocaleString('en-US'); }
 function groups() {
@@ -9,7 +10,7 @@ var n = (e.textContent.match(/[\d,]+/g) || []).map(function (s) { return +s.repl
 if (n.length) { lo = Math.min(lo, n[0]); hi = Math.max(hi, n[n.length - 1]); }
 });
 var em = g.querySelector('.rh-gr'); if (!em || !hi) return;
-em.textContent = lo > 0 && hi > lo * 10 ? 'from ' + money(lo) : money(lo) + '–' + money(hi);
+em.textContent = lo > 0 && hi > lo * 10 ? T('from {0}', [money(lo)]) : money(lo) + '–' + money(hi);
 });
 }
 function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
