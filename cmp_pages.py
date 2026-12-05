@@ -446,7 +446,17 @@ def cmp_page(a, b):
         who_ = f'<div class="m7-list">{wins}</div><p class="m7-cap">Each part of the Lemon Score, out of 100. Higher is better.</p>'
     else:
         who_ = li_duo + why + other
-    who_sec = (f'<section class="m7-sec" id="h2h"><div class="m7-h"><h2>Who wins what</h2>{cb_info(src_, "Where this data comes from")}</div>{who_}</section>')
+    # 12-05 (Elijah approved the mock): the (i) next to "Who wins what" is a short list, not paragraphs. 2023 is hardcoded like the text it replaces.
+    how_ = ('<b class="m7-hw" style="display:block;font-size:16px;margin:0 0 6px;color:var(--ink)">How we compare</b><ul class="m7-hl2" style="margin:0 0 8px;padding-left:18px">'
+            + ('<li><b>Winner:</b> the higher Lemon Score. Within 2 points is too close to call.</li>' if use_ls else '')
+            + '<li><b>Complaint Score:</b> owner complaints in the first 3 years, per car sold. 100 = average, lower is better.</li>'
+            '<li>Counts complaints, not crash safety.</li>'
+            '<li>2023 and newer are partial (under 3 years of complaints).</li>'
+            '<li><b>Recalls:</b> NHTSA campaigns, counted once each.</li>'
+            '<li><b>Fuel:</b> EPA cost per month (15,000 miles a year).</li>'
+            '<li><b>YouTube:</b> the most-watched owner reviews per generation.</li></ul>'
+            '<a href="/method/">How the Complaint Score works</a>')
+    who_sec = (f'<section class="m7-sec" id="h2h"><div class="m7-h"><h2>Who wins what</h2>{cb_info(how_, "How we compare")}</div>{who_}</section>')
     def hrow(lab, sub, va, vb, w=('', '')):
         return (f'<div class="m7-hr"><b class="m7-hv{w[0]}">{va}</b><span class="m7-hl">{lab}<small>{sub}</small></span><b class="m7-hv m7-r{w[1]}">{vb}</b></div>')
     def g2(x, y, high):

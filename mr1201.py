@@ -430,8 +430,11 @@ def MR_HOOK(path, doc):
     try:
         who = _mr_who(fid, f, c, doc, short)
         if who:
-            i = _mr_start(doc, r'<section\b[^>]*class="mhb"')
-            if i >= 0: doc = doc[:i] + who + doc[i:]
+            i = doc.find('<div class="mh-score">'); j = _mr_close(doc, i) if i >= 0 else -1   # 12-05 (Elijah OK'd mock): right under the score, above the tiles
+            if j > 0: doc = doc[:j] + who + doc[j:]
+            else:
+                i = _mr_start(doc, r'<section\b[^>]*class="mhb"')
+                if i >= 0: doc = doc[:i] + who + doc[i:]
     except Exception as ex: print(f'MR_HOOK {fid} who: {type(ex).__name__}: {ex}')
     if _MR_CSS not in doc: doc = doc.replace('</head>', _MR_CSS + _MR_JS + '</head>', 1)
     return doc
