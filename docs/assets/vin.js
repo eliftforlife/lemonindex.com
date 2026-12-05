@@ -125,7 +125,25 @@
       + (Y && Y.n != null ? `<div><small>Complaints</small><b>${num(Y.n)}</b><span>to NHTSA ${Y.early ? 'so far' : 'in its first 3 years'}${Y.all > Y.n ? ` (${num(Y.all)} in all)` : ''}</span></div>` : `<div><small>Complaints</small><b class="mute">No data yet</b><span>NHTSA</span></div>`)
       + (Y && Y.yt ? `<div><small>YouTube rank</small><b>#${Y.yt[0]}</b><span>of ${Y.yt[1]} ${esc(short)} years in reviews</span></div>` : `<div><small>YouTube rank</small><b class="mute">No data yet</b><span>too few videos to rank</span></div>`)
       + `</div>${risks}<p class="vr-src">From NHTSA owner complaints and recalls, U.S. sales and YouTube reviews for the ${y} model year. It isn&#39;t this car&#39;s history (accidents, owners, title or service). lemonindex.com</p>`
-      + `<div class="vr-act"><button type="button" class="btn vr-share">Share this report</button>${D && Y ? `<button type="button" class="btn btn-ghost lsv-b lsv-bt vr-save" data-lsv-id="${esc(D.id)}" data-lsv-y="${esc(y)}" data-lsv-n="${esc(D.name)}"${VI.has(D.id) ? ` data-lsv-img="/assets/ai-models/${esc(D.id)}.webp?v=1"` : ''}><svg class="lsv-h" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.9 3.6 4.5 7 4.5c2 0 3.7 1.1 5 3 1.3-1.9 3-3 5-3 3.4 0 5.3 3.4 4.2 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg><span class="lsv-l">Save</span></button>` : ''}${yu ? `<a class="btn btn-ghost" href="${esc(yu)}">${Y ? `Full ${y} ${esc(short)} page` : `Every ${esc(short)} year`} →</a>` : ''}<span class="vr-msg" role="status"></span></div></article>`;
+      + `<div class="vr-act">${yu ? `<a class="btn vr-full" href="${esc(yu)}">${Y ? `Full ${y} ${esc(short)} report` : `Every ${esc(short)} year`} <span aria-hidden="true">→</span></a>` : ''}<button type="button" class="btn btn-ghost vr-share">Share this report</button>${D && Y ? `<button type="button" class="btn btn-ghost lsv-b lsv-bt vr-save" data-lsv-id="${esc(D.id)}" data-lsv-y="${esc(y)}" data-lsv-n="${esc(D.name)}"${VI.has(D.id) ? ` data-lsv-img="/assets/ai-models/${esc(D.id)}.webp?v=1"` : ''}><svg class="lsv-h" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.9 3.6 4.5 7 4.5c2 0 3.7 1.1 5 3 1.3-1.9 3-3 5-3 3.4 0 5.3 3.4 4.2 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg><span class="lsv-l">Save</span></button>` : ''}<span class="vr-msg" role="status"></span></div></article>`;
+  };
+  // 12-05 (GA4: /vin/ = the site's highest exit rate, 47%; the result ended on the recall list with no next step): one list of next steps,
+  // full-width rows, the end of the result. Only links to pages that exist: the year page (and its #parts / #similar cards), the car value
+  // page when assets/carvalue.json has that model year (#cvy), else every year of the model, else every car.
+  const CVY = (() => { const e = document.getElementById('cvy'); try { return JSON.parse(e ? e.textContent : '{}'); } catch (x) { return {}; } })();
+  const nextList = (Y, D, y, short, hit) => {
+    const row = (href, b, sm) => `<a class="vr-nr" href="${esc(href)}"><span><b>${b}</b>${sm ? `<small>${sm}</small>` : ''}</span><i aria-hidden="true">›</i></a>`;
+    let rows = '';
+    if (Y && D) {
+      const yu = `${D.url}${y}/`;
+      rows = row(yu, `The full ${y} ${esc(short)} report`, 'Problems, repair costs and questions to ask the seller')
+        + ((CVY[D.id] || []).includes(+y) ? row(`/car-value/?m=${D.id}&y=${y}`, 'What it&#39;s worth', 'A free estimate for its miles') : '')
+        + row(`${yu}#parts`, 'Parts for it', 'Its top problems and common parts, with do-it-yourself guides')
+        + row(`${yu}#similar`, 'Similar cars, same year', 'Compare before you buy');
+    } else if (D) rows = row(D.url, `Every ${esc(short)} year`, 'Scores, problems and the years to avoid');
+    else if (hit) rows = row(`/cars/${hit.id}/`, `Every ${esc(hit.n)} year`, 'Scores, problems and the years to avoid');
+    else rows = row('/cars/', 'Look up another car', 'Scores, problems and recalls for every model');
+    return `<section class="vr-sec vr-next"><h2>What next?</h2><nav class="vr-nl" aria-label="Next steps">${rows}</nav></section>`;
   };
   // share: the phone's share sheet (Web Share API), else copy the link, else show it selected. The VIN rides in the hash, never the query string.
   async function share(btn, vin, text) {
@@ -180,7 +198,8 @@
       + `<section class="vr-sec"><h2>The car</h2><div class="vin-card"><dl>${dl}</dl>${hit && !D ? `<a class="btn" href="/cars/${hit.id}/">See every ${esc(hit.n)} year →</a>` : hit ? '' : '<p class="note">We don&#39;t cover this model yet, so there&#39;s no model-year score. Its recalls are below.</p>'}</div></section>`
       + `<section class="vr-sec vr-td"><h2>What to check on a test drive</h2>${Y && Y.td.length ? `<p class="note">One check for each of the ${y} ${esc(short)}&#39;s top complaint areas in NHTSA owner complaints, biggest first. A mechanic&#39;s inspection still matters most.</p>` : ''}${td}</section>`
       + `<section class="vin-recalls" id="vinrc" aria-live="polite"><p>Looking up recalls…</p></section>`
-      + (Y && Y.wep ? `<section class="vr-sec vr-wep"><h2>Warranty extensions (not recalls)</h2>${Y.wep.map(w => `<p><b>${esc(w.t)}.</b> ${esc(w.b)} <small>Source: <a href="${esc(w.u)}" rel="noopener" target="_blank">${esc(w.n)}</a></small></p>`).join('')}<p class="note">An automaker&#39;s warranty extension isn&#39;t a safety recall, so NHTSA&#39;s recall list doesn&#39;t show it.</p></section>` : '');   // 12-02
+      + (Y && Y.wep ? `<section class="vr-sec vr-wep"><h2>Warranty extensions (not recalls)</h2>${Y.wep.map(w => `<p><b>${esc(w.t)}.</b> ${esc(w.b)} <small>Source: <a href="${esc(w.u)}" rel="noopener" target="_blank">${esc(w.n)}</a></small></p>`).join('')}<p class="note">An automaker&#39;s warranty extension isn&#39;t a safety recall, so NHTSA&#39;s recall list doesn&#39;t show it.</p></section>` : '')
+      + nextList(Y, D, y, short, hit);   // 12-02 warranty extensions; 12-05 next steps
     requestAnimationFrame(() => requestAnimationFrame(() => out.querySelectorAll('[data-vrg]').forEach(g => g.classList.add('in'))));
     if (window.LSAVE) LSAVE.sync(out);   // 11-14 growth 4d: the Save button (saved.js) shows whether this model year is already saved
     const sb = out.querySelector('.vr-share');
