@@ -32,6 +32,15 @@
 .vr-src { margin: 14px 0 0; font-size: 12px; color: var(--mute); line-height: 1.4; }
 .vr-act { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
 .vr-act .btn { margin: 0; }
+.vr-act .vr-full { flex: 1 1 100%; justify-content: center; text-align: center; gap: 6px; }
+/* 12-05: the "What next?" list at the end of a VIN result: full-width rows, like the parts list on year pages */
+.vr-nl { display: grid; border-top: 1px solid var(--line); margin-top: 8px; }
+.vr-nr { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; padding: 10px 4px; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.vr-nr:hover { background: var(--soft); }
+.vr-nr span { display: grid; gap: 2px; min-width: 0; }
+.vr-nr b { font-size: 16px; }
+.vr-nr small { font-size: 13px; color: var(--mute); line-height: 1.35; }
+.vr-nr i { font-style: normal; font-size: 24px; line-height: 1; color: var(--mute); }
 .vr-msg { font-size: 13px; font-weight: 600; color: var(--good); align-self: center; }
 .vr-cp { flex: 1 1 100%; font: 14px Inter, system-ui, sans-serif; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; }
 .vr-sec { margin: 22px 0 0; }
@@ -57,4 +66,4 @@
   .vr-w { text-align: center; } .vr-why { text-align: center; }
   .vr-stats { gap: 6px; } .vr-stats > div { padding: 8px 9px; } .vr-stats b { font-size: 20px; }
 }
-@media print { .vr-act { display: none; } }
+@media print { .vr-act, .vr-next { display: none; } }
