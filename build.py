@@ -2242,6 +2242,8 @@ for f in YEARS:
     # 11-12 search titles: "<model> Reliability" first ("years to avoid" is searched ~4x more than "best years": Keyword Planner), and a
     # real number in the description
     _tt = seo_title([f'{qn} Reliability: Years to Avoid & Best Years', f'{qn} Reliability: Best & Worst Years', f'{qn} Reliability by Year', f'{qn} Reliability'])
+    # 12-05 (Elijah): a model with its own /years-to-avoid/ page leaves "years to avoid" searches to that page (no two pages competing for them)
+    if 'YTA_PICK' in globals() and YTA_PICK(f): _tt = seo_title([f'{qn} Reliability by Year: Problems & Recalls', f'{qn} Reliability by Year', f'{qn} Reliability'])
     _mpl = plain(li); _mcmp = 'about as many complaints as the average car' if _mpl == 'about average' else _mpl
     page(CARU(f), _tt,
          f'{qn} reliability: {_mcmp}, per car sold (Lemon Index {li}, {c["years"].replace("-", "–")}). Fewest complaints: {best["y"]}. Most: {(worst or best)["y"]}.', f'''
