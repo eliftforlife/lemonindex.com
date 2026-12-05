@@ -428,7 +428,7 @@ GH_SB = f'<button class="lxs-btn" type="button" aria-label="Search" aria-control
 GH_SD = (f'<form class="lxs-d" role="search" action="/" method="get"><div class="lxs-db">{_LXS_IC.replace("<svg ", "<svg class=\"lxs-di\" ", 1)}'
          '<input id="ghd" name="q" type="search" autocomplete="off" placeholder="Search cars, codes, lists" aria-label="Search cars, engine codes and lists" enterkeyhint="search">'
          '<div id="ghds" class="fsug" role="listbox" hidden></div></div></form>')
-LXS_V = '1126nm'   # lxs.css + lookup.js version (N1 navigation fixes; 11-15 4c: header fit + symptom search)
+LXS_V = '1205yta'   # lxs.css + lookup.js version (N1 navigation fixes; 11-15 4c: header fit + symptom search)
 GHL_V = '1204a'   # 12-04 header (logo left, UK / motorcycle bars): assets/ghl.css (bump on every change)
 # 12-04 Spanish site, phase 1 pilot ("3 Lemon Index/Spanish site plan 12-04.md", i18n.py): lemonindex.com/es/... is built from each English
 # page's finished HTML (i18n/es.json word list, i18n/es_patterns.txt sentences, i18n/glossary_es.json car terms); the English output only
@@ -679,7 +679,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if GA4_ID: beacon += f'<script src="/assets/ga.js?v=4" data-ga="{GA4_ID}" defer></script>'   # 11-24: GA4_ID, not GA (ux_c.py runs at module level and once reused GA for car data, breaking the tag on 7.4K pages)
     if ADS and ADS_ON and path not in ('/thanks/', '/alerts/'): beacon += f'<script src="/assets/ads.js?v=1" data-ads="{ADS}" defer></script>'   # 11-09: ga.js loads gtag.js (180 KB) after the page has loaded
     _CSP_GOAL = ' https://lemon-store.elift08.workers.dev' if path in ('/support/', '/coming-soon/') else ''   # 11-25: only the donation goal box pages fetch the live total (assets/goal.js)
-    _CSP_YT = G4_CSP(path) if 'G4_CSP' in globals() else ''   # 12-01 Accord pilot: click-to-play how-to videos (youtube-nocookie) on year pages with DIY cards only
+    _CSP_YT = (G4_CSP(path) if 'G4_CSP' in globals() else '') or (YTA_CSP(path) if 'YTA_CSP' in globals() else '')   # 12-01 Accord pilot: click-to-play how-to videos (youtube-nocookie) on year pages with DIY cards only; 12-05: + the years-to-avoid pages' tap-to-play short
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><script>{DB_JS}</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="The Lemon Index"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
@@ -718,6 +718,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
     if 'REST' in globals(): doc = REST.strip_unpriced(doc)   # 12-03 AdSense fix 2: no "Not enough data yet — tell us what you paid" repair rows on any page (repair_est.py)
     doc = WS_LABEL(doc)   # 12-03: again after the hooks (the model page top and year page cards rebuild that line from data)
     if 'SUB_LINKS' in globals(): doc = SUB_LINKS(path, doc)   # 12-03 audit step 4: no link to a redirected card page (sub_pages.py), straight to its card on the parent
+    if 'YTA_LINK' in globals(): doc = YTA_LINK(path, doc)   # 12-05: links to /cars/<model>/years-to-avoid/ from the model page + each avoid year's page (yta_pages.py), after the date hash
     if 'TRUST_HOOK' in globals(): doc = TRUST_HOOK(path, doc)   # 12-04 AdSense #5: 'By Elijah Westbrook · Data updated <date> · Sources' under the headline + shorter boilerplate (trust58.py), after the date hash
     doc = PS.img_hook(path, doc)   # 12-04 speed: card + thumbnail pictures get small copies (srcset), hub pages load their first row right away
     doc = _MINV.sub(r'\1?v=\2m', doc)   # 12-04 speed: the shipped css/js are minified (PS.minify_assets), so every top-level asset gets a new ?v=
@@ -1478,9 +1479,9 @@ LFA_JS = '<script src="/assets/lfa.js?v=2" defer></script>'   # 11-12 r2: year l
 def ybars(f, cur=None):
     out = _ybars(f, cur)
     return out   # 11-20 (QA: the 560px inner scroll box hid 2000-2007 with no cue): the whole list shows; no inner scroll (was lfa-sc + LFA_JS)
-def _ybars(f, cur=None):
+def _ybars(f, cur=None, yt=True):   # 12-05 yt=False: the Complaint Score bars only (yta_pages.py), even when the model has YouTube ranks
     if f['id'] in FS_IDS: return FS_BARS(f, cur)   # 11-17: F-150 complaints-only (f150_split.py)
-    if YTS.get(f['id']): return ybars_yt(f, cur, YTS[f['id']])
+    if yt and YTS.get(f['id']): return ybars_yt(f, cur, YTS[f['id']])
     mx = max(120, max(v['li'] for v in f['years'] if v['ok']) * 1.08)
     return (f'<div class="bars yb"><div class="bl" aria-hidden="true"><span></span><span class="al" style="--a:{100 / mx * 100:.1f}%">average car = 100</span><span></span></div>'
             + ''.join(f'<a class="b {CLS(v)}{" cur" if v["y"] == cur else ""}{" early" if v.get("early") else ""}" href="{CARU(f, v["y"])}" data-tip="{E(f["name"])} {v["y"]}: ' + (f'Lemon Index {v["li"]}, {plain(v["li"])}' if v['ok'] else f'{v["n"]} complaints, {"no sales figure to score" if NOSALES(v) else "too few sold to score"}' if v.get('low') else f'only {v["n"]} complaints, too few to score') + f'."><span class="bn">{v["y"]}</span><span class="bt"><i style="width:{min(100, v["li"] / mx * 100) if v["ok"] else 0:.1f}%"></i><em style="left:{100 / mx * 100:.1f}%"></em></span><b>{LIS(v)}</b><small>{("partial · " if v.get("early") else "") + short(v["li"]) if v["ok"] else "few complaints"}</small></a>' for v in sorted(f['years'], key=lambda v: -v['y']) if v['ok'] or v['y'] == cur) + '</div>' + _yb_skip(f, [v for v in sorted(f['years'], key=lambda v: -v['y']) if not (v['ok'] or v['y'] == cur)]) + BARS_LEG(f))
@@ -2156,6 +2157,7 @@ def gas_hybrid_html(f):
             '<p class="yc-cap">MPG and fuel cost: EPA (fueleconomy.gov), which assumes 15,000 miles a year at U.S. fuel prices; the commute line is that cost per mile times your miles. '
             '<a href="https://www.fueleconomy.gov/feg/pdfs/guides/FEG2026.pdf" rel="noopener nofollow" target="_blank">EPA fuel economy guide</a>.</p></section>')
 FSX = 'pages'; exec(open('f150_split.py', encoding='utf-8').read())   # 11-17: FS_PAGES (F-150 complaints-only model + year pages)
+exec(open('yta_pages.py', encoding='utf-8').read())   # 12-05 /cars/<model>/years-to-avoid/: YTA_PICK + YTA_LINK (page()) before the car pages, YTA_BUILD() after them
 for f in YEARS:
     if f['id'] in FS_IDS: FS_PAGES(f); continue
     c = BYNAME[f['name']]; ys = f['years']; sc = scored(f)
@@ -2273,6 +2275,7 @@ for f in YEARS:
                  | ({"primaryImageOfPage": {"@type": "ImageObject", "contentUrl": BASE + PH[f['id']][str(y)]['src'], "license": LIC.get(PH[f['id']][str(y)]['license'], PH[f['id']][str(y)]['page']), "acquireLicensePage": PH[f['id']][str(y)]['page'], "creditText": PH[f['id']][str(y)]['author'].split('\ufffd')[0].strip()}} if str(y) in _ph and not YSL.ai_src(f['id'], y) and not _mimg
                     else {"primaryImageOfPage": {"@type": "ImageObject", "contentUrl": BASE + (YSL.ai_src(f['id'], y) or _mimg['src']), "license": YSL.LIC, "acquireLicensePage": BASE + '/images/', "creditText": "The Lemon Index"}} if YSL.ai_src(f['id'], y) or _mimg else {})] + ([faq_ld(qa)] if qa else []))
         yurls.append(CARU(f, y))
+YTA_BUILD()   # 12-05 the years-to-avoid pages (yta_pages.py), after the model and year pages
 # ---- transmission pages (11-02): data/trans.json from data_trans.py
 def sent_case(t):
     t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*\*\w{1,3}$', '', t)
@@ -2848,7 +2851,7 @@ _404 = re.sub(r'<main>.*</main>', lambda m: (
 _404 = _404.replace('</body>', f'<script src="/assets/lx404.js?v={LXS_V}" defer></script></body>', 1)
 open(f'{OUT}/404.html', 'w', encoding='utf-8').write(_404)
 RCLP = 'pages'; exec(open('recall_pages.py', encoding='utf-8').read())   # 11-14 growth plan 2B-1: /recalls/ hub, make and model recall pages (RCL_URLS)
-urls = ['/', '/rankings/', STUDY, '/studies/', '/method/'] + globals().get('LS_URLS', []) + ['/vin/', '/car-loan-rates/', '/vote/', '/data/', '/brands/'] + PERF_URLS + JDM_URLS + (SUB_ALL() if 'SUB_ALL' in globals() else []) + CAT_URLS + burls + purls + murls + surls + eurls + GAP_URLS + CODE_URLS + globals().get('SYM_URLS', []) + SEO_URLS + EXTRA_URLS + BMW_URLS + SCE_URLS + AE_URLS + yurls + ADV_URLS + curls + LEGAL_URLS + UXC_URLS + MST_URLS + globals().get('HD_URLS', []) + globals().get('VE_URLS', []) + globals().get('RC_URLS', []) + globals().get('CM_URLS', []) + globals().get('RCL_URLS', []) + globals().get('UK_URLS', []) + globals().get('YTQ_URLS', [])
+urls = ['/', '/rankings/', STUDY, '/studies/', '/method/'] + globals().get('LS_URLS', []) + ['/vin/', '/car-loan-rates/', '/vote/', '/data/', '/brands/'] + PERF_URLS + JDM_URLS + (SUB_ALL() if 'SUB_ALL' in globals() else []) + CAT_URLS + burls + purls + murls + surls + eurls + GAP_URLS + CODE_URLS + globals().get('SYM_URLS', []) + SEO_URLS + EXTRA_URLS + BMW_URLS + SCE_URLS + AE_URLS + yurls + ADV_URLS + curls + LEGAL_URLS + UXC_URLS + MST_URLS + globals().get('HD_URLS', []) + globals().get('VE_URLS', []) + globals().get('RC_URLS', []) + globals().get('CM_URLS', []) + globals().get('RCL_URLS', []) + globals().get('UK_URLS', []) + globals().get('YTQ_URLS', []) + globals().get('YTA_URLS', [])
 exec(open('quality_gate.py', encoding='utf-8').read())   # 11-18 low-value review fix: thin pages noindex + out of the sitemap (THIN)
 # 11-23 (GSC "Not found (404)" email of 11-19): the sitemap lists only real pages. The built file must exist and must not be a
 # redirect stub (alias_pages.py, K5 stubs) or noindex. Runs on quick builds too, against the docs/ left by the last full build.

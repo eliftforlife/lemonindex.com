@@ -106,6 +106,7 @@ json.dump(FIND, open(f'{OUT}/assets/find.json', 'w', encoding='utf-8'), ensure_a
 _dirs = lambda pat: sorted(p_.replace('\\', '/').split('/')[-2] for p_ in _glob.glob(pat))
 _GO = {'codes': _dirs(f'{OUT}/check-engine-light/*/index.html'),
        'tr': sorted({u.split('/')[2] for u in globals().get('turls', [])}),
+       'yta': sorted(globals().get('YTA_IDS', ())),   # 12-05: models with a /cars/<id>/years-to-avoid/ page (yta_pages.py): "accord years to avoid" opens it
        'best': sorted({'/' + p_[len(OUT) + 1:].replace('\\', '/')[:-len('index.html')] for p_ in _glob.glob(f'{OUT}/*/index.html') + _glob.glob(f'{OUT}/best/*/index.html')} - {'/es/'})}   # 12-04: never the Spanish pilot (i18n.py)
 # 11-15 growth 4c (chunk reports: typing "shakes when braking" found nothing): every symptom page, [slug, its name] (the <title> up to the colon).
 # lookup.js matches the slug's words (stemmed: shakes/shaking/shake) and lists the symptom page.

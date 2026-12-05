@@ -11,6 +11,7 @@
 #   /cars/<model>/                              with complaint data: under MODEL_MIN complaints over all its years;
 #                                               without (performance, specs or YouTube-only pages): under WORDS_MIN words in <main>
 #   /cars/<model>/<sub>/                        (0-60, buying, youtube, engines, problems, transmission, specs ...) under WORDS_MIN words, or its car page is thin
+#   /cars/<model>/years-to-avoid/               only when its model page is thin (12-05: short by design, see yta_pages.py)
 #   /jdm|supercars|motorcycles|planes/<x>/ and their <sub>/, /brands/<x>/, /engines/<x>/   under WORDS_MIN words in <main> (sub: or its parent is thin)
 #   /motorcycles/<bike>/<year>/, /planes/<x>/<y>/   always (made automatically, little text of their own)
 #   YouTube-only request pages (yt_req_pages.py)    always (a score table and video list, little of their own)
@@ -112,6 +113,10 @@ def _qg_thin(u):
         f = (PD.get(u) or {}).get('f'); n = f[0] if f else _QG_YSUM.get(u)
         if n is not None: return 'model: few complaints' if n < QG['MODEL_MIN'] else None
         return 'model without complaint data: few words' if few_words() else None
+    # 12-05 /cars/<model>/years-to-avoid/ (yta_pages.py): short on purpose (answer first) and built only for models with avoid or best years
+    # from mature years, so its word count isn't the measure: it follows its model page (thin model page = thin years-to-avoid page)
+    _yta = re.fullmatch(r'(/cars/.+/)years-to-avoid/', u)
+    if _yta: return 'years to avoid: model page thin' if _qg_thin(_yta.group(1)) else None
     if re.fullmatch(r'/cars/[^/]+/[^/]+/', u):
         return 'model subpage' if few_words() or _qg_thin(re.sub(r'[^/]+/$', '', u)) else None
     if re.fullmatch(rf'/(?:motorcycles|planes)/[^/]+/\d{{4}}/', u): return 'auto year page'

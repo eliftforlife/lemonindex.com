@@ -201,6 +201,7 @@
     s = s.replace(/\b(\d)\.(\d)\s*(?:l|liters?|litres?|t)?\b/g, (m, a, b) => { sz.push(a + '.' + b); return ` ${a}${b} `; });
     const bd = budget(s); if (bd) s = s.replace(bd.m, ' ');
     let t = syn(norm(s));
+    const yta = /\b(years? to (avoid|buy|skip|stay away from)|(worst|best|bad|good) (model )?years?|which years?|avoid)\b/.test(t);   // 12-05: "accord years to avoid" -> that model's years-to-avoid page (find-go.json yta)
     const sy = symptom(t);   // 11-15 (growth 4c): read before the problem words take "noise", "leak", "brakes" out of the text
     for (const [re, f] of INTENT) { const m = t.match(re); if (m) { const it = f(m, t); if (has(it.u) && !lists.some(x => x.u === it.u)) lists.push(it); t = t.replace(m[0], ' '); } }
     if (bd && has(bd.item.u)) lists.push(bd.item);
@@ -209,7 +210,7 @@
     if (sy) { lists.unshift(sy); t = words(t).filter(w => !sy.k.has(sstem(w)) && !SY_STOP.has(w)).join(' '); }   // its words aren't a car name
     const ym = t.match(/\b(19|20)\d{2}\b/), y = ym ? +ym[0] : 0; if (ym) t = t.replace(ym[0], ' ');
     let W = words(t).filter(w => !STOP.has(w));
-    return { code, lists, prob, pe: !!prob && pe, y, W, sz: sz.map(x => x.replace('.', '')), szd: sz, eng: /\bengines?\b/.test(fold(raw)) };
+    return { code, lists, prob, yta, pe: !!prob && pe, y, W, sz: sz.map(x => x.replace('.', '')), szd: sz, eng: /\bengines?\b/.test(fold(raw)) };
   }
   const KP = { '': 0, co: .3, perf: .4, ev: .4, sc: .6, nd: 0, moto: 2.5, eng: 3, br: -1.5 };   // br: a brand page beats that brand's models
   // a prebuilt compare page ranks after the car page itself
@@ -320,6 +321,7 @@
     const car = top.find(c => !c.t && c.ys.length) || null;
     // 11-13 (N1): "tacoma engine" opened the 2024 Tacoma: the word "engine" alone (no year) is not a problem search, and the default
     // year is never 2023 or newer (those years are still partial)
+    if (q.yta && car && !close && !y && GO && (GO.yta || []).includes(car.id)) out.push({ u: car.u + 'years-to-avoid/', b: `${car.n} years to avoid`, s: 'Avoid and best years, from owner complaints per car sold', kind: 'go' });   // 12-05 (yta_pages.py)
     if (q.prob && car && !close && !(q.pe && !y)) {
       const old = car.ys.filter(v => v <= 2022), yy = y && car.ys.includes(y) ? y : old.length ? Math.max(...old) : car.ys[car.ys.length - 1];   // the newest year with a full year of complaints
       if (q.prob === 'transmission' && GO && (GO.tr || []).includes(car.id)) out.push({ u: car.u + 'transmission/', b: `${car.n} transmission problems by year`, s: 'Every year, what owners describe, transmission recalls', kind: 'go' });
