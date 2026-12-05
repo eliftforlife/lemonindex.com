@@ -322,7 +322,7 @@ def fit_desc(d):
 # top navigation (11-03, Elijah: "make mobile navigation on top better"): one row on desktop; on phones a swipeable chip row under the
 # logo (assets/nav.js keeps the current page's chip in view and tucks the header away while scrolling down)
 NAV = [('/cars/', 'Look up a car'), ('/brands/', 'Brands'), ('/compare/', 'Compare'), ('/electric/', 'Electric'), ('/motorcycles/', 'Motorcycles'), ('/planes/', 'Planes'), ('/supercars/', 'Supercars'), ('/vin/', 'VIN check'),
-       ('/car-loan-rates/', 'Loan rates'), ('/studies/', 'Studies'), ('/data/', 'Free data'), ('/method/', 'How it works')]
+       ('/car-loan-rates/', 'Loan rates'), ('/articles/', 'Articles'), ('/studies/', 'Studies'), ('/data/', 'Free data'), ('/method/', 'How it works')]
 # header v7 (11-05, Elijah: "headers look AI-made, look at Stripe and Apple"): Apple-thin bar, 7 plain links + More flyout, one small CTA pill;
 # phones get a full-screen menu. Styles/JS: assets/gh.css + gh.js (master copy in 0 HQ/Tools/site header/).
 # 11-13 (nav review #6): Trucks (the /cars/ grid's Trucks tab) in the bar; Studies and Motorcycles moved to More, Engines up from More
@@ -383,7 +383,7 @@ def gh_header(path):
            ('check', 'Check a car', [('/vin/', 'VIN check'), ('/recalls/', 'Recall check'), ('/check-engine-light/', 'Engine codes'), ('/symptoms/', 'Car symptoms'), ('/engines/', 'Engines')]),
            ('best', 'Best & rankings', [('/best/', 'Best cars'), ('/rankings/', 'Every car ranked'), ('/compare/', 'Compare'), ('/best-gas-mileage/', 'Gas mileage'), ('/budget/', 'Cars for your budget')]),
            ('money', 'Money', [('/car-value/', "What's this car worth"), ('/car-loan-rates/', 'Loan rates'), ('/insurance/', 'Car insurance'), ('/budget/', 'Cars for your budget')]),   # 11-25 insurance
-           ('research', 'Research', [('/studies/', 'Studies'), ('/stats/car-complaints/', 'Statistics'), ('/data/', 'Free data'), ('/method/', 'How it works')])]
+           ('research', 'Research', [('/articles/', 'Articles'), ('/studies/', 'Studies'), ('/stats/car-complaints/', 'Statistics'), ('/data/', 'Free data'), ('/method/', 'How it works')])]
     mfoot = [('/vote/', 'Vote on what’s next'), ('/support/', 'Support')]   # 12-03 AdSense fix 2: no 'Coming soon' link in the menu (/coming-soon/ is noindex, linked from /support/)
     assert not set(lab) - {u for _, _, ls in grp for u, _ in ls} - {u for u, _ in mfoot}, 'gh menu groups miss a link'
     mchev = '<svg class="mn-cv" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>'
