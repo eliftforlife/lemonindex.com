@@ -410,7 +410,7 @@ def gh_header(path):
     return (f'<header class="gh wide{"" if th == "cars" else " gh-" + th}" data-tuck="all"><div class="gh-in">'
             f'<a class="gh-brand" href="/"><img src="/assets/logo/lemon-{th}-64.webp" srcset="/assets/logo/lemon-{th}-128.webp 2x" alt="" width="30" height="30"><span class="gh-bn">The Lemon Index</span>{pill}</a>'
             f'<nav class="gh-links" aria-label="Main">{top}<button class="gh-more" type="button" aria-expanded="false" aria-controls="gh-sheet"{_mc}>More{_ml}{GH_DOWN}</button></nav>'
-            f'<div class="gh-r">{GH_SD}{GH_SB}{GH_ACC}'   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
+            f'<div class="gh-r">{GH_SD}{GH_SB}{"" if th == "uk" else I18N.lang_menu(path)}{GH_ACC}'   # 12-04 Spanish pilot: the flag + EN menu (i18n.py), never on UK pages   # 11-27 (Elijah): no yellow Donate pill in the bar; '♡ Donate' sits in the menu (mn-f) instead
             f'<button class="gh-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gh-sheet"><i></i><i></i></button></div></div>'
             f'<div class="gh-dim" aria-hidden="true"></div><nav class="gh-sheet" id="gh-sheet" aria-label="All pages"><div class="gh-sheet-in"><p>More from the Lemon Index</p>{GH_SEARCH}{sheet}</div></nav></header>')
 # 11-12 (Jess: "no search in the menu"): one search box at the top of the menu on every page; the same search as the home finder
@@ -430,6 +430,14 @@ GH_SD = (f'<form class="lxs-d" role="search" action="/" method="get"><div class=
          '<div id="ghds" class="fsug" role="listbox" hidden></div></div></form>')
 LXS_V = '1126nm'   # lxs.css + lookup.js version (N1 navigation fixes; 11-15 4c: header fit + symptom search)
 GHL_V = '1204a'   # 12-04 header (logo left, UK / motorcycle bars): assets/ghl.css (bump on every change)
+# 12-04 Spanish site, phase 1 pilot ("3 Lemon Index/Spanish site plan 12-04.md", i18n.py): lemonindex.com/es/... is built from each English
+# page's finished HTML (i18n/es.json word list, i18n/es_patterns.txt sentences, i18n/glossary_es.json car terms); the English output only
+# gains the language menu in the header. ES_INDEX = the ONE switch for Google: False (AdSense resubmit, 12-04) = every /es/ page noindex,
+# not in sitemap.xml, no hreflang, nofollow on the menu's Español link. Turn it on only after AdSense approves. Scope: i18n.ES_MODELS.
+# (12-04 restored: the merge with main dropped this block and the two head hooks)
+import i18n as I18N
+ES_INDEX = False
+I18N.ES_INDEX = ES_INDEX
 GH_IC.setdefault('/rankings/', '<path d="M4 6h16M4 12h11M4 18h6"/>')   # 11-13 (N1, problem 12): "Every car ranked" in the menu, best to worst bars
 def navlinks(path):
     on = lambda u: path.startswith(u) or (u == '/cars/' and path.startswith('/cars'))
@@ -611,7 +619,7 @@ _WS_RE = re.compile(r'\b([Ww])ipers (&amp;|&|and) visibility\b')
 def WS_LABEL(s): return _WS_RE.sub(lambda m: ('W' if m.group(1) == 'W' else 'w') + 'indshield ' + m.group(2) + ' wipers', s) if s and 'ipers' in s else s
 _MINV = re.compile(r'(/assets/[\w.-]+\.(?:css|js))\?v=([\w.-]+)')
 def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, vis='', canon=None):
-    if QM.ON and not QM.want(path): LG.setdefault(path, ()); return   # 11-17 quick mode: a page outside --only keeps its file and page_dates.json entry; LG still lists it ("built this build" checks)
+    if QM.ON and not QM.want(path) and not (I18N.has_es(path) and QM.want(I18N.es_url(path))): LG.setdefault(path, ()); return   # 11-17 quick mode: a page outside --only keeps its file and page_dates.json entry; LG still lists it ("built this build" checks)
     if TOV.get(path, {}).get('title'): title = TOV[path]['title']   # 11-12: search-title test from 0 HQ/Tools/gsc_titles.py (data/title_overrides.json)
     title, desc = fit_title(title), fit_desc(desc)
     if 'SL_PRE' in globals(): SL_PRE(path, title)   # 11-23 SEO batch: page titles for sub-page breadcrumbs (seo_ld.py)
@@ -679,7 +687,7 @@ def page(path, title, desc, body, ld=None, kind='website', img=None, ask=None, v
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{DB_HASH}' https://static.cloudflareinsights.com https://challenges.cloudflare.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; frame-src https://challenges.cloudflare.com{_CSP_YT} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://vpic.nhtsa.dot.gov https://api.nhtsa.gov https://lemon-survey.elift08.workers.dev https://lemon-alerts.elift08.workers.dev{_CSP_GOAL} https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com https://*.adtrafficquality.google https://*.googletagservices.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="google-adsense-account" content="{ADS}"><meta name="msvalidate.01" content="2F84C8106BB577C5860ABE6EC15825EC"><link rel="icon" href="/assets/icon-64.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/lxs.css?v={LXS_V}">
-<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghl.css?v={GHL_V}"><script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1204s" defer></script>{lds}</head>
+<link rel="stylesheet" href="/assets/site.css?v=1127d"><link rel="stylesheet" href="/assets/cpl.css?v=23"><link rel="stylesheet" href="/assets/nw.css?v=2"><script src="/assets/cpl.js?v=1" defer></script><link rel="stylesheet" href="/assets/gh.css?v=3"><link rel="stylesheet" href="/assets/ghl.css?v={GHL_V}">{"" if path.startswith("/uk/") else I18N.LANG_HEAD}<script src="/assets/gh.js?v=3" defer></script><script src="/assets/nav.js?v=1204s" defer></script>{"" if path.startswith("/uk/") else I18N.LANG_JS}{lds}</head>
 <body>{_top}{gh_header(path)}
 <main>{body}{_eb}{_rel}{'' if path == '/vote/' else ask_html(path)}</main>
 <footer class="foot f2 f3"><div class="f3-top"><a class="f3-name" href="/"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>Lemon Index</span></a><p class="f3-tag">Check here before you buy.</p><div class="f3-soc">{F3_SOC}</div></div><div class="f2-in">
@@ -2938,4 +2946,5 @@ if not QM.ON:   # 11-17: a quick build saw only its own pages; saving would empt
         os.replace(_TAB_CACHE + '.tmp', _TAB_CACHE)
     except Exception as ex: print('tab cache not saved:', ex)
 print(EBP.ebp_report())   # 12-01 EPN parts: ON / OFF (campid not set) / PREVIEW
+print('Spanish pilot pages (docs/es/, noindex while ES_INDEX is off):', I18N.write_all(OUT, QM.want if QM.ON else None))   # 12-04: from the finished English files, after every post-build edit; never in LG, PD or the sitemap
 QM.finish()   # 11-17 quick mode summary (exit 3 if files outside --only would have changed)

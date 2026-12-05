@@ -1,0 +1,67 @@
+/* 12-04 language menu (Spanish site pilot, i18n.py lang_menu): a small flag + "EN ▾" at the right of the header, on the main site and the
+   motorcycle pages (never /uk/). A <details>, so it opens without JS; assets/lang.js closes it on outside click / Esc and remembers the choice.
+   Sized like the bar's other icon buttons (40 px tall, 10 px radius, the same hover) so it reads as part of the header. */
+.lg { position: relative; flex: none; }
+.lg > summary { list-style: none; }
+.lg > summary::-webkit-details-marker { display: none; }
+.lg-b { display: flex; align-items: center; gap: 5px; height: 40px; padding: 0 8px; border-radius: 10px; color: var(--gh-ink, #1d1d1f); cursor: pointer;
+  font: 600 12.5px/1 var(--gh-font, system-ui, sans-serif); letter-spacing: .02em; user-select: none; -webkit-user-select: none; }
+.lg-b:hover, .lg[open] > .lg-b { background: rgba(0, 0, 0, .05); }
+.lg-b:focus-visible { outline: 3px solid var(--lemon, #ffd400); outline-offset: 0; }
+.lg-f { display: block; width: 19px; height: 12px; border-radius: 2px; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .28); flex: none; }
+.lg-dn { width: 8px; height: 8px; opacity: .7; transition: transform .2s; }
+.lg[open] .lg-dn { transform: rotate(180deg); }
+.lg-m { position: absolute; right: 0; top: calc(100% + 6px); z-index: 70; min-width: 168px; padding: 6px; border-radius: 12px; background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 12px 32px -8px rgba(0, 0, 0, .22); }
+.lg-o { display: flex; align-items: center; gap: 10px; padding: 10px 10px; border-radius: 8px; color: #1d1d1f; text-decoration: none;
+  font: 500 14.5px/1.2 var(--gh-font, system-ui, sans-serif); white-space: nowrap; }
+.lg-o:hover { background: #f2f2f4; }
+.lg-o span { flex: 1; }
+.lg-ck { width: 16px; height: 16px; color: #1d1d1f; visibility: hidden; flex: none; }
+.lg-o[aria-current] .lg-ck { visibility: visible; }
+.lg-o[aria-current] { font-weight: 650; }
+/* the dark bars (motorcycles): white button, the open menu stays a white panel */
+header.gh.gh-moto .lg-b, header.gh.gh-uk .lg-b { color: #fff; }
+header.gh.gh-moto .lg-b:hover, header.gh.gh-moto .lg[open] > .lg-b { background: rgba(255, 255, 255, .12); }
+header.gh.gh-moto .lg-f { box-shadow: 0 0 0 .5px rgba(255, 255, 255, .5); }
+@media (max-width: 767px) {
+  .lg-b { height: 36px; padding: 0 6px; gap: 4px; font-size: 12px; }
+  .lg-m { right: -40px; }
+}
+@media (max-width: 389px) {   /* 360-389 px phones: flag + code, no chevron */
+  .lg-b { padding: 0 5px; }
+  .lg-dn { display: none; }
+}
+@media (max-width: 350px) { .lg-c { display: none; } }   /* 320 px: the flag alone */
+/* motorcycle bar: the brand + MOTORCYCLES pill leave ~10 px spare below 1280 px (the nav would clip at 1024, the bar overflows on
+   phones), so there the choice sits at the top of the menu sheet (lang.js; the sheet opens from "More" on desktop, the menu button on
+   phones). From 1280 px it is the flag alone, so the search box keeps its room. */
+.lg-row { display: none; }
+@media (min-width: 1280px) {
+  header.gh.gh-moto .lg-c, header.gh.gh-moto .lg-dn { display: none; }
+  header.gh.gh-moto .lg-b { padding: 0 8px; }
+}
+@media (max-width: 1279px) {
+  header.gh.gh-moto .gh-r > .lg { display: none; }
+  .lg-row { display: flex; gap: 6px; margin: 0 0 12px; }
+  .lg-row .lg-o { flex: 1; justify-content: center; padding: 9px 10px; border: 1px solid rgba(0, 0, 0, .1); }
+  .lg-row .lg-o span { flex: none; }
+  .lg-row .lg-o[aria-current] { border-color: #1d1d1f; }
+  .lg-row .lg-ck { display: none; }
+}
+@media (min-width: 768px) and (max-width: 1279px) {   /* the desktop sheet: two small pills, not two full-width bars */
+  .lg-row .lg-o { flex: none; padding: 7px 14px; font-size: 14px; }
+}
+
+/* "¿Prefieres español?" (lang.js, once, Spanish-language browsers on a page with a Spanish version or a close one) */
+.lg-offer { position: fixed; left: 50%; bottom: 16px; z-index: 80; transform: translateX(-50%); display: flex; align-items: center; gap: 10px;
+  max-width: calc(100vw - 24px); padding: 8px 8px 8px 14px; border-radius: 999px; background: #1d1d1f; color: #fff;
+  font: 500 14px/1.2 var(--gh-font, system-ui, sans-serif); box-shadow: 0 10px 30px -8px rgba(0, 0, 0, .35); }
+.lg-offer .lg-f { box-shadow: 0 0 0 .5px rgba(255, 255, 255, .5); }
+.lg-offer a { padding: 7px 12px; border-radius: 999px; background: #ffd400; color: #111; font-weight: 650; text-decoration: none; white-space: nowrap; }
+.lg-offer button { width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: rgba(255, 255, 255, .75); font-size: 18px; line-height: 1; cursor: pointer; }
+.lg-offer button:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+
+/* Spanish pages: free text kept in English */
+.lg-en { font-size: .78em; font-weight: 400; color: #6e6e73; white-space: nowrap; font-style: normal; }
+.lg-note { margin: 0 0 10px; font-size: 13px; color: #6e6e73; }

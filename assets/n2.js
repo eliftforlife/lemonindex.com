@@ -1,5 +1,6 @@
 // 11-13 navigation (N2, n2_nav.py): the Every year list can be sorted newest first (its HTML order) or by fewest complaints per car sold.
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   function sortable(so) {
     var box = so.parentElement.querySelector('.bars'); if (!box) return;
     var rows = Array.prototype.filter.call(box.children, function (e) { return e.classList.contains('b'); });
@@ -15,7 +16,7 @@
       rows.slice().sort(k === 'li' ? function (a, b) { return (li(a) - li(b)) || (yr(b) - yr(a)); } : function (a, b) { return yr(b) - yr(a); })
         .forEach(function (e) { box.appendChild(e); });
       var t = leg && leg.firstChild;
-      if (t && t.nodeType === 3) t.nodeValue = t.nodeValue.replace(/^(Newest year first|Fewest complaints first)\./, k === 'li' ? 'Fewest complaints first.' : 'Newest year first.');
+      if (t && t.nodeType === 3) t.nodeValue = t.nodeValue.replace(new RegExp('^(' + T('Newest year first') + '|' + T('Fewest complaints first') + ')\\.'), (k === 'li' ? T('Fewest complaints first') : T('Newest year first')) + '.');
       box.scrollTop = 0;
     });
   }
@@ -25,13 +26,14 @@
 // the sticky car label (problem 8): once the tab row is pinned and the title has scrolled away, the row says which car this is
 // ("2015 Ford F-150 · 89"); a tap goes back to the top. Built from the page's own title and gauge, so it needs no extra HTML.
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   function label() {
     var row = document.querySelector('.tbl .tb-row'), h1 = document.querySelector('.tbl .tb-hero h1');
     if (!row || !h1 || row.querySelector('.n2-sl')) return;
     var name = ((h1.querySelector('.yct-big') || h1).textContent || '').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
     if (!name) return;
     var g = document.querySelector('.tbl .tb-hero .yhero .gauge figcaption b'), vd = document.querySelector('.tbl .tb-hero .yhero .yverd');
-    var el = document.createElement('button'); el.type = 'button'; el.className = 'n2-sl'; el.setAttribute('aria-label', 'Back to the top: ' + name);
+    var el = document.createElement('button'); el.type = 'button'; el.className = 'n2-sl'; el.setAttribute('aria-label', T('Back to the top: ') + name);
     var n = document.createElement('span'); n.textContent = name; el.appendChild(n);
     if (g && /\d/.test(g.textContent)) {
       var b = document.createElement('b'); b.textContent = g.textContent.trim();

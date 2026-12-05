@@ -2,13 +2,14 @@
 // opposite. A #owners-years link opens the Owners tab.
 // 12-04 (audit step 5): the #owners-years link works on models whose chart heading has no .h2s line too (RAV4): only the label swap needs it.
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   function init() {
     document.querySelectorAll('.tg-o[data-v="owners"]').forEach(function (b) {
       var sec = b.closest('section'), s = sec && sec.querySelector('h2 .h2s'), g = b.closest('.tg-b');
       if (s && g) {
         var was = s.textContent;
         g.querySelectorAll('.tg-o').forEach(function (o) {
-          o.addEventListener('click', function () { s.textContent = o === b ? 'Higher is better. Tap a year for what owners say.' : was; });
+          o.addEventListener('click', function () { s.textContent = o === b ? T('Higher is better. Tap a year for what owners say.') : was; });
         });
       }
       if (location.hash === '#owners-years') {

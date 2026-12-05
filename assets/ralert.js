@@ -4,6 +4,7 @@
 // Also runs the /alerts/ page: #c=<token> confirms (one tap on a button), #u=<token> unsubscribes (one click, deletes the address).
 // Turnstile loads only once someone starts typing; the Worker checks it when its TURNSTILE_SECRET is set.
 (() => {
+  const T = (s, a) => { const L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, (_, i) => a[i]) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   const API = 'https://lemon-alerts.elift08.workers.dev', TS = '0x4AAAAAAFyhvovKDo2j0cLa';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const post = (path, body) => fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
@@ -15,10 +16,10 @@
     s.onerror = () => res(null); document.head.appendChild(s);
   }));
 
-  const ERR = { email: 'That email doesn&#39;t look right.', max: 'That email already has alerts for 5 cars, the most we allow.', human: 'Please finish the quick human check above, then tap Email me again.',
-    car: 'We couldn&#39;t match this car in NHTSA&#39;s list, so we can&#39;t watch it yet.', busy: 'We&#39;ve hit today&#39;s email limit. Please try again tomorrow.' };
-  const FINE = '<p class="rla-fine">Free. We check NHTSA&#39;s recall list every week and email you only when a new recall is added. You confirm by email first; every email has a one-tap unsubscribe. <a href="/privacy/#recall-alerts">Privacy</a></p>';
-  const and = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  const ERR = { email: T('That email doesn&#39;t look right.'), max: T('That email already has alerts for 5 cars, the most we allow.'), human: T('Please finish the quick human check above, then tap Email me again.'),
+    car: T('We couldn&#39;t match this car in NHTSA&#39;s list, so we can&#39;t watch it yet.'), busy: T('We&#39;ve hit today&#39;s email limit. Please try again tomorrow.') };
+  const FINE = '<p class="rla-fine">' + T('Free. We check NHTSA&#39;s recall list every week and email you only when a new recall is added. You confirm by email first; every email has a one-tap unsubscribe. ') + '<a href="/privacy/#recall-alerts">' + T('Privacy') + '</a></p>';
+  const and = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + T(' and ') + a[a.length - 1];
   // Turnstile for one form: loads when someone first focuses it; get() waits up to 6 s for the token (the Worker decides when it's off)
   function human(f, box) {
     let tok = '', wid = null, ts = null;
@@ -37,11 +38,11 @@
   function mountMulti(el) {
     const id = 'rla' + (++n);
     el.innerHTML = `<form class="rla-f rla-mf" novalidate aria-labelledby="${id}h"><div class="rla-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
-<div class="rla-b"><p class="rla-h" id="${id}h">Get an email if one of your saved cars gets a new recall.</p>
-<div class="rla-in"><fieldset class="rla-cs"><legend class="vh">Cars to watch (up to ${MAXC})</legend><div class="rla-cl"></div><p class="rla-nc" hidden></p></fieldset>
-<div class="rla-row"><label class="vh" for="${id}e">Your email</label><input id="${id}e" class="rla-e" type="email" name="email" maxlength="200" autocomplete="email" inputmode="email" placeholder="Your email" required>
-<button class="rla-go" type="submit">Email me</button></div>
-<div class="rla-hpw" aria-hidden="true"><label for="${id}w">Leave this empty</label><input id="${id}w" class="rla-hp" name="website" tabindex="-1" autocomplete="off"></div><div class="rla-ts"></div>${FINE}</div>
+<div class="rla-b"><p class="rla-h" id="${id}h">${T('Get an email if one of your saved cars gets a new recall.')}</p>
+<div class="rla-in"><fieldset class="rla-cs"><legend class="vh">${T('Cars to watch (up to {0})', [MAXC])}</legend><div class="rla-cl"></div><p class="rla-nc" hidden></p></fieldset>
+<div class="rla-row"><label class="vh" for="${id}e">${T('Your email')}</label><input id="${id}e" class="rla-e" type="email" name="email" maxlength="200" autocomplete="email" inputmode="email" placeholder="${T('Your email')}" required>
+<button class="rla-go" type="submit">${T('Email me')}</button></div>
+<div class="rla-hpw" aria-hidden="true"><label for="${id}w">${T('Leave this empty')}</label><input id="${id}w" class="rla-hp" name="website" tabindex="-1" autocomplete="off"></div><div class="rla-ts"></div>${FINE}</div>
 <p class="rla-st" role="status" aria-live="polite" tabindex="-1"></p></div></form>`;
     const f = el.querySelector('form'), em = f.querySelector('.rla-e'), btn = f.querySelector('.rla-go'), st = f.querySelector('.rla-st'), cl = f.querySelector('.rla-cl'), nc = f.querySelector('.rla-nc');
     const say = (t, bad) => { st.innerHTML = t; st.classList.toggle('bad', !!bad); };
@@ -54,18 +55,18 @@
       if (tick === null) tick = new Set(ok.slice(0, MAXC).map(c => c.k));   // the first 5 start ticked
       [...tick].forEach(k => { if (!ok.some(c => c.k === k)) tick.delete(k); });
       cl.innerHTML = ok.length ? ok.map((c, i) => {
-        const ys = c.ys ? `<label class="vh" for="${id}y${i}">Model year of the ${esc(c.l)}</label><select id="${id}y${i}" class="rla-y rla-cy" data-k="${esc(c.k)}">${c.ys.map(y => `<option${+y === +(yr[c.k] || c.ys[0]) ? ' selected' : ''}>${esc(y)}</option>`).join('')}</select>` : '';
+        const ys = c.ys ? `<label class="vh" for="${id}y${i}">${T('Model year of the {0}', [esc(c.l)])}</label><select id="${id}y${i}" class="rla-y rla-cy" data-k="${esc(c.k)}">${c.ys.map(y => `<option${+y === +(yr[c.k] || c.ys[0]) ? ' selected' : ''}>${esc(y)}</option>`).join('')}</select>` : '';
         return `<div class="rla-c"><label class="rla-ck"><input type="checkbox" data-k="${esc(c.k)}"${tick.has(c.k) ? ' checked' : ''}> <span>${c.ys ? '' : esc(c.y) + ' '}${esc(c.l)}</span></label>${ys}</div>`;
-      }).join('') : '<p class="rla-none">None of your saved cars can get recall emails yet.</p>';
+      }).join('') : '<p class="rla-none">' + T('None of your saved cars can get recall emails yet.') + '</p>';
       const no = L.filter(c => c.x);
       nc.hidden = !no.length;
-      nc.textContent = no.length ? `Recall emails don’t cover ${no.length === 1 ? 'this one' : 'these'} yet: ${and(no.map(c => c.l))}.` : '';
+      nc.textContent = no.length ? T('Recall emails don’t cover {0} yet: {1}.', [no.length === 1 ? T('this one') : T('these'), and(no.map(c => c.l))]) : '';
       btn.disabled = !ok.length;
     };
     cl.addEventListener('change', e => {
       const t = e.target, k = t.dataset.k; if (!k) return;
       if (t.type === 'checkbox') {
-        if (t.checked && tick.size >= MAXC) { t.checked = false; say(`Up to ${MAXC} cars per email address. Untick one first.`, true); return; }
+        if (t.checked && tick.size >= MAXC) { t.checked = false; say(T('Up to {0} cars per email address. Untick one first.', [MAXC]), true); return; }
         t.checked ? tick.add(k) : tick.delete(k); say('');
       } else yr[k] = t.value;
       f.classList.remove('sent');
@@ -73,25 +74,25 @@
     f.addEventListener('submit', async e => {
       e.preventDefault();
       const mail = em.value.trim(), pick = L.filter(c => !c.x && tick && tick.has(c.k)).map(c => ({ ...c, y: c.ys ? +(yr[c.k] || c.ys[0]) : +c.y }));
-      if (!pick.length) { say('Tick at least one car.', true); return; }
-      if (!mail || !(em.checkValidity && em.checkValidity())) { say('Type your email address first.', true); em.focus(); return; }
-      btn.disabled = true; say('Sending…');
+      if (!pick.length) { say(T('Tick at least one car.'), true); return; }
+      if (!mail || !(em.checkValidity && em.checkValidity())) { say(T('Type your email address first.'), true); em.focus(); return; }
+      btn.disabled = true; say(T('Sending…'));
       try {
         const { status, j } = await post('/signup', { email: mail, cars: pick.map(c => ({ y: c.y, n: c.n, f: c.f || '' })), hp: f.querySelector('.rla-hp').value, t: await H.get() });
         H.reset();
         const res = j.cars || [], lab = c => `${c.y} ${c.l}`;
         const good = pick.filter((c, i) => res[i] && res[i].ok), bad = pick.map((c, i) => [c, res[i] && res[i].error]).filter(x => x[1]);
-        const why = { max: 'that email already has alerts for 5 cars, the most we allow', car: 'we couldn&#39;t match it in NHTSA&#39;s list', bad: 'we can&#39;t watch it' };
-        const miss = bad.length ? ` <span class="rla-miss">Not added: ${bad.map(([c, er]) => `the ${esc(lab(c))} (${why[er] || 'it didn&#39;t go through'})`).join('; ')}.</span>` : '';
+        const why = { max: T('that email already has alerts for 5 cars, the most we allow'), car: T('we couldn&#39;t match it in NHTSA&#39;s list'), bad: T('we can&#39;t watch it') };
+        const miss = bad.length ? ' <span class="rla-miss">' + T('Not added: {0}.', [bad.map(([c, er]) => T('the {0} ({1})', [esc(lab(c)), why[er] || T('it didn&#39;t go through')])).join('; ')]) + '</span>' : '';
         if (j.ok && good.length) {
           const names = esc(and(good.map(lab)));
           f.classList.add('sent');
-          say((j.queued ? `<b>Saved.</b> Alerts for the ${names} start in a few days. We&#39;ll email ${esc(mail)} a link to confirm first, and nothing else is sent until you tap it.`
-            : `<b>Check your inbox.</b> Tap the link we sent to ${esc(mail)} to start alerts for the ${names}. Not there? Look in spam or promotions.`) + miss);
+          say((j.queued ? T('<b>Saved.</b> Alerts for the {0} start in a few days. We&#39;ll email {1} a link to confirm first, and nothing else is sent until you tap it.', [names, esc(mail)])
+            : T('<b>Check your inbox.</b> Tap the link we sent to {1} to start alerts for the {0}. Not there? Look in spam or promotions.', [names, esc(mail)])) + miss);
           st.focus(); btn.disabled = false; return;
         }
-        say((ERR[j.error] || (status === 429 ? 'Too many tries. Please wait a minute.' : 'That didn&#39;t send. Please try again.')) + (j.error === 'max' ? '' : miss), true);
-      } catch (x) { say('That didn&#39;t send. Check your connection and try again.', true); }
+        say((ERR[j.error] || (status === 429 ? T('Too many tries. Please wait a minute.') : T('That didn&#39;t send. Please try again.'))) + (j.error === 'max' ? '' : miss), true);
+      } catch (x) { say(T('That didn&#39;t send. Check your connection and try again.'), true); }
       btn.disabled = false;
     });
     if (el.lxraPending) { el.lxraCars(el.lxraPending); delete el.lxraPending; }
@@ -110,12 +111,12 @@
     const yopts = () => Object.keys(d.ys).sort((a, b) => b - a).map(y => `<option${+y === +d.y0 ? ' selected' : ''}>${esc(y)}</option>`).join('');
     const id = 'rla' + (++n), ys = d.ys ? Object.keys(d.ys).sort((a, b) => b - a) : null;
     el.innerHTML = `<form class="rla-f" novalidate aria-labelledby="${id}h"><div class="rla-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
-<div class="rla-b"><p class="rla-h" id="${id}h">${MS ? `Get an email if your ${esc(d.mk)} gets a recall.` : ys ? `Get an email if your ${esc(d.m)} gets a recall.` : `Get an email if the ${esc(d.l)} gets a new recall.`}</p>
-<div class="rla-in"><div class="rla-row">${MS ? `<label class="vh" for="${id}m">Model</label><select id="${id}m" class="rla-y rla-m">${MS.map((o, i) => `<option value="${i}">${esc(o.m)}</option>`).join('')}</select>` : ''}${ys ? `<label class="vh" for="${id}y">Model year</label><select id="${id}y" class="rla-y">${yopts()}</select>` : ''}
-<label class="vh" for="${id}e">Your email</label><input id="${id}e" class="rla-e" type="email" name="email" maxlength="200" autocomplete="email" inputmode="email" placeholder="Your email" required>
-<button class="rla-go" type="submit">Email me</button></div>
-<div class="rla-hpw" aria-hidden="true"><label for="${id}w">Leave this empty</label><input id="${id}w" class="rla-hp" name="website" tabindex="-1" autocomplete="off"></div><div class="rla-ts"></div>
-<p class="rla-fine">Free. We check NHTSA&#39;s recall list every week and email you only when a new recall is added. You confirm by email first; every email has a one-tap unsubscribe. <a href="/privacy/#recall-alerts">Privacy</a></p></div>
+<div class="rla-b"><p class="rla-h" id="${id}h">${MS ? T('Get an email if your {0} gets a recall.', [esc(d.mk)]) : ys ? T('Get an email if your {0} gets a recall.', [esc(d.m)]) : T('Get an email if the {0} gets a new recall.', [esc(d.l)])}</p>
+<div class="rla-in"><div class="rla-row">${MS ? `<label class="vh" for="${id}m">${T('Model')}</label><select id="${id}m" class="rla-y rla-m">${MS.map((o, i) => `<option value="${i}">${esc(o.m)}</option>`).join('')}</select>` : ''}${ys ? `<label class="vh" for="${id}y">${T('Model year')}</label><select id="${id}y" class="rla-y">${yopts()}</select>` : ''}
+<label class="vh" for="${id}e">${T('Your email')}</label><input id="${id}e" class="rla-e" type="email" name="email" maxlength="200" autocomplete="email" inputmode="email" placeholder="${T('Your email')}" required>
+<button class="rla-go" type="submit">${T('Email me')}</button></div>
+<div class="rla-hpw" aria-hidden="true"><label for="${id}w">${T('Leave this empty')}</label><input id="${id}w" class="rla-hp" name="website" tabindex="-1" autocomplete="off"></div><div class="rla-ts"></div>
+${FINE}</div>
 <p class="rla-st" role="status" aria-live="polite" tabindex="-1"></p></div></form>`;
     // 11-18 (Elijah): on car pages the box starts as one small button (AI bell, the line, an arrow); a tap drops the form down
     if (!el.closest('.rla-page')) {
@@ -141,22 +142,21 @@
     f.addEventListener('submit', async e => {
       e.preventDefault();
       const mail = em.value.trim();
-      if (!mail || !(em.checkValidity && em.checkValidity())) { say('Type your email address first.', true); em.focus(); return; }
+      if (!mail || !(em.checkValidity && em.checkValidity())) { say(T('Type your email address first.'), true); em.focus(); return; }
       const y = sel ? +sel.value : +d.y, names = sel ? d.ys[sel.value] : d.n, label = sel ? `${y} ${d.m}` : d.l;
-      btn.disabled = true; say('Sending…');
+      btn.disabled = true; say(T('Sending…'));
       try {
         const { status, j } = await post('/signup', { email: mail, y, n: names, f: d.f || '', hp: f.querySelector('.rla-hp').value, t: await waitTok() });
         if (ts && wid !== null) { try { ts.reset(wid); } catch (x) { /* ignore */ } tok = ''; }
         if (j.ok) {
           f.classList.add('sent');
-          say(j.queued ? `<b>Saved.</b> Alerts for the ${esc(label)} start in a few days. We&#39;ll email ${esc(mail)} a link to confirm first, and nothing else is sent until you tap it.`
-            : `<b>Check your inbox.</b> Tap the link we sent to ${esc(mail)} to start alerts for the ${esc(label)}. Not there? Look in spam or promotions.`);
+          say(j.queued ? T('<b>Saved.</b> Alerts for the {0} start in a few days. We&#39;ll email {1} a link to confirm first, and nothing else is sent until you tap it.', [esc(label), esc(mail)])
+            : T('<b>Check your inbox.</b> Tap the link we sent to {1} to start alerts for the {0}. Not there? Look in spam or promotions.', [esc(label), esc(mail)]));
           st.focus(); return;
         }
-        say({ email: 'That email doesn&#39;t look right.', max: 'That email already has alerts for 5 cars, the most we allow.', human: 'Please finish the quick human check above, then tap Email me again.',
-          car: 'We couldn&#39;t match this car in NHTSA&#39;s list, so we can&#39;t watch it yet.', busy: 'We&#39;ve hit today&#39;s email limit. Please try again tomorrow.' }[j.error]
-          || (status === 429 ? 'Too many tries. Please wait a minute.' : 'That didn&#39;t send. Please try again.'), true);
-      } catch (x) { say('That didn&#39;t send. Check your connection and try again.', true); }
+        say(ERR[j.error]
+          || (status === 429 ? T('Too many tries. Please wait a minute.') : T('That didn&#39;t send. Please try again.')), true);
+      } catch (x) { say(T('That didn&#39;t send. Check your connection and try again.'), true); }
       btn.disabled = false;
     });
     sel && sel.addEventListener('change', () => { f.classList.remove('sent'); say(''); });

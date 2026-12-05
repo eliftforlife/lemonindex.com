@@ -1,6 +1,7 @@
 // 12-01 model page redesign (mr1201.py): "What brings you here?" groups, Reader opinions (2-line quotes + "more", the would-buy count after
 // opinions.js loads the newest), #eng-<id> links open the Engines tab, and tap tracking (GA4 events, when gtag is on the page).
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   function track(name, p) { try { if (window.gtag) window.gtag('event', name, p); } catch (e) {} }
 
   // ---- "What brings you here?": a group card opens its list in place; "‹ All" goes back
@@ -34,11 +35,11 @@
       var arts = op.querySelectorAll('.opn-i'), yes = 0, no = 0;
       arts.forEach(function (a) {
         var m = a.querySelector('.opn-m'), t = m ? m.textContent : '';
-        if (/Would buy again/.test(t)) yes++; else if (/Wouldn.t buy again/.test(t)) no++;
+        if (/Would buy again|Lo volvería a comprar/.test(t)) yes++; else if (/Wouldn.t buy again|No lo volvería a comprar/.test(t)) no++;
         if (a.querySelector('.mr-more') || a.classList.contains('mr-open')) return;
         var ps = a.querySelectorAll('p'), p = ps[0]; if (!p) return;
         if (ps.length > 1 || p.scrollHeight > p.clientHeight + 2) {
-          var b = document.createElement('button'); b.type = 'button'; b.className = 'mr-more'; b.textContent = 'more';
+          var b = document.createElement('button'); b.type = 'button'; b.className = 'mr-more'; b.textContent = T('more');
           b.addEventListener('click', function () { a.classList.add('mr-open'); b.remove(); });
           a.appendChild(b);
         }
@@ -47,7 +48,7 @@
       if (oe) oe.hidden = arts.length > 0;
       if (ob && yes + no) {
         ob.hidden = false;
-        ob.innerHTML = '<span><b class="' + (yes * 2 >= yes + no ? 'good' : 'bad') + '">' + yes + '</b> of ' + (yes + no) + '</span><em>would buy it again</em>';
+        ob.innerHTML = '<span><b class="' + (yes * 2 >= yes + no ? 'good' : 'bad') + '">' + yes + '</b>' + T(' of {0}', [yes + no]) + '</span><em>' + T('would buy it again') + '</em>';
       }
     };
     var go = function () { requestAnimationFrame(fix); };

@@ -1,9 +1,10 @@
 // 11-14 "Embed this chart" (embed_pages.py): copy buttons and the Colors choice in the car pages' panel, and the code picker on /embed/.
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   if (window.emxOn) return; window.emxOn = 1;
   document.addEventListener('click', function (e) {
     var b = e.target.closest('.emx .cpy-b, .emxp .cpy-b'); if (!b) return;
-    var t = b.textContent, done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = t; }, 1600); };
+    var t = b.textContent, done = function () { b.textContent = T('Copied'); setTimeout(function () { b.textContent = t; }, 1600); };
     var sel = function () { var c = b.parentElement.querySelector('code'), r = document.createRange(); r.selectNodeContents(c); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
     if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(done, sel); else sel();
   });

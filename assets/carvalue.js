@@ -2,6 +2,7 @@
    base() = prices_brackets.price_at() for no trim, checklist_template.html price() for a picked trim; tools/check_car_value.py checks it.
    Then the rules of thumb: Rough x0.80, Great x1.08 (never above the price-new caps), salvage = low x0.60 / high x0.80. ?m=&y=&t=&mi=&c=&ti= */
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   var D = null, st = {c: 'average', ti: 'clean'};
   var K = {rough: 0.8, average: 1, great: 1.08};
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
@@ -53,14 +54,14 @@
   function fillModels() {
     var mk = sMk.value, ms = Object.keys(D.m).filter(function (id) { return D.m[id].b === mk; })
       .sort(function (a, b) { return D.m[a].n.localeCompare(D.m[b].n); }).map(function (id) { return [id, D.m[id].n]; });
-    opts(sM, ms, 'Model'); sM.disabled = !mk; fillYears();
+    opts(sM, ms, T('Model')); sM.disabled = !mk; fillYears();
   }
   function fillYears() {
-    var o = D.m[sM.value]; opts(sY, o ? years(o).map(function (y) { return [y, y]; }) : [], 'Year'); sY.disabled = !o; fillTrims();
+    var o = D.m[sM.value]; opts(sY, o ? years(o).map(function (y) { return [y, y]; }) : [], T('Year')); sY.disabled = !o; fillTrims();
   }
   function fillTrims() {
     var o = D.m[sM.value], y = +sY.value, ts = o && y ? trimsOf(o, y) : [], cur = sT.value;
-    opts(sT, ts.map(function (r) { return [r[0], r[0]]; }), 'Not sure'); wT.hidden = !ts.length;
+    opts(sT, ts.map(function (r) { return [r[0], r[0]]; }), T('Not sure')); wT.hidden = !ts.length;
     if (ts.some(function (r) { return r[0] === cur; })) sT.value = cur;
   }
   function miles() { var v = parseInt(String(iMi.value).replace(/[^0-9]/g, ''), 10); return v > 0 && v < 1000000 ? v : 0; }
@@ -77,21 +78,21 @@
   function show() {
     seg(); url();
     var id = sM.value, o = D.m[id], y = +sY.value;
-    if (!o || !y) { out.innerHTML = '<p class="cv-empty">' + (!sMk.value ? 'Pick a make, model and year.' : !o ? 'Now pick the model.' : 'Now pick the year.') + '</p>'; return; }
+    if (!o || !y) { out.innerHTML = '<p class="cv-empty">' + (!sMk.value ? T('Pick a make, model and year.') : !o ? T('Now pick the model.') : T('Now pick the year.')) + '</p>'; return; }
     var name = y + ' ' + o.b + ' ' + o.n, t = wT.hidden ? '' : sT.value;
     var rep = o.k === 's' ? '/supercars/' + id + '/' : (o.np && o.np.indexOf(y) >= 0) ? '/cars/' + id + '/' : '/cars/' + id + '/' + y + '/';
-    var link = '<a class="cv-rep" href="' + rep + '">See the ' + esc(o.k === 's' || rep.split('/').length < 5 ? o.b + ' ' + o.n : name) + ' report <span aria-hidden="true">›</span></a>';
+    var link = '<a class="cv-rep" href="' + rep + '">' + T('See the {0} report', [esc(o.k === 's' || rep.split('/').length < 5 ? o.b + ' ' + o.n : name)]) + ' <span aria-hidden="true">›</span></a>';
     var v = value(o, y, t, miles(), st.c, st.ti);
-    if (!v) { out.innerHTML = '<p class="cv-none">We don&#39;t have prices for the ' + esc(name) + ' yet.</p>' + link; return; }
-    var mi = miles() ? 'At ' + v.mi.toLocaleString('en-US') + ' miles' : 'About ' + (Math.round(v.typ / 1000) * 1000).toLocaleString('en-US') + ' miles assumed';
+    if (!v) { out.innerHTML = '<p class="cv-none">' + T('We don&#39;t have prices for the {0} yet.', [esc(name)]) + '</p>' + link; return; }
+    var mi = miles() ? T('At {0} miles', [v.mi.toLocaleString('en-US')]) : T('About {0} miles assumed', [(Math.round(v.typ / 1000) * 1000).toLocaleString('en-US')]);
     out.innerHTML = '<div class="cv-res"><p class="cv-name">' + esc(name + (t ? ' ' + t : '')) + '</p>'
-      + '<p class="cv-k">Private sale</p><p class="cv-big' + (money(v.pp[0]).length + money(v.pp[1]).length > 14 ? ' cv-long' : '') + '"><span>' + money(v.pp[0]) + '</span> <span class="cv-to">–</span> <span>' + money(v.pp[1]) + '</span></p>'
-      + '<p class="cv-dl">Dealer: about <span>' + money(v.dl[0]) + ' – ' + money(v.dl[1]) + '</span></p>'
-      + '<p class="cv-mi">' + mi + (st.ti === 'salvage' ? ' · salvage title' : '') + '</p></div>'
-      + '<details class="cv-how"><summary>AI estimate, not an appraisal</summary><div class="cv-hb">'
-      + '<p>Lemon Index AI estimate (' + esc(D.date) + ') of a fair price for this model year, adjusted for your miles' + (o.t ? ' and trim' : '') + '. Not listings, sales records or an appraisal.</p>'
-      + '<p>Rough: about 20% less. Great: about 8% more, never above its price new. Salvage or rebuilt title: 40% under the low end to 20% under the high end of a clean car&#39;s range.</p>'
-      + '<p>Dealer = what a lot typically asks. Check local listings before you sell or buy.</p></div></details>' + link;
+      + '<p class="cv-k">' + T('Private sale') + '</p><p class="cv-big' + (money(v.pp[0]).length + money(v.pp[1]).length > 14 ? ' cv-long' : '') + '"><span>' + money(v.pp[0]) + '</span> <span class="cv-to">–</span> <span>' + money(v.pp[1]) + '</span></p>'
+      + '<p class="cv-dl">' + T('Dealer: about ') + '<span>' + money(v.dl[0]) + ' – ' + money(v.dl[1]) + '</span></p>'
+      + '<p class="cv-mi">' + mi + (st.ti === 'salvage' ? T(' · salvage title') : '') + '</p></div>'
+      + '<details class="cv-how"><summary>' + T('AI estimate, not an appraisal') + '</summary><div class="cv-hb">'
+      + '<p>' + T('Lemon Index AI estimate ({0}) of a fair price for this model year, adjusted for your miles{1}. Not listings, sales records or an appraisal.', [esc(D.date), o.t ? T(' and trim') : '']) + '</p>'
+      + '<p>' + T('Rough: about 20% less. Great: about 8% more, never above its price new. Salvage or rebuilt title: 40% under the low end to 20% under the high end of a clean car&#39;s range.') + '</p>'
+      + '<p>' + T('Dealer = what a lot typically asks. Check local listings before you sell or buy.') + '</p></div></details>' + link;
   }
   function fromUrl() {
     var P = {}; location.search.slice(1).split('&').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) try { P[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' ')); } catch (_) {} });
@@ -111,7 +112,7 @@
   iMi.addEventListener('blur', function () { var m = miles(); iMi.value = m ? m.toLocaleString('en-US') : ''; });
   f.addEventListener('submit', function (e) { e.preventDefault(); show(); });
   f.addEventListener('click', function (e) { var b = e.target.closest('.cv-seg button'); if (!b) return; if (b.dataset.c) st.c = b.dataset.c; else st.ti = b.dataset.ti; show(); });
-  out.innerHTML = '<p class="cv-empty">Loading prices…</p>';
+  out.innerHTML = '<p class="cv-empty">' + T('Loading prices…') + '</p>';
   fetch('/assets/carvalue.json?v=1').then(function (r) { return r.json(); }).then(function (d) { D = d; fromUrl(); show(); })
-    .catch(function () { out.innerHTML = '<p class="cv-none">Prices didn&#39;t load. Refresh the page to try again.</p>'; });
+    .catch(function () { out.innerHTML = '<p class="cv-none">' + T('Prices didn&#39;t load. Refresh the page to try again.') + '</p>'; });
 })();

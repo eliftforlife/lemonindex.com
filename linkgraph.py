@@ -21,7 +21,7 @@ def scan(out='docs'):
     """{path: (links, noindex, canonical url)} for every html page in docs (skips assets/ and embed/)"""
     G = {}
     for dp, dn, fn in os.walk(out):
-        dn[:] = [d for d in dn if not (dp == out and d in ('assets', 'embed'))]
+        dn[:] = [d for d in dn if not (dp == out and d in ('assets', 'embed', 'es'))]   # 12-04: es = the Spanish pilot (noindex, i18n.py)
         for f in fn:
             if not f.endswith('.html'): continue
             fp = os.path.join(dp, f); t = open(fp, encoding='utf-8', errors='replace').read()
@@ -35,7 +35,7 @@ def run(G, urls, out='docs', report=REPORT):
     new-model links ...) or wrote without page() are re-read from disk, so the graph matches what's live (a stat per file, ~seconds)."""
     G = dict(G); reread = 0
     for dp, dn, fn in os.walk(out):
-        dn[:] = [d for d in dn if not (dp == out and d in ('assets', 'embed'))]
+        dn[:] = [d for d in dn if not (dp == out and d in ('assets', 'embed', 'es'))]   # 12-04: es = the Spanish pilot (noindex, i18n.py)
         for f in fn:
             if not f.endswith('.html'): continue
             fp = os.path.join(dp, f); p = _path_of(fp, out); e = G.get(p)

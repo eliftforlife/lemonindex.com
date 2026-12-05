@@ -1,5 +1,6 @@
 // 11-12 (ycarousel.py): the year carousel on year pages and the year explorer on model pages. Links work without this file.
 (function () {
+  var T = function (s, a) { var L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, function (_, i) { return a[i]; }) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
   var de = document.documentElement;
   function sbw() { de.style.setProperty('--sbw', Math.max(0, innerWidth - de.clientWidth) + 'px'); }
   if (document.querySelector('.ycr')) { sbw(); addEventListener('resize', sbw); }
@@ -54,11 +55,11 @@
     function pre(i) { if (i < 0 || i >= Y.length || cache[i]) return; var im = new Image(); im.decoding = 'async'; im.src = Y[i].src; cache[i] = im; }
     function info(i) {
       var v = Y[i]; yr.textContent = v.y; gen.textContent = v.gen || ''; r.setAttribute('aria-valuetext', String(v.y)); if (+r.value !== i) r.value = i;
-      li.textContent = v.li != null ? 'Lemon Index ' + v.li : d.wt && v.why ? 'No score yet: ' + v.why : 'No score for ' + v.y;   // 12-04: wt = the page names each year's reason (ycarousel.nolink_explorer)
+      li.textContent = v.li != null ? T('Lemon Index {0}', [v.li]) : d.wt && v.why ? T('No score yet: {0}', [v.why]) : T('No score for {0}', [v.y]);   // 12-04: wt = the page names each year's reason (ycarousel.nolink_explorer)
       li.className = 'yx-li ' + (v.li == null ? 'na' : v.li > 110 ? 'bad' : 'good');
-      yt.textContent = v.rk ? 'YouTube #' + v.rk + ' of ' + v.n : ''; yt.hidden = !v.rk;
+      yt.textContent = v.rk ? T('YouTube #{0} of {1}', [v.rk, v.n]) : ''; yt.hidden = !v.rk;
       best.hidden = v.y !== d.best;
-      if (v.url) { go.hidden = false; go.href = v.url; go.textContent = 'See the ' + v.y + ' report ›'; } else go.hidden = true;
+      if (v.url) { go.hidden = false; go.href = v.url; go.textContent = T('See the {0} report ›', [v.y]); } else go.hidden = true;
       bars.forEach(function (b, k) { b.classList.toggle('on', k === i); });
       bp.disabled = i === 0; bn.disabled = i === Y.length - 1;
     }
@@ -66,7 +67,7 @@
       i = Math.max(0, Math.min(Y.length - 1, i)); want = i; info(i); pre(i - 1); pre(i + 1);
       if (busy || i === cur) return;
       busy = true; var back = imgs[1 - front], v = Y[i];
-      var done = function () { back.alt = v.y + ' ' + d.name + ' illustration'; back.removeAttribute('aria-hidden'); imgs[front].setAttribute('aria-hidden', 'true');
+      var done = function () { back.alt = T('{0} {1} illustration', [v.y, d.name]); back.removeAttribute('aria-hidden'); imgs[front].setAttribute('aria-hidden', 'true');
         back.classList.add('on'); imgs[front].classList.remove('on'); front = 1 - front; cur = i;
         setTimeout(function () { busy = false; if (want !== cur) show(want); }, reduce ? 0 : 110); };
       if (back.getAttribute('src') === v.src && back.complete) done(); else { back.onload = done; back.onerror = function () { busy = false; }; back.src = v.src; }

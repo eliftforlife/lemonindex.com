@@ -5,6 +5,8 @@
 //    14 days after "Maybe later", 60 after "Chip in".
 // 3. The reminder bar after 3 minutes of reading across the site (most visits are 2-4 min), once a day; x snoozes it for the day.
 (() => {
+  const T = (s, a) => { const L = window.LI18N, r = (L && L.es && L.tbl[s]) || s; return a ? r.replace(/\{(\d)\}/g, (_, i) => a[i]) : r; };   // 12-04 Spanish: i18n_js.js loads only on /es/ pages; English falls through unchanged
+  const ES = document.documentElement.lang === 'es', LOC = ES ? 'es-US' : 'en-US';
   const LINKS = { 5: 'https://buy.stripe.com/eVqdR84Z25u7gtC5l9gA800', 10: 'https://buy.stripe.com/8x27sK6362hV6T2fZNgA801', 15: 'https://buy.stripe.com/9B68wO636cWz6T2bJxgA802', custom: 'https://buy.stripe.com/00w28q1MQ8Gjb9ifZNgA803' };   // Stripe Payment Links: three fixed amounts + one "customer chooses what to pay"
   // 11-27 donations v2 (Elijah, modeled on Blender): a Monthly | One-time choice wherever we ask. Stripe Payment Links for the three monthly
   // levels (subscriptions); the Monthly tab hides itself until all three are filled in. support_pages.py / donate_v2.py read this line too.
@@ -65,13 +67,13 @@
   // ---- 11-27 the donate widget (Blender-style): Monthly | One-time, amount buttons, one big Donate link straight to Stripe.
   // Used by the sheet, the home ask and /support/ + /coming-soon/ (donate_v2.py puts a same-height placeholder there, so nothing jumps).
   const ONCE = [5, 10, 15, 'custom'], MON = [3, 5, 10];
-  const amtBtn = (k, a, on) => `<button type="button" role="radio" data-a="${a}" aria-checked="${on}">${a === 'custom' ? 'Other' : '$' + a}${k === 'monthly' ? `<small>${MONTHLY_NAMES[a]}</small>` : ''}</button>`;
+  const amtBtn = (k, a, on) => `<button type="button" role="radio" data-a="${a}" aria-checked="${on}">${a === 'custom' ? T('Other') : '$' + a}${k === 'monthly' ? `<small>${MONTHLY_NAMES[a]}</small>` : ''}</button>`;
   function widget(el, onGo) {
     const st = { k: 'once', a: 5 };
     el.classList.add('dw'); el.classList.remove('dw-ph'); el.classList.toggle('dw-m', monthlyOn);
-    el.innerHTML = (monthlyOn ? `<div class="dw-tog" role="radiogroup" aria-label="How often"><button type="button" role="radio" data-k="monthly" aria-checked="false">Monthly</button><button type="button" role="radio" data-k="once" aria-checked="true">One-time</button></div>` : '')
-      + `<div class="dw-amts" role="radiogroup" aria-label="Amount"></div><a class="btn dw-go" href="#" rel="noopener">Donate $5</a>`
-      + (monthlyOn ? `<a class="dw-mng" href="${PORTAL}" rel="noopener" hidden>Manage or cancel your monthly donation</a>` : '');
+    el.innerHTML = (monthlyOn ? `<div class="dw-tog" role="radiogroup" aria-label="${T('How often')}"><button type="button" role="radio" data-k="monthly" aria-checked="false">${T('Monthly')}</button><button type="button" role="radio" data-k="once" aria-checked="true">${T('One-time')}</button></div>` : '')
+      + `<div class="dw-amts" role="radiogroup" aria-label="${T('Amount')}"></div><a class="btn dw-go" href="#" rel="noopener">${T('Donate ${0}', [5])}</a>`
+      + (monthlyOn ? `<a class="dw-mng" href="${PORTAL}" rel="noopener" hidden>${T('Manage or cancel your monthly donation')}</a>` : '');
     const amts = el.querySelector('.dw-amts'), go = el.querySelector('.dw-go');
     const draw = () => {
       el.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.k === st.k)));
@@ -79,7 +81,7 @@
       const mng = el.querySelector('.dw-mng'); if (mng) mng.hidden = st.k !== 'monthly';   // 11-27: the portal link only under Monthly
       amts.innerHTML = (st.k === 'monthly' ? MON : ONCE).map(a => amtBtn(st.k, a, String(a) === String(st.a))).join('');
       go.href = (st.k === 'monthly' ? MONTHLY : LINKS)[st.a] || '#';
-      go.textContent = st.a === 'custom' ? 'Choose your amount' : st.k === 'monthly' ? `Donate $${st.a} a month` : `Donate $${st.a}`;
+      go.textContent = st.a === 'custom' ? T('Choose your amount') : st.k === 'monthly' ? T('Donate ${0} a month', [st.a]) : T('Donate ${0}', [st.a]);
     };
     el.addEventListener('click', e => {
       const t = e.target.closest('button'); if (!t || !el.contains(t)) return;
@@ -123,14 +125,14 @@
   const box = document.createElement('div');
   box.className = 'sup'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-labelledby', 'sup-h');
   box.innerHTML = `<div class="sup-card">
-  <button class="sup-x" aria-label="Close">×</button>
+  <button class="sup-x" aria-label="${T('Close')}">×</button>
   <div class="sup-ic"><img src="/assets/icon-64.png" alt="" width="52" height="52"></div>
-  <h2 id="sup-h">Support Lemon Index</h2>
-  <p class="sup-lede">Every score, chart and image here is free. A few dollars keeps it that way.</p>
+  <h2 id="sup-h">${T('Support Lemon Index')}</h2>
+  <p class="sup-lede">${T('Every score, chart and image here is free. A few dollars keeps it that way.')}</p>
   <div class="sup-dw"></div>
-  <details class="sup-next"><summary>What it pays for</summary><ul><li>More cars and years</li><li>Car images and year sliders</li><li>Engine pages for more brands</li><li>VIN reports and recall alerts</li></ul></details>
-  <button type="button" class="sup-later">Maybe later</button>
-  <p class="sup-fine">Secure checkout by Stripe · Not tax-deductible</p>
+  <details class="sup-next"><summary>${T('What it pays for')}</summary><ul><li>${T('More cars and years')}</li><li>${T('Car images and year sliders')}</li><li>${T('Engine pages for more brands')}</li><li>${T('VIN reports and recall alerts')}</li></ul></details>
+  <button type="button" class="sup-later">${T('Maybe later')}</button>
+  <p class="sup-fine">${T('Secure checkout by Stripe · Not tax-deductible')}</p>
 </div>`;
   document.body.appendChild(box);
   const sdw = widget(box.querySelector('.sup-dw'), () => { mark(); hideNudge(); });
@@ -156,13 +158,13 @@
   const hask = document.querySelector('.hask'), haskOn = hask && !hask.hidden && getComputedStyle(hask).display !== 'none';
   if (spot && !paid() && !haskOn && !document.querySelector('.spg [data-dw]')) {
         const card = document.createElement('aside');
-    card.className = 'supc supc3'; card.setAttribute('aria-label', 'Support the Lemon Index');
+    card.className = 'supc supc3'; card.setAttribute('aria-label', T('Support the Lemon Index'));
     // 11-19 (Elijah): black card, no icon, "Support Lemon Index" (11-20 wording) + four white buttons straight to Stripe ($5 / $10 / $15 / custom)
     // 11-27: + a small One-time | Monthly switch when the monthly links exist (Monthly = $3 / $5 / $10 a month)
-    const row = k => k === 'monthly' ? MON.map(a => `<a href="${MONTHLY[a]}" rel="noopener">$${a}/mo</a>`).join('')
-      : `${[5, 10, 15].map(a => `<a href="${LINKS[a]}" rel="noopener">$${a}</a>`).join('')}<a href="${LINKS.custom}" rel="noopener">Custom</a>`;
-    card.innerHTML = `<div class="supc3-t"><b>Support Lemon Index</b><small>Secure checkout by Stripe</small></div>`
-      + (monthlyOn ? `<div class="dw-tog supc3-k" role="radiogroup" aria-label="How often"><button type="button" role="radio" data-k="monthly" aria-checked="false">Monthly</button><button type="button" role="radio" data-k="once" aria-checked="true">One-time</button></div>` : '')
+    const row = k => k === 'monthly' ? MON.map(a => `<a href="${MONTHLY[a]}" rel="noopener">${T('${0}/mo', [a])}</a>`).join('')
+      : `${[5, 10, 15].map(a => `<a href="${LINKS[a]}" rel="noopener">$${a}</a>`).join('')}<a href="${LINKS.custom}" rel="noopener">${T('Custom')}</a>`;
+    card.innerHTML = `<div class="supc3-t"><b>${T('Support Lemon Index')}</b><small>${T('Secure checkout by Stripe')}</small></div>`
+      + (monthlyOn ? `<div class="dw-tog supc3-k" role="radiogroup" aria-label="${T('How often')}"><button type="button" role="radio" data-k="monthly" aria-checked="false">${T('Monthly')}</button><button type="button" role="radio" data-k="once" aria-checked="true">${T('One-time')}</button></div>` : '')
       + `<div class="supc3-a">${row('once')}</div>`;
     spot.insertAdjacentElement('afterend', card);
     card.addEventListener('click', e => {
@@ -181,8 +183,8 @@
       const d = new Date(), y = d.getFullYear();
       const tg = new Date(y, 10, 1); tg.setDate(1 + (4 - tg.getDay() + 7) % 7 + 21 + 5);   // Giving Tuesday: the Tuesday after US Thanksgiving (4th Thursday of November)
       const giving = d.getMonth() === tg.getMonth() && d.getDate() === tg.getDate();
-      hask.querySelector('.hask-d').textContent = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + ':';
-      if (giving) hask.querySelector('.hask-t').textContent = 'Help keep Lemon free.';
+      hask.querySelector('.hask-d').textContent = d.toLocaleDateString(LOC, { month: 'long', day: 'numeric' }) + ':';
+      if (giving) hask.querySelector('.hask-t').textContent = T('Help keep Lemon free.');
       widget(hask.querySelector('[data-dw]'));   // (a Donate click leaves the page; removing the link mid-click would cancel that)
       const bye = () => { hask.classList.add('hask-bye'); setTimeout(() => hask.remove(), 260); };
       hask.querySelector('.hask-paid').addEventListener('click', () => { set(PAID, String(Date.now())); ga4('donate_already', { donate_page: '/' }); bye(); });
@@ -191,7 +193,7 @@
   }
   // ---- 11-27 /support/ + /coming-soon/: the widget, the feed's "2h ago" times and the "N people this month" line (support_pages.py)
   document.querySelectorAll('.spg [data-dw]').forEach(el => widget(el));
-  const ago = t => { const s = Math.max(0, (Date.now() - t) / 1e3); return s < 60 ? `${Math.round(s)}s ago` : s < 3600 ? `${Math.floor(s / 60)}m ago` : s < 86400 ? `${Math.floor(s / 3600)}h ago` : s < 30 * 86400 ? `${Math.floor(s / 86400)}d ago` : null; };
+  const ago = t => { const s = Math.max(0, (Date.now() - t) / 1e3); return s < 60 ? T('{0}s ago', [Math.round(s)]) : s < 3600 ? T('{0}m ago', [Math.floor(s / 60)]) : s < 86400 ? T('{0}h ago', [Math.floor(s / 3600)]) : s < 30 * 86400 ? T('{0}d ago', [Math.floor(s / 86400)]) : null; };
   document.querySelectorAll('.spf time[datetime]').forEach(el => { const a = ago(Date.parse(el.getAttribute('datetime'))); if (a) el.textContent = a; });
   document.querySelectorAll('.spf-n[data-month]').forEach(el => { if (el.dataset.month !== new Date().toISOString().slice(0, 7)) el.hidden = true; });
   // 11-27 (Elijah: "a donation should show up within a minute, like Blender"): the live feed + this month's count from the lemon-store Worker
@@ -205,9 +207,9 @@
       const row = f => {
         const li = document.createElement('li'), h = document.createElement('i'), sp = document.createElement('span'), tm = document.createElement('time');
         h.setAttribute('aria-hidden', 'true'); h.textContent = '♡';
-        if (f.name) { const b = document.createElement('b'); b.textContent = String(f.name).slice(0, 40); sp.appendChild(b); } else sp.appendChild(document.createTextNode('Someone'));
-        sp.appendChild(document.createTextNode(` chipped in ${usd(+f.amount || 0)}${f.kind === 'monthly' ? ' a month' : ''}`));
-        const t = Date.parse(f.at); tm.setAttribute('datetime', String(f.at)); tm.textContent = ago(t) || new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+        if (f.name) { const b = document.createElement('b'); b.textContent = String(f.name).slice(0, 40); sp.appendChild(b); } else sp.appendChild(document.createTextNode(T('Someone')));
+        sp.appendChild(document.createTextNode(T(' chipped in {0}', [usd(+f.amount || 0)]) + (f.kind === 'monthly' ? T(' a month') : '')));
+        const t = Date.parse(f.at); tm.setAttribute('datetime', String(f.at)); tm.textContent = ago(t) || new Date(t).toLocaleDateString(LOC, { month: 'short', day: 'numeric' });
         li.append(h, sp, tm); return li;
       };
       const list = d.feed.filter(f => f && isFinite(+f.amount) && !isNaN(Date.parse(f.at))).slice(0, 20); if (!list.length) return;
@@ -215,7 +217,7 @@
       const out = [ul];
       if (list.length > 5) {
         const det = document.createElement('details'), sum = document.createElement('summary'), u2 = document.createElement('ul');
-        det.className = 'spf-more'; sum.textContent = 'See all'; u2.className = 'spf-l'; list.slice(5).forEach(f => u2.appendChild(row(f)));
+        det.className = 'spf-more'; sum.textContent = T('See all'); u2.className = 'spf-l'; list.slice(5).forEach(f => u2.appendChild(row(f)));
         det.append(sum, u2); out.push(det);
       }
       let n = spf.querySelector('.spf-n');
@@ -223,7 +225,7 @@
       if (cnt) {
         if (!n) { n = document.createElement('p'); n.className = 'spf-n'; }
         const b = document.createElement('b'); b.textContent = cnt.toLocaleString('en-US');
-        n.replaceChildren(b, document.createTextNode(`${cnt === 1 ? 'person' : 'people'} chipped in this month`)); n.hidden = false; n.dataset.month = d.month;
+        n.replaceChildren(b, document.createTextNode((cnt === 1 ? T('person chipped in this month') : T('people chipped in this month')))); n.hidden = false; n.dataset.month = d.month;
         out.unshift(n);
       } else if (n) n.hidden = true;
       spf.replaceChildren(...out); spf.dataset.live = '1';
@@ -243,7 +245,7 @@
   bar.className = 'nud'; bar.hidden = true; bar.setAttribute('role', 'status');
   // 11-26 (Elijah: "Looking at BMW 3 Series reliability? Chip in" made no sense): one short line and a plain Donate button
   bar.className = 'nud nud2';
-  bar.innerHTML = `<p>Like the Lemon Index?</p><button type="button" class="btn nud-go">Donate</button><button type="button" class="nud-x" aria-label="Not today">×</button>`;
+  bar.innerHTML = `<p>${T('Like the Lemon Index?')}</p><button type="button" class="btn nud-go">${T('Donate')}</button><button type="button" class="nud-x" aria-label="${T('Not today')}">×</button>`;
   document.body.appendChild(bar);
   let nudgeT;
   function hideNudge() { clearTimeout(nudgeT); bar.classList.remove('on'); setTimeout(() => (bar.hidden = true), 300); }
