@@ -63,3 +63,38 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
   window.addEventListener('hashchange', go);
 })();
+
+// 12-05 (Elijah): which "Everything about the <year> <car>" card keeps people on the site, so each year's cards can be sorted by it.
+// Until TEST_END, half of visitors (picked once, kept in localStorage) see the year-page cards shuffled, so no card wins just by being
+// on top. Opening a card sends year_card (normal order) or year_card_s (shuffled) with card = its id; ga.js then sends year_card_next(_s)
+// with card = "<id>@<year page path>" when that visitor goes on to another page. GA4 custom dimension: card (event scope).
+(function () {
+  var g = document.querySelector('.mhb-acc .mhb-g'); if (!g) return;
+  var TEST_END = Date.parse('2026-12-27T00:00:00-08:00');
+  function key(el) {
+    if (!el || el.tagName === 'SCRIPT') return '';
+    if (el.id) return el.id;
+    var a = el.querySelector && el.querySelector('a.mhc'), h = (a && a.getAttribute('href')) || '';
+    if (el.hasAttribute && el.hasAttribute('data-lck')) return 'listing-check';
+    return /\/checklist\//.test(h) ? 'checklist' : '';
+  }
+  var b = 'n';
+  try { b = localStorage.getItem('li_yo'); if (b !== 's' && b !== 'n') { b = Math.random() < 0.5 ? 's' : 'n'; localStorage.setItem('li_yo', b); } } catch (e) { b = 'n'; }
+  if (Date.now() >= TEST_END) b = 'n';
+  var items = [].filter.call(g.children, key);
+  if (b === 's' && items.length > 2) {
+    var slots = items.map(function (c) { var m = document.createComment(''); g.insertBefore(m, c); return m; });
+    for (var i = items.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = items[i]; items[i] = items[j]; items[j] = t; }
+    slots.forEach(function (m, i) { g.replaceChild(items[i], m); });
+  }
+  g.addEventListener('click', function (e) {
+    var s = e.target.closest && e.target.closest('summary.mhc'), a = e.target.closest && e.target.closest('a.mhc');
+    if (!s && !a) return;
+    if (s && s.parentElement.open) return;   // closing a card
+    var it = (s || a).closest('.mhb-g > *'); if (!it || it.parentElement !== g) return;
+    var k = key(it); if (!k) return;
+    var pos = [].filter.call(g.children, key).indexOf(it) + 1;
+    try { if (window.gtag) window.gtag('event', b === 's' ? 'year_card_s' : 'year_card', { card: k, pos: pos }); } catch (e2) {}
+    try { sessionStorage.setItem('li_yc', JSON.stringify({ c: k, b: b, p: location.pathname })); } catch (e3) {}
+  });
+})();

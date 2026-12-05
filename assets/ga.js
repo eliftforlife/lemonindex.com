@@ -9,6 +9,11 @@
   window.gtag = function () { dataLayer.push(arguments); };
   gtag('js', new Date());
   gtag('config', id);
+  // 12-05: year-page card test (hub.js): the visitor opened a year-page card, then went on to another page
+  try {
+    var yc = JSON.parse(sessionStorage.getItem('li_yc') || 'null');
+    if (yc && yc.p !== location.pathname) { sessionStorage.removeItem('li_yc'); gtag('event', yc.b === 's' ? 'year_card_next_s' : 'year_card_next', { card: yc.c + '@' + yc.p }); }
+  } catch (e) {}
   // 12-04 speed (Lighthouse: gtag.js was the biggest file on every page): it now loads on the visitor's first tap, click, key, scroll or
   // mouse move, or once the browser is idle 3.5 s after the page loaded, whichever comes first. The page_view above is queued
   // either way and sent as soon as gtag.js arrives.
