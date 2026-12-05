@@ -136,18 +136,20 @@
     if (!i) { i = document.createElement('input'); i.className = 'vr-cp'; i.readOnly = true; i.setAttribute('aria-label', 'Link to this report'); box.appendChild(i); }
     i.value = url; i.focus(); i.select(); msg.textContent = 'Copy this link';
   }
+  const ts = st => { try { if (window.LI_TRACK) { window.LI_TRACK('vin_step', { step: st }); if (st === 'result') window.LI_TRACK('vin_report', {}); } } catch (e) {} };   // 12-05 analytics (assets/track.js)
+  f.vin.addEventListener('input', () => ts('start'), { once: true });
   f.onsubmit = async e => {
-    e.preventDefault();
+    e.preventDefault(); ts('submit');
     const run = ++RUN;
     const vin = nz(f.vin.value);
-    if (vin.length !== 17) { out.innerHTML = '<p class="vin-err">A VIN is 17 letters and numbers. It&#39;s on the driver-side dashboard (look through the windshield) and on your registration or insurance card.</p>'; return; }
+    if (vin.length !== 17) { ts('error'); out.innerHTML = '<p class="vin-err">A VIN is 17 letters and numbers. It&#39;s on the driver-side dashboard (look through the windshield) and on your registration or insurance card.</p>'; return; }
     const bad = !checkOk(vin);
     out.innerHTML = '<p>Checking…</p>';
     let r;
     try { r = (await (await fetch(`https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/${vin}?format=json`)).json()).Results[0]; }
-    catch (err) { out.innerHTML = '<p class="vin-err">Couldn&#39;t reach the government VIN service. Try again in a minute.</p>'; return; }
+    catch (err) { ts('error'); out.innerHTML = '<p class="vin-err">Couldn&#39;t reach the government VIN service. Try again in a minute.</p>'; return; }
     if (run !== RUN) return;
-    if (!r || !r.Make) { out.innerHTML = '<p class="vin-err">That VIN didn&#39;t decode. Double-check it (no letters I, O or Q).</p>'; return; }
+    if (!r || !r.Make) { ts('error'); out.innerHTML = '<p class="vin-err">That VIN didn&#39;t decode. Double-check it (no letters I, O or Q).</p>'; return; }
     const mk = nz(r.Make), md = nz(r.Model), y = +r.ModelYear;
     const byAlias = VA[mk + '|' + md] && ALL.find(c => c.id === VA[mk + '|' + md]);
     const hit = byAlias || ALL.find(c => nz(c.b) === mk && (nz(c.n.replace(c.b, '')).startsWith(md) || md.startsWith(nz(c.n.replace(c.b, ''))))) || ALL.find(c => nz(c.b) === mk && nz(c.n).includes(md));
@@ -176,6 +178,7 @@
     const td = !Y ? `<p class="vr-none">No data yet for this model year.</p>`
       : Y.td.length ? `<ol>${Y.td.map(([lab, pct, txt, mi]) => `<li><b>${esc(lab)}</b> <small>· ${pct}% of complaints${mi ? ` · owners&#39; median ${num(mi)} miles` : ''}</small><p>${esc(txt)}</p></li>`).join('')}</ol>`
       : `<p class="vr-none">No data yet: too few owner complaints for the ${y} to say which areas to check.</p>`;
+    ts('result');
     out.innerHTML = warn + card(label, sub, Y, D, y, short)
       + `<section class="vr-sec"><h2>The car</h2><div class="vin-card"><dl>${dl}</dl>${hit && !D ? `<a class="btn" href="/cars/${hit.id}/">See every ${esc(hit.n)} year →</a>` : hit ? '' : '<p class="note">We don&#39;t cover this model yet, so there&#39;s no model-year score. Its recalls are below.</p>'}</div></section>`
       + `<section class="vr-sec vr-td"><h2>What to check on a test drive</h2>${Y && Y.td.length ? `<p class="note">One check for each of the ${y} ${esc(short)}&#39;s top complaint areas in NHTSA owner complaints, biggest first. A mechanic&#39;s inspection still matters most.</p>` : ''}${td}</section>`

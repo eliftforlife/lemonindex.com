@@ -193,9 +193,9 @@ ${FINE}</div>
     const b = out.querySelector('.rla-yes');
     b.onclick = () => {
       b.disabled = true; b.textContent = 'Starting…';
-      post('/confirm', { c: m[2] }).then(({ j: k }) => set(k.ok
+      post('/confirm', { c: m[2] }).then(({ j: k }) => (k.ok && window.LI_TRACK && window.LI_TRACK('signup', { where: window.LI_PT, kind: 'recall_alert' }), set(k.ok
         ? `<h2>You&#39;re set.</h2><p>We&#39;ll email you when NHTSA adds a recall for the ${esc(k.name)}.${k.n != null ? ` Right now it has ${k.n} recall${k.n === 1 ? '' : 's'} on record.` : ''} Every email has a one-click unsubscribe.</p>${k.cars > 1 ? '' : `<p><a class="btn" href="${esc(k.url)}">See its recalls and problems</a></p>`}`
-        : gone)).catch(() => { b.disabled = false; b.textContent = 'Yes, email me new recalls'; });
+        : gone))).catch(() => { b.disabled = false; b.textContent = 'Yes, email me new recalls'; });
     };
   }).catch(() => set('<h2>That didn&#39;t load.</h2><p>Check your connection and open the link again.</p>'));
 })();
