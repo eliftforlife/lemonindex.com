@@ -2507,6 +2507,11 @@ def mcard(n, i):
     if i in COVERS_CARD: w += f'<small class="mc-k mc-cv">{E(COVERS_CARD[i])}</small>'   # 12-02: which versions the score covers   # 11-12: Bolt / Model Y also have an EV card with an EV-window score
     _ls = LS(i) if 'LS' in globals() else None   # 11-26: the corner shows the Lemon Score (0-100, higher = better); the Complaint Score where a model has none
     if _ls: return f'<a class="mc" data-t="r {SEGT.get(BYNAME[n]["seg"], "")}" href="/cars/{i}/" title="Lemon Score {_ls} out of 100 (higher is better)"><span class="mc-p">{im}</span><b>{E(n.split(" ", 1)[1] if " " in n else n)}</b>{w}<span class="ls-c {ls_band(_ls)[0]}">{_ls}</span></a>'
+    # 12-05: a model whose whole score window is 2023+ has under 3 full years of complaints (the site's "partial" years), so its
+    # Complaint Score can be wild (Honda Prologue 2024-25 showed 1997 in red). Its card says so instead of showing the number.
+    try: _y0 = int(str(BYNAME[n].get('years', ''))[:4])
+    except ValueError: _y0 = 0
+    if _y0 >= 2023: return f'<a class="mc" data-t="r {SEGT.get(BYNAME[n]["seg"], "")}" href="/cars/{i}/" title="Model years {YRS(BYNAME[n])}: too new to score"><span class="mc-p">{im}</span><b>{E(n.split(" ", 1)[1] if " " in n else n)}</b>{w}<small class="mc-k">Too new to score</small></a>'
     return f'<a class="mc" data-t="r {SEGT.get(BYNAME[n]["seg"], "")}" href="/cars/{i}/" title="Complaint Score, model years {YRS(BYNAME[n])}"><span class="mc-p">{im}</span><b>{E(n.split(" ", 1)[1] if " " in n else n)}</b>{w}<span class="{"good" if li < 100 else "bad"}">{li}</span></a>'
 # 11-10 (Elijah): models we don't have data for yet show as gray, non-clickable "No data yet" cards with their illustration
 try: NEWM = json.load(open('data/new_models.json', encoding='utf-8'))
@@ -2707,11 +2712,31 @@ HKCARDS = ('<nav class="hk" id="kinds" aria-label="Kinds of car">' + ''.join(_hk
            '.hkon b{font-size:24px;font-weight:800;letter-spacing:-.02em;color:#1d1d1f}.hkon a{color:#1d1d1f;font-weight:600}</style>')
 HKBAR = '<p class="hkon" hidden><b data-hkname></b><a href="/" data-type="all">Show every car</a><a href="#kinds">Other kinds of car</a></p>'
 exec(open('donate_v2.py', encoding='utf-8').read())   # 11-27 donations v2: the home ask, the donate widget, the /support/ feed + wall
+# 12-05 (Elijah, GA drop-off study: 70% of visits land on the home page, mostly from our videos): a "From our videos" row under the search,
+# the newest cars we posted (data/home_videos.json from data_home_videos.py), each the same card as in the grid below, one tap to its page.
+def _hvids():
+    try: vs = json.load(open('data/home_videos.json', encoding='utf-8'))
+    except Exception: return ''
+    out = []
+    for v in vs:
+        m = re.search(r'<a class="mc[^"]*" data-t="[^"]*" href="/cars/' + re.escape(v['id']) + r'/"[^>]*>.*?</a>', lst, re.S)
+        if not m: continue
+        c = m.group(0).replace(' rv"', '"', 1).replace('class="mc rv ', 'class="mc ', 1)
+        if v.get('label'): c = c.replace('</b>', f'</b><span class="fv-t">{E(v["label"])}</span>', 1)
+        out.append(c)
+    if len(out) < 3: return ''
+    return ('<section class="fv" aria-labelledby="fv-h"><h2 id="fv-h">From our videos</h2><p>Just watched one? Tap the car.</p>'
+            f'<div class="fv-row">{"".join(out)}</div></section>'
+            '<style>.pg-home .fv{max-width:1100px;margin:6px auto 4px;padding:0;text-align:left}.pg-home .fv h2{margin:0 0 2px;padding:0;border:0;font-size:22px;font-weight:800;letter-spacing:-.02em;text-align:left}'
+            '.pg-home .fv>p{margin:0 0 10px;color:#6e6e73;font-size:14px;text-align:left}.fv-row{display:flex;gap:10px;overflow-x:auto;padding:0 0 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}'
+            '.fv-row .mc{flex:0 0 150px;scroll-snap-align:start}.fv-row .fv-t{display:block;margin-top:2px;font-size:12px;font-weight:600;color:#b3261e}'
+            '@media (min-width:900px){.fv-row .mc{flex-basis:170px}}</style>')
+HVIDS = _hvids()
 # 11-11: the home page = this grid (search, the 4 tabs, every model), with the home's own title, schema, H1 and trust line
 page('/', HOME_PAGE['title'], HOME_PAGE['desc'], f'''
-<div class="pg pg-home"><div class="ph ph-f">{finder('Look up any car or motorcycle.', 'Every model year, 2000 to 2025. Free.', ph='e.g. 2016 Honda Pilot or Harley Sportster', lab='Type a car or motorcycle', foot=f'<p class="fnote">From {COUNTED:,} owner complaints. <a href="/data/#totals">How it works</a></p>')}{HKCARDS}</div>
+<div class="pg pg-home"><div class="ph ph-f">{finder('Look up any car or motorcycle.', 'Every model year, 2000 to 2025. Free.', ph='e.g. 2016 Honda Pilot or Harley Sportster', lab='Type a car or motorcycle', foot=f'<p class="fnote">From {COUNTED:,} owner complaints. <a href="/data/#totals">How it works</a></p>')}{HVIDS}{HKCARDS}</div>
 {CARS_GRID.replace(CTABS, HKBAR, 1)}
-<section class="faq"><h2>Questions</h2>{HOME_FAQ}</section></div><script src="/assets/ctabs.js?v=6" defer></script>''', ld=HOME_PAGE['ld'])
+<section class="faq"><h2>Questions</h2>{HOME_FAQ}</section></div><script src="/assets/ctabs.js?v=6" defer></script><script src="/assets/homebrands.js?v=1" defer></script>''', ld=HOME_PAGE['ld'])
 
 exec(open('cat_pages.py', encoding='utf-8').read())   # 11-19 (Elijah): every kind-of-car chip opens its own page (/trucks/, /suvs/, /sedans/, /minivans/, /performance/ + the hubs' new top)
 curls = []

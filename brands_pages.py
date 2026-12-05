@@ -49,6 +49,10 @@ def _bmc(c):
     w = f'<small class="mc-k">{YRS(c)} score</small>' if c['id'] in EVBY else ''   # 11-12 (Priya): an EV's main score, labelled with its window (its EV page uses another)
     s = LS(c['id']) if 'LS' in globals() else None   # 11-26 v2: the Lemon Score in the corner (as on the home grid); the Complaint Score where a model has none
     sc = (f'<span class="ls-c {ls_band(s)[0]}">{s}</span>' if s else f'<span class="{"good" if c["li"] < 100 else "bad"}">{c["li"]}</span>')
+    # 12-05: as on the home grid, a model whose whole score window is 2023+ has under 3 full years of complaints, so its number isn't a score (Honda Prologue showed 1997 in red)
+    try: _y0 = int(str(c.get('years', ''))[:4])
+    except ValueError: _y0 = 0
+    if not s and _y0 >= 2023: sc, w = '', '<small class="mc-k">Too new to score</small>'
     return (f'<{tag} title="' + (f'Lemon Score {s} out of 100 (higher is better)' if s else f'Complaint Score, model years {YRS(c)}') + f'"><span class="mc-p">{pimg(p, c["name"]) if p else ""}</span><b>{E(c["name"].split(" ", 1)[1] if " " in c["name"] else c["name"])}</b>{w}'
             f'{sc}</{tag.split()[0]}>')
 def _bdata(b):
